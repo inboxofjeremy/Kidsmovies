@@ -6,12 +6,23 @@ import path from "path";
 // ===============================
 const TMDB_KEY = process.env.TMDB_API_KEY || "944017b839d3c040bdd2574083e4c1bc";
 const DAYS_BACK = 1460; // 4 years history
-const MAX_PAGES = 60;   // Scan window for 4 years
+const MAX_PAGES = 90;   // Increased scan window to cover TV movies & streaming specials
 const TMDB_CONCURRENCY = 8;
-const MIN_VOTE_COUNT = 5; // Higher minimum vote count to filter out obscure/unvetted entries
+const MIN_VOTE_COUNT = 1; // Lowered so brand-new specials aren't dropped
 
 // Strict Certification Whitelist (Movie + TV)
-const ALLOWED_KIDS_CERTIFICATIONS = new Set(["G", "PG", "TV-Y", "TV-Y7", "TV-G", "TV-PG"]);
+const ALLOWED_KIDS_CERTIFICATIONS = new Set([
+  "G",
+  "PG",
+  "TV-Y",
+  "TV-Y7",
+  "TV-Y7-FV",
+  "TV-G",
+  "TV-PG"
+]);
+
+// Excluded adult/mature genres (10770 TV Movie removed so Disney+/TV specials are included)
+const EXCLUDED_ADULT_GENRES = [99, 36, 80, 10752, 27, 53, 10749, 18];
 
 // ===============================
 // DATE HELPERS
@@ -56,23 +67,29 @@ async function fetchMovieDetails(id) {
   ]);
 
   const us = releaseJson?.results?.find((r) => r.iso_3166_1 === "US");
-  
+
   let targetDate = null;
   let certification = null;
 
   if (us?.release_dates?.length) {
-    const ratedItem = us.release_dates.find((d) => d.certification && d.certification.trim() !== "");
+    // Prefer an explicit kids certification across all US release entries
+    const ratedItem =
+      us.release_dates.find(
+        (d) => d.certification && ALLOWED_KIDS_CERTIFICATIONS.has(d.certification.toUpperCase().trim())
+      ) || us.release_dates.find((d) => d.certification && d.certification.trim() !== "");
+
     if (ratedItem) {
       certification = ratedItem.certification.toUpperCase().trim();
     }
 
-    const digitalDates = us.release_dates
-      .filter((d) => d.type === 4 && d.release_date)
+    // Check Digital (4), TV (6), and Theatrical (3) release dates
+    const digitalOrTvDates = us.release_dates
+      .filter((d) => (d.type === 4 || d.type === 6) && d.release_date)
       .map((d) => d.release_date.slice(0, 10))
       .sort();
 
-    if (digitalDates.length) {
-      targetDate = digitalDates[0];
+    if (digitalOrTvDates.length) {
+      targetDate = digitalOrTvDates[0];
     } else {
       const theatricalDates = us.release_dates
         .filter((d) => d.type === 3 && d.release_date)
@@ -137,14 +154,12 @@ async function fetchMovies() {
       `&region=US` +
       `&with_original_language=en` +
       `&include_adult=false` +
-      `&certification_country=US` +
-      `&certification.lte=PG` +
       `&vote_count.gte=${MIN_VOTE_COUNT}` +
       `&sort_by=primary_release_date.desc` +
       `&primary_release_date.gte=${DATE_FROM}` +
       `&primary_release_date.lte=${DATE_TO}` +
       `&with_genres=10751` + // Strict requirement: Must have Family (10751) genre
-      `&without_genres=99,36,80,10752,27,53,10749,10770,18` + // Exclude adult genres
+      `&without_genres=${EXCLUDED_ADULT_GENRES.join(",")}` +
       `&page=${page}`;
 
     const j = await fetchJSON(url);
@@ -158,15 +173,17 @@ async function fetchMovies() {
     if (!m?.id) return null;
     if (m.original_language && m.original_language !== "en") return null;
 
-    const adultGenres = [99, 36, 80, 10752, 27, 53, 10749, 10770, 18];
-    if (m.genre_ids?.some((gId) => adultGenres.includes(gId))) return null;
+    if (m.genre_ids?.some((gId) => EXCLUDED_ADULT_GENRES.includes(gId))) return null;
 
     const { usDate, certification, imdb_id, original_language, genres } = await fetchMovieDetails(m.id);
 
-    // Filter purely on official certification whitelist
-    if (!certification || !ALLOWED_KIDS_CERTIFICATIONS.has(certification)) return null;
+    // Allow if certified on the kids whitelist, OR if unrated yet on TMDB, has both Family (10751) + Animation (16)
+    const isWhitelistedCert = certification && ALLOWED_KIDS_CERTIFICATIONS.has(certification);
+    const isUnratedAnimatedFamily = !certification && genres.includes(10751) && genres.includes(16);
 
-    if (genres.some((gId) => adultGenres.includes(gId))) return null;
+    if (!isWhitelistedCert && !isUnratedAnimatedFamily) return null;
+
+    if (genres.some((gId) => EXCLUDED_ADULT_GENRES.includes(gId))) return null;
     if (original_language && original_language !== "en") return null;
 
     if (!usDate || !isAllowed(usDate)) return null;
