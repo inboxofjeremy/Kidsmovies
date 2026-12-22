@@ -1,0 +1,261 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const SILO_BASE_URL = required("SILO_BASE_URL").replace(/\/+$/, "");
+const SILO_USERNAME = required("SILO_USERNAME");
+const SILO_PASSWORD = required("SILO_PASSWORD");
+const SILO_PROFILE_PIN = process.env.SILO_PROFILE_PIN || "";
+const TMDB_API_KEY = required("TMDB_API_KEY");
+const PAGE_SIZE = 100;
+const TMDB_CONCURRENCY = 4;
+const TMDB_DELAY_MS = 120;
+
+function required(name) {
+  const value = process.env[name];
+  if (!value) throw new Error(`Missing GitHub Actions secret: ${name}`);
+  return value;
+}
+
+async function siloApi(apiPath, { method = "GET", token, profileId, profileToken, body } = {}) {
+  const headers = { Accept: "application/json" };
+  if (body !== undefined) headers["Content-Type"] = "application/json";
+  if (token) headers.Authorization = `Bearer ${token}`;
+  if (profileId) headers["X-Profile-Id"] = profileId;
+  if (profileToken) headers["X-Profile-Token"] = profileToken;
+
+  const response = await fetch(`${SILO_BASE_URL}${apiPath}`, {
+    method,
+    headers,
+    body: body === undefined ? undefined : JSON.stringify(body)
+  });
+  const raw = await response.text();
+  let data = {};
+  try { data = raw ? JSON.parse(raw) : {}; } catch {}
+
+  if (!response.ok) {
+    const detail = data?.detail || data?.message || data?.title || `HTTP ${response.status}`;
+    throw new Error(`Silo ${method} ${apiPath} failed: ${detail}`);
+  }
+  return data;
+}
+
+async function tmdbApi(apiPath, attempt = 0) {
+  const separator = apiPath.includes("?") ? "&" : "?";
+  const url = `https://api.themoviedb.org/3${apiPath}${separator}api_key=${TMDB_API_KEY}&language=en-US`;
+  const response = await fetch(url);
+
+  if ((response.status === 429 || response.status >= 500) && attempt < 4) {
+    const retryAfter = Number(response.headers.get("retry-after")) || (2 ** attempt);
+    await new Promise(resolve => setTimeout(resolve, Math.min(retryAfter * 1000, 15000)));
+    return tmdbApi(apiPath, attempt + 1);
+  }
+  if (!response.ok) return null;
+  return response.json();
+}
+
+function norm(value) {
+  return String(value || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
+async function signInToSilo() {
+  console.log("Signing in to Silo...");
+  const session = await siloApi("/api/v2/auth/login", {
+    method: "POST",
+    body: { username: SILO_USERNAME, password: SILO_PASSWORD }
+  });
+  if (!session.access_token) throw new Error("Silo login did not return an access token.");
+  const token = session.access_token;
+
+  const profiles = await siloApi("/api/v2/profiles", { token });
+  const list = profiles.items || [];
+  if (!list.length) throw new Error("Silo returned no profiles for this account.");
+
+  let profile = list.find(p => p.is_primary);
+  if (!profile && list.length === 1) profile = list[0];
+  if (!profile) throw new Error("Multiple Silo profiles were returned and none was marked primary.");
+
+  let profileToken;
+  if (profile.has_pin) {
+    if (!SILO_PROFILE_PIN) throw new Error("This profile requires a PIN. Add SILO_PROFILE_PIN to GitHub Actions secrets.");
+    const verified = await siloApi(`/api/v2/profiles/${encodeURIComponent(profile.id)}/verify-pin`, {
+      method: "POST",
+      token,
+      body: { pin: SILO_PROFILE_PIN }
+    });
+    if (!verified.valid || !verified.profile_token) throw new Error("Silo profile PIN verification failed.");
+    profileToken = verified.profile_token;
+  }
+
+  return { token, profileId: profile.id, profileToken };
+}
+
+async function getKidsLibraries(auth) {
+  const response = await siloApi("/api/v2/user/libraries", auth);
+  const libraries = response.items || [];
+  const movies = libraries.find(lib => norm(lib.name) === "movieskids");
+  const tv = libraries.find(lib => norm(lib.name) === "tvshowskids");
+  if (!movies || !tv) {
+    throw new Error("Could not find both Movies-Kids and TV Shows - Kids libraries for this profile.");
+  }
+  return { movies, tv };
+}
+
+async function readLibrary(library, auth) {
+  const items = [];
+  let cursor;
+  let pageNumber = 0;
+
+  do {
+    const query = {
+      source: "query",
+      scope: "library",
+      library_id: library.id,
+      limit: PAGE_SIZE,
+      sort: "title",
+      order: "asc",
+      skip_total: true
+    };
+    if (cursor) query.cursor = cursor;
+
+    const page = await siloApi("/api/v2/catalog/query", {
+      method: "POST",
+      ...auth,
+      body: query
+    });
+    items.push(...(page.items || []));
+    cursor = page.page?.next_cursor;
+    pageNumber++;
+    console.log(`${library.name}: page ${pageNumber}, ${page.items?.length || 0} entries (total ${items.length})`);
+    if (pageNumber > 1000) throw new Error("Silo pagination safety limit reached.");
+  } while (cursor);
+
+  return items;
+}
+
+async function mapConcurrent(items, worker, concurrency = TMDB_CONCURRENCY) {
+  const output = new Array(items.length);
+  let next = 0;
+  const workers = Array.from({ length: concurrency }, async () => {
+    while (true) {
+      const index = next++;
+      if (index >= items.length) return;
+      try {
+        output[index] = await worker(items[index], index);
+      } catch (error) {
+        console.warn(`TMDB lookup failed for ${items[index]?.title || "unknown title"}: ${error.message}`);
+        output[index] = null;
+      }
+      await new Promise(resolve => setTimeout(resolve, TMDB_DELAY_MS));
+    }
+  });
+  await Promise.all(workers);
+  return output;
+}
+
+async function getTmdbArtwork(item, type) {
+  const tmdbId = item.tmdb_id ? String(item.tmdb_id) : "";
+  let result = null;
+
+  if (tmdbId) {
+    result = await tmdbApi(`/${type}/${encodeURIComponent(tmdbId)}`);
+  } else if (item.imdb_id) {
+    const found = await tmdbApi(`/find/${encodeURIComponent(item.imdb_id)}?external_source=imdb_id`);
+    const matches = type === "movie" ? found?.movie_results : found?.tv_results;
+    result = matches?.[0] || null;
+  }
+
+  return {
+    poster: result?.poster_path ? `https://image.tmdb.org/t/p/w500${result.poster_path}` : null,
+    background: result?.backdrop_path ? `https://image.tmdb.org/t/p/original${result.backdrop_path}` : null,
+    tmdbId: result?.id || (tmdbId ? Number(tmdbId) : null)
+  };
+}
+
+function stremioId(item) {
+  if (item.imdb_id) return item.imdb_id;
+  if (item.tmdb_id) return `tmdb:${item.tmdb_id}`;
+  if (item.tvdb_id) return `tvdb:${item.tvdb_id}`;
+  return item.content_id ? `silo:${item.content_id}` : null;
+}
+
+function safeFileName(id) {
+  return String(id).replace(/[^a-zA-Z0-9_-]/g, "_");
+}
+
+async function buildCatalog(items, type, outputPath) {
+  console.log(`Looking up TMDB artwork for ${items.length} ${type} entries...`);
+  const artwork = await mapConcurrent(items, item => getTmdbArtwork(item, type));
+  const metas = [];
+  let posterCount = 0;
+  let backdropCount = 0;
+  let noExternalId = 0;
+
+  fs.mkdirSync(path.dirname(outputPath), { recursive: true });
+  fs.mkdirSync(`./meta/${type}`, { recursive: true });
+
+  for (let index = 0; index < items.length; index++) {
+    const item = items[index];
+    const art = artwork[index] || { poster: null, background: null };
+    const id = stremioId(item);
+    if (!id) continue;
+    if (!item.imdb_id && !item.tmdb_id && !item.tvdb_id) noExternalId++;
+    if (art.poster) posterCount++;
+    if (art.background) backdropCount++;
+
+    const meta = {
+      id,
+      type,
+      name: item.title || "Untitled",
+      description: item.overview || "",
+      poster: art.poster,
+      background: art.background,
+      releaseInfo: item.year ? String(item.year) : (item.release_date || item.first_air_date || ""),
+      genres: Array.isArray(item.genres) ? item.genres : [],
+      imdb_id: item.imdb_id || null,
+      imdb: item.imdb_id || null,
+      tmdb_id: item.tmdb_id || art.tmdbId || null,
+      tvdb_id: item.tvdb_id || null
+    };
+
+    metas.push(meta);
+    fs.writeFileSync(
+      `./meta/${type}/${safeFileName(id)}.json`,
+      JSON.stringify({ meta }, null, 2)
+    );
+  }
+
+  fs.writeFileSync(outputPath, JSON.stringify({ metas }, null, 2));
+  console.log(`${type}: saved ${metas.length} items; TMDB posters ${posterCount}; backdrops ${backdropCount}; no IMDb/TMDB/TVDB ID ${noExternalId}.`);
+}
+
+async function main() {
+  const auth = await signInToSilo();
+  console.log("Silo sign-in and profile verification succeeded.");
+
+  const libraries = await getKidsLibraries(auth);
+  console.log(`Using Silo libraries: ${libraries.movies.name} and ${libraries.tv.name}.`);
+
+  const [movieItems, tvItems] = await Promise.all([
+    readLibrary(libraries.movies, auth),
+    readLibrary(libraries.tv, auth)
+  ]);
+
+  const movies = movieItems.filter(item => item.type === "movie");
+  const shows = tvItems.filter(item => item.type === "series");
+
+  console.log(`Silo returned ${movies.length} movies and ${shows.length} TV series.`);
+  await Promise.all([
+    buildCatalog(movies, "movie", "./catalog/movie/kids_movies.json"),
+    buildCatalog(shows, "series", "./catalog/series/kids_tv.json")
+  ]);
+
+  // Remove the old generated New Kids Releases catalog so it is no longer published.
+  const oldCatalog = "./catalog/movie/kids_new_releases.json";
+  if (fs.existsSync(oldCatalog)) fs.unlinkSync(oldCatalog);
+  console.log("Silo Kids Movies and Kids TV catalogs generated successfully.");
+}
+
+main().catch(error => {
+  console.error(`Kids catalog build failed: ${error.message}`);
+  process.exitCode = 1;
+});
