@@ -171,6 +171,7 @@ async function main() {
       year: sample.year || null,
       release_date: sample.release_date || null,
       first_air_date: sample.first_air_date || null,
+      last_air_date: sample.last_air_date || null,
       content_rating: sample.content_rating || null,
       genres: sample.genres || [],
       overview_length: (sample.overview || "").length,
@@ -189,8 +190,26 @@ async function main() {
     console.log(`${label} metadata coverage: IMDb ${withImdb}/${items.length}, TMDB ${withTmdb}/${items.length}, TVDB ${withTvdb}/${items.length}, descriptions ${withOverview}/${items.length}, posters ${withPoster}/${items.length}`);
   }
 
+  function reportTvAirDates(items) {
+    const withDate = items.filter(item => item.last_air_date);
+    const validDates = withDate.filter(item => Number.isFinite(Date.parse(item.last_air_date)));
+    console.log(`TV last_air_date coverage: ${withDate.length}/${items.length} populated; ${validDates.length} parseable dates`);
+    console.log("TV last_air_date examples (newest first):");
+    const examples = [...validDates]
+      .sort((a, b) => Date.parse(b.last_air_date) - Date.parse(a.last_air_date))
+      .slice(0, 10)
+      .map(item => ({
+        title: item.title,
+        last_air_date: item.last_air_date,
+        added_at: item.added_at || null,
+        content_id: item.content_id || null
+      }));
+    console.log(JSON.stringify(examples, null, 2));
+  }
+
   reportShape("Movie", movieItems);
   reportShape("TV", seriesItems);
+  reportTvAirDates(seriesItems);
   reportIdCoverage("Movies", movieItems);
   reportIdCoverage("TV", seriesItems);
 }
