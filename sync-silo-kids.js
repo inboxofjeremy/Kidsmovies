@@ -265,6 +265,22 @@ async function getTmdbArtwork(item, type) {
     tmdbId: result?.id || (item.tmdb_id ? Number(item.tmdb_id) : null)
   };
 }
+async function getCinemetaVideos(imdbId) {
+  const url = `https://v3-cinemeta.strem.io/meta/series/${encodeURIComponent(imdbId)}.json`;
+  try {
+    const response = await fetch(url);
+    if (!response.ok) {
+      console.warn(`Cinemeta episode metadata unavailable for ${imdbId}: HTTP ${response.status}`);
+      return [];
+    }
+    const data = await response.json();
+    return Array.isArray(data?.meta?.videos) ? data.meta.videos : [];
+  } catch (error) {
+    console.warn(`Cinemeta episode metadata lookup failed for ${imdbId}: ${error.message}`);
+    return [];
+  }
+}
+
 function stremioId(item) {
   if (item.imdb_id) return item.imdb_id;
   if (item.tmdb_id) return `tmdb:${item.tmdb_id}`;
@@ -305,6 +321,22 @@ async function buildCatalog(items, type, outputPath) {
     if (id) lookupById.set(id, lookedUpArtwork[index]);
   }
 
+  // Stremio needs the episode list on each series detail response.
+  // Fetch it from Cinemeta using the IMDb ID; keep the catalog list itself small.
+  const seriesItems = type === "series" ? items.filter(item => item.imdb_id) : [];
+  const seriesVideos = await mapConcurrent(
+    seriesItems,
+    item => getCinemetaVideos(item.imdb_id),
+    3
+  );
+  const videosByImdbId = new Map(
+    seriesItems.map((item, index) => [item.imdb_id, seriesVideos[index] || []])
+  );
+  const withEpisodeMetadata = seriesItems.filter(item => videosByImdbId.get(item.imdb_id)?.length).length;
+  if (type === "series") {
+    console.log(`Kids TV episode metadata: ${withEpisodeMetadata} of ${seriesItems.length} IMDb-linked shows returned episode lists from Cinemeta.`);
+  }
+
   const metas = [];
   let posterCount = 0;
   let backdropCount = 0;
@@ -341,9 +373,17 @@ async function buildCatalog(items, type, outputPath) {
     };
 
     metas.push(meta);
+
+    // Keep episode data in the per-series detail file, not in the catalog list.
+    const detailMeta = { ...meta };
+    const videos = item.imdb_id ? videosByImdbId.get(item.imdb_id) : null;
+    if (type === "series" && Array.isArray(videos) && videos.length) {
+      detailMeta.videos = videos;
+    }
+
     fs.writeFileSync(
       `./meta/${type}/${safeFileName(id)}.json`,
-      JSON.stringify({ meta }, null, 2)
+      JSON.stringify({ meta: detailMeta }, null, 2)
     );
   }
 
