@@ -5,8 +5,7 @@ import path from "path";
 // CONFIG
 // ===============================
 const TMDB_KEY = process.env.TMDB_API_KEY || "944017b839d3c040bdd2574083e4c1bc";
-const DAYS_BACK = 1460; // 4 years history
-const MAX_PAGES = 90;   // Increased scan window to cover TV movies & streaming specials
+const MAX_PAGES = 500; // Scan TMDB's available discover pages without a release-date cutoff
 const TMDB_CONCURRENCY = 8;
 const MIN_VOTE_COUNT = 1; // Lowered so brand-new specials aren't dropped
 const MIN_RUNTIME_MINUTES = 40; // Exclude short films from the kids catalog
@@ -34,8 +33,6 @@ function daysAgo(n) {
   return d.toISOString().slice(0, 10);
 }
 
-const DATE_FROM = daysAgo(DAYS_BACK);
-const DATE_TO = daysAgo(0);
 
 // ===============================
 // FETCH HELPERS
@@ -179,8 +176,6 @@ async function fetchMovies() {
       `&include_adult=false` +
       `&vote_count.gte=${MIN_VOTE_COUNT}` +
       `&sort_by=primary_release_date.desc` +
-      `&primary_release_date.gte=${DATE_FROM}` +
-      `&primary_release_date.lte=${DATE_TO}` +
       `&with_genres=10751` + // Strict requirement: Must have Family (10751) genre
       `&without_genres=${EXCLUDED_ADULT_GENRES.join(",")}` +
       `&page=${page}`;
