@@ -101,7 +101,7 @@ async function getKidsLibraries(auth) {
   return { movies, tv };
 }
 
-async function readLibrary(library, auth) {
+async function readLibrary(library, auth, { sort = "title", order = "asc", type } = {}) {
   const items = [];
   let cursor;
   let pageNumber = 0;
@@ -112,10 +112,11 @@ async function readLibrary(library, auth) {
       scope: "library",
       library_id: library.id,
       limit: PAGE_SIZE,
-      sort: "title",
-      order: "asc",
+      sort,
+      order,
       skip_total: true
     };
+    if (type) query.type = type;
     if (cursor) query.cursor = cursor;
 
     const page = await siloApi("/api/v2/catalog/query", {
@@ -282,7 +283,13 @@ async function main() {
 
   // Read one library at a time: never run Silo catalog pagination in parallel.
   const movieItems = await readLibrary(libraries.movies, auth);
-  const tvItems = await readLibrary(libraries.tv, auth);
+  // Silo's last_air_date sort is file-aware: it orders each series by its
+  // newest aired episode that actually has a file in a library.
+  const tvItems = await readLibrary(libraries.tv, auth, {
+    sort: "last_air_date",
+    order: "desc",
+    type: "series"
+  });
 
   const movies = movieItems.filter(item => item.type === "movie");
   const shows = tvItems.filter(item => item.type === "series");
