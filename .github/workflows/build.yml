@@ -1,8 +1,8 @@
-name: Build Movies Catalog
+name: Build Silo Kids Catalogs
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 9 * * *'
   workflow_dispatch:
 
 permissions:
@@ -13,7 +13,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -22,30 +22,21 @@ jobs:
         with:
           node-version: 20
 
-      - name: Ensure package.json type=module
-        run: |
-          if [ ! -f package.json ]; then
-            echo '{ "type": "module" }' > package.json
-          else
-            node -e "let p=require('./package.json'); if(!p.type){p.type='module'; require('fs').writeFileSync('package.json', JSON.stringify(p,null,2))}"
-          fi
-
-      - name: Run build
+      - name: Build Kids catalogs from Silo
         env:
+          SILO_BASE_URL: ${{ secrets.SILO_BASE_URL }}
+          SILO_USERNAME: ${{ secrets.SILO_USERNAME }}
+          SILO_PASSWORD: ${{ secrets.SILO_PASSWORD }}
+          SILO_PROFILE_PIN: ${{ secrets.SILO_PROFILE_PIN }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-        run: node build-movies.js
+        run: node sync-silo-kids.js
 
-      - name: Commit generated files
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit generated catalogs
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-
-          git add catalog manifest.json package.json || true
-
-          git commit -m "Auto rebuild movies catalog" || echo "No changes"
-
+          git add catalog meta manifest.json
+          git commit -m "Update Silo Kids catalogs" || echo "No changes"
           git push origin HEAD:main || echo "Push skipped"
 
       - name: Upload artifact for Pages
@@ -56,7 +47,6 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
-
     steps:
       - name: Deploy to GitHub Pages
         uses: actions/deploy-pages@v4
