@@ -1,0 +1,28 @@
+name: Test Silo Kids Libraries
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-silo-kids-libraries:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Test Silo library access
+        env:
+          SILO_BASE_URL: ${{ secrets.SILO_BASE_URL }}
+          SILO_USERNAME: ${{ secrets.SILO_USERNAME }}
+          SILO_PASSWORD: ${{ secrets.SILO_PASSWORD }}
+          SILO_PROFILE_PIN: ${{ secrets.SILO_PROFILE_PIN }}
+        run: node sync-silo-test.js
