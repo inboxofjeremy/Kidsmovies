@@ -164,22 +164,26 @@ function tvAirDateCacheKey(item) {
 }
 
 async function getTmdbTvAirDate(item) {
-  let result = null;
-
-  // Prefer the exact TMDB ID supplied by Silo. Only use external-ID
-  // resolution when Silo did not provide a TMDB ID.
+  // Try every available external ID in order. A stale or incorrect TMDB ID
+  // must not prevent a valid IMDb or TVDB match from being used.
   if (item.tmdb_id) {
-    result = await tmdbApi(`/tv/${encodeURIComponent(item.tmdb_id)}`);
-  } else if (item.imdb_id) {
-    const found = await tmdbApi(`/find/${encodeURIComponent(item.imdb_id)}?external_source=imdb_id`);
-    result = found?.tv_results?.[0] || null;
-  } else if (item.tvdb_id) {
-    const found = await tmdbApi(`/find/${encodeURIComponent(item.tvdb_id)}?external_source=tvdb_id`);
-    result = found?.tv_results?.[0] || null;
+    const result = await tmdbApi(`/tv/${encodeURIComponent(item.tmdb_id)}`);
+    const date = result?.last_episode_to_air?.air_date;
+    if (date && Number.isFinite(Date.parse(date))) return date;
   }
 
-  const date = result?.last_episode_to_air?.air_date || null;
-  return date && Number.isFinite(Date.parse(date)) ? date : null;
+  for (const [externalId, source] of [
+    [item.imdb_id, "imdb_id"],
+    [item.tvdb_id, "tvdb_id"]
+  ]) {
+    if (!externalId) continue;
+    const found = await tmdbApi(`/find/${encodeURIComponent(externalId)}?external_source=${source}`);
+    const result = found?.tv_results?.[0] || null;
+    const date = result?.last_episode_to_air?.air_date;
+    if (date && Number.isFinite(Date.parse(date))) return date;
+  }
+
+  return null;
 }
 
 async function addTmdbFallbackAirDates(shows) {
@@ -212,15 +216,26 @@ async function addTmdbFallbackAirDates(shows) {
   fs.writeFileSync(TV_AIR_DATE_CACHE_PATH, JSON.stringify(cache, null, 2) + "\n");
 
   let fallbackCount = 0;
+  const unresolved = [];
   for (const item of missingDates) {
     const entry = cache[tvAirDateCacheKey(item)];
     const date = typeof entry === "string" ? entry : entry?.date;
     if (date && Number.isFinite(Date.parse(date))) {
       item._tmdb_last_air_date = date;
       fallbackCount++;
+    } else {
+      unresolved.push({
+        title: item.title || "Untitled",
+        tmdb_id: item.tmdb_id || null,
+        imdb_id: item.imdb_id || null,
+        tvdb_id: item.tvdb_id || null
+      });
     }
   }
   console.log(`Kids TV TMDB fallback supplied dates for ${fallbackCount} shows.`);
+  if (unresolved.length) {
+    console.log("Kids TV shows still missing dates after TMDB fallback:", JSON.stringify(unresolved, null, 2));
+  }
 }
 
 async function getTmdbArtwork(item, type) {
