@@ -153,24 +153,26 @@ async function mapConcurrent(items, worker, concurrency = TMDB_CONCURRENCY) {
 }
 
 async function getTmdbArtwork(item, type) {
-  const tmdbId = item.tmdb_id ? String(item.tmdb_id) : "";
   let result = null;
-
-  if (tmdbId) {
-    result = await tmdbApi(`/${type}/${encodeURIComponent(tmdbId)}`);
-  } else if (item.imdb_id) {
+  if (item.tmdb_id) {
+    result = await tmdbApi(`/${type}/${encodeURIComponent(item.tmdb_id)}`);
+  }
+  if (!result && item.imdb_id) {
     const found = await tmdbApi(`/find/${encodeURIComponent(item.imdb_id)}?external_source=imdb_id`);
     const matches = type === "movie" ? found?.movie_results : found?.tv_results;
     result = matches?.[0] || null;
   }
-
+  if (!result && item.tvdb_id) {
+    const found = await tmdbApi(`/find/${encodeURIComponent(item.tvdb_id)}?external_source=tvdb_id`);
+    const matches = type === "movie" ? found?.movie_results : found?.tv_results;
+    result = matches?.[0] || null;
+  }
   return {
     poster: result?.poster_path ? `https://image.tmdb.org/t/p/w500${result.poster_path}` : null,
     background: result?.backdrop_path ? `https://image.tmdb.org/t/p/original${result.backdrop_path}` : null,
-    tmdbId: result?.id || (tmdbId ? Number(tmdbId) : null)
+    tmdbId: result?.id || (item.tmdb_id ? Number(item.tmdb_id) : null)
   };
 }
-
 function stremioId(item) {
   if (item.imdb_id) return item.imdb_id;
   if (item.tmdb_id) return `tmdb:${item.tmdb_id}`;
