@@ -258,6 +258,17 @@ async function buildCatalog(items, type, outputPath) {
     );
   }
 
+  // Remove metadata JSON files for titles no longer present in this library.
+  // Only files in this generated type folder are considered.
+  const metaDirectory = `./meta/${type}`;
+  const currentMetaFiles = new Set(metas.map(meta => `${safeFileName(meta.id)}.json`));
+  for (const fileName of fs.readdirSync(metaDirectory)) {
+    if (fileName.endsWith(".json") && !currentMetaFiles.has(fileName)) {
+      fs.unlinkSync(path.join(metaDirectory, fileName));
+      console.log(`${type}: removed stale metadata file ${fileName}`);
+    }
+  }
+
   fs.writeFileSync(outputPath, JSON.stringify({ metas }, null, 2));
   console.log(`${type}: saved ${metas.length} items; TMDB posters ${posterCount}; backdrops ${backdropCount}; no IMDb/TMDB/TVDB ID ${noExternalId}.`);
 }
