@@ -101,7 +101,7 @@ async function getKidsLibraries(auth) {
   return { movies, tv };
 }
 
-async function readLibrary(library, auth, { sort = "title", order = "asc", type } = {}) {
+async function readLibrary(library, auth) {
   const items = [];
   let cursor;
   let pageNumber = 0;
@@ -112,11 +112,10 @@ async function readLibrary(library, auth, { sort = "title", order = "asc", type 
       scope: "library",
       library_id: library.id,
       limit: PAGE_SIZE,
-      sort,
-      order,
+      sort: "title",
+      order: "asc",
       skip_total: true
     };
-    if (type) query.type = type;
     if (cursor) query.cursor = cursor;
 
     const page = await siloApi("/api/v2/catalog/query", {
@@ -283,13 +282,7 @@ async function main() {
 
   // Read one library at a time: never run Silo catalog pagination in parallel.
   const movieItems = await readLibrary(libraries.movies, auth);
-  // Silo's last_air_date sort is file-aware: it orders each series by its
-  // newest aired episode that actually has a file in a library.
-  const tvItems = await readLibrary(libraries.tv, auth, {
-    sort: "last_air_date",
-    order: "desc",
-    type: "series"
-  });
+  const tvItems = await readLibrary(libraries.tv, auth);
 
   const movies = movieItems.filter(item => item.type === "movie");
   const shows = tvItems.filter(item => item.type === "series");
@@ -316,7 +309,26 @@ async function main() {
     return dateB - dateA;
   });
 
+  // Sort only the generated Kids TV list locally. Use Silo's per-series
+  // last_air_date metadata when present; never send a sort preference to Silo.
+  const availableEpisodeDate = item => {
+    const value = item.last_air_date || item.latest_episode_air_date ||
+      item.latest_episode_date || item.newest_episode_date || "";
+    const timestamp = Date.parse(value);
+    return Number.isFinite(timestamp) ? timestamp : null;
+  };
+
+  shows.sort((a, b) => {
+    const dateA = availableEpisodeDate(a);
+    const dateB = availableEpisodeDate(b);
+    if (dateA === null && dateB === null) return String(a.title || "").localeCompare(String(b.title || ""));
+    if (dateA === null) return 1;
+    if (dateB === null) return -1;
+    return dateB - dateA;
+  });
+
   console.log(`Silo returned ${movies.length} movies and ${shows.length} TV series.`);
+  console.log("Kids TV local sort: newest available episode date first.");
   await Promise.all([
     buildCatalog(movies, "movie", "./catalog/movie/kids_movies.json"),
     buildCatalog(shows, "series", "./catalog/series/kids_tv.json")
