@@ -176,15 +176,21 @@ async function fetchMovies() {
 
     const { usDate, certifications, imdb_id, original_language, genres } = await fetchMovieDetails(m.id);
 
-    // Require at least one US certification, and require every recorded
-    // certification to be on the kids whitelist. No unrated-movie exception.
+    // Rated movies must have only approved US certifications.
     const hasOnlyAllowedCertifications =
       certifications.length > 0 &&
       certifications.every((cert) => ALLOWED_KIDS_CERTIFICATIONS.has(cert));
 
-    // Family (10751) is mandatory. Drama and Romance are permitted only
-    // when TMDB also classifies the movie as Family.
-    if (!hasOnlyAllowedCertifications || !genres.includes(10751)) return null;
+    // Unrated movies are allowed only when TMDB lists both Family (10751)
+    // and Animation (16). A movie with a disallowed rating cannot use this exception.
+    const isUnratedAnimatedFamily =
+      certifications.length === 0 &&
+      genres.includes(10751) &&
+      genres.includes(16);
+
+    // Family (10751) is mandatory for every movie. Drama and Romance are
+    // permitted when the movie also meets the Family requirement.
+    if (!genres.includes(10751) || (!hasOnlyAllowedCertifications && !isUnratedAnimatedFamily)) return null;
 
     if (genres.some((gId) => EXCLUDED_ADULT_GENRES.includes(gId))) return null;
     if (original_language && original_language !== "en") return null;
