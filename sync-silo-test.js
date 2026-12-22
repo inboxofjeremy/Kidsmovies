@@ -67,7 +67,8 @@ async function main() {
     const verified = await api(`/api/v2/profiles/${encodeURIComponent(profile.id)}/verify-pin`, {
       method: "POST",
       token,
-      profileId: profile.id,
+      // The profile ID is already in the URL. Do not declare the locked profile
+      // in X-Profile-Id until after verification has issued its profile token.
       body: { pin: PROFILE_PIN }
     });
     if (!verified.valid || !verified.profile_token) {
