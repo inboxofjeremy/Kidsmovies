@@ -164,13 +164,19 @@ function tvAirDateCacheKey(item) {
 }
 
 async function getTmdbTvAirDate(item) {
-  // Try every available external ID in order. A stale or incorrect TMDB ID
-  // must not prevent a valid IMDb or TVDB match from being used.
-  if (item.tmdb_id) {
-    const result = await tmdbApi(`/tv/${encodeURIComponent(item.tmdb_id)}`);
-    const date = result?.last_episode_to_air?.air_date;
-    if (date && Number.isFinite(Date.parse(date))) return date;
-  }
+  // /find returns the matching TV series ID, not the full series details.
+  // Fetch /tv/{id} afterward because last_episode_to_air is only available
+  // on the TV details response.
+  const readDetailsDate = async tmdbId => {
+    if (!tmdbId) return null;
+    const details = await tmdbApi(`/tv/${encodeURIComponent(tmdbId)}`);
+    const date = details?.last_episode_to_air?.air_date;
+    return date && Number.isFinite(Date.parse(date)) ? date : null;
+  };
+
+  // Try the supplied TMDB ID first, then resolve alternate external IDs.
+  const directDate = await readDetailsDate(item.tmdb_id);
+  if (directDate) return directDate;
 
   for (const [externalId, source] of [
     [item.imdb_id, "imdb_id"],
@@ -178,9 +184,9 @@ async function getTmdbTvAirDate(item) {
   ]) {
     if (!externalId) continue;
     const found = await tmdbApi(`/find/${encodeURIComponent(externalId)}?external_source=${source}`);
-    const result = found?.tv_results?.[0] || null;
-    const date = result?.last_episode_to_air?.air_date;
-    if (date && Number.isFinite(Date.parse(date))) return date;
+    const match = found?.tv_results?.[0];
+    const date = await readDetailsDate(match?.id);
+    if (date) return date;
   }
 
   return null;
