@@ -10,6 +10,7 @@ const PAGE_SIZE = 100;
 const SILO_PAGE_DELAY_MS = 300;
 const TMDB_CONCURRENCY = 3;
 const TMDB_DELAY_MS = 200;
+const TV_AIR_DATE_CACHE_PATH = "./cache/tmdb-tv-air-dates.json";
 
 function required(name) {
   const value = process.env[name];
@@ -153,6 +154,66 @@ async function mapConcurrent(items, worker, concurrency = TMDB_CONCURRENCY) {
   });
   await Promise.all(workers);
   return output;
+}
+
+function tvAirDateCacheKey(item) {
+  if (item.tmdb_id) return `tmdb:${item.tmdb_id}`;
+  if (item.imdb_id) return `imdb:${item.imdb_id}`;
+  if (item.tvdb_id) return `tvdb:${item.tvdb_id}`;
+  return null;
+}
+
+async function getTmdbTvAirDate(item) {
+  let result = null;
+
+  // Prefer the exact TMDB ID supplied by Silo. Only use external-ID
+  // resolution when Silo did not provide a TMDB ID.
+  if (item.tmdb_id) {
+    result = await tmdbApi(`/tv/${encodeURIComponent(item.tmdb_id)}`);
+  } else if (item.imdb_id) {
+    const found = await tmdbApi(`/find/${encodeURIComponent(item.imdb_id)}?external_source=imdb_id`);
+    result = found?.tv_results?.[0] || null;
+  } else if (item.tvdb_id) {
+    const found = await tmdbApi(`/find/${encodeURIComponent(item.tvdb_id)}?external_source=tvdb_id`);
+    result = found?.tv_results?.[0] || null;
+  }
+
+  const date = result?.last_episode_to_air?.air_date || null;
+  return date && Number.isFinite(Date.parse(date)) ? date : null;
+}
+
+async function addTmdbFallbackAirDates(shows) {
+  let cache = {};
+  if (fs.existsSync(TV_AIR_DATE_CACHE_PATH)) {
+    try {
+      cache = JSON.parse(fs.readFileSync(TV_AIR_DATE_CACHE_PATH, "utf8"));
+    } catch {
+      console.warn("Could not read TMDB TV air-date cache; missing dates will be looked up again.");
+    }
+  }
+
+  const missingDates = shows.filter(item => !Number.isFinite(Date.parse(item.last_air_date || "")) && tvAirDateCacheKey(item));
+  const uncached = missingDates.filter(item => !cache[tvAirDateCacheKey(item)]);
+  console.log(`Kids TV TMDB fallback: ${missingDates.length} shows need a fallback date; ${uncached.length} require a TMDB lookup, ${missingDates.length - uncached.length} use cached dates.`);
+
+  const dates = await mapConcurrent(uncached, item => getTmdbTvAirDate(item));
+  for (let index = 0; index < uncached.length; index++) {
+    const key = tvAirDateCacheKey(uncached[index]);
+    if (key && dates[index]) cache[key] = dates[index];
+  }
+
+  fs.mkdirSync(path.dirname(TV_AIR_DATE_CACHE_PATH), { recursive: true });
+  fs.writeFileSync(TV_AIR_DATE_CACHE_PATH, JSON.stringify(cache, null, 2) + "\n");
+
+  let fallbackCount = 0;
+  for (const item of missingDates) {
+    const date = cache[tvAirDateCacheKey(item)];
+    if (date && Number.isFinite(Date.parse(date))) {
+      item._tmdb_last_air_date = date;
+      fallbackCount++;
+    }
+  }
+  console.log(`Kids TV TMDB fallback supplied dates for ${fallbackCount} shows.`);
 }
 
 async function getTmdbArtwork(item, type) {
@@ -309,11 +370,14 @@ async function main() {
     return dateB - dateA;
   });
 
+  // Fill missing Silo episode dates from TMDB, using a committed cache.
+  await addTmdbFallbackAirDates(shows);
+
   // Sort only the generated Kids TV list locally. Use Silo's per-series
-  // last_air_date metadata when present; never send a sort preference to Silo.
+  // last_air_date metadata when present, then the TMDB fallback date.
+  // This sort is local and never sends a sort preference to Silo.
   const availableEpisodeDate = item => {
-    const value = item.last_air_date || item.latest_episode_air_date ||
-      item.latest_episode_date || item.newest_episode_date || "";
+    const value = item.last_air_date || item._tmdb_last_air_date || "";
     const timestamp = Date.parse(value);
     return Number.isFinite(timestamp) ? timestamp : null;
   };
@@ -328,7 +392,7 @@ async function main() {
   });
 
   console.log(`Silo returned ${movies.length} movies and ${shows.length} TV series.`);
-  console.log("Kids TV local sort: newest available episode date first.");
+  console.log("Kids TV local sort: Silo last_air_date first, TMDB fallback for missing dates; newest first.");
   await Promise.all([
     buildCatalog(movies, "movie", "./catalog/movie/kids_movies.json"),
     buildCatalog(shows, "series", "./catalog/series/kids_tv.json")
