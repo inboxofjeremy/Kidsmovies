@@ -7,6 +7,7 @@ const SILO_PASSWORD = required("SILO_PASSWORD");
 const SILO_PROFILE_PIN = process.env.SILO_PROFILE_PIN || "";
 const TMDB_API_KEY = required("TMDB_API_KEY");
 const PAGE_SIZE = 100;
+const SILO_PAGE_DELAY_MS = 300;
 const TMDB_CONCURRENCY = 3;
 const TMDB_DELAY_MS = 200;
 
@@ -127,6 +128,8 @@ async function readLibrary(library, auth) {
     pageNumber++;
     console.log(`${library.name}: page ${pageNumber}, ${page.items?.length || 0} entries (total ${items.length})`);
     if (pageNumber > 1000) throw new Error("Silo pagination safety limit reached.");
+    // Keep requests serial and gently spaced so the catalog sync stays low-impact.
+    if (cursor) await new Promise(resolve => setTimeout(resolve, SILO_PAGE_DELAY_MS));
   } while (cursor);
 
   return items;
@@ -185,21 +188,50 @@ function safeFileName(id) {
 }
 
 async function buildCatalog(items, type, outputPath) {
-  console.log(`Looking up TMDB artwork for ${items.length} ${type} entries...`);
-  const artwork = await mapConcurrent(items, item => getTmdbArtwork(item, type));
+  fs.mkdirSync(path.dirname(outputPath), { recursive: true });
+  fs.mkdirSync(`./meta/${type}`, { recursive: true });
+
+  // Reuse artwork from the last successful catalog build. Only new items or
+  // items without a cached poster need another TMDB lookup.
+  let previousMetas = [];
+  if (fs.existsSync(outputPath)) {
+    try {
+      const previous = JSON.parse(fs.readFileSync(outputPath, "utf8"));
+      previousMetas = Array.isArray(previous.metas) ? previous.metas : [];
+    } catch {
+      console.warn(`Could not read previous ${type} catalog cache; artwork will be refreshed.`);
+    }
+  }
+  const cachedById = new Map(previousMetas.map(meta => [meta.id, meta]));
+  const lookupItems = items.filter(item => {
+    const id = stremioId(item);
+    return id && !cachedById.get(id)?.poster;
+  });
+
+  console.log(`${type}: ${items.length} entries; ${lookupItems.length} need TMDB artwork lookup, ${items.length - lookupItems.length} can use cached artwork.`);
+  const lookedUpArtwork = await mapConcurrent(lookupItems, item => getTmdbArtwork(item, type));
+  const lookupById = new Map();
+  for (let index = 0; index < lookupItems.length; index++) {
+    const id = stremioId(lookupItems[index]);
+    if (id) lookupById.set(id, lookedUpArtwork[index]);
+  }
+
   const metas = [];
   let posterCount = 0;
   let backdropCount = 0;
   let noExternalId = 0;
 
-  fs.mkdirSync(path.dirname(outputPath), { recursive: true });
-  fs.mkdirSync(`./meta/${type}`, { recursive: true });
-
-  for (let index = 0; index < items.length; index++) {
-    const item = items[index];
-    const art = artwork[index] || { poster: null, background: null };
+  for (const item of items) {
     const id = stremioId(item);
     if (!id) continue;
+    const cached = cachedById.get(id);
+    const fresh = lookupById.get(id);
+    const art = {
+      poster: cached?.poster || fresh?.poster || null,
+      background: cached?.background || fresh?.background || null,
+      tmdbId: item.tmdb_id || cached?.tmdb_id || fresh?.tmdbId || null
+    };
+
     if (!item.imdb_id && !item.tmdb_id && !item.tvdb_id) noExternalId++;
     if (art.poster) posterCount++;
     if (art.background) backdropCount++;
@@ -237,10 +269,9 @@ async function main() {
   const libraries = await getKidsLibraries(auth);
   console.log(`Using Silo libraries: ${libraries.movies.name} and ${libraries.tv.name}.`);
 
-  const [movieItems, tvItems] = await Promise.all([
-    readLibrary(libraries.movies, auth),
-    readLibrary(libraries.tv, auth)
-  ]);
+  // Read one library at a time: never run Silo catalog pagination in parallel.
+  const movieItems = await readLibrary(libraries.movies, auth);
+  const tvItems = await readLibrary(libraries.tv, auth);
 
   const movies = movieItems.filter(item => item.type === "movie");
   const shows = tvItems.filter(item => item.type === "series");
