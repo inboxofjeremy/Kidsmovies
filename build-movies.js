@@ -22,7 +22,7 @@ const ALLOWED_KIDS_CERTIFICATIONS = new Set([
 ]);
 
 // Excluded adult/mature genres (10770 TV Movie removed so Disney+/TV specials are included)
-const EXCLUDED_ADULT_GENRES = [99, 36, 80, 10752, 27, 53, 10749, 18];
+const EXCLUDED_ADULT_GENRES = [99, 36, 80, 10752, 27, 53];
 
 // ===============================
 // DATE HELPERS
