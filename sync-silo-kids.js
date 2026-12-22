@@ -193,13 +193,19 @@ async function addTmdbFallbackAirDates(shows) {
   }
 
   const missingDates = shows.filter(item => !Number.isFinite(Date.parse(item.last_air_date || "")) && tvAirDateCacheKey(item));
-  const uncached = missingDates.filter(item => !cache[tvAirDateCacheKey(item)]);
+  const now = Date.now();
+  const refreshAfterMs = 7 * 24 * 60 * 60 * 1000;
+  const uncached = missingDates.filter(item => {
+    const entry = cache[tvAirDateCacheKey(item)];
+    const checkedAt = typeof entry === "object" ? Date.parse(entry.checked_at || "") : 0;
+    return !entry || !entry.date || !Number.isFinite(checkedAt) || now - checkedAt >= refreshAfterMs;
+  });
   console.log(`Kids TV TMDB fallback: ${missingDates.length} shows need a fallback date; ${uncached.length} require a TMDB lookup, ${missingDates.length - uncached.length} use cached dates.`);
 
   const dates = await mapConcurrent(uncached, item => getTmdbTvAirDate(item));
   for (let index = 0; index < uncached.length; index++) {
     const key = tvAirDateCacheKey(uncached[index]);
-    if (key && dates[index]) cache[key] = dates[index];
+    if (key && dates[index]) cache[key] = { date: dates[index], checked_at: new Date().toISOString() };
   }
 
   fs.mkdirSync(path.dirname(TV_AIR_DATE_CACHE_PATH), { recursive: true });
@@ -207,7 +213,8 @@ async function addTmdbFallbackAirDates(shows) {
 
   let fallbackCount = 0;
   for (const item of missingDates) {
-    const date = cache[tvAirDateCacheKey(item)];
+    const entry = cache[tvAirDateCacheKey(item)];
+    const date = typeof entry === "string" ? entry : entry?.date;
     if (date && Number.isFinite(Date.parse(date))) {
       item._tmdb_last_air_date = date;
       fallbackCount++;
