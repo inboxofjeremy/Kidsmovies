@@ -9,6 +9,7 @@ const DAYS_BACK = 1460; // 4 years history
 const MAX_PAGES = 90;   // Increased scan window to cover TV movies & streaming specials
 const TMDB_CONCURRENCY = 8;
 const MIN_VOTE_COUNT = 1; // Lowered so brand-new specials aren't dropped
+const MIN_RUNTIME_MINUTES = 40; // Exclude short films from the kids catalog
 
 // Strict Certification Whitelist (Movie + TV)
 const ALLOWED_KIDS_CERTIFICATIONS = new Set([
@@ -110,6 +111,7 @@ async function fetchMovieDetails(id) {
     certifications,
     imdb_id: movieJson?.imdb_id || null,
     original_language: movieJson?.original_language || null,
+    runtime: movieJson?.runtime || null,
     genres: movieJson?.genres?.map((g) => g.id) || []
   };
 }
@@ -174,7 +176,7 @@ async function fetchMovies() {
 
     if (m.genre_ids?.some((gId) => EXCLUDED_ADULT_GENRES.includes(gId))) return null;
 
-    const { usDate, certifications, imdb_id, original_language, genres } = await fetchMovieDetails(m.id);
+    const { usDate, certifications, imdb_id, original_language, genres, runtime } = await fetchMovieDetails(m.id);
 
     // Rated movies must have only approved US certifications.
     const hasOnlyAllowedCertifications =
@@ -194,6 +196,9 @@ async function fetchMovies() {
 
     if (genres.some((gId) => EXCLUDED_ADULT_GENRES.includes(gId))) return null;
     if (original_language && original_language !== "en") return null;
+
+    // Require feature-length runtime for every movie, rated or unrated.
+    if (!runtime || runtime < MIN_RUNTIME_MINUTES) return null;
 
     if (!usDate || !isAllowed(usDate)) return null;
 
