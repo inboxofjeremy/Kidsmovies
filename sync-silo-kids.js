@@ -7,8 +7,8 @@ const SILO_PASSWORD = required("SILO_PASSWORD");
 const SILO_PROFILE_PIN = process.env.SILO_PROFILE_PIN || "";
 const TMDB_API_KEY = required("TMDB_API_KEY");
 const PAGE_SIZE = 100;
-const TMDB_CONCURRENCY = 4;
-const TMDB_DELAY_MS = 120;
+const TMDB_CONCURRENCY = 3;
+const TMDB_DELAY_MS = 200;
 
 function required(name) {
   const value = process.env[name];
