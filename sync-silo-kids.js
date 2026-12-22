@@ -287,6 +287,12 @@ async function main() {
   const movies = movieItems.filter(item => item.type === "movie");
   const shows = tvItems.filter(item => item.type === "series");
 
+  // Sort the final movie catalog locally; do not rely on Silo page ordering.
+  movies.sort((a, b) => String(a.title || "").localeCompare(String(b.title || ""), "en", {
+    sensitivity: "base",
+    numeric: true
+  }));
+
   console.log(`Silo returned ${movies.length} movies and ${shows.length} TV series.`);
   await Promise.all([
     buildCatalog(movies, "movie", "./catalog/movie/kids_movies.json"),
