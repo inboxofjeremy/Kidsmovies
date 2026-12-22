@@ -151,6 +151,48 @@ async function main() {
   for (const item of movieItems.slice(0, 5)) console.log(`- ${item.title}`);
   console.log("Sample TV shows:");
   for (const item of seriesItems.slice(0, 5)) console.log(`- ${item.title}`);
+
+  function reportShape(label, items) {
+    const sample = items.find(item => item && item.title);
+    if (!sample) {
+      console.log(`${label} metadata sample: none`);
+      return;
+    }
+
+    console.log(`${label} available fields: ${Object.keys(sample).sort().join(", ")}`);
+    console.log(`${label} sample metadata:`);
+    console.log(JSON.stringify({
+      title: sample.title || null,
+      type: sample.type || null,
+      content_id: sample.content_id || null,
+      imdb_id: sample.imdb_id || null,
+      tmdb_id: sample.tmdb_id || null,
+      tvdb_id: sample.tvdb_id || null,
+      year: sample.year || null,
+      release_date: sample.release_date || null,
+      first_air_date: sample.first_air_date || null,
+      content_rating: sample.content_rating || null,
+      genres: sample.genres || [],
+      overview_length: (sample.overview || "").length,
+      has_poster_url: Boolean(sample.poster_url),
+      has_backdrop_url: Boolean(sample.backdrop_url)
+    }, null, 2));
+  }
+
+  function reportIdCoverage(label, items) {
+    const count = items.length || 1;
+    const withImdb = items.filter(x => x.imdb_id).length;
+    const withTmdb = items.filter(x => x.tmdb_id).length;
+    const withTvdb = items.filter(x => x.tvdb_id).length;
+    const withOverview = items.filter(x => x.overview).length;
+    const withPoster = items.filter(x => x.poster_url).length;
+    console.log(`${label} metadata coverage: IMDb ${withImdb}/${items.length}, TMDB ${withTmdb}/${items.length}, TVDB ${withTvdb}/${items.length}, descriptions ${withOverview}/${items.length}, posters ${withPoster}/${items.length}`);
+  }
+
+  reportShape("Movie", movieItems);
+  reportShape("TV", seriesItems);
+  reportIdCoverage("Movies", movieItems);
+  reportIdCoverage("TV", seriesItems);
 }
 
 main().catch(error => {
