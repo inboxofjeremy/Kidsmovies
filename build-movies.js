@@ -22,7 +22,7 @@ const ALLOWED_KIDS_CERTIFICATIONS = new Set([
 ]);
 
 // Excluded adult/mature genres (10770 TV Movie removed so Disney+/TV specials are included)
-const EXCLUDED_ADULT_GENRES = [99, 36, 80, 10752, 27, 53, 10749, 18];
+const EXCLUDED_ADULT_GENRES = [99, 36, 80, 10752, 27, 53];
 
 // ===============================
 // DATE HELPERS
@@ -69,18 +69,17 @@ async function fetchMovieDetails(id) {
   const us = releaseJson?.results?.find((r) => r.iso_3166_1 === "US");
 
   let targetDate = null;
-  let certification = null;
+  let certifications = [];
 
   if (us?.release_dates?.length) {
-    // Prefer an explicit kids certification across all US release entries
-    const ratedItem =
-      us.release_dates.find(
-        (d) => d.certification && ALLOWED_KIDS_CERTIFICATIONS.has(d.certification.toUpperCase().trim())
-      ) || us.release_dates.find((d) => d.certification && d.certification.trim() !== "");
-
-    if (ratedItem) {
-      certification = ratedItem.certification.toUpperCase().trim();
-    }
+    // Require every recorded US certification to be on the kids whitelist.
+    // This prevents a movie with conflicting ratings from passing just because
+    // one release entry happens to have a G/PG-style certification.
+    certifications = [...new Set(
+      us.release_dates
+        .map((d) => (d.certification || "").toUpperCase().trim())
+        .filter(Boolean)
+    )];
 
     // Check Digital (4), TV (6), and Theatrical (3) release dates
     const digitalOrTvDates = us.release_dates
@@ -108,7 +107,7 @@ async function fetchMovieDetails(id) {
 
   return {
     usDate: targetDate,
-    certification,
+    certifications,
     imdb_id: movieJson?.imdb_id || null,
     original_language: movieJson?.original_language || null,
     genres: movieJson?.genres?.map((g) => g.id) || []
@@ -175,13 +174,17 @@ async function fetchMovies() {
 
     if (m.genre_ids?.some((gId) => EXCLUDED_ADULT_GENRES.includes(gId))) return null;
 
-    const { usDate, certification, imdb_id, original_language, genres } = await fetchMovieDetails(m.id);
+    const { usDate, certifications, imdb_id, original_language, genres } = await fetchMovieDetails(m.id);
 
-    // Allow if certified on the kids whitelist, OR if unrated yet on TMDB, has both Family (10751) + Animation (16)
-    const isWhitelistedCert = certification && ALLOWED_KIDS_CERTIFICATIONS.has(certification);
-    const isUnratedAnimatedFamily = !certification && genres.includes(10751) && genres.includes(16);
+    // Require at least one US certification, and require every recorded
+    // certification to be on the kids whitelist. No unrated-movie exception.
+    const hasOnlyAllowedCertifications =
+      certifications.length > 0 &&
+      certifications.every((cert) => ALLOWED_KIDS_CERTIFICATIONS.has(cert));
 
-    if (!isWhitelistedCert && !isUnratedAnimatedFamily) return null;
+    // Family (10751) is mandatory. Drama and Romance are permitted only
+    // when TMDB also classifies the movie as Family.
+    if (!hasOnlyAllowedCertifications || !genres.includes(10751)) return null;
 
     if (genres.some((gId) => EXCLUDED_ADULT_GENRES.includes(gId))) return null;
     if (original_language && original_language !== "en") return null;
