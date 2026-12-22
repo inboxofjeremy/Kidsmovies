@@ -58,13 +58,33 @@ function isAllowed(dateStr) {
   return date <= (now + TWO_DAYS);
 }
 
+// For live-action movies, require an additional sign that the story is
+// actually aimed at children. This helps screen out adult-oriented titles
+// that happen to carry TMDB's broad Family genre tag.
+function hasChildAudienceSignal(overview, keywordNames) {
+  const text = [overview || "", ...(keywordNames || [])].join(" ").toLowerCase();
+
+  const childAudienceTerms = [
+    /\bchildren\b/, /\bchildhood\b/, /\bkids?\b/, /\bteenagers?\b/,
+    /\bteens?\b/, /\bschool(?:boy|girl|children)?\b/, /\bclassmates?\b/,
+    /\btoy(?:s)?\b/, /\bpuppet(?:s)?\b/, /\bfairy tale\b/,
+    /\bstorybook\b/, /\bstorybook\b/, /\bprincess\b/, /\bprince\b/,
+    /\bsanta claus\b/, /\bchristmas elf\b/, /\bmagical adventure\b/,
+    /\banimated(?: film)?\b/, /\byoung boy\b/, /\byoung girl\b/,
+    /\borphan(?:ed)?\b/, /\bmiddle school\b/, /\belementary school\b/
+  ];
+
+  return childAudienceTerms.some((pattern) => pattern.test(text));
+}
+
 // ===============================
 // RELEASE DATE & CERTIFICATION FETCH
 // ===============================
 async function fetchMovieDetails(id) {
-  const [releaseJson, movieJson] = await Promise.all([
+  const [releaseJson, movieJson, keywordsJson] = await Promise.all([
     fetchJSON(`https://api.themoviedb.org/3/movie/${id}/release_dates?api_key=${TMDB_KEY}`),
-    fetchJSON(`https://api.themoviedb.org/3/movie/${id}?api_key=${TMDB_KEY}&language=en-US`)
+    fetchJSON(`https://api.themoviedb.org/3/movie/${id}?api_key=${TMDB_KEY}&language=en-US`),
+    fetchJSON(`https://api.themoviedb.org/3/movie/${id}/keywords?api_key=${TMDB_KEY}`)
   ]);
 
   const us = releaseJson?.results?.find((r) => r.iso_3166_1 === "US");
@@ -112,6 +132,8 @@ async function fetchMovieDetails(id) {
     imdb_id: movieJson?.imdb_id || null,
     original_language: movieJson?.original_language || null,
     runtime: movieJson?.runtime || null,
+    overview: movieJson?.overview || "",
+    keywordNames: keywordsJson?.keywords?.map((k) => k.name) || [],
     genres: movieJson?.genres?.map((g) => g.id) || []
   };
 }
@@ -176,7 +198,7 @@ async function fetchMovies() {
 
     if (m.genre_ids?.some((gId) => EXCLUDED_ADULT_GENRES.includes(gId))) return null;
 
-    const { usDate, certifications, imdb_id, original_language, genres, runtime } = await fetchMovieDetails(m.id);
+    const { usDate, certifications, imdb_id, original_language, genres, runtime, overview, keywordNames } = await fetchMovieDetails(m.id);
 
     // Rated movies must have only approved US certifications.
     const hasOnlyAllowedCertifications =
@@ -199,6 +221,11 @@ async function fetchMovies() {
 
     // Require feature-length runtime for every movie, rated or unrated.
     if (!runtime || runtime < MIN_RUNTIME_MINUTES) return null;
+
+    // Animation already provides a strong child-audience signal. For live-action
+    // movies, require the overview or TMDB keywords to indicate child-focused
+    // subject matter; a generic Family genre tag by itself is not enough.
+    if (!genres.includes(16) && !hasChildAudienceSignal(overview || m.overview, keywordNames)) return null;
 
     if (!usDate || !isAllowed(usDate)) return null;
 
