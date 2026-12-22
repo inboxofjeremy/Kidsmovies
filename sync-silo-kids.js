@@ -287,11 +287,27 @@ async function main() {
   const movies = movieItems.filter(item => item.type === "movie");
   const shows = tvItems.filter(item => item.type === "series");
 
-  // Sort the final movie catalog locally; do not rely on Silo page ordering.
-  movies.sort((a, b) => String(a.title || "").localeCompare(String(b.title || ""), "en", {
-    sensitivity: "base",
-    numeric: true
-  }));
+  // Sort newest releases first using the full release date when available.
+  // Fall back to the release year; titles without a usable date go last.
+  const movieReleaseTime = item => {
+    if (item.release_date) {
+      const timestamp = Date.parse(item.release_date);
+      if (Number.isFinite(timestamp)) return timestamp;
+    }
+    const year = Number(item.year);
+    return Number.isFinite(year) && year > 0
+      ? Date.UTC(year, 0, 1)
+      : null;
+  };
+
+  movies.sort((a, b) => {
+    const dateA = movieReleaseTime(a);
+    const dateB = movieReleaseTime(b);
+    if (dateA === null && dateB === null) return 0;
+    if (dateA === null) return 1;
+    if (dateB === null) return -1;
+    return dateB - dateA;
+  });
 
   console.log(`Silo returned ${movies.length} movies and ${shows.length} TV series.`);
   await Promise.all([
