@@ -1,24 +1,32 @@
 {
   "id": "org.mycustomnewreleases",
-  "version": "1.0.0",
-  "name": "New Kids Releases",
-  "description": "Custom Movie Releases Addon",
+  "version": "2.0.0",
+  "name": "Silo Kids Libraries",
+  "description": "Kids Movies and Kids TV catalogs sourced from the connected Silo libraries, with TMDB artwork.",
   "resources": [
     "catalog",
     "meta"
   ],
   "types": [
-    "movie"
+    "movie",
+    "series"
   ],
   "idPrefixes": [
     "tt",
-    "tmdb"
+    "tmdb",
+    "tvdb",
+    "silo"
   ],
   "catalogs": [
     {
       "type": "movie",
-      "id": "kids_new_releases",
-      "name": "New Kids Releases"
+      "id": "silo_kids_movies",
+      "name": "Kids Movies"
+    },
+    {
+      "type": "series",
+      "id": "silo_kids_tv",
+      "name": "Kids TV"
     }
   ],
   "behaviorHints": {
