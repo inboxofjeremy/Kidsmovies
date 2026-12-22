@@ -11,10 +11,10 @@ const TMDB_CONCURRENCY = 8;
 const MIN_VOTE_COUNT = 1;
 const MIN_RUNTIME_MINUTES = 40;
 
-// Only scan movies released within the last 5 years
-const FIVE_YEARS_AGO = new Date();
-FIVE_YEARS_AGO.setFullYear(FIVE_YEARS_AGO.getFullYear() - 5);
-const RELEASE_DATE_START = FIVE_YEARS_AGO.toISOString().slice(0, 10);
+// Only scan movies released within the last 10 years
+const TEN_YEARS_AGO = new Date();
+TEN_YEARS_AGO.setFullYear(TEN_YEARS_AGO.getFullYear() - 10);
+const RELEASE_DATE_START = TEN_YEARS_AGO.toISOString().slice(0, 10);
 
 // Strict Certification Whitelist (Movie + TV)
 const ALLOWED_KIDS_CERTIFICATIONS = new Set([
@@ -59,54 +59,16 @@ async function fetchJSON(url) {
   }
 }
 
-// For live-action movies, require an additional sign that the story is
-// actually aimed at children.
-function hasChildAudienceSignal(overview, keywordNames) {
-  const text = [overview || "", ...(keywordNames || [])]
-    .join(" ")
-    .toLowerCase();
-
-  const childAudienceTerms = [
-    /\bchildren\b/,
-    /\bchildhood\b/,
-    /\bkids?\b/,
-    /\bteenagers?\b/,
-    /\bteens?\b/,
-    /\bschool(?:boy|girl|children)?\b/,
-    /\bclassmates?\b/,
-    /\btoy(?:s)?\b/,
-    /\bpuppet(?:s)?\b/,
-    /\bfairy tale\b/,
-    /\bstorybook\b/,
-    /\bprincess\b/,
-    /\bprince\b/,
-    /\bsanta claus\b/,
-    /\bchristmas elf\b/,
-    /\bmagical adventure\b/,
-    /\banimated(?: film)?\b/,
-    /\byoung boy\b/,
-    /\byoung girl\b/,
-    /\borphan(?:ed)?\b/,
-    /\bmiddle school\b/,
-    /\belementary school\b/
-  ];
-
-  return childAudienceTerms.some((pattern) => pattern.test(text));
-}
-
 // ===============================
 // RELEASE DATE & CERTIFICATION FETCH
 // ===============================
 async function fetchMovieDetails(id) {
-  const [releaseJson, movieJson, keywordsJson] = await Promise.all([
+  const [releaseJson, movieJson] = await Promise.all([
     fetchJSON(
       `https://api.themoviedb.org/3/movie/${id}/release_dates?api_key=${TMDB_KEY}`
     ),
     fetchJSON(
       `https://api.themoviedb.org/3/movie/${id}?api_key=${TMDB_KEY}&language=en-US`
-    ),
-    fetchJSON(
-      `https://api.themoviedb.org/3/movie/${id}/keywords?api_key=${TMDB_KEY}`
     )
   ]);
 
@@ -156,8 +118,6 @@ async function fetchMovieDetails(id) {
     imdb_id: movieJson?.imdb_id || null,
     original_language: movieJson?.original_language || null,
     runtime: movieJson?.runtime || null,
-    overview: movieJson?.overview || "",
-    keywordNames: keywordsJson?.keywords?.map((k) => k.name) || [],
     genres: movieJson?.genres?.map((g) => g.id) || []
   };
 }
@@ -245,8 +205,6 @@ async function fetchMovies() {
       original_language,
       genres,
       runtime,
-      overview,
-      keywordNames
     } = await fetchMovieDetails(m.id);
 
     // Rated movies must have only approved US certifications.
@@ -277,13 +235,6 @@ async function fetchMovies() {
     if (original_language && original_language !== "en") return null;
 
     if (!runtime || runtime < MIN_RUNTIME_MINUTES) return null;
-
-    // Animation provides a strong child-audience signal.
-    // Live-action movies need child-focused subject matter.
-    if (
-      !genres.includes(16) &&
-      !hasChildAudienceSignal(overview || m.overview, keywordNames)
-    ) return null;
 
     if (!usDate || !isAllowed(usDate)) return null;
 
@@ -376,7 +327,7 @@ async function buildMeta(id) {
 // ===============================
 async function build() {
   console.log("Fetching kids & family catalog...");
-  console.log(`Five-year cutoff: ${RELEASE_DATE_START}`);
+  console.log(`Ten-year cutoff: ${RELEASE_DATE_START}`);
 
   const movies = await fetchMovies();
 
