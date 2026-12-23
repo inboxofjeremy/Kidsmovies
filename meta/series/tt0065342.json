@@ -19,193 +19,367 @@
     "imdb": "tt0065342",
     "tmdb_id": "968",
     "tvdb_id": "83700",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "1972-12-16",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1970-09-12",
+        "episode_count": 16,
+        "poster_path": "/ykkzDdX7CZfHbKEzorrM9WRLnep.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 8300888,
+        "name": "Daffy Duck and Porky Pig Meet the Groovie Goolies",
+        "overview": "Daffy Duck is in Hollywood producing a movie about King Arthur and the Knights of the Round Table.",
+        "air_date": "1972-12-16",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 60,
+        "still_path": "/jXja8a7pXizAdg8eYcOaQoGMVcT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51660,
+        "name": "When I Grow Up",
+        "overview": "Featuring the songs \"Monster Cookbook\" and \"When I Grow Up\"",
+        "air_date": "1970-09-12",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": "/dLGTg8kTHaVW2dmc06MwX25cQD2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51658,
+        "name": "Population Party",
+        "overview": "Featuring the songs \"1,2,3\" and \"Population Party\"",
+        "air_date": "1970-09-19",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": "/5miETNaKkbyoBkuGQX8fRitJE4n.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51659,
+        "name": "Lights Out",
+        "overview": "Featuring the songs \"Cling Clang\" and \"Lights Out\"",
+        "air_date": "1970-09-26",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": "/3XCscyUcEzSjbSAuX3oYYBDbpCf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51661,
+        "name": "Goolie Garden",
+        "overview": "Featuring the songs \"Goolie Garden\" and \"Monster on Parade\"",
+        "air_date": "1970-10-03",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": "/qP06I7DUzVJvoWywAbaQCGgAoae.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51662,
+        "name": "Monster Trio",
+        "overview": "Featuring the songs \"Monster Trio\" and \"Super Ghoul\"",
+        "air_date": "1970-10-10",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": "/vx4vI7BL0HcpJLAEgscLV57a2Jq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51663,
+        "name": "Feed the Ghost Some Garlic",
+        "overview": "Featuring the songs \"Feed the Ghost Some Garlic\" and \"Midnight\"",
+        "air_date": "1970-10-17",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": "/5TyamiDOp4byIe6CDfFQBn7Tmbf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51664,
+        "name": "Frankie",
+        "overview": "Featuring the songs \"Frankie\" and \"Be Kind to Monsters Week\"",
+        "air_date": "1970-10-24",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": "/aYROH0yIfspEloZ8vgm53UHUlG1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51665,
+        "name": "What’s in the Bag?",
+        "overview": "Featuring the songs \"What's in the Bag?\" and \"When the Moon is Full\"",
+        "air_date": "1970-10-31",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": "/5MR220oorqvOGwtaCQLAmVtQ7Tj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51666,
+        "name": "Goolie Picnic",
+        "overview": "Featuring the songs \"Goolie Picnic\" and \"Little Texas Goolie\"",
+        "air_date": "1970-11-07",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": "/vRV3wcrznAshzmTAJavaVbwl8F5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51667,
+        "name": "Where You Going, Little Ghoul?",
+        "overview": "Featuring the songs \"Noises\" and \"Where You Going Little Ghoul?\"",
+        "air_date": "1970-11-14",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": "/tFpi4c7lUKmpsOGIKE8y5QyrS9U.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51668,
+        "name": "Gool School",
+        "overview": "Featuring the songs \"Gool School\" and \"Bumble Goolie\"",
+        "air_date": "1970-11-21",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": "/zzHEY92eS1ExNbyZbb1lzBoOWob.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51669,
+        "name": "Save Your Good Lovin' for Me",
+        "overview": "Featuring the songs \"Save Your Good Lovin' For Me\" and \"Chick-A-Boom\"",
+        "air_date": "1970-11-28",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": "/2DMZuSf7Vun3SvaokI9tm5G3Fqg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51670,
+        "name": "Darlin’ Darlin",
+        "overview": "Featuring the songs \"Darlin' Darlin'\" and \"Kings and Queens\"",
+        "air_date": "1970-12-05",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": "/3TohQ6sDQkOTKbqaKqUtxka42A4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51671,
+        "name": "Shadows",
+        "overview": "Featuring the songs \"Shadows\" and \"Lovely Night For Scaring\"",
+        "air_date": "1970-12-12",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": "/dMl5WPmRguXUkctoWIBlqxMT8xz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51672,
+        "name": "Witches' Brew",
+        "overview": "Featuring the songs \"Witches Brew\" and \"Creeper Crawler\"",
+        "air_date": "1970-12-19",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": "/gFg0cBheaM9G7Z1E703UzU3qCB6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 51673,
+        "name": "Goolie Swing",
+        "overview": "Featuring the songs \"Goolie Swing\" and \"Goolie Get Together\"",
+        "air_date": "1970-12-26",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": "/6Bii65ryB4ZrajLV3H1i5ODrswh.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0065342:0:1",
         "title": "Daffy Duck and Porky Pig Meet the Groovie Goolies",
+        "released": "1972-12-16",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "1972-12-16T00:00:00.000Z",
         "overview": "Daffy Duck is in Hollywood producing a movie about King Arthur and the Knights of the Round Table.",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/0/1/w780.jpg",
-        "moviedb_id": 8300888
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jXja8a7pXizAdg8eYcOaQoGMVcT.jpg",
+        "runtime": 60
       },
       {
         "id": "tt0065342:1:1",
         "title": "When I Grow Up",
+        "released": "1970-09-12",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1970-09-12T00:00:00.000Z",
         "overview": "Featuring the songs \"Monster Cookbook\" and \"When I Grow Up\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/1/w780.jpg",
-        "moviedb_id": 51660
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dLGTg8kTHaVW2dmc06MwX25cQD2.jpg"
       },
       {
         "id": "tt0065342:1:2",
         "title": "Population Party",
+        "released": "1970-09-19",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1970-09-19T00:00:00.000Z",
         "overview": "Featuring the songs \"1,2,3\" and \"Population Party\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/2/w780.jpg",
-        "moviedb_id": 51658
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5miETNaKkbyoBkuGQX8fRitJE4n.jpg"
       },
       {
         "id": "tt0065342:1:3",
         "title": "Lights Out",
+        "released": "1970-09-26",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1970-09-26T00:00:00.000Z",
         "overview": "Featuring the songs \"Cling Clang\" and \"Lights Out\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/3/w780.jpg",
-        "moviedb_id": 51659
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3XCscyUcEzSjbSAuX3oYYBDbpCf.jpg"
       },
       {
         "id": "tt0065342:1:4",
         "title": "Goolie Garden",
+        "released": "1970-10-03",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1970-10-03T00:00:00.000Z",
         "overview": "Featuring the songs \"Goolie Garden\" and \"Monster on Parade\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/4/w780.jpg",
-        "moviedb_id": 51661
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qP06I7DUzVJvoWywAbaQCGgAoae.jpg"
       },
       {
         "id": "tt0065342:1:5",
         "title": "Monster Trio",
+        "released": "1970-10-10",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1970-10-10T00:00:00.000Z",
         "overview": "Featuring the songs \"Monster Trio\" and \"Super Ghoul\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/5/w780.jpg",
-        "moviedb_id": 51662
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vx4vI7BL0HcpJLAEgscLV57a2Jq.jpg"
       },
       {
         "id": "tt0065342:1:6",
         "title": "Feed the Ghost Some Garlic",
+        "released": "1970-10-17",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1970-10-17T00:00:00.000Z",
         "overview": "Featuring the songs \"Feed the Ghost Some Garlic\" and \"Midnight\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/6/w780.jpg",
-        "moviedb_id": 51663
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5TyamiDOp4byIe6CDfFQBn7Tmbf.jpg"
       },
       {
         "id": "tt0065342:1:7",
         "title": "Frankie",
+        "released": "1970-10-24",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1970-10-24T00:00:00.000Z",
         "overview": "Featuring the songs \"Frankie\" and \"Be Kind to Monsters Week\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/7/w780.jpg",
-        "moviedb_id": 51664
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aYROH0yIfspEloZ8vgm53UHUlG1.jpg"
       },
       {
         "id": "tt0065342:1:8",
         "title": "What’s in the Bag?",
+        "released": "1970-10-31",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1970-10-31T00:00:00.000Z",
         "overview": "Featuring the songs \"What's in the Bag?\" and \"When the Moon is Full\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/8/w780.jpg",
-        "moviedb_id": 51665
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5MR220oorqvOGwtaCQLAmVtQ7Tj.jpg"
       },
       {
         "id": "tt0065342:1:9",
         "title": "Goolie Picnic",
+        "released": "1970-11-07",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1970-11-07T00:00:00.000Z",
         "overview": "Featuring the songs \"Goolie Picnic\" and \"Little Texas Goolie\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/9/w780.jpg",
-        "moviedb_id": 51666
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vRV3wcrznAshzmTAJavaVbwl8F5.jpg"
       },
       {
         "id": "tt0065342:1:10",
         "title": "Where You Going, Little Ghoul?",
+        "released": "1970-11-14",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1970-11-14T00:00:00.000Z",
         "overview": "Featuring the songs \"Noises\" and \"Where You Going Little Ghoul?\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/10/w780.jpg",
-        "moviedb_id": 51667
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tFpi4c7lUKmpsOGIKE8y5QyrS9U.jpg"
       },
       {
         "id": "tt0065342:1:11",
         "title": "Gool School",
+        "released": "1970-11-21",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1970-11-21T00:00:00.000Z",
         "overview": "Featuring the songs \"Gool School\" and \"Bumble Goolie\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/11/w780.jpg",
-        "moviedb_id": 51668
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zzHEY92eS1ExNbyZbb1lzBoOWob.jpg"
       },
       {
         "id": "tt0065342:1:12",
         "title": "Save Your Good Lovin' for Me",
+        "released": "1970-11-28",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1970-11-28T00:00:00.000Z",
         "overview": "Featuring the songs \"Save Your Good Lovin' For Me\" and \"Chick-A-Boom\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/12/w780.jpg",
-        "moviedb_id": 51669
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2DMZuSf7Vun3SvaokI9tm5G3Fqg.jpg"
       },
       {
         "id": "tt0065342:1:13",
         "title": "Darlin’ Darlin",
+        "released": "1970-12-05",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1970-12-05T00:00:00.000Z",
         "overview": "Featuring the songs \"Darlin' Darlin'\" and \"Kings and Queens\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/13/w780.jpg",
-        "moviedb_id": 51670
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3TohQ6sDQkOTKbqaKqUtxka42A4.jpg"
       },
       {
         "id": "tt0065342:1:14",
         "title": "Shadows",
+        "released": "1970-12-12",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1970-12-12T00:00:00.000Z",
         "overview": "Featuring the songs \"Shadows\" and \"Lovely Night For Scaring\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/14/w780.jpg",
-        "moviedb_id": 51671
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dMl5WPmRguXUkctoWIBlqxMT8xz.jpg"
       },
       {
         "id": "tt0065342:1:15",
         "title": "Witches' Brew",
+        "released": "1970-12-19",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1970-12-19T00:00:00.000Z",
         "overview": "Featuring the songs \"Witches Brew\" and \"Creeper Crawler\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/15/w780.jpg",
-        "moviedb_id": 51672
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gFg0cBheaM9G7Z1E703UzU3qCB6.jpg"
       },
       {
         "id": "tt0065342:1:16",
         "title": "Goolie Swing",
+        "released": "1970-12-26",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1970-12-26T00:00:00.000Z",
         "overview": "Featuring the songs \"Goolie Swing\" and \"Goolie Get Together\"",
-        "thumbnail": "https://episodes.metahub.space/tt0065342/1/16/w780.jpg",
-        "moviedb_id": 51673
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6Bii65ryB4ZrajLV3H1i5ODrswh.jpg"
       }
     ]
   }

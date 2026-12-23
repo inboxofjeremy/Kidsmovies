@@ -14,578 +14,1118 @@
     "imdb": "tt33781802",
     "tmdb_id": "273671",
     "tvdb_id": "457350",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Series 1",
+        "overview": "",
+        "air_date": "2024-10-07",
+        "episode_count": 52,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Series 2",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 0,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5652655,
+        "name": "Mojo Mail",
+        "overview": "What top would be best for delivering parcels around town? Mojo and Bo need to decide fast and get those parcels delivered, whether it's by land, water, or high in the air!",
+        "air_date": "2024-10-07",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/z7WryemvrPiWt9GDZqrxuII7urN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5652656,
+        "name": "Mojo Rocks",
+        "overview": "A rockslide blocks Ted the bus and his passengers in a mountain pass. Mojo's mighty dozer top will make short work of those rocks... if Mojo and Bo can work together!",
+        "air_date": "2024-10-08",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/lyAvskoEB8xsHx6GZOSXeAQbBHo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5652657,
+        "name": "Got Your Goat",
+        "overview": "How hard can it be to pick one plant at the top of a mountain with Mojo's chopper top? Pretty hard when there's a hungry goat who wants that plant even more than they do!",
+        "air_date": "2024-10-09",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/k6Xdo73eZDjjquGtLcanhntHuCu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5652658,
+        "name": "Cheesy Bang Bang",
+        "overview": "The cheese delivery race is on as Mojo and the racer top try to deliver food faster than Filo. But the competition gets too hot when an explosive souffle is on the table!",
+        "air_date": "2024-10-10",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/auDw98f9kgSpvmasplW8aFG3smC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5652659,
+        "name": "UFO",
+        "overview": "Mojo and Bo only wanted to help fix a satellite dish with Mojo's chopper top. Now they've been mistaken for a UFO, and the whole town is in a tizzy about invading aliens!",
+        "air_date": "2024-10-11",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/855TMO1zjUfp1rr2O9gFJ1WWAIg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5652660,
+        "name": "Ice Scream",
+        "overview": "Betty the ice cream van is so full of ice cream that it's making her speed around town out of control. It's up to Mojo and Bo with the racer top to stop her and save those treats!",
+        "air_date": "2024-10-14",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/meGdMNtA5EifIFw2Pjzn0F36pz8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5652661,
+        "name": "Runaway Tour",
+        "overview": "Preston's automated scooter tour of Swoppiton doesn't go as planned. Mojo and Bo must find a way to chase down and scoop up those scooters, and get the tour back on track!",
+        "air_date": "2024-10-15",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/hseEqhhuIZk0edU8Q3KWzIeISIJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5652662,
+        "name": "Watch the Birdie",
+        "overview": "Preston needs Mojo and Bo to pull his big balloon to a place where he can snap a picture of a rare bird. But his balloon gets loose, and Mojo and Bo need to get Preston back on the ground.",
+        "air_date": "2024-10-16",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/5QkhghNhHxbJddJhYcMllXqp5fa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5652663,
+        "name": "Pirate Parade",
+        "overview": "With Mojo and Bo's help, Ted dresses up as a pirate ship for the Pirate Parade, and swashbuckling Captain Dot hijacks him. Team Mojo must find their inner pirates and sail the streets to stop her.",
+        "air_date": "2024-10-17",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/wUdUX290JRAddPQVApqCvSbCUIG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5652664,
+        "name": "Dot Pursuit",
+        "overview": "Mojo and Bo have to make sure Dot doesn't see her present before her birthday party. But that's easier said than done when Dot becomes an unstoppable present-hunting machine.",
+        "air_date": "2024-10-18",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/3BnjPepZTabUAYsdGnCsg1KoZ4a.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5655403,
+        "name": "Pigs Might Fly",
+        "overview": "Mojo and Bo are great at picking apples with Mojo's crane top. But Preston's drone might be even better... until it accidentally scoops up Felix. Mojo and Bo are on the chase!",
+        "air_date": "2024-10-28",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/wrh8rusCanGVKMCJgfkngG8HQ6G.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5655405,
+        "name": "Be Brave Bryan",
+        "overview": "Bryan gets spooked and thinks there's a lake monster lurking in the mists. It'll be Mojo and Bo who have to find the monster... or show Bryan that there's no monster at all!",
+        "air_date": "2024-10-29",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/2Qgxa0fZAM3GqSlOPOteRYWA1lY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5655406,
+        "name": "Cherry Picker!",
+        "overview": "The town's ferris wheel is stuck, so Mojo and Bo have to get it moving. But they do their job too well, because the wheel rolls away, forcing Mojo and Bo to chase it down.",
+        "air_date": "2024-11-06",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/m6lV2h21NJaTgQp0jyNobkdduOB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121653,
+        "name": "Top Fun",
+        "overview": "Preston needs Mojo’s racer top speed to get his new plane off the ground. But when his flight goes wrong, Mojo and Bo have to take to the air in Mojo’s jet top to help him down!",
+        "air_date": "2025-02-10",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/cPOa58P7Gg2PkvzrHwTfSFDAyvd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121655,
+        "name": "Pig Gets Big",
+        "overview": "Farmer Jackson was just trying to grow some giant tomatoes, but he wound up with a giant pig! Now, Mojo and Bo have to get Felix back to normal size before Swoppiton gets stomped.",
+        "air_date": "2025-02-11",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/8L8QU1mW7JAWoafItgXFUWNuNH0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121656,
+        "name": "Pow Tao",
+        "overview": "Tao asks Mojo and Bo to help him film an action-packed snowboarding video, but Mojo is not so steady on the slopes. Which top can they swap to grab the white-hot snow shots?",
+        "air_date": "2025-02-12",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/gmW5ybQ8LyxBaF1m0cIN3TRYC1N.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121657,
+        "name": "The Chickening",
+        "overview": "Mojo and Bo have to carry Jackson’s big blue 'chicken' Ludwig (who definitely isn’t a chicken) to the country fair. But the easily-startled bird gets away from them - the chase is on!",
+        "air_date": "2025-02-13",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/51djNHIUAqloCp3ff1WIxTj8LmP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121660,
+        "name": "Mojo Drop the Ball",
+        "overview": "Preston needs to knock down his shed, and Mojo has the wrecking ball to do it. But first, Mojo and Bo have to get it all the way across town, which is harder than it sounds!",
+        "air_date": "2025-02-14",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/dDgEulp5FjJim3mN3OZKeynJKCo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121661,
+        "name": "Joist Hoist",
+        "overview": "There’s a girder out of place on Swoppiton Bridge, and unless Nori can fix it, that bridge is coming down! Luckily, Mojo’s got the tops, and Bo’s got the skills to help get it done.",
+        "air_date": "2025-02-17",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/ho1bszmuSeXMrJwiWCFRLXf8Fx4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121663,
+        "name": "Big Top Bo",
+        "overview": "Tao can’t go on with his circus performance, so there are going to be some disappointed fans, unless Bo agrees to do all the acts for him - with some help from Mojo’s tops!",
+        "air_date": "2025-02-18",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/ogig2xc4ymczWztgkKBkYub6Hay.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121665,
+        "name": "Panic at the Pumpkin Patch",
+        "overview": "It’s pumpkin-picking day at Jackson’s farm, but something spooky has been scaring all the pumpkin pickers. Mojo and Bo need to find out what's going on, and chase some ghosts!",
+        "air_date": "2025-02-19",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/vq2XWAuhmu4jfHhN9ALRBnQWQCG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121666,
+        "name": "Flock and Roll",
+        "overview": "It’s hard enough for Mojo and Bo to help Jackson get all his sheep back in their pen, but it’s even harder when the hungry sheep start chewing up Preston’s flower festival!",
+        "air_date": "2025-02-20",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/jqm4c4guW0c3XZEb23TdAGajkfu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121667,
+        "name": "Wingsuit Yourself",
+        "overview": "Tao needs help learning to fly his new wingsuit for a big town event, and Mojo and Bo are the experts. Can they help him find his inner bird before it’s too late?",
+        "air_date": "2025-02-21",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": "/t2dKaWnTBiN8QRKQIAmwH9TIBjK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121669,
+        "name": "Swophenge",
+        "overview": "Nori and Preston are creating a circle of standing stones, just like the ancients of Swoppiton used to make. The stones are big - will it take more than Mojo’s crane top to move them?",
+        "air_date": "2025-02-24",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": "/3g8ovWnpEOdFqibz2UyRT63a5cA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121670,
+        "name": "Dewey Dragon",
+        "overview": "Preston is in costume as everyone’s favourite character, Dewey Dragon, but he isn't ready for how demanding Dewey’s fans are. Mojo and Bo need to help him escape the crowd.",
+        "air_date": "2025-02-25",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": "/7Etw5HOFzBs1mqDMQGEcEYjkMn5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6121672,
+        "name": "Mojo Draws the Line",
+        "overview": "Mojo and Bo were supposed to paint fresh lines on the street. But when they get into a race with Tao, the paint goes in every direction, causing wild traffic chaos.",
+        "air_date": "2025-02-26",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 11,
+        "still_path": "/yCw9jdciNCTyVWXI1feJ5asrQKX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687112,
+        "name": "Stinkano",
+        "overview": "Preston left an egg sandwich out for too long, and now its explosive smell is stinking up the whole town. Mojo and Bo need to evacuate everyone in Swoppiton before the eggy ‘stinkplosion’!",
+        "air_date": "2025-07-14",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 11,
+        "still_path": "/wAKSwCpK62eQjRxgiIykHdoT5tq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687113,
+        "name": "Swoppiton Speed Scramble",
+        "overview": "Mojo and Bo join the big cross-town race with plans to win. But how can they stay ahead when they have to keep stopping and swopping to help other racers in trouble?",
+        "air_date": "2025-07-15",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 11,
+        "still_path": "/nqbYo8lmfob2ucIMEZNtxYoHOh4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687114,
+        "name": "Flap Away Home",
+        "overview": "When a lost bird takes a liking to Bo, it is up to Mojo to fly it home. But it’s a stormy trip, and Bo will need to do some flying of his own!",
+        "air_date": "2025-07-16",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 11,
+        "still_path": "/auAzI2W1SGTIMiXps0Xxc8BPQgY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687115,
+        "name": "Clock Tower Heist",
+        "overview": "Somebody stole the big hand off the clock tower. Mojo and Bo are on the case, but it is not as simple as it seems. Soon, they are pulling off a heist they never expected.",
+        "air_date": "2025-07-17",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 11,
+        "still_path": "/3gZCbTlr2ZydEVo1qAKP6pJE1Bk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687116,
+        "name": "Shark 'n' Ride",
+        "overview": "A shark on the loose in the streets of Swoppiton? Mojo and Bo are on a fishing trip to find out more! But the hungry shark might not be quite as hungry-sharky as they think.",
+        "air_date": "2025-07-18",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 11,
+        "still_path": "/jgvXWM29KcrIpTISeSCCJcngPqt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687117,
+        "name": "Cable Car Crisis",
+        "overview": "Preston needs rescuing from a stuck cable car. But when the car suddenly starts moving again, Mojo has to ride the cable to chase it down and save poor Preston.",
+        "air_date": "2025-07-21",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 11,
+        "still_path": "/vXDWtJG6P3a7XxdVEx9VibCaGcZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687118,
+        "name": "Turbo Ted",
+        "overview": "Ted the bus wants to be faster, and Mojo swops every top to try to make it happen. But it’s Bo’s homemade rocket that gives Ted the boost he needs... all the way into space!",
+        "air_date": "2025-07-22",
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 11,
+        "still_path": "/p79A2kbQ9pqxGaVadPxew4BcMxi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687119,
+        "name": "Ready, Sheddy, Go",
+        "overview": "Nori and Dot are stuck in a treehouse without a door. How can Mojo and Bo get them out? By sending the treehouse flying across town, that’s how!",
+        "air_date": "2025-07-23",
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 11,
+        "still_path": "/mUMMHmG7nATdT7NVg7V3s3cjTtI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687120,
+        "name": "X Marks the Swop",
+        "overview": "An old map, mysterious clues and ancient secrets... Mojo and Bo are after the treasure of the Knights of Swoppiton! But Preston’s after it too, so they need to get there first.",
+        "air_date": "2025-07-24",
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 11,
+        "still_path": "/6MR0QvNrX1afM59mzrYOucCGTnX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687121,
+        "name": "Cliffhanger",
+        "overview": "Felix the pig is stuck on a cliff ledge where not even Mojo’s tops can reach him. They will need to be creative to get Bo up there and save that poor pig!",
+        "air_date": "2025-07-25",
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 11,
+        "still_path": "/x0fjri55H3mecCb3IbmsFWxo1yg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687122,
+        "name": "The Swoppiton Duck",
+        "overview": "Mojo and Bo need Ted’s help to pull a wobbly duck statue up Swoppiton Hill. But does Ted know the best way? And will there be anything left of the duck when they get there?",
+        "air_date": "2025-07-28",
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 11,
+        "still_path": "/6tCbzOGMuwu7XQDSyymvWLEm81f.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687123,
+        "name": "Happy Happy Valentine’s",
+        "overview": "Mojo and Bo have to deliver a superfun singing valentine. But the problem is, they don’t know who it’s for, or who it’s from. Preston is racing to beat them to it!",
+        "air_date": "2025-07-29",
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 11,
+        "still_path": "/sUuwjBhepwywHA8F9h5tmlMWj4d.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687124,
+        "name": "The Way of the Woods",
+        "overview": "A camping trip with Preston goes very wrong when he won’t let them use Mojo’s tops. But camping Preston’s way soon starts a fire. It’s Mojo and Bo to the rescue!",
+        "air_date": "2025-07-30",
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 11,
+        "still_path": "/gKJ2eAEJlpvbFnjCsaRPxTshYK7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687125,
+        "name": "Nine-Legged Bill",
+        "overview": "Cap’n Gail’s tall tale of a nine-legged octopus in Lake Swoppiton has everyone panicking. But Mojo and Bo wonder: is the story real, or is Cap’n Gail up to something?",
+        "air_date": "2025-10-13",
+        "season_number": 1,
+        "episode_number": 40,
+        "runtime": 11,
+        "still_path": "/cVLtCKRyABP9Q7MBdccji9xPh2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687126,
+        "name": "Pizzas Away",
+        "overview": "Mojo needs to deliver a pizza to a very hard-to-reach island, but some stubborn seabirds have their eye on the pizza. Will Mojo have to go supersonic to get past them?",
+        "air_date": "2025-10-14",
+        "season_number": 1,
+        "episode_number": 41,
+        "runtime": 11,
+        "still_path": "/dyEa2fWOVRaGXTK9cRayi2CLMJh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687127,
+        "name": "Piggy in the Riddle",
+        "overview": "Mojo and Bo need to get Felix, Dot and Nan’s giant pie across the lake at once. But Felix wants the pie, and Dot wants Felix. It will take some creative puzzle-solving!",
+        "air_date": "2025-10-15",
+        "season_number": 1,
+        "episode_number": 42,
+        "runtime": 11,
+        "still_path": "/358OVyZx9PuthzO6vhZG2iiLYZH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687128,
+        "name": "It Came from Planet Boogie",
+        "overview": "Mojo and Bo need to move a crashed meteor. But every time Mojo goes near the big rock, moving turns to grooving. How can you move a meteor if you can’t stop dancing?",
+        "air_date": "2025-10-16",
+        "season_number": 1,
+        "episode_number": 43,
+        "runtime": 11,
+        "still_path": "/zeMWUCnNT1KoIOSwG7MrwWm8ZbM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687129,
+        "name": "Breakdown Bryan",
+        "overview": "Bryan the ferry can’t shut his engine off, so he’s speeding out of control around the lake. How will Mojo and Bo get aboard to take control and steer Bryan to safety?",
+        "air_date": "2025-10-17",
+        "season_number": 1,
+        "episode_number": 44,
+        "runtime": 11,
+        "still_path": "/ncRkKepMkq8ggdFMdS9F4akQmxP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687130,
+        "name": "The Sticky Sauce Situation",
+        "overview": "Fabio’s yummy new sauce is so sticky that he gets stuck to Mojo’s bonnet. They have to do everything together until Bo figures out how to ‘unsticky’ that sauce!",
+        "air_date": "2025-10-20",
+        "season_number": 1,
+        "episode_number": 45,
+        "runtime": 11,
+        "still_path": "/20NNpxwJOcGdqoZ4li9kxXduFew.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687131,
+        "name": "Supersecret Swoptops",
+        "overview": "It’s secret agent time when Mojo and Bo think Didi the tractor is up to something fishy. But can the two supersecret spies follow her without being spotted?",
+        "air_date": "2025-10-21",
+        "season_number": 1,
+        "episode_number": 46,
+        "runtime": 11,
+        "still_path": "/ffg9H6tdl5M79HtayPvq2v5p4do.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687132,
+        "name": "Ludwig the Lady",
+        "overview": "Jackson’s big, blue chicken-thing, Ludwig, is going to lay an egg. And it’s up to Mojo and Bo to carry the big bird across dangerous roads to Preston’s egg-hatching shed!",
+        "air_date": "2025-10-22",
+        "season_number": 1,
+        "episode_number": 47,
+        "runtime": 11,
+        "still_path": "/vdXivL37fHYe5ArbIyT02Xi8pHa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687133,
+        "name": "Hide-and-Seek",
+        "overview": "Everyone wants to win Swoppiton’s hide-and-seek tournament. But Mojo and Bo accidentally break the prize. They need to put it back together without the seeker spotting them!",
+        "air_date": "2025-10-23",
+        "season_number": 1,
+        "episode_number": 48,
+        "runtime": 11,
+        "still_path": "/tQ6avmXKqrwj0OTZy87us8aosdC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687134,
+        "name": "Rock-a-Bye Bo",
+        "overview": "Bo is tired and falls asleep in the middle of hunting for Fabio’s lost inflatable fruit. It’s up to Mojo to finish the job - without waking up poor, exhausted Bo!",
+        "air_date": "2025-10-24",
+        "season_number": 1,
+        "episode_number": 49,
+        "runtime": 11,
+        "still_path": "/xXvPv0iSNZ6one34jHyLN6F7IqZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687135,
+        "name": "Dino Dig",
+        "overview": "Mojo’s got the perfect top for digging up the bones of a Swoppitus Rex. But could an actual dinosaur still be alive under Jackson’s field, or is it a case of mistaken identity?",
+        "air_date": "2025-10-27",
+        "season_number": 1,
+        "episode_number": 50,
+        "runtime": 11,
+        "still_path": "/t0rC1RZfQh3zk0cMLB98hoFWcj8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687136,
+        "name": "Ice Cream Float",
+        "overview": "Betty’s new ice cream flavour is so light, it makes everybody in town float in the air. How will Mojo and Bo get everyone’s feet back on the ground? By floating up there with them!",
+        "air_date": "2025-10-28",
+        "season_number": 1,
+        "episode_number": 51,
+        "runtime": 11,
+        "still_path": "/782e3MqqjEF6lERnRi2yzJSkbuE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6687137,
+        "name": "Who Duggit?",
+        "overview": "A mystery is afoot! Somebody’s been digging up and running off with Jackson’s giant vegetables. Detectives Mojo and Bo must follow the clues to the cagey culprit.",
+        "air_date": "2025-10-29",
+        "season_number": 1,
+        "episode_number": 52,
+        "runtime": 11,
+        "still_path": "/i4sPRD9uVBUZy9Vmwd6erwjkFLc.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt33781802:1:1",
         "title": "Mojo Mail",
+        "released": "2024-10-07",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2024-10-07T00:00:00.000Z",
         "overview": "What top would be best for delivering parcels around town? Mojo and Bo need to decide fast and get those parcels delivered, whether it's by land, water, or high in the air!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/1/w780.jpg",
-        "moviedb_id": 5652655
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z7WryemvrPiWt9GDZqrxuII7urN.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:2",
         "title": "Mojo Rocks",
+        "released": "2024-10-08",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-10-08T00:00:00.000Z",
         "overview": "A rockslide blocks Ted the bus and his passengers in a mountain pass. Mojo's mighty dozer top will make short work of those rocks... if Mojo and Bo can work together!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/2/w780.jpg",
-        "moviedb_id": 5652656
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lyAvskoEB8xsHx6GZOSXeAQbBHo.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:3",
         "title": "Got Your Goat",
+        "released": "2024-10-09",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-10-09T00:00:00.000Z",
         "overview": "How hard can it be to pick one plant at the top of a mountain with Mojo's chopper top? Pretty hard when there's a hungry goat who wants that plant even more than they do!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/3/w780.jpg",
-        "moviedb_id": 5652657
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k6Xdo73eZDjjquGtLcanhntHuCu.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:4",
         "title": "Cheesy Bang Bang",
+        "released": "2024-10-10",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2024-10-10T00:00:00.000Z",
         "overview": "The cheese delivery race is on as Mojo and the racer top try to deliver food faster than Filo. But the competition gets too hot when an explosive souffle is on the table!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/4/w780.jpg",
-        "moviedb_id": 5652658
+        "thumbnail": "https://image.tmdb.org/t/p/w500/auDw98f9kgSpvmasplW8aFG3smC.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:5",
         "title": "UFO",
+        "released": "2024-10-11",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2024-10-11T00:00:00.000Z",
         "overview": "Mojo and Bo only wanted to help fix a satellite dish with Mojo's chopper top. Now they've been mistaken for a UFO, and the whole town is in a tizzy about invading aliens!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/5/w780.jpg",
-        "moviedb_id": 5652659
+        "thumbnail": "https://image.tmdb.org/t/p/w500/855TMO1zjUfp1rr2O9gFJ1WWAIg.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:6",
         "title": "Ice Scream",
+        "released": "2024-10-14",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2024-10-14T00:00:00.000Z",
         "overview": "Betty the ice cream van is so full of ice cream that it's making her speed around town out of control. It's up to Mojo and Bo with the racer top to stop her and save those treats!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/6/w780.jpg",
-        "moviedb_id": 5652660
+        "thumbnail": "https://image.tmdb.org/t/p/w500/meGdMNtA5EifIFw2Pjzn0F36pz8.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:7",
         "title": "Runaway Tour",
+        "released": "2024-10-15",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2024-10-15T00:00:00.000Z",
         "overview": "Preston's automated scooter tour of Swoppiton doesn't go as planned. Mojo and Bo must find a way to chase down and scoop up those scooters, and get the tour back on track!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/7/w780.jpg",
-        "moviedb_id": 5652661
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hseEqhhuIZk0edU8Q3KWzIeISIJ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:8",
         "title": "Watch the Birdie",
+        "released": "2024-10-16",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2024-10-16T00:00:00.000Z",
         "overview": "Preston needs Mojo and Bo to pull his big balloon to a place where he can snap a picture of a rare bird. But his balloon gets loose, and Mojo and Bo need to get Preston back on the ground.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/8/w780.jpg",
-        "moviedb_id": 5652662
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5QkhghNhHxbJddJhYcMllXqp5fa.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:9",
         "title": "Pirate Parade",
+        "released": "2024-10-17",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2024-10-17T00:00:00.000Z",
         "overview": "With Mojo and Bo's help, Ted dresses up as a pirate ship for the Pirate Parade, and swashbuckling Captain Dot hijacks him. Team Mojo must find their inner pirates and sail the streets to stop her.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/9/w780.jpg",
-        "moviedb_id": 5652663
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wUdUX290JRAddPQVApqCvSbCUIG.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:10",
         "title": "Dot Pursuit",
+        "released": "2024-10-18",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2024-10-18T00:00:00.000Z",
         "overview": "Mojo and Bo have to make sure Dot doesn't see her present before her birthday party. But that's easier said than done when Dot becomes an unstoppable present-hunting machine.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/10/w780.jpg",
-        "moviedb_id": 5652664
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3BnjPepZTabUAYsdGnCsg1KoZ4a.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:11",
         "title": "Pigs Might Fly",
+        "released": "2024-10-28",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2024-10-28T00:00:00.000Z",
         "overview": "Mojo and Bo are great at picking apples with Mojo's crane top. But Preston's drone might be even better... until it accidentally scoops up Felix. Mojo and Bo are on the chase!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/11/w780.jpg",
-        "moviedb_id": 5655403
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wrh8rusCanGVKMCJgfkngG8HQ6G.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:12",
         "title": "Be Brave Bryan",
+        "released": "2024-10-29",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2024-10-29T00:00:00.000Z",
         "overview": "Bryan gets spooked and thinks there's a lake monster lurking in the mists. It'll be Mojo and Bo who have to find the monster... or show Bryan that there's no monster at all!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/12/w780.jpg",
-        "moviedb_id": 5655405
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2Qgxa0fZAM3GqSlOPOteRYWA1lY.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:13",
         "title": "Cherry Picker!",
+        "released": "2024-11-06",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2024-11-06T00:00:00.000Z",
         "overview": "The town's ferris wheel is stuck, so Mojo and Bo have to get it moving. But they do their job too well, because the wheel rolls away, forcing Mojo and Bo to chase it down.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/13/w780.jpg",
-        "moviedb_id": 5655406
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m6lV2h21NJaTgQp0jyNobkdduOB.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:14",
         "title": "Top Fun",
+        "released": "2025-02-10",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2025-02-10T00:00:00.000Z",
         "overview": "Preston needs Mojo’s racer top speed to get his new plane off the ground. But when his flight goes wrong, Mojo and Bo have to take to the air in Mojo’s jet top to help him down!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/14/w780.jpg",
-        "moviedb_id": 6121653
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cPOa58P7Gg2PkvzrHwTfSFDAyvd.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:15",
         "title": "Pig Gets Big",
+        "released": "2025-02-11",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2025-02-11T00:00:00.000Z",
         "overview": "Farmer Jackson was just trying to grow some giant tomatoes, but he wound up with a giant pig! Now, Mojo and Bo have to get Felix back to normal size before Swoppiton gets stomped.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/15/w780.jpg",
-        "moviedb_id": 6121655
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8L8QU1mW7JAWoafItgXFUWNuNH0.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:16",
         "title": "Pow Tao",
+        "released": "2025-02-12",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2025-02-12T00:00:00.000Z",
         "overview": "Tao asks Mojo and Bo to help him film an action-packed snowboarding video, but Mojo is not so steady on the slopes. Which top can they swap to grab the white-hot snow shots?",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/16/w780.jpg",
-        "moviedb_id": 6121656
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gmW5ybQ8LyxBaF1m0cIN3TRYC1N.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:17",
         "title": "The Chickening",
+        "released": "2025-02-13",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2025-02-13T00:00:00.000Z",
         "overview": "Mojo and Bo have to carry Jackson’s big blue 'chicken' Ludwig (who definitely isn’t a chicken) to the country fair. But the easily-startled bird gets away from them - the chase is on!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/17/w780.jpg",
-        "moviedb_id": 6121657
+        "thumbnail": "https://image.tmdb.org/t/p/w500/51djNHIUAqloCp3ff1WIxTj8LmP.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:18",
         "title": "Mojo Drop the Ball",
+        "released": "2025-02-14",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2025-02-14T00:00:00.000Z",
         "overview": "Preston needs to knock down his shed, and Mojo has the wrecking ball to do it. But first, Mojo and Bo have to get it all the way across town, which is harder than it sounds!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/18/w780.jpg",
-        "moviedb_id": 6121660
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dDgEulp5FjJim3mN3OZKeynJKCo.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:19",
         "title": "Joist Hoist",
+        "released": "2025-02-17",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2025-02-17T00:00:00.000Z",
         "overview": "There’s a girder out of place on Swoppiton Bridge, and unless Nori can fix it, that bridge is coming down! Luckily, Mojo’s got the tops, and Bo’s got the skills to help get it done.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/19/w780.jpg",
-        "moviedb_id": 6121661
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ho1bszmuSeXMrJwiWCFRLXf8Fx4.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:20",
         "title": "Big Top Bo",
+        "released": "2025-02-18",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2025-02-18T00:00:00.000Z",
         "overview": "Tao can’t go on with his circus performance, so there are going to be some disappointed fans, unless Bo agrees to do all the acts for him - with some help from Mojo’s tops!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/20/w780.jpg",
-        "moviedb_id": 6121663
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ogig2xc4ymczWztgkKBkYub6Hay.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:21",
         "title": "Panic at the Pumpkin Patch",
+        "released": "2025-02-19",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2025-02-19T00:00:00.000Z",
         "overview": "It’s pumpkin-picking day at Jackson’s farm, but something spooky has been scaring all the pumpkin pickers. Mojo and Bo need to find out what's going on, and chase some ghosts!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/21/w780.jpg",
-        "moviedb_id": 6121665
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vq2XWAuhmu4jfHhN9ALRBnQWQCG.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:22",
         "title": "Flock and Roll",
+        "released": "2025-02-20",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2025-02-20T00:00:00.000Z",
         "overview": "It’s hard enough for Mojo and Bo to help Jackson get all his sheep back in their pen, but it’s even harder when the hungry sheep start chewing up Preston’s flower festival!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/22/w780.jpg",
-        "moviedb_id": 6121666
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jqm4c4guW0c3XZEb23TdAGajkfu.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:23",
         "title": "Wingsuit Yourself",
+        "released": "2025-02-21",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2025-02-21T00:00:00.000Z",
         "overview": "Tao needs help learning to fly his new wingsuit for a big town event, and Mojo and Bo are the experts. Can they help him find his inner bird before it’s too late?",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/23/w780.jpg",
-        "moviedb_id": 6121667
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t2dKaWnTBiN8QRKQIAmwH9TIBjK.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:24",
         "title": "Swophenge",
+        "released": "2025-02-24",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2025-02-24T00:00:00.000Z",
         "overview": "Nori and Preston are creating a circle of standing stones, just like the ancients of Swoppiton used to make. The stones are big - will it take more than Mojo’s crane top to move them?",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/24/w780.jpg",
-        "moviedb_id": 6121669
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3g8ovWnpEOdFqibz2UyRT63a5cA.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:25",
         "title": "Dewey Dragon",
+        "released": "2025-02-25",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2025-02-25T00:00:00.000Z",
         "overview": "Preston is in costume as everyone’s favourite character, Dewey Dragon, but he isn't ready for how demanding Dewey’s fans are. Mojo and Bo need to help him escape the crowd.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/25/w780.jpg",
-        "moviedb_id": 6121670
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7Etw5HOFzBs1mqDMQGEcEYjkMn5.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:26",
         "title": "Mojo Draws the Line",
+        "released": "2025-02-26",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2025-02-26T00:00:00.000Z",
         "overview": "Mojo and Bo were supposed to paint fresh lines on the street. But when they get into a race with Tao, the paint goes in every direction, causing wild traffic chaos.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/26/w780.jpg",
-        "moviedb_id": 6121672
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yCw9jdciNCTyVWXI1feJ5asrQKX.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:27",
         "title": "Stinkano",
+        "released": "2025-07-14",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2025-07-14T00:00:00.000Z",
         "overview": "Preston left an egg sandwich out for too long, and now its explosive smell is stinking up the whole town. Mojo and Bo need to evacuate everyone in Swoppiton before the eggy ‘stinkplosion’!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/27/w780.jpg",
-        "moviedb_id": 6687112
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wAKSwCpK62eQjRxgiIykHdoT5tq.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:28",
         "title": "Swoppiton Speed Scramble",
+        "released": "2025-07-15",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2025-07-15T00:00:00.000Z",
         "overview": "Mojo and Bo join the big cross-town race with plans to win. But how can they stay ahead when they have to keep stopping and swopping to help other racers in trouble?",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/28/w780.jpg",
-        "moviedb_id": 6687113
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nqbYo8lmfob2ucIMEZNtxYoHOh4.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:29",
         "title": "Flap Away Home",
+        "released": "2025-07-16",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "2025-07-16T00:00:00.000Z",
         "overview": "When a lost bird takes a liking to Bo, it is up to Mojo to fly it home. But it’s a stormy trip, and Bo will need to do some flying of his own!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/29/w780.jpg",
-        "moviedb_id": 6687114
+        "thumbnail": "https://image.tmdb.org/t/p/w500/auAzI2W1SGTIMiXps0Xxc8BPQgY.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:30",
         "title": "Clock Tower Heist",
+        "released": "2025-07-17",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "2025-07-17T00:00:00.000Z",
         "overview": "Somebody stole the big hand off the clock tower. Mojo and Bo are on the case, but it is not as simple as it seems. Soon, they are pulling off a heist they never expected.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/30/w780.jpg",
-        "moviedb_id": 6687115
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3gZCbTlr2ZydEVo1qAKP6pJE1Bk.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:31",
         "title": "Shark 'n' Ride",
+        "released": "2025-07-18",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "2025-07-18T00:00:00.000Z",
         "overview": "A shark on the loose in the streets of Swoppiton? Mojo and Bo are on a fishing trip to find out more! But the hungry shark might not be quite as hungry-sharky as they think.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/31/w780.jpg",
-        "moviedb_id": 6687116
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jgvXWM29KcrIpTISeSCCJcngPqt.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:32",
         "title": "Cable Car Crisis",
+        "released": "2025-07-21",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "2025-07-21T00:00:00.000Z",
         "overview": "Preston needs rescuing from a stuck cable car. But when the car suddenly starts moving again, Mojo has to ride the cable to chase it down and save poor Preston.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/32/w780.jpg",
-        "moviedb_id": 6687117
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vXDWtJG6P3a7XxdVEx9VibCaGcZ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:33",
         "title": "Turbo Ted",
+        "released": "2025-07-22",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "2025-07-22T00:00:00.000Z",
         "overview": "Ted the bus wants to be faster, and Mojo swops every top to try to make it happen. But it’s Bo’s homemade rocket that gives Ted the boost he needs... all the way into space!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/33/w780.jpg",
-        "moviedb_id": 6687118
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p79A2kbQ9pqxGaVadPxew4BcMxi.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:34",
         "title": "Ready, Sheddy, Go",
+        "released": "2025-07-23",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "2025-07-23T00:00:00.000Z",
         "overview": "Nori and Dot are stuck in a treehouse without a door. How can Mojo and Bo get them out? By sending the treehouse flying across town, that’s how!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/34/w780.jpg",
-        "moviedb_id": 6687119
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mUMMHmG7nATdT7NVg7V3s3cjTtI.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:35",
         "title": "X Marks the Swop",
+        "released": "2025-07-24",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "2025-07-24T00:00:00.000Z",
         "overview": "An old map, mysterious clues and ancient secrets... Mojo and Bo are after the treasure of the Knights of Swoppiton! But Preston’s after it too, so they need to get there first.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/35/w780.jpg",
-        "moviedb_id": 6687120
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6MR0QvNrX1afM59mzrYOucCGTnX.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:36",
         "title": "Cliffhanger",
+        "released": "2025-07-25",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "2025-07-25T00:00:00.000Z",
         "overview": "Felix the pig is stuck on a cliff ledge where not even Mojo’s tops can reach him. They will need to be creative to get Bo up there and save that poor pig!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/36/w780.jpg",
-        "moviedb_id": 6687121
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x0fjri55H3mecCb3IbmsFWxo1yg.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:37",
         "title": "The Swoppiton Duck",
+        "released": "2025-07-28",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "2025-07-28T00:00:00.000Z",
         "overview": "Mojo and Bo need Ted’s help to pull a wobbly duck statue up Swoppiton Hill. But does Ted know the best way? And will there be anything left of the duck when they get there?",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/37/w780.jpg",
-        "moviedb_id": 6687122
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6tCbzOGMuwu7XQDSyymvWLEm81f.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:38",
         "title": "Happy Happy Valentine’s",
+        "released": "2025-07-29",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "2025-07-29T00:00:00.000Z",
         "overview": "Mojo and Bo have to deliver a superfun singing valentine. But the problem is, they don’t know who it’s for, or who it’s from. Preston is racing to beat them to it!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/38/w780.jpg",
-        "moviedb_id": 6687123
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sUuwjBhepwywHA8F9h5tmlMWj4d.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:39",
         "title": "The Way of the Woods",
+        "released": "2025-07-30",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "2025-07-30T00:00:00.000Z",
         "overview": "A camping trip with Preston goes very wrong when he won’t let them use Mojo’s tops. But camping Preston’s way soon starts a fire. It’s Mojo and Bo to the rescue!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/39/w780.jpg",
-        "moviedb_id": 6687124
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gKJ2eAEJlpvbFnjCsaRPxTshYK7.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:40",
         "title": "Nine-Legged Bill",
+        "released": "2025-10-13",
         "season": 1,
         "episode": 40,
-        "number": 40,
-        "released": "2025-10-13T00:00:00.000Z",
         "overview": "Cap’n Gail’s tall tale of a nine-legged octopus in Lake Swoppiton has everyone panicking. But Mojo and Bo wonder: is the story real, or is Cap’n Gail up to something?",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/40/w780.jpg",
-        "moviedb_id": 6687125
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cVLtCKRyABP9Q7MBdccji9xPh2.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:41",
         "title": "Pizzas Away",
+        "released": "2025-10-14",
         "season": 1,
         "episode": 41,
-        "number": 41,
-        "released": "2025-10-14T00:00:00.000Z",
         "overview": "Mojo needs to deliver a pizza to a very hard-to-reach island, but some stubborn seabirds have their eye on the pizza. Will Mojo have to go supersonic to get past them?",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/41/w780.jpg",
-        "moviedb_id": 6687126
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dyEa2fWOVRaGXTK9cRayi2CLMJh.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:42",
         "title": "Piggy in the Riddle",
+        "released": "2025-10-15",
         "season": 1,
         "episode": 42,
-        "number": 42,
-        "released": "2025-10-15T00:00:00.000Z",
         "overview": "Mojo and Bo need to get Felix, Dot and Nan’s giant pie across the lake at once. But Felix wants the pie, and Dot wants Felix. It will take some creative puzzle-solving!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/42/w780.jpg",
-        "moviedb_id": 6687127
+        "thumbnail": "https://image.tmdb.org/t/p/w500/358OVyZx9PuthzO6vhZG2iiLYZH.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:43",
         "title": "It Came from Planet Boogie",
+        "released": "2025-10-16",
         "season": 1,
         "episode": 43,
-        "number": 43,
-        "released": "2025-10-16T00:00:00.000Z",
         "overview": "Mojo and Bo need to move a crashed meteor. But every time Mojo goes near the big rock, moving turns to grooving. How can you move a meteor if you can’t stop dancing?",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/43/w780.jpg",
-        "moviedb_id": 6687128
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zeMWUCnNT1KoIOSwG7MrwWm8ZbM.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:44",
         "title": "Breakdown Bryan",
+        "released": "2025-10-17",
         "season": 1,
         "episode": 44,
-        "number": 44,
-        "released": "2025-10-17T00:00:00.000Z",
         "overview": "Bryan the ferry can’t shut his engine off, so he’s speeding out of control around the lake. How will Mojo and Bo get aboard to take control and steer Bryan to safety?",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/44/w780.jpg",
-        "moviedb_id": 6687129
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ncRkKepMkq8ggdFMdS9F4akQmxP.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:45",
         "title": "The Sticky Sauce Situation",
+        "released": "2025-10-20",
         "season": 1,
         "episode": 45,
-        "number": 45,
-        "released": "2025-10-20T00:00:00.000Z",
         "overview": "Fabio’s yummy new sauce is so sticky that he gets stuck to Mojo’s bonnet. They have to do everything together until Bo figures out how to ‘unsticky’ that sauce!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/45/w780.jpg",
-        "moviedb_id": 6687130
+        "thumbnail": "https://image.tmdb.org/t/p/w500/20NNpxwJOcGdqoZ4li9kxXduFew.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:46",
         "title": "Supersecret Swoptops",
+        "released": "2025-10-21",
         "season": 1,
         "episode": 46,
-        "number": 46,
-        "released": "2025-10-21T00:00:00.000Z",
         "overview": "It’s secret agent time when Mojo and Bo think Didi the tractor is up to something fishy. But can the two supersecret spies follow her without being spotted?",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/46/w780.jpg",
-        "moviedb_id": 6687131
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ffg9H6tdl5M79HtayPvq2v5p4do.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:47",
         "title": "Ludwig the Lady",
+        "released": "2025-10-22",
         "season": 1,
         "episode": 47,
-        "number": 47,
-        "released": "2025-10-22T00:00:00.000Z",
         "overview": "Jackson’s big, blue chicken-thing, Ludwig, is going to lay an egg. And it’s up to Mojo and Bo to carry the big bird across dangerous roads to Preston’s egg-hatching shed!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/47/w780.jpg",
-        "moviedb_id": 6687132
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vdXivL37fHYe5ArbIyT02Xi8pHa.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:48",
         "title": "Hide-and-Seek",
+        "released": "2025-10-23",
         "season": 1,
         "episode": 48,
-        "number": 48,
-        "released": "2025-10-23T00:00:00.000Z",
         "overview": "Everyone wants to win Swoppiton’s hide-and-seek tournament. But Mojo and Bo accidentally break the prize. They need to put it back together without the seeker spotting them!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/48/w780.jpg",
-        "moviedb_id": 6687133
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tQ6avmXKqrwj0OTZy87us8aosdC.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:49",
         "title": "Rock-a-Bye Bo",
+        "released": "2025-10-24",
         "season": 1,
         "episode": 49,
-        "number": 49,
-        "released": "2025-10-24T00:00:00.000Z",
         "overview": "Bo is tired and falls asleep in the middle of hunting for Fabio’s lost inflatable fruit. It’s up to Mojo to finish the job - without waking up poor, exhausted Bo!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/49/w780.jpg",
-        "moviedb_id": 6687134
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xXvPv0iSNZ6one34jHyLN6F7IqZ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:50",
         "title": "Dino Dig",
+        "released": "2025-10-27",
         "season": 1,
         "episode": 50,
-        "number": 50,
-        "released": "2025-10-27T00:00:00.000Z",
         "overview": "Mojo’s got the perfect top for digging up the bones of a Swoppitus Rex. But could an actual dinosaur still be alive under Jackson’s field, or is it a case of mistaken identity?",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/50/w780.jpg",
-        "moviedb_id": 6687135
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t0rC1RZfQh3zk0cMLB98hoFWcj8.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:51",
         "title": "Ice Cream Float",
+        "released": "2025-10-28",
         "season": 1,
         "episode": 51,
-        "number": 51,
-        "released": "2025-10-28T00:00:00.000Z",
         "overview": "Betty’s new ice cream flavour is so light, it makes everybody in town float in the air. How will Mojo and Bo get everyone’s feet back on the ground? By floating up there with them!",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/51/w780.jpg",
-        "moviedb_id": 6687136
+        "thumbnail": "https://image.tmdb.org/t/p/w500/782e3MqqjEF6lERnRi2yzJSkbuE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt33781802:1:52",
         "title": "Who Duggit?",
+        "released": "2025-10-29",
         "season": 1,
         "episode": 52,
-        "number": 52,
-        "released": "2025-10-29T00:00:00.000Z",
         "overview": "A mystery is afoot! Somebody’s been digging up and running off with Jackson’s giant vegetables. Detectives Mojo and Bo must follow the clues to the cagey culprit.",
-        "thumbnail": "https://episodes.metahub.space/tt33781802/1/52/w780.jpg",
-        "moviedb_id": 6687137
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i4sPRD9uVBUZy9Vmwd6erwjkFLc.jpg",
+        "runtime": 11
       }
     ]
   }

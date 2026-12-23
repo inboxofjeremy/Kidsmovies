@@ -17,677 +17,1295 @@
     "imdb": "tt27568682",
     "tmdb_id": "212321",
     "tvdb_id": "425855",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Pink, Blue, Yellow, Orange and Green explore their surroundings and learn about the world around them, each other and themselves through play.",
+        "air_date": "2021-12-01",
+        "episode_count": 21,
+        "poster_path": "/rOuFf2FskMAs234GY3Wc24dG6tx.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Pink, Blue, Yellow, Orange and Green explore their surroundings and learn about the world around them, each other and themselves through play.",
+        "air_date": "2023-06-30",
+        "episode_count": 20,
+        "poster_path": "/rOuFf2FskMAs234GY3Wc24dG6tx.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "Pink, Blue, Yellow, Orange and Green explore their surroundings and learn about the world around them, each other and themselves through play.",
+        "air_date": "2025-08-21",
+        "episode_count": 20,
+        "poster_path": "/rBQlo9vAFwATKNCARMbhCEjNMAx.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4006312,
+        "name": "Boing",
+        "overview": "The Very Small Creatures take it in turns to 'spring' off the end of a ruler, but Blue is feeling nervous. Can Blue's friends help them make the leap?",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 3,
+        "still_path": "/4nnSeI9XZTn1YG953kVrdURMuFR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006487,
+        "name": "Hide and Seek",
+        "overview": "The Very Small Creatures play a game of Hide & Seek. Who will stay hidden the longest and win the game?",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 3,
+        "still_path": "/snQvpZthZ6eNdUdK7TgEuHGZXky.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006490,
+        "name": "Sleeping Bunnies",
+        "overview": "The Very Small Creatures play a game of Hide & Seek. Who will stay hidden the longest and win the game?",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 3,
+        "still_path": "/2IpteRJ5jFTl2YdsWdd8o3VqQjj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006491,
+        "name": "Seesaw",
+        "overview": "The Very Small Creatures find a seesaw! When they all get on it at once, they must work out how everyone can enjoy it... without anyone falling off!",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 3,
+        "still_path": "/epsdkE0Vwdcm7PPBujZJqqo1oD5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006494,
+        "name": "Light Show",
+        "overview": "The Very Small Creatures discover a torch! They explore making shadows, but what will happen when Yellow brings something big close to the light?",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 3,
+        "still_path": "/bue7HUzqBM0H3gHdtbgQLnhKBz8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006496,
+        "name": "Special Ball",
+        "overview": "While playing football with their friends, Green spots an extra special looking ball, and decides to not share this new toy with the others.",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 3,
+        "still_path": "/bRZjfiKX0vnIt5LckMQx83maX23.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006498,
+        "name": "Ouchy",
+        "overview": "Poor Orange hurts themselves, so Pink, Blue, Green and Yellow try their best to find ways to make Orange feel better.",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 3,
+        "still_path": "/jWmcNb4X6GxYzyZhtPohQLr1DuF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006500,
+        "name": "Colourful Puddles",
+        "overview": "The Very Small Creatures find some puddles of paint left on the floor and start to splat, slide and skip, making some very interesting pictures.",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 3,
+        "still_path": "/2a0kQkVU7WlOTcCASmktIOokLHV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006503,
+        "name": "Bouncy",
+        "overview": "The Very Small Creatures find a toy bunny rabbit. They bounce up and down on the bunny's belly, but what will happen when one of them falls off?",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 3,
+        "still_path": "/cNGaB2e50hIsn9kFQCwNY84xKBG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006504,
+        "name": "Boo!",
+        "overview": "The Very Small Creatures find a home-made egg box monster! As Blue, Orange and Green jump inside, they see an opportunity to play a prank on Yellow and Pink.",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 3,
+        "still_path": "/zhlqgsMUS6uAKM6MsFdD6OLeFh8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006505,
+        "name": "Floaty",
+        "overview": "A mysterious round object floats across to the Very Small Creatures. What could it be?",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 3,
+        "still_path": "/1nnZK8pYWTWwjPOonPL3Az8CHpX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006507,
+        "name": "Noisy",
+        "overview": "Blue finds some panpipes and starts to play a tune. When the others hear, they join in with their own instruments, but it all gets too noisy for Blue!",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 3,
+        "still_path": "/hF8xDpgzedzCAHU0HLPqUkMfAL1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006508,
+        "name": "Sorted",
+        "overview": "The Very Small Creatures find themselves amongst a lot of mess! Together they tidy up while having a lot of fun... enjoying an all-important snack in the process.",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 3,
+        "still_path": "/rLkhWqvuBNLtfZG8X90IUIaNDlN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006509,
+        "name": "Hiccups",
+        "overview": "Orange takes a sip from a water bottle and then suddenly makes a curious and funny sound - a hiccup!",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 3,
+        "still_path": "/4ajK384c1WYND4VE8kaMweJFPf3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006510,
+        "name": "Dressing Up",
+        "overview": "After finding some crafty objects, the Very Small Creatures get dressed up in their funniest fancy dress and put on a little show.",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 3,
+        "still_path": "/zQfUXzjrWlnPtOmj7mpqgIEDnio.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006511,
+        "name": "Very Small Patterns",
+        "overview": "When the Very Small Creatures find a piece of paper decorated with interesting paint shapes and patterns, they soon realise they can paint too!",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 3,
+        "still_path": "/6FFee0mfyJwRamN65sNx6ek2iIc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006512,
+        "name": "Autumn Leaves",
+        "overview": "It is autumn, and the Very Small Creatures have fun discovering the season's most interesting offerings!",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 3,
+        "still_path": "/2qwd1klrGrimds9dooZFglHMrmo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006513,
+        "name": "Funny Mirrors",
+        "overview": "The Very Small Creatures discover their reflection. They set off to find more objects that reflect, but one in particular makes them look very odd!",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 3,
+        "still_path": "/hbDmlvtUVNmiR7sxSz44Dmkuw6g.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006514,
+        "name": "Sticky",
+        "overview": "Yellow chases the other Very Small Creatures with a tickly feather, right into a blob of glue where they all become stuck! Can Yellow come up with a clever idea to rescue them?",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 3,
+        "still_path": "/6PiijwJiBbaZTtbo0SgF0b2wCSH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006515,
+        "name": "Moo",
+        "overview": "Yellow chases the other Very Small Creatures with a tickly feather, right into a blob of glue where they all become stuck! Can Yellow come up with a clever idea to rescue them?",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 3,
+        "still_path": "/9scMClGykdakdbDBWvZCcwTjK8a.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4006516,
+        "name": "A Very Small Christmas",
+        "overview": "It's Christmas time and the Very Small Creatures have lots of fun playing under the Christmas tree when they find a new friend, the Very Small Sprout.",
+        "air_date": "2021-12-19",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 3,
+        "still_path": "/5uiYG2n3bIvxPQTg7hXhxfjvQGq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041410,
+        "name": "Squeeze",
+        "overview": "When Blue shows Yellow and Green how they can change shape by squeezing through a wooden shape sorter, Green and Yellow are quick to join in the fun!",
+        "air_date": "2023-06-30",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 3,
+        "still_path": "/5l0j4Tgu5QCgrhXLCWVCAA7JLhJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041411,
+        "name": "Hurdles",
+        "overview": "When the Very Small Creatures discover an obstacle course made from crayons and blocks, they each find their own way of working through the hurdles.",
+        "air_date": "2023-07-01",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 3,
+        "still_path": "/610NElyMCVAO7ApE3GaSYLGFxGG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041412,
+        "name": "Sweet and Sour",
+        "overview": "When the Very Small Creatures discover a plate of fruit, they learn everyone's tastes are different. Green certainly wasn't ready for the sour lemon!",
+        "air_date": "2023-07-02",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 3,
+        "still_path": "/nlcaHwaSgRqgNLoY5EaGdxqIUJ2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041413,
+        "name": "The Farm",
+        "overview": "Oh no! Blue is sleeping on one of the carrots that were meant for the toy animals at the farm! Can Yellow and Orange retrieve it without waking Blue?",
+        "air_date": "2023-07-03",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 3,
+        "still_path": "/aGURFh55tB5o9kPxdNpBITmay1l.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041414,
+        "name": "Popstars",
+        "overview": "After finding a toy microphone, each of The Very Small Creatures sing their own unique solo. But what happens if they combine their styles?",
+        "air_date": "2023-07-04",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 3,
+        "still_path": "/8Bjz3VOdJz88xI02tLoxzFNPdkx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041415,
+        "name": "Rolling",
+        "overview": "After accidentally bumping into a ball and watching it roll, the Very Small Creatures try rolling across the mats, but Orange keeps rolling in circles!",
+        "air_date": "2023-07-05",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 3,
+        "still_path": "/w6yk5zXxFVgPGFKr2TfIJOYKw9Y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041416,
+        "name": "Treasure Hunt",
+        "overview": "Orange finds a treasure map! Carefully following the instructions, Orange seeks out Blue, Green, Pink, Yellow and some very exciting treasure!",
+        "air_date": "2023-07-06",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 3,
+        "still_path": "/q51lMADi1DTe0dzDLwetz4cjBlC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041417,
+        "name": "Doodles",
+        "overview": "The Very Small Creatures are doodling on a chalk board when Blue's imagination brings their drawings to life, including a fire-breathing dragon!",
+        "air_date": "2023-07-07",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 3,
+        "still_path": "/81Vd7ROo6BzHpuJRPwWcJ9iPEum.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041418,
+        "name": "Meow Maze",
+        "overview": "When the Very Small Creatures discover a maze, Blue gets lost! Can Blue listen carefully to his friends' meows and find a way through the maze?",
+        "air_date": "2023-07-08",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 3,
+        "still_path": "/yWNzaEwSBU01JEctLI4tisd8euK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041419,
+        "name": "Balance Beam",
+        "overview": "The Very Small Creatures discover a balance beam. Pink keeps losing their balance, but will they be able to get to the end with a little help?",
+        "air_date": "2023-07-09",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 3,
+        "still_path": "/fihXRdMVI1xcDS36oIWABgiJG7W.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041420,
+        "name": "Hot and Cold",
+        "overview": "The Creatures find a tray of ice cubes and quickly discover it's very cold. To warm up, they each pop on some woolly accessories.",
+        "air_date": "2023-10-02",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 3,
+        "still_path": "/nxTc31LIkfbQTutdJ0gLCyS6qii.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041421,
+        "name": "Echo Echo Echo",
+        "overview": "Pink discovers a tunnel that echoes when they make sounds! When this spooks Green, the rest of the Very Small Creatures are quick to comfort them.",
+        "air_date": "2023-10-03",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 3,
+        "still_path": "/8WWlwzenNa7PAikQ6gD6J6fck7Z.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041422,
+        "name": "Slide",
+        "overview": "The Very Small Creatures have found a slide to play on! Yellow is having so much fun that they forget to let Blue have their turn.",
+        "air_date": "2023-10-04",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 3,
+        "still_path": "/lxRlc0iZ2h6I3q4Iyxeg7wpIhFN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041423,
+        "name": "Snappy Happy",
+        "overview": "When the Very Small Creatures find a camera, they discover that they can take funny pictures!",
+        "air_date": "2023-10-05",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 3,
+        "still_path": "/iPF87B4hKrld3zD61M6jfX9FU3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041424,
+        "name": "Choo Choo",
+        "overview": "On a train journey around the playroom, the Very Small Creatures discover a piece of the track is missing up ahead. Uh-oh!",
+        "air_date": "2023-10-06",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 3,
+        "still_path": "/p0KtSVbxslY2w8wI2d9rJaICFc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041425,
+        "name": "Musical Statues",
+        "overview": "The Very Small Creatures are playing and dancing along to the music. When it's time to pause the song, everyone must stop dancing and stay still.",
+        "air_date": "2023-10-07",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 3,
+        "still_path": "/75RS761IB6qjHBAJubJqQfn9Xkt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041426,
+        "name": "Blast Off!",
+        "overview": "When the Very Small Creatures find a rocket, they blast off to a never-before-seen place with lots to do and explore!",
+        "air_date": "2023-10-08",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 3,
+        "still_path": "/ayjfJLfXg2vo5emHi8bDhThqHQn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041427,
+        "name": "Small, Medium, Large",
+        "overview": "Green finds a new game with different-sized holes to fit different-sized carrots.",
+        "air_date": "2023-10-09",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 3,
+        "still_path": "/sVizKXmZTcGHbYeJA4b4uYeNdvN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041428,
+        "name": "Lava",
+        "overview": "Pink starts a game where the Very Small Creatures can't touch the floor because it's lava!",
+        "air_date": "2023-10-10",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 3,
+        "still_path": "/kkhTy0RlqguimYDDm1GiIX3EGJy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5041429,
+        "name": "Very Sneaky Creatures",
+        "overview": "The Very Small Creatures are playing a game! Orange is trapped in a pen and the others must sneak past Pink to free Orange.",
+        "air_date": "2023-10-11",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 3,
+        "still_path": "/reJsyJsvOclxu1k9auVu4lfFKKI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6491682,
+        "name": "Five in the Bed",
+        "overview": "The gang play a game and roll out of bed. But Pink soon feels lonely without them and wants everyone to come back.",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491683,
+        "name": "Bang!",
+        "overview": "The fireworks are too loud for Blue, so Orange invents a clever way to soften the noise. Soon, Blue is able to watch the colourful display with their friends",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491685,
+        "name": "Very Small Presents",
+        "overview": "Orange loves wrapping gifts. But when their tape runs out, their friends surprise them with a special present of their own.",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491686,
+        "name": "Huff and Puff",
+        "overview": "During a game of Three Little Pigs, Green searches for the perfect hiding spot that is strong enough to survive Pink's big, dramatic \"huffing and puffing.\"",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491688,
+        "name": "Where Gone?",
+        "overview": "After finding an interesting hole in the side of a wooden box, Green searches the playroom for things to post through the hole.",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491691,
+        "name": "Splats",
+        "overview": "The craft box is open, and the Very Small Creatures are busy getting creative. But Green lands on Blue's painting with a big splat!",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491694,
+        "name": "Storytime",
+        "overview": "After reading Goldilocks, Orange puts on a dramatic retelling, delighting friends with their acting - until they realise performing is hard work!",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491695,
+        "name": "Tower",
+        "overview": "Yellow builds a tower so tall that they can't reach to finish it. Everyone else is too busy, so Yellow must work out how to place the final block themselves.",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491696,
+        "name": "Silly Sea",
+        "overview": "Orange dislikes the feel of spaghetti plasticine. But with Pirate Pink's clever idea, they join in the game without touching it and earn some treasure!",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491697,
+        "name": "Lights Out",
+        "overview": "When the lights go out, Blue feels scared. The Very Small Creatures create gentle, glowing comforts so Blue can fall asleep feeling safe and happy.",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491700,
+        "name": "Spooky",
+        "overview": "Dressed as a bunny, Pink bounces into a spooky surprise! But when they try to share it, their friends get scared and run away before seeing what it is.",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491701,
+        "name": "Plink Plonk",
+        "overview": "Yellow finds a xylophone with a missing note and searches everywhere for a fix. With help from their friends, they invent a fun new way to make music.",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491705,
+        "name": "Pass the Parcel",
+        "overview": "It's time for a game of Pass the Parcel! Blue really wants the music to stop on them. Will they get a turn before the last layer is unwrapped?",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491707,
+        "name": "Colours",
+        "overview": "The Very Small Creatures are having fun splashing about in paint, but when Yellow mixes two colours together, something amazing happens - a brand-new colour appears!",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491708,
+        "name": "Party Bag",
+        "overview": "A springy monster toy sends the friends flying high. Green watches closely, waiting for just the right moment to take their perfect turn.",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 15,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491709,
+        "name": "Cafe",
+        "overview": "Café: Pink loves pretending to be a café owner. But they're so busy playing that they forget to actually listen to their friends' real orders!",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 16,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491710,
+        "name": "Nutcracker",
+        "overview": "Blue finds a Nutcracker toy with a moving mouth. The friends take turns feeding it pretend treats and making up stories about its magical powers.",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 17,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491711,
+        "name": "Flag",
+        "overview": "While building dens, Pink and Orange discover a sparkly flag. They must whether to share it or choose who will get to keep it forever.",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 18,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491712,
+        "name": "Food Art",
+        "overview": "Yellow doesn't want to try the piece of fruit on their plate. What can Green, Blue, Orange and Pink do to encourage Yellow to explore new foods?",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 19,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6491713,
+        "name": "Carnival",
+        "overview": "Green's drumming inspires everyone to grab instruments. Together, they create a joyful, noisy carnival that fills the whole playroom.",
+        "air_date": "2025-08-21",
+        "season_number": 3,
+        "episode_number": 20,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt27568682:1:1",
         "title": "Boing",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-12-01T00:00:00.000Z",
         "overview": "The Very Small Creatures take it in turns to 'spring' off the end of a ruler, but Blue is feeling nervous. Can Blue's friends help them make the leap?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/1/w780.jpg",
-        "moviedb_id": 4006312
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4nnSeI9XZTn1YG953kVrdURMuFR.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:2",
         "title": "Hide and Seek",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-12-01T00:00:01.000Z",
         "overview": "The Very Small Creatures play a game of Hide & Seek. Who will stay hidden the longest and win the game?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/2/w780.jpg",
-        "moviedb_id": 4006487
+        "thumbnail": "https://image.tmdb.org/t/p/w500/snQvpZthZ6eNdUdK7TgEuHGZXky.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:3",
         "title": "Sleeping Bunnies",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2021-12-01T00:00:02.000Z",
         "overview": "The Very Small Creatures play a game of Hide & Seek. Who will stay hidden the longest and win the game?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/3/w780.jpg",
-        "moviedb_id": 4006490
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2IpteRJ5jFTl2YdsWdd8o3VqQjj.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:4",
         "title": "Seesaw",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2021-12-01T00:00:03.000Z",
         "overview": "The Very Small Creatures find a seesaw! When they all get on it at once, they must work out how everyone can enjoy it... without anyone falling off!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/4/w780.jpg",
-        "moviedb_id": 4006491
+        "thumbnail": "https://image.tmdb.org/t/p/w500/epsdkE0Vwdcm7PPBujZJqqo1oD5.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:5",
         "title": "Light Show",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2021-12-01T00:00:04.000Z",
         "overview": "The Very Small Creatures discover a torch! They explore making shadows, but what will happen when Yellow brings something big close to the light?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/5/w780.jpg",
-        "moviedb_id": 4006494
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bue7HUzqBM0H3gHdtbgQLnhKBz8.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:6",
         "title": "Special Ball",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2021-12-01T00:00:05.000Z",
         "overview": "While playing football with their friends, Green spots an extra special looking ball, and decides to not share this new toy with the others.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/6/w780.jpg",
-        "moviedb_id": 4006496
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bRZjfiKX0vnIt5LckMQx83maX23.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:7",
         "title": "Ouchy",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2021-12-01T00:00:06.000Z",
         "overview": "Poor Orange hurts themselves, so Pink, Blue, Green and Yellow try their best to find ways to make Orange feel better.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/7/w780.jpg",
-        "moviedb_id": 4006498
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jWmcNb4X6GxYzyZhtPohQLr1DuF.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:8",
         "title": "Colourful Puddles",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2021-12-01T00:00:07.000Z",
         "overview": "The Very Small Creatures find some puddles of paint left on the floor and start to splat, slide and skip, making some very interesting pictures.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/8/w780.jpg",
-        "moviedb_id": 4006500
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2a0kQkVU7WlOTcCASmktIOokLHV.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:9",
         "title": "Bouncy",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2021-12-01T00:00:08.000Z",
         "overview": "The Very Small Creatures find a toy bunny rabbit. They bounce up and down on the bunny's belly, but what will happen when one of them falls off?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/9/w780.jpg",
-        "moviedb_id": 4006503
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cNGaB2e50hIsn9kFQCwNY84xKBG.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:10",
         "title": "Boo!",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2021-12-01T00:00:09.000Z",
         "overview": "The Very Small Creatures find a home-made egg box monster! As Blue, Orange and Green jump inside, they see an opportunity to play a prank on Yellow and Pink.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/10/w780.jpg",
-        "moviedb_id": 4006504
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zhlqgsMUS6uAKM6MsFdD6OLeFh8.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:11",
         "title": "Floaty",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2021-12-01T00:00:10.000Z",
         "overview": "A mysterious round object floats across to the Very Small Creatures. What could it be?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/11/w780.jpg",
-        "moviedb_id": 4006505
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1nnZK8pYWTWwjPOonPL3Az8CHpX.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:12",
         "title": "Noisy",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2021-12-01T00:00:11.000Z",
         "overview": "Blue finds some panpipes and starts to play a tune. When the others hear, they join in with their own instruments, but it all gets too noisy for Blue!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/12/w780.jpg",
-        "moviedb_id": 4006507
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hF8xDpgzedzCAHU0HLPqUkMfAL1.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:13",
         "title": "Sorted",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2021-12-01T00:00:12.000Z",
         "overview": "The Very Small Creatures find themselves amongst a lot of mess! Together they tidy up while having a lot of fun... enjoying an all-important snack in the process.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/13/w780.jpg",
-        "moviedb_id": 4006508
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rLkhWqvuBNLtfZG8X90IUIaNDlN.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:14",
         "title": "Hiccups",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2021-12-01T00:00:13.000Z",
         "overview": "Orange takes a sip from a water bottle and then suddenly makes a curious and funny sound - a hiccup!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/14/w780.jpg",
-        "moviedb_id": 4006509
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4ajK384c1WYND4VE8kaMweJFPf3.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:15",
         "title": "Dressing Up",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2021-12-01T00:00:14.000Z",
         "overview": "After finding some crafty objects, the Very Small Creatures get dressed up in their funniest fancy dress and put on a little show.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/15/w780.jpg",
-        "moviedb_id": 4006510
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zQfUXzjrWlnPtOmj7mpqgIEDnio.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:16",
         "title": "Very Small Patterns",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2021-12-01T00:00:15.000Z",
         "overview": "When the Very Small Creatures find a piece of paper decorated with interesting paint shapes and patterns, they soon realise they can paint too!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/16/w780.jpg",
-        "moviedb_id": 4006511
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6FFee0mfyJwRamN65sNx6ek2iIc.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:17",
         "title": "Autumn Leaves",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2021-12-01T00:00:16.000Z",
         "overview": "It is autumn, and the Very Small Creatures have fun discovering the season's most interesting offerings!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/17/w780.jpg",
-        "moviedb_id": 4006512
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2qwd1klrGrimds9dooZFglHMrmo.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:18",
         "title": "Funny Mirrors",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2021-12-01T00:00:17.000Z",
         "overview": "The Very Small Creatures discover their reflection. They set off to find more objects that reflect, but one in particular makes them look very odd!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/18/w780.jpg",
-        "moviedb_id": 4006513
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hbDmlvtUVNmiR7sxSz44Dmkuw6g.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:19",
         "title": "Sticky",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2021-12-01T00:00:18.000Z",
         "overview": "Yellow chases the other Very Small Creatures with a tickly feather, right into a blob of glue where they all become stuck! Can Yellow come up with a clever idea to rescue them?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/19/w780.jpg",
-        "moviedb_id": 4006514
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6PiijwJiBbaZTtbo0SgF0b2wCSH.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:20",
         "title": "Moo",
+        "released": "2021-12-01",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2021-12-01T00:00:19.000Z",
         "overview": "Yellow chases the other Very Small Creatures with a tickly feather, right into a blob of glue where they all become stuck! Can Yellow come up with a clever idea to rescue them?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/20/w780.jpg",
-        "moviedb_id": 4006515
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9scMClGykdakdbDBWvZCcwTjK8a.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:1:21",
         "title": "A Very Small Christmas",
+        "released": "2021-12-19",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2021-12-19T00:00:00.000Z",
         "overview": "It's Christmas time and the Very Small Creatures have lots of fun playing under the Christmas tree when they find a new friend, the Very Small Sprout.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/1/21/w780.jpg",
-        "moviedb_id": 4006516
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5uiYG2n3bIvxPQTg7hXhxfjvQGq.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:1",
         "title": "Squeeze",
+        "released": "2023-06-30",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-06-30T00:00:00.000Z",
         "overview": "When Blue shows Yellow and Green how they can change shape by squeezing through a wooden shape sorter, Green and Yellow are quick to join in the fun!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/1/w780.jpg",
-        "moviedb_id": 5041410
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5l0j4Tgu5QCgrhXLCWVCAA7JLhJ.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:2",
         "title": "Hurdles",
+        "released": "2023-07-01",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-07-01T00:00:00.000Z",
         "overview": "When the Very Small Creatures discover an obstacle course made from crayons and blocks, they each find their own way of working through the hurdles.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/2/w780.jpg",
-        "moviedb_id": 5041411
+        "thumbnail": "https://image.tmdb.org/t/p/w500/610NElyMCVAO7ApE3GaSYLGFxGG.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:3",
         "title": "Sweet and Sour",
+        "released": "2023-07-02",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-07-02T00:00:00.000Z",
         "overview": "When the Very Small Creatures discover a plate of fruit, they learn everyone's tastes are different. Green certainly wasn't ready for the sour lemon!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/3/w780.jpg",
-        "moviedb_id": 5041412
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nlcaHwaSgRqgNLoY5EaGdxqIUJ2.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:4",
         "title": "The Farm",
+        "released": "2023-07-03",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-07-03T00:00:00.000Z",
         "overview": "Oh no! Blue is sleeping on one of the carrots that were meant for the toy animals at the farm! Can Yellow and Orange retrieve it without waking Blue?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/4/w780.jpg",
-        "moviedb_id": 5041413
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aGURFh55tB5o9kPxdNpBITmay1l.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:5",
         "title": "Popstars",
+        "released": "2023-07-04",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-07-04T00:00:00.000Z",
         "overview": "After finding a toy microphone, each of The Very Small Creatures sing their own unique solo. But what happens if they combine their styles?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/5/w780.jpg",
-        "moviedb_id": 5041414
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8Bjz3VOdJz88xI02tLoxzFNPdkx.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:6",
         "title": "Rolling",
+        "released": "2023-07-05",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-07-05T00:00:00.000Z",
         "overview": "After accidentally bumping into a ball and watching it roll, the Very Small Creatures try rolling across the mats, but Orange keeps rolling in circles!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/6/w780.jpg",
-        "moviedb_id": 5041415
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w6yk5zXxFVgPGFKr2TfIJOYKw9Y.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:7",
         "title": "Treasure Hunt",
+        "released": "2023-07-06",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-07-06T00:00:00.000Z",
         "overview": "Orange finds a treasure map! Carefully following the instructions, Orange seeks out Blue, Green, Pink, Yellow and some very exciting treasure!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/7/w780.jpg",
-        "moviedb_id": 5041416
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q51lMADi1DTe0dzDLwetz4cjBlC.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:8",
         "title": "Doodles",
+        "released": "2023-07-07",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-07-07T00:00:00.000Z",
         "overview": "The Very Small Creatures are doodling on a chalk board when Blue's imagination brings their drawings to life, including a fire-breathing dragon!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/8/w780.jpg",
-        "moviedb_id": 5041417
+        "thumbnail": "https://image.tmdb.org/t/p/w500/81Vd7ROo6BzHpuJRPwWcJ9iPEum.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:9",
         "title": "Meow Maze",
+        "released": "2023-07-08",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2023-07-08T00:00:00.000Z",
         "overview": "When the Very Small Creatures discover a maze, Blue gets lost! Can Blue listen carefully to his friends' meows and find a way through the maze?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/9/w780.jpg",
-        "moviedb_id": 5041418
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yWNzaEwSBU01JEctLI4tisd8euK.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:10",
         "title": "Balance Beam",
+        "released": "2023-07-09",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2023-07-09T00:00:00.000Z",
         "overview": "The Very Small Creatures discover a balance beam. Pink keeps losing their balance, but will they be able to get to the end with a little help?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/10/w780.jpg",
-        "moviedb_id": 5041419
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fihXRdMVI1xcDS36oIWABgiJG7W.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:11",
         "title": "Hot and Cold",
+        "released": "2023-10-02",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2023-10-02T00:00:00.000Z",
         "overview": "The Creatures find a tray of ice cubes and quickly discover it's very cold. To warm up, they each pop on some woolly accessories.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/11/w780.jpg",
-        "moviedb_id": 5041420
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nxTc31LIkfbQTutdJ0gLCyS6qii.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:12",
         "title": "Echo Echo Echo",
+        "released": "2023-10-03",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2023-10-03T00:00:00.000Z",
         "overview": "Pink discovers a tunnel that echoes when they make sounds! When this spooks Green, the rest of the Very Small Creatures are quick to comfort them.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/12/w780.jpg",
-        "moviedb_id": 5041421
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8WWlwzenNa7PAikQ6gD6J6fck7Z.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:13",
         "title": "Slide",
+        "released": "2023-10-04",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2023-10-04T00:00:00.000Z",
         "overview": "The Very Small Creatures have found a slide to play on! Yellow is having so much fun that they forget to let Blue have their turn.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/13/w780.jpg",
-        "moviedb_id": 5041422
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lxRlc0iZ2h6I3q4Iyxeg7wpIhFN.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:14",
         "title": "Snappy Happy",
+        "released": "2023-10-05",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2023-10-05T00:00:00.000Z",
         "overview": "When the Very Small Creatures find a camera, they discover that they can take funny pictures!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/14/w780.jpg",
-        "moviedb_id": 5041423
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iPF87B4hKrld3zD61M6jfX9FU3.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:15",
         "title": "Choo Choo",
+        "released": "2023-10-06",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2023-10-06T00:00:00.000Z",
         "overview": "On a train journey around the playroom, the Very Small Creatures discover a piece of the track is missing up ahead. Uh-oh!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/15/w780.jpg",
-        "moviedb_id": 5041424
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p0KtSVbxslY2w8wI2d9rJaICFc.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:16",
         "title": "Musical Statues",
+        "released": "2023-10-07",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2023-10-07T00:00:00.000Z",
         "overview": "The Very Small Creatures are playing and dancing along to the music. When it's time to pause the song, everyone must stop dancing and stay still.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/16/w780.jpg",
-        "moviedb_id": 5041425
+        "thumbnail": "https://image.tmdb.org/t/p/w500/75RS761IB6qjHBAJubJqQfn9Xkt.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:17",
         "title": "Blast Off!",
+        "released": "2023-10-08",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2023-10-08T00:00:00.000Z",
         "overview": "When the Very Small Creatures find a rocket, they blast off to a never-before-seen place with lots to do and explore!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/17/w780.jpg",
-        "moviedb_id": 5041426
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ayjfJLfXg2vo5emHi8bDhThqHQn.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:18",
         "title": "Small, Medium, Large",
+        "released": "2023-10-09",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2023-10-09T00:00:00.000Z",
         "overview": "Green finds a new game with different-sized holes to fit different-sized carrots.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/18/w780.jpg",
-        "moviedb_id": 5041427
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sVizKXmZTcGHbYeJA4b4uYeNdvN.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:19",
         "title": "Lava",
+        "released": "2023-10-10",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2023-10-10T00:00:00.000Z",
         "overview": "Pink starts a game where the Very Small Creatures can't touch the floor because it's lava!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/19/w780.jpg",
-        "moviedb_id": 5041428
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kkhTy0RlqguimYDDm1GiIX3EGJy.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:2:20",
         "title": "Very Sneaky Creatures",
+        "released": "2023-10-11",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2023-10-11T00:00:00.000Z",
         "overview": "The Very Small Creatures are playing a game! Orange is trapped in a pen and the others must sneak past Pink to free Orange.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/2/20/w780.jpg",
-        "moviedb_id": 5041429
+        "thumbnail": "https://image.tmdb.org/t/p/w500/reJsyJsvOclxu1k9auVu4lfFKKI.jpg",
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:1",
         "title": "Five in the Bed",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2025-08-21T00:00:00.000Z",
         "overview": "The gang play a game and roll out of bed. But Pink soon feels lonely without them and wants everyone to come back.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/1/w780.jpg",
-        "moviedb_id": 6491682
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:2",
         "title": "Bang!",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2025-08-21T00:00:01.000Z",
         "overview": "The fireworks are too loud for Blue, so Orange invents a clever way to soften the noise. Soon, Blue is able to watch the colourful display with their friends",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/2/w780.jpg",
-        "moviedb_id": 6491683
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:3",
         "title": "Very Small Presents",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2025-08-21T00:00:02.000Z",
         "overview": "Orange loves wrapping gifts. But when their tape runs out, their friends surprise them with a special present of their own.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/3/w780.jpg",
-        "moviedb_id": 6491685
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:4",
         "title": "Huff and Puff",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2025-08-21T00:00:03.000Z",
         "overview": "During a game of Three Little Pigs, Green searches for the perfect hiding spot that is strong enough to survive Pink's big, dramatic \"huffing and puffing.\"",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/4/w780.jpg",
-        "moviedb_id": 6491686
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:5",
         "title": "Where Gone?",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2025-08-21T00:00:04.000Z",
         "overview": "After finding an interesting hole in the side of a wooden box, Green searches the playroom for things to post through the hole.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/5/w780.jpg",
-        "moviedb_id": 6491688
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:6",
         "title": "Splats",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2025-08-21T00:00:05.000Z",
         "overview": "The craft box is open, and the Very Small Creatures are busy getting creative. But Green lands on Blue's painting with a big splat!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/6/w780.jpg",
-        "moviedb_id": 6491691
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:7",
         "title": "Storytime",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2025-08-21T00:00:06.000Z",
         "overview": "After reading Goldilocks, Orange puts on a dramatic retelling, delighting friends with their acting - until they realise performing is hard work!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/7/w780.jpg",
-        "moviedb_id": 6491694
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:8",
         "title": "Tower",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2025-08-21T00:00:07.000Z",
         "overview": "Yellow builds a tower so tall that they can't reach to finish it. Everyone else is too busy, so Yellow must work out how to place the final block themselves.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/8/w780.jpg",
-        "moviedb_id": 6491695
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:9",
         "title": "Silly Sea",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2025-08-21T00:00:08.000Z",
         "overview": "Orange dislikes the feel of spaghetti plasticine. But with Pirate Pink's clever idea, they join in the game without touching it and earn some treasure!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/9/w780.jpg",
-        "moviedb_id": 6491696
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:10",
         "title": "Lights Out",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2025-08-21T00:00:09.000Z",
         "overview": "When the lights go out, Blue feels scared. The Very Small Creatures create gentle, glowing comforts so Blue can fall asleep feeling safe and happy.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/10/w780.jpg",
-        "moviedb_id": 6491697
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:11",
         "title": "Spooky",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2025-08-21T00:00:10.000Z",
         "overview": "Dressed as a bunny, Pink bounces into a spooky surprise! But when they try to share it, their friends get scared and run away before seeing what it is.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/11/w780.jpg",
-        "moviedb_id": 6491700
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:12",
         "title": "Plink Plonk",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2025-08-21T00:00:11.000Z",
         "overview": "Yellow finds a xylophone with a missing note and searches everywhere for a fix. With help from their friends, they invent a fun new way to make music.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/12/w780.jpg",
-        "moviedb_id": 6491701
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:13",
         "title": "Pass the Parcel",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2025-08-21T00:00:12.000Z",
         "overview": "It's time for a game of Pass the Parcel! Blue really wants the music to stop on them. Will they get a turn before the last layer is unwrapped?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/13/w780.jpg",
-        "moviedb_id": 6491705
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:14",
         "title": "Colours",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 14,
-        "number": 14,
-        "released": "2025-08-21T00:00:13.000Z",
         "overview": "The Very Small Creatures are having fun splashing about in paint, but when Yellow mixes two colours together, something amazing happens - a brand-new colour appears!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/14/w780.jpg",
-        "moviedb_id": 6491707
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:15",
         "title": "Party Bag",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 15,
-        "number": 15,
-        "released": "2025-08-21T00:00:14.000Z",
         "overview": "A springy monster toy sends the friends flying high. Green watches closely, waiting for just the right moment to take their perfect turn.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/15/w780.jpg",
-        "moviedb_id": 6491708
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:16",
         "title": "Cafe",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 16,
-        "number": 16,
-        "released": "2025-08-21T00:00:15.000Z",
         "overview": "Café: Pink loves pretending to be a café owner. But they're so busy playing that they forget to actually listen to their friends' real orders!",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/16/w780.jpg",
-        "moviedb_id": 6491709
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:17",
         "title": "Nutcracker",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 17,
-        "number": 17,
-        "released": "2025-08-21T00:00:16.000Z",
         "overview": "Blue finds a Nutcracker toy with a moving mouth. The friends take turns feeding it pretend treats and making up stories about its magical powers.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/17/w780.jpg",
-        "moviedb_id": 6491710
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:18",
         "title": "Flag",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 18,
-        "number": 18,
-        "released": "2025-08-21T00:00:17.000Z",
         "overview": "While building dens, Pink and Orange discover a sparkly flag. They must whether to share it or choose who will get to keep it forever.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/18/w780.jpg",
-        "moviedb_id": 6491711
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:19",
         "title": "Food Art",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 19,
-        "number": 19,
-        "released": "2025-08-21T00:00:18.000Z",
         "overview": "Yellow doesn't want to try the piece of fruit on their plate. What can Green, Blue, Orange and Pink do to encourage Yellow to explore new foods?",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/19/w780.jpg",
-        "moviedb_id": 6491712
+        "runtime": 3
       },
       {
         "id": "tt27568682:3:20",
         "title": "Carnival",
+        "released": "2025-08-21",
         "season": 3,
         "episode": 20,
-        "number": 20,
-        "released": "2025-08-21T00:00:19.000Z",
         "overview": "Green's drumming inspires everyone to grab instruments. Together, they create a joyful, noisy carnival that fills the whole playroom.",
-        "thumbnail": "https://episodes.metahub.space/tt27568682/3/20/w780.jpg",
-        "moviedb_id": 6491713
+        "runtime": 3
       }
     ]
   }

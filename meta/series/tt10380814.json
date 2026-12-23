@@ -20,435 +20,806 @@
     "imdb": "tt10380814",
     "tmdb_id": "95579",
     "tvdb_id": "371829",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "episode_count": 20,
+        "poster_path": "/kR3V2IWI0XSHdn4f0C9jPPIURUd.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2020-03-20",
+        "episode_count": 19,
+        "poster_path": "/mnIFXcg4BvXfSayRqh1kl9FDbe5.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1988389,
+        "name": "Nice to Meet You. I'm Gauko",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 9,
+        "still_path": "/fRiTEZ4LXGyWsaBk6hp7IcmfKiU.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2026485,
+        "name": "Fateful Encounter?",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 9,
+        "still_path": "/kvbKQWPJF7J5NThfxG6ZKut2zC3.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2026486,
+        "name": "Photo Day",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 9,
+        "still_path": "/5mwxrbY9OwszeCu4sRSkNmLqTuN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026487,
+        "name": "Stuck as Gauko",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 9,
+        "still_path": "/pbSJf7gMVoQrSm3QyF8XlPpxc1Y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026488,
+        "name": "Takashi is a Nuisance",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 9,
+        "still_path": "/8fWyNcTPsV6Jnm70PhBsbrN0jBM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026489,
+        "name": "Don't Get Angry",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 9,
+        "still_path": "/tqaU5M7GKEWrPhfrPHdX0chKz2y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026490,
+        "name": "Gauko's Long Day",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 9,
+        "still_path": "/gka0uIqdqCw9GM2lNCZaaNxbQzE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026491,
+        "name": "Dad's Little Secret",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 9,
+        "still_path": "/5a3DlGShuMN4ozIPPKZ1eNLJLTG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026492,
+        "name": "Fortune Telling",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 9,
+        "still_path": "/mgUn5Z34XAlvEvEwukLUiJLy8n8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026493,
+        "name": "Dinosaur Police",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 9,
+        "still_path": "/ujvzpz4aXlgLqPMtLRFrXhjXOOa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026494,
+        "name": "Mole Life",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 9,
+        "still_path": "/8DLVnyBvoaodx9GzdJ9phuJZHfG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026495,
+        "name": "Broken Teacher",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 9,
+        "still_path": "/ueXs7OiYhtXO4sVJ5GzTCmEWX0r.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026496,
+        "name": "Gau-Croquette",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 9,
+        "still_path": "/wEvLMKeHMpVg8XXHRj30Ve1aPlJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026497,
+        "name": "Mystery Monster",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 9,
+        "still_path": "/3tBzLC7z8IivgUZE1rZiuZkmzix.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026498,
+        "name": "Mutchen",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 9,
+        "still_path": "/g0HGLlGipljF5hr6FqkpmKHfG3b.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026499,
+        "name": "Picnic",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 9,
+        "still_path": "/pQjgVCvOIgTiNYrEvhIySCcZ4S8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026500,
+        "name": "Mecha Gauko",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 9,
+        "still_path": "/iPs8W5WC4llI0qJPzO39rJbcdkS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026501,
+        "name": "Get the Poem Book Back!",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 9,
+        "still_path": "/sFXdvoSfT05eQJVknXuUhJtyUc9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026502,
+        "name": "Final Weapon Robo",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 9,
+        "still_path": "/bAcrgZtbeBAmJuWgb9KBm3zWXiT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2026503,
+        "name": "Goodbye Alien",
+        "overview": "",
+        "air_date": "2019-11-22",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 9,
+        "still_path": "/cOx9k4nw6PDyLVCFRc500fIuw5G.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2195779,
+        "name": "Imposter Gauko",
+        "overview": "Everyone keeps thanking Nauko for things she didn't do. Eventually she realizes the truth: There's an imposter Gauko on the loose!",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298103,
+        "name": "Mom’s Birthday",
+        "overview": "Naoko and her dad both forget her mom's birthday. They come up with a plan to celebrate at the last minute, but complications arise.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298104,
+        "name": "Alien Chase",
+        "overview": "Things are going missing around town. Naoko learns that the thefts are part of Bibilian's invasion plan, and she's not happy about it.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298105,
+        "name": "Community Center",
+        "overview": "Naoko goes to a community meeting in her parents' place. But when a discussion about a new community center turns into an argument, Gauko intervenes.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298106,
+        "name": "Running away",
+        "overview": "When Naoko's mom spoils the ending of her favorite TV show, Naoko gets upset and runs away – to Bibilian's house! But the alien isn't a very good host.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298107,
+        "name": "KinPika’s Troubles",
+        "overview": "KinPika the penguin is late to school one day. Naoko asks him about what's bothering him, and he invites her over to his very fancy house.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298108,
+        "name": "Copy Machine",
+        "overview": "Bibilian orders a copy machine and decides to make clones of Naoko until one of them agrees to date him. When Naoko finds out, she gets angry!",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298109,
+        "name": "Never Give up",
+        "overview": "After Naoko gets another bad grade on a math test, her father decides to take up boxing to encourage her to never give up.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298110,
+        "name": "Teacher R3 explodes",
+        "overview": "When Mr. R3 suddenly explodes one day, the class launches an investigation into the incident. They quickly realize that everyone's a suspect.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298112,
+        "name": "Masked Singer",
+        "overview": "Everyone is uploading videos of themselves singing to social media. Saito criticizes them at first, but soon enough he wants in on the action.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298113,
+        "name": "Candy strategy",
+        "overview": "Naoko's mom suddenly doesn't remember her, and no one else in town does either! It turns out Bibilian and his family are giving out brainwashing candy.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298114,
+        "name": "My Cousin and the Snake",
+        "overview": "Naoko's cousin Ichiro comes to visit, along with his snake puppet, Elizabeth. When Elizabeth says one too many mean things, he throws her in the river!",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298115,
+        "name": "My Cousin and the Snake return",
+        "overview": "Ichiro and Elizabeth come to visit again just as Naoko and her mom are about to go shopping, so they hang out with Leonard and the Moles.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298116,
+        "name": "World domination kit",
+        "overview": "Under pressure to deliver results, Bibilian orders a world domination machine, only to learn that he has to wait two years for a missing part.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298117,
+        "name": "Big Sister",
+        "overview": "Naoko enjoys being a big sister to Leonard, but she gets jealous when his soccer ambitions lead him to start hanging out with Takashi.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298118,
+        "name": "Ultimate Paella",
+        "overview": "To drum up business, the cat cafe offers a cooking class. Naoko, Mrs. Mole and KinPika sign up, but the proprietors aren't being totally honest.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298119,
+        "name": "Alien President",
+        "overview": "To speed up his conquest of Earth, Bibilian runs for president. But he faces a tough opponent: KinPika's father, who bribes people to vote for him!",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298120,
+        "name": "Get angry Gauko",
+        "overview": "Naoko and her friends visit Toshio at the shop, but they get locked in the walk-in freezer. To escape, everyone tries to get Gauko to appear.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2298121,
+        "name": "Samba Competition",
+        "overview": "The samba competition approaches. Naoko unhappily agrees to join Toshio's samba team, whose big rival is the team led by Naoko's mother!",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10380814:1:1",
         "title": "Nice to Meet You. I'm Gauko",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-11-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/1/w780.jpg",
-        "moviedb_id": 1988389
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fRiTEZ4LXGyWsaBk6hp7IcmfKiU.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:2",
         "title": "Fateful Encounter?",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2019-11-22T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/2/w780.jpg",
-        "moviedb_id": 2026485
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kvbKQWPJF7J5NThfxG6ZKut2zC3.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:3",
         "title": "Photo Day",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2019-11-22T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/3/w780.jpg",
-        "moviedb_id": 2026486
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5mwxrbY9OwszeCu4sRSkNmLqTuN.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:4",
         "title": "Stuck as Gauko",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2019-11-22T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/4/w780.jpg",
-        "moviedb_id": 2026487
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pbSJf7gMVoQrSm3QyF8XlPpxc1Y.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:5",
         "title": "Takashi is a Nuisance",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2019-11-22T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/5/w780.jpg",
-        "moviedb_id": 2026488
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8fWyNcTPsV6Jnm70PhBsbrN0jBM.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:6",
         "title": "Don't Get Angry",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2019-11-22T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/6/w780.jpg",
-        "moviedb_id": 2026489
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tqaU5M7GKEWrPhfrPHdX0chKz2y.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:7",
         "title": "Gauko's Long Day",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2019-11-22T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/7/w780.jpg",
-        "moviedb_id": 2026490
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gka0uIqdqCw9GM2lNCZaaNxbQzE.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:8",
         "title": "Dad's Little Secret",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2019-11-22T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/8/w780.jpg",
-        "moviedb_id": 2026491
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5a3DlGShuMN4ozIPPKZ1eNLJLTG.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:9",
         "title": "Fortune Telling",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2019-11-22T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/9/w780.jpg",
-        "moviedb_id": 2026492
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mgUn5Z34XAlvEvEwukLUiJLy8n8.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:10",
         "title": "Dinosaur Police",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2019-11-22T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/10/w780.jpg",
-        "moviedb_id": 2026493
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ujvzpz4aXlgLqPMtLRFrXhjXOOa.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:11",
         "title": "Mole Life",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2019-11-22T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/11/w780.jpg",
-        "moviedb_id": 2026494
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8DLVnyBvoaodx9GzdJ9phuJZHfG.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:12",
         "title": "Broken Teacher",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2019-11-22T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/12/w780.jpg",
-        "moviedb_id": 2026495
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ueXs7OiYhtXO4sVJ5GzTCmEWX0r.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:13",
         "title": "Gau-Croquette",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2019-11-22T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/13/w780.jpg",
-        "moviedb_id": 2026496
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wEvLMKeHMpVg8XXHRj30Ve1aPlJ.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:14",
         "title": "Mystery Monster",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2019-11-22T00:00:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/14/w780.jpg",
-        "moviedb_id": 2026497
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3tBzLC7z8IivgUZE1rZiuZkmzix.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:15",
         "title": "Mutchen",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2019-11-22T00:00:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/15/w780.jpg",
-        "moviedb_id": 2026498
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g0HGLlGipljF5hr6FqkpmKHfG3b.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:16",
         "title": "Picnic",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2019-11-22T00:00:15.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/16/w780.jpg",
-        "moviedb_id": 2026499
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pQjgVCvOIgTiNYrEvhIySCcZ4S8.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:17",
         "title": "Mecha Gauko",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2019-11-22T00:00:16.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/17/w780.jpg",
-        "moviedb_id": 2026500
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iPs8W5WC4llI0qJPzO39rJbcdkS.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:18",
         "title": "Get the Poem Book Back!",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2019-11-22T00:00:17.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/18/w780.jpg",
-        "moviedb_id": 2026501
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sFXdvoSfT05eQJVknXuUhJtyUc9.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:19",
         "title": "Final Weapon Robo",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2019-11-22T00:00:18.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/19/w780.jpg",
-        "moviedb_id": 2026502
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bAcrgZtbeBAmJuWgb9KBm3zWXiT.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:1:20",
         "title": "Goodbye Alien",
+        "released": "2019-11-22",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2019-11-22T00:00:19.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/1/20/w780.jpg",
-        "moviedb_id": 2026503
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cOx9k4nw6PDyLVCFRc500fIuw5G.jpg",
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:1",
         "title": "Imposter Gauko",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2020-03-20T00:00:00.000Z",
         "overview": "Everyone keeps thanking Nauko for things she didn't do. Eventually she realizes the truth: There's an imposter Gauko on the loose!",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/1/w780.jpg",
-        "moviedb_id": 2195779
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:2",
         "title": "Mom’s Birthday",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2020-03-20T00:00:01.000Z",
         "overview": "Naoko and her dad both forget her mom's birthday. They come up with a plan to celebrate at the last minute, but complications arise.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/2/w780.jpg",
-        "moviedb_id": 2298103
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:3",
         "title": "Alien Chase",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2020-03-20T00:00:02.000Z",
         "overview": "Things are going missing around town. Naoko learns that the thefts are part of Bibilian's invasion plan, and she's not happy about it.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/3/w780.jpg",
-        "moviedb_id": 2298104
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:4",
         "title": "Community Center",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2020-03-20T00:00:03.000Z",
         "overview": "Naoko goes to a community meeting in her parents' place. But when a discussion about a new community center turns into an argument, Gauko intervenes.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/4/w780.jpg",
-        "moviedb_id": 2298105
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:5",
         "title": "Running away",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2020-03-20T00:00:04.000Z",
         "overview": "When Naoko's mom spoils the ending of her favorite TV show, Naoko gets upset and runs away – to Bibilian's house! But the alien isn't a very good host.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/5/w780.jpg",
-        "moviedb_id": 2298106
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:6",
         "title": "KinPika’s Troubles",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2020-03-20T00:00:05.000Z",
         "overview": "KinPika the penguin is late to school one day. Naoko asks him about what's bothering him, and he invites her over to his very fancy house.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/6/w780.jpg",
-        "moviedb_id": 2298107
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:7",
         "title": "Copy Machine",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2020-03-20T00:00:06.000Z",
         "overview": "Bibilian orders a copy machine and decides to make clones of Naoko until one of them agrees to date him. When Naoko finds out, she gets angry!",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/7/w780.jpg",
-        "moviedb_id": 2298108
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:8",
         "title": "Never Give up",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2020-03-20T00:00:07.000Z",
         "overview": "After Naoko gets another bad grade on a math test, her father decides to take up boxing to encourage her to never give up.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/8/w780.jpg",
-        "moviedb_id": 2298109
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:9",
         "title": "Teacher R3 explodes",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2020-03-20T00:00:08.000Z",
         "overview": "When Mr. R3 suddenly explodes one day, the class launches an investigation into the incident. They quickly realize that everyone's a suspect.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/9/w780.jpg",
-        "moviedb_id": 2298110
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:10",
         "title": "Masked Singer",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2020-03-20T00:00:09.000Z",
         "overview": "Everyone is uploading videos of themselves singing to social media. Saito criticizes them at first, but soon enough he wants in on the action.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/10/w780.jpg",
-        "moviedb_id": 2298112
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:11",
         "title": "Candy strategy",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2020-03-20T00:00:10.000Z",
         "overview": "Naoko's mom suddenly doesn't remember her, and no one else in town does either! It turns out Bibilian and his family are giving out brainwashing candy.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/11/w780.jpg",
-        "moviedb_id": 2298113
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:12",
         "title": "My Cousin and the Snake",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2020-03-20T00:00:11.000Z",
         "overview": "Naoko's cousin Ichiro comes to visit, along with his snake puppet, Elizabeth. When Elizabeth says one too many mean things, he throws her in the river!",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/12/w780.jpg",
-        "moviedb_id": 2298114
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:13",
         "title": "My Cousin and the Snake return",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2020-03-20T00:00:12.000Z",
         "overview": "Ichiro and Elizabeth come to visit again just as Naoko and her mom are about to go shopping, so they hang out with Leonard and the Moles.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/13/w780.jpg",
-        "moviedb_id": 2298115
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:14",
         "title": "World domination kit",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2020-03-20T00:00:13.000Z",
         "overview": "Under pressure to deliver results, Bibilian orders a world domination machine, only to learn that he has to wait two years for a missing part.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/14/w780.jpg",
-        "moviedb_id": 2298116
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:15",
         "title": "Big Sister",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2020-03-20T00:00:14.000Z",
         "overview": "Naoko enjoys being a big sister to Leonard, but she gets jealous when his soccer ambitions lead him to start hanging out with Takashi.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/15/w780.jpg",
-        "moviedb_id": 2298117
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:16",
         "title": "Ultimate Paella",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2020-03-20T00:00:15.000Z",
         "overview": "To drum up business, the cat cafe offers a cooking class. Naoko, Mrs. Mole and KinPika sign up, but the proprietors aren't being totally honest.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/16/w780.jpg",
-        "moviedb_id": 2298118
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:17",
         "title": "Alien President",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2020-03-20T00:00:16.000Z",
         "overview": "To speed up his conquest of Earth, Bibilian runs for president. But he faces a tough opponent: KinPika's father, who bribes people to vote for him!",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/17/w780.jpg",
-        "moviedb_id": 2298119
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:18",
         "title": "Get angry Gauko",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2020-03-20T00:00:17.000Z",
         "overview": "Naoko and her friends visit Toshio at the shop, but they get locked in the walk-in freezer. To escape, everyone tries to get Gauko to appear.",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/18/w780.jpg",
-        "moviedb_id": 2298120
+        "runtime": 9
       },
       {
         "id": "tt10380814:2:19",
         "title": "Samba Competition",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2020-03-20T00:00:18.000Z",
         "overview": "The samba competition approaches. Naoko unhappily agrees to join Toshio's samba team, whose big rival is the team led by Naoko's mother!",
-        "thumbnail": "https://episodes.metahub.space/tt10380814/2/19/w780.jpg",
-        "moviedb_id": 2298121
+        "runtime": 9
       }
     ]
   }

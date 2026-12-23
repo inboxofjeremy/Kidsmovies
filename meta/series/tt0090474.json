@@ -16,84 +16,138 @@
     "imdb": "tt0090474",
     "tmdb_id": "2953",
     "tvdb_id": "253631",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Miniseries",
+        "overview": "Sara Crewe is the pampered daughter of an army colonel in a Victorian London girls' school. But when her father dies, penniless, Sara becomes a skivvy in Miss Michin's school, befriended only by the scullery maid, Becky, her friends Ermengarde and Lottie, a little monkey, a lascar, and the mysterious man next door.",
+        "air_date": "1987-01-18",
+        "episode_count": 6,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1353574,
+        "name": "Part 1",
+        "overview": "Prior to entering the British Army, Captain Ralph Crewe ensures that his daughter Sara is well cared for in a London boarding school. However, when bad news finds Captain Crewe back in India, his life takes a turn for the worse.",
+        "air_date": "1987-01-18",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1404466,
+        "name": "Part 2",
+        "overview": "As Sara becomes acquainted with her new school, her father's fever worsens back in India, and his regret deepens. During Sara's luxurious birthday party, she receives bad tidings that alters the course of her life forever.",
+        "air_date": "1987-01-25",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 27,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1404467,
+        "name": "Part 3",
+        "overview": "Sara's outlook on life begins to change to reflect her new role in life and at the boarding school. Her old friends are there to comfort her as they know Sara would do for them, but will Sara learn to endure the hardship befallen upon her?",
+        "air_date": "1987-02-01",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 27,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1404468,
+        "name": "Part 4",
+        "overview": "It's Christmastime, but the season finds Sara struggling to summon the cheer she used to have for such occasions. Nonetheless, her spirit remains buoyant thanks to her friends and a new neighbour next door.",
+        "air_date": "1987-02-08",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1404469,
+        "name": "Part 5",
+        "overview": "Sara learns the hard way that generosity is not always repaid with kindness, but that doesn't stop her from conducting herself in the manner she's accustomed to. For deep down she knows that the strongest light of faith resides within.",
+        "air_date": "1987-02-15",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 29,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1404470,
+        "name": "Part 6",
+        "overview": "Sara's life suddenly looks brighter after a secret friend's generosity. In fact, Sara is in for quite a lot of surprises, and before she knows it, she finds herself on a whole new track in life, thanks to a little magic and true friends.",
+        "air_date": "1987-02-22",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
-        "name": "Episode 1",
-        "season": 1,
-        "number": 1,
-        "firstAired": "1987-01-18T00:00:00.000Z",
-        "tvdb_id": 4204037,
-        "rating": "",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0090474/1/1/w780.jpg",
         "id": "tt0090474:1:1",
-        "released": "1987-01-18T00:00:00.000Z",
-        "episode": 1
+        "title": "Part 1",
+        "released": "1987-01-18",
+        "season": 1,
+        "episode": 1,
+        "overview": "Prior to entering the British Army, Captain Ralph Crewe ensures that his daughter Sara is well cared for in a London boarding school. However, when bad news finds Captain Crewe back in India, his life takes a turn for the worse.",
+        "runtime": 30
       },
       {
-        "name": "Episode 2",
-        "season": 1,
-        "number": 2,
-        "firstAired": "1987-01-25T00:00:00.000Z",
-        "tvdb_id": 4204038,
-        "rating": "",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0090474/1/2/w780.jpg",
         "id": "tt0090474:1:2",
-        "released": "1987-01-25T00:00:00.000Z",
-        "episode": 2
+        "title": "Part 2",
+        "released": "1987-01-25",
+        "season": 1,
+        "episode": 2,
+        "overview": "As Sara becomes acquainted with her new school, her father's fever worsens back in India, and his regret deepens. During Sara's luxurious birthday party, she receives bad tidings that alters the course of her life forever.",
+        "runtime": 27
       },
       {
-        "name": "Episode 3",
-        "season": 1,
-        "number": 3,
-        "firstAired": "1987-02-01T00:00:00.000Z",
-        "tvdb_id": 4204039,
-        "rating": "",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0090474/1/3/w780.jpg",
         "id": "tt0090474:1:3",
-        "released": "1987-02-01T00:00:00.000Z",
-        "episode": 3
+        "title": "Part 3",
+        "released": "1987-02-01",
+        "season": 1,
+        "episode": 3,
+        "overview": "Sara's outlook on life begins to change to reflect her new role in life and at the boarding school. Her old friends are there to comfort her as they know Sara would do for them, but will Sara learn to endure the hardship befallen upon her?",
+        "runtime": 27
       },
       {
-        "name": "Episode 4",
-        "season": 1,
-        "number": 4,
-        "firstAired": "1987-02-08T00:00:00.000Z",
-        "tvdb_id": 4204040,
-        "rating": "",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0090474/1/4/w780.jpg",
         "id": "tt0090474:1:4",
-        "released": "1987-02-08T00:00:00.000Z",
-        "episode": 4
+        "title": "Part 4",
+        "released": "1987-02-08",
+        "season": 1,
+        "episode": 4,
+        "overview": "It's Christmastime, but the season finds Sara struggling to summon the cheer she used to have for such occasions. Nonetheless, her spirit remains buoyant thanks to her friends and a new neighbour next door.",
+        "runtime": 30
       },
       {
-        "name": "Episode 5",
-        "season": 1,
-        "number": 5,
-        "firstAired": "1987-02-15T00:00:00.000Z",
-        "tvdb_id": 4204041,
-        "rating": "",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0090474/1/5/w780.jpg",
         "id": "tt0090474:1:5",
-        "released": "1987-02-15T00:00:00.000Z",
-        "episode": 5
+        "title": "Part 5",
+        "released": "1987-02-15",
+        "season": 1,
+        "episode": 5,
+        "overview": "Sara learns the hard way that generosity is not always repaid with kindness, but that doesn't stop her from conducting herself in the manner she's accustomed to. For deep down she knows that the strongest light of faith resides within.",
+        "runtime": 29
       },
       {
-        "name": "Episode 6",
-        "season": 1,
-        "number": 6,
-        "firstAired": "1987-02-22T00:00:00.000Z",
-        "tvdb_id": 4204042,
-        "rating": "",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0090474/1/6/w780.jpg",
         "id": "tt0090474:1:6",
-        "released": "1987-02-22T00:00:00.000Z",
-        "episode": 6
+        "title": "Part 6",
+        "released": "1987-02-22",
+        "season": 1,
+        "episode": 6,
+        "overview": "Sara's life suddenly looks brighter after a secret friend's generosity. In fact, Sara is in for quite a lot of surprises, and before she knows it, she finds herself on a whole new track in life, thanks to a little magic and true friends.",
+        "runtime": 30
       }
     ]
   }

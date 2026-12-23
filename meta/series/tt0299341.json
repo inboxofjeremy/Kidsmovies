@@ -16,149 +16,265 @@
     "imdb": "tt0299341",
     "tmdb_id": "126227",
     "tvdb_id": "84593",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1983-02-28",
+        "episode_count": 13,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2971638,
+        "name": "Little Miss Splendid",
+        "overview": "",
+        "air_date": "1983-02-28",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971648,
+        "name": "Little Miss Late",
+        "overview": "",
+        "air_date": "1983-05-02",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971649,
+        "name": "Little Miss Plump",
+        "overview": "",
+        "air_date": "1983-04-25",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971650,
+        "name": "Little Miss Helpful",
+        "overview": "",
+        "air_date": "1983-05-09",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971651,
+        "name": "Little Miss Tiny",
+        "overview": "",
+        "air_date": "1983-02-14",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971652,
+        "name": "Little Miss Bossy",
+        "overview": "",
+        "air_date": "1983-04-11",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971653,
+        "name": "Little Miss Naughty",
+        "overview": "",
+        "air_date": "1983-03-21",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971654,
+        "name": "Little Miss Trouble",
+        "overview": "",
+        "air_date": "1983-04-04",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971656,
+        "name": "Little Miss Magic",
+        "overview": "",
+        "air_date": "1983-03-07",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971657,
+        "name": "Little Miss Neat",
+        "overview": "",
+        "air_date": "1983-03-14",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971658,
+        "name": "Little Miss Scatterbrain",
+        "overview": "",
+        "air_date": "1983-03-28",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971660,
+        "name": "Little Miss Sunshine",
+        "overview": "",
+        "air_date": "1983-04-18",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2971661,
+        "name": "Little Miss Shy",
+        "overview": "",
+        "air_date": "1983-02-21",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0299341:1:1",
         "title": "Little Miss Splendid",
+        "released": "1983-02-28",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1983-02-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/1/w780.jpg",
-        "moviedb_id": 2971638
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:2",
         "title": "Little Miss Late",
+        "released": "1983-05-02",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1983-05-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/2/w780.jpg",
-        "moviedb_id": 2971648
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:3",
         "title": "Little Miss Plump",
+        "released": "1983-04-25",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1983-05-02T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/3/w780.jpg",
-        "moviedb_id": 2971649
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:4",
         "title": "Little Miss Helpful",
+        "released": "1983-05-09",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1983-05-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/4/w780.jpg",
-        "moviedb_id": 2971650
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:5",
         "title": "Little Miss Tiny",
+        "released": "1983-02-14",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1983-05-09T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/5/w780.jpg",
-        "moviedb_id": 2971651
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:6",
         "title": "Little Miss Bossy",
+        "released": "1983-04-11",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1983-05-09T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/6/w780.jpg",
-        "moviedb_id": 2971652
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:7",
         "title": "Little Miss Naughty",
+        "released": "1983-03-21",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1983-05-09T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/7/w780.jpg",
-        "moviedb_id": 2971653
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:8",
         "title": "Little Miss Trouble",
+        "released": "1983-04-04",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1983-05-09T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/8/w780.jpg",
-        "moviedb_id": 2971654
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:9",
         "title": "Little Miss Magic",
+        "released": "1983-03-07",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1983-05-09T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/9/w780.jpg",
-        "moviedb_id": 2971656
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:10",
         "title": "Little Miss Neat",
+        "released": "1983-03-14",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1983-05-09T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/10/w780.jpg",
-        "moviedb_id": 2971657
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:11",
         "title": "Little Miss Scatterbrain",
+        "released": "1983-03-28",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1983-05-09T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/11/w780.jpg",
-        "moviedb_id": 2971658
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:12",
         "title": "Little Miss Sunshine",
+        "released": "1983-04-18",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1983-05-09T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/12/w780.jpg",
-        "moviedb_id": 2971660
+        "runtime": 8
       },
       {
         "id": "tt0299341:1:13",
         "title": "Little Miss Shy",
+        "released": "1983-02-21",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1983-05-09T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0299341/1/13/w780.jpg",
-        "moviedb_id": 2971661
+        "runtime": 8
       }
     ]
   }

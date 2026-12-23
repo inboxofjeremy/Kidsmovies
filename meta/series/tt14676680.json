@@ -16,193 +16,383 @@
     "imdb": "tt14676680",
     "tmdb_id": "125991",
     "tvdb_id": "404951",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2021-11-04",
+        "episode_count": 8,
+        "poster_path": "/5egtZfVjAK3eVSDcsmyZtkHoMhF.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2022-10-06",
+        "episode_count": 9,
+        "poster_path": "/uAkaakld1hIpGvwegyNfYzS3yk0.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2964709,
+        "name": "Jack's Kindness Story",
+        "overview": "Olivia wants to make her uncle laugh, so Jack helps her write a silly story for him.",
+        "air_date": "2021-11-04",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": "/6s67WytkpH23JE81xAtP7IjZBVm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3307056,
+        "name": "Jack and the Fur-Ever Home Finders",
+        "overview": "Sonia's devotion to the animals at an adoption fair inspires Jack to help her find forever homes for all of the pets.",
+        "air_date": "2021-11-04",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": "/dDbgUXGpDSetKtQKd1QJg78GvPw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3307057,
+        "name": "Jack and Cooper's Chalk Game",
+        "overview": "With a little encouragement from Jack, Cooper creates a giant game for all of Clover Grove to play.",
+        "air_date": "2021-11-04",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": "/v7qkgl0W1VKPHHDImSmo5qRCsM9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3307058,
+        "name": "Friday Feast at Jack's Café",
+        "overview": "A minor injury leaves Chef unable to cook, so Jack steps in to keep the Friday Feast pizza tradition alive.",
+        "air_date": "2021-11-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": "/asCTytEntzBjghAZNxfXA2dThiu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3307059,
+        "name": "Jack's Surprise for Mr. Prickles",
+        "overview": "When Mr. Prickles reveals that he misses the garden at his old home, Jack and his friends work together to cheer him up.",
+        "air_date": "2021-11-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": "/rAaaFvVA0vLlM1rmk4B9xziyehw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3307060,
+        "name": "Jack and Cooper's Hearts",
+        "overview": "Inspired by Jack, Cooper hands out paper hearts to brighten everyone's day—and learns his kindness is the true gift.",
+        "air_date": "2021-11-04",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": "/sbOYDVnzAPDM1OkDmhBnvmjUusD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3307061,
+        "name": "Jack and Olivia's Big Bus Adventure",
+        "overview": "Olivia's nervous about her first time riding the bus, so Jack and his friends find creative ways to ease her fears.",
+        "air_date": "2021-11-04",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": "/hWr3HIaReWeb54U64wjRb6YtlkA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3809434,
+        "name": "Jack's Hello Kindness Day",
+        "overview": "Jack and his friends set out to solve a kindness mystery: Who's behind the random acts of kindness popping up all over town?",
+        "air_date": "2022-06-23",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/sYn9FPY1Zn12gzNNq6dOzSW9cqM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3919742,
+        "name": "Jack's Hallowonderful",
+        "overview": "When Olivia reveals she's scared of spooky surprises, Jack leads the way as a trick-or-treating buddy.",
+        "air_date": "2022-10-06",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": "/cacLXJ8sYojTd7N9qjomUQwmBhq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3991808,
+        "name": "Jack Helps with the Hiccups",
+        "overview": "Bebe's big concert is threatened by a case of the hiccups, but Jack is determined to help her succeed.",
+        "air_date": "2022-10-06",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": "/rRTkZn6QQqksXKFfSdIPXSCZOLn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3991809,
+        "name": "Jack's Loved and Found",
+        "overview": "At the Hummingbird Café, Jack finds a lost stuffie and looks for creative ways to care for it until its owner returns.",
+        "air_date": "2022-10-06",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/hDcoiaobwcYeUPRrZJj09pZpKpW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3991810,
+        "name": "Jack's Knights of Kindness",
+        "overview": "Olivia and Jack gallop around Clover Grove, encouraging their friends to believe they can do things they don't think they can.",
+        "air_date": "2022-10-06",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/9oy1jaBhRdWO4Yn70VKv8WSF8di.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3991811,
+        "name": "Jack's Petunia Predicament",
+        "overview": "When Jack's prized plant goes missing from the café, he and his friends try to find it by following a trail of clues.",
+        "air_date": "2022-10-06",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 21,
+        "still_path": "/lKSpTw0NA7YecMcahadxyMHAo9o.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3991812,
+        "name": "Jack and the Story Gazebo",
+        "overview": "After the town's beloved gazebo is damaged, Jack and his neighbors team up to repair it.",
+        "air_date": "2022-10-06",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": "/wJbW727Se3tSjs4MTpy8Fannobb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3991813,
+        "name": "Jack and Peyton's Big Wait",
+        "overview": "Peyton's mom is running late for lunch, so Jack and Peyton find fun ways to be patient as they wait together.",
+        "air_date": "2022-10-06",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/9KzmPlovZJia0429kaNFg902yr9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3991814,
+        "name": "Jack's Snow Globe Café",
+        "overview": "When a snowstorm postpones the winter gazebo lighting, Jack and friends make the most of the moment with a “kindness cascade” at the café.",
+        "air_date": "2022-10-06",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/ywHUZJrqQ9l6s7MpNi3MSQ58EnB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3991815,
+        "name": "Jack's Surprise for a Friend",
+        "overview": "It's Celebrate Your Friend Day in Clover Grove and Jack is preparing a special song. But can his voice keep up with his excitement?",
+        "air_date": "2022-10-06",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 21,
+        "still_path": "/pnHeDZz1iDNbQ6KgdXjpwnsUv0F.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt14676680:1:1",
         "title": "Jack's Kindness Story",
+        "released": "2021-11-04",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-11-04T00:00:00.000Z",
         "overview": "Olivia wants to make her uncle laugh, so Jack helps her write a silly story for him.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/1/1/w780.jpg",
-        "moviedb_id": 2964709
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6s67WytkpH23JE81xAtP7IjZBVm.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14676680:1:2",
         "title": "Jack and the Fur-Ever Home Finders",
+        "released": "2021-11-04",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-11-04T00:00:01.000Z",
         "overview": "Sonia's devotion to the animals at an adoption fair inspires Jack to help her find forever homes for all of the pets.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/1/2/w780.jpg",
-        "moviedb_id": 3307056
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dDbgUXGpDSetKtQKd1QJg78GvPw.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14676680:1:3",
         "title": "Jack and Cooper's Chalk Game",
+        "released": "2021-11-04",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2021-11-04T00:00:02.000Z",
         "overview": "With a little encouragement from Jack, Cooper creates a giant game for all of Clover Grove to play.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/1/3/w780.jpg",
-        "moviedb_id": 3307057
+        "thumbnail": "https://image.tmdb.org/t/p/w500/v7qkgl0W1VKPHHDImSmo5qRCsM9.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14676680:1:4",
         "title": "Friday Feast at Jack's Café",
+        "released": "2021-11-04",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2021-11-04T00:00:03.000Z",
         "overview": "A minor injury leaves Chef unable to cook, so Jack steps in to keep the Friday Feast pizza tradition alive.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/1/4/w780.jpg",
-        "moviedb_id": 3307058
+        "thumbnail": "https://image.tmdb.org/t/p/w500/asCTytEntzBjghAZNxfXA2dThiu.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14676680:1:5",
         "title": "Jack's Surprise for Mr. Prickles",
+        "released": "2021-11-04",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2021-11-04T00:00:04.000Z",
         "overview": "When Mr. Prickles reveals that he misses the garden at his old home, Jack and his friends work together to cheer him up.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/1/5/w780.jpg",
-        "moviedb_id": 3307059
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rAaaFvVA0vLlM1rmk4B9xziyehw.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14676680:1:6",
         "title": "Jack and Cooper's Hearts",
+        "released": "2021-11-04",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2021-11-04T00:00:05.000Z",
         "overview": "Inspired by Jack, Cooper hands out paper hearts to brighten everyone's day—and learns his kindness is the true gift.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/1/6/w780.jpg",
-        "moviedb_id": 3307060
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sbOYDVnzAPDM1OkDmhBnvmjUusD.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14676680:1:7",
         "title": "Jack and Olivia's Big Bus Adventure",
+        "released": "2021-11-04",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2021-11-04T00:00:06.000Z",
         "overview": "Olivia's nervous about her first time riding the bus, so Jack and his friends find creative ways to ease her fears.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/1/7/w780.jpg",
-        "moviedb_id": 3307061
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hWr3HIaReWeb54U64wjRb6YtlkA.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14676680:1:8",
         "title": "Jack's Hello Kindness Day",
+        "released": "2022-06-23",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-06-23T00:00:00.000Z",
         "overview": "Jack and his friends set out to solve a kindness mystery: Who's behind the random acts of kindness popping up all over town?",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/1/8/w780.jpg",
-        "moviedb_id": 3809434
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sYn9FPY1Zn12gzNNq6dOzSW9cqM.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14676680:2:1",
         "title": "Jack's Hallowonderful",
+        "released": "2022-10-06",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-06T00:00:00.000Z",
         "overview": "When Olivia reveals she's scared of spooky surprises, Jack leads the way as a trick-or-treating buddy.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/2/1/w780.jpg",
-        "moviedb_id": 3919742
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cacLXJ8sYojTd7N9qjomUQwmBhq.jpg",
+        "runtime": 25
       },
       {
         "id": "tt14676680:2:2",
         "title": "Jack Helps with the Hiccups",
+        "released": "2022-10-06",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-06T00:00:01.000Z",
         "overview": "Bebe's big concert is threatened by a case of the hiccups, but Jack is determined to help her succeed.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/2/2/w780.jpg",
-        "moviedb_id": 3991808
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rRTkZn6QQqksXKFfSdIPXSCZOLn.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14676680:2:3",
         "title": "Jack's Loved and Found",
+        "released": "2022-10-06",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-06T00:00:02.000Z",
         "overview": "At the Hummingbird Café, Jack finds a lost stuffie and looks for creative ways to care for it until its owner returns.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/2/3/w780.jpg",
-        "moviedb_id": 3991809
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hDcoiaobwcYeUPRrZJj09pZpKpW.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14676680:2:4",
         "title": "Jack's Knights of Kindness",
+        "released": "2022-10-06",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-10-06T00:00:03.000Z",
         "overview": "Olivia and Jack gallop around Clover Grove, encouraging their friends to believe they can do things they don't think they can.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/2/4/w780.jpg",
-        "moviedb_id": 3991810
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9oy1jaBhRdWO4Yn70VKv8WSF8di.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14676680:2:5",
         "title": "Jack's Petunia Predicament",
+        "released": "2022-10-06",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-10-06T00:00:04.000Z",
         "overview": "When Jack's prized plant goes missing from the café, he and his friends try to find it by following a trail of clues.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/2/5/w780.jpg",
-        "moviedb_id": 3991811
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lKSpTw0NA7YecMcahadxyMHAo9o.jpg",
+        "runtime": 21
       },
       {
         "id": "tt14676680:2:6",
         "title": "Jack and the Story Gazebo",
+        "released": "2022-10-06",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-10-06T00:00:05.000Z",
         "overview": "After the town's beloved gazebo is damaged, Jack and his neighbors team up to repair it.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/2/6/w780.jpg",
-        "moviedb_id": 3991812
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wJbW727Se3tSjs4MTpy8Fannobb.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14676680:2:7",
         "title": "Jack and Peyton's Big Wait",
+        "released": "2022-10-06",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-10-06T00:00:06.000Z",
         "overview": "Peyton's mom is running late for lunch, so Jack and Peyton find fun ways to be patient as they wait together.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/2/7/w780.jpg",
-        "moviedb_id": 3991813
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9KzmPlovZJia0429kaNFg902yr9.jpg",
+        "runtime": 24
       },
       {
         "id": "tt14676680:2:8",
         "title": "Jack's Snow Globe Café",
+        "released": "2022-10-06",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2022-10-06T00:00:07.000Z",
         "overview": "When a snowstorm postpones the winter gazebo lighting, Jack and friends make the most of the moment with a “kindness cascade” at the café.",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/2/8/w780.jpg",
-        "moviedb_id": 3991814
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ywHUZJrqQ9l6s7MpNi3MSQ58EnB.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14676680:2:9",
         "title": "Jack's Surprise for a Friend",
+        "released": "2022-10-06",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2022-10-06T00:00:08.000Z",
         "overview": "It's Celebrate Your Friend Day in Clover Grove and Jack is preparing a special song. But can his voice keep up with his excitement?",
-        "thumbnail": "https://episodes.metahub.space/tt14676680/2/9/w780.jpg",
-        "moviedb_id": 3991815
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pnHeDZz1iDNbQ6KgdXjpwnsUv0F.jpg",
+        "runtime": 21
       }
     ]
   }

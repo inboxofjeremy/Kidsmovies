@@ -14,292 +14,518 @@
     "imdb": "tt0101135",
     "tmdb_id": "42467",
     "tvdb_id": "76952",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1991-09-03",
+        "episode_count": 13,
+        "poster_path": "/65bXA7IkSLJAPyQDmmjT89shaPq.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1999-10-02",
+        "episode_count": 13,
+        "poster_path": "/6DhLAXeufAP9nxByiK1ip1af2IU.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 880503,
+        "name": "The Curse of the Ghastly Minimum Wage",
+        "overview": "Little Dracula gets a job at a Burger Joint downtown.",
+        "air_date": "1991-09-03",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880504,
+        "name": "Little D's First Bite (aka Ghoul Days)",
+        "overview": "Little Dracula Get His First Bite",
+        "air_date": "1991-09-04",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880506,
+        "name": "Little D's Surprise",
+        "overview": "Little Dracula Gets A Surprise",
+        "air_date": "1991-09-05",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880505,
+        "name": "Bite Before Christmas",
+        "overview": "Christmas Episode",
+        "air_date": "1991-09-06",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880507,
+        "name": "Little D Goes HawaIIan",
+        "overview": "Little D Goes to Hawaii due to the terriable weather conditions in Transylvania.",
+        "air_date": "1991-09-07",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880508,
+        "name": "Little D's Halloween",
+        "overview": "Little Dracula,his family,& best friend Werebunny go out for some Halloween fun dressed up as regular people.",
+        "air_date": "1991-10-31",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2857908,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "1991-11-01",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2857909,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "1991-11-02",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2857911,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "1991-11-05",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2857912,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": "1991-11-06",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2857915,
+        "name": "Episode 11",
+        "overview": "",
+        "air_date": "1991-11-07",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2857916,
+        "name": "Episode 12",
+        "overview": "",
+        "air_date": "1991-11-08",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2857917,
+        "name": "Episode 13",
+        "overview": "",
+        "air_date": "1991-11-09",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880497,
+        "name": "Deadwood's Complaint",
+        "overview": "",
+        "air_date": "1999-10-02",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880498,
+        "name": "Easy Biters",
+        "overview": "Little Dracula gets a Bike from his father Big Dracula. Little Dracula customizes the bike into a motorcycle.He has a race with his new motorcycle with a gang that gang that calls themselves the Roxettes.",
+        "air_date": "1999-10-02",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880496,
+        "name": "Bat Boys",
+        "overview": "",
+        "air_date": "1999-10-02",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880501,
+        "name": "The Chamber of Unspeakable Terror",
+        "overview": "",
+        "air_date": "1999-10-02",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880502,
+        "name": "The Bite at the Ghoul School Corral",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880500,
+        "name": "Midnight Madness",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 880499,
+        "name": "Deadly Screentest",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5478486,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5478492,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5478497,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5478502,
+        "name": "Episode 11",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5478507,
+        "name": "Episode 12",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5478511,
+        "name": "Episode 13",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0101135:1:1",
         "title": "The Curse of the Ghastly Minimum Wage",
+        "released": "1991-09-03",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1991-09-03T00:00:00.000Z",
         "overview": "Little Dracula gets a job at a Burger Joint downtown.",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/1/w780.jpg",
-        "moviedb_id": 880503
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:2",
         "title": "Little D's First Bite (aka Ghoul Days)",
+        "released": "1991-09-04",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1991-09-04T00:00:00.000Z",
         "overview": "Little Dracula Get His First Bite",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/2/w780.jpg",
-        "moviedb_id": 880504
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:3",
         "title": "Little D's Surprise",
+        "released": "1991-09-05",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1991-09-05T00:00:00.000Z",
         "overview": "Little Dracula Gets A Surprise",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/3/w780.jpg",
-        "moviedb_id": 880506
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:4",
         "title": "Bite Before Christmas",
+        "released": "1991-09-06",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1991-09-06T00:00:00.000Z",
         "overview": "Christmas Episode",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/4/w780.jpg",
-        "moviedb_id": 880505
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:5",
         "title": "Little D Goes HawaIIan",
+        "released": "1991-09-07",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1991-09-07T00:00:00.000Z",
         "overview": "Little D Goes to Hawaii due to the terriable weather conditions in Transylvania.",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/5/w780.jpg",
-        "moviedb_id": 880507
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:6",
         "title": "Little D's Halloween",
+        "released": "1991-10-31",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1991-10-31T00:00:00.000Z",
         "overview": "Little Dracula,his family,& best friend Werebunny go out for some Halloween fun dressed up as regular people.",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/6/w780.jpg",
-        "moviedb_id": 880508
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:7",
         "title": "Episode 7",
+        "released": "1991-11-01",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1991-11-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/7/w780.jpg",
-        "moviedb_id": 2857908
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:8",
         "title": "Episode 8",
+        "released": "1991-11-02",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1991-11-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/8/w780.jpg",
-        "moviedb_id": 2857909
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:9",
         "title": "Episode 9",
+        "released": "1991-11-05",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1991-11-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/9/w780.jpg",
-        "moviedb_id": 2857911
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:10",
         "title": "Episode 10",
+        "released": "1991-11-06",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1991-11-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/10/w780.jpg",
-        "moviedb_id": 2857912
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:11",
         "title": "Episode 11",
+        "released": "1991-11-07",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1991-11-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/11/w780.jpg",
-        "moviedb_id": 2857915
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:12",
         "title": "Episode 12",
+        "released": "1991-11-08",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1991-11-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/12/w780.jpg",
-        "moviedb_id": 2857916
+        "runtime": 30
       },
       {
         "id": "tt0101135:1:13",
         "title": "Episode 13",
+        "released": "1991-11-09",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1991-11-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/1/13/w780.jpg",
-        "moviedb_id": 2857917
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:1",
         "title": "Deadwood's Complaint",
+        "released": "1999-10-02",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1999-10-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/1/w780.jpg",
-        "moviedb_id": 880497
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:2",
         "title": "Easy Biters",
+        "released": "1999-10-02",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1999-10-02T00:00:01.000Z",
         "overview": "Little Dracula gets a Bike from his father Big Dracula. Little Dracula customizes the bike into a motorcycle.He has a race with his new motorcycle with a gang that gang that calls themselves the Roxettes.",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/2/w780.jpg",
-        "moviedb_id": 880498
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:3",
         "title": "Bat Boys",
+        "released": "1999-10-02",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1999-10-02T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/3/w780.jpg",
-        "moviedb_id": 880496
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:4",
         "title": "The Chamber of Unspeakable Terror",
+        "released": "1999-10-02",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1999-10-02T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/4/w780.jpg",
-        "moviedb_id": 880501
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:5",
         "title": "The Bite at the Ghoul School Corral",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1999-10-02T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/5/w780.jpg",
-        "moviedb_id": 880502
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:6",
         "title": "Midnight Madness",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1999-10-02T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/6/w780.jpg",
-        "moviedb_id": 880500
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:7",
         "title": "Deadly Screentest",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1999-10-02T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/7/w780.jpg",
-        "moviedb_id": 880499
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:8",
         "title": "Episode 8",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1999-10-02T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/8/w780.jpg",
-        "moviedb_id": 5478486
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:9",
         "title": "Episode 9",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1999-10-02T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/9/w780.jpg",
-        "moviedb_id": 5478492
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:10",
         "title": "Episode 10",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1999-10-02T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/10/w780.jpg",
-        "moviedb_id": 5478497
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:11",
         "title": "Episode 11",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "1999-10-02T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/11/w780.jpg",
-        "moviedb_id": 5478502
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:12",
         "title": "Episode 12",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "1999-10-02T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/12/w780.jpg",
-        "moviedb_id": 5478507
+        "runtime": 30
       },
       {
         "id": "tt0101135:2:13",
         "title": "Episode 13",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "1999-10-02T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0101135/2/13/w780.jpg",
-        "moviedb_id": 5478511
+        "runtime": 30
       }
     ]
   }

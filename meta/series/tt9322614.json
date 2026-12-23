@@ -21,46 +21,60 @@
     "imdb": "tt9322614",
     "tmdb_id": "99127",
     "tvdb_id": "362082",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2018-11-29",
+        "episode_count": 2,
+        "poster_path": "/28FJsMFGpWB8EZsM7uON3wUhefs.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2157069,
+        "name": "Part 1",
+        "overview": "With the grand opening of Jurassic World’s new super-secret dinosaur exhibit just days away, only one thing is missing - the dinosaurs! In order to get the job done, Simon Masrani enlists his newly-hired assistant, Claire Dearing, to ensure the new attraction opens on time…or else. Unfortunately, Owen Grady, the animal behaviorist Claire hired to deliver the dinosaurs, is late. From a runaway Gyrosphere, hang gliding with a Pteranodon, to a high-speed game of chicken with a T-Rex, Owen’s mission turns out to be far more difficult than anyone could have imagined. It’s the very beginning of Claire and Owen’s epic adventure, in LEGO ® Jurassic World: The Secret Exhibit.",
+        "air_date": "2018-11-29",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": "/oj4sQcTCPXl0FJIFqc6b2Uy7oJG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2157070,
+        "name": "Part 2",
+        "overview": "With the grand opening of Jurassic World’s new super-secret dinosaur exhibit just days away, only one thing is missing - the dinosaurs! In order to get the job done, Simon Masrani enlists his newly-hired assistant, Claire Dearing, to ensure the new attraction opens on time…or else. Unfortunately, Owen Grady, the animal behaviorist Claire hired to deliver the dinosaurs, is late. From a runaway Gyrosphere, hang gliding with a Pteranodon, to a high-speed game of chicken with a T-Rex, Owen’s mission turns out to be far more difficult than anyone could have imagined. It’s the very beginning of Claire and Owen’s epic adventure, in LEGO ® Jurassic World: The Secret Exhibit.",
+        "air_date": "2018-11-29",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": "/j6jaeIaoPPMw3ml3rsKzSQcI5Qb.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
-        "name": "Everything's Under Control",
-        "season": 0,
-        "number": 1,
-        "firstAired": null,
-        "tvdb_id": 7501823,
-        "rating": "0",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9322614/0/1/w780.jpg",
-        "id": "tt9322614:0:1",
-        "released": null,
-        "episode": 1
-      },
-      {
-        "name": "Part 1",
-        "season": 1,
-        "number": 1,
-        "firstAired": "2018-11-29T20:00:00.000Z",
-        "tvdb_id": 7122357,
-        "rating": "0",
-        "overview": "In an animated LEGO prequel adventure, Jurassic World's soon-to-be top employees, Owen and Claire, team up to move a trio of dinosaurs across the island for the grand opening of a new, super-secret exhibit.",
-        "thumbnail": "https://episodes.metahub.space/tt9322614/1/1/w780.jpg",
         "id": "tt9322614:1:1",
-        "released": "2018-11-29T20:00:00.000Z",
+        "title": "Part 1",
+        "released": "2018-11-29",
+        "season": 1,
         "episode": 1,
-        "description": "In an animated LEGO prequel adventure, Jurassic World's soon-to-be top employees, Owen and Claire, team up to move a trio of dinosaurs across the island for the grand opening of a new, super-secret exhibit."
+        "overview": "With the grand opening of Jurassic World’s new super-secret dinosaur exhibit just days away, only one thing is missing - the dinosaurs! In order to get the job done, Simon Masrani enlists his newly-hired assistant, Claire Dearing, to ensure the new attraction opens on time…or else. Unfortunately, Owen Grady, the animal behaviorist Claire hired to deliver the dinosaurs, is late. From a runaway Gyrosphere, hang gliding with a Pteranodon, to a high-speed game of chicken with a T-Rex, Owen’s mission turns out to be far more difficult than anyone could have imagined. It’s the very beginning of Claire and Owen’s epic adventure, in LEGO ® Jurassic World: The Secret Exhibit.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oj4sQcTCPXl0FJIFqc6b2Uy7oJG.jpg",
+        "runtime": 22
       },
       {
-        "name": "Part 2",
-        "season": 1,
-        "number": 2,
-        "firstAired": "2018-11-29T20:00:00.000Z",
-        "tvdb_id": 7122360,
-        "rating": "0",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9322614/1/2/w780.jpg",
         "id": "tt9322614:1:2",
-        "released": "2018-11-29T20:00:00.000Z",
-        "episode": 2
+        "title": "Part 2",
+        "released": "2018-11-29",
+        "season": 1,
+        "episode": 2,
+        "overview": "With the grand opening of Jurassic World’s new super-secret dinosaur exhibit just days away, only one thing is missing - the dinosaurs! In order to get the job done, Simon Masrani enlists his newly-hired assistant, Claire Dearing, to ensure the new attraction opens on time…or else. Unfortunately, Owen Grady, the animal behaviorist Claire hired to deliver the dinosaurs, is late. From a runaway Gyrosphere, hang gliding with a Pteranodon, to a high-speed game of chicken with a T-Rex, Owen’s mission turns out to be far more difficult than anyone could have imagined. It’s the very beginning of Claire and Owen’s epic adventure, in LEGO ® Jurassic World: The Secret Exhibit.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j6jaeIaoPPMw3ml3rsKzSQcI5Qb.jpg",
+        "runtime": 22
       }
     ]
   }

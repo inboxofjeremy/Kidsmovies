@@ -15,90 +15,144 @@
     "imdb": "tt11822998",
     "tmdb_id": "99626",
     "tvdb_id": "377321",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Limited Series",
+        "overview": "",
+        "air_date": "2020-02-26",
+        "episode_count": 6,
+        "poster_path": "/dLXgk0o0N0P5kzyQqWGh94ZzIxD.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2170389,
+        "name": "A Shock to the System",
+        "overview": "Dark details of Gabriel's story come to light as a shadowy source from inside the DCFS suggests that his case wasn't handled properly.",
+        "air_date": "2020-02-26",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 47,
+        "still_path": "/kmuMWjt5zmA6sHUOF8wwmxHbVJF.jpg",
+        "vote_average": 9.1
+      },
+      {
+        "id": 2174666,
+        "name": "Evil in this Courtroom",
+        "overview": "With hundreds of witnesses and thousands of documents, the trial of Isauro Aguirre begins — with Deputy DA Jonathan Hatami seeking the death penalty.",
+        "air_date": "2020-02-26",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 53,
+        "still_path": "/h0kvbkjnNNWdSdIAfvFsGUsum8q.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 2174667,
+        "name": "Failure at All Levels",
+        "overview": "Focus shifts to Gabriel's mother, Pearl, and the role she may have played in his death. Gabriel's teacher recounts a series of calls to child services.",
+        "air_date": "2020-02-26",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 63,
+        "still_path": "/smZ6jRoSrXwxlnmvwXuDYfPAOwV.jpg",
+        "vote_average": 9.2
+      },
+      {
+        "id": 2174668,
+        "name": "Death Has Got Him by the Hand",
+        "overview": "At Isauro's trial, a former security guard details his attempts to help Gabriel that hit a dead end with social services and the sheriff's department.",
+        "air_date": "2020-02-26",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 56,
+        "still_path": "/lvGl9bciNpc3eTeUceE8q7LELfZ.jpg",
+        "vote_average": 8.2
+      },
+      {
+        "id": 2174669,
+        "name": "Improper Regard or Indifference",
+        "overview": "The social workers fight to clear their names in court. Later, with the cameras turned off, Gabriel's siblings take the stand and give graphic testimony.",
+        "air_date": "2020-02-26",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 51,
+        "still_path": "/4CHPmLSkhGc6QIumNjRREf9xyEY.jpg",
+        "vote_average": 9.2
+      },
+      {
+        "id": 2174670,
+        "name": "Gabriel's Voice",
+        "overview": "As LA County assesses the cracks of a broken system, the jury reaches a verdict in Isauro's case, and Pearl Fernandez has her day in court.",
+        "air_date": "2020-02-26",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 61,
+        "still_path": "/djfobhw7zUjGqKp0JHhMYdAZ1PV.jpg",
+        "vote_average": 9.2
+      }
+    ],
     "videos": [
       {
-        "name": "A Shock to the System",
-        "season": 1,
-        "number": 1,
-        "firstAired": "2020-02-26T11:00:00.000Z",
-        "tvdb_id": 7598405,
-        "rating": "0",
-        "overview": "Dark details of Gabriel's story come to light as a shadowy source from inside the DCFS suggests that his cased wasn't handled properly.",
-        "thumbnail": "https://episodes.metahub.space/tt11822998/1/1/w780.jpg",
         "id": "tt11822998:1:1",
-        "released": "2020-02-26T11:00:00.000Z",
+        "title": "A Shock to the System",
+        "released": "2020-02-26",
+        "season": 1,
         "episode": 1,
-        "description": "Dark details of Gabriel's story come to light as a shadowy source from inside the DCFS suggests that his cased wasn't handled properly."
+        "overview": "Dark details of Gabriel's story come to light as a shadowy source from inside the DCFS suggests that his case wasn't handled properly.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kmuMWjt5zmA6sHUOF8wwmxHbVJF.jpg",
+        "runtime": 47
       },
       {
-        "name": "Evil in This Courtroom",
-        "season": 1,
-        "number": 2,
-        "firstAired": "2020-02-26T11:00:00.000Z",
-        "tvdb_id": 7599675,
-        "rating": "0",
-        "overview": "With hundreds of witnesses and thousands of documents, the trial of Isauro Aguirre begins - with Deputy DA Jonathan Hatami seeking the death penalty.",
-        "thumbnail": "https://episodes.metahub.space/tt11822998/1/2/w780.jpg",
         "id": "tt11822998:1:2",
-        "released": "2020-02-26T11:00:00.000Z",
+        "title": "Evil in this Courtroom",
+        "released": "2020-02-26",
+        "season": 1,
         "episode": 2,
-        "description": "With hundreds of witnesses and thousands of documents, the trial of Isauro Aguirre begins - with Deputy DA Jonathan Hatami seeking the death penalty."
+        "overview": "With hundreds of witnesses and thousands of documents, the trial of Isauro Aguirre begins — with Deputy DA Jonathan Hatami seeking the death penalty.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h0kvbkjnNNWdSdIAfvFsGUsum8q.jpg",
+        "runtime": 53
       },
       {
-        "name": "Failure at All Levels",
-        "season": 1,
-        "number": 3,
-        "firstAired": "2020-02-26T11:00:00.000Z",
-        "tvdb_id": 7599676,
-        "rating": "0",
-        "overview": "Focus shifts to Gabriel's mother, Pearl, and the role she may have played in his death. Gabriel's teacher recounts a series of calls to child services.",
-        "thumbnail": "https://episodes.metahub.space/tt11822998/1/3/w780.jpg",
         "id": "tt11822998:1:3",
-        "released": "2020-02-26T11:00:00.000Z",
+        "title": "Failure at All Levels",
+        "released": "2020-02-26",
+        "season": 1,
         "episode": 3,
-        "description": "Focus shifts to Gabriel's mother, Pearl, and the role she may have played in his death. Gabriel's teacher recounts a series of calls to child services."
+        "overview": "Focus shifts to Gabriel's mother, Pearl, and the role she may have played in his death. Gabriel's teacher recounts a series of calls to child services.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/smZ6jRoSrXwxlnmvwXuDYfPAOwV.jpg",
+        "runtime": 63
       },
       {
-        "name": "Death Has Got Him by the Hand",
-        "season": 1,
-        "number": 4,
-        "firstAired": "2020-02-26T11:00:00.000Z",
-        "tvdb_id": 7599677,
-        "rating": "0",
-        "overview": "At Isauro's trial, a former security guard details his attempts to help Gabriel that hit a dead end with social services and the sheriff's department.",
-        "thumbnail": "https://episodes.metahub.space/tt11822998/1/4/w780.jpg",
         "id": "tt11822998:1:4",
-        "released": "2020-02-26T11:00:00.000Z",
+        "title": "Death Has Got Him by the Hand",
+        "released": "2020-02-26",
+        "season": 1,
         "episode": 4,
-        "description": "At Isauro's trial, a former security guard details his attempts to help Gabriel that hit a dead end with social services and the sheriff's department."
+        "overview": "At Isauro's trial, a former security guard details his attempts to help Gabriel that hit a dead end with social services and the sheriff's department.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lvGl9bciNpc3eTeUceE8q7LELfZ.jpg",
+        "runtime": 56
       },
       {
-        "name": "Improper Regard or Indifference",
-        "season": 1,
-        "number": 5,
-        "firstAired": "2020-02-26T11:00:00.000Z",
-        "tvdb_id": 7599678,
-        "rating": "0",
-        "overview": "The social workers fight to clear their names in court. Later, with the cameras turned off, Gabriel's siblings take the stand and give graphic testimony.",
-        "thumbnail": "https://episodes.metahub.space/tt11822998/1/5/w780.jpg",
         "id": "tt11822998:1:5",
-        "released": "2020-02-26T11:00:00.000Z",
+        "title": "Improper Regard or Indifference",
+        "released": "2020-02-26",
+        "season": 1,
         "episode": 5,
-        "description": "The social workers fight to clear their names in court. Later, with the cameras turned off, Gabriel's siblings take the stand and give graphic testimony."
+        "overview": "The social workers fight to clear their names in court. Later, with the cameras turned off, Gabriel's siblings take the stand and give graphic testimony.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4CHPmLSkhGc6QIumNjRREf9xyEY.jpg",
+        "runtime": 51
       },
       {
-        "name": "Gabriel's Voice",
-        "season": 1,
-        "number": 6,
-        "firstAired": "2020-02-26T11:00:00.000Z",
-        "tvdb_id": 7599679,
-        "rating": "0",
-        "overview": "As LA County assesses the cracks of a broken system, the jury reaches a verdict in Isauro's case, and Pearl Fernandez has her day in court.",
-        "thumbnail": "https://episodes.metahub.space/tt11822998/1/6/w780.jpg",
         "id": "tt11822998:1:6",
-        "released": "2020-02-26T11:00:00.000Z",
+        "title": "Gabriel's Voice",
+        "released": "2020-02-26",
+        "season": 1,
         "episode": 6,
-        "description": "As LA County assesses the cracks of a broken system, the jury reaches a verdict in Isauro's case, and Pearl Fernandez has her day in court."
+        "overview": "As LA County assesses the cracks of a broken system, the jury reaches a verdict in Isauro's case, and Pearl Fernandez has her day in court.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/djfobhw7zUjGqKp0JHhMYdAZ1PV.jpg",
+        "runtime": 61
       }
     ]
   }

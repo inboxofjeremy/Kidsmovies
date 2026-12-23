@@ -15,226 +15,446 @@
     "imdb": "tt32082949",
     "tmdb_id": "251604",
     "tvdb_id": "448859",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2024-08-07",
+        "episode_count": 10,
+        "poster_path": "/xA8FdhnjRjHoSrFhrE2YVET1cPc.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2026-01-29",
+        "episode_count": 10,
+        "poster_path": "/f7cTWW1kK0KZWtDc1n3tSUGqFYo.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5271407,
+        "name": "Land",
+        "overview": "The Gabba Friends explore a new place where rocks sing, a tree grants wishes, and a special guest reveals more amazement underground.",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": "/glNQzPqtOZ8Q9bkYh1QgavwsDzN.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 5271410,
+        "name": "Make",
+        "overview": "Kammy Kam and the Gabba parents teach the friends how to create things like pizza and go-karts. Plus, Plex shares an epic surprise.",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/jspBa5YJdfiYDDf9iaxhG2M8tk3.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 5271412,
+        "name": "Little",
+        "overview": "On a teeny-tiny adventure, the friends see their land in brand-new ways and bust a move with a rockin' shrimp band.",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/6zMuigLOOwliSovD9leaJ4mT8X3.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 5271413,
+        "name": "Air",
+        "overview": "They feel it, they breathe it, yet the friends don't really know how air works. Thankfully, The Wind swirls in to offer some answers.",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/kB2KbXPQCfHdN6ID4aWcIrW4GCm.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 5271415,
+        "name": "Water",
+        "overview": "Kammy Kam helps Foofa and Toodee go with the flow as the friends explore the wonders of water—complete with a party!",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/cRKNfUZy6bMId22H9zTHoKMOtyP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5271416,
+        "name": "Me",
+        "overview": "In a glimmering garden of mirrors, the friends look closer at what makes them unique and celebrate the return of a colorful creature.",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/zx4Dv8mAUlQlWClKT0SbXHQQOV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5271418,
+        "name": "Outside",
+        "overview": "After Toodee and Muno make the rain go away, the friends head outdoors to play and cross paths with a purr-fectly playful musician.",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/3esDAdkJQRK9h3dJaM3f4ZpclNZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5271419,
+        "name": "Silly",
+        "overview": "A mysterious box unleashes silliness all over GabbaLand, inspiring a visit from King Silly! But is there a time to not be silly?",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": "/hsc4S0lY9YYD5h7XuLgVNZ2vTwK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5271421,
+        "name": "Grow",
+        "overview": "With Kammy Kam's help, Brobee faces his first haircut, and a glam expert teaches the crew how to grow, change, and strut in style.",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": "/Yf5eFTMZ1RV0P7LQuDfAmK06wt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5271422,
+        "name": "Wonder",
+        "overview": "The friends dabble in daydreaming and explore things that make them think—including blooming flowers, bouncing animals, and feelings.",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": "/zE4962ZmUK5oaRUQOeKayuYx0XE.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 6320864,
+        "name": "Light",
+        "overview": "It's time to let the light in. From sunshine to moonbeams and even flashlights, the Gabba Friends explore it all.",
+        "air_date": "2026-01-29",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/6XkS8LayIezha8N0zLEaMPXYQmC.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 6320866,
+        "name": "Thanks",
+        "overview": "Let's boogie and do the Thank You Dance! With the help of the magic words “please” and “thank you,” everyone feels appreciated.",
+        "air_date": "2026-01-29",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/kmupgeqxdYRILnLYVYpcjFE3o5Y.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 6320867,
+        "name": "Home",
+        "overview": "There's no place like home. Toodee pays a visit to Foofa's colorful, cozy place for a fun-filled day celebrating homes of all shapes and sizes.",
+        "air_date": "2026-01-29",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/7s4IGospZCMwT0d7H0QEqCqkAq8.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 6320868,
+        "name": "New",
+        "overview": "Trying something new can be exciting and scary, but the friends are up to the task. They invent a dance, discover a flower, and meet a baby bird.",
+        "air_date": "2026-01-29",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": "/xymu4kLa05LK0XNgwKPYzjwrexH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6320869,
+        "name": "Help",
+        "overview": "We all need it, but we don't always ask for it—help! A day at the beach shows the gang all the ways they count on their friends and help the planet.",
+        "air_date": "2026-01-29",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/6bYOfv1VNF2g3MygrgeTVFOIqFs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6320870,
+        "name": "Body",
+        "overview": "Bodies. We all have them, but what do they do? The friends jump and wiggle until their hearts beat faster, then cool down with relaxing yoga.",
+        "air_date": "2026-01-29",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/nIfIGe0Q6uoOrq3x1PDDN5trxOk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6320871,
+        "name": "Try",
+        "overview": "If things don't work out, try again. The friends learn the importance of doing your best and trying brand-new things.",
+        "air_date": "2026-01-29",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/2gRNcl6jVgmlyWtj1yMSMko42vK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6320873,
+        "name": "Food",
+        "overview": "The friends plant, grow, and eat all kinds of food. With renewed energy, they bust a move with King Spaghetti.",
+        "air_date": "2026-01-29",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 25,
+        "still_path": "/461TJHN5rTcBYWmsuMaEeqen1yP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6320874,
+        "name": "Play",
+        "overview": "After a day full of games, Brobee's lumberjack buddies teach everyone how to have a party in your tummy.",
+        "air_date": "2026-01-29",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": "/qWOaZ8zlwsJpfLOfIFInbuQQDRH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6320875,
+        "name": "Go",
+        "overview": "Get ready to go, go, go! The friends travel all over GabbaLand on a quest to find the places on Kammy Kam's Magic Picture Card.",
+        "air_date": "2026-01-29",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 26,
+        "still_path": "/z2yhZR6b4GYrVToyu9JlfNr3osc.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt32082949:1:1",
         "title": "Land",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2024-08-08T00:00:00.000Z",
         "overview": "The Gabba Friends explore a new place where rocks sing, a tree grants wishes, and a special guest reveals more amazement underground.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/1/1/w780.jpg",
-        "moviedb_id": 5271407
+        "thumbnail": "https://image.tmdb.org/t/p/w500/glNQzPqtOZ8Q9bkYh1QgavwsDzN.jpg",
+        "runtime": 25
       },
       {
         "id": "tt32082949:1:2",
         "title": "Make",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-08-08T00:00:01.000Z",
         "overview": "Kammy Kam and the Gabba parents teach the friends how to create things like pizza and go-karts. Plus, Plex shares an epic surprise.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/1/2/w780.jpg",
-        "moviedb_id": 5271410
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jspBa5YJdfiYDDf9iaxhG2M8tk3.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:1:3",
         "title": "Little",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-08-08T00:00:02.000Z",
         "overview": "On a teeny-tiny adventure, the friends see their land in brand-new ways and bust a move with a rockin' shrimp band.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/1/3/w780.jpg",
-        "moviedb_id": 5271412
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6zMuigLOOwliSovD9leaJ4mT8X3.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:1:4",
         "title": "Air",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2024-08-08T00:00:03.000Z",
         "overview": "They feel it, they breathe it, yet the friends don't really know how air works. Thankfully, The Wind swirls in to offer some answers.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/1/4/w780.jpg",
-        "moviedb_id": 5271413
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kB2KbXPQCfHdN6ID4aWcIrW4GCm.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:1:5",
         "title": "Water",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2024-08-08T00:00:04.000Z",
         "overview": "Kammy Kam helps Foofa and Toodee go with the flow as the friends explore the wonders of water—complete with a party!",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/1/5/w780.jpg",
-        "moviedb_id": 5271415
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cRKNfUZy6bMId22H9zTHoKMOtyP.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:1:6",
         "title": "Me",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2024-08-08T00:00:05.000Z",
         "overview": "In a glimmering garden of mirrors, the friends look closer at what makes them unique and celebrate the return of a colorful creature.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/1/6/w780.jpg",
-        "moviedb_id": 5271416
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zx4Dv8mAUlQlWClKT0SbXHQQOV.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:1:7",
         "title": "Outside",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2024-08-08T00:00:06.000Z",
         "overview": "After Toodee and Muno make the rain go away, the friends head outdoors to play and cross paths with a purr-fectly playful musician.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/1/7/w780.jpg",
-        "moviedb_id": 5271418
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3esDAdkJQRK9h3dJaM3f4ZpclNZ.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:1:8",
         "title": "Silly",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2024-08-08T00:00:07.000Z",
         "overview": "A mysterious box unleashes silliness all over GabbaLand, inspiring a visit from King Silly! But is there a time to not be silly?",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/1/8/w780.jpg",
-        "moviedb_id": 5271419
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hsc4S0lY9YYD5h7XuLgVNZ2vTwK.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:1:9",
         "title": "Grow",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2024-08-08T00:00:08.000Z",
         "overview": "With Kammy Kam's help, Brobee faces his first haircut, and a glam expert teaches the crew how to grow, change, and strut in style.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/1/9/w780.jpg",
-        "moviedb_id": 5271421
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Yf5eFTMZ1RV0P7LQuDfAmK06wt.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:1:10",
         "title": "Wonder",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2024-08-08T00:00:09.000Z",
         "overview": "The friends dabble in daydreaming and explore things that make them think—including blooming flowers, bouncing animals, and feelings.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/1/10/w780.jpg",
-        "moviedb_id": 5271422
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zE4962ZmUK5oaRUQOeKayuYx0XE.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:2:1",
         "title": "Light",
+        "released": "2026-01-29",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2026-01-29T00:00:00.000Z",
         "overview": "It's time to let the light in. From sunshine to moonbeams and even flashlights, the Gabba Friends explore it all.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/2/1/w780.jpg",
-        "moviedb_id": 6320864
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6XkS8LayIezha8N0zLEaMPXYQmC.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:2:2",
         "title": "Thanks",
+        "released": "2026-01-29",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2026-01-29T00:00:01.000Z",
         "overview": "Let's boogie and do the Thank You Dance! With the help of the magic words “please” and “thank you,” everyone feels appreciated.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/2/2/w780.jpg",
-        "moviedb_id": 6320866
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kmupgeqxdYRILnLYVYpcjFE3o5Y.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:2:3",
         "title": "Home",
+        "released": "2026-01-29",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2026-01-29T00:00:02.000Z",
         "overview": "There's no place like home. Toodee pays a visit to Foofa's colorful, cozy place for a fun-filled day celebrating homes of all shapes and sizes.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/2/3/w780.jpg",
-        "moviedb_id": 6320867
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7s4IGospZCMwT0d7H0QEqCqkAq8.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:2:4",
         "title": "New",
+        "released": "2026-01-29",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2026-01-29T00:00:03.000Z",
         "overview": "Trying something new can be exciting and scary, but the friends are up to the task. They invent a dance, discover a flower, and meet a baby bird.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/2/4/w780.jpg",
-        "moviedb_id": 6320868
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xymu4kLa05LK0XNgwKPYzjwrexH.jpg",
+        "runtime": 25
       },
       {
         "id": "tt32082949:2:5",
         "title": "Help",
+        "released": "2026-01-29",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2026-01-29T00:00:04.000Z",
         "overview": "We all need it, but we don't always ask for it—help! A day at the beach shows the gang all the ways they count on their friends and help the planet.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/2/5/w780.jpg",
-        "moviedb_id": 6320869
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6bYOfv1VNF2g3MygrgeTVFOIqFs.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:2:6",
         "title": "Body",
+        "released": "2026-01-29",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2026-01-29T00:00:05.000Z",
         "overview": "Bodies. We all have them, but what do they do? The friends jump and wiggle until their hearts beat faster, then cool down with relaxing yoga.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/2/6/w780.jpg",
-        "moviedb_id": 6320870
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nIfIGe0Q6uoOrq3x1PDDN5trxOk.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:2:7",
         "title": "Try",
+        "released": "2026-01-29",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2026-01-29T00:00:06.000Z",
         "overview": "If things don't work out, try again. The friends learn the importance of doing your best and trying brand-new things.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/2/7/w780.jpg",
-        "moviedb_id": 6320871
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2gRNcl6jVgmlyWtj1yMSMko42vK.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:2:8",
         "title": "Food",
+        "released": "2026-01-29",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2026-01-29T00:00:07.000Z",
         "overview": "The friends plant, grow, and eat all kinds of food. With renewed energy, they bust a move with King Spaghetti.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/2/8/w780.jpg",
-        "moviedb_id": 6320873
+        "thumbnail": "https://image.tmdb.org/t/p/w500/461TJHN5rTcBYWmsuMaEeqen1yP.jpg",
+        "runtime": 25
       },
       {
         "id": "tt32082949:2:9",
         "title": "Play",
+        "released": "2026-01-29",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2026-01-29T00:00:08.000Z",
         "overview": "After a day full of games, Brobee's lumberjack buddies teach everyone how to have a party in your tummy.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/2/9/w780.jpg",
-        "moviedb_id": 6320874
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qWOaZ8zlwsJpfLOfIFInbuQQDRH.jpg",
+        "runtime": 24
       },
       {
         "id": "tt32082949:2:10",
         "title": "Go",
+        "released": "2026-01-29",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2026-01-29T00:00:09.000Z",
         "overview": "Get ready to go, go, go! The friends travel all over GabbaLand on a quest to find the places on Kammy Kam's Magic Picture Card.",
-        "thumbnail": "https://episodes.metahub.space/tt32082949/2/10/w780.jpg",
-        "moviedb_id": 6320875
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z2yhZR6b4GYrVToyu9JlfNr3osc.jpg",
+        "runtime": 26
       }
     ]
   }

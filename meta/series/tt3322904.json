@@ -17,66 +17,122 @@
     "imdb": "tt3322904",
     "tmdb_id": "62576",
     "tvdb_id": "354864",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Miniseries",
+        "overview": "",
+        "air_date": "2013-11-05",
+        "episode_count": 5,
+        "poster_path": "/AojpQLjHKfr7Qtg2j1Xf4PTrD8D.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1058217,
+        "name": "A Faceful of Danger!",
+        "overview": "The evil Loki makes plans to take down Spider-Man by overloading Doctor Octopus and taking control of him using the Norn Frost snowball.",
+        "air_date": "2013-11-05",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 5,
+        "still_path": "/d0NM4BQEzscKSWA3cfeI0QfPKfI.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 1058218,
+        "name": "Slaughter on the 23rd Floor!",
+        "overview": "",
+        "air_date": "2013-11-05",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 4,
+        "still_path": "/kkzNMTZHb1T7d3qT9lFf39pxaN8.jpg",
+        "vote_average": 3.5
+      },
+      {
+        "id": 1058219,
+        "name": "Obnoxious Mandarin!",
+        "overview": "Mandarin attacks Iron Man's Malibu Mansion. Will Iron Man and Pepper Potts save the mansion before Mandarin reduces it to a pile of rubble?",
+        "air_date": "2013-11-05",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 4,
+        "still_path": "/bB3XsHpAweRP74lralTc5dpcs4Y.jpg",
+        "vote_average": 3.5
+      },
+      {
+        "id": 1058220,
+        "name": "Operation Doofus Drop!",
+        "overview": "Loki overloads Abomination, the huge gamma-monster. Can Iron Man, Iron Fist, and The Hulk stop him?",
+        "air_date": "2013-11-05",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 4,
+        "still_path": "/u1BHYtJfGY1BaUElhWDiBGattpf.jpg",
+        "vote_average": 3.8
+      },
+      {
+        "id": 1058221,
+        "name": "Assault, Off-Asgard!",
+        "overview": "Loki sets his mind-controlled villains loose. Can Spider-Man, Thor, and Iron Man team up with S.H.I.E.L.D. to stop Loki's overloaded team?",
+        "air_date": "2013-11-05",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 5,
+        "still_path": "/juuQAywr3OfXz9HIo0ij8NIev9S.jpg",
+        "vote_average": 3
+      }
+    ],
     "videos": [
       {
-        "name": "A Faceful of Danger!",
-        "season": 1,
-        "number": 1,
-        "firstAired": "2013-11-05T00:00:00.000Z",
-        "rating": "6.5",
         "id": "tt3322904:1:1",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt3322904/1/1/w780.jpg",
-        "released": "2013-11-05T00:00:00.000Z",
-        "episode": 1
+        "title": "A Faceful of Danger!",
+        "released": "2013-11-05",
+        "season": 1,
+        "episode": 1,
+        "overview": "The evil Loki makes plans to take down Spider-Man by overloading Doctor Octopus and taking control of him using the Norn Frost snowball.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d0NM4BQEzscKSWA3cfeI0QfPKfI.jpg",
+        "runtime": 5
       },
       {
-        "name": "Slaughter on the 23rd Floor!",
-        "season": 1,
-        "number": 2,
-        "firstAired": "2013-11-05T00:00:00.000Z",
-        "rating": "6.5",
         "id": "tt3322904:1:2",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt3322904/1/2/w780.jpg",
-        "released": "2013-11-05T00:00:00.000Z",
-        "episode": 2
+        "title": "Slaughter on the 23rd Floor!",
+        "released": "2013-11-05",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kkzNMTZHb1T7d3qT9lFf39pxaN8.jpg",
+        "runtime": 4
       },
       {
-        "name": "Obnoxious Mandarin!",
-        "season": 1,
-        "number": 3,
-        "firstAired": "2013-11-05T00:00:00.000Z",
-        "rating": "6.4",
         "id": "tt3322904:1:3",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt3322904/1/3/w780.jpg",
-        "released": "2013-11-05T00:00:00.000Z",
-        "episode": 3
+        "title": "Obnoxious Mandarin!",
+        "released": "2013-11-05",
+        "season": 1,
+        "episode": 3,
+        "overview": "Mandarin attacks Iron Man's Malibu Mansion. Will Iron Man and Pepper Potts save the mansion before Mandarin reduces it to a pile of rubble?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bB3XsHpAweRP74lralTc5dpcs4Y.jpg",
+        "runtime": 4
       },
       {
-        "name": "Operation Doofus Drop!",
-        "season": 1,
-        "number": 4,
-        "firstAired": "2013-11-05T00:00:00.000Z",
-        "rating": "6.5",
         "id": "tt3322904:1:4",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt3322904/1/4/w780.jpg",
-        "released": "2013-11-05T00:00:00.000Z",
-        "episode": 4
+        "title": "Operation Doofus Drop!",
+        "released": "2013-11-05",
+        "season": 1,
+        "episode": 4,
+        "overview": "Loki overloads Abomination, the huge gamma-monster. Can Iron Man, Iron Fist, and The Hulk stop him?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u1BHYtJfGY1BaUElhWDiBGattpf.jpg",
+        "runtime": 4
       },
       {
-        "name": "Assault, Off-Asgard!",
-        "season": 1,
-        "number": 5,
-        "firstAired": "2013-11-05T00:00:00.000Z",
-        "rating": "6.9",
         "id": "tt3322904:1:5",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt3322904/1/5/w780.jpg",
-        "released": "2013-11-05T00:00:00.000Z",
-        "episode": 5
+        "title": "Assault, Off-Asgard!",
+        "released": "2013-11-05",
+        "season": 1,
+        "episode": 5,
+        "overview": "Loki sets his mind-controlled villains loose. Can Spider-Man, Thor, and Iron Man team up with S.H.I.E.L.D. to stop Loki's overloaded team?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/juuQAywr3OfXz9HIo0ij8NIev9S.jpg",
+        "runtime": 5
       }
     ]
   }

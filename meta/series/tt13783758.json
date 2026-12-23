@@ -16,50 +16,102 @@
     "imdb": "tt13783758",
     "tmdb_id": "112851",
     "tvdb_id": "391302",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Miniseries",
+        "overview": "When a mysterious force steals Tony Stark’s weather machine to wreak havoc on the world, the Avengers must survive the extreme storms to save the day.",
+        "air_date": "2020-11-01",
+        "episode_count": 4,
+        "poster_path": "/yeCEBB9eLeJ4nmj00ePD7eqeWYx.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2502084,
+        "name": "Iron Rivalry",
+        "overview": "To prevent AIM and their mysterious evil benefactor from destroying the world, the Avengers must survive the most extreme weather ever unleashed!",
+        "air_date": "2020-11-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": "/qYGkmYzkRlIe7zMz6uccAzYNQLk.jpg",
+        "vote_average": 3.2
+      },
+      {
+        "id": 2510981,
+        "name": "Friends and Foes",
+        "overview": "Black Widow and Hawkeye need to take back the weather machine AIM has stolen.",
+        "air_date": "2020-11-09",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": "/apZqao4WzoGdqJaZWeFeWm2RH4r.jpg",
+        "vote_average": 3.3
+      },
+      {
+        "id": 2510982,
+        "name": "Wild Weather",
+        "overview": "The Avengers must break into teams to stop Red Skull.",
+        "air_date": "2020-11-16",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": "/sbpw8G0Qfv069W4ssxBAdgumnAs.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 2525999,
+        "name": "Red Skull Rising",
+        "overview": "Black Widow, Hawkeye and The Hulk are left to defend New York City while Justin Hammer, Captain America and Iron Man faces the Red Skull.",
+        "air_date": "2020-11-23",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": "/99hcecKRZNOgdLc9h3wYVpDSMii.jpg",
+        "vote_average": 3.2
+      }
+    ],
     "videos": [
       {
         "id": "tt13783758:1:1",
         "title": "Iron Rivalry",
+        "released": "2020-11-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-11-01T00:00:00.000Z",
         "overview": "To prevent AIM and their mysterious evil benefactor from destroying the world, the Avengers must survive the most extreme weather ever unleashed!",
-        "thumbnail": "https://episodes.metahub.space/tt13783758/1/1/w780.jpg",
-        "moviedb_id": 2502084
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qYGkmYzkRlIe7zMz6uccAzYNQLk.jpg",
+        "runtime": 22
       },
       {
         "id": "tt13783758:1:2",
         "title": "Friends and Foes",
+        "released": "2020-11-09",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-11-09T00:00:00.000Z",
         "overview": "Black Widow and Hawkeye need to take back the weather machine AIM has stolen.",
-        "thumbnail": "https://episodes.metahub.space/tt13783758/1/2/w780.jpg",
-        "moviedb_id": 2510981
+        "thumbnail": "https://image.tmdb.org/t/p/w500/apZqao4WzoGdqJaZWeFeWm2RH4r.jpg",
+        "runtime": 22
       },
       {
         "id": "tt13783758:1:3",
         "title": "Wild Weather",
+        "released": "2020-11-16",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-11-16T00:00:00.000Z",
         "overview": "The Avengers must break into teams to stop Red Skull.",
-        "thumbnail": "https://episodes.metahub.space/tt13783758/1/3/w780.jpg",
-        "moviedb_id": 2510982
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sbpw8G0Qfv069W4ssxBAdgumnAs.jpg",
+        "runtime": 22
       },
       {
         "id": "tt13783758:1:4",
         "title": "Red Skull Rising",
+        "released": "2020-11-23",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-11-23T00:00:00.000Z",
         "overview": "Black Widow, Hawkeye and The Hulk are left to defend New York City while Justin Hammer, Captain America and Iron Man faces the Red Skull.",
-        "thumbnail": "https://episodes.metahub.space/tt13783758/1/4/w780.jpg",
-        "moviedb_id": 2525999
+        "thumbnail": "https://image.tmdb.org/t/p/w500/99hcecKRZNOgdLc9h3wYVpDSMii.jpg",
+        "runtime": 22
       }
     ]
   }

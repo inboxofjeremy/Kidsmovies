@@ -16,336 +16,596 @@
     "imdb": "tt27251475",
     "tmdb_id": "247403",
     "tvdb_id": "431099",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2023-02-13",
+        "episode_count": 15,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2024-01-15",
+        "episode_count": 15,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5168553,
+        "name": "Andy and the Emperor Penguins",
+        "overview": "Andy, Jen and Scout head to Antarctica on a global adventure in search of brown patches on the ice. Along the way, they meet some emperor penguins.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5515992,
+        "name": "Andy and the Aardvark",
+        "overview": "Andy, Jen and Scout head to the Kalahari Desert in Southern Africa on a global adventure in search of the elusive aardvark.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5515993,
+        "name": "Andy and the Fishing Cats",
+        "overview": "Andy, Jen and Scout head to the tropical island of Sri Lanka in Southern Asia on a global adventure in search of fishing cats.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5515994,
+        "name": "Andy and the River Chub",
+        "overview": "Andy, Jen and Scout head off on a global adventure to North America in search of a river chub that builds an underwater nest with over 7,000 pebbles.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5515995,
+        "name": "Andy and the Forest Elephants",
+        "overview": "Andy, Jen and Scout head to the Congolese Basin in Central Africa on a global adventure in search of a mysterious clearing created by forest elephants.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5515996,
+        "name": "Andy and the Orangutans",
+        "overview": "Andy, Jen and Scout head off on a global adventure to the rainforests of Borneo in Southeast Asia in search of an orangutan mother and her baby.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5515997,
+        "name": "Andy and the Cassowary",
+        "overview": "Andy, Jen and Scout head off on a global adventure to the jungles of Australia in search of a cassowary. Along the way, they meet some wild budgerigars.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5515998,
+        "name": "Andy and the African Penguins",
+        "overview": "Andy, Jen and Scout head to Cape Town on the coast of South Africa on a global adventure to find out why African penguins are living in the city.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5515999,
+        "name": "Andy and the Barbary Macaques",
+        "overview": "Andy, Jen and Scout head off on a global adventure to the Rock of Gibraltar in Europe to count all the Barbary macaques that live there.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516000,
+        "name": "Andy and the Blue-Eyed Black Lemurs",
+        "overview": "Andy, Jen and Scout head to the island of Madagascar off the coast of southern Africa to find out how blue-eyed black lemurs deal with itchy bugs.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516001,
+        "name": "Andy and the Tree-Hole Frog",
+        "overview": "Andy, Jen and Scout head off on a global adventure to the rainforests of Borneo to find out how the tree-hole frog makes itself heard in a noisy forest.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516003,
+        "name": "Andy and the Grizzly Bears",
+        "overview": "Andy, Jen and Scout head off on a global adventure to Sierra Nevada in California to search for a mother grizzly bear and her cubs.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516006,
+        "name": "Andy and the Chimpanzees",
+        "overview": "Andy, Jen and Scout head to the forests of the Ivory Coast in West Africa on a global adventure to find out how chimpanzees break open African walnuts.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516013,
+        "name": "Andy and the Manatees",
+        "overview": "Andy, Jen and Scout head off on a global adventure to Crystal River in Florida, North America, to find out how manatees survive the cold water in winter.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516017,
+        "name": "Andy and the Grey-Headed Albatross",
+        "overview": "Andy, Jen and Scout head to Bird Island in Antarctica to help rescue a grey-headed albatross chick that gets blown off its nest during a storm.",
+        "air_date": "2023-02-13",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516021,
+        "name": "Andy and the Humboldt Penguins",
+        "overview": "Andy, Jen and Scout embark on a global adventure to the Peruvian desert to discover what is making a colony of Humboldt penguins so smelly. Along the way, they meet some sea lions.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516023,
+        "name": "Andy and the Smooth-Coated Otters",
+        "overview": "Andy, Jen and Scout jet off in the Explorer to Singapore on a global adventure to help guide a smooth-coated otter family back to the safety of a nearby river.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516024,
+        "name": "Andy and the Hippos",
+        "overview": "Andy, Jen and Scout explore the Okavango Delta, Africa, in search of hippos. Along the way, Andy hitches a ride with an oxpecker and gets stuck in the mud with fighting hippos.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516025,
+        "name": "Andy and the Piraputanga",
+        "overview": "Andy, Jen and Scout head to the Amazon rainforest on a global adventure to discover how piraputanga fish feed on berries above the water’s surface.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516028,
+        "name": "Andy and the Purple Swamphen",
+        "overview": "Andy, Jen and Scout head to the wetlands of Thailand on a global adventure in search of purple swamphens and discover they eat invasive snails.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516030,
+        "name": "Andy and the European Hamster",
+        "overview": "Andy, Jen and Scout head off on a global adventure to Vienna, Austria, in search of European hamsters. The team discover that wild hamsters have a taste for flowers and candle wax.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516033,
+        "name": "Andy and the Pallas's Cats",
+        "overview": "Andy, Jen and Scout embark on a global adventure to Mongolia in eastern Asia to uncover the mystery of moving rocks. Along the way, they meet a family of Pallas’s cats.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516035,
+        "name": "Andy and the Swollen-Nosed Side-Blotched Lizard",
+        "overview": "Andy, Jen and Scout head to the Sea of Cortez to rescue a swollen-nosed side-blotched lizard and discover that its taste for salty seafood means it sneezes out the excess salt.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516037,
+        "name": "Andy and the Spotted Hyenas",
+        "overview": "Andy, Jen and Scout jet off in the Explorer, embarking on a global adventure to Kenya in search of spotted hyenas. They discover how hyenas use a secret body language to communicate.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516039,
+        "name": "Andy and the Scarlet Macaws",
+        "overview": "Andy, Jen and Scout head to the Amazon on a global adventure to discover how scarlet macaw chicks get the vital salt they need in their diet in order to survive.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516040,
+        "name": "Andy and the Mountain Gorillas",
+        "overview": "Andy, Jen and Scout explore Uganda's impenetrable forests on a global adventure to find a new baby gorilla who’s just learning how to climb and forage for himself.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516042,
+        "name": "Andy and the Sea Otters",
+        "overview": "Andy, Jen and Scout head off on a global adventure to California, on the west coast of America, in search of a sea otter mother and pup that are living in a busy boating marina.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516043,
+        "name": "Andy and the Bobwhite Quails",
+        "overview": "Andy, Jen and Scout head off on a global adventure to North America to discover the creatures living in the wild spaces between crops. Along the way, they meet some bobwhite quails.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516044,
+        "name": "Andy and the Long-Tailed Macaques",
+        "overview": "Andy, Jen and Scout jet off in the Explorer and head to Thailand on a global adventure in search of long-tailed macaques. The team discover macaques have an appetite for shellfish.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5516045,
+        "name": "Andy and the Kamchatka Brown Bears",
+        "overview": "Andy, Jen and Scout head to Asia on a global adventure to discover why Kamchatka brown bears are gathering at an active volcano. Along the way, they meet a Siberian flying squirrel.",
+        "air_date": "2024-01-15",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt27251475:1:1",
         "title": "Andy and the Emperor Penguins",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-02-13T00:00:00.000Z",
-        "overview": "Andy, Jen and Scout head to Antarctica on a global adventure in search of brown patches on the ice. Along the way, they meet some emperor penguins.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/1/w780.jpg",
-        "moviedb_id": 5168553
+        "overview": "Andy, Jen and Scout head to Antarctica on a global adventure in search of brown patches on the ice. Along the way, they meet some emperor penguins."
       },
       {
         "id": "tt27251475:1:2",
         "title": "Andy and the Aardvark",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2023-02-13T00:00:01.000Z",
-        "overview": "Andy, Jen and Scout head to the Kalahari Desert in Southern Africa on a global adventure in search of the elusive aardvark.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/2/w780.jpg",
-        "moviedb_id": 5515992
+        "overview": "Andy, Jen and Scout head to the Kalahari Desert in Southern Africa on a global adventure in search of the elusive aardvark."
       },
       {
         "id": "tt27251475:1:3",
         "title": "Andy and the Fishing Cats",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2023-02-13T00:00:02.000Z",
-        "overview": "Andy, Jen and Scout head to the tropical island of Sri Lanka in Southern Asia on a global adventure in search of fishing cats.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/3/w780.jpg",
-        "moviedb_id": 5515993
+        "overview": "Andy, Jen and Scout head to the tropical island of Sri Lanka in Southern Asia on a global adventure in search of fishing cats."
       },
       {
         "id": "tt27251475:1:4",
         "title": "Andy and the River Chub",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2023-02-13T00:00:03.000Z",
-        "overview": "Andy, Jen and Scout head off on a global adventure to North America in search of a river chub that builds an underwater nest with over 7,000 pebbles.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/4/w780.jpg",
-        "moviedb_id": 5515994
+        "overview": "Andy, Jen and Scout head off on a global adventure to North America in search of a river chub that builds an underwater nest with over 7,000 pebbles."
       },
       {
         "id": "tt27251475:1:5",
         "title": "Andy and the Forest Elephants",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2023-02-13T00:00:04.000Z",
-        "overview": "Andy, Jen and Scout head to the Congolese Basin in Central Africa on a global adventure in search of a mysterious clearing created by forest elephants.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/5/w780.jpg",
-        "moviedb_id": 5515995
+        "overview": "Andy, Jen and Scout head to the Congolese Basin in Central Africa on a global adventure in search of a mysterious clearing created by forest elephants."
       },
       {
         "id": "tt27251475:1:6",
         "title": "Andy and the Orangutans",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2023-02-13T00:00:05.000Z",
-        "overview": "Andy, Jen and Scout head off on a global adventure to the rainforests of Borneo in Southeast Asia in search of an orangutan mother and her baby.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/6/w780.jpg",
-        "moviedb_id": 5515996
+        "overview": "Andy, Jen and Scout head off on a global adventure to the rainforests of Borneo in Southeast Asia in search of an orangutan mother and her baby."
       },
       {
         "id": "tt27251475:1:7",
         "title": "Andy and the Cassowary",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2023-02-13T00:00:06.000Z",
-        "overview": "Andy, Jen and Scout head off on a global adventure to the jungles of Australia in search of a cassowary. Along the way, they meet some wild budgerigars.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/7/w780.jpg",
-        "moviedb_id": 5515997
+        "overview": "Andy, Jen and Scout head off on a global adventure to the jungles of Australia in search of a cassowary. Along the way, they meet some wild budgerigars."
       },
       {
         "id": "tt27251475:1:8",
         "title": "Andy and the African Penguins",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2023-02-13T00:00:07.000Z",
-        "overview": "Andy, Jen and Scout head to Cape Town on the coast of South Africa on a global adventure to find out why African penguins are living in the city.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/8/w780.jpg",
-        "moviedb_id": 5515998
+        "overview": "Andy, Jen and Scout head to Cape Town on the coast of South Africa on a global adventure to find out why African penguins are living in the city."
       },
       {
         "id": "tt27251475:1:9",
         "title": "Andy and the Barbary Macaques",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2023-02-13T00:00:08.000Z",
-        "overview": "Andy, Jen and Scout head off on a global adventure to the Rock of Gibraltar in Europe to count all the Barbary macaques that live there.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/9/w780.jpg",
-        "moviedb_id": 5515999
+        "overview": "Andy, Jen and Scout head off on a global adventure to the Rock of Gibraltar in Europe to count all the Barbary macaques that live there."
       },
       {
         "id": "tt27251475:1:10",
         "title": "Andy and the Blue-Eyed Black Lemurs",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2023-02-13T00:00:09.000Z",
-        "overview": "Andy, Jen and Scout head to the island of Madagascar off the coast of southern Africa to find out how blue-eyed black lemurs deal with itchy bugs.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/10/w780.jpg",
-        "moviedb_id": 5516000
+        "overview": "Andy, Jen and Scout head to the island of Madagascar off the coast of southern Africa to find out how blue-eyed black lemurs deal with itchy bugs."
       },
       {
         "id": "tt27251475:1:11",
         "title": "Andy and the Tree-Hole Frog",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2023-02-13T00:00:10.000Z",
-        "overview": "Andy, Jen and Scout head off on a global adventure to the rainforests of Borneo to find out how the tree-hole frog makes itself heard in a noisy forest.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/11/w780.jpg",
-        "moviedb_id": 5516001
+        "overview": "Andy, Jen and Scout head off on a global adventure to the rainforests of Borneo to find out how the tree-hole frog makes itself heard in a noisy forest."
       },
       {
         "id": "tt27251475:1:12",
         "title": "Andy and the Grizzly Bears",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2023-02-13T00:00:11.000Z",
-        "overview": "Andy, Jen and Scout head off on a global adventure to Sierra Nevada in California to search for a mother grizzly bear and her cubs.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/12/w780.jpg",
-        "moviedb_id": 5516003
+        "overview": "Andy, Jen and Scout head off on a global adventure to Sierra Nevada in California to search for a mother grizzly bear and her cubs."
       },
       {
         "id": "tt27251475:1:13",
         "title": "Andy and the Chimpanzees",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2023-02-13T00:00:12.000Z",
-        "overview": "Andy, Jen and Scout head to the forests of the Ivory Coast in West Africa on a global adventure to find out how chimpanzees break open African walnuts.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/13/w780.jpg",
-        "moviedb_id": 5516006
+        "overview": "Andy, Jen and Scout head to the forests of the Ivory Coast in West Africa on a global adventure to find out how chimpanzees break open African walnuts."
       },
       {
         "id": "tt27251475:1:14",
         "title": "Andy and the Manatees",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2023-02-13T00:00:13.000Z",
-        "overview": "Andy, Jen and Scout head off on a global adventure to Crystal River in Florida, North America, to find out how manatees survive the cold water in winter.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/14/w780.jpg",
-        "moviedb_id": 5516013
+        "overview": "Andy, Jen and Scout head off on a global adventure to Crystal River in Florida, North America, to find out how manatees survive the cold water in winter."
       },
       {
         "id": "tt27251475:1:15",
         "title": "Andy and the Grey-Headed Albatross",
+        "released": "2023-02-13",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2023-02-13T00:00:14.000Z",
-        "overview": "Andy, Jen and Scout head to Bird Island in Antarctica to help rescue a grey-headed albatross chick that gets blown off its nest during a storm.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/1/15/w780.jpg",
-        "moviedb_id": 5516017
+        "overview": "Andy, Jen and Scout head to Bird Island in Antarctica to help rescue a grey-headed albatross chick that gets blown off its nest during a storm."
       },
       {
         "id": "tt27251475:2:1",
         "title": "Andy and the Humboldt Penguins",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-01-15T00:00:00.000Z",
-        "overview": "Andy, Jen and Scout embark on a global adventure to the Peruvian desert to discover what is making a colony of Humboldt penguins so smelly. Along the way, they meet some sea lions.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/1/w780.jpg",
-        "moviedb_id": 5516021
+        "overview": "Andy, Jen and Scout embark on a global adventure to the Peruvian desert to discover what is making a colony of Humboldt penguins so smelly. Along the way, they meet some sea lions."
       },
       {
         "id": "tt27251475:2:2",
         "title": "Andy and the Smooth-Coated Otters",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2024-01-15T00:00:01.000Z",
-        "overview": "Andy, Jen and Scout jet off in the Explorer to Singapore on a global adventure to help guide a smooth-coated otter family back to the safety of a nearby river.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/2/w780.jpg",
-        "moviedb_id": 5516023
+        "overview": "Andy, Jen and Scout jet off in the Explorer to Singapore on a global adventure to help guide a smooth-coated otter family back to the safety of a nearby river."
       },
       {
         "id": "tt27251475:2:3",
         "title": "Andy and the Hippos",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2024-01-15T00:00:02.000Z",
-        "overview": "Andy, Jen and Scout explore the Okavango Delta, Africa, in search of hippos. Along the way, Andy hitches a ride with an oxpecker and gets stuck in the mud with fighting hippos.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/3/w780.jpg",
-        "moviedb_id": 5516024
+        "overview": "Andy, Jen and Scout explore the Okavango Delta, Africa, in search of hippos. Along the way, Andy hitches a ride with an oxpecker and gets stuck in the mud with fighting hippos."
       },
       {
         "id": "tt27251475:2:4",
         "title": "Andy and the Piraputanga",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2024-01-15T00:00:03.000Z",
-        "overview": "Andy, Jen and Scout head to the Amazon rainforest on a global adventure to discover how piraputanga fish feed on berries above the water’s surface.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/4/w780.jpg",
-        "moviedb_id": 5516025
+        "overview": "Andy, Jen and Scout head to the Amazon rainforest on a global adventure to discover how piraputanga fish feed on berries above the water’s surface."
       },
       {
         "id": "tt27251475:2:5",
         "title": "Andy and the Purple Swamphen",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2024-01-15T00:00:04.000Z",
-        "overview": "Andy, Jen and Scout head to the wetlands of Thailand on a global adventure in search of purple swamphens and discover they eat invasive snails.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/5/w780.jpg",
-        "moviedb_id": 5516028
+        "overview": "Andy, Jen and Scout head to the wetlands of Thailand on a global adventure in search of purple swamphens and discover they eat invasive snails."
       },
       {
         "id": "tt27251475:2:6",
         "title": "Andy and the European Hamster",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2024-01-15T00:00:05.000Z",
-        "overview": "Andy, Jen and Scout head off on a global adventure to Vienna, Austria, in search of European hamsters. The team discover that wild hamsters have a taste for flowers and candle wax.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/6/w780.jpg",
-        "moviedb_id": 5516030
+        "overview": "Andy, Jen and Scout head off on a global adventure to Vienna, Austria, in search of European hamsters. The team discover that wild hamsters have a taste for flowers and candle wax."
       },
       {
         "id": "tt27251475:2:7",
         "title": "Andy and the Pallas's Cats",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2024-01-15T00:00:06.000Z",
-        "overview": "Andy, Jen and Scout embark on a global adventure to Mongolia in eastern Asia to uncover the mystery of moving rocks. Along the way, they meet a family of Pallas’s cats.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/7/w780.jpg",
-        "moviedb_id": 5516033
+        "overview": "Andy, Jen and Scout embark on a global adventure to Mongolia in eastern Asia to uncover the mystery of moving rocks. Along the way, they meet a family of Pallas’s cats."
       },
       {
         "id": "tt27251475:2:8",
         "title": "Andy and the Swollen-Nosed Side-Blotched Lizard",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2024-01-15T00:00:07.000Z",
-        "overview": "Andy, Jen and Scout head to the Sea of Cortez to rescue a swollen-nosed side-blotched lizard and discover that its taste for salty seafood means it sneezes out the excess salt.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/8/w780.jpg",
-        "moviedb_id": 5516035
+        "overview": "Andy, Jen and Scout head to the Sea of Cortez to rescue a swollen-nosed side-blotched lizard and discover that its taste for salty seafood means it sneezes out the excess salt."
       },
       {
         "id": "tt27251475:2:9",
         "title": "Andy and the Spotted Hyenas",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2024-01-15T00:00:08.000Z",
-        "overview": "Andy, Jen and Scout jet off in the Explorer, embarking on a global adventure to Kenya in search of spotted hyenas. They discover how hyenas use a secret body language to communicate.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/9/w780.jpg",
-        "moviedb_id": 5516037
+        "overview": "Andy, Jen and Scout jet off in the Explorer, embarking on a global adventure to Kenya in search of spotted hyenas. They discover how hyenas use a secret body language to communicate."
       },
       {
         "id": "tt27251475:2:10",
         "title": "Andy and the Scarlet Macaws",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2024-01-15T00:00:09.000Z",
-        "overview": "Andy, Jen and Scout head to the Amazon on a global adventure to discover how scarlet macaw chicks get the vital salt they need in their diet in order to survive.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/10/w780.jpg",
-        "moviedb_id": 5516039
+        "overview": "Andy, Jen and Scout head to the Amazon on a global adventure to discover how scarlet macaw chicks get the vital salt they need in their diet in order to survive."
       },
       {
         "id": "tt27251475:2:11",
         "title": "Andy and the Mountain Gorillas",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2024-01-15T00:00:10.000Z",
-        "overview": "Andy, Jen and Scout explore Uganda's impenetrable forests on a global adventure to find a new baby gorilla who’s just learning how to climb and forage for himself.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/11/w780.jpg",
-        "moviedb_id": 5516040
+        "overview": "Andy, Jen and Scout explore Uganda's impenetrable forests on a global adventure to find a new baby gorilla who’s just learning how to climb and forage for himself."
       },
       {
         "id": "tt27251475:2:12",
         "title": "Andy and the Sea Otters",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2024-01-15T00:00:11.000Z",
-        "overview": "Andy, Jen and Scout head off on a global adventure to California, on the west coast of America, in search of a sea otter mother and pup that are living in a busy boating marina.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/12/w780.jpg",
-        "moviedb_id": 5516042
+        "overview": "Andy, Jen and Scout head off on a global adventure to California, on the west coast of America, in search of a sea otter mother and pup that are living in a busy boating marina."
       },
       {
         "id": "tt27251475:2:13",
         "title": "Andy and the Bobwhite Quails",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2024-01-15T00:00:12.000Z",
-        "overview": "Andy, Jen and Scout head off on a global adventure to North America to discover the creatures living in the wild spaces between crops. Along the way, they meet some bobwhite quails.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/13/w780.jpg",
-        "moviedb_id": 5516043
+        "overview": "Andy, Jen and Scout head off on a global adventure to North America to discover the creatures living in the wild spaces between crops. Along the way, they meet some bobwhite quails."
       },
       {
         "id": "tt27251475:2:14",
         "title": "Andy and the Long-Tailed Macaques",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2024-01-15T00:00:13.000Z",
-        "overview": "Andy, Jen and Scout jet off in the Explorer and head to Thailand on a global adventure in search of long-tailed macaques. The team discover macaques have an appetite for shellfish.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/14/w780.jpg",
-        "moviedb_id": 5516044
+        "overview": "Andy, Jen and Scout jet off in the Explorer and head to Thailand on a global adventure in search of long-tailed macaques. The team discover macaques have an appetite for shellfish."
       },
       {
         "id": "tt27251475:2:15",
         "title": "Andy and the Kamchatka Brown Bears",
+        "released": "2024-01-15",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2024-01-15T00:00:14.000Z",
-        "overview": "Andy, Jen and Scout head to Asia on a global adventure to discover why Kamchatka brown bears are gathering at an active volcano. Along the way, they meet a Siberian flying squirrel.",
-        "thumbnail": "https://episodes.metahub.space/tt27251475/2/15/w780.jpg",
-        "moviedb_id": 5516045
+        "overview": "Andy, Jen and Scout head to Asia on a global adventure to discover why Kamchatka brown bears are gathering at an active volcano. Along the way, they meet a Siberian flying squirrel."
       }
     ]
   }

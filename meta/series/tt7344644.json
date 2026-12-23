@@ -17,622 +17,1161 @@
     "imdb": "tt7344644",
     "tmdb_id": "75646",
     "tvdb_id": "328620",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2016-11-24",
+        "episode_count": 4,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2015-11-05",
+        "episode_count": 26,
+        "poster_path": "/iTRXkQ6yVjnnnB5vfcoaCAVitrY.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2019-09-27",
+        "episode_count": 26,
+        "poster_path": "/xetNHUfVC9YeTCdWRoPuLZSIqiG.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 6700827,
+        "name": "If You Give a Mouse a Christmas Cookie",
+        "overview": "If it's holiday time in Mouse's house, then that means Christmas cookies (including a special one for Santa, of course), caroling... and one nearly-destroyed holiday pageant. Can Mouse and his animal friends save the show, without getting utterly distracted along the way? It's a wild ride as Mouse and his friends embody the friendship and caring at the heart of the holiday season.",
+        "air_date": "2016-11-24",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6721145,
+        "name": "Bonus: Kids Exclusive Red Carpet Recap",
+        "overview": "What happens IF you invite a bunch of kids to their first red-carpet premiere? THEN they have a lot of fun! Watch these kids roll up in style, enjoy the finest milk and cookies, and \"critically review\" the exclusive premiere of If You Give a Mouse a Cookie.",
+        "air_date": "2017-11-10",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6700828,
+        "name": "If You Give a Mouse a Pumpkin",
+        "overview": "It's Halloween and the titular Mouse is excited about costumes, trick-or-treating, and what promises to be Cat's most amazing \"Halloween Spooktacular\"! Before the show can go on, Cat's robotic ghosts get loose and go flying around the neighborhood. Can Mouse and his friends round up the robo-ghosts without spooking themselves, or worse, poor Moose, who finds Halloween the scariest day of the year?",
+        "air_date": "2019-10-25",
+        "season_number": 0,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6700829,
+        "name": "If You Give a Mouse a Valentine's Day Cookie",
+        "overview": "Mouse makes Valentines for all of his friends.",
+        "air_date": "2020-02-07",
+        "season_number": 0,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1404491,
+        "name": "Applesauce/Cat and Mouse",
+        "overview": "APPLESAUCE. A shopping trip for applesauce leads Mouse and Oliver on some unexpected adventures. CAT AND MOUSE. Donning their detective hats, Mouse and friends set out to discover the whereabouts of their friend Cat.",
+        "air_date": "2015-11-05",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": "/wBH8gYv1DyIJ3waD5lUBTCHziJr.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 1404495,
+        "name": "Mouse to the Rescue!/The Amazing Art Chase",
+        "overview": "MASKED MOUSE. Mouse draws an adventure comic that inspires him to become a superhero. ART CHASE. What better way to celebrate the beautiful day than to go outside and draw with your best friend? It turns out that the wind has ideas of its own.",
+        "air_date": "2015-11-07",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": "/c4q54XW0FbNefifEBI7cZQKXcFi.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 1404496,
+        "name": "The Big Campout/Missing Sock!",
+        "overview": "THE BIG CAMPOUT. A sock makes a wonderful Mouse-sized sleeping bag. And if a mouse has a sleeping bag, then he's sure to want to invite all of his friends for a campout! MISSING SOCK. When Oliver departs for to his softball game minus one sock, Mouse embarks on a surprise-filled crosstown journey.",
+        "air_date": "2015-11-07",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": "/t25Vq4EMbHjuFwolB4KPoR4cubH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1404497,
+        "name": "Hoopla!/Animal Band",
+        "overview": "HOOPLA. If you give a Mouse a stick, he might be inspired to create his own sport. Soon all his friends are playing Hoopla! ANIMAL BAND. Mouse finds a stick in the yard and soon begins drumming. It isn't long before the whole gang is jamming along.",
+        "air_date": "2017-11-07",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": "/pkrs3xpqtauIpIgM9EiDJtfJxiq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1404498,
+        "name": "Mouse Minds the Store/Captain Mouse",
+        "overview": "MOUSE MINDS THE STORE. Mouse goes to the store to get some bubble bath, only to find it's closing. What can he do? CAPTAIN MOUSE. A bath inspires Mouse to captain his own raft. Soon the gang has embarked on a nautical adventure.",
+        "air_date": "2017-11-07",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": "/qK4mVnOSXghM4E4AvUI1je4MAAU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1404499,
+        "name": "Town Fair/Beach Day",
+        "overview": "TOWN FAIR. Moose is entering his pie to a pie-tasting contest at the Town Fair and Mouse decides to join him. What could possibly go wrong? BEACH DAY. It's a day at the beach for Mouse and his friends with sandcastles, kite making...and some unexpected adventures.",
+        "air_date": "2017-11-07",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": "/mZ6xO5f0tdpJT0zlBvllSYl0xpR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1404500,
+        "name": "If You Take a Mouse to School/Cookie Factory",
+        "overview": "IF YOU TAKE A MOUSE TO SCHOOL. Mouse is excited to go to school, at least until he gets to the door. With the kids' and teacher's help, Mouse is soon having a blast. COOKIE FACTORY. Oliver's class takes a field trip to Mouse heaven: the local cookie factory!",
+        "air_date": "2017-11-07",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": "/5jLmFdCMzPSvI5KdHbTlsnwAr5D.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1404501,
+        "name": "Muffin Party/Arcade",
+        "overview": "MUFFIN PARTY. When his muffin recipe gets smudged, Moose is certain his party will be ruined. Can Mouse help his antlered friend regain his confidence? ARCADE. Mouse and friends find out that the local arcade is closing down for a month. Time to take matters into their own paws.",
+        "air_date": "2017-11-07",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": "/ppH0WvUdvEZy3Ho17pfJYPUs0NI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1404502,
+        "name": "A House for Mouse/Delivery Mouse",
+        "overview": "A HOUSE FOR MOUSE. Mouse wants to have a room of his own. Then another one. Then another one. Is bigger always better? DELIVERY MOUSE. Traveling across the park turns out to be an \"Oregon Trail\"-sized adventure for one little mouse.",
+        "air_date": "2017-11-07",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": "/sgGiC00QQVv3d1tFUyabvq9A21a.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1404503,
+        "name": "Something to Squawk About/Sick Day",
+        "overview": "SOMETHING TO SQUAWK ABOUT. When one of Oliver's toys breaks, the race is on to repair it. IF YOU GIVE A MOOSE A COLD. When their friends all become sick at the same time, Mouse and Oliver decide they need a system.",
+        "air_date": "2017-11-07",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": "/cLFzt30SS7VDiSAyB44dN14J4lH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1404504,
+        "name": "Dinosaur Mystery/Inventor Fair",
+        "overview": "DINOSAUR MYSTERY. Certain she's seen a dinosaur, Pig enlists her friends help her find out where it's hiding. INVENTOR FAIR. Mouse and his friends' make their own inventions for the Junior Inventors' Fair.",
+        "air_date": "2017-11-07",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": "/v05Bu8KpJ20SSEfbR9rdDiejwOC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1404505,
+        "name": "Farm Friends/Picnic",
+        "overview": "FARM FRIENDS. Finding carrots for Oliver's sandwich leads Mouse to discover just where our fruits and veggies come from PICNIC. Mouse and his friends join their human friends on a scouting outing. Can Mouse win a badge of his own?",
+        "air_date": "2017-11-07",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": "/7YbVMQzPODmEI07UBq25eBm7fXB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1404506,
+        "name": "Toy Round Up!/Masked Mouse Mobile",
+        "overview": "TOY ROUND UP. Mouse and his friends turn the chore of cleaning up toys into a Wild West game. THE MASKED MOUSE MOBILE. Mouse has wheels, but is he too small to be a real hero?",
+        "air_date": "2017-11-07",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": "/66OxLImT2r0rKoolrOEv7yXq4k4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1511563,
+        "name": "Recycle Races / Change is Good",
+        "overview": "RECYCLE RACES. At the recycling center Mouse and friends have lots of fun sorting and recycling. Mouse is soon whisked away on an unexpected wild ride, which inspires the gang to make their own “wacky rafts” out of plastic bottles. CHANGE IS GOOD. Mouse decides to use a bottle as a piggy bank to save up for something special. With pluck and luck, he soon finds his goal getting closer.",
+        "air_date": "2018-06-25",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": "/sEAGWAK9EOwtLP3qqanPPO4eL34.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1511564,
+        "name": "Dogs Day Out / Doggie Day Camp",
+        "overview": "DOG'S DAY OUT. Dog’s friends join Dog on a trip to the store. A simple shopping trip soon becomes a day full of unexpected adventures filled with silly soccer, a pirate adventure, and a wild flight! DOGGIE DAY CAMP. After Henry goes away to Day Camp, Dog’s friends decide to cheer Dog up by creating a day camp experience of their own with crafts, swimming, and their own camp song.",
+        "air_date": "2018-06-25",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": "/3v2nabj2yGOA6dtza9l549VeNWZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1511565,
+        "name": "Treasure Hunt / A Surprise for Henry",
+        "overview": "TREASURE HUNT When Henry gives Dog a treasure map, Dog and friends set off to find the treasure. X marks the spot! A SURPRISE FOR HENRY. It’s Henry’s birthday and Dog wants to do something super super super special.",
+        "air_date": "2018-06-25",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": "/z9ZMaARzeEEToO6cICxsBK0RMvJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1511566,
+        "name": "Sledding Adventure / Snowy Sleepover",
+        "overview": "SLEDDING ADVENTURE. Mouse uses a flashlight to find the button he’s put aside to use as a toboggan. They're excited to sled down a snowy slope until Mouse and Oliver face the town’s high hill! Gulp. SNOWY SLEEPOVER. Mouse and Oliver go to Moose’s for a sleepover party. Moose and Pig have big plans fpr a sleepover full of surprises.",
+        "air_date": "2018-06-25",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": "/t2uM47zAITvwA4cfLMUr5szm8FP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1511567,
+        "name": "Mouse Around Town / Rainy Day",
+        "overview": "MOUSE AROUND TOWN. Mouse is given a piece of chalk and gets creative, drawing sidewalk games and roads. Soon Mouse’s speeding around town in a souped-up miniature car to help his friends. RAINY DAY. Drawing on the sidewalk with chalk can be fun. But when the rain washes away Dog’s sidewalk drawing, it’s up to the gang to convince him that rainy days can be full of excitement.",
+        "air_date": "2018-06-25",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": "/rbIri1EevKlG03x71JVmaX8y9Jr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1511568,
+        "name": "Day at the Museum / Pizza Delivery",
+        "overview": "DAY AT THE MUSEUM. Mouse makes a sculpture and Pig insists it belongs in a museum. Together they set off to find it a home. But after a trip to the museum, the gang are inspired to make their own. PIZZA DELIVERY. Making a clay pizza inspires Mouse to invent his own creations at the local pizza parlor. Soon he’s speeding around town delivering mouse-sized pizzas, and encouraging creativity.",
+        "air_date": "2018-06-25",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": "/d5djr0qTbooLY3VVlSEjiqGMFO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470006,
+        "name": "Friendaversary/Runaway Robot",
+        "overview": "FRIENDAVERSARY. Cat and Esme Louise search for a way to celebrate their Friend-i-versary. A rafting trip sounds like fun, but with one thing leading to another, will they ever get to the lake? RUNAWAY ROBOT. Cat invents a cupcake-powered Robot with a very bad sense of direction. Unfortunately it also has Esme Louise’s school work. Will the gang be able to find it?",
+        "air_date": "2018-06-26",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": "/zkKNFXpI4v9VBbqd1qLpa63CxOy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470007,
+        "name": "Mousey Mail/Lost Sticker",
+        "overview": "MOUSEY MAIL. Mouse mails a letter to Grandma, only to realize that he forgot to put his drawing in the envelope. The chase is on! LOST STICKER. Mouse lost his favorite sticker yesterday, but where? Oliver and Mouse set out to retrace Mouse’s steps.",
+        "air_date": "2018-07-02",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": null,
+        "still_path": "/2yFCwyv6cpNnrc7mdbJ97foNZwR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470008,
+        "name": "Bowling Bonanza!/Underwater Mouse",
+        "overview": "BOWLING. If you give a mouse a marble, he might want to bowl with it...and then go bowling with all his friends. UNDERWATER MOUSE. A search for a lost marble leads to unexpected underwater discoveries.",
+        "air_date": "2018-07-03",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": null,
+        "still_path": "/bM9MwOVNAj5PzRzVSHiKbsuOIAo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470009,
+        "name": "Charm Mystery/New Neighbor",
+        "overview": "CHARM MYSTERY. Mouse and Dog discover a charm bracelet. Who could have lost it? They don their detective hats to find the owner. NEW FRIEND. Mouse and the gang set out to make friends with a mysterious girl who has just moved into the neighborhood.",
+        "air_date": "2018-07-09",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": null,
+        "still_path": "/8e0A1aulEdrNj8A09b4GgzpCtMT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470010,
+        "name": "Egg Hunt/The Masked Mouse Rides Again",
+        "overview": "EGGHUNT. It’s the Spring Festival Egg Hunt. Will Mouse find an egg and earn a special prize? THE MASKED MOUSE RIDES AGAIN. Masked Mouse is joined by Protector Pig in more heroic adventures.",
+        "air_date": "2018-07-10",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": null,
+        "still_path": "/sZkeM28RBOefLOa4DQOuCJAWs6L.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470011,
+        "name": "Keeping Cool/Parade Day",
+        "overview": "KEEPING COOL. On a hot day, there’s nothing nicer than a glass of ice-cold lemonade. But first Mouse needs ice... PARADE DAY. Mouse and Oliver construct their own float for the town parade.",
+        "air_date": "2018-07-16",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": null,
+        "still_path": "/bk6ZGjRtrPpPisbzAobhHk0pywf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470012,
+        "name": "Quest for the Cup/Goodnight Mouse",
+        "overview": "QUEST FOR THE CUP. Mouse is inspired by a book about Knights to set off on his own heroic quest. GOODNIGHT MOUSE. It’s bedtime and time to read Mouse a story. Now where did Mouse leave that book?",
+        "air_date": "2018-07-17",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": null,
+        "still_path": "/pXQWoroGMp4aaMvuV0DFSQtxtNC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2468125,
+        "name": "Looking After Lovey / The Old Shell Game",
+        "overview": "LOOKING AFTER LOVEY. Moose entrusts Mouse to babysit his stuffed lovey for the afternoon. THE OLD SHELL GAME. When Herman, the Hermit Crab, outgrows his shell, Mouse takes it upon himself to find Herman a new home.",
+        "air_date": "2019-09-27",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": "/aBVl2KqtDIG1qqoPsRl507iS8Qs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2468126,
+        "name": "A Space Odd-issy / Stuff-on-a-Stick Sale",
+        "overview": "A SPACE ODD-ISSY. With Dog’s help, his friend Cat discovers that it only takes a little imagination to have a grand adventure. STUFF-ON-A-STICK SALE - To raise money, the gang throws a one-of-a-kind bake sale.",
+        "air_date": "2019-10-25",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": "/2Wpg1LTX2bIvvy6t9iN1GA4zwCK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2468127,
+        "name": "Pig Puts on a Show / A Little Pig Pizazz",
+        "overview": "PIG PUTS ON A SHOW. When Pig puts on a play, she finds out that her favorite story can still have new and unexpected twists and turns. A LITTLE PIG PIZAZZ. A chain-reaction of disasters leads Pig to give the whole town a delightful Pig-zhooshing.",
+        "air_date": "2020-02-07",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": "/9G5nGiIC5UfilClh2loHzwyEf6E.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2468128,
+        "name": "A Token of Friendship / Robot Rivalry",
+        "overview": "A TOKEN OF FRIENDSHIP. The local arcade has a new game and a prize that Mouse is determined to win for Oliver. ROBOT RIVALRY. What can you do with a bored robot? Cat and Mouse have a sure cure for the robo-blues. A bro-bot!",
+        "air_date": "2020-07-23",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": "/vOQ5zS2fO5JoBe0fWhZq35Lu4zr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470015,
+        "name": "Hiccup Hitch / Do the Dog",
+        "overview": "HICCUP HITCH. Oh no! Dog has the hiccups. The gang each have their own cure. DO THE DOG. Pig plans a special dance performance. But is there a place in entertainment for a non-dancing dog?",
+        "air_date": "2020-07-24",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": "/3cLe379q2YE8WS0wavrJRJeUMyD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470016,
+        "name": "Picnic Express/Safari Surprise",
+        "overview": "PICNIC EXPRESS. Moose's cooking at the Scout Jamboree is just too popular! Luckily, Mouse is on track with the perfect solution. SAFARI SURPRISE. The gang helps spice up Oliver's report on the jungle by bringing it to life for his class.",
+        "air_date": "2020-07-30",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": "/9yEiw2XSqLplOUsZ9G52zVAIl90.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470017,
+        "name": "The Caped Moose / Leo’s Loose Tooth",
+        "overview": "THE CAPED MOOSE. Masked Mouse has a new partner: the Caped Moose! Can Mouse help him discover his own powers? LEO'S LOOSE TOOTH. Leo is the last person of the whole gang to lose a baby tooth, and he is super excited. A visit from the Tooth Fairy at last!",
+        "air_date": "2020-07-31",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": "/8mFUDhrvcYSb2sBucR1yOeLkfZI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470018,
+        "name": "Dog vs. the Two-Wheeler / If You Give a Dog a Bath",
+        "overview": "DOG VS. THE TWO-WHEELER. It finally time to take the training wheels off of Dog's bike...and to build up his confidence. IF YOU GIVE A DOG A BATH. It's bath time! Dog and Henry have just a short time to play before it's time to face the water. But is playtime really over once bath time begins?",
+        "air_date": "2020-08-06",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": "/2UYdmplYBe670eQ22k3vHwvriEV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470019,
+        "name": "Dinosaurs for a Day / Magical Moose",
+        "overview": "DINOSAURS FOR A DAY. There's disappointment at Dino Adventure Land--but a real adventure is about to come roaring to life! MAGICAL MOOSE. Why is Moose dressing up? The gang follows their antlered friend and discover a magical surprise.",
+        "air_date": "2020-08-07",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": "/piDkBWdaEJJezePLG5CiR2X6Zz0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470020,
+        "name": "Snowy the Snowbot / Saturn’s Missing Rings",
+        "overview": "SNOWY THE SNOWBOT. Winter is over but Mouse and friends make it last just one more day. SATURN'S MISSING RINGS. Disaster has struck - the model of Saturn has lost its rings! It's up to the gang to fix the problem, even if it means searching every corner of the dark spooky museum. Gulp.",
+        "air_date": "2020-08-13",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": "/vF8Fa8G54R95106MpjJJLydBvpi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470021,
+        "name": "Mouse and the Toy Factory / Teacher Appreciation Day",
+        "overview": "MOUSE AND THE TOY FACTORY. Mouse is asked to help a local toymaker improve his toys. TEACHER APPRECIATION DAY. The gang sets out to show Oliver's teacher how much they all like her. But what do you get someone you don't know?",
+        "air_date": "2020-08-14",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": "/y5ayyU9FqwvDSofHoP8Q2SPlIQk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470022,
+        "name": "The Quest for the Golden Treasure/Firefighter Mouse",
+        "overview": "THE QUEST FOR THE GOLDEN TREASURE. Oliver missed the latest adventure movie, but Mouse won't let Oliver miss out on the fun. FIREFIGHTER MOUSE. Mouse and Oliver head to mom's workplace: the fire station. Mouse discovers there's a lot more to the job than just a yellow suit.",
+        "air_date": "2020-08-20",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": "/t6WHKiT27fs8CW6GXWCgYIrTUa8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470023,
+        "name": "Carnival Time/Summerfantastic Day",
+        "overview": "CARNIVAL TIME. Mouse and friends find the carnival grounds minus one carnival. The fundraiser must go on! SUMMERFANTASTIC DAY. The gang decides that they'll just have to invent a new holiday of their own. Summerfantastic Day!",
+        "air_date": "2020-08-21",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": "/wyY7IRurV0c43BIZvRJ1wtS4v8d.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3385587,
+        "name": "Copydog/Sweet Dreams",
+        "overview": "COPYDOG. Dog decides he wants to be just like his friend Moose. Being a moose turns out to be tricker than it looks. SWEET DREAMS. After Dog has a nightmare, his friends help him discover ways to relax and get ready for bed.",
+        "air_date": "2020-08-27",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": "/rnjpvcOG7qpN86l9HO70FVVnJso.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3385588,
+        "name": "Mother's Day Mouse/If You Give a Mouse a Camera",
+        "overview": "MOTHER'S DAY MOUSE. It's Mother's Day, and Mouse and Oliver scramble to keep Mom's big day from becoming a big disaster. IF YOU GIVE A MOUSE A CAMERA. The town's picture contest is on, and Mouse is determined to win the blue ribbon.",
+        "air_date": "2020-08-28",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": "/5kLvJUUEDmE6BJ5C1iFtHytzCnq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3385589,
+        "name": "Cousin Party/Quiet Contest",
+        "overview": "COUSIN PARTY. Piper wants to be sure her cousin's visit is spectacular. The animals pitch in to help.. QUIET CONTEST. Can Mouse be quiet long enough to win the contest?",
+        "air_date": "2020-09-03",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": "/2c0pQ2mErdtzcg5eJukFasv2oqv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3385590,
+        "name": "Sleepover Slip-up/Dancing in Style",
+        "overview": "SLEEPOVER SLIP-UP. Moose's lovey is lost and the gang worries that Moose will never be able to sleep again! DANCING IN STYLE. Piper and Oliver excited about being in a dance show...until they realize they don't have the right clothes.",
+        "air_date": "2020-09-04",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": "/tyyjLnLIDV0ClhJMFch0g0yTg3Q.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4686583,
+        "name": "The Haunted Toolshed/Backyard Obstacle Course",
+        "overview": "The gang hear strange noises coming from Moose's toolshed; Henry has a hard time completing the scouts' obstacle course.",
+        "air_date": "2021-10-15",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 30,
+        "still_path": "/lvF6vYdPyVrn4k9EzdafDyrainL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4686584,
+        "name": "Piper's Circus Surprise/Friendship Flower Power",
+        "overview": "Piper's surprise party becomes a high-wire juggling act when she returns early; Mouse and friends help protect Moose's beautiful flowers from a late frost.",
+        "air_date": "2021-10-15",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 30,
+        "still_path": "/g38DdjINRMEH2FC8Ss0Fhttd44B.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4686585,
+        "name": "Chalk-Tastrophe/Get Well, Oliver",
+        "overview": "Mouse and Pig borrow Dog's favourite piece of chalk; Oliver is home in bed, and Mouse wants to help his best human friend feel better with a song.",
+        "air_date": "2021-10-15",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 30,
+        "still_path": "/qs6CG6S46ko4nNFB0CUVbybqFH7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4686587,
+        "name": "Messy Guest/Catchy Tune",
+        "overview": "Everyone agrees that Dog is a messy guest; Mouse and Cat's block city-building is frustrated by noisy neighbours.",
+        "air_date": "2021-10-15",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 30,
+        "still_path": "/cUelNRZpBJTLIVrl7BbaTS5MDsK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4686588,
+        "name": "Masked Mouse/Door-to-Door Dilemma",
+        "overview": "Masked Mouse has a new sidekick, but Dog has trouble remembering the superhero rules; the scouts have their annual cookie sale; Dog struggles to overcome his shyness.",
+        "air_date": "2021-10-15",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 30,
+        "still_path": "/yewBHmy7hsQgbJmOUIIGzrijs91.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4686589,
+        "name": "Super Super Superheroes/Princess-Cowgirl-Pirate Pig",
+        "overview": "When Cat's pancake-making robot goes haywire, the job calls for a whole team of superheroes; Pig loves playing princess, but some missions can't be handled by a princess alone.",
+        "air_date": "2021-10-15",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 30,
+        "still_path": "/uBXlnbBBLbA2uWAugkeuo62MCT3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4686590,
+        "name": "Mouse Day Celebration/Mouse and the Cookiestalk",
+        "overview": "The gang decide to celebrate their best friend Mouse; Oliver and Mouse act out their own version of Jack and the Beanstalk.",
+        "air_date": "2021-10-15",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 30,
+        "still_path": "/5m8VisBXjuhzMYnBv0sLSLzmkX5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4686592,
+        "name": "If You Give a Mouse a Valentine’s Day Cookie",
+        "overview": "",
+        "air_date": "2022-02-14",
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 30,
+        "still_path": "/3Ta2oJR8VhdqZol7Ku2EGx863fx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4686593,
+        "name": "If You Give a Mouse a Pumpkin",
+        "overview": "",
+        "air_date": "2022-10-31",
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 30,
+        "still_path": "/coJvKKvEJ4OW5cHNCsoSq7fA6Th.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt7344644:0:1",
         "title": "If You Give a Mouse a Christmas Cookie",
+        "released": "2016-11-24",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2016-11-24T00:00:00.000Z",
         "overview": "If it's holiday time in Mouse's house, then that means Christmas cookies (including a special one for Santa, of course), caroling... and one nearly-destroyed holiday pageant. Can Mouse and his animal friends save the show, without getting utterly distracted along the way? It's a wild ride as Mouse and his friends embody the friendship and caring at the heart of the holiday season.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/0/1/w780.jpg",
-        "moviedb_id": 6700827
+        "runtime": 25
       },
       {
         "id": "tt7344644:0:2",
         "title": "Bonus: Kids Exclusive Red Carpet Recap",
+        "released": "2017-11-10",
         "season": 0,
         "episode": 2,
-        "number": 2,
-        "released": "2017-11-10T00:00:00.000Z",
         "overview": "What happens IF you invite a bunch of kids to their first red-carpet premiere? THEN they have a lot of fun! Watch these kids roll up in style, enjoy the finest milk and cookies, and \"critically review\" the exclusive premiere of If You Give a Mouse a Cookie.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/0/2/w780.jpg",
-        "moviedb_id": 6721145
+        "runtime": 25
       },
       {
         "id": "tt7344644:0:3",
         "title": "If You Give a Mouse a Pumpkin",
+        "released": "2019-10-25",
         "season": 0,
         "episode": 3,
-        "number": 3,
-        "released": "2019-10-25T00:00:00.000Z",
         "overview": "It's Halloween and the titular Mouse is excited about costumes, trick-or-treating, and what promises to be Cat's most amazing \"Halloween Spooktacular\"! Before the show can go on, Cat's robotic ghosts get loose and go flying around the neighborhood. Can Mouse and his friends round up the robo-ghosts without spooking themselves, or worse, poor Moose, who finds Halloween the scariest day of the year?",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/0/3/w780.jpg",
-        "moviedb_id": 6700828
+        "runtime": 25
       },
       {
         "id": "tt7344644:0:4",
         "title": "If You Give a Mouse a Valentine's Day Cookie",
+        "released": "2020-02-07",
         "season": 0,
         "episode": 4,
-        "number": 4,
-        "released": "2020-02-07T00:00:00.000Z",
         "overview": "Mouse makes Valentines for all of his friends.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/0/4/w780.jpg",
-        "moviedb_id": 6700829
+        "runtime": 25
       },
       {
         "id": "tt7344644:1:1",
         "title": "Applesauce/Cat and Mouse",
+        "released": "2015-11-05",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2015-11-05T00:00:00.000Z",
         "overview": "APPLESAUCE. A shopping trip for applesauce leads Mouse and Oliver on some unexpected adventures. CAT AND MOUSE. Donning their detective hats, Mouse and friends set out to discover the whereabouts of their friend Cat.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/1/w780.jpg",
-        "moviedb_id": 1404491
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wBH8gYv1DyIJ3waD5lUBTCHziJr.jpg"
       },
       {
         "id": "tt7344644:1:2",
         "title": "Mouse to the Rescue!/The Amazing Art Chase",
+        "released": "2015-11-07",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2015-11-07T00:00:00.000Z",
         "overview": "MASKED MOUSE. Mouse draws an adventure comic that inspires him to become a superhero. ART CHASE. What better way to celebrate the beautiful day than to go outside and draw with your best friend? It turns out that the wind has ideas of its own.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/2/w780.jpg",
-        "moviedb_id": 1404495
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c4q54XW0FbNefifEBI7cZQKXcFi.jpg"
       },
       {
         "id": "tt7344644:1:3",
         "title": "The Big Campout/Missing Sock!",
+        "released": "2015-11-07",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2015-11-07T00:00:01.000Z",
         "overview": "THE BIG CAMPOUT. A sock makes a wonderful Mouse-sized sleeping bag. And if a mouse has a sleeping bag, then he's sure to want to invite all of his friends for a campout! MISSING SOCK. When Oliver departs for to his softball game minus one sock, Mouse embarks on a surprise-filled crosstown journey.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/3/w780.jpg",
-        "moviedb_id": 1404496
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t25Vq4EMbHjuFwolB4KPoR4cubH.jpg"
       },
       {
         "id": "tt7344644:1:4",
         "title": "Hoopla!/Animal Band",
+        "released": "2017-11-07",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2017-11-07T00:00:00.000Z",
         "overview": "HOOPLA. If you give a Mouse a stick, he might be inspired to create his own sport. Soon all his friends are playing Hoopla! ANIMAL BAND. Mouse finds a stick in the yard and soon begins drumming. It isn't long before the whole gang is jamming along.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/4/w780.jpg",
-        "moviedb_id": 1404497
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pkrs3xpqtauIpIgM9EiDJtfJxiq.jpg"
       },
       {
         "id": "tt7344644:1:5",
         "title": "Mouse Minds the Store/Captain Mouse",
+        "released": "2017-11-07",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2017-11-07T00:00:01.000Z",
         "overview": "MOUSE MINDS THE STORE. Mouse goes to the store to get some bubble bath, only to find it's closing. What can he do? CAPTAIN MOUSE. A bath inspires Mouse to captain his own raft. Soon the gang has embarked on a nautical adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/5/w780.jpg",
-        "moviedb_id": 1404498
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qK4mVnOSXghM4E4AvUI1je4MAAU.jpg"
       },
       {
         "id": "tt7344644:1:6",
         "title": "Town Fair/Beach Day",
+        "released": "2017-11-07",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2017-11-07T00:00:02.000Z",
         "overview": "TOWN FAIR. Moose is entering his pie to a pie-tasting contest at the Town Fair and Mouse decides to join him. What could possibly go wrong? BEACH DAY. It's a day at the beach for Mouse and his friends with sandcastles, kite making...and some unexpected adventures.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/6/w780.jpg",
-        "moviedb_id": 1404499
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mZ6xO5f0tdpJT0zlBvllSYl0xpR.jpg"
       },
       {
         "id": "tt7344644:1:7",
         "title": "If You Take a Mouse to School/Cookie Factory",
+        "released": "2017-11-07",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2017-11-07T00:00:03.000Z",
         "overview": "IF YOU TAKE A MOUSE TO SCHOOL. Mouse is excited to go to school, at least until he gets to the door. With the kids' and teacher's help, Mouse is soon having a blast. COOKIE FACTORY. Oliver's class takes a field trip to Mouse heaven: the local cookie factory!",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/7/w780.jpg",
-        "moviedb_id": 1404500
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5jLmFdCMzPSvI5KdHbTlsnwAr5D.jpg"
       },
       {
         "id": "tt7344644:1:8",
         "title": "Muffin Party/Arcade",
+        "released": "2017-11-07",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2017-11-07T00:00:04.000Z",
         "overview": "MUFFIN PARTY. When his muffin recipe gets smudged, Moose is certain his party will be ruined. Can Mouse help his antlered friend regain his confidence? ARCADE. Mouse and friends find out that the local arcade is closing down for a month. Time to take matters into their own paws.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/8/w780.jpg",
-        "moviedb_id": 1404501
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ppH0WvUdvEZy3Ho17pfJYPUs0NI.jpg"
       },
       {
         "id": "tt7344644:1:9",
         "title": "A House for Mouse/Delivery Mouse",
+        "released": "2017-11-07",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2017-11-07T00:00:05.000Z",
         "overview": "A HOUSE FOR MOUSE. Mouse wants to have a room of his own. Then another one. Then another one. Is bigger always better? DELIVERY MOUSE. Traveling across the park turns out to be an \"Oregon Trail\"-sized adventure for one little mouse.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/9/w780.jpg",
-        "moviedb_id": 1404502
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sgGiC00QQVv3d1tFUyabvq9A21a.jpg"
       },
       {
         "id": "tt7344644:1:10",
         "title": "Something to Squawk About/Sick Day",
+        "released": "2017-11-07",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2017-11-07T00:00:06.000Z",
         "overview": "SOMETHING TO SQUAWK ABOUT. When one of Oliver's toys breaks, the race is on to repair it. IF YOU GIVE A MOOSE A COLD. When their friends all become sick at the same time, Mouse and Oliver decide they need a system.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/10/w780.jpg",
-        "moviedb_id": 1404503
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cLFzt30SS7VDiSAyB44dN14J4lH.jpg"
       },
       {
         "id": "tt7344644:1:11",
         "title": "Dinosaur Mystery/Inventor Fair",
+        "released": "2017-11-07",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2017-11-07T00:00:07.000Z",
         "overview": "DINOSAUR MYSTERY. Certain she's seen a dinosaur, Pig enlists her friends help her find out where it's hiding. INVENTOR FAIR. Mouse and his friends' make their own inventions for the Junior Inventors' Fair.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/11/w780.jpg",
-        "moviedb_id": 1404504
+        "thumbnail": "https://image.tmdb.org/t/p/w500/v05Bu8KpJ20SSEfbR9rdDiejwOC.jpg"
       },
       {
         "id": "tt7344644:1:12",
         "title": "Farm Friends/Picnic",
+        "released": "2017-11-07",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2017-11-07T00:00:08.000Z",
         "overview": "FARM FRIENDS. Finding carrots for Oliver's sandwich leads Mouse to discover just where our fruits and veggies come from PICNIC. Mouse and his friends join their human friends on a scouting outing. Can Mouse win a badge of his own?",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/12/w780.jpg",
-        "moviedb_id": 1404505
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7YbVMQzPODmEI07UBq25eBm7fXB.jpg"
       },
       {
         "id": "tt7344644:1:13",
         "title": "Toy Round Up!/Masked Mouse Mobile",
+        "released": "2017-11-07",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2017-11-07T00:00:09.000Z",
         "overview": "TOY ROUND UP. Mouse and his friends turn the chore of cleaning up toys into a Wild West game. THE MASKED MOUSE MOBILE. Mouse has wheels, but is he too small to be a real hero?",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/13/w780.jpg",
-        "moviedb_id": 1404506
+        "thumbnail": "https://image.tmdb.org/t/p/w500/66OxLImT2r0rKoolrOEv7yXq4k4.jpg"
       },
       {
         "id": "tt7344644:1:14",
         "title": "Recycle Races / Change is Good",
+        "released": "2018-06-25",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2018-06-25T00:00:00.000Z",
         "overview": "RECYCLE RACES. At the recycling center Mouse and friends have lots of fun sorting and recycling. Mouse is soon whisked away on an unexpected wild ride, which inspires the gang to make their own “wacky rafts” out of plastic bottles. CHANGE IS GOOD. Mouse decides to use a bottle as a piggy bank to save up for something special. With pluck and luck, he soon finds his goal getting closer.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/14/w780.jpg",
-        "moviedb_id": 1511563
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sEAGWAK9EOwtLP3qqanPPO4eL34.jpg"
       },
       {
         "id": "tt7344644:1:15",
         "title": "Dogs Day Out / Doggie Day Camp",
+        "released": "2018-06-25",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2018-06-25T00:00:01.000Z",
         "overview": "DOG'S DAY OUT. Dog’s friends join Dog on a trip to the store. A simple shopping trip soon becomes a day full of unexpected adventures filled with silly soccer, a pirate adventure, and a wild flight! DOGGIE DAY CAMP. After Henry goes away to Day Camp, Dog’s friends decide to cheer Dog up by creating a day camp experience of their own with crafts, swimming, and their own camp song.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/15/w780.jpg",
-        "moviedb_id": 1511564
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3v2nabj2yGOA6dtza9l549VeNWZ.jpg"
       },
       {
         "id": "tt7344644:1:16",
         "title": "Treasure Hunt / A Surprise for Henry",
+        "released": "2018-06-25",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2018-06-25T00:00:02.000Z",
         "overview": "TREASURE HUNT When Henry gives Dog a treasure map, Dog and friends set off to find the treasure. X marks the spot! A SURPRISE FOR HENRY. It’s Henry’s birthday and Dog wants to do something super super super special.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/16/w780.jpg",
-        "moviedb_id": 1511565
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z9ZMaARzeEEToO6cICxsBK0RMvJ.jpg"
       },
       {
         "id": "tt7344644:1:17",
         "title": "Sledding Adventure / Snowy Sleepover",
+        "released": "2018-06-25",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2018-06-25T00:00:03.000Z",
         "overview": "SLEDDING ADVENTURE. Mouse uses a flashlight to find the button he’s put aside to use as a toboggan. They're excited to sled down a snowy slope until Mouse and Oliver face the town’s high hill! Gulp. SNOWY SLEEPOVER. Mouse and Oliver go to Moose’s for a sleepover party. Moose and Pig have big plans fpr a sleepover full of surprises.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/17/w780.jpg",
-        "moviedb_id": 1511566
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t2uM47zAITvwA4cfLMUr5szm8FP.jpg"
       },
       {
         "id": "tt7344644:1:18",
         "title": "Mouse Around Town / Rainy Day",
+        "released": "2018-06-25",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2018-06-25T00:00:04.000Z",
         "overview": "MOUSE AROUND TOWN. Mouse is given a piece of chalk and gets creative, drawing sidewalk games and roads. Soon Mouse’s speeding around town in a souped-up miniature car to help his friends. RAINY DAY. Drawing on the sidewalk with chalk can be fun. But when the rain washes away Dog’s sidewalk drawing, it’s up to the gang to convince him that rainy days can be full of excitement.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/18/w780.jpg",
-        "moviedb_id": 1511567
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rbIri1EevKlG03x71JVmaX8y9Jr.jpg"
       },
       {
         "id": "tt7344644:1:19",
         "title": "Day at the Museum / Pizza Delivery",
+        "released": "2018-06-25",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2018-06-25T00:00:05.000Z",
         "overview": "DAY AT THE MUSEUM. Mouse makes a sculpture and Pig insists it belongs in a museum. Together they set off to find it a home. But after a trip to the museum, the gang are inspired to make their own. PIZZA DELIVERY. Making a clay pizza inspires Mouse to invent his own creations at the local pizza parlor. Soon he’s speeding around town delivering mouse-sized pizzas, and encouraging creativity.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/19/w780.jpg",
-        "moviedb_id": 1511568
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d5djr0qTbooLY3VVlSEjiqGMFO.jpg"
       },
       {
         "id": "tt7344644:1:20",
         "title": "Friendaversary/Runaway Robot",
+        "released": "2018-06-26",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2018-06-26T00:00:00.000Z",
         "overview": "FRIENDAVERSARY. Cat and Esme Louise search for a way to celebrate their Friend-i-versary. A rafting trip sounds like fun, but with one thing leading to another, will they ever get to the lake? RUNAWAY ROBOT. Cat invents a cupcake-powered Robot with a very bad sense of direction. Unfortunately it also has Esme Louise’s school work. Will the gang be able to find it?",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/20/w780.jpg",
-        "moviedb_id": 2470006
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zkKNFXpI4v9VBbqd1qLpa63CxOy.jpg"
       },
       {
         "id": "tt7344644:1:21",
         "title": "Mousey Mail/Lost Sticker",
+        "released": "2018-07-02",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2018-07-02T00:00:00.000Z",
         "overview": "MOUSEY MAIL. Mouse mails a letter to Grandma, only to realize that he forgot to put his drawing in the envelope. The chase is on! LOST STICKER. Mouse lost his favorite sticker yesterday, but where? Oliver and Mouse set out to retrace Mouse’s steps.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/21/w780.jpg",
-        "moviedb_id": 2470007
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2yFCwyv6cpNnrc7mdbJ97foNZwR.jpg"
       },
       {
         "id": "tt7344644:1:22",
         "title": "Bowling Bonanza!/Underwater Mouse",
+        "released": "2018-07-03",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2018-07-03T00:00:00.000Z",
         "overview": "BOWLING. If you give a mouse a marble, he might want to bowl with it...and then go bowling with all his friends. UNDERWATER MOUSE. A search for a lost marble leads to unexpected underwater discoveries.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/22/w780.jpg",
-        "moviedb_id": 2470008
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bM9MwOVNAj5PzRzVSHiKbsuOIAo.jpg"
       },
       {
         "id": "tt7344644:1:23",
         "title": "Charm Mystery/New Neighbor",
+        "released": "2018-07-09",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2018-07-09T00:00:00.000Z",
         "overview": "CHARM MYSTERY. Mouse and Dog discover a charm bracelet. Who could have lost it? They don their detective hats to find the owner. NEW FRIEND. Mouse and the gang set out to make friends with a mysterious girl who has just moved into the neighborhood.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/23/w780.jpg",
-        "moviedb_id": 2470009
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8e0A1aulEdrNj8A09b4GgzpCtMT.jpg"
       },
       {
         "id": "tt7344644:1:24",
         "title": "Egg Hunt/The Masked Mouse Rides Again",
+        "released": "2018-07-10",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2018-07-10T00:00:00.000Z",
         "overview": "EGGHUNT. It’s the Spring Festival Egg Hunt. Will Mouse find an egg and earn a special prize? THE MASKED MOUSE RIDES AGAIN. Masked Mouse is joined by Protector Pig in more heroic adventures.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/24/w780.jpg",
-        "moviedb_id": 2470010
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sZkeM28RBOefLOa4DQOuCJAWs6L.jpg"
       },
       {
         "id": "tt7344644:1:25",
         "title": "Keeping Cool/Parade Day",
+        "released": "2018-07-16",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2018-07-16T00:00:00.000Z",
         "overview": "KEEPING COOL. On a hot day, there’s nothing nicer than a glass of ice-cold lemonade. But first Mouse needs ice... PARADE DAY. Mouse and Oliver construct their own float for the town parade.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/25/w780.jpg",
-        "moviedb_id": 2470011
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bk6ZGjRtrPpPisbzAobhHk0pywf.jpg"
       },
       {
         "id": "tt7344644:1:26",
         "title": "Quest for the Cup/Goodnight Mouse",
+        "released": "2018-07-17",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2018-07-17T00:00:00.000Z",
         "overview": "QUEST FOR THE CUP. Mouse is inspired by a book about Knights to set off on his own heroic quest. GOODNIGHT MOUSE. It’s bedtime and time to read Mouse a story. Now where did Mouse leave that book?",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/1/26/w780.jpg",
-        "moviedb_id": 2470012
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pXQWoroGMp4aaMvuV0DFSQtxtNC.jpg"
       },
       {
         "id": "tt7344644:2:1",
         "title": "Looking After Lovey / The Old Shell Game",
+        "released": "2019-09-27",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2019-09-27T00:00:00.000Z",
         "overview": "LOOKING AFTER LOVEY. Moose entrusts Mouse to babysit his stuffed lovey for the afternoon. THE OLD SHELL GAME. When Herman, the Hermit Crab, outgrows his shell, Mouse takes it upon himself to find Herman a new home.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/1/w780.jpg",
-        "moviedb_id": 2468125
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aBVl2KqtDIG1qqoPsRl507iS8Qs.jpg"
       },
       {
         "id": "tt7344644:2:2",
         "title": "A Space Odd-issy / Stuff-on-a-Stick Sale",
+        "released": "2019-10-25",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2019-10-25T00:00:00.000Z",
         "overview": "A SPACE ODD-ISSY. With Dog’s help, his friend Cat discovers that it only takes a little imagination to have a grand adventure. STUFF-ON-A-STICK SALE - To raise money, the gang throws a one-of-a-kind bake sale.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/2/w780.jpg",
-        "moviedb_id": 2468126
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2Wpg1LTX2bIvvy6t9iN1GA4zwCK.jpg"
       },
       {
         "id": "tt7344644:2:3",
         "title": "Pig Puts on a Show / A Little Pig Pizazz",
+        "released": "2020-02-07",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2020-02-07T00:00:00.000Z",
         "overview": "PIG PUTS ON A SHOW. When Pig puts on a play, she finds out that her favorite story can still have new and unexpected twists and turns. A LITTLE PIG PIZAZZ. A chain-reaction of disasters leads Pig to give the whole town a delightful Pig-zhooshing.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/3/w780.jpg",
-        "moviedb_id": 2468127
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9G5nGiIC5UfilClh2loHzwyEf6E.jpg"
       },
       {
         "id": "tt7344644:2:4",
         "title": "A Token of Friendship / Robot Rivalry",
+        "released": "2020-07-23",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2020-07-23T00:00:00.000Z",
         "overview": "A TOKEN OF FRIENDSHIP. The local arcade has a new game and a prize that Mouse is determined to win for Oliver. ROBOT RIVALRY. What can you do with a bored robot? Cat and Mouse have a sure cure for the robo-blues. A bro-bot!",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/4/w780.jpg",
-        "moviedb_id": 2468128
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vOQ5zS2fO5JoBe0fWhZq35Lu4zr.jpg"
       },
       {
         "id": "tt7344644:2:5",
         "title": "Hiccup Hitch / Do the Dog",
+        "released": "2020-07-24",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2020-07-24T00:00:00.000Z",
         "overview": "HICCUP HITCH. Oh no! Dog has the hiccups. The gang each have their own cure. DO THE DOG. Pig plans a special dance performance. But is there a place in entertainment for a non-dancing dog?",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/5/w780.jpg",
-        "moviedb_id": 2470015
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3cLe379q2YE8WS0wavrJRJeUMyD.jpg"
       },
       {
         "id": "tt7344644:2:6",
         "title": "Picnic Express/Safari Surprise",
+        "released": "2020-07-30",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2020-07-30T00:00:00.000Z",
         "overview": "PICNIC EXPRESS. Moose's cooking at the Scout Jamboree is just too popular! Luckily, Mouse is on track with the perfect solution. SAFARI SURPRISE. The gang helps spice up Oliver's report on the jungle by bringing it to life for his class.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/6/w780.jpg",
-        "moviedb_id": 2470016
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9yEiw2XSqLplOUsZ9G52zVAIl90.jpg"
       },
       {
         "id": "tt7344644:2:7",
         "title": "The Caped Moose / Leo’s Loose Tooth",
+        "released": "2020-07-31",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2020-07-31T00:00:00.000Z",
         "overview": "THE CAPED MOOSE. Masked Mouse has a new partner: the Caped Moose! Can Mouse help him discover his own powers? LEO'S LOOSE TOOTH. Leo is the last person of the whole gang to lose a baby tooth, and he is super excited. A visit from the Tooth Fairy at last!",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/7/w780.jpg",
-        "moviedb_id": 2470017
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8mFUDhrvcYSb2sBucR1yOeLkfZI.jpg"
       },
       {
         "id": "tt7344644:2:8",
         "title": "Dog vs. the Two-Wheeler / If You Give a Dog a Bath",
+        "released": "2020-08-06",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2020-08-06T00:00:00.000Z",
         "overview": "DOG VS. THE TWO-WHEELER. It finally time to take the training wheels off of Dog's bike...and to build up his confidence. IF YOU GIVE A DOG A BATH. It's bath time! Dog and Henry have just a short time to play before it's time to face the water. But is playtime really over once bath time begins?",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/8/w780.jpg",
-        "moviedb_id": 2470018
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2UYdmplYBe670eQ22k3vHwvriEV.jpg"
       },
       {
         "id": "tt7344644:2:9",
         "title": "Dinosaurs for a Day / Magical Moose",
+        "released": "2020-08-07",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2020-08-07T00:00:00.000Z",
         "overview": "DINOSAURS FOR A DAY. There's disappointment at Dino Adventure Land--but a real adventure is about to come roaring to life! MAGICAL MOOSE. Why is Moose dressing up? The gang follows their antlered friend and discover a magical surprise.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/9/w780.jpg",
-        "moviedb_id": 2470019
+        "thumbnail": "https://image.tmdb.org/t/p/w500/piDkBWdaEJJezePLG5CiR2X6Zz0.jpg"
       },
       {
         "id": "tt7344644:2:10",
         "title": "Snowy the Snowbot / Saturn’s Missing Rings",
+        "released": "2020-08-13",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2020-08-13T00:00:00.000Z",
         "overview": "SNOWY THE SNOWBOT. Winter is over but Mouse and friends make it last just one more day. SATURN'S MISSING RINGS. Disaster has struck - the model of Saturn has lost its rings! It's up to the gang to fix the problem, even if it means searching every corner of the dark spooky museum. Gulp.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/10/w780.jpg",
-        "moviedb_id": 2470020
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vF8Fa8G54R95106MpjJJLydBvpi.jpg"
       },
       {
         "id": "tt7344644:2:11",
         "title": "Mouse and the Toy Factory / Teacher Appreciation Day",
+        "released": "2020-08-14",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2020-08-14T00:00:00.000Z",
         "overview": "MOUSE AND THE TOY FACTORY. Mouse is asked to help a local toymaker improve his toys. TEACHER APPRECIATION DAY. The gang sets out to show Oliver's teacher how much they all like her. But what do you get someone you don't know?",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/11/w780.jpg",
-        "moviedb_id": 2470021
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y5ayyU9FqwvDSofHoP8Q2SPlIQk.jpg"
       },
       {
         "id": "tt7344644:2:12",
         "title": "The Quest for the Golden Treasure/Firefighter Mouse",
+        "released": "2020-08-20",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2020-08-20T00:00:00.000Z",
         "overview": "THE QUEST FOR THE GOLDEN TREASURE. Oliver missed the latest adventure movie, but Mouse won't let Oliver miss out on the fun. FIREFIGHTER MOUSE. Mouse and Oliver head to mom's workplace: the fire station. Mouse discovers there's a lot more to the job than just a yellow suit.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/12/w780.jpg",
-        "moviedb_id": 2470022
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t6WHKiT27fs8CW6GXWCgYIrTUa8.jpg"
       },
       {
         "id": "tt7344644:2:13",
         "title": "Carnival Time/Summerfantastic Day",
+        "released": "2020-08-21",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2020-08-21T00:00:00.000Z",
         "overview": "CARNIVAL TIME. Mouse and friends find the carnival grounds minus one carnival. The fundraiser must go on! SUMMERFANTASTIC DAY. The gang decides that they'll just have to invent a new holiday of their own. Summerfantastic Day!",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/13/w780.jpg",
-        "moviedb_id": 2470023
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wyY7IRurV0c43BIZvRJ1wtS4v8d.jpg"
       },
       {
         "id": "tt7344644:2:14",
         "title": "Copydog/Sweet Dreams",
+        "released": "2020-08-27",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2020-08-27T00:00:00.000Z",
         "overview": "COPYDOG. Dog decides he wants to be just like his friend Moose. Being a moose turns out to be tricker than it looks. SWEET DREAMS. After Dog has a nightmare, his friends help him discover ways to relax and get ready for bed.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/14/w780.jpg",
-        "moviedb_id": 3385587
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rnjpvcOG7qpN86l9HO70FVVnJso.jpg"
       },
       {
         "id": "tt7344644:2:15",
         "title": "Mother's Day Mouse/If You Give a Mouse a Camera",
+        "released": "2020-08-28",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2020-08-28T00:00:00.000Z",
         "overview": "MOTHER'S DAY MOUSE. It's Mother's Day, and Mouse and Oliver scramble to keep Mom's big day from becoming a big disaster. IF YOU GIVE A MOUSE A CAMERA. The town's picture contest is on, and Mouse is determined to win the blue ribbon.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/15/w780.jpg",
-        "moviedb_id": 3385588
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5kLvJUUEDmE6BJ5C1iFtHytzCnq.jpg"
       },
       {
         "id": "tt7344644:2:16",
         "title": "Cousin Party/Quiet Contest",
+        "released": "2020-09-03",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2020-09-03T00:00:00.000Z",
         "overview": "COUSIN PARTY. Piper wants to be sure her cousin's visit is spectacular. The animals pitch in to help.. QUIET CONTEST. Can Mouse be quiet long enough to win the contest?",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/16/w780.jpg",
-        "moviedb_id": 3385589
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2c0pQ2mErdtzcg5eJukFasv2oqv.jpg"
       },
       {
         "id": "tt7344644:2:17",
         "title": "Sleepover Slip-up/Dancing in Style",
+        "released": "2020-09-04",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2020-09-04T00:00:00.000Z",
         "overview": "SLEEPOVER SLIP-UP. Moose's lovey is lost and the gang worries that Moose will never be able to sleep again! DANCING IN STYLE. Piper and Oliver excited about being in a dance show...until they realize they don't have the right clothes.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/17/w780.jpg",
-        "moviedb_id": 3385590
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tyyjLnLIDV0ClhJMFch0g0yTg3Q.jpg"
       },
       {
         "id": "tt7344644:2:18",
         "title": "The Haunted Toolshed/Backyard Obstacle Course",
+        "released": "2021-10-15",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2021-10-15T00:00:00.000Z",
         "overview": "The gang hear strange noises coming from Moose's toolshed; Henry has a hard time completing the scouts' obstacle course.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/18/w780.jpg",
-        "moviedb_id": 4686583
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lvF6vYdPyVrn4k9EzdafDyrainL.jpg",
+        "runtime": 30
       },
       {
         "id": "tt7344644:2:19",
         "title": "Piper's Circus Surprise/Friendship Flower Power",
+        "released": "2021-10-15",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2021-10-15T00:00:01.000Z",
         "overview": "Piper's surprise party becomes a high-wire juggling act when she returns early; Mouse and friends help protect Moose's beautiful flowers from a late frost.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/19/w780.jpg",
-        "moviedb_id": 4686584
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g38DdjINRMEH2FC8Ss0Fhttd44B.jpg",
+        "runtime": 30
       },
       {
         "id": "tt7344644:2:20",
         "title": "Chalk-Tastrophe/Get Well, Oliver",
+        "released": "2021-10-15",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2021-10-15T00:00:02.000Z",
         "overview": "Mouse and Pig borrow Dog's favourite piece of chalk; Oliver is home in bed, and Mouse wants to help his best human friend feel better with a song.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/20/w780.jpg",
-        "moviedb_id": 4686585
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qs6CG6S46ko4nNFB0CUVbybqFH7.jpg",
+        "runtime": 30
       },
       {
         "id": "tt7344644:2:21",
         "title": "Messy Guest/Catchy Tune",
+        "released": "2021-10-15",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2021-10-15T00:00:03.000Z",
         "overview": "Everyone agrees that Dog is a messy guest; Mouse and Cat's block city-building is frustrated by noisy neighbours.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/21/w780.jpg",
-        "moviedb_id": 4686587
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cUelNRZpBJTLIVrl7BbaTS5MDsK.jpg",
+        "runtime": 30
       },
       {
         "id": "tt7344644:2:22",
         "title": "Masked Mouse/Door-to-Door Dilemma",
+        "released": "2021-10-15",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2021-10-15T00:00:04.000Z",
         "overview": "Masked Mouse has a new sidekick, but Dog has trouble remembering the superhero rules; the scouts have their annual cookie sale; Dog struggles to overcome his shyness.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/22/w780.jpg",
-        "moviedb_id": 4686588
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yewBHmy7hsQgbJmOUIIGzrijs91.jpg",
+        "runtime": 30
       },
       {
         "id": "tt7344644:2:23",
         "title": "Super Super Superheroes/Princess-Cowgirl-Pirate Pig",
+        "released": "2021-10-15",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2021-10-15T00:00:05.000Z",
         "overview": "When Cat's pancake-making robot goes haywire, the job calls for a whole team of superheroes; Pig loves playing princess, but some missions can't be handled by a princess alone.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/23/w780.jpg",
-        "moviedb_id": 4686589
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uBXlnbBBLbA2uWAugkeuo62MCT3.jpg",
+        "runtime": 30
       },
       {
         "id": "tt7344644:2:24",
         "title": "Mouse Day Celebration/Mouse and the Cookiestalk",
+        "released": "2021-10-15",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2021-10-15T00:00:06.000Z",
         "overview": "The gang decide to celebrate their best friend Mouse; Oliver and Mouse act out their own version of Jack and the Beanstalk.",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/24/w780.jpg",
-        "moviedb_id": 4686590
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5m8VisBXjuhzMYnBv0sLSLzmkX5.jpg",
+        "runtime": 30
       },
       {
         "id": "tt7344644:2:25",
         "title": "If You Give a Mouse a Valentine’s Day Cookie",
+        "released": "2022-02-14",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2022-02-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/25/w780.jpg",
-        "moviedb_id": 4686592
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3Ta2oJR8VhdqZol7Ku2EGx863fx.jpg",
+        "runtime": 30
       },
       {
         "id": "tt7344644:2:26",
         "title": "If You Give a Mouse a Pumpkin",
+        "released": "2022-10-31",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2022-10-31T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt7344644/2/26/w780.jpg",
-        "moviedb_id": 4686593
+        "thumbnail": "https://image.tmdb.org/t/p/w500/coJvKKvEJ4OW5cHNCsoSq7fA6Th.jpg",
+        "runtime": 30
       }
     ]
   }

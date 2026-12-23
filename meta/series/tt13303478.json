@@ -18,809 +18,1549 @@
     "imdb": "tt13303478",
     "tmdb_id": "117030",
     "tvdb_id": "395453",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-01-01",
+        "episode_count": 39,
+        "poster_path": "/v0Uz0qyNIEModWYpPRErM39mJtt.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2023-06-17",
+        "episode_count": 34,
+        "poster_path": "/rM9mmFXSzcd4a63Y8vhN2LRD0gN.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3377183,
+        "name": "The Magical Box",
+        "overview": "Three baby bear brothers are granted a magical box that can transport them to any place in the universe.",
+        "air_date": "2022-01-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": "/aMHx7FahXQ1yQHIk5YR3hLq6htl.jpg",
+        "vote_average": 6.3
+      },
+      {
+        "id": 3377184,
+        "name": "Bears and the Beanstalk",
+        "overview": "The Bears work as short-order cooks in a giant’s diner.",
+        "air_date": "2022-01-01",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": "/zqsv95zjehPEBIZPpyQuL4apo3r.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 3377185,
+        "name": "Boo-Dunnit",
+        "overview": "While visiting a mansion haunted by ghosts, the Bears must play detective to find out which one of them stole their box.",
+        "air_date": "2022-01-01",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": "/2NLDqKvJKWlwfmNoiLflzOxUYNL.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 3377186,
+        "name": "The Little Mer-Bear",
+        "overview": "The Bears work as short-order cooks in a giant’s diner.",
+        "air_date": "2022-01-01",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": "/7lG49PemmJ6tLeE5YKT93F8baTG.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 3377187,
+        "name": "Modern-ish Stone Age Family",
+        "overview": "The Bears are invited to live with a family of cavemen, but things get rocky when the Bears teach the family about television.",
+        "air_date": "2022-01-01",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": "/hG6PUK1Vk0ZPsDeqYErZWB9Zx7L.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 3377188,
+        "name": "Excalibear",
+        "overview": "The Bears visit a medieval vegetable village and Grizz is convinced he’s the rightful king.",
+        "air_date": "2022-01-01",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": "/abobcVGXKewB4Iw8cUnf4gUe2L8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3377189,
+        "name": "Meat House",
+        "overview": "The Bears and their new friend, Squatter Otter, take up residence in a mysterious house made of meat.",
+        "air_date": "2022-01-01",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 12,
+        "still_path": "/xlic0HX8e0QsgpKLaLgQD5O2Kf9.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 3377190,
+        "name": "The Pirate Parrot Polly",
+        "overview": "The Bears team up with Polly the Parrot Pirate on a quest for hidden treasure.",
+        "air_date": "2022-01-01",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 12,
+        "still_path": "/qyn8Vfn2nJ1d6fE8IwKaIg4gkUg.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 3377191,
+        "name": "Baby Bear Genius",
+        "overview": "Baby geniuses want Ice Bear to attend their prestigious school, but without Grizz and Panda.",
+        "air_date": "2022-01-01",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 12,
+        "still_path": "/xm7qt9iAu83RLZ98BR2UWBYCDdA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3377192,
+        "name": "Bug City Sleuths",
+        "overview": "The Bears become noir-style detectives to live in a city inhabited by bugs.",
+        "air_date": "2022-01-01",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": "/zG49eYJd1pUVNHEoWu4oCmVrGwt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3484276,
+        "name": "Hashtag #1 Fan",
+        "overview": "Panda gets kidnapped by a pair of deranged French foxes.",
+        "air_date": "2022-01-03",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 12,
+        "still_path": "/8TzLv9vRcBtbJthjO7CoKs0kfBd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3484277,
+        "name": "Snow Place Like Home",
+        "overview": "When the Bears realize whatever they build with snow comes to life they decide to build the biggest snow party of all time.",
+        "air_date": "2022-01-03",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 12,
+        "still_path": "/2u8cM4uPrepOP3jnKsOUXUwC2SE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3484278,
+        "name": "Fiesta Day",
+        "overview": "The Bears party it up with a living piñatas for Fiesta Day. Wanting the festivities to never end, Grizz wishes for it to be Fiesta Day everyday.",
+        "air_date": "2022-01-10",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 12,
+        "still_path": "/1C2wmdD33DNOkdfZ9aPlomt83Gn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3484279,
+        "name": "Baba Yaga House",
+        "overview": "Squatter Otter tries to win Panda's trust and convince the Bears to live in a mysterious house.",
+        "air_date": "2022-01-10",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 12,
+        "still_path": "/aqotg50tPERx0RRGWrf2dVRfzTj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3484281,
+        "name": "Bears in the Dark",
+        "overview": "The Bears search for their missing box in a dark and scary cave.",
+        "air_date": "2022-01-17",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 12,
+        "still_path": "/iGpfdnjIAeNDszKwhPsBjYXw0o1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3484284,
+        "name": "Big Trouble Little Babies",
+        "overview": "When they realize they’re too small for the rides at an amusement park, the Bears use a magic potion to get bigger.",
+        "air_date": "2022-01-17",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 12,
+        "still_path": "/kzhJIDTOCkhppJ3yGU60zkZQR8M.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3484285,
+        "name": "Triple T Tigers",
+        "overview": "When the Bears meet three cool tiger brothers, Grizz wants to be just like the oldest, TK, but he may not be the best role model.",
+        "air_date": "2022-01-24",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 12,
+        "still_path": "/rFr0KUWS4OaERW4RGEJ2QtmbB0A.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3484286,
+        "name": "Panda’s Family",
+        "overview": "While exploring a lantern festival, the Bears encounter Panda’s long-lost family.",
+        "air_date": "2022-01-24",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 12,
+        "still_path": "/pCE0grCyEElOKtHurUV4kvxI511.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3484287,
+        "name": "A Tale of Two Ice Bears",
+        "overview": "The Bears accidentally clone Ice Bear and Ice Bear has a hard time adjusting.",
+        "air_date": "2022-01-31",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 12,
+        "still_path": "/neWyW2wmIYcGmwWUsCf7FEBOEpz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3484289,
+        "name": "Unica",
+        "overview": "The Bears join forces with Unica, the ultimate forest protector.",
+        "air_date": "2022-01-31",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 12,
+        "still_path": "/y1gJrOQeMS126w7XhczbofxydOD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3713288,
+        "name": "Sheep Bears",
+        "overview": "The Bears get jobs as sheep herders on an idyllic farm.",
+        "air_date": "2022-05-02",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 12,
+        "still_path": "/fiuAaYI5zZ06fTUdBF0oBqgrrwi.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 3713289,
+        "name": "Ice Bear's Pet",
+        "overview": "Ice Bear attempts to keep a giant owl-monster secretly as a pet.",
+        "air_date": "2022-05-03",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 12,
+        "still_path": "/aupoitU5osFupo46FFPQ8j4enPO.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 3713290,
+        "name": "Dragon Pests",
+        "overview": "The Bears and Squatter Otter crash a couple's swanky pad while they're out of town.",
+        "air_date": "2022-05-04",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 12,
+        "still_path": "/5cyQo3WVw2Uqr455PGPYWWm5Cbq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3713291,
+        "name": "No Land, All Air!",
+        "overview": "The Bears find themselves in a world of dog fighting planes and floating airships.",
+        "air_date": "2022-05-05",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 12,
+        "still_path": "/9kPZNiwgDORh5hA0TCZKbAbFFCZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3713293,
+        "name": "Tooth Fairy Tech",
+        "overview": "In order to earn enough money to buy a house, the Bears work as tooth fairies.",
+        "air_date": "2022-05-06",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 12,
+        "still_path": "/hiFebRkSjJ2h3g1F3WzHweM9QWJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3842853,
+        "name": "High Baby Fashion",
+        "overview": "The Bears enter Panda into a fashion contest, but he's got some fierce competition when Madam Malin and Madeline show up!",
+        "air_date": "2022-07-18",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 12,
+        "still_path": "/g7EvdFe6x78VH6fLGv2w45n0xZL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3842854,
+        "name": "Teddi Bear",
+        "overview": "In an endless junkyard, the Bears meet Teddi, a sentient teddy bear.",
+        "air_date": "2022-07-19",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 12,
+        "still_path": "/uSwvuuCRWM7AYvHtZCbSrmTJmD9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3842855,
+        "name": "A Gross Worm",
+        "overview": "The Bears help Unica return an endangered alien worm to its home.",
+        "air_date": "2022-07-20",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 12,
+        "still_path": "/pePAQg9PhYthlhXnSlq2GthqB3u.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 3842856,
+        "name": "A  Real Crayon",
+        "overview": "The Bears find a mysterious crayon that has the power to make anything they draw become REAL.",
+        "air_date": "2022-07-21",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 12,
+        "still_path": "/e2cB28UlHswfNTfAnYGaRJQYflO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3988629,
+        "name": "Witches",
+        "overview": "The Bears accidentally summon three mysterious witches and have to figure out how to get them back home.",
+        "air_date": "2022-10-08",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 12,
+        "still_path": "/ltej9DP0zGOzEeERsdokSr6R54F.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 3988630,
+        "name": "Happy Bouncy Fun Town",
+        "overview": "The Bears land in the cheeriest place of all time, but Ice Bear starts to feel out of place.",
+        "air_date": "2022-10-08",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 12,
+        "still_path": "/euPMhmUAP5ovyKOvWwCTICAUn57.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3988631,
+        "name": "Back to Our Regular Time Period",
+        "overview": "The Bears find themselves trapped in the wrong time period.",
+        "air_date": "2022-10-15",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 12,
+        "still_path": "/7B60b2M9r9ds2ILnRS32P6gmBNm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3988633,
+        "name": "Bath on the Nile",
+        "overview": "The Bears find themselves in an ancient Egyptian spa, but Grizz refuses to take a bath.",
+        "air_date": "2022-10-22",
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 12,
+        "still_path": "/f2Xasys5AQf0uiIVWOg29RJuuQB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3988634,
+        "name": "Bubble Fields",
+        "overview": "The Bears try to prove to Unica that they can be expert bubble-ologists.",
+        "air_date": "2022-10-29",
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 12,
+        "still_path": "/jDC0WgI4wsr5pNoRs3Tnx1hanqH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4113510,
+        "name": "Who Crashed the RV?",
+        "overview": "When Squatter Otter finds his new RV destroyed, each bear tells their own version of what happened.",
+        "air_date": "2023-01-07",
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 12,
+        "still_path": "/5DyhT6n4HS6Z1aaMGmTdXsbaevr.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 4113513,
+        "name": "Temple Bears",
+        "overview": "The Bears search for a house key in a puzzle-filled temple.",
+        "air_date": "2023-01-14",
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 12,
+        "still_path": "/dqHIDimgHRqxJZLoyrxsAFwgxRq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4113515,
+        "name": "Lighthouse",
+        "overview": "The Bears find a lighthouse powered by a luminous creature.",
+        "air_date": "2023-01-21",
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 12,
+        "still_path": "/yqdUTL8qBO2oqRHldMixQAzxU8H.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4113516,
+        "name": "Doll's House",
+        "overview": "The Bears apply to be roommates in a fantastic dream dollhouse.",
+        "air_date": "2023-01-28",
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 12,
+        "still_path": "/h1lfsnpdxTOeJGgVesqJBVt7zzR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4388459,
+        "name": "Little Fallen Star",
+        "overview": "The Bears travel to the far reaches of space to discover the origin of their magic box.",
+        "air_date": "2023-05-13",
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 23,
+        "still_path": "/rrICw56FiMOApmh3H5oNVRKy1a0.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 4449756,
+        "name": "The Big Wish",
+        "overview": "The bears set off on new adventures with Box being able to transport them anywhere they wish. But what if Box could make their own choices? Would Box even stick around with the bears? If only there were a magical way to find out.",
+        "air_date": "2023-06-17",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/mf25WL0qaMg84TjjkZvkjqhNvwu.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 4470091,
+        "name": "Polly's New Crew",
+        "overview": "The bears reunite with their old friend Polly the Pirate Captain. They soon learn that Polly is under the effect of a pirate curse and need to help them overcome it.",
+        "air_date": "2023-06-17",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": "/laLcdVKJTKfww5U1Lm330xp7K4m.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 4470092,
+        "name": "Bug City Frame Up",
+        "overview": "While revisiting Bug CIty, the bears are accused of crimes they didn't commit. Ice Bear must team up with old friend Sam Spider Spade to help prove the bears innocence.",
+        "air_date": "2023-06-24",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/zGc6cEVaoCJAZVUPU7SMRnNiVmn.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 4470093,
+        "name": "The Great Veggie War",
+        "overview": "The bears return to the Veggie Kingdom to visit their old friend Lima, only to find the kingdom at war with a familiar yet unexpected foe. Can the bears help save the veggie kingdom from total annihilation?",
+        "air_date": "2023-07-01",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/gtccyrbUxtBZaEO65LkwtZ1dJIN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4470094,
+        "name": "Unica's House",
+        "overview": "The bears learn about sleepovers when visiting Unica in her hometown.",
+        "air_date": "2023-08-26",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": "/60YF1Yd7jKI51mBDFyplZrTFfz4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4608833,
+        "name": "Rexford's Nectar",
+        "overview": "In an effort to be a conscious consumer, Panda becomes obsessed with a new eco-friendly product.",
+        "air_date": "2023-08-26",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": "/5w1fy8KTHehIAGXiWjahWN3Se5g.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4608834,
+        "name": "Grizz's Doc",
+        "overview": "Unica and the bears enter into Glitterwood's annual bake off while Grizz documents it.",
+        "air_date": "2023-08-26",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 12,
+        "still_path": "/bXC43W6ZKMIigEVs6uMUD21JsVq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4608835,
+        "name": "Triple T Tiger Lilies",
+        "overview": "It's time to grow the best flowers in Glitterwood forest! But Unica and the bears soon realize that they're all thumbs, and none of them are green! When the Triple T Tigers show off their awesome tiger lily, Unica and the bears decide it's time to do whatever it takes to grow their own awesome flower. But short cuts and bad decisions soon result in a disaster of gigantic proportion!",
+        "air_date": "2023-08-26",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 12,
+        "still_path": "/5GfPA02C46ScdtkARkK1W6V3I30.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4608836,
+        "name": "After Bedtime",
+        "overview": "Ice Bear sneaks away after hours to right a wrong.",
+        "air_date": "2023-08-26",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 12,
+        "still_path": "/j7SclG2a8qqFgpA0H38ELcZCJxI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4647408,
+        "name": "The Parade",
+        "overview": "Unica is half donkey and half unicorn, and doesn't know which float to ride in the heritage parade. The bears volunteer to help her choose.",
+        "air_date": "2023-08-26",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": "/d45oeXKkBBat0Jsk8pm6FpsnV7M.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4681608,
+        "name": "The Big Bloom",
+        "overview": "Unica and the bears prepare to rock out in order to help the Grand Magnolia Tree bloom.",
+        "air_date": "2023-08-26",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": "/kq37A7jY07cZNik8mRH1dxjsd1k.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 5387525,
+        "name": "Return to the Sea",
+        "overview": "The bears catch up with their old chum Farah who teaches them about the dangers of the ocean.",
+        "air_date": "2025-02-01",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 12,
+        "still_path": "/mhoV00tb1yow8xVlOY97pDUuHgF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5387526,
+        "name": "Shark!",
+        "overview": "Get your motors running, well, maybe not motors, but fins! Grizz heads out on the undersea highway when he befriends a sputtering, high-octane shark.",
+        "air_date": "2025-02-01",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 12,
+        "still_path": "/pZVXl9pxXSjjvM0LSsJSLloJy3C.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5387527,
+        "name": "Sunken Sub",
+        "overview": "In an effort to speed up their journey to Atlantis, Panda pilots a submarine.",
+        "air_date": "2025-02-08",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 12,
+        "still_path": "/2LwH6S4Pln1u6qxWf9p0GaNf930.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5387528,
+        "name": "Flounder Fam",
+        "overview": "Farah is embarrassed by her inability to fit in with her family. Ice Bear trains her in the art of camouflage.",
+        "air_date": "2025-02-08",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 12,
+        "still_path": "/og1rbC5HnlrfRiFfMbe3G74RauL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5387529,
+        "name": "Land World",
+        "overview": "The bears enjoy the comforts of dry land at Farah's favorite childhood destination. But Land World isn't as amazing as Farah remembered.",
+        "air_date": "2025-02-15",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 12,
+        "still_path": "/xwgt1vQr4dwGiGhb8WHcdeodYSA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5387530,
+        "name": "Bermuda Baby Bears",
+        "overview": "Farah and the bears uncover the secrets of the Bermuda Triangle.",
+        "air_date": "2025-02-15",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 12,
+        "still_path": "/b4AzcAkYmgeqCFq3fmAPWfKBlpe.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5387531,
+        "name": "Welcome to Atlantis",
+        "overview": "The gang arrives in Atlantis hoping that Mr. Mollusk can restore color to Box and the ocean.",
+        "air_date": "2025-02-22",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 23,
+        "still_path": "/rJKnA7y7bpx1ceSoi9424aILBic.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 5843451,
+        "name": "Three Bears and a Dippy",
+        "overview": "Ursa puts the three bears in charge of babysitting Dippy.",
+        "air_date": "2025-09-06",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 12,
+        "still_path": "/yiMya640o1Cay0yAy3TXgcC6Hnb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5843452,
+        "name": "Space Beach",
+        "overview": "A beach, in space! It's exactly what it sounds like. The bears, Dippy and Box all enjoy some fun in the suns along with, wait, grumpy aunt Cassi!?",
+        "air_date": "2025-09-13",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 12,
+        "still_path": "/rn6cDppo4q7eGxU8FCuyDbilHDH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5843454,
+        "name": "Black Hole",
+        "overview": "Panda's creative genius knows no limits! Too bad his brothers can't seem to appreciate that. If only Panda could find someone who's on his level.",
+        "air_date": "2025-09-20",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 12,
+        "still_path": "/4SB1E33jvndiUaMKEqCcDE1lxmp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5843455,
+        "name": "Uncle Orion",
+        "overview": "With the bear's help, Dippy's Uncle Orion enters a space race.",
+        "air_date": "2025-09-27",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 12,
+        "still_path": "/1lnWC1Vxznl4pdMoyUb60mj97g0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5843456,
+        "name": "The Wish Cannon",
+        "overview": "Dippy and the bears help prepare for Rigel's baby shower.",
+        "air_date": "2025-10-04",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 12,
+        "still_path": "/ydjny0vuNLfMI12XlfM8JsrFLr.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 5843459,
+        "name": "Intergalactic Party Crashers",
+        "overview": "The bears throw Rigal a baby shower! Unfortunately, the party is soon taken over by a group of evil space pirates!",
+        "air_date": "2025-10-11",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 12,
+        "still_path": "/rY5WHZf6x7ouKUBN5W66F9lhom8.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 5698637,
+        "name": "First Day of Art School",
+        "overview": "Panda pursues his dream by enrolling in art school.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 12,
+        "still_path": "/yHDeHDpm6kxeOYvujULShoQ6ArS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5698638,
+        "name": "Intermediate Photography",
+        "overview": "Grizz discovers a magical camera that can predict the future! But when he takes a picture of himself, he finds its prediction to be quite grave.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 12,
+        "still_path": "/xDQ79gBx40QQlKChrxgm57sdLJh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5721440,
+        "name": "Independent Study: Mass Appeal",
+        "overview": "In preparation of the big art critique, Panda, along with his new friend Nori, rely on internet comments to make their work as likable as possible.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 27,
+        "runtime": 12,
+        "still_path": "/yuINTKZxmRjMFNxEdVNmK28aBND.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5721441,
+        "name": "Advanced Ceramics",
+        "overview": "Ice Bear struggles with perfection in an advanced ceramics class.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 28,
+        "runtime": 12,
+        "still_path": "/lx8tSBeBaqs33bBzLeg1YlgjFM3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5721442,
+        "name": "Graduation Day",
+        "overview": "It's graduation day, and the bears are not prepared.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 29,
+        "runtime": 12,
+        "still_path": "/gzeXmUYdRIHE7DlxfE3i3VjSyAN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6127459,
+        "name": "Blarfenpleepo",
+        "overview": "Everything is perfect for the bears in the town of Flumenblurgen, until a certain pair of villainous foxes make their return.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 30,
+        "runtime": 13,
+        "still_path": "/mSpHMPb6vcq3n6tjN3BTOYzOYtc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6127460,
+        "name": "Grizz Island",
+        "overview": "Grizz finds himself alone on an island.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 31,
+        "runtime": 12,
+        "still_path": "/8HZVsexNxYlEd4XR7ik8DXGP3sh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6127461,
+        "name": "Panda Goes West",
+        "overview": "After a dastardly mishap with Malin's teleportation cannon, Panda finds himself transported to a cowboy world inhabited by cacti folk.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 32,
+        "runtime": 12,
+        "still_path": "/ycQJJEjFSd1ID2FmYI0dBxBV5TW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6127462,
+        "name": "Ice Bear vs Cyber City",
+        "overview": "Ice Bear must traverse a dangerous city alongside a sworn enemy to reunite with his bros.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 33,
+        "runtime": 12,
+        "still_path": "/4c3SY8FsIlRMRiwSCa8Naq8cuw6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6127463,
+        "name": "The Box and the Fox",
+        "overview": "Madeline and Box settle into Flumenblurgen when the bears and Malin arrive.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 34,
+        "runtime": 23,
+        "still_path": "/mZmjYPdtLVDhAnPqn1xkTehbGAt.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt13303478:1:1",
         "title": "The Magical Box",
+        "released": "2022-01-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-01-01T00:00:00.000Z",
         "overview": "Three baby bear brothers are granted a magical box that can transport them to any place in the universe.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/1/w780.jpg",
-        "moviedb_id": 3377183
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aMHx7FahXQ1yQHIk5YR3hLq6htl.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:2",
         "title": "Bears and the Beanstalk",
+        "released": "2022-01-01",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-01-01T00:00:01.000Z",
         "overview": "The Bears work as short-order cooks in a giant’s diner.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/2/w780.jpg",
-        "moviedb_id": 3377184
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zqsv95zjehPEBIZPpyQuL4apo3r.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:3",
         "title": "Boo-Dunnit",
+        "released": "2022-01-01",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-01-01T00:00:02.000Z",
         "overview": "While visiting a mansion haunted by ghosts, the Bears must play detective to find out which one of them stole their box.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/3/w780.jpg",
-        "moviedb_id": 3377185
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2NLDqKvJKWlwfmNoiLflzOxUYNL.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:4",
         "title": "The Little Mer-Bear",
+        "released": "2022-01-01",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-01-01T00:00:03.000Z",
         "overview": "The Bears work as short-order cooks in a giant’s diner.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/4/w780.jpg",
-        "moviedb_id": 3377186
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7lG49PemmJ6tLeE5YKT93F8baTG.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:5",
         "title": "Modern-ish Stone Age Family",
+        "released": "2022-01-01",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-01-01T00:00:04.000Z",
         "overview": "The Bears are invited to live with a family of cavemen, but things get rocky when the Bears teach the family about television.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/5/w780.jpg",
-        "moviedb_id": 3377187
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hG6PUK1Vk0ZPsDeqYErZWB9Zx7L.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:6",
         "title": "Excalibear",
+        "released": "2022-01-01",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-01-01T00:00:05.000Z",
         "overview": "The Bears visit a medieval vegetable village and Grizz is convinced he’s the rightful king.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/6/w780.jpg",
-        "moviedb_id": 3377188
+        "thumbnail": "https://image.tmdb.org/t/p/w500/abobcVGXKewB4Iw8cUnf4gUe2L8.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:7",
         "title": "Meat House",
+        "released": "2022-01-01",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-01-01T00:00:06.000Z",
         "overview": "The Bears and their new friend, Squatter Otter, take up residence in a mysterious house made of meat.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/7/w780.jpg",
-        "moviedb_id": 3377189
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xlic0HX8e0QsgpKLaLgQD5O2Kf9.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:8",
         "title": "The Pirate Parrot Polly",
+        "released": "2022-01-01",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-01-01T00:00:07.000Z",
         "overview": "The Bears team up with Polly the Parrot Pirate on a quest for hidden treasure.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/8/w780.jpg",
-        "moviedb_id": 3377190
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qyn8Vfn2nJ1d6fE8IwKaIg4gkUg.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:9",
         "title": "Baby Bear Genius",
+        "released": "2022-01-01",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-01-01T00:00:08.000Z",
         "overview": "Baby geniuses want Ice Bear to attend their prestigious school, but without Grizz and Panda.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/9/w780.jpg",
-        "moviedb_id": 3377191
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xm7qt9iAu83RLZ98BR2UWBYCDdA.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:10",
         "title": "Bug City Sleuths",
+        "released": "2022-01-01",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-01-01T00:00:09.000Z",
         "overview": "The Bears become noir-style detectives to live in a city inhabited by bugs.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/10/w780.jpg",
-        "moviedb_id": 3377192
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zG49eYJd1pUVNHEoWu4oCmVrGwt.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:11",
         "title": "Hashtag #1 Fan",
+        "released": "2022-01-03",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2022-01-03T00:00:00.000Z",
         "overview": "Panda gets kidnapped by a pair of deranged French foxes.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/11/w780.jpg",
-        "moviedb_id": 3484276
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8TzLv9vRcBtbJthjO7CoKs0kfBd.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:12",
         "title": "Snow Place Like Home",
+        "released": "2022-01-03",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2022-01-03T00:00:01.000Z",
         "overview": "When the Bears realize whatever they build with snow comes to life they decide to build the biggest snow party of all time.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/12/w780.jpg",
-        "moviedb_id": 3484277
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2u8cM4uPrepOP3jnKsOUXUwC2SE.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:13",
         "title": "Fiesta Day",
+        "released": "2022-01-10",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2022-01-10T00:00:00.000Z",
         "overview": "The Bears party it up with a living piñatas for Fiesta Day. Wanting the festivities to never end, Grizz wishes for it to be Fiesta Day everyday.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/13/w780.jpg",
-        "moviedb_id": 3484278
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1C2wmdD33DNOkdfZ9aPlomt83Gn.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:14",
         "title": "Baba Yaga House",
+        "released": "2022-01-10",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2022-01-10T00:00:01.000Z",
         "overview": "Squatter Otter tries to win Panda's trust and convince the Bears to live in a mysterious house.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/14/w780.jpg",
-        "moviedb_id": 3484279
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aqotg50tPERx0RRGWrf2dVRfzTj.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:15",
         "title": "Bears in the Dark",
+        "released": "2022-01-17",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2022-01-17T00:00:00.000Z",
         "overview": "The Bears search for their missing box in a dark and scary cave.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/15/w780.jpg",
-        "moviedb_id": 3484281
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iGpfdnjIAeNDszKwhPsBjYXw0o1.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:16",
         "title": "Big Trouble Little Babies",
+        "released": "2022-01-17",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2022-01-17T00:00:01.000Z",
         "overview": "When they realize they’re too small for the rides at an amusement park, the Bears use a magic potion to get bigger.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/16/w780.jpg",
-        "moviedb_id": 3484284
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kzhJIDTOCkhppJ3yGU60zkZQR8M.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:17",
         "title": "Triple T Tigers",
+        "released": "2022-01-24",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2022-01-24T00:00:00.000Z",
         "overview": "When the Bears meet three cool tiger brothers, Grizz wants to be just like the oldest, TK, but he may not be the best role model.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/17/w780.jpg",
-        "moviedb_id": 3484285
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rFr0KUWS4OaERW4RGEJ2QtmbB0A.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:18",
         "title": "Panda’s Family",
+        "released": "2022-01-24",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2022-01-24T00:00:01.000Z",
         "overview": "While exploring a lantern festival, the Bears encounter Panda’s long-lost family.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/18/w780.jpg",
-        "moviedb_id": 3484286
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pCE0grCyEElOKtHurUV4kvxI511.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:19",
         "title": "A Tale of Two Ice Bears",
+        "released": "2022-01-31",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2022-01-31T00:00:00.000Z",
         "overview": "The Bears accidentally clone Ice Bear and Ice Bear has a hard time adjusting.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/19/w780.jpg",
-        "moviedb_id": 3484287
+        "thumbnail": "https://image.tmdb.org/t/p/w500/neWyW2wmIYcGmwWUsCf7FEBOEpz.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:20",
         "title": "Unica",
+        "released": "2022-01-31",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2022-01-31T00:00:01.000Z",
         "overview": "The Bears join forces with Unica, the ultimate forest protector.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/20/w780.jpg",
-        "moviedb_id": 3484289
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y1gJrOQeMS126w7XhczbofxydOD.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:21",
         "title": "Sheep Bears",
+        "released": "2022-05-02",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2022-05-02T00:00:00.000Z",
         "overview": "The Bears get jobs as sheep herders on an idyllic farm.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/21/w780.jpg",
-        "moviedb_id": 3713288
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fiuAaYI5zZ06fTUdBF0oBqgrrwi.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:22",
         "title": "Ice Bear's Pet",
+        "released": "2022-05-03",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2022-05-03T00:00:00.000Z",
         "overview": "Ice Bear attempts to keep a giant owl-monster secretly as a pet.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/22/w780.jpg",
-        "moviedb_id": 3713289
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aupoitU5osFupo46FFPQ8j4enPO.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:23",
         "title": "Dragon Pests",
+        "released": "2022-05-04",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2022-05-04T00:00:00.000Z",
         "overview": "The Bears and Squatter Otter crash a couple's swanky pad while they're out of town.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/23/w780.jpg",
-        "moviedb_id": 3713290
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5cyQo3WVw2Uqr455PGPYWWm5Cbq.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:24",
         "title": "No Land, All Air!",
+        "released": "2022-05-05",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2022-05-05T00:00:00.000Z",
         "overview": "The Bears find themselves in a world of dog fighting planes and floating airships.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/24/w780.jpg",
-        "moviedb_id": 3713291
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9kPZNiwgDORh5hA0TCZKbAbFFCZ.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:25",
         "title": "Tooth Fairy Tech",
+        "released": "2022-05-06",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2022-05-06T00:00:00.000Z",
         "overview": "In order to earn enough money to buy a house, the Bears work as tooth fairies.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/25/w780.jpg",
-        "moviedb_id": 3713293
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hiFebRkSjJ2h3g1F3WzHweM9QWJ.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:26",
         "title": "High Baby Fashion",
+        "released": "2022-07-18",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2022-07-18T00:00:00.000Z",
         "overview": "The Bears enter Panda into a fashion contest, but he's got some fierce competition when Madam Malin and Madeline show up!",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/26/w780.jpg",
-        "moviedb_id": 3842853
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g7EvdFe6x78VH6fLGv2w45n0xZL.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:27",
         "title": "Teddi Bear",
+        "released": "2022-07-19",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2022-07-19T00:00:00.000Z",
         "overview": "In an endless junkyard, the Bears meet Teddi, a sentient teddy bear.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/27/w780.jpg",
-        "moviedb_id": 3842854
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uSwvuuCRWM7AYvHtZCbSrmTJmD9.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:28",
         "title": "A Gross Worm",
+        "released": "2022-07-20",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2022-07-20T00:00:00.000Z",
         "overview": "The Bears help Unica return an endangered alien worm to its home.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/28/w780.jpg",
-        "moviedb_id": 3842855
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pePAQg9PhYthlhXnSlq2GthqB3u.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:29",
         "title": "A  Real Crayon",
+        "released": "2022-07-21",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "2022-07-21T00:00:00.000Z",
         "overview": "The Bears find a mysterious crayon that has the power to make anything they draw become REAL.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/29/w780.jpg",
-        "moviedb_id": 3842856
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e2cB28UlHswfNTfAnYGaRJQYflO.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:30",
         "title": "Witches",
+        "released": "2022-10-08",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "2022-10-08T00:00:00.000Z",
         "overview": "The Bears accidentally summon three mysterious witches and have to figure out how to get them back home.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/30/w780.jpg",
-        "moviedb_id": 3988629
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ltej9DP0zGOzEeERsdokSr6R54F.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:31",
         "title": "Happy Bouncy Fun Town",
+        "released": "2022-10-08",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "2022-10-08T00:00:01.000Z",
         "overview": "The Bears land in the cheeriest place of all time, but Ice Bear starts to feel out of place.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/31/w780.jpg",
-        "moviedb_id": 3988630
+        "thumbnail": "https://image.tmdb.org/t/p/w500/euPMhmUAP5ovyKOvWwCTICAUn57.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:32",
         "title": "Back to Our Regular Time Period",
+        "released": "2022-10-15",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "2022-10-15T00:00:00.000Z",
         "overview": "The Bears find themselves trapped in the wrong time period.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/32/w780.jpg",
-        "moviedb_id": 3988631
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7B60b2M9r9ds2ILnRS32P6gmBNm.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:33",
         "title": "Bath on the Nile",
+        "released": "2022-10-22",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "2022-10-22T00:00:00.000Z",
         "overview": "The Bears find themselves in an ancient Egyptian spa, but Grizz refuses to take a bath.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/33/w780.jpg",
-        "moviedb_id": 3988633
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f2Xasys5AQf0uiIVWOg29RJuuQB.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:34",
         "title": "Bubble Fields",
+        "released": "2022-10-29",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "2022-10-29T00:00:00.000Z",
         "overview": "The Bears try to prove to Unica that they can be expert bubble-ologists.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/34/w780.jpg",
-        "moviedb_id": 3988634
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jDC0WgI4wsr5pNoRs3Tnx1hanqH.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:35",
         "title": "Who Crashed the RV?",
+        "released": "2023-01-07",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "2023-01-07T00:00:00.000Z",
         "overview": "When Squatter Otter finds his new RV destroyed, each bear tells their own version of what happened.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/35/w780.jpg",
-        "moviedb_id": 4113510
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5DyhT6n4HS6Z1aaMGmTdXsbaevr.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:36",
         "title": "Temple Bears",
+        "released": "2023-01-14",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "2023-01-14T00:00:00.000Z",
         "overview": "The Bears search for a house key in a puzzle-filled temple.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/36/w780.jpg",
-        "moviedb_id": 4113513
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dqHIDimgHRqxJZLoyrxsAFwgxRq.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:37",
         "title": "Lighthouse",
+        "released": "2023-01-21",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "2023-01-21T00:00:00.000Z",
         "overview": "The Bears find a lighthouse powered by a luminous creature.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/37/w780.jpg",
-        "moviedb_id": 4113515
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yqdUTL8qBO2oqRHldMixQAzxU8H.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:38",
         "title": "Doll's House",
+        "released": "2023-01-28",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "2023-01-28T00:00:00.000Z",
         "overview": "The Bears apply to be roommates in a fantastic dream dollhouse.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/38/w780.jpg",
-        "moviedb_id": 4113516
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h1lfsnpdxTOeJGgVesqJBVt7zzR.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:1:39",
         "title": "Little Fallen Star",
+        "released": "2023-05-13",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "2023-05-13T00:00:00.000Z",
         "overview": "The Bears travel to the far reaches of space to discover the origin of their magic box.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/1/39/w780.jpg",
-        "moviedb_id": 4388459
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rrICw56FiMOApmh3H5oNVRKy1a0.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13303478:2:1",
         "title": "The Big Wish",
+        "released": "2023-06-17",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-06-17T00:00:00.000Z",
         "overview": "The bears set off on new adventures with Box being able to transport them anywhere they wish. But what if Box could make their own choices? Would Box even stick around with the bears? If only there were a magical way to find out.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/1/w780.jpg",
-        "moviedb_id": 4449756
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mf25WL0qaMg84TjjkZvkjqhNvwu.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13303478:2:2",
         "title": "Polly's New Crew",
+        "released": "2023-06-17",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-06-17T00:00:01.000Z",
         "overview": "The bears reunite with their old friend Polly the Pirate Captain. They soon learn that Polly is under the effect of a pirate curse and need to help them overcome it.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/2/w780.jpg",
-        "moviedb_id": 4470091
+        "thumbnail": "https://image.tmdb.org/t/p/w500/laLcdVKJTKfww5U1Lm330xp7K4m.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:3",
         "title": "Bug City Frame Up",
+        "released": "2023-06-24",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-06-24T00:00:00.000Z",
         "overview": "While revisiting Bug CIty, the bears are accused of crimes they didn't commit. Ice Bear must team up with old friend Sam Spider Spade to help prove the bears innocence.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/3/w780.jpg",
-        "moviedb_id": 4470092
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zGc6cEVaoCJAZVUPU7SMRnNiVmn.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13303478:2:4",
         "title": "The Great Veggie War",
+        "released": "2023-07-01",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-07-01T00:00:00.000Z",
         "overview": "The bears return to the Veggie Kingdom to visit their old friend Lima, only to find the kingdom at war with a familiar yet unexpected foe. Can the bears help save the veggie kingdom from total annihilation?",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/4/w780.jpg",
-        "moviedb_id": 4470093
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gtccyrbUxtBZaEO65LkwtZ1dJIN.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13303478:2:5",
         "title": "Unica's House",
+        "released": "2023-08-26",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-08-26T00:00:00.000Z",
         "overview": "The bears learn about sleepovers when visiting Unica in her hometown.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/5/w780.jpg",
-        "moviedb_id": 4470094
+        "thumbnail": "https://image.tmdb.org/t/p/w500/60YF1Yd7jKI51mBDFyplZrTFfz4.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:6",
         "title": "Rexford's Nectar",
+        "released": "2023-08-26",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-08-26T00:00:01.000Z",
         "overview": "In an effort to be a conscious consumer, Panda becomes obsessed with a new eco-friendly product.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/6/w780.jpg",
-        "moviedb_id": 4608833
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5w1fy8KTHehIAGXiWjahWN3Se5g.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:7",
         "title": "Grizz's Doc",
+        "released": "2023-08-26",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-08-26T00:00:02.000Z",
         "overview": "Unica and the bears enter into Glitterwood's annual bake off while Grizz documents it.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/7/w780.jpg",
-        "moviedb_id": 4608834
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bXC43W6ZKMIigEVs6uMUD21JsVq.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:8",
         "title": "Triple T Tiger Lilies",
+        "released": "2023-08-26",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-08-26T00:00:03.000Z",
         "overview": "It's time to grow the best flowers in Glitterwood forest! But Unica and the bears soon realize that they're all thumbs, and none of them are green! When the Triple T Tigers show off their awesome tiger lily, Unica and the bears decide it's time to do whatever it takes to grow their own awesome flower. But short cuts and bad decisions soon result in a disaster of gigantic proportion!",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/8/w780.jpg",
-        "moviedb_id": 4608835
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5GfPA02C46ScdtkARkK1W6V3I30.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:9",
         "title": "After Bedtime",
+        "released": "2023-08-26",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2023-08-26T00:00:04.000Z",
         "overview": "Ice Bear sneaks away after hours to right a wrong.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/9/w780.jpg",
-        "moviedb_id": 4608836
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j7SclG2a8qqFgpA0H38ELcZCJxI.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:10",
         "title": "The Parade",
+        "released": "2023-08-26",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2023-08-26T00:00:05.000Z",
         "overview": "Unica is half donkey and half unicorn, and doesn't know which float to ride in the heritage parade. The bears volunteer to help her choose.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/10/w780.jpg",
-        "moviedb_id": 4647408
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d45oeXKkBBat0Jsk8pm6FpsnV7M.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:11",
         "title": "The Big Bloom",
+        "released": "2023-08-26",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2023-08-26T00:00:06.000Z",
         "overview": "Unica and the bears prepare to rock out in order to help the Grand Magnolia Tree bloom.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/11/w780.jpg",
-        "moviedb_id": 4681608
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kq37A7jY07cZNik8mRH1dxjsd1k.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13303478:2:12",
         "title": "Return to the Sea",
+        "released": "2025-02-01",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2025-02-01T00:00:00.000Z",
         "overview": "The bears catch up with their old chum Farah who teaches them about the dangers of the ocean.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/12/w780.jpg",
-        "moviedb_id": 5387525
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mhoV00tb1yow8xVlOY97pDUuHgF.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:13",
         "title": "Shark!",
+        "released": "2025-02-01",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2025-02-01T00:00:01.000Z",
         "overview": "Get your motors running, well, maybe not motors, but fins! Grizz heads out on the undersea highway when he befriends a sputtering, high-octane shark.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/13/w780.jpg",
-        "moviedb_id": 5387526
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pZVXl9pxXSjjvM0LSsJSLloJy3C.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:14",
         "title": "Sunken Sub",
+        "released": "2025-02-08",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2025-02-08T00:00:00.000Z",
         "overview": "In an effort to speed up their journey to Atlantis, Panda pilots a submarine.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/14/w780.jpg",
-        "moviedb_id": 5387527
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2LwH6S4Pln1u6qxWf9p0GaNf930.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:15",
         "title": "Flounder Fam",
+        "released": "2025-02-08",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2025-02-08T00:00:01.000Z",
         "overview": "Farah is embarrassed by her inability to fit in with her family. Ice Bear trains her in the art of camouflage.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/15/w780.jpg",
-        "moviedb_id": 5387528
+        "thumbnail": "https://image.tmdb.org/t/p/w500/og1rbC5HnlrfRiFfMbe3G74RauL.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:16",
         "title": "Land World",
+        "released": "2025-02-15",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2025-02-15T00:00:00.000Z",
         "overview": "The bears enjoy the comforts of dry land at Farah's favorite childhood destination. But Land World isn't as amazing as Farah remembered.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/16/w780.jpg",
-        "moviedb_id": 5387529
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xwgt1vQr4dwGiGhb8WHcdeodYSA.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:17",
         "title": "Bermuda Baby Bears",
+        "released": "2025-02-15",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2025-02-15T00:00:01.000Z",
         "overview": "Farah and the bears uncover the secrets of the Bermuda Triangle.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/17/w780.jpg",
-        "moviedb_id": 5387530
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b4AzcAkYmgeqCFq3fmAPWfKBlpe.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:18",
         "title": "Welcome to Atlantis",
+        "released": "2025-02-22",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2025-02-22T00:00:00.000Z",
         "overview": "The gang arrives in Atlantis hoping that Mr. Mollusk can restore color to Box and the ocean.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/18/w780.jpg",
-        "moviedb_id": 5387531
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rJKnA7y7bpx1ceSoi9424aILBic.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13303478:2:19",
         "title": "Three Bears and a Dippy",
+        "released": "2025-09-06",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2025-09-06T00:00:00.000Z",
         "overview": "Ursa puts the three bears in charge of babysitting Dippy.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/19/w780.jpg",
-        "moviedb_id": 5843451
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yiMya640o1Cay0yAy3TXgcC6Hnb.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:20",
         "title": "Space Beach",
+        "released": "2025-09-13",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2025-09-13T00:00:00.000Z",
         "overview": "A beach, in space! It's exactly what it sounds like. The bears, Dippy and Box all enjoy some fun in the suns along with, wait, grumpy aunt Cassi!?",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/20/w780.jpg",
-        "moviedb_id": 5843452
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rn6cDppo4q7eGxU8FCuyDbilHDH.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:21",
         "title": "Black Hole",
+        "released": "2025-09-20",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2025-09-20T00:00:00.000Z",
         "overview": "Panda's creative genius knows no limits! Too bad his brothers can't seem to appreciate that. If only Panda could find someone who's on his level.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/21/w780.jpg",
-        "moviedb_id": 5843454
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4SB1E33jvndiUaMKEqCcDE1lxmp.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:22",
         "title": "Uncle Orion",
+        "released": "2025-09-27",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2025-09-27T00:00:00.000Z",
         "overview": "With the bear's help, Dippy's Uncle Orion enters a space race.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/22/w780.jpg",
-        "moviedb_id": 5843455
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1lnWC1Vxznl4pdMoyUb60mj97g0.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:23",
         "title": "The Wish Cannon",
+        "released": "2025-10-04",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2025-10-04T00:00:00.000Z",
         "overview": "Dippy and the bears help prepare for Rigel's baby shower.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/23/w780.jpg",
-        "moviedb_id": 5843456
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ydjny0vuNLfMI12XlfM8JsrFLr.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:24",
         "title": "Intergalactic Party Crashers",
+        "released": "2025-10-11",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2025-10-11T00:00:00.000Z",
         "overview": "The bears throw Rigal a baby shower! Unfortunately, the party is soon taken over by a group of evil space pirates!",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/24/w780.jpg",
-        "moviedb_id": 5843459
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rY5WHZf6x7ouKUBN5W66F9lhom8.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:25",
         "title": "First Day of Art School",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2025-10-11T00:00:01.000Z",
         "overview": "Panda pursues his dream by enrolling in art school.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/25/w780.jpg",
-        "moviedb_id": 5698637
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yHDeHDpm6kxeOYvujULShoQ6ArS.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:26",
         "title": "Intermediate Photography",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2025-10-11T00:00:02.000Z",
         "overview": "Grizz discovers a magical camera that can predict the future! But when he takes a picture of himself, he finds its prediction to be quite grave.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/26/w780.jpg",
-        "moviedb_id": 5698638
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xDQ79gBx40QQlKChrxgm57sdLJh.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:27",
         "title": "Independent Study: Mass Appeal",
         "season": 2,
         "episode": 27,
-        "number": 27,
-        "released": "2025-10-11T00:00:03.000Z",
         "overview": "In preparation of the big art critique, Panda, along with his new friend Nori, rely on internet comments to make their work as likable as possible.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/27/w780.jpg",
-        "moviedb_id": 5721440
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yuINTKZxmRjMFNxEdVNmK28aBND.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:28",
         "title": "Advanced Ceramics",
         "season": 2,
         "episode": 28,
-        "number": 28,
-        "released": "2025-10-11T00:00:04.000Z",
         "overview": "Ice Bear struggles with perfection in an advanced ceramics class.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/28/w780.jpg",
-        "moviedb_id": 5721441
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lx8tSBeBaqs33bBzLeg1YlgjFM3.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:29",
         "title": "Graduation Day",
         "season": 2,
         "episode": 29,
-        "number": 29,
-        "released": "2025-10-11T00:00:05.000Z",
         "overview": "It's graduation day, and the bears are not prepared.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/29/w780.jpg",
-        "moviedb_id": 5721442
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gzeXmUYdRIHE7DlxfE3i3VjSyAN.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:30",
         "title": "Blarfenpleepo",
         "season": 2,
         "episode": 30,
-        "number": 30,
-        "released": "2025-10-11T00:00:06.000Z",
         "overview": "Everything is perfect for the bears in the town of Flumenblurgen, until a certain pair of villainous foxes make their return.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/30/w780.jpg",
-        "moviedb_id": 6127459
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mSpHMPb6vcq3n6tjN3BTOYzOYtc.jpg",
+        "runtime": 13
       },
       {
         "id": "tt13303478:2:31",
         "title": "Grizz Island",
         "season": 2,
         "episode": 31,
-        "number": 31,
-        "released": "2025-10-11T00:00:07.000Z",
         "overview": "Grizz finds himself alone on an island.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/31/w780.jpg",
-        "moviedb_id": 6127460
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8HZVsexNxYlEd4XR7ik8DXGP3sh.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:32",
         "title": "Panda Goes West",
         "season": 2,
         "episode": 32,
-        "number": 32,
-        "released": "2025-10-11T00:00:08.000Z",
         "overview": "After a dastardly mishap with Malin's teleportation cannon, Panda finds himself transported to a cowboy world inhabited by cacti folk.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/32/w780.jpg",
-        "moviedb_id": 6127461
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ycQJJEjFSd1ID2FmYI0dBxBV5TW.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:33",
         "title": "Ice Bear vs Cyber City",
         "season": 2,
         "episode": 33,
-        "number": 33,
-        "released": "2025-10-11T00:00:09.000Z",
         "overview": "Ice Bear must traverse a dangerous city alongside a sworn enemy to reunite with his bros.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/33/w780.jpg",
-        "moviedb_id": 6127462
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4c3SY8FsIlRMRiwSCa8Naq8cuw6.jpg",
+        "runtime": 12
       },
       {
         "id": "tt13303478:2:34",
         "title": "The Box and the Fox",
         "season": 2,
         "episode": 34,
-        "number": 34,
-        "released": "2025-10-11T00:00:10.000Z",
         "overview": "Madeline and Box settle into Flumenblurgen when the bears and Malin arrive.",
-        "thumbnail": "https://episodes.metahub.space/tt13303478/2/34/w780.jpg",
-        "moviedb_id": 6127463
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mZmjYPdtLVDhAnPqn1xkTehbGAt.jpg",
+        "runtime": 23
       }
     ]
   }

@@ -17,644 +17,1242 @@
     "imdb": "tt0074045",
     "tmdb_id": "20564",
     "tvdb_id": "72076",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Series 1",
+        "overview": "",
+        "air_date": "1976-01-06",
+        "episode_count": 5,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Series 2",
+        "overview": "",
+        "air_date": "1976-05-17",
+        "episode_count": 6,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Series 3",
+        "overview": "",
+        "air_date": "1977-02-21",
+        "episode_count": 6,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Series 4",
+        "overview": "",
+        "air_date": "1978-09-13",
+        "episode_count": 7,
+        "poster_path": null
+      },
+      {
+        "season_number": 5,
+        "name": "Series 5",
+        "overview": "",
+        "air_date": "1980-03-07",
+        "episode_count": 5,
+        "poster_path": null
+      },
+      {
+        "season_number": 6,
+        "name": "Series 6",
+        "overview": "",
+        "air_date": "1981-04-23",
+        "episode_count": 6,
+        "poster_path": null
+      },
+      {
+        "season_number": 7,
+        "name": "Series 7",
+        "overview": "",
+        "air_date": "1982-10-05",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 8,
+        "name": "Series 8",
+        "overview": "",
+        "air_date": "1983-10-18",
+        "episode_count": 5,
+        "poster_path": null
+      },
+      {
+        "season_number": 9,
+        "name": "Series 9",
+        "overview": "",
+        "air_date": "1984-10-09",
+        "episode_count": 5,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 586695,
+        "name": "New Recruits",
+        "overview": "Fred Mumford returns to earth from the spirit world to open a business called 'Rentaghost' which offers ghosts and poltergeists on a daily or weekly rental basis. He is sometimes helped, but more often hindered, by Davenport, a fussy Victorian ghost, and Mr Timothy Claypole, a mischievous medieval poltergeist.",
+        "air_date": "1976-01-06",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586696,
+        "name": "Airport",
+        "overview": "Fred Mumford and his fellow ghosts set out to exercise a ghost which has been terrorising London's Heathrow Airport.",
+        "air_date": "1976-01-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586697,
+        "name": "Hospital",
+        "overview": "Mumford and his colleagues decide to tell their landlord, Mr. Meaker, that they are really ghosts. The shock of this lands Mr. Meaker in the local hospital where the Rentaghost team offer to provide a conjuring act for the centenary celebrations. As ghosts they find it easy to vanish - but Mumford has some difficulty becoming visible again.",
+        "air_date": "1976-01-20",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586698,
+        "name": "Department Store",
+        "overview": "The Rentaghost team are engaged by a security firm to patrol a large department store and stop shoplifting. Claypole goes through a mischevious phase when his poltergeist powers are at their strongest.",
+        "air_date": "1976-01-27",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586699,
+        "name": "Stately Home",
+        "overview": "Haunting a stately home proves to be something of a trial of strength for Mumford. His ghostly Uncle Arthur provides him with an assorted bunch of spooks to help the haunting, then calls them out on strike.",
+        "air_date": "1976-02-03",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586700,
+        "name": "Private Detectives",
+        "overview": "Rentaghost try their hand at being private detectives. Harold becomes a suspect.",
+        "air_date": "1976-05-18",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586701,
+        "name": "Transport",
+        "overview": "Public transport is the latest brainwave for Rentaghost, involving taxis, busses and a removal service. Unfortunately, when the Meakers talk about moving house, Mr Claypole takes things literally.",
+        "air_date": "1976-05-25",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586702,
+        "name": "The Concert",
+        "overview": "Rentaghost holds a concert that features Leonardo Da Vinci.",
+        "air_date": "1976-06-01",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586703,
+        "name": "Storage",
+        "overview": "The Rentaghost team try their hand at the storage business, meanwhile Harold and Mr Mumford get shrunk.",
+        "air_date": "1976-06-08",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586704,
+        "name": "Gold",
+        "overview": "Everything Harold touches turns to gold, not unlike a certain king. Back in the office a ghost efficiency expert, one Cedric J. Fosdyke, is put in charge and then sacks Fred Mumford.",
+        "air_date": "1976-06-15",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586705,
+        "name": "News Agency",
+        "overview": "Rentaghost starts a news agency and attempts to gain an interview with the elusive Dr Springveldt. Fred's mother is convinced that he should see a psychiatrist.",
+        "air_date": "1976-06-22",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586706,
+        "name": "Episode 12",
+        "overview": "The ghosts try their hand at controlling the weather and all fall in love with Catastrophe Kate, a wild west ghost.",
+        "air_date": "1977-02-22",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586707,
+        "name": "Episode 13",
+        "overview": "Mr. Claypole loses his memory when he is too mischievous. Mr Meaker is turned into a budgie.",
+        "air_date": "1977-03-01",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586708,
+        "name": "Episode 14",
+        "overview": "Harold and Ethel Meaker try to put on a theatre production.",
+        "air_date": "1977-03-08",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586709,
+        "name": "Episode 15",
+        "overview": "The Rentaghost office finds itself with squatters of the supernatural kind.",
+        "air_date": "1977-03-15",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586710,
+        "name": "Episode 16",
+        "overview": "Mr Meaker grows a 12ft beard whilst the Mumfords have to deal with a giant parsnip.",
+        "air_date": "1977-03-22",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586711,
+        "name": "Episode 16",
+        "overview": "The ghosts plan to send the Meakers on holiday after coming into money, but Harold and Ethel think that they are trying to get rid of them.",
+        "air_date": "1977-03-29",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586712,
+        "name": "Episode 18",
+        "overview": "Hazel the McWitch starts Rentapotion, which makes potions to order. Not all goes to plan though when Ethel's legs grow to be 12ft long and Harold behaves as if he is 10 years old.",
+        "air_date": "1978-09-14",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586713,
+        "name": "Episode 19",
+        "overview": "Harold Meaker opens a clothes shop and is turned into a tailors dummy by Mr Claypole. The ghosts give themselves a holiday.",
+        "air_date": "1978-09-21",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586714,
+        "name": "Episode 20",
+        "overview": "The ghosts try to stop the Meaker's arguing by using a love potion. Mr Davenport is made the Phantom of the Phone Booth.",
+        "air_date": "1978-09-28",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586715,
+        "name": "Episode 21",
+        "overview": "Hazel the McWitch creates meals that cook themselves in their new restaurant while the Meakers have to deal with an unexploded haggis.",
+        "air_date": "1978-10-05",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586716,
+        "name": "Episode 22",
+        "overview": "Mr Meaker gets involved in a boxing match with magic gloves and Mrs Mumford is given super-human strength. Mr Claypole offers Ethel endless cups of tea.",
+        "air_date": "1978-10-12",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586717,
+        "name": "Episode 23",
+        "overview": "The Rentaghost team hold a fete.",
+        "air_date": "1978-10-19",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586718,
+        "name": "Rentasanta",
+        "overview": "(Christmas Special) With the help of Adam Painting, the team try to stage a Pantomime. Mr Claypole brings a pantomime horse to life and so Dobbin is born",
+        "air_date": "1978-12-21",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586719,
+        "name": "Rentananny",
+        "overview": "The Meakers' latest money-making scheme comes to be in the form of Rentananny. Harold tries to use a copying spell to give Ethel driving lessons.",
+        "air_date": "1980-03-07",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586720,
+        "name": "Episode 26",
+        "overview": "At the Meakers, Harold is ill in bed and Ethel's singing voice can break glass (literally!). The Perkins hire a private detective to spy on their neighbours.",
+        "air_date": "1980-03-11",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586721,
+        "name": "Episode 27",
+        "overview": "Ethel's voice can now break wood. The ghosts try to protect Adam Paintings roller disco from being burgled.",
+        "air_date": "1980-03-14",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586722,
+        "name": "Episode 28",
+        "overview": "Rentaghost work in Mr Painting's beauty parlour. Ethel becomes an agony aunt and gives advice to her husband.",
+        "air_date": "1980-03-18",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586723,
+        "name": "Episode 29",
+        "overview": "Mr Claypole and Hazel the McWitch compete to create the best invention. Mr Meaker is transformed into a sunflower and Mr Painting is shrunk. The Perkins decide to move away from the Meakers.",
+        "air_date": "1980-03-25",
+        "season_number": 5,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586724,
+        "name": "Episode 30",
+        "overview": "The Meakers move into Mr Painting's old house which just happens to be next door to their old neighbours, the Perkins.",
+        "air_date": "1981-04-24",
+        "season_number": 6,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586725,
+        "name": "Episode 31",
+        "overview": "Mr Meaker becomes an ice skating champion while Claypole and McWitch contract a psychic illness. Meanwhile, Mr Perkins' moustache turns into a sausage.",
+        "air_date": "1981-05-01",
+        "season_number": 6,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586726,
+        "name": "Episode 32",
+        "overview": "Mr Claypole gives the Perkins a magic talisman that grants wishes, which results in a geranium growing on Mrs Perkins' head.",
+        "air_date": "1981-05-08",
+        "season_number": 6,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586727,
+        "name": "Episode 33",
+        "overview": "The Meakers and ghosts discover what it's like to be toys.",
+        "air_date": "1981-05-15",
+        "season_number": 6,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586728,
+        "name": "Episode 34",
+        "overview": "Queen Matilda, a ghost from when Mr Claypole was alive, decides to hold court at Rentaghost.",
+        "air_date": "1981-05-22",
+        "season_number": 6,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586729,
+        "name": "Episode 35",
+        "overview": "The Meakers celebrate their wedding anniversary and Harold opens a gardening store at the Rentaghost office.",
+        "air_date": "1981-05-29",
+        "season_number": 6,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586730,
+        "name": "Episode 36",
+        "overview": "The Meakers are trying to go on holiday, but Queen Matilda visits and demands that they entertain her.",
+        "air_date": "1982-10-05",
+        "season_number": 7,
+        "episode_number": 1,
+        "runtime": 26,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586731,
+        "name": "Episode 37",
+        "overview": "Earl Perivale hires Rentaghost to rid him of a spirit haunting his manor house.",
+        "air_date": "1982-10-12",
+        "season_number": 7,
+        "episode_number": 2,
+        "runtime": 26,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586732,
+        "name": "Episode 38",
+        "overview": "The Meakers and the ghosts go on a seaside holiday, but hadn't reckoned with a ghost pirate who wants to turn Ethel into a mermaid.",
+        "air_date": "1982-10-19",
+        "season_number": 7,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586733,
+        "name": "Episode 39",
+        "overview": "Harold's attempts to organize a surprise birthday party for Ethel are complicated by a copying spell and Dobbin's dance lessons.",
+        "air_date": "1982-10-26",
+        "season_number": 7,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586734,
+        "name": "Episode 40",
+        "overview": "In his latest mischievous phase, Mr Claypole takes his pranks so far that the Meakers fire him. Heartbroken, Nadia is determined that his replacement doesn't work out.",
+        "air_date": "1982-11-02",
+        "season_number": 7,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586735,
+        "name": "Crash on Delivery",
+        "overview": "Adam Painting's van drivers are on strike and he is a fortnight behind with deliveries. There's only one thing to do: hire Rentaghost as an alternative.",
+        "air_date": "1982-11-09",
+        "season_number": 7,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586736,
+        "name": "Episode 42",
+        "overview": "Mr Meaker is concerned about Mr Claypole's growing stupidity, and so gets McWitch to create an intelligence potion. Mr Claypole turns into a genius – but, after drinking the remainder, so does Dobbin.",
+        "air_date": "1982-11-16",
+        "season_number": 7,
+        "episode_number": 7,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586737,
+        "name": "Episode 43",
+        "overview": "Whatsisname Smith comes to Earth in the astral lift. Having experienced a lifetime of mediocrity, he wants to join Rentaghost to finally prove that he has what it takes to be a success.",
+        "air_date": "1982-11-23",
+        "season_number": 7,
+        "episode_number": 8,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586738,
+        "name": "Episode 44",
+        "overview": "Mr Claypole creates a special camera that can capture entire movies on a single photograph. Unfortunately, newly-formed rival 'Rentamovie' uses intimidation tactics to try to get their hands on the priceless invention.",
+        "air_date": "1982-11-30",
+        "season_number": 7,
+        "episode_number": 9,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586739,
+        "name": "Episode 45",
+        "overview": "Mr Meaker is having problems with his chickens, a situation not helped by Nadia polluting the water supply with potions. When one of the chickens lays a giant egg as a result, there's only one solution: Mr Claypole must hatch it.",
+        "air_date": "1982-12-07",
+        "season_number": 7,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586740,
+        "name": "Episode 46",
+        "overview": "Adam Painting hires Rentaghost to run his new fashion line for spirits, but they aren't happy with the 4p-an-hour pay.",
+        "air_date": "1982-12-14",
+        "season_number": 7,
+        "episode_number": 11,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586742,
+        "name": "It's Pantomime Time",
+        "overview": "Ethel has had insomnia for three nights straight, worrying about her upcoming amateur pantomime. There seems only one cure: McWitch's dream potion, which gives her a dream of everyone in a musical pantomime.",
+        "air_date": "1982-12-21",
+        "season_number": 7,
+        "episode_number": 12,
+        "runtime": 29,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586741,
+        "name": "Episode 48",
+        "overview": "Ethel gets a ceramic garden pixie from an auction, but when Rose wishes it were alive, the magic talisman makes this happen.",
+        "air_date": "1982-12-29",
+        "season_number": 7,
+        "episode_number": 13,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586743,
+        "name": "Episode 49",
+        "overview": "Mr Meaker decides to take Ethel camping, but things go awry when he asks the ghosts to help set up the campsite.",
+        "air_date": "1983-10-18",
+        "season_number": 8,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586744,
+        "name": "Episode 50",
+        "overview": "Adam Painting is having problems with his new restaurant: staff walkouts and exorbitant heating bills. He decides that the ideal people to resolve his issues are the spooks at Rentaghost.",
+        "air_date": "1983-10-25",
+        "season_number": 8,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586745,
+        "name": "Episode 51",
+        "overview": "Queen Matilda returns with the desire to experience life as a commoner, and a job vacancy as a cleaner for the Perkinses seems too good an opportunity to miss.",
+        "air_date": "1983-11-01",
+        "season_number": 8,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586746,
+        "name": "Episode 52",
+        "overview": "Mr Claypole celebrates his 860th birthday with fun and games; unfortunately, for the Perkinses next door, their nervous Aunt Mabel is coming to visit.",
+        "air_date": "1983-11-08",
+        "season_number": 8,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586747,
+        "name": "Episode 53",
+        "overview": "Adam Painting wants the ghosts to help out in his department store, but things are complicated by McWitch's dream potion, and the return of Whatsiname Smith.",
+        "air_date": "1983-11-15",
+        "season_number": 8,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586748,
+        "name": "Episode 54",
+        "overview": "Harold is away but has forgotten to light the central heating boiler, leaving Ethel cold in the house; Mr Claypole tries to help bring a pantomime dragon to life and also hires Susie Starlight as the Perkins' cleaner.",
+        "air_date": "1984-10-09",
+        "season_number": 9,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586749,
+        "name": "Episode 55",
+        "overview": "Whatisname Smith returns, looking to redeem himself by taking on a position of authority. However, when he's put in charge of Rentaghost, the power goes to his head and he becomes a tyrant.",
+        "air_date": "1984-10-16",
+        "season_number": 9,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586750,
+        "name": "Episode 56",
+        "overview": "Villainous McSprite McDonald McDougle, who knew McWitch in life, attempts to join the team, but when they reject him, he vows revenge.",
+        "air_date": "1984-10-23",
+        "season_number": 9,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586751,
+        "name": "Episode 57",
+        "overview": "With the Meakers' car stuck in the Perkins' kitchen, it's up to Mr Claypole to distract the neighbours by posing as a sanitary inspector while the rest of the ghosts remove the car.",
+        "air_date": "1984-10-30",
+        "season_number": 9,
+        "episode_number": 4,
+        "runtime": 26,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586752,
+        "name": "Episode 58",
+        "overview": "The ghosts try to come up with new money-making inventions, but McWitch's hair-grow potion and Mr Claypole's 'self-propelled bed' don't quite work.",
+        "air_date": "1984-11-06",
+        "season_number": 9,
+        "episode_number": 5,
+        "runtime": 27,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0074045:1:1",
         "title": "New Recruits",
+        "released": "1976-01-06",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1976-01-06T00:00:00.000Z",
         "overview": "Fred Mumford returns to earth from the spirit world to open a business called 'Rentaghost' which offers ghosts and poltergeists on a daily or weekly rental basis. He is sometimes helped, but more often hindered, by Davenport, a fussy Victorian ghost, and Mr Timothy Claypole, a mischievous medieval poltergeist.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/1/1/w780.jpg",
-        "moviedb_id": 586695
+        "runtime": 25
       },
       {
         "id": "tt0074045:1:2",
         "title": "Airport",
+        "released": "1976-01-13",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1976-01-13T00:00:00.000Z",
         "overview": "Fred Mumford and his fellow ghosts set out to exercise a ghost which has been terrorising London's Heathrow Airport.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/1/2/w780.jpg",
-        "moviedb_id": 586696
+        "runtime": 25
       },
       {
         "id": "tt0074045:1:3",
         "title": "Hospital",
+        "released": "1976-01-20",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1976-01-20T00:00:00.000Z",
         "overview": "Mumford and his colleagues decide to tell their landlord, Mr. Meaker, that they are really ghosts. The shock of this lands Mr. Meaker in the local hospital where the Rentaghost team offer to provide a conjuring act for the centenary celebrations. As ghosts they find it easy to vanish - but Mumford has some difficulty becoming visible again.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/1/3/w780.jpg",
-        "moviedb_id": 586697
+        "runtime": 25
       },
       {
         "id": "tt0074045:1:4",
         "title": "Department Store",
+        "released": "1976-01-27",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1976-01-27T00:00:00.000Z",
         "overview": "The Rentaghost team are engaged by a security firm to patrol a large department store and stop shoplifting. Claypole goes through a mischevious phase when his poltergeist powers are at their strongest.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/1/4/w780.jpg",
-        "moviedb_id": 586698
+        "runtime": 25
       },
       {
         "id": "tt0074045:1:5",
         "title": "Stately Home",
+        "released": "1976-02-03",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1976-02-03T00:00:00.000Z",
         "overview": "Haunting a stately home proves to be something of a trial of strength for Mumford. His ghostly Uncle Arthur provides him with an assorted bunch of spooks to help the haunting, then calls them out on strike.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/1/5/w780.jpg",
-        "moviedb_id": 586699
+        "runtime": 25
       },
       {
         "id": "tt0074045:2:1",
         "title": "Private Detectives",
+        "released": "1976-05-18",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1976-05-18T00:00:00.000Z",
         "overview": "Rentaghost try their hand at being private detectives. Harold becomes a suspect.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/2/1/w780.jpg",
-        "moviedb_id": 586700
+        "runtime": 25
       },
       {
         "id": "tt0074045:2:2",
         "title": "Transport",
+        "released": "1976-05-25",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1976-05-25T00:00:00.000Z",
         "overview": "Public transport is the latest brainwave for Rentaghost, involving taxis, busses and a removal service. Unfortunately, when the Meakers talk about moving house, Mr Claypole takes things literally.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/2/2/w780.jpg",
-        "moviedb_id": 586701
+        "runtime": 25
       },
       {
         "id": "tt0074045:2:3",
         "title": "The Concert",
+        "released": "1976-06-01",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1976-06-01T00:00:00.000Z",
         "overview": "Rentaghost holds a concert that features Leonardo Da Vinci.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/2/3/w780.jpg",
-        "moviedb_id": 586702
+        "runtime": 25
       },
       {
         "id": "tt0074045:2:4",
         "title": "Storage",
+        "released": "1976-06-08",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1976-06-08T00:00:00.000Z",
         "overview": "The Rentaghost team try their hand at the storage business, meanwhile Harold and Mr Mumford get shrunk.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/2/4/w780.jpg",
-        "moviedb_id": 586703
+        "runtime": 25
       },
       {
         "id": "tt0074045:2:5",
         "title": "Gold",
+        "released": "1976-06-15",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1976-06-15T00:00:00.000Z",
         "overview": "Everything Harold touches turns to gold, not unlike a certain king. Back in the office a ghost efficiency expert, one Cedric J. Fosdyke, is put in charge and then sacks Fred Mumford.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/2/5/w780.jpg",
-        "moviedb_id": 586704
+        "runtime": 25
       },
       {
         "id": "tt0074045:2:6",
         "title": "News Agency",
+        "released": "1976-06-22",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1976-06-22T00:00:00.000Z",
         "overview": "Rentaghost starts a news agency and attempts to gain an interview with the elusive Dr Springveldt. Fred's mother is convinced that he should see a psychiatrist.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/2/6/w780.jpg",
-        "moviedb_id": 586705
+        "runtime": 25
       },
       {
         "id": "tt0074045:3:1",
         "title": "Episode 12",
+        "released": "1977-02-22",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "1977-02-22T00:00:00.000Z",
         "overview": "The ghosts try their hand at controlling the weather and all fall in love with Catastrophe Kate, a wild west ghost.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/3/1/w780.jpg",
-        "moviedb_id": 586706
+        "runtime": 25
       },
       {
         "id": "tt0074045:3:2",
         "title": "Episode 13",
+        "released": "1977-03-01",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "1977-03-01T00:00:00.000Z",
         "overview": "Mr. Claypole loses his memory when he is too mischievous. Mr Meaker is turned into a budgie.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/3/2/w780.jpg",
-        "moviedb_id": 586707
+        "runtime": 25
       },
       {
         "id": "tt0074045:3:3",
         "title": "Episode 14",
+        "released": "1977-03-08",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "1977-03-08T00:00:00.000Z",
         "overview": "Harold and Ethel Meaker try to put on a theatre production.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/3/3/w780.jpg",
-        "moviedb_id": 586708
+        "runtime": 25
       },
       {
         "id": "tt0074045:3:4",
         "title": "Episode 15",
+        "released": "1977-03-15",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "1977-03-15T00:00:00.000Z",
         "overview": "The Rentaghost office finds itself with squatters of the supernatural kind.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/3/4/w780.jpg",
-        "moviedb_id": 586709
+        "runtime": 25
       },
       {
         "id": "tt0074045:3:5",
         "title": "Episode 16",
+        "released": "1977-03-22",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "1977-03-22T00:00:00.000Z",
         "overview": "Mr Meaker grows a 12ft beard whilst the Mumfords have to deal with a giant parsnip.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/3/5/w780.jpg",
-        "moviedb_id": 586710
+        "runtime": 25
       },
       {
         "id": "tt0074045:3:6",
         "title": "Episode 16",
+        "released": "1977-03-29",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "1977-03-29T00:00:00.000Z",
         "overview": "The ghosts plan to send the Meakers on holiday after coming into money, but Harold and Ethel think that they are trying to get rid of them.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/3/6/w780.jpg",
-        "moviedb_id": 586711
+        "runtime": 25
       },
       {
         "id": "tt0074045:4:1",
         "title": "Episode 18",
+        "released": "1978-09-14",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "1978-09-14T00:00:00.000Z",
         "overview": "Hazel the McWitch starts Rentapotion, which makes potions to order. Not all goes to plan though when Ethel's legs grow to be 12ft long and Harold behaves as if he is 10 years old.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/4/1/w780.jpg",
-        "moviedb_id": 586712
+        "runtime": 25
       },
       {
         "id": "tt0074045:4:2",
         "title": "Episode 19",
+        "released": "1978-09-21",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "1978-09-21T00:00:00.000Z",
         "overview": "Harold Meaker opens a clothes shop and is turned into a tailors dummy by Mr Claypole. The ghosts give themselves a holiday.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/4/2/w780.jpg",
-        "moviedb_id": 586713
+        "runtime": 25
       },
       {
         "id": "tt0074045:4:3",
         "title": "Episode 20",
+        "released": "1978-09-28",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "1978-09-28T00:00:00.000Z",
         "overview": "The ghosts try to stop the Meaker's arguing by using a love potion. Mr Davenport is made the Phantom of the Phone Booth.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/4/3/w780.jpg",
-        "moviedb_id": 586714
+        "runtime": 25
       },
       {
         "id": "tt0074045:4:4",
         "title": "Episode 21",
+        "released": "1978-10-05",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "1978-10-05T00:00:00.000Z",
         "overview": "Hazel the McWitch creates meals that cook themselves in their new restaurant while the Meakers have to deal with an unexploded haggis.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/4/4/w780.jpg",
-        "moviedb_id": 586715
+        "runtime": 25
       },
       {
         "id": "tt0074045:4:5",
         "title": "Episode 22",
+        "released": "1978-10-12",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "1978-10-12T00:00:00.000Z",
         "overview": "Mr Meaker gets involved in a boxing match with magic gloves and Mrs Mumford is given super-human strength. Mr Claypole offers Ethel endless cups of tea.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/4/5/w780.jpg",
-        "moviedb_id": 586716
+        "runtime": 25
       },
       {
         "id": "tt0074045:4:6",
         "title": "Episode 23",
+        "released": "1978-10-19",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "1978-10-19T00:00:00.000Z",
         "overview": "The Rentaghost team hold a fete.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/4/6/w780.jpg",
-        "moviedb_id": 586717
+        "runtime": 25
       },
       {
         "id": "tt0074045:4:7",
         "title": "Rentasanta",
+        "released": "1978-12-21",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "1978-12-21T00:00:00.000Z",
         "overview": "(Christmas Special) With the help of Adam Painting, the team try to stage a Pantomime. Mr Claypole brings a pantomime horse to life and so Dobbin is born",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/4/7/w780.jpg",
-        "moviedb_id": 586718
+        "runtime": 25
       },
       {
         "id": "tt0074045:5:1",
         "title": "Rentananny",
+        "released": "1980-03-07",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "1980-03-07T00:00:00.000Z",
         "overview": "The Meakers' latest money-making scheme comes to be in the form of Rentananny. Harold tries to use a copying spell to give Ethel driving lessons.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/5/1/w780.jpg",
-        "moviedb_id": 586719
+        "runtime": 25
       },
       {
         "id": "tt0074045:5:2",
         "title": "Episode 26",
+        "released": "1980-03-11",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "1980-03-11T00:00:00.000Z",
         "overview": "At the Meakers, Harold is ill in bed and Ethel's singing voice can break glass (literally!). The Perkins hire a private detective to spy on their neighbours.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/5/2/w780.jpg",
-        "moviedb_id": 586720
+        "runtime": 25
       },
       {
         "id": "tt0074045:5:3",
         "title": "Episode 27",
+        "released": "1980-03-14",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "1980-03-14T00:00:00.000Z",
         "overview": "Ethel's voice can now break wood. The ghosts try to protect Adam Paintings roller disco from being burgled.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/5/3/w780.jpg",
-        "moviedb_id": 586721
+        "runtime": 25
       },
       {
         "id": "tt0074045:5:4",
         "title": "Episode 28",
+        "released": "1980-03-18",
         "season": 5,
         "episode": 4,
-        "number": 4,
-        "released": "1980-03-18T00:00:00.000Z",
         "overview": "Rentaghost work in Mr Painting's beauty parlour. Ethel becomes an agony aunt and gives advice to her husband.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/5/4/w780.jpg",
-        "moviedb_id": 586722
+        "runtime": 25
       },
       {
         "id": "tt0074045:5:5",
         "title": "Episode 29",
+        "released": "1980-03-25",
         "season": 5,
         "episode": 5,
-        "number": 5,
-        "released": "1980-03-25T00:00:00.000Z",
         "overview": "Mr Claypole and Hazel the McWitch compete to create the best invention. Mr Meaker is transformed into a sunflower and Mr Painting is shrunk. The Perkins decide to move away from the Meakers.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/5/5/w780.jpg",
-        "moviedb_id": 586723
+        "runtime": 25
       },
       {
         "id": "tt0074045:6:1",
         "title": "Episode 30",
+        "released": "1981-04-24",
         "season": 6,
         "episode": 1,
-        "number": 1,
-        "released": "1981-04-24T00:00:00.000Z",
         "overview": "The Meakers move into Mr Painting's old house which just happens to be next door to their old neighbours, the Perkins.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/6/1/w780.jpg",
-        "moviedb_id": 586724
+        "runtime": 25
       },
       {
         "id": "tt0074045:6:2",
         "title": "Episode 31",
+        "released": "1981-05-01",
         "season": 6,
         "episode": 2,
-        "number": 2,
-        "released": "1981-05-01T00:00:00.000Z",
         "overview": "Mr Meaker becomes an ice skating champion while Claypole and McWitch contract a psychic illness. Meanwhile, Mr Perkins' moustache turns into a sausage.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/6/2/w780.jpg",
-        "moviedb_id": 586725
+        "runtime": 25
       },
       {
         "id": "tt0074045:6:3",
         "title": "Episode 32",
+        "released": "1981-05-08",
         "season": 6,
         "episode": 3,
-        "number": 3,
-        "released": "1981-05-08T00:00:00.000Z",
         "overview": "Mr Claypole gives the Perkins a magic talisman that grants wishes, which results in a geranium growing on Mrs Perkins' head.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/6/3/w780.jpg",
-        "moviedb_id": 586726
+        "runtime": 25
       },
       {
         "id": "tt0074045:6:4",
         "title": "Episode 33",
+        "released": "1981-05-15",
         "season": 6,
         "episode": 4,
-        "number": 4,
-        "released": "1981-05-15T00:00:00.000Z",
         "overview": "The Meakers and ghosts discover what it's like to be toys.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/6/4/w780.jpg",
-        "moviedb_id": 586727
+        "runtime": 25
       },
       {
         "id": "tt0074045:6:5",
         "title": "Episode 34",
+        "released": "1981-05-22",
         "season": 6,
         "episode": 5,
-        "number": 5,
-        "released": "1981-05-22T00:00:00.000Z",
         "overview": "Queen Matilda, a ghost from when Mr Claypole was alive, decides to hold court at Rentaghost.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/6/5/w780.jpg",
-        "moviedb_id": 586728
+        "runtime": 25
       },
       {
         "id": "tt0074045:6:6",
         "title": "Episode 35",
+        "released": "1981-05-29",
         "season": 6,
         "episode": 6,
-        "number": 6,
-        "released": "1981-05-29T00:00:00.000Z",
         "overview": "The Meakers celebrate their wedding anniversary and Harold opens a gardening store at the Rentaghost office.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/6/6/w780.jpg",
-        "moviedb_id": 586729
+        "runtime": 25
       },
       {
         "id": "tt0074045:7:1",
         "title": "Episode 36",
+        "released": "1982-10-05",
         "season": 7,
         "episode": 1,
-        "number": 1,
-        "released": "1982-10-05T00:00:00.000Z",
         "overview": "The Meakers are trying to go on holiday, but Queen Matilda visits and demands that they entertain her.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/1/w780.jpg",
-        "moviedb_id": 586730
+        "runtime": 26
       },
       {
         "id": "tt0074045:7:2",
         "title": "Episode 37",
+        "released": "1982-10-12",
         "season": 7,
         "episode": 2,
-        "number": 2,
-        "released": "1982-10-12T00:00:00.000Z",
         "overview": "Earl Perivale hires Rentaghost to rid him of a spirit haunting his manor house.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/2/w780.jpg",
-        "moviedb_id": 586731
+        "runtime": 26
       },
       {
         "id": "tt0074045:7:3",
         "title": "Episode 38",
+        "released": "1982-10-19",
         "season": 7,
         "episode": 3,
-        "number": 3,
-        "released": "1982-10-19T00:00:00.000Z",
         "overview": "The Meakers and the ghosts go on a seaside holiday, but hadn't reckoned with a ghost pirate who wants to turn Ethel into a mermaid.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/3/w780.jpg",
-        "moviedb_id": 586732
+        "runtime": 25
       },
       {
         "id": "tt0074045:7:4",
         "title": "Episode 39",
+        "released": "1982-10-26",
         "season": 7,
         "episode": 4,
-        "number": 4,
-        "released": "1982-10-26T00:00:00.000Z",
         "overview": "Harold's attempts to organize a surprise birthday party for Ethel are complicated by a copying spell and Dobbin's dance lessons.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/4/w780.jpg",
-        "moviedb_id": 586733
+        "runtime": 23
       },
       {
         "id": "tt0074045:7:5",
         "title": "Episode 40",
+        "released": "1982-11-02",
         "season": 7,
         "episode": 5,
-        "number": 5,
-        "released": "1982-11-02T00:00:00.000Z",
         "overview": "In his latest mischievous phase, Mr Claypole takes his pranks so far that the Meakers fire him. Heartbroken, Nadia is determined that his replacement doesn't work out.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/5/w780.jpg",
-        "moviedb_id": 586734
+        "runtime": 24
       },
       {
         "id": "tt0074045:7:6",
         "title": "Crash on Delivery",
+        "released": "1982-11-09",
         "season": 7,
         "episode": 6,
-        "number": 6,
-        "released": "1982-11-09T00:00:00.000Z",
         "overview": "Adam Painting's van drivers are on strike and he is a fortnight behind with deliveries. There's only one thing to do: hire Rentaghost as an alternative.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/6/w780.jpg",
-        "moviedb_id": 586735
+        "runtime": 24
       },
       {
         "id": "tt0074045:7:7",
         "title": "Episode 42",
+        "released": "1982-11-16",
         "season": 7,
         "episode": 7,
-        "number": 7,
-        "released": "1982-11-16T00:00:00.000Z",
         "overview": "Mr Meaker is concerned about Mr Claypole's growing stupidity, and so gets McWitch to create an intelligence potion. Mr Claypole turns into a genius – but, after drinking the remainder, so does Dobbin.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/7/w780.jpg",
-        "moviedb_id": 586736
+        "runtime": 25
       },
       {
         "id": "tt0074045:7:8",
         "title": "Episode 43",
+        "released": "1982-11-23",
         "season": 7,
         "episode": 8,
-        "number": 8,
-        "released": "1982-11-23T00:00:00.000Z",
         "overview": "Whatsisname Smith comes to Earth in the astral lift. Having experienced a lifetime of mediocrity, he wants to join Rentaghost to finally prove that he has what it takes to be a success.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/8/w780.jpg",
-        "moviedb_id": 586737
+        "runtime": 25
       },
       {
         "id": "tt0074045:7:9",
         "title": "Episode 44",
+        "released": "1982-11-30",
         "season": 7,
         "episode": 9,
-        "number": 9,
-        "released": "1982-11-30T00:00:00.000Z",
         "overview": "Mr Claypole creates a special camera that can capture entire movies on a single photograph. Unfortunately, newly-formed rival 'Rentamovie' uses intimidation tactics to try to get their hands on the priceless invention.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/9/w780.jpg",
-        "moviedb_id": 586738
+        "runtime": 25
       },
       {
         "id": "tt0074045:7:10",
         "title": "Episode 45",
+        "released": "1982-12-07",
         "season": 7,
         "episode": 10,
-        "number": 10,
-        "released": "1982-12-07T00:00:00.000Z",
         "overview": "Mr Meaker is having problems with his chickens, a situation not helped by Nadia polluting the water supply with potions. When one of the chickens lays a giant egg as a result, there's only one solution: Mr Claypole must hatch it.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/10/w780.jpg",
-        "moviedb_id": 586739
+        "runtime": 24
       },
       {
         "id": "tt0074045:7:11",
         "title": "Episode 46",
+        "released": "1982-12-14",
         "season": 7,
         "episode": 11,
-        "number": 11,
-        "released": "1982-12-14T00:00:00.000Z",
         "overview": "Adam Painting hires Rentaghost to run his new fashion line for spirits, but they aren't happy with the 4p-an-hour pay.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/11/w780.jpg",
-        "moviedb_id": 586740
+        "runtime": 25
       },
       {
         "id": "tt0074045:7:12",
         "title": "It's Pantomime Time",
+        "released": "1982-12-21",
         "season": 7,
         "episode": 12,
-        "number": 12,
-        "released": "1982-12-21T00:00:00.000Z",
         "overview": "Ethel has had insomnia for three nights straight, worrying about her upcoming amateur pantomime. There seems only one cure: McWitch's dream potion, which gives her a dream of everyone in a musical pantomime.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/12/w780.jpg",
-        "moviedb_id": 586742
+        "runtime": 29
       },
       {
         "id": "tt0074045:7:13",
         "title": "Episode 48",
+        "released": "1982-12-29",
         "season": 7,
         "episode": 13,
-        "number": 13,
-        "released": "1982-12-29T00:00:00.000Z",
         "overview": "Ethel gets a ceramic garden pixie from an auction, but when Rose wishes it were alive, the magic talisman makes this happen.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/7/13/w780.jpg",
-        "moviedb_id": 586741
+        "runtime": 25
       },
       {
         "id": "tt0074045:8:1",
         "title": "Episode 49",
+        "released": "1983-10-18",
         "season": 8,
         "episode": 1,
-        "number": 1,
-        "released": "1983-10-18T00:00:00.000Z",
         "overview": "Mr Meaker decides to take Ethel camping, but things go awry when he asks the ghosts to help set up the campsite.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/8/1/w780.jpg",
-        "moviedb_id": 586743
+        "runtime": 25
       },
       {
         "id": "tt0074045:8:2",
         "title": "Episode 50",
+        "released": "1983-10-25",
         "season": 8,
         "episode": 2,
-        "number": 2,
-        "released": "1983-10-25T00:00:00.000Z",
         "overview": "Adam Painting is having problems with his new restaurant: staff walkouts and exorbitant heating bills. He decides that the ideal people to resolve his issues are the spooks at Rentaghost.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/8/2/w780.jpg",
-        "moviedb_id": 586744
+        "runtime": 23
       },
       {
         "id": "tt0074045:8:3",
         "title": "Episode 51",
+        "released": "1983-11-01",
         "season": 8,
         "episode": 3,
-        "number": 3,
-        "released": "1983-11-01T00:00:00.000Z",
         "overview": "Queen Matilda returns with the desire to experience life as a commoner, and a job vacancy as a cleaner for the Perkinses seems too good an opportunity to miss.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/8/3/w780.jpg",
-        "moviedb_id": 586745
+        "runtime": 24
       },
       {
         "id": "tt0074045:8:4",
         "title": "Episode 52",
+        "released": "1983-11-08",
         "season": 8,
         "episode": 4,
-        "number": 4,
-        "released": "1983-11-08T00:00:00.000Z",
         "overview": "Mr Claypole celebrates his 860th birthday with fun and games; unfortunately, for the Perkinses next door, their nervous Aunt Mabel is coming to visit.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/8/4/w780.jpg",
-        "moviedb_id": 586746
+        "runtime": 25
       },
       {
         "id": "tt0074045:8:5",
         "title": "Episode 53",
+        "released": "1983-11-15",
         "season": 8,
         "episode": 5,
-        "number": 5,
-        "released": "1983-11-15T00:00:00.000Z",
         "overview": "Adam Painting wants the ghosts to help out in his department store, but things are complicated by McWitch's dream potion, and the return of Whatsiname Smith.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/8/5/w780.jpg",
-        "moviedb_id": 586747
+        "runtime": 25
       },
       {
         "id": "tt0074045:9:1",
         "title": "Episode 54",
+        "released": "1984-10-09",
         "season": 9,
         "episode": 1,
-        "number": 1,
-        "released": "1984-10-09T00:00:00.000Z",
         "overview": "Harold is away but has forgotten to light the central heating boiler, leaving Ethel cold in the house; Mr Claypole tries to help bring a pantomime dragon to life and also hires Susie Starlight as the Perkins' cleaner.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/9/1/w780.jpg",
-        "moviedb_id": 586748
+        "runtime": 25
       },
       {
         "id": "tt0074045:9:2",
         "title": "Episode 55",
+        "released": "1984-10-16",
         "season": 9,
         "episode": 2,
-        "number": 2,
-        "released": "1984-10-16T00:00:00.000Z",
         "overview": "Whatisname Smith returns, looking to redeem himself by taking on a position of authority. However, when he's put in charge of Rentaghost, the power goes to his head and he becomes a tyrant.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/9/2/w780.jpg",
-        "moviedb_id": 586749
+        "runtime": 24
       },
       {
         "id": "tt0074045:9:3",
         "title": "Episode 56",
+        "released": "1984-10-23",
         "season": 9,
         "episode": 3,
-        "number": 3,
-        "released": "1984-10-23T00:00:00.000Z",
         "overview": "Villainous McSprite McDonald McDougle, who knew McWitch in life, attempts to join the team, but when they reject him, he vows revenge.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/9/3/w780.jpg",
-        "moviedb_id": 586750
+        "runtime": 25
       },
       {
         "id": "tt0074045:9:4",
         "title": "Episode 57",
+        "released": "1984-10-30",
         "season": 9,
         "episode": 4,
-        "number": 4,
-        "released": "1984-10-30T00:00:00.000Z",
         "overview": "With the Meakers' car stuck in the Perkins' kitchen, it's up to Mr Claypole to distract the neighbours by posing as a sanitary inspector while the rest of the ghosts remove the car.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/9/4/w780.jpg",
-        "moviedb_id": 586751
+        "runtime": 26
       },
       {
         "id": "tt0074045:9:5",
         "title": "Episode 58",
+        "released": "1984-11-06",
         "season": 9,
         "episode": 5,
-        "number": 5,
-        "released": "1984-11-06T00:00:00.000Z",
         "overview": "The ghosts try to come up with new money-making inventions, but McWitch's hair-grow potion and Mr Claypole's 'self-propelled bed' don't quite work.",
-        "thumbnail": "https://episodes.metahub.space/tt0074045/9/5/w780.jpg",
-        "moviedb_id": 586752
+        "runtime": 27
       }
     ]
   }

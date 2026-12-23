@@ -14,512 +14,918 @@
     "imdb": "tt21329138",
     "tmdb_id": "211185",
     "tvdb_id": "425455",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "episode_count": 46,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3978483,
+        "name": "Abuela's Birthday",
+        "overview": "Rosie tries to send Abuela a birthday party in the mail.",
+        "air_date": "2022-10-03",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000588,
+        "name": "Cat Mail",
+        "overview": "Rosie tries to send Gatita in the mail.",
+        "air_date": "2022-10-03",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000589,
+        "name": "Rosie the Dog Sitter",
+        "overview": "Rosie helps Tia by taking care of her puppy, Benito.",
+        "air_date": "2022-10-04",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000591,
+        "name": "Chef Rosie",
+        "overview": "Rosie opens her own restaurant with Iggy.",
+        "air_date": "2022-10-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000592,
+        "name": "Sister Surprise",
+        "overview": "Rosie learns about a surprise for a sister, and tries to find out who that sister is.",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000593,
+        "name": "Rosie's Twin Day",
+        "overview": "Rosie looks for someone to be her twin.",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000594,
+        "name": "Movie Night",
+        "overview": "Rosie wants Javi's popcorn for family movie night, so she tries to find the perfect trade.",
+        "air_date": "2022-10-06",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000606,
+        "name": "Rosie's Seashell Museum",
+        "overview": "Rosie makes a seashell museum at the beach.",
+        "air_date": "2022-10-06",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000609,
+        "name": "Family Sports Day",
+        "overview": "The family disagrees about which sport to play, so they hold a vote.",
+        "air_date": "2022-10-10",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000613,
+        "name": "The Cake-Off",
+        "overview": "Rosie and Papa enter the Cafe-Off.",
+        "air_date": "2022-10-10",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000619,
+        "name": "Rosie Rocks Mariachi",
+        "overview": "Rosie performs in Papa's mariachi band.",
+        "air_date": "2022-10-11",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000621,
+        "name": "Rosie Canta un Corrido",
+        "overview": "Rosie wants to sing a corrido for the family talent show.",
+        "air_date": "2022-10-11",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000623,
+        "name": "Rosie Maps it Out",
+        "overview": "Rosie takes Mom out for Mother's Day",
+        "air_date": "2022-10-12",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000624,
+        "name": "Merry-Go-Rosie",
+        "overview": "Crystal takes the kids to the merry-go-round at the amusement park.",
+        "air_date": "2022-10-12",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000625,
+        "name": "Iggy's Bedtime",
+        "overview": "Rosie volunteers to put Iggy to bed, but she has to follow his special routine.",
+        "air_date": "2022-10-13",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000626,
+        "name": "The Great Crystalini",
+        "overview": "Rosie assists Crystal in her magic show.",
+        "air_date": "2022-10-13",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000627,
+        "name": "Lights Out Rosie",
+        "overview": "Rosie and Javi learn how people did things before there was electricity after a storm causes a power outage.",
+        "air_date": "2022-10-17",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000628,
+        "name": "Rosie Goes Camping",
+        "overview": "Rosie learns to use tools from nature during a family camping trip.",
+        "air_date": "2022-10-17",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000629,
+        "name": "Mom's Snowy Day",
+        "overview": "Rosie tries to make a snowy winter in the backyard for Mom.",
+        "air_date": "2022-10-18",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000630,
+        "name": "Rosie's Nature Adventure",
+        "overview": "Lote falls in the river during a hike in a national park.",
+        "air_date": "2022-10-18",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000632,
+        "name": "Fun House",
+        "overview": "Rosie finally gets the courage to go into the Fun House at the carnival, but then finds out she doesn't have enough tickets.",
+        "air_date": "2022-10-24",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000635,
+        "name": "Crystal's New Bunny",
+        "overview": "Rosie goes to the pet store to get something for Crystal's new bunny.",
+        "air_date": "2022-10-24",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000637,
+        "name": "Super Rosie",
+        "overview": "Rosie turns into a Super Kid for her nighttime job.",
+        "air_date": "2022-10-25",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4000639,
+        "name": "On With the Show",
+        "overview": "Rosie helps out with the play at the community theatre.",
+        "air_date": "2022-10-25",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4222627,
+        "name": "Dino Day Delayed",
+        "overview": "",
+        "air_date": "2023-01-30",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4222628,
+        "name": "Rosie's Walkie Talkie",
+        "overview": "",
+        "air_date": "2023-01-30",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4222629,
+        "name": "Royal Rosie",
+        "overview": "Rosie helps Mom set up for storytime. Then, Rosie and Javie make a strawberry horchata stand.",
+        "air_date": "2023-01-31",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4222630,
+        "name": "Rosie's No-Strawberry Stand",
+        "overview": "",
+        "air_date": "2023-01-31",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4222631,
+        "name": "Rosie Gets Moving",
+        "overview": "",
+        "air_date": "2023-02-01",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4222632,
+        "name": "The Flying Disc Dilemma",
+        "overview": "",
+        "air_date": "2023-02-01",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4222633,
+        "name": "Trouble in Chalk Town",
+        "overview": "",
+        "air_date": "2023-02-02",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4222634,
+        "name": "Story Time Garden",
+        "overview": "",
+        "air_date": "2023-02-02",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357686,
+        "name": "Rosie's Pirate Adventure",
+        "overview": "Rosie and friends pretend to be pirates; Rosie has a long-distance breakfast with Jun.",
+        "air_date": "2023-04-03",
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357688,
+        "name": "Time Trouble",
+        "overview": "",
+        "air_date": "2023-04-03",
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357690,
+        "name": "The Doggie Detectives",
+        "overview": "",
+        "air_date": "2023-04-04",
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357691,
+        "name": "A House for Gatita",
+        "overview": "",
+        "air_date": "2023-04-04",
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357694,
+        "name": "An Anniversary Tradition",
+        "overview": "",
+        "air_date": "2023-04-05",
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357695,
+        "name": "Chiles en Nogada Day",
+        "overview": "",
+        "air_date": "2023-04-05",
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357697,
+        "name": "Dragon Drama",
+        "overview": "",
+        "air_date": "2023-06-26",
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357698,
+        "name": "Rosie's Lucky Charm",
+        "overview": "",
+        "air_date": "2023-06-26",
+        "season_number": 1,
+        "episode_number": 40,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357700,
+        "name": "Rosie in the City",
+        "overview": "",
+        "air_date": "2023-06-27",
+        "season_number": 1,
+        "episode_number": 41,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357701,
+        "name": "Rosie in the Country",
+        "overview": "",
+        "air_date": "2023-06-27",
+        "season_number": 1,
+        "episode_number": 42,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357702,
+        "name": "The Great Robot Picnic",
+        "overview": "",
+        "air_date": "2023-06-28",
+        "season_number": 1,
+        "episode_number": 43,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357704,
+        "name": "Rosie's Car Wash",
+        "overview": "",
+        "air_date": "2023-06-28",
+        "season_number": 1,
+        "episode_number": 44,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357705,
+        "name": "Fort Fuentes",
+        "overview": "",
+        "air_date": "2023-06-29",
+        "season_number": 1,
+        "episode_number": 45,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4357706,
+        "name": "Rosie's Derby Car",
+        "overview": "",
+        "air_date": "2023-06-29",
+        "season_number": 1,
+        "episode_number": 46,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt21329138:1:1",
         "title": "Abuela's Birthday",
+        "released": "2022-10-03",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-03T00:00:00.000Z",
         "overview": "Rosie tries to send Abuela a birthday party in the mail.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/1/w780.jpg",
-        "moviedb_id": 3978483
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:2",
         "title": "Cat Mail",
+        "released": "2022-10-03",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-03T00:00:01.000Z",
         "overview": "Rosie tries to send Gatita in the mail.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/2/w780.jpg",
-        "moviedb_id": 4000588
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:3",
         "title": "Rosie the Dog Sitter",
+        "released": "2022-10-04",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-04T00:00:00.000Z",
         "overview": "Rosie helps Tia by taking care of her puppy, Benito.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/3/w780.jpg",
-        "moviedb_id": 4000589
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:4",
         "title": "Chef Rosie",
+        "released": "2022-10-04",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-10-04T00:00:01.000Z",
         "overview": "Rosie opens her own restaurant with Iggy.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/4/w780.jpg",
-        "moviedb_id": 4000591
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:5",
         "title": "Sister Surprise",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-10-05T00:00:00.000Z",
         "overview": "Rosie learns about a surprise for a sister, and tries to find out who that sister is.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/5/w780.jpg",
-        "moviedb_id": 4000592
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:6",
         "title": "Rosie's Twin Day",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-10-05T00:00:01.000Z",
         "overview": "Rosie looks for someone to be her twin.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/6/w780.jpg",
-        "moviedb_id": 4000593
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:7",
         "title": "Movie Night",
+        "released": "2022-10-06",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-10-06T00:00:00.000Z",
         "overview": "Rosie wants Javi's popcorn for family movie night, so she tries to find the perfect trade.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/7/w780.jpg",
-        "moviedb_id": 4000594
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:8",
         "title": "Rosie's Seashell Museum",
+        "released": "2022-10-06",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-10-06T00:00:01.000Z",
         "overview": "Rosie makes a seashell museum at the beach.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/8/w780.jpg",
-        "moviedb_id": 4000606
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:9",
         "title": "Family Sports Day",
+        "released": "2022-10-10",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-10-10T00:00:00.000Z",
         "overview": "The family disagrees about which sport to play, so they hold a vote.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/9/w780.jpg",
-        "moviedb_id": 4000609
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:10",
         "title": "The Cake-Off",
+        "released": "2022-10-10",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-10-10T00:00:01.000Z",
         "overview": "Rosie and Papa enter the Cafe-Off.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/10/w780.jpg",
-        "moviedb_id": 4000613
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:11",
         "title": "Rosie Rocks Mariachi",
+        "released": "2022-10-11",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2022-10-11T00:00:00.000Z",
         "overview": "Rosie performs in Papa's mariachi band.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/11/w780.jpg",
-        "moviedb_id": 4000619
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:12",
         "title": "Rosie Canta un Corrido",
+        "released": "2022-10-11",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2022-10-11T00:00:01.000Z",
         "overview": "Rosie wants to sing a corrido for the family talent show.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/12/w780.jpg",
-        "moviedb_id": 4000621
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:13",
         "title": "Rosie Maps it Out",
+        "released": "2022-10-12",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2022-10-12T00:00:00.000Z",
         "overview": "Rosie takes Mom out for Mother's Day",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/13/w780.jpg",
-        "moviedb_id": 4000623
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:14",
         "title": "Merry-Go-Rosie",
+        "released": "2022-10-12",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2022-10-12T00:00:01.000Z",
         "overview": "Crystal takes the kids to the merry-go-round at the amusement park.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/14/w780.jpg",
-        "moviedb_id": 4000624
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:15",
         "title": "Iggy's Bedtime",
+        "released": "2022-10-13",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2022-10-13T00:00:00.000Z",
         "overview": "Rosie volunteers to put Iggy to bed, but she has to follow his special routine.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/15/w780.jpg",
-        "moviedb_id": 4000625
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:16",
         "title": "The Great Crystalini",
+        "released": "2022-10-13",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2022-10-13T00:00:01.000Z",
         "overview": "Rosie assists Crystal in her magic show.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/16/w780.jpg",
-        "moviedb_id": 4000626
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:17",
         "title": "Lights Out Rosie",
+        "released": "2022-10-17",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2022-10-17T00:00:00.000Z",
         "overview": "Rosie and Javi learn how people did things before there was electricity after a storm causes a power outage.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/17/w780.jpg",
-        "moviedb_id": 4000627
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:18",
         "title": "Rosie Goes Camping",
+        "released": "2022-10-17",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2022-10-17T00:00:01.000Z",
         "overview": "Rosie learns to use tools from nature during a family camping trip.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/18/w780.jpg",
-        "moviedb_id": 4000628
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:19",
         "title": "Mom's Snowy Day",
+        "released": "2022-10-18",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2022-10-18T00:00:00.000Z",
         "overview": "Rosie tries to make a snowy winter in the backyard for Mom.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/19/w780.jpg",
-        "moviedb_id": 4000629
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:20",
         "title": "Rosie's Nature Adventure",
+        "released": "2022-10-18",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2022-10-18T00:00:01.000Z",
         "overview": "Lote falls in the river during a hike in a national park.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/20/w780.jpg",
-        "moviedb_id": 4000630
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:21",
         "title": "Fun House",
+        "released": "2022-10-24",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2022-10-24T00:00:00.000Z",
         "overview": "Rosie finally gets the courage to go into the Fun House at the carnival, but then finds out she doesn't have enough tickets.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/21/w780.jpg",
-        "moviedb_id": 4000632
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:22",
         "title": "Crystal's New Bunny",
+        "released": "2022-10-24",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2022-10-24T00:00:01.000Z",
         "overview": "Rosie goes to the pet store to get something for Crystal's new bunny.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/22/w780.jpg",
-        "moviedb_id": 4000635
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:23",
         "title": "Super Rosie",
+        "released": "2022-10-25",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2022-10-25T00:00:00.000Z",
         "overview": "Rosie turns into a Super Kid for her nighttime job.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/23/w780.jpg",
-        "moviedb_id": 4000637
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:24",
         "title": "On With the Show",
+        "released": "2022-10-25",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2022-10-25T00:00:01.000Z",
         "overview": "Rosie helps out with the play at the community theatre.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/24/w780.jpg",
-        "moviedb_id": 4000639
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:25",
         "title": "Dino Day Delayed",
+        "released": "2023-01-30",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2023-01-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/25/w780.jpg",
-        "moviedb_id": 4222627
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:26",
         "title": "Rosie's Walkie Talkie",
+        "released": "2023-01-30",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2023-01-30T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/26/w780.jpg",
-        "moviedb_id": 4222628
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:27",
         "title": "Royal Rosie",
+        "released": "2023-01-31",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2023-01-31T00:00:00.000Z",
         "overview": "Rosie helps Mom set up for storytime. Then, Rosie and Javie make a strawberry horchata stand.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/27/w780.jpg",
-        "moviedb_id": 4222629
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:28",
         "title": "Rosie's No-Strawberry Stand",
+        "released": "2023-01-31",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2023-01-31T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/28/w780.jpg",
-        "moviedb_id": 4222630
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:29",
         "title": "Rosie Gets Moving",
+        "released": "2023-02-01",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "2023-02-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/29/w780.jpg",
-        "moviedb_id": 4222631
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:30",
         "title": "The Flying Disc Dilemma",
+        "released": "2023-02-01",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "2023-02-01T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/30/w780.jpg",
-        "moviedb_id": 4222632
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:31",
         "title": "Trouble in Chalk Town",
+        "released": "2023-02-02",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "2023-02-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/31/w780.jpg",
-        "moviedb_id": 4222633
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:32",
         "title": "Story Time Garden",
+        "released": "2023-02-02",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "2023-02-02T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/32/w780.jpg",
-        "moviedb_id": 4222634
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:33",
         "title": "Rosie's Pirate Adventure",
+        "released": "2023-04-03",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "2023-04-03T00:00:00.000Z",
         "overview": "Rosie and friends pretend to be pirates; Rosie has a long-distance breakfast with Jun.",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/33/w780.jpg",
-        "moviedb_id": 4357686
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:34",
         "title": "Time Trouble",
+        "released": "2023-04-03",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "2023-04-03T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/34/w780.jpg",
-        "moviedb_id": 4357688
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:35",
         "title": "The Doggie Detectives",
+        "released": "2023-04-04",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "2023-04-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/35/w780.jpg",
-        "moviedb_id": 4357690
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:36",
         "title": "A House for Gatita",
+        "released": "2023-04-04",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "2023-04-04T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/36/w780.jpg",
-        "moviedb_id": 4357691
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:37",
         "title": "An Anniversary Tradition",
+        "released": "2023-04-05",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "2023-04-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/37/w780.jpg",
-        "moviedb_id": 4357694
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:38",
         "title": "Chiles en Nogada Day",
+        "released": "2023-04-05",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "2023-04-05T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/38/w780.jpg",
-        "moviedb_id": 4357695
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:39",
         "title": "Dragon Drama",
+        "released": "2023-06-26",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "2023-06-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/39/w780.jpg",
-        "moviedb_id": 4357697
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:40",
         "title": "Rosie's Lucky Charm",
+        "released": "2023-06-26",
         "season": 1,
         "episode": 40,
-        "number": 40,
-        "released": "2023-06-26T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/40/w780.jpg",
-        "moviedb_id": 4357698
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:41",
         "title": "Rosie in the City",
+        "released": "2023-06-27",
         "season": 1,
         "episode": 41,
-        "number": 41,
-        "released": "2023-06-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/41/w780.jpg",
-        "moviedb_id": 4357700
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:42",
         "title": "Rosie in the Country",
+        "released": "2023-06-27",
         "season": 1,
         "episode": 42,
-        "number": 42,
-        "released": "2023-06-27T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/42/w780.jpg",
-        "moviedb_id": 4357701
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:43",
         "title": "The Great Robot Picnic",
+        "released": "2023-06-28",
         "season": 1,
         "episode": 43,
-        "number": 43,
-        "released": "2023-06-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/43/w780.jpg",
-        "moviedb_id": 4357702
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:44",
         "title": "Rosie's Car Wash",
+        "released": "2023-06-28",
         "season": 1,
         "episode": 44,
-        "number": 44,
-        "released": "2023-06-28T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/44/w780.jpg",
-        "moviedb_id": 4357704
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:45",
         "title": "Fort Fuentes",
+        "released": "2023-06-29",
         "season": 1,
         "episode": 45,
-        "number": 45,
-        "released": "2023-06-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/45/w780.jpg",
-        "moviedb_id": 4357705
+        "runtime": 11
       },
       {
         "id": "tt21329138:1:46",
         "title": "Rosie's Derby Car",
+        "released": "2023-06-29",
         "season": 1,
         "episode": 46,
-        "number": 46,
-        "released": "2023-06-29T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21329138/1/46/w780.jpg",
-        "moviedb_id": 4357706
+        "runtime": 11
       }
     ]
   }

@@ -16,633 +16,1194 @@
     "imdb": "tt26654560",
     "tmdb_id": "218583",
     "tvdb_id": "430462",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Meekah and her best friend Blippi have exciting and educational adventures together as they explore the wonders of science and nature.",
+        "air_date": "2022-12-31",
+        "episode_count": 28,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Meekah returns for more fun-filled activities with her friends, from scavenger hunts and ceramics to skateboarding and science experiments.",
+        "air_date": null,
+        "episode_count": 29,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4170797,
+        "name": "Meekah & Blippi Race Cars at Discovery Cube",
+        "overview": "Meekah and Blippi explore the wonderful world of science at Discovery\n\nCube, where they learn about airplanes and race cars",
+        "air_date": "2022-12-31",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 15,
+        "still_path": "/fYOEC2H9ibSsAfzjxV9eJBLTqxa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4170805,
+        "name": "Meekah & Blippi Learn to Dance at Creation Station",
+        "overview": "Meekah and Blippi go to a dance studio and try out ballet, tap, hip-hop, and more!",
+        "air_date": "2022-12-31",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 28,
+        "still_path": "/1ik8s8T32emp9dCZjmRkzqTOtCM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4170806,
+        "name": "Meekah Meets Stanley the Dino",
+        "overview": "Meekah has a playdate with her dinosaur pal Stanley the Raptor at Triple\n\nPlay Fun Park. They go exploring and enjoy the pool!",
+        "air_date": "2022-12-31",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 10,
+        "still_path": "/1V50ISwvVjhQon3QWWmz1XQkVan.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4170807,
+        "name": "Meekah Flips on a Trampoline at Skyzone",
+        "overview": "Meekah has some bouncy fun when she goes to the Sky Zone trampoline park and learns how to safely do a flip.",
+        "air_date": "2022-12-31",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": "/xjJ5mA1PByVtGAzcaeFo5X1mhTp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4170808,
+        "name": "Meekah's Amazing Air and Sea Adventure",
+        "overview": "Meekah climbs aboard the USS Intrepid aircraft carrier and learns about the important jobs a sailor does on such a big ship.",
+        "air_date": "2022-12-31",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 15,
+        "still_path": "/lSdJuVit7EpIbG1eb7fZbYj2Jnc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4170809,
+        "name": "Meekah & Blippi Have a Rainbow Confetti Party",
+        "overview": "Meekah and Blippi go to the Color Factory museum, where they dance and learn about art before drawing each other!",
+        "air_date": "2022-12-31",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 17,
+        "still_path": "/3stzmUP2rSy7BVo09BnSpstNZvQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4170810,
+        "name": "Meekah Busts a Move at 02B Kids!",
+        "overview": "Meekah puts on a show for everybody after learning some new dance moves and doing a special warmup at 02B Kids.",
+        "air_date": "2022-12-31",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": "/7bqQwRhcwYOzgaUjbnd5mO5qWUv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4170811,
+        "name": "Meekah Cartwheels in the Ultimate Obstacle Course",
+        "overview": "At a gymnastics studio, Meekah learns all about balancing, tumbling and rolling - and jumping super-duper high!",
+        "air_date": "2022-12-31",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 14,
+        "still_path": "/3JrICGDapNg4ZCyAKwcZrzs7ht3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4170812,
+        "name": "Meekah Makes the Biggest Bubble Pop!",
+        "overview": "Meekah goes to BubblePOP, where she learns about how bubbles are made and has a fun bubble dance party!",
+        "air_date": "2022-12-31",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 14,
+        "still_path": "/6ISNuz3c7m9pZSsiiuXvSMb01f0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4170813,
+        "name": "Meekah's Awesome Animal Adventure",
+        "overview": "Meekah makes some furry friends at the pet adoption center, where she learns how kitties and puppies find homes with owners that love them.",
+        "air_date": "2022-12-31",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": "/rGh6M6v0ApW3XUuGFOE8SoGAAGq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4170815,
+        "name": "Meekah & Blippi's Big Bike Ride",
+        "overview": "Uh-oh, Blippi's bike has a flat tire! After going to a shop with Meekah to get it fixed, they learn about wheels and decorate their helmets.",
+        "air_date": "2022-12-31",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 16,
+        "still_path": "/5N6IRRgIjfkXkIlNedyJb37DYlR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861037,
+        "name": "Meekah Bounces Around Skyzone!",
+        "overview": "Meekah bounces all over the place at Sky Zone! She also finds out Why balls bounce and how trampolines work",
+        "air_date": "2023-01-07",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 12,
+        "still_path": "/9PqbOGVrtyWFAqPDivyILjXhhRE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861038,
+        "name": "Meekah Goes on a Magical Scavenger Hunt",
+        "overview": "At Munchkins Indoor Playground, Meekah explores a bunch of play areas including a fire station, a supermarket and a ball pit.",
+        "air_date": "2023-01-14",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 16,
+        "still_path": "/5IJveIjTFuVRWL183U4tTR49Oom.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861039,
+        "name": "Meekah's Fashion Fun at Playday",
+        "overview": "Meekah leams about style and fashion at Playday — and she even makes her own special Shirt!",
+        "air_date": "2023-01-21",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 16,
+        "still_path": "/vs2KvDhcDwaSsnraxxoykDBz9zq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861040,
+        "name": "Meekah Makes Blueberry Lemonade!",
+        "overview": "Meekah goes to a blueberry farm to see how the berries are grown, picked and turned into tasty blueberry lemonade.",
+        "air_date": "2023-01-28",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 14,
+        "still_path": "/f3Y5RHIKFcWH7TumKM6oE0jWiHK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861041,
+        "name": "Meekah Slides Down Rainbow Slides at Billy Beez",
+        "overview": "At the Billy Beez indoor playground, Blippi sends Meekah on an exciting scavenger hunt that includes rainbow slides, a garden and more!",
+        "air_date": "2023-02-04",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 12,
+        "still_path": "/iVTLKJgp0XejN4dNJ5DcZC6VM5h.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861042,
+        "name": "Meekah & Blippi Learn Fire Safety",
+        "overview": "Meekah and Blippi visit the New York Fire Museum and learn What to do if there is a fire.",
+        "air_date": "2023-02-11",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 12,
+        "still_path": "/zMjJbmlSWBjtqsrz8m31CWqSrjS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861043,
+        "name": "Meekah Makes Icing at the Gingerbread Factory",
+        "overview": "On a fun trip to The Gingerbread Factory, Meekah builds a gingerbread house and finds out how the tasty treats are made.",
+        "air_date": "2023-02-18",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 12,
+        "still_path": "/gTtg60rKoS6StzAMvyC316nQsQU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861044,
+        "name": "Meekah Rockets Around the Kennedy Space Center",
+        "overview": "Meekah goes to the Kennedy Space Center where she explores the Atlantis spacecraft and leams about rockets and shuttles.",
+        "air_date": "2023-02-25",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 12,
+        "still_path": "/8Y0dIdlAr8rV2rNZDRcde6FuLvz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861045,
+        "name": "Meekah's Dino Discovery",
+        "overview": "Rawr! After leaming about dinosaurs at the American Museum of Natural History, Meekah looks for a friendly T-Rex.",
+        "air_date": "2023-03-04",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5861046,
+        "name": "Meekah & Blippi Learn a New Song!",
+        "overview": "At the Rockwood Music Hall, singer Sonia De Los Santos teaches Meekah and Blippi how to write a song!",
+        "air_date": "2023-03-11",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 17,
+        "still_path": "/mwy23GAhVOCeXk1cys5SIT5Z3Jg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861047,
+        "name": "Meekah Does an Elephant Toothpaste Science Experiment",
+        "overview": "Meekah searches O2B Kids for all the ingredients needed to make enough toothpaste for an elephant!",
+        "air_date": "2023-03-18",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 17,
+        "still_path": "/yeoflYmvH1BYP35AhbrJOZ81NHq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861048,
+        "name": "Meekah Builds a Meekah Sign",
+        "overview": "At Nailed lt DIY Studio, an instructor helps Meekah make a colorful sign With her name on it!",
+        "air_date": "2023-03-25",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 18,
+        "still_path": "/me70UagppQNmK2cna9eIrBIJt2y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861049,
+        "name": "Meekah's Mission to Mars",
+        "overview": "Meekah on Mars? At the Kennedy Space Center, she goes into a machine that shows her what it would be like to travel to the red planet.",
+        "air_date": "2023-04-01",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 16,
+        "still_path": "/gBl1OBpBlA5s3NjFOkYUoHpt8dd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861050,
+        "name": "Meekah Paints a Masterpiece",
+        "overview": "At The Paint Place, Meekah uses different paints, foam, and cotton balls to make a colorful painting inspired by New York.",
+        "air_date": "2023-04-08",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 15,
+        "still_path": "/zgU27uiJFg3CfN8mR5CxFaYCZO0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861051,
+        "name": "Meekah & Blippi Rollerskate at Moonlight Rollerway",
+        "overview": "Blippi and Meekah make a trip to the roller rink, where they learn how to be safe while having a skate-tastic good time!",
+        "air_date": "2023-04-15",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 16,
+        "still_path": "/wCLQ3CfjgtjstmPiFsMn99Zyup9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861052,
+        "name": "Meekah Learns How to Sign Colors in ASL",
+        "overview": "Meekah plays With toy animals and cars at PlayLab, before getting an American Sign Language lesson from her friend Nyeisha.",
+        "air_date": "2023-04-22",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 13,
+        "still_path": "/cxtvgaOGprECnkWQIgQrB9u1nvj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861053,
+        "name": "Meekah & Blippi Play Musical Instruments",
+        "overview": "At Rockwood Music Hall, Meekah and Blippi try out fun instruments like drums, tambourines and maracas as they learn the magic of music!",
+        "air_date": "2023-04-29",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 12,
+        "still_path": "/xNzUbbSzN7zZLctsSWRv7oe64ZQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861008,
+        "name": "Blippi, Meekah, and Ms. Rachel's Musical Day In The City",
+        "overview": "Meekah, Blippi and Ms. Rachel visit the Children's Museum of Manhattan,\n\nwhere they play a guessing game, learn about trains and order at a food truck.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": "/7TnG9JzIyj2sev8grKRtyF0sn1F.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861009,
+        "name": "Blippi and Meekah's Bowling Ball Blast",
+        "overview": "When the pals lace up some special shoes and hit the bowling alley, they learn\n\nabout how the game works — and get to see what's behind the lanes!",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": "/kMerjmrBzyfeHIWU8VFTdLeO9xC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861010,
+        "name": "Meekah Makes Alphabet Soup",
+        "overview": "Meekah sets off on a fun-filled scavenger hunt to find letters of the alphabet hidden around Peekaboo Playspace. Later, she cooks a tasty treat.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 15,
+        "still_path": "/u08Du22yunf8lZjEUMfLgQoKIIU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861011,
+        "name": "Opposite Day",
+        "overview": "Meekah and Blippi celebrate Opposite Day by walking around backwards, wearing each others favorite colors and eating dessert before dinner!",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 15,
+        "still_path": "/b4170tkn2JlCe9mKrVeY9mhhC8y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861012,
+        "name": "Meekah Goes on a Magical Quest for Dragons",
+        "overview": "At the Lost Worlds park of myth and magic, Meekah receives a scroll from a medieval knight and embarks on a quest to find some lost baby dragons!",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": "/m17jdF6AbtrwY1d7Zk4Le2ptkWl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861013,
+        "name": "Meekah's Spinning Merry Go Round",
+        "overview": "Meekah spends a day exploring Children's Fairyland and has plenty of fun  WIth numbers, colors and shapes along the way.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": "/poMJQKz4aTYY9IYtZdX23FPhhtB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861015,
+        "name": "Woodward Skate Park",
+        "overview": "Meekah and Blippi visit Woodward Skate Park to watch some skateboarders in action. Later, they don helmets and knee pads and give it a try themselves!",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 16,
+        "still_path": "/bKinZolCubBJUwO71QmiDU6Vfpa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861014,
+        "name": "Meekah's Counting Dino Jam",
+        "overview": "At the Children's Creativity Museum, Meekah and her dinosaur pal Dolores come up With a dino-themed rock song in the recording studio.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 15,
+        "still_path": "/cLegROC3lsC7JcN28uSvuFDptfo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861016,
+        "name": "Meekah's Imaginative Play at Billy Beez",
+        "overview": "Meekah heads to the Billy Beez indoor playground and uses her imagination to pretend shes a teacher, a grocery store clerk and more!",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 12,
+        "still_path": "/a2d4z2Sf4Qoii2oV4gQj29orYEf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861017,
+        "name": "Meekah Takes Care of the Earth!",
+        "overview": "Time to get outside! Meekah stops by the EI Sereno Community Garden and gathers up some fruit and vegetables to make herself a delicious salad.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": "/sTJi5egSlqJBhm4I5HcUlbA2DKq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861018,
+        "name": "Blippi & Meekah's Messy Pottery",
+        "overview": "Meekah and Blippi visit a ceramics studio to learn all about pottery, and make some cute creatures using Clay and paint.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 17,
+        "still_path": "/8AcrsIxibk3S2UmuwrUJnLbyuZi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861019,
+        "name": "Meekah Launches a Rocket",
+        "overview": "At Columbia Memorial Space Center, Meekah tries on an astronaut suit, rides a space shuttle, commandeers a rover and does a science experiment.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 12,
+        "still_path": "/odctQPh9iIjiUPuwPVZCbsBqD9q.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861020,
+        "name": "Meekah Digs it",
+        "overview": "Meekah heads over to Dig lt, where she pretends to be a construction worker and plays With excavators, conveyor belts and other cool toys.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 14,
+        "still_path": "/exTAuz8U8brp4f0vPhEhst69VMJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861021,
+        "name": "World of Illusions",
+        "overview": "At the incredible World of Illusions, Meekah and Blippi explore a room full of really big objects, play With perspective and visit an upside-down house.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 17,
+        "still_path": "/o9rm64744vhgpxyhTQAcoLGdKjP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861022,
+        "name": "Meekah's Bouncy Adventure",
+        "overview": "Meekah has fun With shapes and colors at an indoor playground, where a soccer ball, a bouncy ball and bubbles provide many opportunities to leam!",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 14,
+        "still_path": "/s8dhlYxUYMaEX9DPfkOUbop767n.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861023,
+        "name": "Blippi and Meekah's Need for Speed",
+        "overview": "Meekah and Blippi visit the Daytona International Speedway to meet a NASCAR driver. Later, they strap on their seatbelts to drive real race cars!",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 13,
+        "still_path": "/caZ84RFgWPGcsrtJbQsmpbVn20K.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861024,
+        "name": "Meekah The Ice Cream Maker",
+        "overview": "At Posh & Petite Playhouse, Meekah follows her curiosity and tries out different jobs, such as ice cream maker, grocer and veterinarian.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 13,
+        "still_path": "/edBHzPSlrvNQyRIynw7Nl8GVVNA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861025,
+        "name": "Meekah's Fairy Adventure",
+        "overview": "Meekah Visits the Montebello Barnyard Zoo, encountering horses, goats and even fairies! Later, she gets crafty and looks for precious stones.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 12,
+        "still_path": "/9yeBdkDmrXbc2tiFWrNH3q28E7C.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861026,
+        "name": "Blippi and Meekah Visit Adventure City",
+        "overview": "Blippi joins Meekah for an exciting day at the Adventure City theme park. The friends ride a carousel, a ferris wheel and a colorful roller coaster.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 17,
+        "still_path": "/569HeeuEIUxmff57udJzMHKx2zS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861027,
+        "name": "Meekah Rockets to Imagination Station",
+        "overview": "3, 2, 1 ... Blast off! At the Children's Creativity Museum, Meekah builds her own rocket ship and makes a space-themed painting.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 13,
+        "still_path": "/j5j2qdYLOIcHOZJslTt0ks2myVx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861028,
+        "name": "Meekah's Climb and Shine",
+        "overview": "Meekah heads to the HAPIK climbing gym, where she makes sure to stretch her muscles before an exhilarating indoor rock climbing session.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/3DH9VKYZT5tvZ4K540aRrYvDXOT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861029,
+        "name": "Meekah's Car Wash",
+        "overview": "At Peekaboo Playland, Meekah sets up a car wash for all the toy cars, trains, monster trucks and scooters in the neighborhood.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 14,
+        "still_path": "/p2ExVqh7kxQQU7s7tTphFDNWWWG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861030,
+        "name": "Meekah's Dino Roar!",
+        "overview": "When a young Parasaurolophus goes missing at the Raymond Alf Museum of Paleontology, Meekah hops on the case to find the lost baby dinosaur.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 12,
+        "still_path": "/m2whIR1kSiZG1mmxrCW6A8iYgSU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861031,
+        "name": "Meekah Colors A Rainbow",
+        "overview": "Meekah plays a colorful game of bingo, rides a zipline, goes rock climbing and makes snow angels in the ball pit at the BallnBounce playspace.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 14,
+        "still_path": "/4xt4mwA8rGVtyQ02jZoJe0OpsDx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861032,
+        "name": "Blippi and Meekah Build a Fire Truck",
+        "overview": "Meekah and Blippi check out the inside of an emergency vehicle factory to learn how fire trucks are made, then create their own laser-cut name plates.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 16,
+        "still_path": "/vFHizoLSOvkD8QbrpHxrhhZZJyz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861033,
+        "name": "Meekah Leams A Gymnastics Routine",
+        "overview": "Meekah meets Olympic gold medalist Shawn Johnson, Who teaches her a special gymnastics routine to perform at the end of their lesson.",
+        "air_date": "2023-05-13",
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 14,
+        "still_path": "/5cry5OXkSGgC9Njg586aP833blP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861034,
+        "name": "Meekah Meets A Giant Whale",
+        "overview": "At Children's Fairyland, Meekah learns all about the five senses and then follows her nose, ears, eyes, fingers and taste buds to find a tasty treat!",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 27,
+        "runtime": 11,
+        "still_path": "/mazOtluIDBrb27DXGancfw7hzUr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861035,
+        "name": "Meekah at Discovery Kids Museum",
+        "overview": "Meekah explores all the fun experiments at the Discovery Children's Museum, including a pipe organ, musical chimes and cool water gizmos.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 28,
+        "runtime": 16,
+        "still_path": "/5WLQplMZQvXVuLqe4QcW0HG7F9P.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5861036,
+        "name": "Blippi Climbs the Space Needle",
+        "overview": "Meekah and Blippi climb, dance and get creative at Artists at Play before riding to the top of Seattle's Space Needle to look at the spectacular view.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 29,
+        "runtime": 16,
+        "still_path": "/3hdvsf0u7sLffACS5wc1GXP6S0i.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt26654560:1:1",
         "title": "Meekah & Blippi Race Cars at Discovery Cube",
+        "released": "2022-12-31",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-12-31T00:00:00.000Z",
         "overview": "Meekah and Blippi explore the wonderful world of science at Discovery\n\nCube, where they learn about airplanes and race cars",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/1/w780.jpg",
-        "moviedb_id": 4170797
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fYOEC2H9ibSsAfzjxV9eJBLTqxa.jpg",
+        "runtime": 15
       },
       {
         "id": "tt26654560:1:2",
         "title": "Meekah & Blippi Learn to Dance at Creation Station",
+        "released": "2022-12-31",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-12-31T00:00:01.000Z",
         "overview": "Meekah and Blippi go to a dance studio and try out ballet, tap, hip-hop, and more!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/2/w780.jpg",
-        "moviedb_id": 4170805
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1ik8s8T32emp9dCZjmRkzqTOtCM.jpg",
+        "runtime": 28
       },
       {
         "id": "tt26654560:1:3",
         "title": "Meekah Meets Stanley the Dino",
+        "released": "2022-12-31",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-12-31T00:00:02.000Z",
         "overview": "Meekah has a playdate with her dinosaur pal Stanley the Raptor at Triple\n\nPlay Fun Park. They go exploring and enjoy the pool!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/3/w780.jpg",
-        "moviedb_id": 4170806
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1V50ISwvVjhQon3QWWmz1XQkVan.jpg",
+        "runtime": 10
       },
       {
         "id": "tt26654560:1:4",
         "title": "Meekah Flips on a Trampoline at Skyzone",
+        "released": "2022-12-31",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-12-31T00:00:03.000Z",
         "overview": "Meekah has some bouncy fun when she goes to the Sky Zone trampoline park and learns how to safely do a flip.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/4/w780.jpg",
-        "moviedb_id": 4170807
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xjJ5mA1PByVtGAzcaeFo5X1mhTp.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:1:5",
         "title": "Meekah's Amazing Air and Sea Adventure",
+        "released": "2022-12-31",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-12-31T00:00:04.000Z",
         "overview": "Meekah climbs aboard the USS Intrepid aircraft carrier and learns about the important jobs a sailor does on such a big ship.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/5/w780.jpg",
-        "moviedb_id": 4170808
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lSdJuVit7EpIbG1eb7fZbYj2Jnc.jpg",
+        "runtime": 15
       },
       {
         "id": "tt26654560:1:6",
         "title": "Meekah & Blippi Have a Rainbow Confetti Party",
+        "released": "2022-12-31",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-12-31T00:00:05.000Z",
         "overview": "Meekah and Blippi go to the Color Factory museum, where they dance and learn about art before drawing each other!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/6/w780.jpg",
-        "moviedb_id": 4170809
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3stzmUP2rSy7BVo09BnSpstNZvQ.jpg",
+        "runtime": 17
       },
       {
         "id": "tt26654560:1:7",
         "title": "Meekah Busts a Move at 02B Kids!",
+        "released": "2022-12-31",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-12-31T00:00:06.000Z",
         "overview": "Meekah puts on a show for everybody after learning some new dance moves and doing a special warmup at 02B Kids.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/7/w780.jpg",
-        "moviedb_id": 4170810
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7bqQwRhcwYOzgaUjbnd5mO5qWUv.jpg",
+        "runtime": 13
       },
       {
         "id": "tt26654560:1:8",
         "title": "Meekah Cartwheels in the Ultimate Obstacle Course",
+        "released": "2022-12-31",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-12-31T00:00:07.000Z",
         "overview": "At a gymnastics studio, Meekah learns all about balancing, tumbling and rolling - and jumping super-duper high!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/8/w780.jpg",
-        "moviedb_id": 4170811
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3JrICGDapNg4ZCyAKwcZrzs7ht3.jpg",
+        "runtime": 14
       },
       {
         "id": "tt26654560:1:9",
         "title": "Meekah Makes the Biggest Bubble Pop!",
+        "released": "2022-12-31",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-12-31T00:00:08.000Z",
         "overview": "Meekah goes to BubblePOP, where she learns about how bubbles are made and has a fun bubble dance party!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/9/w780.jpg",
-        "moviedb_id": 4170812
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6ISNuz3c7m9pZSsiiuXvSMb01f0.jpg",
+        "runtime": 14
       },
       {
         "id": "tt26654560:1:10",
         "title": "Meekah's Awesome Animal Adventure",
+        "released": "2022-12-31",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-12-31T00:00:09.000Z",
         "overview": "Meekah makes some furry friends at the pet adoption center, where she learns how kitties and puppies find homes with owners that love them.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/10/w780.jpg",
-        "moviedb_id": 4170813
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rGh6M6v0ApW3XUuGFOE8SoGAAGq.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:1:11",
         "title": "Meekah & Blippi's Big Bike Ride",
+        "released": "2022-12-31",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2022-12-31T00:00:10.000Z",
         "overview": "Uh-oh, Blippi's bike has a flat tire! After going to a shop with Meekah to get it fixed, they learn about wheels and decorate their helmets.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/11/w780.jpg",
-        "moviedb_id": 4170815
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5N6IRRgIjfkXkIlNedyJb37DYlR.jpg",
+        "runtime": 16
       },
       {
         "id": "tt26654560:1:12",
         "title": "Meekah Bounces Around Skyzone!",
+        "released": "2023-01-07",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2023-01-07T00:00:00.000Z",
         "overview": "Meekah bounces all over the place at Sky Zone! She also finds out Why balls bounce and how trampolines work",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/12/w780.jpg",
-        "moviedb_id": 5861037
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9PqbOGVrtyWFAqPDivyILjXhhRE.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:1:13",
         "title": "Meekah Goes on a Magical Scavenger Hunt",
+        "released": "2023-01-14",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2023-01-14T00:00:00.000Z",
         "overview": "At Munchkins Indoor Playground, Meekah explores a bunch of play areas including a fire station, a supermarket and a ball pit.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/13/w780.jpg",
-        "moviedb_id": 5861038
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5IJveIjTFuVRWL183U4tTR49Oom.jpg",
+        "runtime": 16
       },
       {
         "id": "tt26654560:1:14",
         "title": "Meekah's Fashion Fun at Playday",
+        "released": "2023-01-21",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2023-01-21T00:00:00.000Z",
         "overview": "Meekah leams about style and fashion at Playday — and she even makes her own special Shirt!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/14/w780.jpg",
-        "moviedb_id": 5861039
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vs2KvDhcDwaSsnraxxoykDBz9zq.jpg",
+        "runtime": 16
       },
       {
         "id": "tt26654560:1:15",
         "title": "Meekah Makes Blueberry Lemonade!",
+        "released": "2023-01-28",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2023-01-28T00:00:00.000Z",
         "overview": "Meekah goes to a blueberry farm to see how the berries are grown, picked and turned into tasty blueberry lemonade.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/15/w780.jpg",
-        "moviedb_id": 5861040
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f3Y5RHIKFcWH7TumKM6oE0jWiHK.jpg",
+        "runtime": 14
       },
       {
         "id": "tt26654560:1:16",
         "title": "Meekah Slides Down Rainbow Slides at Billy Beez",
+        "released": "2023-02-04",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2023-02-04T00:00:00.000Z",
         "overview": "At the Billy Beez indoor playground, Blippi sends Meekah on an exciting scavenger hunt that includes rainbow slides, a garden and more!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/16/w780.jpg",
-        "moviedb_id": 5861041
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iVTLKJgp0XejN4dNJ5DcZC6VM5h.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:1:17",
         "title": "Meekah & Blippi Learn Fire Safety",
+        "released": "2023-02-11",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2023-02-11T00:00:00.000Z",
         "overview": "Meekah and Blippi visit the New York Fire Museum and learn What to do if there is a fire.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/17/w780.jpg",
-        "moviedb_id": 5861042
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zMjJbmlSWBjtqsrz8m31CWqSrjS.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:1:18",
         "title": "Meekah Makes Icing at the Gingerbread Factory",
+        "released": "2023-02-18",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2023-02-18T00:00:00.000Z",
         "overview": "On a fun trip to The Gingerbread Factory, Meekah builds a gingerbread house and finds out how the tasty treats are made.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/18/w780.jpg",
-        "moviedb_id": 5861043
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gTtg60rKoS6StzAMvyC316nQsQU.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:1:19",
         "title": "Meekah Rockets Around the Kennedy Space Center",
+        "released": "2023-02-25",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2023-02-25T00:00:00.000Z",
         "overview": "Meekah goes to the Kennedy Space Center where she explores the Atlantis spacecraft and leams about rockets and shuttles.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/19/w780.jpg",
-        "moviedb_id": 5861044
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8Y0dIdlAr8rV2rNZDRcde6FuLvz.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:1:20",
         "title": "Meekah's Dino Discovery",
+        "released": "2023-03-04",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2023-03-04T00:00:00.000Z",
         "overview": "Rawr! After leaming about dinosaurs at the American Museum of Natural History, Meekah looks for a friendly T-Rex.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/20/w780.jpg",
-        "moviedb_id": 5861045
+        "runtime": 12
       },
       {
         "id": "tt26654560:1:21",
         "title": "Meekah & Blippi Learn a New Song!",
+        "released": "2023-03-11",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2023-03-11T00:00:00.000Z",
         "overview": "At the Rockwood Music Hall, singer Sonia De Los Santos teaches Meekah and Blippi how to write a song!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/21/w780.jpg",
-        "moviedb_id": 5861046
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mwy23GAhVOCeXk1cys5SIT5Z3Jg.jpg",
+        "runtime": 17
       },
       {
         "id": "tt26654560:1:22",
         "title": "Meekah Does an Elephant Toothpaste Science Experiment",
+        "released": "2023-03-18",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2023-03-18T00:00:00.000Z",
         "overview": "Meekah searches O2B Kids for all the ingredients needed to make enough toothpaste for an elephant!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/22/w780.jpg",
-        "moviedb_id": 5861047
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yeoflYmvH1BYP35AhbrJOZ81NHq.jpg",
+        "runtime": 17
       },
       {
         "id": "tt26654560:1:23",
         "title": "Meekah Builds a Meekah Sign",
+        "released": "2023-03-25",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2023-03-25T00:00:00.000Z",
         "overview": "At Nailed lt DIY Studio, an instructor helps Meekah make a colorful sign With her name on it!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/23/w780.jpg",
-        "moviedb_id": 5861048
+        "thumbnail": "https://image.tmdb.org/t/p/w500/me70UagppQNmK2cna9eIrBIJt2y.jpg",
+        "runtime": 18
       },
       {
         "id": "tt26654560:1:24",
         "title": "Meekah's Mission to Mars",
+        "released": "2023-04-01",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2023-04-01T00:00:00.000Z",
         "overview": "Meekah on Mars? At the Kennedy Space Center, she goes into a machine that shows her what it would be like to travel to the red planet.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/24/w780.jpg",
-        "moviedb_id": 5861049
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gBl1OBpBlA5s3NjFOkYUoHpt8dd.jpg",
+        "runtime": 16
       },
       {
         "id": "tt26654560:1:25",
         "title": "Meekah Paints a Masterpiece",
+        "released": "2023-04-08",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2023-04-08T00:00:00.000Z",
         "overview": "At The Paint Place, Meekah uses different paints, foam, and cotton balls to make a colorful painting inspired by New York.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/25/w780.jpg",
-        "moviedb_id": 5861050
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zgU27uiJFg3CfN8mR5CxFaYCZO0.jpg",
+        "runtime": 15
       },
       {
         "id": "tt26654560:1:26",
         "title": "Meekah & Blippi Rollerskate at Moonlight Rollerway",
+        "released": "2023-04-15",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2023-04-15T00:00:00.000Z",
         "overview": "Blippi and Meekah make a trip to the roller rink, where they learn how to be safe while having a skate-tastic good time!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/26/w780.jpg",
-        "moviedb_id": 5861051
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wCLQ3CfjgtjstmPiFsMn99Zyup9.jpg",
+        "runtime": 16
       },
       {
         "id": "tt26654560:1:27",
         "title": "Meekah Learns How to Sign Colors in ASL",
+        "released": "2023-04-22",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2023-04-22T00:00:00.000Z",
         "overview": "Meekah plays With toy animals and cars at PlayLab, before getting an American Sign Language lesson from her friend Nyeisha.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/27/w780.jpg",
-        "moviedb_id": 5861052
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cxtvgaOGprECnkWQIgQrB9u1nvj.jpg",
+        "runtime": 13
       },
       {
         "id": "tt26654560:1:28",
         "title": "Meekah & Blippi Play Musical Instruments",
+        "released": "2023-04-29",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2023-04-29T00:00:00.000Z",
         "overview": "At Rockwood Music Hall, Meekah and Blippi try out fun instruments like drums, tambourines and maracas as they learn the magic of music!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/1/28/w780.jpg",
-        "moviedb_id": 5861053
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xNzUbbSzN7zZLctsSWRv7oe64ZQ.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:2:1",
         "title": "Blippi, Meekah, and Ms. Rachel's Musical Day In The City",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-04-29T00:00:01.000Z",
         "overview": "Meekah, Blippi and Ms. Rachel visit the Children's Museum of Manhattan,\n\nwhere they play a guessing game, learn about trains and order at a food truck.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/1/w780.jpg",
-        "moviedb_id": 5861008
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7TnG9JzIyj2sev8grKRtyF0sn1F.jpg",
+        "runtime": 14
       },
       {
         "id": "tt26654560:2:2",
         "title": "Blippi and Meekah's Bowling Ball Blast",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-04-29T00:00:02.000Z",
         "overview": "When the pals lace up some special shoes and hit the bowling alley, they learn\n\nabout how the game works — and get to see what's behind the lanes!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/2/w780.jpg",
-        "moviedb_id": 5861009
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kMerjmrBzyfeHIWU8VFTdLeO9xC.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:2:3",
         "title": "Meekah Makes Alphabet Soup",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-04-29T00:00:03.000Z",
         "overview": "Meekah sets off on a fun-filled scavenger hunt to find letters of the alphabet hidden around Peekaboo Playspace. Later, she cooks a tasty treat.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/3/w780.jpg",
-        "moviedb_id": 5861010
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u08Du22yunf8lZjEUMfLgQoKIIU.jpg",
+        "runtime": 15
       },
       {
         "id": "tt26654560:2:4",
         "title": "Opposite Day",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-04-29T00:00:04.000Z",
         "overview": "Meekah and Blippi celebrate Opposite Day by walking around backwards, wearing each others favorite colors and eating dessert before dinner!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/4/w780.jpg",
-        "moviedb_id": 5861011
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b4170tkn2JlCe9mKrVeY9mhhC8y.jpg",
+        "runtime": 15
       },
       {
         "id": "tt26654560:2:5",
         "title": "Meekah Goes on a Magical Quest for Dragons",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-04-29T00:00:05.000Z",
         "overview": "At the Lost Worlds park of myth and magic, Meekah receives a scroll from a medieval knight and embarks on a quest to find some lost baby dragons!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/5/w780.jpg",
-        "moviedb_id": 5861012
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m17jdF6AbtrwY1d7Zk4Le2ptkWl.jpg",
+        "runtime": 13
       },
       {
         "id": "tt26654560:2:6",
         "title": "Meekah's Spinning Merry Go Round",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-04-29T00:00:06.000Z",
         "overview": "Meekah spends a day exploring Children's Fairyland and has plenty of fun  WIth numbers, colors and shapes along the way.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/6/w780.jpg",
-        "moviedb_id": 5861013
+        "thumbnail": "https://image.tmdb.org/t/p/w500/poMJQKz4aTYY9IYtZdX23FPhhtB.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:2:7",
         "title": "Woodward Skate Park",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-04-29T00:00:07.000Z",
         "overview": "Meekah and Blippi visit Woodward Skate Park to watch some skateboarders in action. Later, they don helmets and knee pads and give it a try themselves!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/7/w780.jpg",
-        "moviedb_id": 5861015
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bKinZolCubBJUwO71QmiDU6Vfpa.jpg",
+        "runtime": 16
       },
       {
         "id": "tt26654560:2:8",
         "title": "Meekah's Counting Dino Jam",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-04-29T00:00:08.000Z",
         "overview": "At the Children's Creativity Museum, Meekah and her dinosaur pal Dolores come up With a dino-themed rock song in the recording studio.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/8/w780.jpg",
-        "moviedb_id": 5861014
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cLegROC3lsC7JcN28uSvuFDptfo.jpg",
+        "runtime": 15
       },
       {
         "id": "tt26654560:2:9",
         "title": "Meekah's Imaginative Play at Billy Beez",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2023-04-29T00:00:09.000Z",
         "overview": "Meekah heads to the Billy Beez indoor playground and uses her imagination to pretend shes a teacher, a grocery store clerk and more!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/9/w780.jpg",
-        "moviedb_id": 5861016
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a2d4z2Sf4Qoii2oV4gQj29orYEf.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:2:10",
         "title": "Meekah Takes Care of the Earth!",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2023-04-29T00:00:10.000Z",
         "overview": "Time to get outside! Meekah stops by the EI Sereno Community Garden and gathers up some fruit and vegetables to make herself a delicious salad.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/10/w780.jpg",
-        "moviedb_id": 5861017
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sTJi5egSlqJBhm4I5HcUlbA2DKq.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:2:11",
         "title": "Blippi & Meekah's Messy Pottery",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2023-04-29T00:00:11.000Z",
         "overview": "Meekah and Blippi visit a ceramics studio to learn all about pottery, and make some cute creatures using Clay and paint.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/11/w780.jpg",
-        "moviedb_id": 5861018
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8AcrsIxibk3S2UmuwrUJnLbyuZi.jpg",
+        "runtime": 17
       },
       {
         "id": "tt26654560:2:12",
         "title": "Meekah Launches a Rocket",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2023-04-29T00:00:12.000Z",
         "overview": "At Columbia Memorial Space Center, Meekah tries on an astronaut suit, rides a space shuttle, commandeers a rover and does a science experiment.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/12/w780.jpg",
-        "moviedb_id": 5861019
+        "thumbnail": "https://image.tmdb.org/t/p/w500/odctQPh9iIjiUPuwPVZCbsBqD9q.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:2:13",
         "title": "Meekah Digs it",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2023-04-29T00:00:13.000Z",
         "overview": "Meekah heads over to Dig lt, where she pretends to be a construction worker and plays With excavators, conveyor belts and other cool toys.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/13/w780.jpg",
-        "moviedb_id": 5861020
+        "thumbnail": "https://image.tmdb.org/t/p/w500/exTAuz8U8brp4f0vPhEhst69VMJ.jpg",
+        "runtime": 14
       },
       {
         "id": "tt26654560:2:14",
         "title": "World of Illusions",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2023-04-29T00:00:14.000Z",
         "overview": "At the incredible World of Illusions, Meekah and Blippi explore a room full of really big objects, play With perspective and visit an upside-down house.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/14/w780.jpg",
-        "moviedb_id": 5861021
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o9rm64744vhgpxyhTQAcoLGdKjP.jpg",
+        "runtime": 17
       },
       {
         "id": "tt26654560:2:15",
         "title": "Meekah's Bouncy Adventure",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2023-04-29T00:00:15.000Z",
         "overview": "Meekah has fun With shapes and colors at an indoor playground, where a soccer ball, a bouncy ball and bubbles provide many opportunities to leam!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/15/w780.jpg",
-        "moviedb_id": 5861022
+        "thumbnail": "https://image.tmdb.org/t/p/w500/s8dhlYxUYMaEX9DPfkOUbop767n.jpg",
+        "runtime": 14
       },
       {
         "id": "tt26654560:2:16",
         "title": "Blippi and Meekah's Need for Speed",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2023-04-29T00:00:16.000Z",
         "overview": "Meekah and Blippi visit the Daytona International Speedway to meet a NASCAR driver. Later, they strap on their seatbelts to drive real race cars!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/16/w780.jpg",
-        "moviedb_id": 5861023
+        "thumbnail": "https://image.tmdb.org/t/p/w500/caZ84RFgWPGcsrtJbQsmpbVn20K.jpg",
+        "runtime": 13
       },
       {
         "id": "tt26654560:2:17",
         "title": "Meekah The Ice Cream Maker",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2023-04-29T00:00:17.000Z",
         "overview": "At Posh & Petite Playhouse, Meekah follows her curiosity and tries out different jobs, such as ice cream maker, grocer and veterinarian.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/17/w780.jpg",
-        "moviedb_id": 5861024
+        "thumbnail": "https://image.tmdb.org/t/p/w500/edBHzPSlrvNQyRIynw7Nl8GVVNA.jpg",
+        "runtime": 13
       },
       {
         "id": "tt26654560:2:18",
         "title": "Meekah's Fairy Adventure",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2023-04-29T00:00:18.000Z",
         "overview": "Meekah Visits the Montebello Barnyard Zoo, encountering horses, goats and even fairies! Later, she gets crafty and looks for precious stones.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/18/w780.jpg",
-        "moviedb_id": 5861025
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9yeBdkDmrXbc2tiFWrNH3q28E7C.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:2:19",
         "title": "Blippi and Meekah Visit Adventure City",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2023-04-29T00:00:19.000Z",
         "overview": "Blippi joins Meekah for an exciting day at the Adventure City theme park. The friends ride a carousel, a ferris wheel and a colorful roller coaster.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/19/w780.jpg",
-        "moviedb_id": 5861026
+        "thumbnail": "https://image.tmdb.org/t/p/w500/569HeeuEIUxmff57udJzMHKx2zS.jpg",
+        "runtime": 17
       },
       {
         "id": "tt26654560:2:20",
         "title": "Meekah Rockets to Imagination Station",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2023-04-29T00:00:20.000Z",
         "overview": "3, 2, 1 ... Blast off! At the Children's Creativity Museum, Meekah builds her own rocket ship and makes a space-themed painting.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/20/w780.jpg",
-        "moviedb_id": 5861027
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j5j2qdYLOIcHOZJslTt0ks2myVx.jpg",
+        "runtime": 13
       },
       {
         "id": "tt26654560:2:21",
         "title": "Meekah's Climb and Shine",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2023-04-29T00:00:21.000Z",
         "overview": "Meekah heads to the HAPIK climbing gym, where she makes sure to stretch her muscles before an exhilarating indoor rock climbing session.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/21/w780.jpg",
-        "moviedb_id": 5861028
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3DH9VKYZT5tvZ4K540aRrYvDXOT.jpg",
+        "runtime": 11
       },
       {
         "id": "tt26654560:2:22",
         "title": "Meekah's Car Wash",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2023-04-29T00:00:22.000Z",
         "overview": "At Peekaboo Playland, Meekah sets up a car wash for all the toy cars, trains, monster trucks and scooters in the neighborhood.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/22/w780.jpg",
-        "moviedb_id": 5861029
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p2ExVqh7kxQQU7s7tTphFDNWWWG.jpg",
+        "runtime": 14
       },
       {
         "id": "tt26654560:2:23",
         "title": "Meekah's Dino Roar!",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2023-04-29T00:00:23.000Z",
         "overview": "When a young Parasaurolophus goes missing at the Raymond Alf Museum of Paleontology, Meekah hops on the case to find the lost baby dinosaur.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/23/w780.jpg",
-        "moviedb_id": 5861030
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m2whIR1kSiZG1mmxrCW6A8iYgSU.jpg",
+        "runtime": 12
       },
       {
         "id": "tt26654560:2:24",
         "title": "Meekah Colors A Rainbow",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2023-04-29T00:00:24.000Z",
         "overview": "Meekah plays a colorful game of bingo, rides a zipline, goes rock climbing and makes snow angels in the ball pit at the BallnBounce playspace.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/24/w780.jpg",
-        "moviedb_id": 5861031
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4xt4mwA8rGVtyQ02jZoJe0OpsDx.jpg",
+        "runtime": 14
       },
       {
         "id": "tt26654560:2:25",
         "title": "Blippi and Meekah Build a Fire Truck",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2023-04-29T00:00:25.000Z",
         "overview": "Meekah and Blippi check out the inside of an emergency vehicle factory to learn how fire trucks are made, then create their own laser-cut name plates.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/25/w780.jpg",
-        "moviedb_id": 5861032
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vFHizoLSOvkD8QbrpHxrhhZZJyz.jpg",
+        "runtime": 16
       },
       {
         "id": "tt26654560:2:26",
         "title": "Meekah Leams A Gymnastics Routine",
+        "released": "2023-05-13",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2023-05-13T00:00:00.000Z",
         "overview": "Meekah meets Olympic gold medalist Shawn Johnson, Who teaches her a special gymnastics routine to perform at the end of their lesson.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/26/w780.jpg",
-        "moviedb_id": 5861033
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5cry5OXkSGgC9Njg586aP833blP.jpg",
+        "runtime": 14
       },
       {
         "id": "tt26654560:2:27",
         "title": "Meekah Meets A Giant Whale",
         "season": 2,
         "episode": 27,
-        "number": 27,
-        "released": "2023-05-13T00:00:01.000Z",
         "overview": "At Children's Fairyland, Meekah learns all about the five senses and then follows her nose, ears, eyes, fingers and taste buds to find a tasty treat!",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/27/w780.jpg",
-        "moviedb_id": 5861034
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mazOtluIDBrb27DXGancfw7hzUr.jpg",
+        "runtime": 11
       },
       {
         "id": "tt26654560:2:28",
         "title": "Meekah at Discovery Kids Museum",
         "season": 2,
         "episode": 28,
-        "number": 28,
-        "released": "2023-05-13T00:00:02.000Z",
         "overview": "Meekah explores all the fun experiments at the Discovery Children's Museum, including a pipe organ, musical chimes and cool water gizmos.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/28/w780.jpg",
-        "moviedb_id": 5861035
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5WLQplMZQvXVuLqe4QcW0HG7F9P.jpg",
+        "runtime": 16
       },
       {
         "id": "tt26654560:2:29",
         "title": "Blippi Climbs the Space Needle",
         "season": 2,
         "episode": 29,
-        "number": 29,
-        "released": "2023-05-13T00:00:03.000Z",
         "overview": "Meekah and Blippi climb, dance and get creative at Artists at Play before riding to the top of Seattle's Space Needle to look at the spectacular view.",
-        "thumbnail": "https://episodes.metahub.space/tt26654560/2/29/w780.jpg",
-        "moviedb_id": 5861036
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3hdvsf0u7sLffACS5wc1GXP6S0i.jpg",
+        "runtime": 16
       }
     ]
   }

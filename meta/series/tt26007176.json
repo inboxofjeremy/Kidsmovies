@@ -18,193 +18,375 @@
     "imdb": "tt26007176",
     "tmdb_id": "139162",
     "tvdb_id": "429213",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "The animated short film collection Yao-Chinese Folktales comprises eight independent stories rooted in traditional Chinese culture: The Little Monster's Summer, Goose, Goose, Goose, Linlin, The Country Bus Takes Away Wang Hai'er and the Immortal, Xiaoman, Birds and Fish, The Convenience Store, and The Jade Rabbit. These stories span the past and present, and look towards the future, ranging from nostalgia for rural life to technological fantasy, from fundamental themes of life to reflections on humanity, showcasing Chinese imagination and embodying Chinese national culture and philosophy.",
+        "air_date": "2023-01-02",
+        "episode_count": 8,
+        "poster_path": "/nZO36QJEzWIlKeJTnPJBivnOgzn.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Yao-Chinese Folktales 2 is a collection of nine animated shorts brought to life by twelve visionary directors. Building on Chinese imaginative storytelling, it explores diverse themes and artistic styles, blending fantasy, folklore, and allegory with reflections on real life. The shorts invite audiences to ponder self-identity, family relationships, and social connections, offering both visual richness and thoughtful insight into contemporary human experiences.",
+        "air_date": "2026-01-01",
+        "episode_count": 9,
+        "poster_path": "/ohOqACIs1KzF2x3HJRKBReEmK5x.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3347450,
+        "name": "Nobody",
+        "overview": "",
+        "air_date": "2023-01-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": "/3PS1Lf7xhpzB9ULDTtHA9toaIfP.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 4116792,
+        "name": "Goose Mountain",
+        "overview": "",
+        "air_date": "2023-01-01",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 17,
+        "still_path": "/AnHaoAlFMBNafu01n1PqdvNL2qi.jpg",
+        "vote_average": 8.6
+      },
+      {
+        "id": 4116793,
+        "name": "She Wolf",
+        "overview": "",
+        "air_date": "2023-01-08",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 20,
+        "still_path": "/snNnB5SmhXdaAmMr0a8J3ZQ4Zwn.jpg",
+        "vote_average": 7.5
+      },
+      {
+        "id": 4116794,
+        "name": "Fool and God",
+        "overview": "",
+        "air_date": "2023-01-15",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 19,
+        "still_path": "/20HDsoYOJsQ0O9mfuK98bxwIgLX.jpg",
+        "vote_average": 7.6
+      },
+      {
+        "id": 4116795,
+        "name": "Ship down the Well",
+        "overview": "",
+        "air_date": "2023-01-22",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 14,
+        "still_path": "/vwfMYdq4QSztHib1Sd4kTd0MKT4.jpg",
+        "vote_average": 7.2
+      },
+      {
+        "id": 4116796,
+        "name": "Null Island",
+        "overview": "",
+        "air_date": "2023-01-29",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 19,
+        "still_path": "/7W4Ik3k0B8anxOQY3bpG1SdRr2y.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4116797,
+        "name": "Old Man Yang",
+        "overview": "",
+        "air_date": "2023-02-05",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 17,
+        "still_path": "/78JEkeQ2Wmufawrs0MnUv0JAANE.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4116798,
+        "name": "Fly Me to The Earth",
+        "overview": "",
+        "air_date": "2023-02-12",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 16,
+        "still_path": "/6RsH0f5sH3AiHYXhkzD6iKuXWLE.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 5850667,
+        "name": "How to Become Three Dragons",
+        "overview": "This film features 2D cartoon style with meticulous and vibrant brushwork, using a young snake's quest for immortality to explore themes of self-discovery and growth.",
+        "air_date": "2026-01-01",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/A72pStCXdYE6fcgD4waVDSYDMQK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5850668,
+        "name": "Man in the Ear",
+        "overview": "Employs ink-wash sketching and is based on strange tales from \"Strange Tales from a Chinese Studio\", outlining the inner desires of the heart.",
+        "air_date": "2026-01-01",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": "/RcpcBWM0eogwZUnpO9f9z5v8ck.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5850669,
+        "name": "Today's Zoo",
+        "overview": "With a retro picture quality and mockumentary style, it reflects individual choices within a fantastical stage.",
+        "air_date": "2026-01-08",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": "/zBkYuJbre5K9wvDg601aJvqph1r.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5850670,
+        "name": "Light Snow",
+        "overview": "Felt is used as the material to create stop-motion animation, delicately portraying the complex and profound emotional bonds within family affection.",
+        "air_date": "2026-01-15",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": "/dRIkApV87MHERlFrWbTDySBNOKK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5850671,
+        "name": "San Lang",
+        "overview": "Combines 2D and 3D animation, featuring desert aesthetics and science fiction elements, as it searches for the inner path home amidst the world of martial arts with flashing blades.",
+        "air_date": "2026-01-22",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": "/tFattMP2PG2Yk4a4JizdXYfqjKk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5850672,
+        "name": "The Big Bird",
+        "overview": "A 2D animated film in a dark fairy tale style, using this dark fairy tale to write a story of a journey of guardianship.",
+        "air_date": "2026-01-29",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 28,
+        "still_path": "/Ai5xhEcNivPyX0wiN65Hs4W0Mpg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5850673,
+        "name": "Worship the Mountain",
+        "overview": "A fantasy realism piece that showcases Hakka culture, blending Hakka folk customs with fantastical imagination to find echoes of homeland and distant places.",
+        "air_date": "2026-02-05",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/1K5pP4r3J0xQutjd1BNupxBlxqt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5850674,
+        "name": "Xingtian",
+        "overview": "Fuses 3D technology with hand-painted animation to reinterpret the heroic epic from ancient mythology.",
+        "air_date": "2026-02-12",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 20,
+        "still_path": "/dVXa8TQzIMDtxf9V2npLWfvOPNa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5850675,
+        "name": "The Great Nobleman",
+        "overview": "Featuring a watercolour style that is heartwarming and comforting, weaving humor and warmth between father and son within a fantastical setting.",
+        "air_date": "2026-02-19",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": "/kdNMwhTjBK5KLCW2mkgZImk73qf.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt26007176:1:1",
         "title": "Nobody",
+        "released": "2023-01-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-01-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/1/1/w780.jpg",
-        "moviedb_id": 3347450
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3PS1Lf7xhpzB9ULDTtHA9toaIfP.jpg",
+        "runtime": 22
       },
       {
         "id": "tt26007176:1:2",
         "title": "Goose Mountain",
+        "released": "2023-01-01",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2023-01-01T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/1/2/w780.jpg",
-        "moviedb_id": 4116792
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AnHaoAlFMBNafu01n1PqdvNL2qi.jpg",
+        "runtime": 17
       },
       {
         "id": "tt26007176:1:3",
         "title": "She Wolf",
+        "released": "2023-01-08",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2023-01-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/1/3/w780.jpg",
-        "moviedb_id": 4116793
+        "thumbnail": "https://image.tmdb.org/t/p/w500/snNnB5SmhXdaAmMr0a8J3ZQ4Zwn.jpg",
+        "runtime": 20
       },
       {
         "id": "tt26007176:1:4",
         "title": "Fool and God",
+        "released": "2023-01-15",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2023-01-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/1/4/w780.jpg",
-        "moviedb_id": 4116794
+        "thumbnail": "https://image.tmdb.org/t/p/w500/20HDsoYOJsQ0O9mfuK98bxwIgLX.jpg",
+        "runtime": 19
       },
       {
         "id": "tt26007176:1:5",
         "title": "Ship down the Well",
+        "released": "2023-01-22",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2023-01-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/1/5/w780.jpg",
-        "moviedb_id": 4116795
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vwfMYdq4QSztHib1Sd4kTd0MKT4.jpg",
+        "runtime": 14
       },
       {
         "id": "tt26007176:1:6",
         "title": "Null Island",
+        "released": "2023-01-29",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2023-01-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/1/6/w780.jpg",
-        "moviedb_id": 4116796
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7W4Ik3k0B8anxOQY3bpG1SdRr2y.jpg",
+        "runtime": 19
       },
       {
         "id": "tt26007176:1:7",
         "title": "Old Man Yang",
+        "released": "2023-02-05",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2023-02-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/1/7/w780.jpg",
-        "moviedb_id": 4116797
+        "thumbnail": "https://image.tmdb.org/t/p/w500/78JEkeQ2Wmufawrs0MnUv0JAANE.jpg",
+        "runtime": 17
       },
       {
         "id": "tt26007176:1:8",
         "title": "Fly Me to The Earth",
+        "released": "2023-02-12",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2023-02-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/1/8/w780.jpg",
-        "moviedb_id": 4116798
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6RsH0f5sH3AiHYXhkzD6iKuXWLE.jpg",
+        "runtime": 16
       },
       {
         "id": "tt26007176:2:1",
         "title": "How to Become Three Dragons",
+        "released": "2026-01-01",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2026-01-01T00:00:00.000Z",
         "overview": "This film features 2D cartoon style with meticulous and vibrant brushwork, using a young snake's quest for immortality to explore themes of self-discovery and growth.",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/2/1/w780.jpg",
-        "moviedb_id": 5850667
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A72pStCXdYE6fcgD4waVDSYDMQK.jpg",
+        "runtime": 23
       },
       {
         "id": "tt26007176:2:2",
         "title": "Man in the Ear",
+        "released": "2026-01-01",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2026-01-01T00:00:01.000Z",
         "overview": "Employs ink-wash sketching and is based on strange tales from \"Strange Tales from a Chinese Studio\", outlining the inner desires of the heart.",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/2/2/w780.jpg",
-        "moviedb_id": 5850668
+        "thumbnail": "https://image.tmdb.org/t/p/w500/RcpcBWM0eogwZUnpO9f9z5v8ck.jpg",
+        "runtime": 22
       },
       {
         "id": "tt26007176:2:3",
         "title": "Today's Zoo",
+        "released": "2026-01-08",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2026-01-08T00:00:00.000Z",
         "overview": "With a retro picture quality and mockumentary style, it reflects individual choices within a fantastical stage.",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/2/3/w780.jpg",
-        "moviedb_id": 5850669
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zBkYuJbre5K9wvDg601aJvqph1r.jpg",
+        "runtime": 22
       },
       {
         "id": "tt26007176:2:4",
         "title": "Light Snow",
+        "released": "2026-01-15",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2026-01-15T00:00:00.000Z",
         "overview": "Felt is used as the material to create stop-motion animation, delicately portraying the complex and profound emotional bonds within family affection.",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/2/4/w780.jpg",
-        "moviedb_id": 5850670
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dRIkApV87MHERlFrWbTDySBNOKK.jpg",
+        "runtime": 22
       },
       {
         "id": "tt26007176:2:5",
         "title": "San Lang",
+        "released": "2026-01-22",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2026-01-22T00:00:00.000Z",
         "overview": "Combines 2D and 3D animation, featuring desert aesthetics and science fiction elements, as it searches for the inner path home amidst the world of martial arts with flashing blades.",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/2/5/w780.jpg",
-        "moviedb_id": 5850671
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tFattMP2PG2Yk4a4JizdXYfqjKk.jpg",
+        "runtime": 22
       },
       {
         "id": "tt26007176:2:6",
         "title": "The Big Bird",
+        "released": "2026-01-29",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2026-01-29T00:00:00.000Z",
         "overview": "A 2D animated film in a dark fairy tale style, using this dark fairy tale to write a story of a journey of guardianship.",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/2/6/w780.jpg",
-        "moviedb_id": 5850672
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Ai5xhEcNivPyX0wiN65Hs4W0Mpg.jpg",
+        "runtime": 28
       },
       {
         "id": "tt26007176:2:7",
         "title": "Worship the Mountain",
+        "released": "2026-02-05",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2026-02-05T00:00:00.000Z",
         "overview": "A fantasy realism piece that showcases Hakka culture, blending Hakka folk customs with fantastical imagination to find echoes of homeland and distant places.",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/2/7/w780.jpg",
-        "moviedb_id": 5850673
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1K5pP4r3J0xQutjd1BNupxBlxqt.jpg",
+        "runtime": 24
       },
       {
         "id": "tt26007176:2:8",
         "title": "Xingtian",
+        "released": "2026-02-12",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2026-02-12T00:00:00.000Z",
         "overview": "Fuses 3D technology with hand-painted animation to reinterpret the heroic epic from ancient mythology.",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/2/8/w780.jpg",
-        "moviedb_id": 5850674
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dVXa8TQzIMDtxf9V2npLWfvOPNa.jpg",
+        "runtime": 20
       },
       {
         "id": "tt26007176:2:9",
         "title": "The Great Nobleman",
+        "released": "2026-02-19",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2026-02-19T00:00:00.000Z",
         "overview": "Featuring a watercolour style that is heartwarming and comforting, weaving humor and warmth between father and son within a fantastical setting.",
-        "thumbnail": "https://episodes.metahub.space/tt26007176/2/9/w780.jpg",
-        "moviedb_id": 5850675
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kdNMwhTjBK5KLCW2mkgZImk73qf.jpg",
+        "runtime": 22
       }
     ]
   }

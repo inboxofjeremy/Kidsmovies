@@ -15,17 +15,36 @@
     "imdb": "tt38682371",
     "tmdb_id": "311868",
     "tvdb_id": "467664",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2025-09-27",
+        "episode_count": 1,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 6868805,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2025-09-27",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt38682371:1:1",
         "title": "Episode 1",
+        "released": "2025-09-27",
         "season": 1,
-        "episode": 1,
-        "number": 1,
-        "released": "2025-09-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt38682371/1/1/w780.jpg",
-        "moviedb_id": 6868805
+        "episode": 1
       }
     ]
   }

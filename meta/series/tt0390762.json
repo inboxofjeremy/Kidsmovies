@@ -16,578 +16,1046 @@
     "imdb": "tt0390762",
     "tmdb_id": "20517",
     "tvdb_id": "72335",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2003-09-02",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2004-04-23",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2005-09-02",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2006-09-02",
+        "episode_count": 13,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 586151,
+        "name": "Tubb the Pirate",
+        "overview": "After being scared by a pirate's hat, Tubb wishes himself into becoming a pirate captain. However, he and his crew are blasted by cannonballs while being on an island.",
+        "air_date": "2003-09-02",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586153,
+        "name": "Terence's Double Trouble",
+        "overview": "Terence wishes to have a friend after the Rubbadubbers do not want to play with him.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586152,
+        "name": "Reg the Monster",
+        "overview": "Reg wants to finish his puzzle, so he becomes the Leave Me Alone Monster.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586154,
+        "name": "Sploshy's Tail",
+        "overview": "Sploshy wants to do tail tricks like Winona, so she gets herself a tail.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586157,
+        "name": "Tubb the Magician",
+        "overview": "Tubb wants to make things disappear, so he becomes a magician on his birthday.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586156,
+        "name": "Deep Sea Reg",
+        "overview": "Reg wants to be wet without malfunctioning, so he guards a treasure in the deep sea.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586158,
+        "name": "Scary Finbar",
+        "overview": "After Finbar fails to scare his friends, he wishes that everyone is scared of him.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586155,
+        "name": "Train Driver Tubb",
+        "overview": "Tubb becomes a train driver after not giving anyone else a turn on a model train.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586159,
+        "name": "Sploshy of the Arctic",
+        "overview": "Sploshy transports herself to the Arctic after not wanting to cool off on a hot day.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586160,
+        "name": "Sploshybird",
+        "overview": "After disrupting the Rubbadubbers' quiet time, Sploshy becomes a bird who makes noise when she moves.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586161,
+        "name": "Terence of Arabia",
+        "overview": "After being splashed, Terence transports himself to a desert, where is not much water.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586163,
+        "name": "Speedy Terence",
+        "overview": "After losing a race, Terence wants to be fast.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586162,
+        "name": "Amelia the Babysitter",
+        "overview": "Amelia wants to be in charge because she does not want to be told what to do. After babysitting the other Rubbadubbers in a cloud world, she learns that being in charge is too much responsibility.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 586183,
+        "name": "Princess Amelia",
+        "overview": "After bumping her nose, Amelia becomes a princess, with her servants, Tubb and Finbar, worrying about her and not letting her out of her room.",
+        "air_date": "2004-04-23",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978798,
+        "name": "Rocket Sled Reg",
+        "overview": "Reg wishes himself into having a faster sled, but the sled soon goes out of control in a race.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978799,
+        "name": "Terence the Shopkeeper",
+        "overview": "Terence is being possessive of the new bubble bath and soaps in the bathroom.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978800,
+        "name": "Tubb the Frog Prince",
+        "overview": "After Tubb sees his friends read a fairy tale book, Tubb becomes a prince himself.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978801,
+        "name": "Amelia and the Detectives",
+        "overview": "Amelia needs a detective to find her missing sponge.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978802,
+        "name": "Football Tubb",
+        "overview": "Tubb hates losing football games, so he wishes that he can win all the time.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978803,
+        "name": "Finbar the Star",
+        "overview": "Finbar becomes a movie star to get out of tying the bathroom.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978804,
+        "name": "Spaceman Reg",
+        "overview": "Reg wants to go to the moon after not knowing about it.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978805,
+        "name": "Doctor Terence",
+        "overview": "Terence becomes a doctor to cheer his friends up and make them better.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978806,
+        "name": "Super Amelia",
+        "overview": "After Amelia and Finbar try to outdo each other, Amelia wishes herself into superhero training.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978807,
+        "name": "Sploshy the Stonekeeper",
+        "overview": "Sploshy wants to collect stones after not sharing any with her friends.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978808,
+        "name": "Sheriff Terence",
+        "overview": "Terence makes his own rules, but runs into trouble when his own rules get the better of him.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978809,
+        "name": "Tubb's Cake Mistake",
+        "overview": "Tubb dislikes the fake cake at a tea party, so he is transported to a cake shop to try real cake.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978810,
+        "name": "Finbar's Rescuers",
+        "overview": "Finbar does not want to be a rescuer in the Sponge Rescues, so he wants to be rescued instead.",
+        "air_date": "2005-09-02",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978811,
+        "name": "Finbar and the Green Hat Gang",
+        "overview": "Finbar sets certain requirements for anyone who wants to be in his gang.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978812,
+        "name": "Terence the Spy",
+        "overview": "Terence wants to find out what his friends are planning for him.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978813,
+        "name": "Terence's Bubble Trouble",
+        "overview": "Terence does not want to run out of bubbles, so he wishes that everything he touches turns into bubbles.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978814,
+        "name": "Finbar's Important Part",
+        "overview": "Finbar wants to join a band, but all the instruments are taken.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978815,
+        "name": "Copy Sploshy",
+        "overview": "Sploshy wants everyone to copy her dance exactly, instead of adding their own moves.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978816,
+        "name": "Reg's Game Plan",
+        "overview": "Reg does not have anymore games in his memory banks, so he transports himself to Gameland.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978817,
+        "name": "Farmer Sploshy",
+        "overview": "Sploshy wants to live on a farm and drive around on a tractor all day, but she ends up neglecting all of her duties.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978818,
+        "name": "Little Red Riding Tubb",
+        "overview": "Tubb plays all the roles in a Little Red Riding Hood play.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978819,
+        "name": "Silly Sploshy",
+        "overview": "Sploshy is in a silly mood, and wants all the other Rubbadubbers to clown around with her while they are playing with blocks.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978820,
+        "name": "Terence's Ties",
+        "overview": "Terence wants new ties after seeing Benjie and Sis's new school uniforms.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978821,
+        "name": "Reg in Squareworld",
+        "overview": "After Reg cannot draw a sun properly, he gets transported to a square world, where circles are illegal.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978822,
+        "name": "Amelia the Diver",
+        "overview": "Amelia has to dive to bring up Captain Terence's ship up from the sea.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978823,
+        "name": "Finbar's Gift",
+        "overview": "When the Rubbadubbers give each other Christmas gifts, Finbar wishes that he has all the presents on Finbar Day.",
+        "air_date": "2006-09-02",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978824,
+        "name": "Finbar and the Ghosts",
+        "overview": "Finbar is telling the other Rubbadubbers a ghost story, but his ghost noises are too funny to be scary! Wishing he could meet some real ghosts, Finbar is transported to a ghostly school. His students frighten Finbar with their terrifying variety of scares and Finbar quickly sees that it's better to be funny than scary.",
+        "air_date": "2004-07-23",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978825,
+        "name": "Sploshy's Wishes",
+        "overview": "After Sploshy's wish on a shooting star does not come true, she wants her own genie to give her wishes.",
+        "air_date": "2005-03-15",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978826,
+        "name": "Sporty Reg",
+        "overview": "After not winning the bathroom games, Reg wishes himself into Sports World to find out his real strengths.",
+        "air_date": "2005-03-19",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978827,
+        "name": "The House That Tubb Built",
+        "overview": "Tubb wants to build a house his way instead of following directions.",
+        "air_date": "2005-03-20",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978828,
+        "name": "Terence the Monster Hunter",
+        "overview": "When Terence sees Finbar dress up like a monster in the bathroom, he wishes that everyone believed him.",
+        "air_date": "2005-03-22",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978829,
+        "name": "Reg and the Library",
+        "overview": "Reg wants to read in peace, so he is transported to a library.",
+        "air_date": "2005-03-22",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978830,
+        "name": "Tufty Tubb",
+        "overview": "Tubb wants to grow hair, and styles it for a competition.",
+        "air_date": "2005-03-23",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978831,
+        "name": "Lighthouse Keeper Reg",
+        "overview": "Reg does not want to take a break from keeping watch, so he gets transported to his own lighthouse.",
+        "air_date": "2005-03-25",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978832,
+        "name": "Tubb's Towers",
+        "overview": "Tubb wants more rooms after trying and failing to read a letter in peace.",
+        "air_date": "2005-03-24",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978833,
+        "name": "Messenger Terence",
+        "overview": "Terence wants to be first with the news, so he becomes a 1400s explorer delivering news to a village.",
+        "air_date": "2005-03-26",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978834,
+        "name": "Sky Painter Amelia",
+        "overview": "Amelia wants to make pictures like her friends, but she cannot hold a paintbrush right.",
+        "air_date": "2003-03-27",
+        "season_number": 4,
+        "episode_number": 12,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1978835,
+        "name": "Finbar the Word Shark",
+        "overview": "Finbar keeps losing a word game, so he wants to know all the words.",
+        "air_date": "2005-03-28",
+        "season_number": 4,
+        "episode_number": 13,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0390762:1:1",
         "title": "Tubb the Pirate",
+        "released": "2003-09-02",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2003-09-02T00:00:00.000Z",
         "overview": "After being scared by a pirate's hat, Tubb wishes himself into becoming a pirate captain. However, he and his crew are blasted by cannonballs while being on an island.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/1/w780.jpg",
-        "moviedb_id": 586151
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:2",
         "title": "Terence's Double Trouble",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2003-09-02T00:00:01.000Z",
         "overview": "Terence wishes to have a friend after the Rubbadubbers do not want to play with him.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/2/w780.jpg",
-        "moviedb_id": 586153
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:3",
         "title": "Reg the Monster",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2003-09-02T00:00:02.000Z",
         "overview": "Reg wants to finish his puzzle, so he becomes the Leave Me Alone Monster.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/3/w780.jpg",
-        "moviedb_id": 586152
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:4",
         "title": "Sploshy's Tail",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2003-09-02T00:00:03.000Z",
         "overview": "Sploshy wants to do tail tricks like Winona, so she gets herself a tail.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/4/w780.jpg",
-        "moviedb_id": 586154
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:5",
         "title": "Tubb the Magician",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2003-09-02T00:00:04.000Z",
         "overview": "Tubb wants to make things disappear, so he becomes a magician on his birthday.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/5/w780.jpg",
-        "moviedb_id": 586157
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:6",
         "title": "Deep Sea Reg",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2003-09-02T00:00:05.000Z",
         "overview": "Reg wants to be wet without malfunctioning, so he guards a treasure in the deep sea.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/6/w780.jpg",
-        "moviedb_id": 586156
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:7",
         "title": "Scary Finbar",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2003-09-02T00:00:06.000Z",
         "overview": "After Finbar fails to scare his friends, he wishes that everyone is scared of him.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/7/w780.jpg",
-        "moviedb_id": 586158
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:8",
         "title": "Train Driver Tubb",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2003-09-02T00:00:07.000Z",
         "overview": "Tubb becomes a train driver after not giving anyone else a turn on a model train.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/8/w780.jpg",
-        "moviedb_id": 586155
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:9",
         "title": "Sploshy of the Arctic",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2003-09-02T00:00:08.000Z",
         "overview": "Sploshy transports herself to the Arctic after not wanting to cool off on a hot day.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/9/w780.jpg",
-        "moviedb_id": 586159
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:10",
         "title": "Sploshybird",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2003-09-02T00:00:09.000Z",
         "overview": "After disrupting the Rubbadubbers' quiet time, Sploshy becomes a bird who makes noise when she moves.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/10/w780.jpg",
-        "moviedb_id": 586160
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:11",
         "title": "Terence of Arabia",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2003-09-02T00:00:10.000Z",
         "overview": "After being splashed, Terence transports himself to a desert, where is not much water.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/11/w780.jpg",
-        "moviedb_id": 586161
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:12",
         "title": "Speedy Terence",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2003-09-02T00:00:11.000Z",
         "overview": "After losing a race, Terence wants to be fast.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/12/w780.jpg",
-        "moviedb_id": 586163
+        "runtime": 10
       },
       {
         "id": "tt0390762:1:13",
         "title": "Amelia the Babysitter",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2003-09-02T00:00:12.000Z",
         "overview": "Amelia wants to be in charge because she does not want to be told what to do. After babysitting the other Rubbadubbers in a cloud world, she learns that being in charge is too much responsibility.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/1/13/w780.jpg",
-        "moviedb_id": 586162
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:1",
         "title": "Princess Amelia",
+        "released": "2004-04-23",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2004-04-23T00:00:00.000Z",
         "overview": "After bumping her nose, Amelia becomes a princess, with her servants, Tubb and Finbar, worrying about her and not letting her out of her room.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/1/w780.jpg",
-        "moviedb_id": 586183
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:2",
         "title": "Rocket Sled Reg",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2004-04-23T00:00:01.000Z",
         "overview": "Reg wishes himself into having a faster sled, but the sled soon goes out of control in a race.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/2/w780.jpg",
-        "moviedb_id": 1978798
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:3",
         "title": "Terence the Shopkeeper",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2004-04-23T00:00:02.000Z",
         "overview": "Terence is being possessive of the new bubble bath and soaps in the bathroom.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/3/w780.jpg",
-        "moviedb_id": 1978799
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:4",
         "title": "Tubb the Frog Prince",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2004-04-23T00:00:03.000Z",
         "overview": "After Tubb sees his friends read a fairy tale book, Tubb becomes a prince himself.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/4/w780.jpg",
-        "moviedb_id": 1978800
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:5",
         "title": "Amelia and the Detectives",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2004-04-23T00:00:04.000Z",
         "overview": "Amelia needs a detective to find her missing sponge.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/5/w780.jpg",
-        "moviedb_id": 1978801
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:6",
         "title": "Football Tubb",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2004-04-23T00:00:05.000Z",
         "overview": "Tubb hates losing football games, so he wishes that he can win all the time.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/6/w780.jpg",
-        "moviedb_id": 1978802
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:7",
         "title": "Finbar the Star",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2004-04-23T00:00:06.000Z",
         "overview": "Finbar becomes a movie star to get out of tying the bathroom.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/7/w780.jpg",
-        "moviedb_id": 1978803
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:8",
         "title": "Spaceman Reg",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2004-04-23T00:00:07.000Z",
         "overview": "Reg wants to go to the moon after not knowing about it.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/8/w780.jpg",
-        "moviedb_id": 1978804
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:9",
         "title": "Doctor Terence",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2004-04-23T00:00:08.000Z",
         "overview": "Terence becomes a doctor to cheer his friends up and make them better.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/9/w780.jpg",
-        "moviedb_id": 1978805
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:10",
         "title": "Super Amelia",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2004-04-23T00:00:09.000Z",
         "overview": "After Amelia and Finbar try to outdo each other, Amelia wishes herself into superhero training.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/10/w780.jpg",
-        "moviedb_id": 1978806
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:11",
         "title": "Sploshy the Stonekeeper",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2004-04-23T00:00:10.000Z",
         "overview": "Sploshy wants to collect stones after not sharing any with her friends.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/11/w780.jpg",
-        "moviedb_id": 1978807
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:12",
         "title": "Sheriff Terence",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2004-04-23T00:00:11.000Z",
         "overview": "Terence makes his own rules, but runs into trouble when his own rules get the better of him.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/12/w780.jpg",
-        "moviedb_id": 1978808
+        "runtime": 10
       },
       {
         "id": "tt0390762:2:13",
         "title": "Tubb's Cake Mistake",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2004-04-23T00:00:12.000Z",
         "overview": "Tubb dislikes the fake cake at a tea party, so he is transported to a cake shop to try real cake.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/2/13/w780.jpg",
-        "moviedb_id": 1978809
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:1",
         "title": "Finbar's Rescuers",
+        "released": "2005-09-02",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2005-09-02T00:00:00.000Z",
         "overview": "Finbar does not want to be a rescuer in the Sponge Rescues, so he wants to be rescued instead.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/1/w780.jpg",
-        "moviedb_id": 1978810
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:2",
         "title": "Finbar and the Green Hat Gang",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2005-09-02T00:00:01.000Z",
         "overview": "Finbar sets certain requirements for anyone who wants to be in his gang.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/2/w780.jpg",
-        "moviedb_id": 1978811
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:3",
         "title": "Terence the Spy",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2005-09-02T00:00:02.000Z",
         "overview": "Terence wants to find out what his friends are planning for him.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/3/w780.jpg",
-        "moviedb_id": 1978812
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:4",
         "title": "Terence's Bubble Trouble",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2005-09-02T00:00:03.000Z",
         "overview": "Terence does not want to run out of bubbles, so he wishes that everything he touches turns into bubbles.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/4/w780.jpg",
-        "moviedb_id": 1978813
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:5",
         "title": "Finbar's Important Part",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2005-09-02T00:00:04.000Z",
         "overview": "Finbar wants to join a band, but all the instruments are taken.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/5/w780.jpg",
-        "moviedb_id": 1978814
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:6",
         "title": "Copy Sploshy",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2005-09-02T00:00:05.000Z",
         "overview": "Sploshy wants everyone to copy her dance exactly, instead of adding their own moves.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/6/w780.jpg",
-        "moviedb_id": 1978815
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:7",
         "title": "Reg's Game Plan",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2005-09-02T00:00:06.000Z",
         "overview": "Reg does not have anymore games in his memory banks, so he transports himself to Gameland.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/7/w780.jpg",
-        "moviedb_id": 1978816
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:8",
         "title": "Farmer Sploshy",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2005-09-02T00:00:07.000Z",
         "overview": "Sploshy wants to live on a farm and drive around on a tractor all day, but she ends up neglecting all of her duties.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/8/w780.jpg",
-        "moviedb_id": 1978817
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:9",
         "title": "Little Red Riding Tubb",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2005-09-02T00:00:08.000Z",
         "overview": "Tubb plays all the roles in a Little Red Riding Hood play.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/9/w780.jpg",
-        "moviedb_id": 1978818
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:10",
         "title": "Silly Sploshy",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2005-09-02T00:00:09.000Z",
         "overview": "Sploshy is in a silly mood, and wants all the other Rubbadubbers to clown around with her while they are playing with blocks.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/10/w780.jpg",
-        "moviedb_id": 1978819
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:11",
         "title": "Terence's Ties",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2005-09-02T00:00:10.000Z",
         "overview": "Terence wants new ties after seeing Benjie and Sis's new school uniforms.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/11/w780.jpg",
-        "moviedb_id": 1978820
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:12",
         "title": "Reg in Squareworld",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2005-09-02T00:00:11.000Z",
         "overview": "After Reg cannot draw a sun properly, he gets transported to a square world, where circles are illegal.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/12/w780.jpg",
-        "moviedb_id": 1978821
+        "runtime": 10
       },
       {
         "id": "tt0390762:3:13",
         "title": "Amelia the Diver",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2005-09-02T00:00:12.000Z",
         "overview": "Amelia has to dive to bring up Captain Terence's ship up from the sea.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/3/13/w780.jpg",
-        "moviedb_id": 1978822
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:1",
         "title": "Finbar's Gift",
+        "released": "2006-09-02",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2006-09-02T00:00:00.000Z",
         "overview": "When the Rubbadubbers give each other Christmas gifts, Finbar wishes that he has all the presents on Finbar Day.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/1/w780.jpg",
-        "moviedb_id": 1978823
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:2",
         "title": "Finbar and the Ghosts",
+        "released": "2004-07-23",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2006-09-02T00:00:01.000Z",
         "overview": "Finbar is telling the other Rubbadubbers a ghost story, but his ghost noises are too funny to be scary! Wishing he could meet some real ghosts, Finbar is transported to a ghostly school. His students frighten Finbar with their terrifying variety of scares and Finbar quickly sees that it's better to be funny than scary.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/2/w780.jpg",
-        "moviedb_id": 1978824
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:3",
         "title": "Sploshy's Wishes",
+        "released": "2005-03-15",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2006-09-02T00:00:02.000Z",
         "overview": "After Sploshy's wish on a shooting star does not come true, she wants her own genie to give her wishes.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/3/w780.jpg",
-        "moviedb_id": 1978825
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:4",
         "title": "Sporty Reg",
+        "released": "2005-03-19",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2006-09-02T00:00:03.000Z",
         "overview": "After not winning the bathroom games, Reg wishes himself into Sports World to find out his real strengths.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/4/w780.jpg",
-        "moviedb_id": 1978826
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:5",
         "title": "The House That Tubb Built",
+        "released": "2005-03-20",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2006-09-02T00:00:04.000Z",
         "overview": "Tubb wants to build a house his way instead of following directions.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/5/w780.jpg",
-        "moviedb_id": 1978827
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:6",
         "title": "Terence the Monster Hunter",
+        "released": "2005-03-22",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2006-09-02T00:00:05.000Z",
         "overview": "When Terence sees Finbar dress up like a monster in the bathroom, he wishes that everyone believed him.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/6/w780.jpg",
-        "moviedb_id": 1978828
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:7",
         "title": "Reg and the Library",
+        "released": "2005-03-22",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2006-09-02T00:00:06.000Z",
         "overview": "Reg wants to read in peace, so he is transported to a library.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/7/w780.jpg",
-        "moviedb_id": 1978829
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:8",
         "title": "Tufty Tubb",
+        "released": "2005-03-23",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2006-09-02T00:00:07.000Z",
         "overview": "Tubb wants to grow hair, and styles it for a competition.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/8/w780.jpg",
-        "moviedb_id": 1978830
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:9",
         "title": "Lighthouse Keeper Reg",
+        "released": "2005-03-25",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "2006-09-02T00:00:08.000Z",
         "overview": "Reg does not want to take a break from keeping watch, so he gets transported to his own lighthouse.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/9/w780.jpg",
-        "moviedb_id": 1978831
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:10",
         "title": "Tubb's Towers",
+        "released": "2005-03-24",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "2006-09-02T00:00:09.000Z",
         "overview": "Tubb wants more rooms after trying and failing to read a letter in peace.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/10/w780.jpg",
-        "moviedb_id": 1978832
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:11",
         "title": "Messenger Terence",
+        "released": "2005-03-26",
         "season": 4,
         "episode": 11,
-        "number": 11,
-        "released": "2006-09-02T00:00:10.000Z",
         "overview": "Terence wants to be first with the news, so he becomes a 1400s explorer delivering news to a village.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/11/w780.jpg",
-        "moviedb_id": 1978833
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:12",
         "title": "Sky Painter Amelia",
+        "released": "2003-03-27",
         "season": 4,
         "episode": 12,
-        "number": 12,
-        "released": "2006-09-02T00:00:11.000Z",
         "overview": "Amelia wants to make pictures like her friends, but she cannot hold a paintbrush right.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/12/w780.jpg",
-        "moviedb_id": 1978834
+        "runtime": 10
       },
       {
         "id": "tt0390762:4:13",
         "title": "Finbar the Word Shark",
+        "released": "2005-03-28",
         "season": 4,
         "episode": 13,
-        "number": 13,
-        "released": "2006-09-02T00:00:12.000Z",
         "overview": "Finbar keeps losing a word game, so he wants to know all the words.",
-        "thumbnail": "https://episodes.metahub.space/tt0390762/4/13/w780.jpg",
-        "moviedb_id": 1978835
+        "runtime": 10
       }
     ]
   }

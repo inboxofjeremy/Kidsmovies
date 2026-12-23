@@ -16,457 +16,908 @@
     "imdb": "tt5588532",
     "tmdb_id": "108506",
     "tvdb_id": "309497",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2016-03-14",
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2016-06-20",
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2018-03-19",
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2018-06-25",
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2027-02-19",
+        "episode_count": 1,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2410132,
+        "name": "Misty",
+        "overview": "Larry Weinsteinberger has lost almost all of his fortune, funding appallingly bad movie ideas. Determined to stay in showbiz, he invests his last few dollars in setting up a TV channel. With a brand new channel and nothing to put on it, Larry then makes the classic mistake of employing Diddy Dick and Dom to take charge of programming. Diddy Dick and Dom's line-up includes Diddy Doctor Who, The Belch and top-rated game show Bees or No Bees.",
+        "air_date": "2016-03-14",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": "/djZd7FNbcq680ejzSWXAvnaQeUd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410137,
+        "name": "Peanuts",
+        "overview": "Diddy Dick and Dom have their very own TV station! Dare you enter the Box for a chance to win amazing prizes? There is heart-rending drama in 24 seconds in A&E, and we return to Diddy Dragon's Den.",
+        "air_date": "2016-03-15",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 14,
+        "still_path": "/aqnWX0yzyNa19buBKm2KwqNDdeD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410139,
+        "name": "Angel",
+        "overview": "They present their very own dating show and Diddy Stampy Longnose turns up to watch the programmes.",
+        "air_date": "2016-03-16",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 14,
+        "still_path": "/el502Qx4vu2mT2FQGswdmJms7hS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410140,
+        "name": "Lets Face the Music",
+        "overview": "Featuring I'm not a Celebrity, Get Me in There! Also with Crime Diddy and an appeal to help elderly people buy their own catapult.",
+        "air_date": "2016-03-17",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 14,
+        "still_path": "/o4wg9XfujIkxHAEPEDtHg9osF6T.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410141,
+        "name": "Popcorn",
+        "overview": "Shows on the menu this time include the Dom Show, Deadly Diddy 60 and Diddymind. Strictly's Bruno Tonioli gives his verdict!",
+        "air_date": "2016-03-18",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 14,
+        "still_path": "/hIK9LxW2Ef2Veu01kCPk6eTv2p.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410142,
+        "name": "He Aint Heavy",
+        "overview": "Diddy Dick and Dom proudly present their own TV schedule! Shows include dance-fest The Diddy Step and brand new street magic in Abracamazing.",
+        "air_date": "2016-03-21",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 14,
+        "still_path": "/e3ZtRrWgQQ5X1nGsxUhNHppaQS6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410143,
+        "name": "Saturday Night Suit",
+        "overview": "Thrill to Deadly Diddy 60, popular word quiz Diddydown and more dance studio drama in The Diddy Step.",
+        "air_date": "2016-03-22",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 14,
+        "still_path": "/2ylE7Is20NWpnIQabXkwxcgqEvf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410144,
+        "name": "Forever and Ever",
+        "overview": "Diddy Dick and Dom are running their own TV channel! The line-up includes dancing diddies in The Diddy Step, music in Diddy Pops and a heartbreaking documentary about a boy with a spoon for a nose.",
+        "air_date": "2016-03-23",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 14,
+        "still_path": "/rFMh4V3xWeASIDt1S0341bowMDU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410145,
+        "name": "Let It Go",
+        "overview": "Diddy Dick and Dom head up their very own TV channel! Diddy Hazel Irvine hosts the final of the world snooker tournament between Juddery Trump and Ronnie O'Notagain. Also, there is more American sitcom action in RoboPop.",
+        "air_date": "2016-03-24",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 14,
+        "still_path": "/cUW8zQn6pfSjAQ2M1G7sSvKxgNY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410146,
+        "name": "Thats What You Think",
+        "overview": "Diddy TV is Diddy Dick and Dom's very own TV station. The pair look back at some of their greatest ratings hits over the first season on air!",
+        "air_date": "2016-03-25",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 14,
+        "still_path": "/xZBssVtEyV7919k15OqjLfYOjyj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410150,
+        "name": "Breaking Wind",
+        "overview": "Featuring The Great Diddy Bake Off. Also, it is feeding time in the Diddy Brother house, and someone is in for a big surprise in Just For Pranks!",
+        "air_date": "2016-06-20",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": "/xZBssVtEyV7919k15OqjLfYOjyj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410151,
+        "name": "Mr Bully",
+        "overview": "Featuring fat cat drama in Downton Moggy. Also, join Holly Willoughay and Holly Willoughby for Surprise Surprise Surprise Surprise!",
+        "air_date": "2016-06-21",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 14,
+        "still_path": "/Jv2476RwW4NBNCNr1LHKk84fIF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410152,
+        "name": "Watch More TV",
+        "overview": "Things get itchy in the Great Diddy Flake Off and it's time to carefully take to the dance floor in Strictly Come Booby-Trapped.",
+        "air_date": "2016-06-22",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 14,
+        "still_path": "/inSr2U4ZnODtacgMrY4kqv80ITy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410153,
+        "name": "Don't Be Naughty",
+        "overview": "Meet the world's most stupid detective in a new crime drama, and it's eviction night in Diddy Brother.",
+        "air_date": "2016-06-23",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 14,
+        "still_path": "/qvBAUiuXJUL3K0oicG0iG6ktp0c.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410154,
+        "name": "Starry Pies",
+        "overview": "More hilarious pranks in You've Been Stupid and Diddy Dick reads the story of Snooty the kangaroo.",
+        "air_date": "2016-06-24",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 14,
+        "still_path": "/bgflb6DWHwjjTYWKbD0aANs3Qp3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410155,
+        "name": "Mr Choosy",
+        "overview": "More posh cat drama in Downton Moggy and 'live' nature coverage in Guffwatch.",
+        "air_date": "2016-06-27",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 14,
+        "still_path": "/lE9OxZVNPDepEoNHGAGm0KfhiYp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410156,
+        "name": "Mr Stockholm",
+        "overview": "There is mayhem in Help My Supply Teacher's Invisible and contestants dance in Strictly Come Booby Trapped.",
+        "air_date": "2016-06-28",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 14,
+        "still_path": "/4kOfE7CmkZvUm3DtVaxLNQnX8jk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410157,
+        "name": "Don't Be Silly",
+        "overview": "They meet an ancient tribe called the Dinkas and there's a huge cash prize to be won in Diddy or No Diddy.",
+        "air_date": "2016-06-29",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 14,
+        "still_path": "/qf6g6WLtr96iwiumMmB9W3yH33I.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410158,
+        "name": "Diddy iPlayer",
+        "overview": "Diddy Dick and Dom are on duty at Diddy iPlayer HQ ready to play 'on demand' their greatest shows from this series.",
+        "air_date": "2016-06-30",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 14,
+        "still_path": "/tD4Pp7TPGcJ43qsHQbCSIigzoLx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410159,
+        "name": "It's Christmas",
+        "overview": "Featuring a Stars in Their Pies Christmas Special and the grand final of Strictly Come Booby-Trapped",
+        "air_date": "2016-12-16",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 14,
+        "still_path": "/eMIurlZiSEnx1tOR6WNM4xYpYfk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410168,
+        "name": "Divide and Conquer",
+        "overview": "Join Diddy TV for a line-up of top entertainment, including The Dimgineers, This is Pointless, and a Diddy Chat with Strictly Come Dancing star Craig Revel Horwood.",
+        "air_date": "2018-03-19",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 15,
+        "still_path": "/fQYOCdJAU8pz9g1afonx2Kzb3pa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410171,
+        "name": "Diddy Pooper",
+        "overview": "Featuring full schedule of Diddy TV that includes Ninja Diddy Worriers, live coverage of The World Bundle Championship, and a new series of Bottom Gear looking at some of the best pants on the market.",
+        "air_date": "2018-03-20",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 15,
+        "still_path": "/f7kF3WAkAzih1d5mtxPeSc1qyHH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410174,
+        "name": "Zingy Diddy Sauce",
+        "overview": "Settle in for Diddy Dick and Dom's Saturday Night Takeaway, high-diving reality challenge show Splosh, and action-packed adventure with the Mighty Useless Clunking Robots.",
+        "air_date": "2018-03-21",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 15,
+        "still_path": "/1T8SQzwSr1GNtloAEDVdJ2nanMI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410179,
+        "name": "Jam Bag",
+        "overview": "Featuring Kiss Chase with your host Badly Washed, The Art Viking shows us how to make balloon models, and YouTube sensation Jake Mitchell is on the sofa for Diddy Chat.",
+        "air_date": "2018-03-22",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 15,
+        "still_path": "/3jOvfqPk7RcW76JkIGLLlrrb4d1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410182,
+        "name": "Hairy Diddies",
+        "overview": "Join the Hairy Diddies in the kitchen and see if they can pass their public health inspection. It's laundry day for the Mighty Useless Clunking Robots and Bottom Gear features a star in a reasonably priced pair of pants.",
+        "air_date": "2018-03-23",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 15,
+        "still_path": "/gcoTYx9ZiuhZr7sbQVwDy0Bz7x.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410190,
+        "name": "Games Bunker",
+        "overview": "The hosts take on the role of airline pilots in I'm Not Really A..., Aunty meets her match in The Kiss Chase, and actor Sally Lindsay is the star guest on Diddy Chat.",
+        "air_date": "2018-03-26",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 15,
+        "still_path": "/drdCyGTm6xZpygxK8NkFedXHcHl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410191,
+        "name": "Hot Gadgetz",
+        "overview": "Featuring the show that looks at some of the hottest new technology around – it’s Hot Gadgetz.",
+        "air_date": "2018-03-27",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2410193,
+        "name": "The Diddy Choir",
+        "overview": "Two top nurseries clash in a battle of IQs in Nursery Challenge. The quest to get the nation singing again continues in The Diddy Choir, and Wolfblood and EastEnders actor Michelle Gayle is Diddy Dick and Dom's guest in Diddy Chat.",
+        "air_date": "2018-03-28",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2410199,
+        "name": "The Answer is Always Sausage",
+        "overview": "Diddy Dom explores his past on a pogo stick in Great Pogo Stick Journeys, it's the grand finale of celebrity diving show Splosh, and will someone win the jackpot in TV's easiest game show, The Answer is Always Sausage?",
+        "air_date": "2018-03-29",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 15,
+        "still_path": "/4oWdKN4oQBu1OXT0pIHklSIELSi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410202,
+        "name": "Top Diddy TV Moments",
+        "overview": "Join us for the countdown as the stars of stage and screen reflect on the top seven and a half Diddy TV moments of all time.",
+        "air_date": "2018-03-30",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 15,
+        "still_path": "/fuv9QwpLW9f1rTWnW4FAAiAstBw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410204,
+        "name": "Eurodiddy",
+        "overview": "It's the annual EuroDiddy Song Contest! Also, there's a new episode of Worrying Mum and Dad and a Diddy Chat with Melvin O'Doom.",
+        "air_date": "2018-06-25",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 15,
+        "still_path": "/eM0IxvEopuanJ3n6R7fEfu00ro6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410205,
+        "name": "Call the Didwife",
+        "overview": "There's heartwarming drama in Call the Didwife. The staff at the local sewage works learn to sing in The Choir, and there's laughter galore in Diddy at the Apollo.",
+        "air_date": "2018-06-26",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 15,
+        "still_path": "/djriVEaP4NHQ3Bdrg8cLVxgciVp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410206,
+        "name": "The World's Strongest Diddy",
+        "overview": "Love blossoms Diddy-style in First Dates. We discover that Vets Do the Funniest Things and who will win the title The World's Strongest Diddy?",
+        "air_date": "2018-06-27",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 15,
+        "still_path": "/1xj7W8Q6MdUi7ynTeuRc1B0lc3w.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410207,
+        "name": "Vote for Me",
+        "overview": "It's election night on Diddy TV. Laugh at some extraordinary ailments in Hilarious Illnesses and Blue Peter's Radzi is in the hot seat for Diddy Chat.",
+        "air_date": "2018-06-28",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 15,
+        "still_path": "/ww3dL53c6Jb9TIbUWpul5z8THGz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410208,
+        "name": "Singing Hospital",
+        "overview": "We visit a hospital where the doctors rely on the power of song to cure the patients and top ventriloquist Paul Zerdin is subjected to the Diddy Chat treatment.",
+        "air_date": "2018-06-29",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 15,
+        "still_path": "/2TrmvWrUqHu0UT8QjtDJEZymW2N.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410209,
+        "name": "Whiffwang",
+        "overview": "Diddy TV proudly presents Total Total Wipeout - a show unlike any other. There's also the comedy game show Panel Beaters, and Coronation Street's Colson Smith is held hostage in Diddy Chat.",
+        "air_date": "2018-07-02",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 15,
+        "still_path": "/h6vxsh8jtzJGVXoxmZtNNkFJf7s.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410210,
+        "name": "Eggyheads",
+        "overview": "Quiz shows turn bad in Eggyheads and Lauren Layfield is lightly grilled by Diddy Dick and Dom in Diddy Chat.",
+        "air_date": "2018-07-03",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 15,
+        "still_path": "/vDUCJFcb09hZ70J251QXjJhuZUD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410211,
+        "name": "Don't Touch the Box",
+        "overview": "Diddy TV proudly presents a brand new medieval entertainment show, Strictly Come Lancing. Also featuring a talent show where the judges get their just desserts.",
+        "air_date": "2018-07-04",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 15,
+        "still_path": "/qveQvJGvA2cafPjQ3Kf6rBKj1Pr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410212,
+        "name": "Big Chin Day",
+        "overview": "Diddy TV's very own charity evening. A look back at some of the great television of this series, all to raise money for an excellent cause - Diddy TV!",
+        "air_date": "2018-07-05",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 15,
+        "still_path": "/dA7wGNdCxrISf8hjIaaWS7TggPg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2410213,
+        "name": "A Very Diddy Christmas",
+        "overview": "Christmas is coming, and Diddy TV presents its very own festive line-up: Panel Beaters Christmas special, Kirsty Allsort's perfect Christmas and a Santa sack full of adverts!",
+        "air_date": "2018-12-20",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 15,
+        "still_path": "/yBJRDBN06tHq5yc4jZZpaf0OXrl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 8313940,
+        "name": "Klatch",
+        "overview": "Klatch Returns",
+        "air_date": "2027-02-19",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt5588532:1:1",
         "title": "Misty",
+        "released": "2016-03-14",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2016-03-14T00:00:00.000Z",
         "overview": "Larry Weinsteinberger has lost almost all of his fortune, funding appallingly bad movie ideas. Determined to stay in showbiz, he invests his last few dollars in setting up a TV channel. With a brand new channel and nothing to put on it, Larry then makes the classic mistake of employing Diddy Dick and Dom to take charge of programming. Diddy Dick and Dom's line-up includes Diddy Doctor Who, The Belch and top-rated game show Bees or No Bees.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/1/1/w780.jpg",
-        "moviedb_id": 2410132
+        "thumbnail": "https://image.tmdb.org/t/p/w500/djZd7FNbcq680ejzSWXAvnaQeUd.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:1:2",
         "title": "Peanuts",
+        "released": "2016-03-15",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2016-03-15T00:00:00.000Z",
         "overview": "Diddy Dick and Dom have their very own TV station! Dare you enter the Box for a chance to win amazing prizes? There is heart-rending drama in 24 seconds in A&E, and we return to Diddy Dragon's Den.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/1/2/w780.jpg",
-        "moviedb_id": 2410137
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aqnWX0yzyNa19buBKm2KwqNDdeD.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:1:3",
         "title": "Angel",
+        "released": "2016-03-16",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2016-03-16T00:00:00.000Z",
         "overview": "They present their very own dating show and Diddy Stampy Longnose turns up to watch the programmes.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/1/3/w780.jpg",
-        "moviedb_id": 2410139
+        "thumbnail": "https://image.tmdb.org/t/p/w500/el502Qx4vu2mT2FQGswdmJms7hS.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:1:4",
         "title": "Lets Face the Music",
+        "released": "2016-03-17",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2016-03-17T00:00:00.000Z",
         "overview": "Featuring I'm not a Celebrity, Get Me in There! Also with Crime Diddy and an appeal to help elderly people buy their own catapult.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/1/4/w780.jpg",
-        "moviedb_id": 2410140
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o4wg9XfujIkxHAEPEDtHg9osF6T.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:1:5",
         "title": "Popcorn",
+        "released": "2016-03-18",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2016-03-18T00:00:00.000Z",
         "overview": "Shows on the menu this time include the Dom Show, Deadly Diddy 60 and Diddymind. Strictly's Bruno Tonioli gives his verdict!",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/1/5/w780.jpg",
-        "moviedb_id": 2410141
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hIK9LxW2Ef2Veu01kCPk6eTv2p.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:1:6",
         "title": "He Aint Heavy",
+        "released": "2016-03-21",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2016-03-21T00:00:00.000Z",
         "overview": "Diddy Dick and Dom proudly present their own TV schedule! Shows include dance-fest The Diddy Step and brand new street magic in Abracamazing.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/1/6/w780.jpg",
-        "moviedb_id": 2410142
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e3ZtRrWgQQ5X1nGsxUhNHppaQS6.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:1:7",
         "title": "Saturday Night Suit",
+        "released": "2016-03-22",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2016-03-22T00:00:00.000Z",
         "overview": "Thrill to Deadly Diddy 60, popular word quiz Diddydown and more dance studio drama in The Diddy Step.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/1/7/w780.jpg",
-        "moviedb_id": 2410143
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2ylE7Is20NWpnIQabXkwxcgqEvf.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:1:8",
         "title": "Forever and Ever",
+        "released": "2016-03-23",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2016-03-23T00:00:00.000Z",
         "overview": "Diddy Dick and Dom are running their own TV channel! The line-up includes dancing diddies in The Diddy Step, music in Diddy Pops and a heartbreaking documentary about a boy with a spoon for a nose.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/1/8/w780.jpg",
-        "moviedb_id": 2410144
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rFMh4V3xWeASIDt1S0341bowMDU.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:1:9",
         "title": "Let It Go",
+        "released": "2016-03-24",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2016-03-24T00:00:00.000Z",
         "overview": "Diddy Dick and Dom head up their very own TV channel! Diddy Hazel Irvine hosts the final of the world snooker tournament between Juddery Trump and Ronnie O'Notagain. Also, there is more American sitcom action in RoboPop.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/1/9/w780.jpg",
-        "moviedb_id": 2410145
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cUW8zQn6pfSjAQ2M1G7sSvKxgNY.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:1:10",
         "title": "Thats What You Think",
+        "released": "2016-03-25",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2016-03-25T00:00:00.000Z",
         "overview": "Diddy TV is Diddy Dick and Dom's very own TV station. The pair look back at some of their greatest ratings hits over the first season on air!",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/1/10/w780.jpg",
-        "moviedb_id": 2410146
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xZBssVtEyV7919k15OqjLfYOjyj.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:2:1",
         "title": "Breaking Wind",
+        "released": "2016-06-20",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2016-06-20T00:00:00.000Z",
         "overview": "Featuring The Great Diddy Bake Off. Also, it is feeding time in the Diddy Brother house, and someone is in for a big surprise in Just For Pranks!",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/2/1/w780.jpg",
-        "moviedb_id": 2410150
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xZBssVtEyV7919k15OqjLfYOjyj.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:2:2",
         "title": "Mr Bully",
+        "released": "2016-06-21",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2016-06-21T00:00:00.000Z",
         "overview": "Featuring fat cat drama in Downton Moggy. Also, join Holly Willoughay and Holly Willoughby for Surprise Surprise Surprise Surprise!",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/2/2/w780.jpg",
-        "moviedb_id": 2410151
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Jv2476RwW4NBNCNr1LHKk84fIF.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:2:3",
         "title": "Watch More TV",
+        "released": "2016-06-22",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2016-06-22T00:00:00.000Z",
         "overview": "Things get itchy in the Great Diddy Flake Off and it's time to carefully take to the dance floor in Strictly Come Booby-Trapped.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/2/3/w780.jpg",
-        "moviedb_id": 2410152
+        "thumbnail": "https://image.tmdb.org/t/p/w500/inSr2U4ZnODtacgMrY4kqv80ITy.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:2:4",
         "title": "Don't Be Naughty",
+        "released": "2016-06-23",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2016-06-23T00:00:00.000Z",
         "overview": "Meet the world's most stupid detective in a new crime drama, and it's eviction night in Diddy Brother.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/2/4/w780.jpg",
-        "moviedb_id": 2410153
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qvBAUiuXJUL3K0oicG0iG6ktp0c.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:2:5",
         "title": "Starry Pies",
+        "released": "2016-06-24",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2016-06-24T00:00:00.000Z",
         "overview": "More hilarious pranks in You've Been Stupid and Diddy Dick reads the story of Snooty the kangaroo.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/2/5/w780.jpg",
-        "moviedb_id": 2410154
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bgflb6DWHwjjTYWKbD0aANs3Qp3.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:2:6",
         "title": "Mr Choosy",
+        "released": "2016-06-27",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2016-06-27T00:00:00.000Z",
         "overview": "More posh cat drama in Downton Moggy and 'live' nature coverage in Guffwatch.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/2/6/w780.jpg",
-        "moviedb_id": 2410155
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lE9OxZVNPDepEoNHGAGm0KfhiYp.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:2:7",
         "title": "Mr Stockholm",
+        "released": "2016-06-28",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2016-06-28T00:00:00.000Z",
         "overview": "There is mayhem in Help My Supply Teacher's Invisible and contestants dance in Strictly Come Booby Trapped.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/2/7/w780.jpg",
-        "moviedb_id": 2410156
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4kOfE7CmkZvUm3DtVaxLNQnX8jk.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:2:8",
         "title": "Don't Be Silly",
+        "released": "2016-06-29",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2016-06-29T00:00:00.000Z",
         "overview": "They meet an ancient tribe called the Dinkas and there's a huge cash prize to be won in Diddy or No Diddy.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/2/8/w780.jpg",
-        "moviedb_id": 2410157
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qf6g6WLtr96iwiumMmB9W3yH33I.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:2:9",
         "title": "Diddy iPlayer",
+        "released": "2016-06-30",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2016-06-30T00:00:00.000Z",
         "overview": "Diddy Dick and Dom are on duty at Diddy iPlayer HQ ready to play 'on demand' their greatest shows from this series.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/2/9/w780.jpg",
-        "moviedb_id": 2410158
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tD4Pp7TPGcJ43qsHQbCSIigzoLx.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:2:10",
         "title": "It's Christmas",
+        "released": "2016-12-16",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2016-12-16T00:00:00.000Z",
         "overview": "Featuring a Stars in Their Pies Christmas Special and the grand final of Strictly Come Booby-Trapped",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/2/10/w780.jpg",
-        "moviedb_id": 2410159
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eMIurlZiSEnx1tOR6WNM4xYpYfk.jpg",
+        "runtime": 14
       },
       {
         "id": "tt5588532:3:1",
         "title": "Divide and Conquer",
+        "released": "2018-03-19",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2018-03-19T00:00:00.000Z",
         "overview": "Join Diddy TV for a line-up of top entertainment, including The Dimgineers, This is Pointless, and a Diddy Chat with Strictly Come Dancing star Craig Revel Horwood.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/3/1/w780.jpg",
-        "moviedb_id": 2410168
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fQYOCdJAU8pz9g1afonx2Kzb3pa.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:3:2",
         "title": "Diddy Pooper",
+        "released": "2018-03-20",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2018-03-20T00:00:00.000Z",
         "overview": "Featuring full schedule of Diddy TV that includes Ninja Diddy Worriers, live coverage of The World Bundle Championship, and a new series of Bottom Gear looking at some of the best pants on the market.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/3/2/w780.jpg",
-        "moviedb_id": 2410171
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f7kF3WAkAzih1d5mtxPeSc1qyHH.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:3:3",
         "title": "Zingy Diddy Sauce",
+        "released": "2018-03-21",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2018-03-21T00:00:00.000Z",
         "overview": "Settle in for Diddy Dick and Dom's Saturday Night Takeaway, high-diving reality challenge show Splosh, and action-packed adventure with the Mighty Useless Clunking Robots.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/3/3/w780.jpg",
-        "moviedb_id": 2410174
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1T8SQzwSr1GNtloAEDVdJ2nanMI.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:3:4",
         "title": "Jam Bag",
+        "released": "2018-03-22",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2018-03-22T00:00:00.000Z",
         "overview": "Featuring Kiss Chase with your host Badly Washed, The Art Viking shows us how to make balloon models, and YouTube sensation Jake Mitchell is on the sofa for Diddy Chat.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/3/4/w780.jpg",
-        "moviedb_id": 2410179
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3jOvfqPk7RcW76JkIGLLlrrb4d1.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:3:5",
         "title": "Hairy Diddies",
+        "released": "2018-03-23",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2018-03-23T00:00:00.000Z",
         "overview": "Join the Hairy Diddies in the kitchen and see if they can pass their public health inspection. It's laundry day for the Mighty Useless Clunking Robots and Bottom Gear features a star in a reasonably priced pair of pants.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/3/5/w780.jpg",
-        "moviedb_id": 2410182
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gcoTYx9ZiuhZr7sbQVwDy0Bz7x.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:3:6",
         "title": "Games Bunker",
+        "released": "2018-03-26",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2018-03-26T00:00:00.000Z",
         "overview": "The hosts take on the role of airline pilots in I'm Not Really A..., Aunty meets her match in The Kiss Chase, and actor Sally Lindsay is the star guest on Diddy Chat.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/3/6/w780.jpg",
-        "moviedb_id": 2410190
+        "thumbnail": "https://image.tmdb.org/t/p/w500/drdCyGTm6xZpygxK8NkFedXHcHl.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:3:7",
         "title": "Hot Gadgetz",
+        "released": "2018-03-27",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2018-03-27T00:00:00.000Z",
         "overview": "Featuring the show that looks at some of the hottest new technology around – it’s Hot Gadgetz.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/3/7/w780.jpg",
-        "moviedb_id": 2410191
+        "runtime": 15
       },
       {
         "id": "tt5588532:3:8",
         "title": "The Diddy Choir",
+        "released": "2018-03-28",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2018-03-28T00:00:00.000Z",
         "overview": "Two top nurseries clash in a battle of IQs in Nursery Challenge. The quest to get the nation singing again continues in The Diddy Choir, and Wolfblood and EastEnders actor Michelle Gayle is Diddy Dick and Dom's guest in Diddy Chat.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/3/8/w780.jpg",
-        "moviedb_id": 2410193
+        "runtime": 15
       },
       {
         "id": "tt5588532:3:9",
         "title": "The Answer is Always Sausage",
+        "released": "2018-03-29",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2018-03-29T00:00:00.000Z",
         "overview": "Diddy Dom explores his past on a pogo stick in Great Pogo Stick Journeys, it's the grand finale of celebrity diving show Splosh, and will someone win the jackpot in TV's easiest game show, The Answer is Always Sausage?",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/3/9/w780.jpg",
-        "moviedb_id": 2410199
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4oWdKN4oQBu1OXT0pIHklSIELSi.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:3:10",
         "title": "Top Diddy TV Moments",
+        "released": "2018-03-30",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2018-03-30T00:00:00.000Z",
         "overview": "Join us for the countdown as the stars of stage and screen reflect on the top seven and a half Diddy TV moments of all time.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/3/10/w780.jpg",
-        "moviedb_id": 2410202
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fuv9QwpLW9f1rTWnW4FAAiAstBw.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:4:1",
         "title": "Eurodiddy",
+        "released": "2018-06-25",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2018-06-25T00:00:00.000Z",
         "overview": "It's the annual EuroDiddy Song Contest! Also, there's a new episode of Worrying Mum and Dad and a Diddy Chat with Melvin O'Doom.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/4/1/w780.jpg",
-        "moviedb_id": 2410204
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eM0IxvEopuanJ3n6R7fEfu00ro6.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:4:2",
         "title": "Call the Didwife",
+        "released": "2018-06-26",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2018-06-26T00:00:00.000Z",
         "overview": "There's heartwarming drama in Call the Didwife. The staff at the local sewage works learn to sing in The Choir, and there's laughter galore in Diddy at the Apollo.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/4/2/w780.jpg",
-        "moviedb_id": 2410205
+        "thumbnail": "https://image.tmdb.org/t/p/w500/djriVEaP4NHQ3Bdrg8cLVxgciVp.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:4:3",
         "title": "The World's Strongest Diddy",
+        "released": "2018-06-27",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2018-06-27T00:00:00.000Z",
         "overview": "Love blossoms Diddy-style in First Dates. We discover that Vets Do the Funniest Things and who will win the title The World's Strongest Diddy?",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/4/3/w780.jpg",
-        "moviedb_id": 2410206
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1xj7W8Q6MdUi7ynTeuRc1B0lc3w.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:4:4",
         "title": "Vote for Me",
+        "released": "2018-06-28",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2018-06-28T00:00:00.000Z",
         "overview": "It's election night on Diddy TV. Laugh at some extraordinary ailments in Hilarious Illnesses and Blue Peter's Radzi is in the hot seat for Diddy Chat.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/4/4/w780.jpg",
-        "moviedb_id": 2410207
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ww3dL53c6Jb9TIbUWpul5z8THGz.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:4:5",
         "title": "Singing Hospital",
+        "released": "2018-06-29",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2018-06-29T00:00:00.000Z",
         "overview": "We visit a hospital where the doctors rely on the power of song to cure the patients and top ventriloquist Paul Zerdin is subjected to the Diddy Chat treatment.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/4/5/w780.jpg",
-        "moviedb_id": 2410208
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2TrmvWrUqHu0UT8QjtDJEZymW2N.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:4:6",
         "title": "Whiffwang",
+        "released": "2018-07-02",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2018-07-02T00:00:00.000Z",
         "overview": "Diddy TV proudly presents Total Total Wipeout - a show unlike any other. There's also the comedy game show Panel Beaters, and Coronation Street's Colson Smith is held hostage in Diddy Chat.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/4/6/w780.jpg",
-        "moviedb_id": 2410209
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h6vxsh8jtzJGVXoxmZtNNkFJf7s.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:4:7",
         "title": "Eggyheads",
+        "released": "2018-07-03",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2018-07-03T00:00:00.000Z",
         "overview": "Quiz shows turn bad in Eggyheads and Lauren Layfield is lightly grilled by Diddy Dick and Dom in Diddy Chat.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/4/7/w780.jpg",
-        "moviedb_id": 2410210
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vDUCJFcb09hZ70J251QXjJhuZUD.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:4:8",
         "title": "Don't Touch the Box",
+        "released": "2018-07-04",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2018-07-04T00:00:00.000Z",
         "overview": "Diddy TV proudly presents a brand new medieval entertainment show, Strictly Come Lancing. Also featuring a talent show where the judges get their just desserts.",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/4/8/w780.jpg",
-        "moviedb_id": 2410211
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qveQvJGvA2cafPjQ3Kf6rBKj1Pr.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:4:9",
         "title": "Big Chin Day",
+        "released": "2018-07-05",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "2018-07-05T00:00:00.000Z",
         "overview": "Diddy TV's very own charity evening. A look back at some of the great television of this series, all to raise money for an excellent cause - Diddy TV!",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/4/9/w780.jpg",
-        "moviedb_id": 2410212
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dA7wGNdCxrISf8hjIaaWS7TggPg.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:4:10",
         "title": "A Very Diddy Christmas",
+        "released": "2018-12-20",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "2018-12-20T00:00:00.000Z",
         "overview": "Christmas is coming, and Diddy TV presents its very own festive line-up: Panel Beaters Christmas special, Kirsty Allsort's perfect Christmas and a Santa sack full of adverts!",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/4/10/w780.jpg",
-        "moviedb_id": 2410213
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yBJRDBN06tHq5yc4jZZpaf0OXrl.jpg",
+        "runtime": 15
       },
       {
         "id": "tt5588532:5:1",
         "title": "Klatch",
+        "released": "2027-02-19",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2027-02-19T00:00:00.000Z",
         "overview": "Klatch Returns",
-        "thumbnail": "https://episodes.metahub.space/tt5588532/5/1/w780.jpg",
-        "moviedb_id": 8313940
+        "runtime": 22
       }
     ]
   }

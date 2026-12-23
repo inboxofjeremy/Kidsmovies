@@ -15,446 +15,874 @@
     "imdb": "tt10515488",
     "tmdb_id": "93519",
     "tvdb_id": "369782",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2019-11-01",
+        "episode_count": 13,
+        "poster_path": "/wD4uDzljRNv5XSvAyswuqY27GO.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2020-10-16",
+        "episode_count": 13,
+        "poster_path": "/bMNW42xhLipZMsAZ4eza6gfFFQq.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2022-05-27",
+        "episode_count": 14,
+        "poster_path": "/xSTVyEzcayZz8BYXZ6yFvewyR5D.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1927296,
+        "name": "Amazing Alie / Robbie & Rhonda Runner",
+        "overview": "Alie prepares to go mountain climbing. Two siblings race to see who's fastest.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/68XDekvBuuV6JZEJHFWnk2H6lB5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2007489,
+        "name": "Dancer Dave / Astronaut Amrita",
+        "overview": "Dave wants to put on a dance show. Amrita needs help delivering a birthday present.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/qkYMbCH9sJK26bB4C9qVPLM3CKr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2007490,
+        "name": "Singing Starlett / Heart's Family Photo",
+        "overview": "Starlett is seeking a good night's sleep. Heart snaps a family photo.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/glYpFdSkTApA27GtvegWus56x4U.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2007491,
+        "name": "Rita Reader / Cody Gets a Cold",
+        "overview": "Rita looks for a missing book. Cody needs help recovering from a cold.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/l6rSR85JoFDqF2VBroeVMiHMEzq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2007492,
+        "name": "Musical Mabels / Barbara Birdwatcher",
+        "overview": "A band makes new instruments for a show. Barbara looks for a rare bird.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/hySq6bdGtSlz6msF4tll0YeJszj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2007493,
+        "name": "Wayne of Wonder / Paleontologist Paloma",
+        "overview": "Wayne wants to become a magician. Paloma tries to assemble a dinosaur fossil.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/pzJm3uwbzjNLLMgyxSFA1q0gEJD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723259,
+        "name": "Scatter / Sid Square",
+        "overview": "Scatter is always late and needs help making it to a show on time. Sid wants to throw a circle-themed party for his friend Cindy Circle.",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/ogQoicAuMOfTXI0BDu6iqGCxvO0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723260,
+        "name": "Frank the Flyer / Neighbor Nora",
+        "overview": "Frank can fly anything in the world except one thing: a kite. Nora needs directions to her new apartment—right next door.",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": "/50YdSD2GgvXSzyFuOkTL2SnN5ku.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723261,
+        "name": "Isaac Ice / Air Conditioning Repairman Aaron",
+        "overview": "Isaac wants to see a comet but doesn't know where to start. On a hot day, Aaron tells the Helpsters their air conditioner is about to break.",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": "/iFGSOTxYjQ1FufCmsHD5Yochn1G.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723273,
+        "name": "Chef Charlie / Fashion Fil",
+        "overview": "Charlie wants to compete in a salad competition but can't find fresh ingredients. The Helpsters attend Fil's Earth Day party.",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": "/vrhlzY8ozuXcAeXTPm2yVoTrHF4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723275,
+        "name": "Basketball Brianna / Heart's Fish",
+        "overview": "Brianna has a game but a truck flattened her basketball bag. Heart would like to get a pet fish.",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": "/obqkb7upQp4upGaVQPOxZowNdkr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723276,
+        "name": "Nurse Nina & Farmer Flynn / Firefighter Fran & Painter Pat",
+        "overview": "Nina and Flynn are getting married but forgot to get a wedding cake. Fran and Pat both want to make a surprise gift for a new friend.",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": "/a28FuEfnmFJSvfDDHz2yo0pCqjo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723277,
+        "name": "Primmflandia Day / Marching Band Marsha",
+        "overview": "Mr. Primm is missing his favorite holiday celebration at home. Marsha needs help when her marching band can't play at the big game.",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": "/7gSHlOFVIt2xRtFggRy2lod07N0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2471600,
+        "name": "Amazing Atticus / Sea Lovin' Sam",
+        "overview": "Atticus wants to surprise his daughter but can't get her attention. Sam hopes to take his brother Lars sailing—except Lars doesn't like boats.",
+        "air_date": "2020-10-16",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/v6BKSXxc8tTpflQq2emqPmoMBlu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723279,
+        "name": "Ballerina Betsy / Pizza Pasquale",
+        "overview": "Betsy can't find her ballet shoes and must retrace her steps. Pasquale isn't sure how he'll feed customers while his pizza shop is being painted.",
+        "air_date": "2020-10-16",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/vzTBB4SAWDKR77CKZDDLTJzK3A7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723283,
+        "name": "Mini-Golf Mike / Helpsters Need Help",
+        "overview": "Mike needs to play one more round of mini-golf to break a record, but ran out of courses. The Helpsters lock themselves out of their shop.",
+        "air_date": "2020-10-16",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/sJKIIFti72rsxjOc6uQ40VxzVRd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723285,
+        "name": "Helpsters Halloween / Storyteller Sofia",
+        "overview": "The Helpsters were so busy that they forgot to plan for Halloween. Sofia is getting ready for the big day and needs help thinking of a scary story.",
+        "air_date": "2020-10-16",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/5Uks7J4rLFuYAHe9eZBgTgM4xGp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723287,
+        "name": "Billy Bug / Cody Rides a Bike",
+        "overview": "Billy wants to study a cicada—except he can't find one. The other Helpsters plan to ride bikes to the shop but Cody doesn't know how.",
+        "air_date": "2020-10-16",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/pgClM2SuUYqXdrv456rqtUz6qTb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723290,
+        "name": "Cookie Cornelius / Mr. Primm's Spoon Club",
+        "overview": "Cornelius wants to make a cookie for his neighborhood. Mr. Primm needs to host a meeting for his Spoon Club but doesn't know how to start.",
+        "air_date": "2020-10-16",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/7odJZdoZccN3cI5pqbBbCt3Recj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2723292,
+        "name": "Camper Cortez / Artist Andrew & Detective Dudley",
+        "overview": "Cortez plans to go camping—except it's raining outside. Andrew and Dudley want to be friends but aren't sure what to do together.",
+        "air_date": "2020-10-16",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/e7T7cehcOSvoC8vuGarZrSBYdwd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535758,
+        "name": "Helpsters Help Heart / Callie the Clown",
+        "overview": "Heart gets lost at a faraway room in the shop. Conductor Callie wants to join a clown group but doesn't know where to start.",
+        "air_date": "2021-03-05",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 26,
+        "still_path": "/gngn8NNDoj4v57ywwCSFkcTJcqp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535761,
+        "name": "Park Ranger Percy / Lizard Lizzy",
+        "overview": "Percy is supposed to open his park to the public today—but it isn't ready. Lizzy needs someone to watch Karen, her pet lizard.",
+        "air_date": "2021-03-05",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 25,
+        "still_path": "/glm4OqGm7RNs6A9SLRsbNVhWtnM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535766,
+        "name": "Bells and Whistles Will / Beatrice Builder",
+        "overview": "Will loves to play hide and seek, but he always gets found first. Beatrice wants to learn how to build with sand.",
+        "air_date": "2021-03-05",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": "/uRlQu73rEKCo0Ks7MiHnqjqTlXp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535768,
+        "name": "Piano Paul / Grandma Gracie",
+        "overview": "Paul needs help turning his sheet music while he plays piano. Grandma Gracie and Cody's regular lunch diner is closed.",
+        "air_date": "2021-03-05",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 26,
+        "still_path": "/syPwFyFHpTDVpNalK6UgLpIDwTP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535773,
+        "name": "Freeze Pop Felix / Bowling Babette",
+        "overview": "Felix is going out of town on a hot day and can't hand out freeze pops. Babette wants to go bowling but can't find an alley.",
+        "air_date": "2021-03-05",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 26,
+        "still_path": "/ruQtwBfNEmmKUaunaVXjB76awPt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535776,
+        "name": "T-Ball Toni / Trophy Todd",
+        "overview": "Toni's T-ball team needs another player for their game today. Todd lost the special trophy he made for the mayor—and now he must find it.",
+        "air_date": "2021-03-05",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 25,
+        "still_path": "/kwrdC2v0odunXUJVJ1PLBwNNGLx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3740716,
+        "name": "Delivery Delia / Knight Niko",
+        "overview": "Delia receives a delivery request that seems impossible to fulfill. Niko wants to win a game of tag against Carla.",
+        "air_date": "2022-05-27",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": "/iy26A7pMcNOlc7OTUHgC2b9VVPk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157662,
+        "name": "Mail Carrier Marty / His Royal Primmness",
+        "overview": "The Helpsters find out it's Marty's birthday while fixing his mailbag. Mother Primm announces it's Mr. Primm's turn to be King of Primmflandia.",
+        "air_date": "2022-05-27",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": "/gAjOPISSff7Ufwqfqa56tEVHAnj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157663,
+        "name": "Smoothie Samantha / Taxi Tina",
+        "overview": "Samantha wants to open a smoothie shop. Tina finds an ice cream cake in her taxi, but she's not sure who it belongs to.",
+        "air_date": "2022-05-27",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": "/6FHspQmOIscbu6cFXbEOVYM9pY9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157664,
+        "name": "Cheerleader Chadwick & Chelsea / Heart's Family Dinner",
+        "overview": "Chadwick and Chelsea need a new cheer to root for the Blue Team. Heart wants to spend more time with family.",
+        "air_date": "2022-05-27",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": "/ad7JWSUEWIOjJDGlITD5QYAM4i4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157665,
+        "name": "Pancake Flipping Pietro / Scatter's Band",
+        "overview": "Pietro promises his friends a pancake breakfast. Scatters volunteers his band for a concert even though he doesn't have a band.",
+        "air_date": "2022-05-27",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": "/8VP4ZRsHwnzwMEARrKzrNEh38nn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157666,
+        "name": "Race Car Roxy / Helpsters Go to the Beach",
+        "overview": "Roxy is racing in the Tiny Car Derby, but she's only raced regular-sized cars. The Helpsters plan a fun day at the beach.",
+        "air_date": "2022-05-27",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": "/mfp6YCdbn9mgUlhvJr5zR5lKO86.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157667,
+        "name": "Sporty Spencer / Giveaway Day",
+        "overview": "Spencer's looking for a new sport to play with her friends. The Helpsters come up with a way to free up some space in their shop.",
+        "air_date": "2022-05-27",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 25,
+        "still_path": "/1NC8deJR2hw6ar4uyi5BLLKnw4J.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157668,
+        "name": "Birthday Performer Bart / Supermarket Sue",
+        "overview": "Bart is on a mission to learn three new party tricks. Sue asks the crew for tips on being a superhero.",
+        "air_date": "2023-01-06",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 25,
+        "still_path": "/7v0LLOdcAMcFO6Z38DWW7Bbgbv9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157669,
+        "name": "Weather-Loving Winston / Veterinarians Vera and Vinnie",
+        "overview": "Winston needs help preparing his first weather report. Vera and Vinnie want to learn how to collaborate for a talent show.",
+        "air_date": "2023-01-06",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 25,
+        "still_path": "/4PfyYegGs7N7tnTmbWo2ijoqx4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157670,
+        "name": "Traveling Tracy / Inventor Ines",
+        "overview": "Tracy calls on the crew to help him build a carnival. Ines seeks inspiration for her next great invention.",
+        "air_date": "2023-01-06",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 25,
+        "still_path": "/ilfWZDLGpl9K66geq4OCFuc1aNi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157671,
+        "name": "Scuba Skylar / Librarians Leroy, Lana, & Luke",
+        "overview": "Skylar is eager to learn a new dance. Leroy, Lana, and Luke want to put on a play for storytime.",
+        "air_date": "2023-01-06",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 25,
+        "still_path": "/kWGNEsjaiC5jG2XJoblVuLSvFRJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157672,
+        "name": "Mechanic Mel / Robby & Rhonda Run Again",
+        "overview": "Mel hopes to fix a broken toy. Robby and Rhonda stop by the shop before a big relay race.",
+        "air_date": "2023-01-06",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 25,
+        "still_path": "/5gGCpuQibDedCw7gL1iPrF82x0Z.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157674,
+        "name": "Wizard Wallace / Heart Goes to the Dentist",
+        "overview": "Wallace can't complete a magical potion on his own. The crew helps Heart prepare for a dental appointment.",
+        "air_date": "2023-01-06",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 25,
+        "still_path": "/vUNqWqX74KEyyuISSMVD1iKrNLs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4157675,
+        "name": "Nurse Nina / Helpsters Hundredth Help",
+        "overview": "Nina needs help planning a heartfelt surprise. The Helpsters work toward their 100th help—and get ready to celebrate.",
+        "air_date": "2023-01-06",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": 25,
+        "still_path": "/3eiSD0QbcsITm27VbsSaciYyb3x.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10515488:1:1",
         "title": "Amazing Alie / Robbie & Rhonda Runner",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-11-01T00:00:00.000Z",
         "overview": "Alie prepares to go mountain climbing. Two siblings race to see who's fastest.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/1/w780.jpg",
-        "moviedb_id": 1927296
+        "thumbnail": "https://image.tmdb.org/t/p/w500/68XDekvBuuV6JZEJHFWnk2H6lB5.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:2",
         "title": "Dancer Dave / Astronaut Amrita",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2019-11-01T00:00:01.000Z",
         "overview": "Dave wants to put on a dance show. Amrita needs help delivering a birthday present.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/2/w780.jpg",
-        "moviedb_id": 2007489
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qkYMbCH9sJK26bB4C9qVPLM3CKr.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:3",
         "title": "Singing Starlett / Heart's Family Photo",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2019-11-01T00:00:02.000Z",
         "overview": "Starlett is seeking a good night's sleep. Heart snaps a family photo.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/3/w780.jpg",
-        "moviedb_id": 2007490
+        "thumbnail": "https://image.tmdb.org/t/p/w500/glYpFdSkTApA27GtvegWus56x4U.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:4",
         "title": "Rita Reader / Cody Gets a Cold",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2019-11-01T00:00:03.000Z",
         "overview": "Rita looks for a missing book. Cody needs help recovering from a cold.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/4/w780.jpg",
-        "moviedb_id": 2007491
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l6rSR85JoFDqF2VBroeVMiHMEzq.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:5",
         "title": "Musical Mabels / Barbara Birdwatcher",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2019-11-01T00:00:04.000Z",
         "overview": "A band makes new instruments for a show. Barbara looks for a rare bird.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/5/w780.jpg",
-        "moviedb_id": 2007492
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hySq6bdGtSlz6msF4tll0YeJszj.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:6",
         "title": "Wayne of Wonder / Paleontologist Paloma",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2019-11-01T00:00:05.000Z",
         "overview": "Wayne wants to become a magician. Paloma tries to assemble a dinosaur fossil.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/6/w780.jpg",
-        "moviedb_id": 2007493
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pzJm3uwbzjNLLMgyxSFA1q0gEJD.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:7",
         "title": "Scatter / Sid Square",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-04-03T00:00:00.000Z",
         "overview": "Scatter is always late and needs help making it to a show on time. Sid wants to throw a circle-themed party for his friend Cindy Circle.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/7/w780.jpg",
-        "moviedb_id": 2723259
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ogQoicAuMOfTXI0BDu6iqGCxvO0.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:8",
         "title": "Frank the Flyer / Neighbor Nora",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-04-03T00:00:01.000Z",
         "overview": "Frank can fly anything in the world except one thing: a kite. Nora needs directions to her new apartment—right next door.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/8/w780.jpg",
-        "moviedb_id": 2723260
+        "thumbnail": "https://image.tmdb.org/t/p/w500/50YdSD2GgvXSzyFuOkTL2SnN5ku.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:9",
         "title": "Isaac Ice / Air Conditioning Repairman Aaron",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2020-04-03T00:00:02.000Z",
         "overview": "Isaac wants to see a comet but doesn't know where to start. On a hot day, Aaron tells the Helpsters their air conditioner is about to break.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/9/w780.jpg",
-        "moviedb_id": 2723261
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iFGSOTxYjQ1FufCmsHD5Yochn1G.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:10",
         "title": "Chef Charlie / Fashion Fil",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2020-04-03T00:00:03.000Z",
         "overview": "Charlie wants to compete in a salad competition but can't find fresh ingredients. The Helpsters attend Fil's Earth Day party.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/10/w780.jpg",
-        "moviedb_id": 2723273
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vrhlzY8ozuXcAeXTPm2yVoTrHF4.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:11",
         "title": "Basketball Brianna / Heart's Fish",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2020-04-03T00:00:04.000Z",
         "overview": "Brianna has a game but a truck flattened her basketball bag. Heart would like to get a pet fish.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/11/w780.jpg",
-        "moviedb_id": 2723275
+        "thumbnail": "https://image.tmdb.org/t/p/w500/obqkb7upQp4upGaVQPOxZowNdkr.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:12",
         "title": "Nurse Nina & Farmer Flynn / Firefighter Fran & Painter Pat",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2020-04-03T00:00:05.000Z",
         "overview": "Nina and Flynn are getting married but forgot to get a wedding cake. Fran and Pat both want to make a surprise gift for a new friend.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/12/w780.jpg",
-        "moviedb_id": 2723276
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a28FuEfnmFJSvfDDHz2yo0pCqjo.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:1:13",
         "title": "Primmflandia Day / Marching Band Marsha",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2020-04-03T00:00:06.000Z",
         "overview": "Mr. Primm is missing his favorite holiday celebration at home. Marsha needs help when her marching band can't play at the big game.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/1/13/w780.jpg",
-        "moviedb_id": 2723277
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7gSHlOFVIt2xRtFggRy2lod07N0.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:2:1",
         "title": "Amazing Atticus / Sea Lovin' Sam",
+        "released": "2020-10-16",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2020-10-16T00:00:00.000Z",
         "overview": "Atticus wants to surprise his daughter but can't get her attention. Sam hopes to take his brother Lars sailing—except Lars doesn't like boats.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/1/w780.jpg",
-        "moviedb_id": 2471600
+        "thumbnail": "https://image.tmdb.org/t/p/w500/v6BKSXxc8tTpflQq2emqPmoMBlu.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:2:2",
         "title": "Ballerina Betsy / Pizza Pasquale",
+        "released": "2020-10-16",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2020-10-16T00:00:01.000Z",
         "overview": "Betsy can't find her ballet shoes and must retrace her steps. Pasquale isn't sure how he'll feed customers while his pizza shop is being painted.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/2/w780.jpg",
-        "moviedb_id": 2723279
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vzTBB4SAWDKR77CKZDDLTJzK3A7.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:2:3",
         "title": "Mini-Golf Mike / Helpsters Need Help",
+        "released": "2020-10-16",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2020-10-16T00:00:02.000Z",
         "overview": "Mike needs to play one more round of mini-golf to break a record, but ran out of courses. The Helpsters lock themselves out of their shop.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/3/w780.jpg",
-        "moviedb_id": 2723283
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sJKIIFti72rsxjOc6uQ40VxzVRd.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:2:4",
         "title": "Helpsters Halloween / Storyteller Sofia",
+        "released": "2020-10-16",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2020-10-16T00:00:03.000Z",
         "overview": "The Helpsters were so busy that they forgot to plan for Halloween. Sofia is getting ready for the big day and needs help thinking of a scary story.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/4/w780.jpg",
-        "moviedb_id": 2723285
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Uks7J4rLFuYAHe9eZBgTgM4xGp.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:2:5",
         "title": "Billy Bug / Cody Rides a Bike",
+        "released": "2020-10-16",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2020-10-16T00:00:04.000Z",
         "overview": "Billy wants to study a cicada—except he can't find one. The other Helpsters plan to ride bikes to the shop but Cody doesn't know how.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/5/w780.jpg",
-        "moviedb_id": 2723287
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pgClM2SuUYqXdrv456rqtUz6qTb.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:2:6",
         "title": "Cookie Cornelius / Mr. Primm's Spoon Club",
+        "released": "2020-10-16",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2020-10-16T00:00:05.000Z",
         "overview": "Cornelius wants to make a cookie for his neighborhood. Mr. Primm needs to host a meeting for his Spoon Club but doesn't know how to start.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/6/w780.jpg",
-        "moviedb_id": 2723290
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7odJZdoZccN3cI5pqbBbCt3Recj.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:2:7",
         "title": "Camper Cortez / Artist Andrew & Detective Dudley",
+        "released": "2020-10-16",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2020-10-16T00:00:06.000Z",
         "overview": "Cortez plans to go camping—except it's raining outside. Andrew and Dudley want to be friends but aren't sure what to do together.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/7/w780.jpg",
-        "moviedb_id": 2723292
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e7T7cehcOSvoC8vuGarZrSBYdwd.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:2:8",
         "title": "Helpsters Help Heart / Callie the Clown",
+        "released": "2021-03-05",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2021-03-05T00:00:00.000Z",
         "overview": "Heart gets lost at a faraway room in the shop. Conductor Callie wants to join a clown group but doesn't know where to start.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/8/w780.jpg",
-        "moviedb_id": 4535758
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gngn8NNDoj4v57ywwCSFkcTJcqp.jpg",
+        "runtime": 26
       },
       {
         "id": "tt10515488:2:9",
         "title": "Park Ranger Percy / Lizard Lizzy",
+        "released": "2021-03-05",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2021-03-05T00:00:01.000Z",
         "overview": "Percy is supposed to open his park to the public today—but it isn't ready. Lizzy needs someone to watch Karen, her pet lizard.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/9/w780.jpg",
-        "moviedb_id": 4535761
+        "thumbnail": "https://image.tmdb.org/t/p/w500/glm4OqGm7RNs6A9SLRsbNVhWtnM.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:2:10",
         "title": "Bells and Whistles Will / Beatrice Builder",
+        "released": "2021-03-05",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2021-03-05T00:00:02.000Z",
         "overview": "Will loves to play hide and seek, but he always gets found first. Beatrice wants to learn how to build with sand.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/10/w780.jpg",
-        "moviedb_id": 4535766
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uRlQu73rEKCo0Ks7MiHnqjqTlXp.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10515488:2:11",
         "title": "Piano Paul / Grandma Gracie",
+        "released": "2021-03-05",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2021-03-05T00:00:03.000Z",
         "overview": "Paul needs help turning his sheet music while he plays piano. Grandma Gracie and Cody's regular lunch diner is closed.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/11/w780.jpg",
-        "moviedb_id": 4535768
+        "thumbnail": "https://image.tmdb.org/t/p/w500/syPwFyFHpTDVpNalK6UgLpIDwTP.jpg",
+        "runtime": 26
       },
       {
         "id": "tt10515488:2:12",
         "title": "Freeze Pop Felix / Bowling Babette",
+        "released": "2021-03-05",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2021-03-05T00:00:04.000Z",
         "overview": "Felix is going out of town on a hot day and can't hand out freeze pops. Babette wants to go bowling but can't find an alley.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/12/w780.jpg",
-        "moviedb_id": 4535773
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ruQtwBfNEmmKUaunaVXjB76awPt.jpg",
+        "runtime": 26
       },
       {
         "id": "tt10515488:2:13",
         "title": "T-Ball Toni / Trophy Todd",
+        "released": "2021-03-05",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2021-03-05T00:00:05.000Z",
         "overview": "Toni's T-ball team needs another player for their game today. Todd lost the special trophy he made for the mayor—and now he must find it.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/2/13/w780.jpg",
-        "moviedb_id": 4535776
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kwrdC2v0odunXUJVJ1PLBwNNGLx.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:1",
         "title": "Delivery Delia / Knight Niko",
+        "released": "2022-05-27",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2022-05-27T00:00:00.000Z",
         "overview": "Delia receives a delivery request that seems impossible to fulfill. Niko wants to win a game of tag against Carla.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/1/w780.jpg",
-        "moviedb_id": 3740716
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iy26A7pMcNOlc7OTUHgC2b9VVPk.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:2",
         "title": "Mail Carrier Marty / His Royal Primmness",
+        "released": "2022-05-27",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2022-05-27T00:00:01.000Z",
         "overview": "The Helpsters find out it's Marty's birthday while fixing his mailbag. Mother Primm announces it's Mr. Primm's turn to be King of Primmflandia.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/2/w780.jpg",
-        "moviedb_id": 4157662
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gAjOPISSff7Ufwqfqa56tEVHAnj.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:3",
         "title": "Smoothie Samantha / Taxi Tina",
+        "released": "2022-05-27",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2022-05-27T00:00:02.000Z",
         "overview": "Samantha wants to open a smoothie shop. Tina finds an ice cream cake in her taxi, but she's not sure who it belongs to.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/3/w780.jpg",
-        "moviedb_id": 4157663
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6FHspQmOIscbu6cFXbEOVYM9pY9.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:4",
         "title": "Cheerleader Chadwick & Chelsea / Heart's Family Dinner",
+        "released": "2022-05-27",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2022-05-27T00:00:03.000Z",
         "overview": "Chadwick and Chelsea need a new cheer to root for the Blue Team. Heart wants to spend more time with family.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/4/w780.jpg",
-        "moviedb_id": 4157664
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ad7JWSUEWIOjJDGlITD5QYAM4i4.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:5",
         "title": "Pancake Flipping Pietro / Scatter's Band",
+        "released": "2022-05-27",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2022-05-27T00:00:04.000Z",
         "overview": "Pietro promises his friends a pancake breakfast. Scatters volunteers his band for a concert even though he doesn't have a band.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/5/w780.jpg",
-        "moviedb_id": 4157665
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8VP4ZRsHwnzwMEARrKzrNEh38nn.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:6",
         "title": "Race Car Roxy / Helpsters Go to the Beach",
+        "released": "2022-05-27",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2022-05-27T00:00:05.000Z",
         "overview": "Roxy is racing in the Tiny Car Derby, but she's only raced regular-sized cars. The Helpsters plan a fun day at the beach.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/6/w780.jpg",
-        "moviedb_id": 4157666
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mfp6YCdbn9mgUlhvJr5zR5lKO86.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:7",
         "title": "Sporty Spencer / Giveaway Day",
+        "released": "2022-05-27",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2022-05-27T00:00:06.000Z",
         "overview": "Spencer's looking for a new sport to play with her friends. The Helpsters come up with a way to free up some space in their shop.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/7/w780.jpg",
-        "moviedb_id": 4157667
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1NC8deJR2hw6ar4uyi5BLLKnw4J.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:8",
         "title": "Birthday Performer Bart / Supermarket Sue",
+        "released": "2023-01-06",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2023-01-06T00:00:00.000Z",
         "overview": "Bart is on a mission to learn three new party tricks. Sue asks the crew for tips on being a superhero.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/8/w780.jpg",
-        "moviedb_id": 4157668
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7v0LLOdcAMcFO6Z38DWW7Bbgbv9.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:9",
         "title": "Weather-Loving Winston / Veterinarians Vera and Vinnie",
+        "released": "2023-01-06",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2023-01-06T00:00:01.000Z",
         "overview": "Winston needs help preparing his first weather report. Vera and Vinnie want to learn how to collaborate for a talent show.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/9/w780.jpg",
-        "moviedb_id": 4157669
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4PfyYegGs7N7tnTmbWo2ijoqx4.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:10",
         "title": "Traveling Tracy / Inventor Ines",
+        "released": "2023-01-06",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2023-01-06T00:00:02.000Z",
         "overview": "Tracy calls on the crew to help him build a carnival. Ines seeks inspiration for her next great invention.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/10/w780.jpg",
-        "moviedb_id": 4157670
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ilfWZDLGpl9K66geq4OCFuc1aNi.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:11",
         "title": "Scuba Skylar / Librarians Leroy, Lana, & Luke",
+        "released": "2023-01-06",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2023-01-06T00:00:03.000Z",
         "overview": "Skylar is eager to learn a new dance. Leroy, Lana, and Luke want to put on a play for storytime.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/11/w780.jpg",
-        "moviedb_id": 4157671
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kWGNEsjaiC5jG2XJoblVuLSvFRJ.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:12",
         "title": "Mechanic Mel / Robby & Rhonda Run Again",
+        "released": "2023-01-06",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2023-01-06T00:00:04.000Z",
         "overview": "Mel hopes to fix a broken toy. Robby and Rhonda stop by the shop before a big relay race.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/12/w780.jpg",
-        "moviedb_id": 4157672
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5gGCpuQibDedCw7gL1iPrF82x0Z.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:13",
         "title": "Wizard Wallace / Heart Goes to the Dentist",
+        "released": "2023-01-06",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2023-01-06T00:00:05.000Z",
         "overview": "Wallace can't complete a magical potion on his own. The crew helps Heart prepare for a dental appointment.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/13/w780.jpg",
-        "moviedb_id": 4157674
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vUNqWqX74KEyyuISSMVD1iKrNLs.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10515488:3:14",
         "title": "Nurse Nina / Helpsters Hundredth Help",
+        "released": "2023-01-06",
         "season": 3,
         "episode": 14,
-        "number": 14,
-        "released": "2023-01-06T00:00:06.000Z",
         "overview": "Nina needs help planning a heartfelt surprise. The Helpsters work toward their 100th help—and get ready to celebrate.",
-        "thumbnail": "https://episodes.metahub.space/tt10515488/3/14/w780.jpg",
-        "moviedb_id": 4157675
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3eiSD0QbcsITm27VbsSaciYyb3x.jpg",
+        "runtime": 25
       }
     ]
   }

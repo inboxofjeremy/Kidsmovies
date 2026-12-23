@@ -15,446 +15,842 @@
     "imdb": "tt18079106",
     "tmdb_id": "218577",
     "tvdb_id": "436292",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2023-07-24",
+        "episode_count": 28,
+        "poster_path": "/89W3MTFTaQCMUXmAvDopxCkRPjq.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Whoosh, here we go! Athena, Phoebe and Eden return to help their kids solve everyday problems with glitter, grit and a great attitude.",
+        "air_date": "2023-12-04",
+        "episode_count": 12,
+        "poster_path": "/h3zgP4Og1oILuFGQNfsnzsrnk4m.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4170467,
+        "name": "The Cleat Without Feet",
+        "overview": "It's Harper's first day playing goalie on her soccer team, but she can't find her cleat. Can the Dew Drops deliver the missing shoe before kickoff?",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/tze1cO9vPAJwS15SGcrCLpfcUCL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598215,
+        "name": "Real Magic",
+        "overview": "Dylan the Great needs his top hat to perform the grand finale of his magic show... but Athena gets trapped in the secret compartment!",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": "/qubhneRDkhR3ZZkGYKOWA88XNLY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598216,
+        "name": "The Sleepover Save",
+        "overview": "Phoebe worries that Marcus won't have the best time at his first sleepover because Marcus' dad forgot to pack his favorite stuffed animal.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": "/fWWhZyVoRtlNK2FqhRzc1C27TwU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598217,
+        "name": "The Very Hungry Vacuum",
+        "overview": "When a hungry dirt monster gobbles up Lola's marble and Athena's jump rope, the fairies must figure out a way to get their special items back.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": "/fxTNVIsU17m3lxmiBqzgnhs3OuB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598218,
+        "name": "The Banana Bread Burglar",
+        "overview": "A mysterious thief keeps stealing the banana bread that Harper leaves out for Eden on Treat Day. Time for the fairies to set a trap!",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": "/jU2y3QQnQETi9h5vvtIJhdgpGlH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598219,
+        "name": "Finding Meow Meow",
+        "overview": "When Captain Meow Meow gets a splinter in his paw, he hides from Harper and her mom to avoid going to the vet. Can the fairies help find the scaredy cat?",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": "/dbid3oLGKVMJvFm4KyM4dQvegNC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598220,
+        "name": "Catch That Drone",
+        "overview": "Harper's drone has gone haywire; the fairies must chase the flying toy through the park before it's lost forever.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": "/sep4obIMNsIaGqgw1YqBMFEAXqY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598221,
+        "name": "The Fairy of the Teeth",
+        "overview": "After Dylan loses his first tooth, the Dew Drops worry that the Tooth Fairy won't be able to find the tooth under his pillow.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": "/9FdDR5S4C1GikiiuBypNsM5UdGR.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4598222,
+        "name": "Tree Troubles",
+        "overview": "When Marcus' classmates choose him to babysit the class plant for the weekend, Phoebe must keep the droopy sapling safe from harm.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 13,
+        "still_path": "/1o2llaey3ZLhM2E7Q6O6GCHN8AT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598223,
+        "name": "Missing Pieces",
+        "overview": "Lola runs out of time making a nature sculpture for school, so the fairies go on a nighttime scavenger hunt to see if they can finish it for her.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 13,
+        "still_path": "/gKhbIIH6TZPhm91MO8laYuzfoAU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598224,
+        "name": "The Ticket Trail",
+        "overview": "Athena calls on the other Dew Drops to help look for Dylan's ticket to the carnival so he can ride the Super Duper Loop-de-Looper with Cassie.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 13,
+        "still_path": "/bfeVUUS2xrCiO93LjNOXlVT80cI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598225,
+        "name": "Flying Solo",
+        "overview": "Marcus needs to learn \"Twinkle Twinkle Little Star\" on the piano before class; luckily, his Dew Drop, Phoebe, is magically musical.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 13,
+        "still_path": "/aIEPaikHqCBWqHoTxR6AikjYAoi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598226,
+        "name": "Mailed Away",
+        "overview": "When Harper's application to cooking camp blows away in the wind, the fairies work together to make sure it gets mailed on time.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 13,
+        "still_path": "/7LdSUMMgWZkgZ2y8qi5nPyj65AQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598227,
+        "name": "The Wandering Wand",
+        "overview": "The Dew Drops go on a mission to rescue Lola's toy after it mistakenly ends up in a donation box.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 13,
+        "still_path": "/9EkMmC8mvbnk8XhDxSMnkS3WEbM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598228,
+        "name": "Lucky Penny",
+        "overview": "Marcus can't perform at his piano concert without his lucky penny; the Dew Drops try to return it to him before he goes on stage.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 13,
+        "still_path": "/3Ep2FDugPRTGj9ISdh9suOyfKGv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598229,
+        "name": "Hammy's Day Out",
+        "overview": "After Hammy gets loose in his hamster ball, it's up to Eden and her fairy friends to save him and bring him home.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 13,
+        "still_path": "/gzMVU3dI53oCPYPFL4BNy5EYaNW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598230,
+        "name": "The Yarn Fairy",
+        "overview": "As the weather turns chilly, Phoebe devises a plan to keep Lola's favorite trees warm in the winter but not without the help of the Dew Drops.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 13,
+        "still_path": "/sJCUXYnBfBBtpelLEFiQqBkHFms.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598231,
+        "name": "Bake It 'Til You Make It",
+        "overview": "Harper and Marcus want to make cupcakes for their science fair project, but the fairies have to stay one step ahead of their baking disasters.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 13,
+        "still_path": "/ypi7fZ9lyxORWmc4bI3BvWKKv6r.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598232,
+        "name": "Things That Go Bump",
+        "overview": "The fairies must keep Marcus' favorite microscope safe from a mysterious creature that's causing accidents around the house.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 13,
+        "still_path": "/riZPr0NXIs9OERaBj3OA9URALDN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598233,
+        "name": "Hide Like a Dew Drop",
+        "overview": "During a game of hide-and-sneak-away, Lola tries to think like a Dew Drop, but she might be a little too good at hiding.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 13,
+        "still_path": "/aGesmTCZXSDe1ByFQ5Ub5CZMX5b.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598234,
+        "name": "Chore Score",
+        "overview": "Harper wants to use her first allowance to buy ice cream for her baby brother Nicholas but one of her quarters goes missing.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 13,
+        "still_path": "/7QBrGBG4dGfpjrnovBjhacAK99e.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598235,
+        "name": "Dew Drop Swap",
+        "overview": "Athena, Eden and Phoebe need to borrow each other's fairybilities to help their kids.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 13,
+        "still_path": "/3lD3WR6lBV1aMjBkFCgIXlTlWjA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598236,
+        "name": "Full House",
+        "overview": "Baby Nicholas has a new hobby: hiding things, but when he hides mom's car keys, Harper can't visit her grandma to learn how to bake a banana cream pie.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 13,
+        "still_path": "/o06V95P9p733xryrcaKeGkYknDB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598237,
+        "name": "Gift Express",
+        "overview": "When Harper gets sick, Marcus and the fairies spend the day cheering her up using Marcus' gift-delivery invention.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 13,
+        "still_path": "/pIKEbd8nDBRzsRZn2OFqpIAjdba.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598238,
+        "name": "The Glitter Guide",
+        "overview": "The fairies work together to give their Glitter Guide a warm welcome, but they can't forget the most important thing about being a Dew Drop: their kids.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 13,
+        "still_path": "/ubakGKZPemsV19CtHyMz0oFoqnJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598239,
+        "name": "Piano Panic",
+        "overview": "Marcus needs to practice before his big recital, but his piano string is broken.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 13,
+        "still_path": "/8255l9mIKOBKRNnVXIYKDiqqZ4Q.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598240,
+        "name": "Dew Drops' Day Off",
+        "overview": "On the Drew Drops' day off, the fairies can help their kids without having to hide, but the messes seem to multiply even with no one home.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 13,
+        "still_path": "/prevUEBAIA3YvaEy2EXOwyMApYx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4598241,
+        "name": "Up All Night",
+        "overview": "The fairies try to keep baby Nicholas occupied so that Harper can get some much-needed rest before her first day at cooking camp.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 13,
+        "still_path": "/lqvnSAjCAFGOJa9jn0ju0SpD4ZL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4904609,
+        "name": "Gratitude Day / Extra Set of Wings",
+        "overview": "It's Gratitude Day, but Phoebe's special music box card for Marcus blows away in the wind. Athena's cousin Reed wants to help with her Dew Drop duties.",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4904610,
+        "name": "Dew Glue / Dew Believer",
+        "overview": "When Harper's clay dragon shatters, the Dew Drops try to glue it back together. Can Athena cheer on Dylan at his soccer game without being seen?",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4904611,
+        "name": "Tea Time's Up / Barks, Bath & Beyond",
+        "overview": "Athena loves her teatime tradition with Lola, but this week Lola wants to open a lemonade stand. Harper forgets to take Wilford to the Pet Get-Together.",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4904612,
+        "name": "The Secret Ingredient / Delete That Dew!",
+        "overview": "Harper wants to bake her mom a key lime pie for Mother's Day, but she's out of limes. Phoebe needs to delete a video of herself off Marcus' phone.",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4904613,
+        "name": "Missing Marcus / The Baby-Glitter's Club",
+        "overview": "Phoebe really misses helping Marcus while he's away at camp. Eden worries about leaving Baby Nicholas alone with Cassie, his new babysitter.",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4904614,
+        "name": "Hammy in the House / To Go Lunch",
+        "overview": "A frightened Hammy hides from Captain Meow Meow at Eden's house. Marcus forgets his lunchbox on the day of his field trip.",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4904615,
+        "name": "The Fly-A-Long / Unburied Treasure",
+        "overview": "Glitter Guide Willow drops in to do a \"fly along\" and check the Dews' progress. Duchess the dog digs up a time capsule at the park — but whose is it?",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4904616,
+        "name": "Tooth on the Loose / That Thing You Dew",
+        "overview": "Marcus tries to lose a tooth so he can buy his dad a book about space. The Dew Drops are planning a concert in the park but can't find time to practice.",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4904617,
+        "name": "Where's the Party? / The Noisiest Night",
+        "overview": "Marcus asks Phoebe for help when he loses the invitation to Diego's party. Bump! Roll! Clunk! Mysterious noises wake up Harper — but what's causing them?",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4904618,
+        "name": "Escape the Backpack/ Play Date",
+        "overview": "The fairies accidentally pack themselves into Lola's camp backpack. Marcus and Harper go on a play date, but they're interested in different activities.",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4904619,
+        "name": "Flying High / Nest Sweet Nest",
+        "overview": "The Dews take Marcus' flying machine for a spin and help their kids from above. Phoebe makes glasses for Bob the bird so he can recognize his family.",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4904620,
+        "name": "Level Up / Reed and the Beanstalk",
+        "overview": "The fairies earn a new ability, but floating brings new challenges. The Dews rescue Athena from show-and-tell while Reed's assigned to his first family.",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt18079106:1:1",
         "title": "The Cleat Without Feet",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-07-24T00:00:00.000Z",
         "overview": "It's Harper's first day playing goalie on her soccer team, but she can't find her cleat. Can the Dew Drops deliver the missing shoe before kickoff?",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/1/w780.jpg",
-        "moviedb_id": 4170467
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tze1cO9vPAJwS15SGcrCLpfcUCL.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:2",
         "title": "Real Magic",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2023-07-24T00:00:01.000Z",
         "overview": "Dylan the Great needs his top hat to perform the grand finale of his magic show... but Athena gets trapped in the secret compartment!",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/2/w780.jpg",
-        "moviedb_id": 4598215
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qubhneRDkhR3ZZkGYKOWA88XNLY.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:3",
         "title": "The Sleepover Save",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2023-07-24T00:00:02.000Z",
         "overview": "Phoebe worries that Marcus won't have the best time at his first sleepover because Marcus' dad forgot to pack his favorite stuffed animal.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/3/w780.jpg",
-        "moviedb_id": 4598216
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fWWhZyVoRtlNK2FqhRzc1C27TwU.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:4",
         "title": "The Very Hungry Vacuum",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2023-07-24T00:00:03.000Z",
         "overview": "When a hungry dirt monster gobbles up Lola's marble and Athena's jump rope, the fairies must figure out a way to get their special items back.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/4/w780.jpg",
-        "moviedb_id": 4598217
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fxTNVIsU17m3lxmiBqzgnhs3OuB.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:5",
         "title": "The Banana Bread Burglar",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2023-07-24T00:00:04.000Z",
         "overview": "A mysterious thief keeps stealing the banana bread that Harper leaves out for Eden on Treat Day. Time for the fairies to set a trap!",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/5/w780.jpg",
-        "moviedb_id": 4598218
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jU2y3QQnQETi9h5vvtIJhdgpGlH.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:6",
         "title": "Finding Meow Meow",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2023-07-24T00:00:05.000Z",
         "overview": "When Captain Meow Meow gets a splinter in his paw, he hides from Harper and her mom to avoid going to the vet. Can the fairies help find the scaredy cat?",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/6/w780.jpg",
-        "moviedb_id": 4598219
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dbid3oLGKVMJvFm4KyM4dQvegNC.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:7",
         "title": "Catch That Drone",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2023-07-24T00:00:06.000Z",
         "overview": "Harper's drone has gone haywire; the fairies must chase the flying toy through the park before it's lost forever.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/7/w780.jpg",
-        "moviedb_id": 4598220
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sep4obIMNsIaGqgw1YqBMFEAXqY.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:8",
         "title": "The Fairy of the Teeth",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2023-07-24T00:00:07.000Z",
         "overview": "After Dylan loses his first tooth, the Dew Drops worry that the Tooth Fairy won't be able to find the tooth under his pillow.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/8/w780.jpg",
-        "moviedb_id": 4598221
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9FdDR5S4C1GikiiuBypNsM5UdGR.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:9",
         "title": "Tree Troubles",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2023-07-24T00:00:08.000Z",
         "overview": "When Marcus' classmates choose him to babysit the class plant for the weekend, Phoebe must keep the droopy sapling safe from harm.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/9/w780.jpg",
-        "moviedb_id": 4598222
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1o2llaey3ZLhM2E7Q6O6GCHN8AT.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:10",
         "title": "Missing Pieces",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2023-07-24T00:00:09.000Z",
         "overview": "Lola runs out of time making a nature sculpture for school, so the fairies go on a nighttime scavenger hunt to see if they can finish it for her.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/10/w780.jpg",
-        "moviedb_id": 4598223
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gKhbIIH6TZPhm91MO8laYuzfoAU.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:11",
         "title": "The Ticket Trail",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2023-07-24T00:00:10.000Z",
         "overview": "Athena calls on the other Dew Drops to help look for Dylan's ticket to the carnival so he can ride the Super Duper Loop-de-Looper with Cassie.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/11/w780.jpg",
-        "moviedb_id": 4598224
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bfeVUUS2xrCiO93LjNOXlVT80cI.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:12",
         "title": "Flying Solo",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2023-07-24T00:00:11.000Z",
         "overview": "Marcus needs to learn \"Twinkle Twinkle Little Star\" on the piano before class; luckily, his Dew Drop, Phoebe, is magically musical.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/12/w780.jpg",
-        "moviedb_id": 4598225
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aIEPaikHqCBWqHoTxR6AikjYAoi.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:13",
         "title": "Mailed Away",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2023-07-24T00:00:12.000Z",
         "overview": "When Harper's application to cooking camp blows away in the wind, the fairies work together to make sure it gets mailed on time.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/13/w780.jpg",
-        "moviedb_id": 4598226
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7LdSUMMgWZkgZ2y8qi5nPyj65AQ.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:14",
         "title": "The Wandering Wand",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2023-07-24T00:00:13.000Z",
         "overview": "The Dew Drops go on a mission to rescue Lola's toy after it mistakenly ends up in a donation box.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/14/w780.jpg",
-        "moviedb_id": 4598227
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9EkMmC8mvbnk8XhDxSMnkS3WEbM.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:15",
         "title": "Lucky Penny",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2023-07-24T00:00:14.000Z",
         "overview": "Marcus can't perform at his piano concert without his lucky penny; the Dew Drops try to return it to him before he goes on stage.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/15/w780.jpg",
-        "moviedb_id": 4598228
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3Ep2FDugPRTGj9ISdh9suOyfKGv.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:16",
         "title": "Hammy's Day Out",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2023-07-24T00:00:15.000Z",
         "overview": "After Hammy gets loose in his hamster ball, it's up to Eden and her fairy friends to save him and bring him home.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/16/w780.jpg",
-        "moviedb_id": 4598229
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gzMVU3dI53oCPYPFL4BNy5EYaNW.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:17",
         "title": "The Yarn Fairy",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2023-07-24T00:00:16.000Z",
         "overview": "As the weather turns chilly, Phoebe devises a plan to keep Lola's favorite trees warm in the winter but not without the help of the Dew Drops.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/17/w780.jpg",
-        "moviedb_id": 4598230
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sJCUXYnBfBBtpelLEFiQqBkHFms.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:18",
         "title": "Bake It 'Til You Make It",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2023-07-24T00:00:17.000Z",
         "overview": "Harper and Marcus want to make cupcakes for their science fair project, but the fairies have to stay one step ahead of their baking disasters.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/18/w780.jpg",
-        "moviedb_id": 4598231
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ypi7fZ9lyxORWmc4bI3BvWKKv6r.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:19",
         "title": "Things That Go Bump",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2023-07-24T00:00:18.000Z",
         "overview": "The fairies must keep Marcus' favorite microscope safe from a mysterious creature that's causing accidents around the house.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/19/w780.jpg",
-        "moviedb_id": 4598232
+        "thumbnail": "https://image.tmdb.org/t/p/w500/riZPr0NXIs9OERaBj3OA9URALDN.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:20",
         "title": "Hide Like a Dew Drop",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2023-07-24T00:00:19.000Z",
         "overview": "During a game of hide-and-sneak-away, Lola tries to think like a Dew Drop, but she might be a little too good at hiding.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/20/w780.jpg",
-        "moviedb_id": 4598233
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aGesmTCZXSDe1ByFQ5Ub5CZMX5b.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:21",
         "title": "Chore Score",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2023-07-24T00:00:20.000Z",
         "overview": "Harper wants to use her first allowance to buy ice cream for her baby brother Nicholas but one of her quarters goes missing.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/21/w780.jpg",
-        "moviedb_id": 4598234
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7QBrGBG4dGfpjrnovBjhacAK99e.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:22",
         "title": "Dew Drop Swap",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2023-07-24T00:00:21.000Z",
         "overview": "Athena, Eden and Phoebe need to borrow each other's fairybilities to help their kids.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/22/w780.jpg",
-        "moviedb_id": 4598235
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3lD3WR6lBV1aMjBkFCgIXlTlWjA.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:23",
         "title": "Full House",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2023-07-24T00:00:22.000Z",
         "overview": "Baby Nicholas has a new hobby: hiding things, but when he hides mom's car keys, Harper can't visit her grandma to learn how to bake a banana cream pie.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/23/w780.jpg",
-        "moviedb_id": 4598236
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o06V95P9p733xryrcaKeGkYknDB.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:24",
         "title": "Gift Express",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2023-07-24T00:00:23.000Z",
         "overview": "When Harper gets sick, Marcus and the fairies spend the day cheering her up using Marcus' gift-delivery invention.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/24/w780.jpg",
-        "moviedb_id": 4598237
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pIKEbd8nDBRzsRZn2OFqpIAjdba.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:25",
         "title": "The Glitter Guide",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2023-07-24T00:00:24.000Z",
         "overview": "The fairies work together to give their Glitter Guide a warm welcome, but they can't forget the most important thing about being a Dew Drop: their kids.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/25/w780.jpg",
-        "moviedb_id": 4598238
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ubakGKZPemsV19CtHyMz0oFoqnJ.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:26",
         "title": "Piano Panic",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2023-07-24T00:00:25.000Z",
         "overview": "Marcus needs to practice before his big recital, but his piano string is broken.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/26/w780.jpg",
-        "moviedb_id": 4598239
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8255l9mIKOBKRNnVXIYKDiqqZ4Q.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:27",
         "title": "Dew Drops' Day Off",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2023-07-24T00:00:26.000Z",
         "overview": "On the Drew Drops' day off, the fairies can help their kids without having to hide, but the messes seem to multiply even with no one home.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/27/w780.jpg",
-        "moviedb_id": 4598240
+        "thumbnail": "https://image.tmdb.org/t/p/w500/prevUEBAIA3YvaEy2EXOwyMApYx.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:1:28",
         "title": "Up All Night",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2023-07-24T00:00:27.000Z",
         "overview": "The fairies try to keep baby Nicholas occupied so that Harper can get some much-needed rest before her first day at cooking camp.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/1/28/w780.jpg",
-        "moviedb_id": 4598241
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lqvnSAjCAFGOJa9jn0ju0SpD4ZL.jpg",
+        "runtime": 13
       },
       {
         "id": "tt18079106:2:1",
         "title": "Gratitude Day / Extra Set of Wings",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-12-04T00:00:00.000Z",
-        "overview": "It's Gratitude Day, but Phoebe's special music box card for Marcus blows away in the wind. Athena's cousin Reed wants to help with her Dew Drop duties.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/1/w780.jpg",
-        "moviedb_id": 4904609
+        "overview": "It's Gratitude Day, but Phoebe's special music box card for Marcus blows away in the wind. Athena's cousin Reed wants to help with her Dew Drop duties."
       },
       {
         "id": "tt18079106:2:2",
         "title": "Dew Glue / Dew Believer",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-12-04T00:00:01.000Z",
-        "overview": "When Harper's clay dragon shatters, the Dew Drops try to glue it back together. Can Athena cheer on Dylan at his soccer game without being seen?",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/2/w780.jpg",
-        "moviedb_id": 4904610
+        "overview": "When Harper's clay dragon shatters, the Dew Drops try to glue it back together. Can Athena cheer on Dylan at his soccer game without being seen?"
       },
       {
         "id": "tt18079106:2:3",
         "title": "Tea Time's Up / Barks, Bath & Beyond",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-12-04T00:00:02.000Z",
-        "overview": "Athena loves her teatime tradition with Lola, but this week Lola wants to open a lemonade stand. Harper forgets to take Wilford to the Pet Get-Together.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/3/w780.jpg",
-        "moviedb_id": 4904611
+        "overview": "Athena loves her teatime tradition with Lola, but this week Lola wants to open a lemonade stand. Harper forgets to take Wilford to the Pet Get-Together."
       },
       {
         "id": "tt18079106:2:4",
         "title": "The Secret Ingredient / Delete That Dew!",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-12-04T00:00:03.000Z",
-        "overview": "Harper wants to bake her mom a key lime pie for Mother's Day, but she's out of limes. Phoebe needs to delete a video of herself off Marcus' phone.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/4/w780.jpg",
-        "moviedb_id": 4904612
+        "overview": "Harper wants to bake her mom a key lime pie for Mother's Day, but she's out of limes. Phoebe needs to delete a video of herself off Marcus' phone."
       },
       {
         "id": "tt18079106:2:5",
         "title": "Missing Marcus / The Baby-Glitter's Club",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-12-04T00:00:04.000Z",
-        "overview": "Phoebe really misses helping Marcus while he's away at camp. Eden worries about leaving Baby Nicholas alone with Cassie, his new babysitter.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/5/w780.jpg",
-        "moviedb_id": 4904613
+        "overview": "Phoebe really misses helping Marcus while he's away at camp. Eden worries about leaving Baby Nicholas alone with Cassie, his new babysitter."
       },
       {
         "id": "tt18079106:2:6",
         "title": "Hammy in the House / To Go Lunch",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-12-04T00:00:05.000Z",
-        "overview": "A frightened Hammy hides from Captain Meow Meow at Eden's house. Marcus forgets his lunchbox on the day of his field trip.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/6/w780.jpg",
-        "moviedb_id": 4904614
+        "overview": "A frightened Hammy hides from Captain Meow Meow at Eden's house. Marcus forgets his lunchbox on the day of his field trip."
       },
       {
         "id": "tt18079106:2:7",
         "title": "The Fly-A-Long / Unburied Treasure",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-12-04T00:00:06.000Z",
-        "overview": "Glitter Guide Willow drops in to do a \"fly along\" and check the Dews' progress. Duchess the dog digs up a time capsule at the park — but whose is it?",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/7/w780.jpg",
-        "moviedb_id": 4904615
+        "overview": "Glitter Guide Willow drops in to do a \"fly along\" and check the Dews' progress. Duchess the dog digs up a time capsule at the park — but whose is it?"
       },
       {
         "id": "tt18079106:2:8",
         "title": "Tooth on the Loose / That Thing You Dew",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-12-04T00:00:07.000Z",
-        "overview": "Marcus tries to lose a tooth so he can buy his dad a book about space. The Dew Drops are planning a concert in the park but can't find time to practice.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/8/w780.jpg",
-        "moviedb_id": 4904616
+        "overview": "Marcus tries to lose a tooth so he can buy his dad a book about space. The Dew Drops are planning a concert in the park but can't find time to practice."
       },
       {
         "id": "tt18079106:2:9",
         "title": "Where's the Party? / The Noisiest Night",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2023-12-04T00:00:08.000Z",
-        "overview": "Marcus asks Phoebe for help when he loses the invitation to Diego's party. Bump! Roll! Clunk! Mysterious noises wake up Harper — but what's causing them?",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/9/w780.jpg",
-        "moviedb_id": 4904617
+        "overview": "Marcus asks Phoebe for help when he loses the invitation to Diego's party. Bump! Roll! Clunk! Mysterious noises wake up Harper — but what's causing them?"
       },
       {
         "id": "tt18079106:2:10",
         "title": "Escape the Backpack/ Play Date",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2023-12-04T00:00:09.000Z",
-        "overview": "The fairies accidentally pack themselves into Lola's camp backpack. Marcus and Harper go on a play date, but they're interested in different activities.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/10/w780.jpg",
-        "moviedb_id": 4904618
+        "overview": "The fairies accidentally pack themselves into Lola's camp backpack. Marcus and Harper go on a play date, but they're interested in different activities."
       },
       {
         "id": "tt18079106:2:11",
         "title": "Flying High / Nest Sweet Nest",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2023-12-04T00:00:10.000Z",
-        "overview": "The Dews take Marcus' flying machine for a spin and help their kids from above. Phoebe makes glasses for Bob the bird so he can recognize his family.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/11/w780.jpg",
-        "moviedb_id": 4904619
+        "overview": "The Dews take Marcus' flying machine for a spin and help their kids from above. Phoebe makes glasses for Bob the bird so he can recognize his family."
       },
       {
         "id": "tt18079106:2:12",
         "title": "Level Up / Reed and the Beanstalk",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2023-12-04T00:00:11.000Z",
-        "overview": "The fairies earn a new ability, but floating brings new challenges. The Dews rescue Athena from show-and-tell while Reed's assigned to his first family.",
-        "thumbnail": "https://episodes.metahub.space/tt18079106/2/12/w780.jpg",
-        "moviedb_id": 4904620
+        "overview": "The fairies earn a new ability, but floating brings new challenges. The Dews rescue Athena from show-and-tell while Reed's assigned to his first family."
       }
     ]
   }

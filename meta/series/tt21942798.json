@@ -15,248 +15,486 @@
     "imdb": "tt21942798",
     "tmdb_id": "209131",
     "tvdb_id": "424176",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2022-11-17",
+        "episode_count": 5,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-11-17",
+        "episode_count": 9,
+        "poster_path": "/Av52YtR9fvE0aqPrso1fbkM1fDC.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2023-09-28",
+        "episode_count": 8,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4059152,
+        "name": "Hickory Dickory Dock",
+        "overview": "",
+        "air_date": "2022-11-17",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": "/7flT6crMlsNFBVyZq6urGb90ldC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4059153,
+        "name": "The Itsy Bitsy Spider",
+        "overview": "",
+        "air_date": "2022-11-17",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": "/gEbL28VI3O7l0KoCqc35fpw4T5I.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4059154,
+        "name": "Row, Row, Row Your Boat",
+        "overview": "",
+        "air_date": "2022-11-17",
+        "season_number": 0,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": "/39FVrya62LFArh2S5XaFRI1KF0Z.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4059156,
+        "name": "Twinkle Twinkle Little Star",
+        "overview": "",
+        "air_date": "2022-11-17",
+        "season_number": 0,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": "/rG4VSktanFCJOadJxEufp5eITAT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4059157,
+        "name": "Interrupting Chicken Extended Theme Tune",
+        "overview": "",
+        "air_date": "2022-11-17",
+        "season_number": 0,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": "/jJsgDgJUaktBl2Tn9sAvjQCVoVh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3919790,
+        "name": "Not So Bad Wolf / Chicken of the Sea",
+        "overview": "Piper tries to save the Three Little Pigs from the Big Bad Wolf. When Terry Turtle hatches, Piper and friends help him get to Turtle Island.",
+        "air_date": "2022-11-17",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/cY433KUnMZYD14O5zaiBbhW8Fgc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4059107,
+        "name": "The Elephant of Surprise / The Chicken and the Egg",
+        "overview": "Piper and the Three Billy Goats Gruff outsmart the Bridge Troll. The King's Knights help Piper put Humpty Dumpty back together again.",
+        "air_date": "2022-11-17",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/6DGaliqnCPiErwjSSk4H8uJirYe.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4059109,
+        "name": "Hercul-easy / The Lion, the Mouse and the Chicken",
+        "overview": "In Greece, Piper attempts to make Hercules' heroic journey easier. A lion with a thorn in his paw seeks Piper's help to outrun a helpful mouse.",
+        "air_date": "2022-11-17",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/7EESQ3ohwxxnDzoMutUHM8y9i1a.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4059111,
+        "name": "Where's the Party? / Chicken Out West",
+        "overview": "Piper, Aladdin, and Genie search for the perfect place to host an ice cream party. Piper joins the Pony Express for a cross-country adventure.",
+        "air_date": "2022-11-17",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/3oGddxKFfngWAsROHkykIsb38Y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4059113,
+        "name": "Disco Chickens / Little Red and the Little Red Chicken",
+        "overview": "At a disco roller rink, Piper investigates how Grandma and Grandpa met. Piper tries to warn Little Red Riding Hood about the Big Bad Wolf.",
+        "air_date": "2022-11-17",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/lfiTDzSzs5Xu7dx1SNtH1adIMFE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4059115,
+        "name": "Dawn of Wonder Chicken / The Chicken Who Cried Wolf",
+        "overview": "Piper transforms into Wonder Chicken to save Chickenopolis. After a shepherd boy cries wolf, Piper helps him find his lost sheep.",
+        "air_date": "2022-11-17",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/5ut9tAgfeaGxyijT3cmSde3Q0FS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4059117,
+        "name": "Arizona Chickenstone and the Temple of the Troll / The Chicken and the Beanstalk",
+        "overview": "As a world explorer, Piper rescues an artifact from a hidden jungle temple. Piper reimagines Jack and the Beanstalk from the Giant's perspective.",
+        "air_date": "2022-11-17",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/h0KMmGQ7sIgPSJrwCz6DCsibWvg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4059119,
+        "name": "Dr. Chickenstein / The Sorcerer's Thesaurus",
+        "overview": "On Halloween, Piper writes a spooky monster story. Piper helps the Sorcerer's Apprentice use magic to defeat a four-headed dragon.",
+        "air_date": "2022-11-17",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/a5fObDcY2szD6eRbqppxDI2MFeC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4083067,
+        "name": "A Chicken Carol",
+        "overview": "When Ebenezer Wolf decides to cancel the holidays, Piper teams up with the Three Little Pigs and some ghostly friends to change his mind.",
+        "air_date": "2022-12-01",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": "/of5KRVg41vyQw5qdkNwfwqlyF4d.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4730783,
+        "name": "Captain Claw's Clawsome Quest / Cinderella's Story",
+        "overview": "Piper sets sail with a pirate crew to search for treasure. When a favorite book falls apart, Piper and friends try to piece it back together.",
+        "air_date": "2023-09-28",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/4X7PKI2lQdvQaRWCIpS7uYSd25u.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4749783,
+        "name": "Funky Chicken / Hansel & Gretel and the Chicken",
+        "overview": "Papa's friend shares his passion for hip-hop. Piper rewrites a time-honored tale to make it a little less spooky.",
+        "air_date": "2023-09-28",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/fMOwSqHsZJwQ6ie6IvDOrxEfXN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4749785,
+        "name": "Save the Stalk! / Why Did the Chicken Cross the Road?",
+        "overview": "Grandpa encourages Piper to help a struggling storybook character. A friendly lion looks to Piper for guidance on how to be funny.",
+        "air_date": "2023-09-28",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/ePYmEj6ttRt2Vn7W4j3FsBvVVYL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4749787,
+        "name": "Mary Had a Little Chicken / The Princess, the Chicken, and the Pea",
+        "overview": "Piper puts fun genre twists on a familiar favorite. When a royal athlete can't fall asleep, Piper leaps into action.",
+        "air_date": "2023-09-28",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/yWz6ODWF7myABeZoSEaNCPHq5K2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4749789,
+        "name": "The Magnificent Magician of the Mailbox / Once Upon a Chicken",
+        "overview": "Theodore, Duckston, and Piper work together on an illustrated story. Mrs. Slothworth teaches the class about fairy-tale clichés.",
+        "air_date": "2023-09-28",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/llJnVNAqlC1IctUHHowLPFpEQTa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4749791,
+        "name": "The Royal Rollercoaster / Clucky Sinclair and the Three Bears",
+        "overview": "Piper and friends help the King build an exciting new ride. Hoping to solve a mystery, Piper transforms into a detective.",
+        "air_date": "2023-09-28",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/p6ZW5mjMLtH8RMk7pkeoRNa37LY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4749793,
+        "name": "Wonder Chicken Returns / Professor Goose Visits",
+        "overview": "Grandma teaches a valuable lesson as Piper suits up for a superhero mission. A popular author sparks creativity for Mrs. Slothworth's class.",
+        "air_date": "2023-09-28",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/sza0GtfLWX5nJQAUqiJRWimK52M.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4749795,
+        "name": "Starting from Scratch / Snow White's Seven",
+        "overview": "Benjamin asks Piper to create an original story. Piper meets new friends while trying to unlock the gates of the royal kingdom.",
+        "air_date": "2023-09-28",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/d53YeHE2D0f3nWORhPUSLjj05Mx.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt21942798:0:1",
         "title": "Hickory Dickory Dock",
+        "released": "2022-11-17",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2022-11-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/0/1/w780.jpg",
-        "moviedb_id": 4059152
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7flT6crMlsNFBVyZq6urGb90ldC.jpg"
       },
       {
         "id": "tt21942798:0:2",
         "title": "The Itsy Bitsy Spider",
+        "released": "2022-11-17",
         "season": 0,
         "episode": 2,
-        "number": 2,
-        "released": "2022-11-17T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/0/2/w780.jpg",
-        "moviedb_id": 4059153
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gEbL28VI3O7l0KoCqc35fpw4T5I.jpg"
       },
       {
         "id": "tt21942798:0:3",
         "title": "Row, Row, Row Your Boat",
+        "released": "2022-11-17",
         "season": 0,
         "episode": 3,
-        "number": 3,
-        "released": "2022-11-17T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/0/3/w780.jpg",
-        "moviedb_id": 4059154
+        "thumbnail": "https://image.tmdb.org/t/p/w500/39FVrya62LFArh2S5XaFRI1KF0Z.jpg"
       },
       {
         "id": "tt21942798:0:4",
         "title": "Twinkle Twinkle Little Star",
+        "released": "2022-11-17",
         "season": 0,
         "episode": 4,
-        "number": 4,
-        "released": "2022-11-17T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/0/4/w780.jpg",
-        "moviedb_id": 4059156
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rG4VSktanFCJOadJxEufp5eITAT.jpg"
       },
       {
         "id": "tt21942798:0:5",
         "title": "Interrupting Chicken Extended Theme Tune",
+        "released": "2022-11-17",
         "season": 0,
         "episode": 5,
-        "number": 5,
-        "released": "2022-11-17T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/0/5/w780.jpg",
-        "moviedb_id": 4059157
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jJsgDgJUaktBl2Tn9sAvjQCVoVh.jpg"
       },
       {
         "id": "tt21942798:1:1",
         "title": "Not So Bad Wolf / Chicken of the Sea",
+        "released": "2022-11-17",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-11-17T00:00:00.000Z",
         "overview": "Piper tries to save the Three Little Pigs from the Big Bad Wolf. When Terry Turtle hatches, Piper and friends help him get to Turtle Island.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/1/1/w780.jpg",
-        "moviedb_id": 3919790
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cY433KUnMZYD14O5zaiBbhW8Fgc.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:1:2",
         "title": "The Elephant of Surprise / The Chicken and the Egg",
+        "released": "2022-11-17",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-11-17T00:00:01.000Z",
         "overview": "Piper and the Three Billy Goats Gruff outsmart the Bridge Troll. The King's Knights help Piper put Humpty Dumpty back together again.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/1/2/w780.jpg",
-        "moviedb_id": 4059107
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6DGaliqnCPiErwjSSk4H8uJirYe.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:1:3",
         "title": "Hercul-easy / The Lion, the Mouse and the Chicken",
+        "released": "2022-11-17",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-11-17T00:00:02.000Z",
         "overview": "In Greece, Piper attempts to make Hercules' heroic journey easier. A lion with a thorn in his paw seeks Piper's help to outrun a helpful mouse.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/1/3/w780.jpg",
-        "moviedb_id": 4059109
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7EESQ3ohwxxnDzoMutUHM8y9i1a.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:1:4",
         "title": "Where's the Party? / Chicken Out West",
+        "released": "2022-11-17",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-11-17T00:00:03.000Z",
         "overview": "Piper, Aladdin, and Genie search for the perfect place to host an ice cream party. Piper joins the Pony Express for a cross-country adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/1/4/w780.jpg",
-        "moviedb_id": 4059111
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3oGddxKFfngWAsROHkykIsb38Y.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:1:5",
         "title": "Disco Chickens / Little Red and the Little Red Chicken",
+        "released": "2022-11-17",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-11-17T00:00:04.000Z",
         "overview": "At a disco roller rink, Piper investigates how Grandma and Grandpa met. Piper tries to warn Little Red Riding Hood about the Big Bad Wolf.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/1/5/w780.jpg",
-        "moviedb_id": 4059113
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lfiTDzSzs5Xu7dx1SNtH1adIMFE.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:1:6",
         "title": "Dawn of Wonder Chicken / The Chicken Who Cried Wolf",
+        "released": "2022-11-17",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-11-17T00:00:05.000Z",
         "overview": "Piper transforms into Wonder Chicken to save Chickenopolis. After a shepherd boy cries wolf, Piper helps him find his lost sheep.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/1/6/w780.jpg",
-        "moviedb_id": 4059115
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5ut9tAgfeaGxyijT3cmSde3Q0FS.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:1:7",
         "title": "Arizona Chickenstone and the Temple of the Troll / The Chicken and the Beanstalk",
+        "released": "2022-11-17",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-11-17T00:00:06.000Z",
         "overview": "As a world explorer, Piper rescues an artifact from a hidden jungle temple. Piper reimagines Jack and the Beanstalk from the Giant's perspective.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/1/7/w780.jpg",
-        "moviedb_id": 4059117
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h0KMmGQ7sIgPSJrwCz6DCsibWvg.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:1:8",
         "title": "Dr. Chickenstein / The Sorcerer's Thesaurus",
+        "released": "2022-11-17",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-11-17T00:00:07.000Z",
         "overview": "On Halloween, Piper writes a spooky monster story. Piper helps the Sorcerer's Apprentice use magic to defeat a four-headed dragon.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/1/8/w780.jpg",
-        "moviedb_id": 4059119
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a5fObDcY2szD6eRbqppxDI2MFeC.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:1:9",
         "title": "A Chicken Carol",
+        "released": "2022-12-01",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-12-01T00:00:00.000Z",
         "overview": "When Ebenezer Wolf decides to cancel the holidays, Piper teams up with the Three Little Pigs and some ghostly friends to change his mind.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/1/9/w780.jpg",
-        "moviedb_id": 4083067
+        "thumbnail": "https://image.tmdb.org/t/p/w500/of5KRVg41vyQw5qdkNwfwqlyF4d.jpg",
+        "runtime": 30
       },
       {
         "id": "tt21942798:2:1",
         "title": "Captain Claw's Clawsome Quest / Cinderella's Story",
+        "released": "2023-09-28",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-09-28T00:00:00.000Z",
         "overview": "Piper sets sail with a pirate crew to search for treasure. When a favorite book falls apart, Piper and friends try to piece it back together.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/2/1/w780.jpg",
-        "moviedb_id": 4730783
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4X7PKI2lQdvQaRWCIpS7uYSd25u.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:2:2",
         "title": "Funky Chicken / Hansel & Gretel and the Chicken",
+        "released": "2023-09-28",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-09-28T00:00:01.000Z",
         "overview": "Papa's friend shares his passion for hip-hop. Piper rewrites a time-honored tale to make it a little less spooky.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/2/2/w780.jpg",
-        "moviedb_id": 4749783
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fMOwSqHsZJwQ6ie6IvDOrxEfXN.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:2:3",
         "title": "Save the Stalk! / Why Did the Chicken Cross the Road?",
+        "released": "2023-09-28",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-09-28T00:00:02.000Z",
         "overview": "Grandpa encourages Piper to help a struggling storybook character. A friendly lion looks to Piper for guidance on how to be funny.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/2/3/w780.jpg",
-        "moviedb_id": 4749785
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ePYmEj6ttRt2Vn7W4j3FsBvVVYL.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:2:4",
         "title": "Mary Had a Little Chicken / The Princess, the Chicken, and the Pea",
+        "released": "2023-09-28",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-09-28T00:00:03.000Z",
         "overview": "Piper puts fun genre twists on a familiar favorite. When a royal athlete can't fall asleep, Piper leaps into action.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/2/4/w780.jpg",
-        "moviedb_id": 4749787
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yWz6ODWF7myABeZoSEaNCPHq5K2.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:2:5",
         "title": "The Magnificent Magician of the Mailbox / Once Upon a Chicken",
+        "released": "2023-09-28",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-09-28T00:00:04.000Z",
         "overview": "Theodore, Duckston, and Piper work together on an illustrated story. Mrs. Slothworth teaches the class about fairy-tale clichés.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/2/5/w780.jpg",
-        "moviedb_id": 4749789
+        "thumbnail": "https://image.tmdb.org/t/p/w500/llJnVNAqlC1IctUHHowLPFpEQTa.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:2:6",
         "title": "The Royal Rollercoaster / Clucky Sinclair and the Three Bears",
+        "released": "2023-09-28",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-09-28T00:00:05.000Z",
         "overview": "Piper and friends help the King build an exciting new ride. Hoping to solve a mystery, Piper transforms into a detective.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/2/6/w780.jpg",
-        "moviedb_id": 4749791
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p6ZW5mjMLtH8RMk7pkeoRNa37LY.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:2:7",
         "title": "Wonder Chicken Returns / Professor Goose Visits",
+        "released": "2023-09-28",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-09-28T00:00:06.000Z",
         "overview": "Grandma teaches a valuable lesson as Piper suits up for a superhero mission. A popular author sparks creativity for Mrs. Slothworth's class.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/2/7/w780.jpg",
-        "moviedb_id": 4749793
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sza0GtfLWX5nJQAUqiJRWimK52M.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942798:2:8",
         "title": "Starting from Scratch / Snow White's Seven",
+        "released": "2023-09-28",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-09-28T00:00:07.000Z",
         "overview": "Benjamin asks Piper to create an original story. Piper meets new friends while trying to unlock the gates of the royal kingdom.",
-        "thumbnail": "https://episodes.metahub.space/tt21942798/2/8/w780.jpg",
-        "moviedb_id": 4749795
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d53YeHE2D0f3nWORhPUSLjj05Mx.jpg",
+        "runtime": 23
       }
     ]
   }

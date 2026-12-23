@@ -17,6 +17,147 @@
     "imdb_id": null,
     "imdb": null,
     "tmdb_id": "154925",
-    "tvdb_id": "340503"
+    "tvdb_id": "340503",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2016-08-26",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2017-03-17",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2017-10-07",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2018-03-17",
+        "episode_count": 1,
+        "poster_path": "/ww4wNGRB5me06VPkFD9cNCfXuAG.jpg"
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2018-10-12",
+        "episode_count": 1,
+        "poster_path": "/vMiPyVfSbuxQquBjSnsapazdKgr.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3433716,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2016-08-26",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3433718,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2017-03-17",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3433719,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2017-10-07",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3433720,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2018-03-17",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3433721,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2018-10-12",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
+    "videos": [
+      {
+        "id": "tmdb:154925:1:1",
+        "title": "Episode 1",
+        "released": "2016-08-26",
+        "season": 1,
+        "episode": 1,
+        "runtime": 15
+      },
+      {
+        "id": "tmdb:154925:2:1",
+        "title": "Episode 1",
+        "released": "2017-03-17",
+        "season": 2,
+        "episode": 1,
+        "runtime": 15
+      },
+      {
+        "id": "tmdb:154925:3:1",
+        "title": "Episode 1",
+        "released": "2017-10-07",
+        "season": 3,
+        "episode": 1,
+        "runtime": 15
+      },
+      {
+        "id": "tmdb:154925:4:1",
+        "title": "Episode 1",
+        "released": "2018-03-17",
+        "season": 4,
+        "episode": 1,
+        "runtime": 15
+      },
+      {
+        "id": "tmdb:154925:5:1",
+        "title": "Episode 1",
+        "released": "2018-10-12",
+        "season": 5,
+        "episode": 1,
+        "runtime": 15
+      }
+    ]
   }
 }

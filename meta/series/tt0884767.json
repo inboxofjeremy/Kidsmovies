@@ -16,215 +16,395 @@
     "imdb": "tt0884767",
     "tmdb_id": "28127",
     "tvdb_id": "320124",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1984-11-07",
+        "episode_count": 7,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1986-01-14",
+        "episode_count": 6,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "1987-02-25",
+        "episode_count": 6,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 703004,
+        "name": "Series 1, Episode 1",
+        "overview": "",
+        "air_date": "1984-11-07",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703005,
+        "name": "Series 1, Episode 2",
+        "overview": "",
+        "air_date": "1984-11-14",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703006,
+        "name": "Series 1, Episode 3",
+        "overview": "",
+        "air_date": "1984-11-21",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703007,
+        "name": "Series 1, Episode 4",
+        "overview": "",
+        "air_date": "1984-11-28",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703008,
+        "name": "Series 1, Episode 5",
+        "overview": "",
+        "air_date": "1984-12-05",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703009,
+        "name": "Series 1, Episode 6",
+        "overview": "",
+        "air_date": "1984-12-12",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703010,
+        "name": "Series 1, Episode 7",
+        "overview": "",
+        "air_date": "1984-12-19",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703011,
+        "name": "Series 2, Episode 1",
+        "overview": "",
+        "air_date": "1986-01-14",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703012,
+        "name": "Series 2, Episode 2",
+        "overview": "",
+        "air_date": "1986-01-21",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703013,
+        "name": "Series 2, Episode 3",
+        "overview": "",
+        "air_date": "1986-01-28",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703014,
+        "name": "Series 2, Episode 4",
+        "overview": "",
+        "air_date": "1986-02-04",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703015,
+        "name": "Series 2, Episode 5",
+        "overview": "",
+        "air_date": "1986-02-11",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703016,
+        "name": "Series 2, Episode 6",
+        "overview": "",
+        "air_date": "1986-02-18",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703017,
+        "name": "Series 3, Episode 1",
+        "overview": "",
+        "air_date": "1987-02-25",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703018,
+        "name": "Series 3, Episode 2",
+        "overview": "",
+        "air_date": "1987-03-04",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703019,
+        "name": "Series 3, Episode 3",
+        "overview": "",
+        "air_date": "1987-03-11",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703020,
+        "name": "Series 3, Episode 4",
+        "overview": "",
+        "air_date": "1987-03-18",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703021,
+        "name": "Series 3, Episode 5",
+        "overview": "",
+        "air_date": "1987-03-25",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 703022,
+        "name": "Series 3, Episode 6",
+        "overview": "",
+        "air_date": "1987-04-01",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0884767:1:1",
         "title": "Series 1, Episode 1",
+        "released": "1984-11-07",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1984-11-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/1/1/w780.jpg",
-        "moviedb_id": 703004
+        "runtime": 25
       },
       {
         "id": "tt0884767:1:2",
         "title": "Series 1, Episode 2",
+        "released": "1984-11-14",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1984-11-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/1/2/w780.jpg",
-        "moviedb_id": 703005
+        "runtime": 25
       },
       {
         "id": "tt0884767:1:3",
         "title": "Series 1, Episode 3",
+        "released": "1984-11-21",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1984-11-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/1/3/w780.jpg",
-        "moviedb_id": 703006
+        "runtime": 25
       },
       {
         "id": "tt0884767:1:4",
         "title": "Series 1, Episode 4",
+        "released": "1984-11-28",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1984-11-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/1/4/w780.jpg",
-        "moviedb_id": 703007
+        "runtime": 25
       },
       {
         "id": "tt0884767:1:5",
         "title": "Series 1, Episode 5",
+        "released": "1984-12-05",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1984-12-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/1/5/w780.jpg",
-        "moviedb_id": 703008
+        "runtime": 25
       },
       {
         "id": "tt0884767:1:6",
         "title": "Series 1, Episode 6",
+        "released": "1984-12-12",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1984-12-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/1/6/w780.jpg",
-        "moviedb_id": 703009
+        "runtime": 25
       },
       {
         "id": "tt0884767:1:7",
         "title": "Series 1, Episode 7",
+        "released": "1984-12-19",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1984-12-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/1/7/w780.jpg",
-        "moviedb_id": 703010
+        "runtime": 25
       },
       {
         "id": "tt0884767:2:1",
         "title": "Series 2, Episode 1",
+        "released": "1986-01-14",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1986-01-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/2/1/w780.jpg",
-        "moviedb_id": 703011
+        "runtime": 25
       },
       {
         "id": "tt0884767:2:2",
         "title": "Series 2, Episode 2",
+        "released": "1986-01-21",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1986-01-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/2/2/w780.jpg",
-        "moviedb_id": 703012
+        "runtime": 25
       },
       {
         "id": "tt0884767:2:3",
         "title": "Series 2, Episode 3",
+        "released": "1986-01-28",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1986-01-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/2/3/w780.jpg",
-        "moviedb_id": 703013
+        "runtime": 25
       },
       {
         "id": "tt0884767:2:4",
         "title": "Series 2, Episode 4",
+        "released": "1986-02-04",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1986-02-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/2/4/w780.jpg",
-        "moviedb_id": 703014
+        "runtime": 25
       },
       {
         "id": "tt0884767:2:5",
         "title": "Series 2, Episode 5",
+        "released": "1986-02-11",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1986-02-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/2/5/w780.jpg",
-        "moviedb_id": 703015
+        "runtime": 25
       },
       {
         "id": "tt0884767:2:6",
         "title": "Series 2, Episode 6",
+        "released": "1986-02-18",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1986-02-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/2/6/w780.jpg",
-        "moviedb_id": 703016
+        "runtime": 25
       },
       {
         "id": "tt0884767:3:1",
         "title": "Series 3, Episode 1",
+        "released": "1987-02-25",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "1987-02-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/3/1/w780.jpg",
-        "moviedb_id": 703017
+        "runtime": 25
       },
       {
         "id": "tt0884767:3:2",
         "title": "Series 3, Episode 2",
+        "released": "1987-03-04",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "1987-03-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/3/2/w780.jpg",
-        "moviedb_id": 703018
+        "runtime": 25
       },
       {
         "id": "tt0884767:3:3",
         "title": "Series 3, Episode 3",
+        "released": "1987-03-11",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "1987-03-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/3/3/w780.jpg",
-        "moviedb_id": 703019
+        "runtime": 25
       },
       {
         "id": "tt0884767:3:4",
         "title": "Series 3, Episode 4",
+        "released": "1987-03-18",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "1987-03-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/3/4/w780.jpg",
-        "moviedb_id": 703020
+        "runtime": 25
       },
       {
         "id": "tt0884767:3:5",
         "title": "Series 3, Episode 5",
+        "released": "1987-03-25",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "1987-03-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/3/5/w780.jpg",
-        "moviedb_id": 703021
+        "runtime": 25
       },
       {
         "id": "tt0884767:3:6",
         "title": "Series 3, Episode 6",
+        "released": "1987-04-01",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "1987-04-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0884767/3/6/w780.jpg",
-        "moviedb_id": 703022
+        "runtime": 25
       }
     ]
   }

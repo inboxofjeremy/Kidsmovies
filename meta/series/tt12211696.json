@@ -17,237 +17,468 @@
     "imdb": "tt12211696",
     "tmdb_id": "130688",
     "tvdb_id": "408977",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Half shark, half dog with a big heart and a belly full of fish sticks! Together, Sharkdog and his human pal Max can take on any silly or messy adventure.",
+        "air_date": "2021-09-03",
+        "episode_count": 7,
+        "poster_path": "/bRqEPv6rI0KCnvbtS2G7aC3K1Vt.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Sharkdog's no longer a secret, but that doesn't keep Max and the rest of the Sharkpack away from more hijinks with tons of heart — and lots of clean up!",
+        "air_date": "2022-06-30",
+        "episode_count": 7,
+        "poster_path": "/nR8SdwPb4usVJrr1d79Huj9xYwS.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "Sharkdog loves being a part of Max's family, but he wonders if there are more Sharkdogs out there like him  — and goes on a wild adventure to find out!",
+        "air_date": "2023-04-27",
+        "episode_count": 7,
+        "poster_path": "/5MJRsEQ7oUByZbSpIZZtvkg5BrG.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3113212,
+        "name": "Fins in the Water / Home Sweet Sharkdog / Unfetch",
+        "overview": "Max meets Sharkdog and finds a new best friend. / Sharkdog's a handful — how will Max keep him a secret? / Sharkdog fetches the wrong things around town.",
+        "air_date": "2021-09-03",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": "/vkF1FiqEO7jvGgiCHppZmQ8Phxu.jpg",
+        "vote_average": 8.2
+      },
+      {
+        "id": 3179694,
+        "name": "Sharkdoghouse / Sharkdog Digs In / The Great Shark Hunter",
+        "overview": "Max calls for back-up from best pals Olivia and Royce. / Sharkdog digs out the moles in Max’s dad’s garden. / Barb Quigley snatches Sharkdog at sea.",
+        "air_date": "2021-09-03",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": "/9mGebknYTUOc2UMFz1VCtPvKDf7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3179697,
+        "name": "Sharks Sharks Sharks / Sharkdog Home Alone / My Fair Sharkdog",
+        "overview": "Sharkdog’s the star of the Fisher family’s favorite show. / Sharkdog makes a mess when he's home alone. / Jealous Dennis challenges Max to a doggy contest.",
+        "air_date": "2021-09-03",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": "/71pEJlf9k1LB3wEgoNmvVZHc5mr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3179800,
+        "name": "Shark Marks the Spot / The Fishers Go Fishing / Hide-and-Go-Shark",
+        "overview": "Max, Royce and Sharkdog hunt for pirate treasure. / Sharkdog shakes a great white shark away from the Fishers. / Sharkdog spooks the fish at the aquarium.",
+        "air_date": "2021-09-03",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": "/m9HSCuzx8IU1coB0mgQsyTKV6HX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3179808,
+        "name": "Green Around the Gills / A Storm in Foggy Springs / Poots and Vegetables",
+        "overview": "Sharkdog fakes a cold to keep Max from a camping trip. / A storm makes Sharkdog camouflage on cue. / Sharkdog’s new favorite snack is Brussels sprouts.",
+        "air_date": "2021-09-03",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": "/j78ssHwpFtJyFxE5d7KmNuKLNVX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3179812,
+        "name": "Return of the Nightwalker / Dennis Drones On / The Sharkdogsitter",
+        "overview": "Sharkdog stops Max from sleepwalking into the ocean. / Max keeps busy to buy a fancy drone for Ollie’s birthday. / Ollie has a hard time handling Sharkdog.",
+        "air_date": "2021-09-03",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": "/ePbXz8AYpTOWRLC2mkJSAAlAHyr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3179815,
+        "name": "Fish Fiesta Freakout / Sharkdog, Family",
+        "overview": "Capt. Quigley, Dennis and Mr. Heubel team up to catch Sharkdog at the carnival. / Max comes to the rescue when loyal friend Sharkdog gets in trouble.",
+        "air_date": "2021-09-03",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 18,
+        "still_path": "/6G9720lj0KHeyzrVhYrMGn4q1t1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3804453,
+        "name": "The Sharkdog Days of Summer / No Fishes in This School / Going Wild",
+        "overview": "",
+        "air_date": "2022-06-30",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": "/sEXFjeuOzirP803rVgXFQS2qnh5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3804456,
+        "name": "A Not So Grand Opening / The Fast and the Fishy / The Big Picture",
+        "overview": "",
+        "air_date": "2022-06-30",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/uKrZWWJJizlH8J2mPNsfM0GZuzh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3804459,
+        "name": "Air Sharkdog / Sick as a Sharkdog / The Sharkdog Scoop",
+        "overview": "",
+        "air_date": "2022-06-30",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/svijyq44XqSlW6S0SJFjoR9pjlk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3804462,
+        "name": "The Party Animal / Working Like a Sharkdog / Sharkdog's Get Talent",
+        "overview": "",
+        "air_date": "2022-06-30",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/1IRqh26QunWdSlZGV4wimUJ5d6W.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3804465,
+        "name": "Meteor Madness / Pest Friends Forever / Sleeping Like a Baby",
+        "overview": "",
+        "air_date": "2022-06-30",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/nAOVFh9QKGic51xYqeZYKQ1WPGS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3804468,
+        "name": "Ceviche for Dinner / Surf's Up, Sharkdog! / A Star Fish Is Born",
+        "overview": "",
+        "air_date": "2022-06-30",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/fJEqNDA88SFg3Q7PbfRlC3grNd0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3804471,
+        "name": "Sharknapped / Sharkdog Makes a Splash",
+        "overview": "",
+        "air_date": "2022-06-30",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 17,
+        "still_path": "/9PzeXQijIqTbOkHh4BpWViPAcTZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4394567,
+        "name": "Sharks, Dogs and Sharkdogs / Sharkdoggy Day / Fins That Go Bump in the Night",
+        "overview": "Sharkdog spends the day on his own. / Barb and Sharkdog search for a secret map. / The boys get spooked after watching a scary movie at a sleepover.",
+        "air_date": "2023-04-27",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/5lt1BHPKEtBTzUoMjYXbpaioj0u.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4394573,
+        "name": "Gnome Is Where the Art Is / News Hounds / Sharkdog vs. Sharkdog",
+        "overview": "Sharkdog tries to help Mr. Heubel win an art contest. / Max and Sharkdog accidentally delete Mom's news report. / Mia gets a new favorite Sharkdog.",
+        "air_date": "2023-04-27",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/i9uUBomLw0cmbmrHNbke62tHXwA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4394577,
+        "name": "All Mapped Out / Sharkdog on Ice / How Barb Got Her Groove Back",
+        "overview": "The Sharkpack tries to decode a secret map. / Ollie needs to learn how to ice skate... and fast! / Barb is too scared to sail in the cold weather.",
+        "air_date": "2023-04-27",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/mlem7TmCcqVDS1kcThpsRWOHWZs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4394581,
+        "name": "Stranger Fins / Sharkdog and Mia's Eggcellent Adventure / Snow Way Out",
+        "overview": "The Sharkpack arrives on the secret island to search for more Sharkdogs. / Mia brings a mysterious egg to school. / A Sharkpup crashes Mom's spa day.",
+        "air_date": "2023-04-27",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/dxkVf7Cm1mZJbBJULQHaVclMXhj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4394586,
+        "name": "School of Sharkpups / How to Train Your Sharkpups / Sharkbites and Pupcakes",
+        "overview": "The Sharkpups get loose in Max's school. / Max and Sharkdog compete to see who's a better Sharkpup trainer. / Max bets Dennis he can sell more dog treats.",
+        "air_date": "2023-04-27",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/tm7sosdISlMGy5K3h0qOWFuhX8O.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4394591,
+        "name": "Puptown Funk / Pup, Pup and Away / Sharks on a Boat",
+        "overview": "What's causing the pups to go into Sharkmode? / The Sharkpups are running wild in Foggy Springs! / Barb and Dad help the Sharkpack wrangle the Sharkpups.",
+        "air_date": "2023-04-27",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/3Pqgxp8zfc20pRN4aSxh7hSzCUm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4394595,
+        "name": "Return to the Island",
+        "overview": "The Sharkpack, Barb and Dad embark on an exciting adventure to return the Sharkpups to their island. But will the team make it home in one piece?",
+        "air_date": "2023-04-27",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 17,
+        "still_path": "/jRAVTTNbYfJxMu3un4aZELIrWj2.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt12211696:1:1",
         "title": "Fins in the Water / Home Sweet Sharkdog / Unfetch",
+        "released": "2021-09-03",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-09-03T00:00:00.000Z",
         "overview": "Max meets Sharkdog and finds a new best friend. / Sharkdog's a handful — how will Max keep him a secret? / Sharkdog fetches the wrong things around town.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/1/1/w780.jpg",
-        "moviedb_id": 3113212
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vkF1FiqEO7jvGgiCHppZmQ8Phxu.jpg",
+        "runtime": 25
       },
       {
         "id": "tt12211696:1:2",
         "title": "Sharkdoghouse / Sharkdog Digs In / The Great Shark Hunter",
+        "released": "2021-09-03",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-09-03T00:00:01.000Z",
         "overview": "Max calls for back-up from best pals Olivia and Royce. / Sharkdog digs out the moles in Max’s dad’s garden. / Barb Quigley snatches Sharkdog at sea.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/1/2/w780.jpg",
-        "moviedb_id": 3179694
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9mGebknYTUOc2UMFz1VCtPvKDf7.jpg",
+        "runtime": 25
       },
       {
         "id": "tt12211696:1:3",
         "title": "Sharks Sharks Sharks / Sharkdog Home Alone / My Fair Sharkdog",
+        "released": "2021-09-03",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2021-09-03T00:00:02.000Z",
         "overview": "Sharkdog’s the star of the Fisher family’s favorite show. / Sharkdog makes a mess when he's home alone. / Jealous Dennis challenges Max to a doggy contest.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/1/3/w780.jpg",
-        "moviedb_id": 3179697
+        "thumbnail": "https://image.tmdb.org/t/p/w500/71pEJlf9k1LB3wEgoNmvVZHc5mr.jpg",
+        "runtime": 25
       },
       {
         "id": "tt12211696:1:4",
         "title": "Shark Marks the Spot / The Fishers Go Fishing / Hide-and-Go-Shark",
+        "released": "2021-09-03",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2021-09-03T00:00:03.000Z",
         "overview": "Max, Royce and Sharkdog hunt for pirate treasure. / Sharkdog shakes a great white shark away from the Fishers. / Sharkdog spooks the fish at the aquarium.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/1/4/w780.jpg",
-        "moviedb_id": 3179800
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m9HSCuzx8IU1coB0mgQsyTKV6HX.jpg",
+        "runtime": 25
       },
       {
         "id": "tt12211696:1:5",
         "title": "Green Around the Gills / A Storm in Foggy Springs / Poots and Vegetables",
+        "released": "2021-09-03",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2021-09-03T00:00:04.000Z",
         "overview": "Sharkdog fakes a cold to keep Max from a camping trip. / A storm makes Sharkdog camouflage on cue. / Sharkdog’s new favorite snack is Brussels sprouts.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/1/5/w780.jpg",
-        "moviedb_id": 3179808
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j78ssHwpFtJyFxE5d7KmNuKLNVX.jpg",
+        "runtime": 25
       },
       {
         "id": "tt12211696:1:6",
         "title": "Return of the Nightwalker / Dennis Drones On / The Sharkdogsitter",
+        "released": "2021-09-03",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2021-09-03T00:00:05.000Z",
         "overview": "Sharkdog stops Max from sleepwalking into the ocean. / Max keeps busy to buy a fancy drone for Ollie’s birthday. / Ollie has a hard time handling Sharkdog.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/1/6/w780.jpg",
-        "moviedb_id": 3179812
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ePbXz8AYpTOWRLC2mkJSAAlAHyr.jpg",
+        "runtime": 25
       },
       {
         "id": "tt12211696:1:7",
         "title": "Fish Fiesta Freakout / Sharkdog, Family",
+        "released": "2021-09-03",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2021-09-03T00:00:06.000Z",
         "overview": "Capt. Quigley, Dennis and Mr. Heubel team up to catch Sharkdog at the carnival. / Max comes to the rescue when loyal friend Sharkdog gets in trouble.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/1/7/w780.jpg",
-        "moviedb_id": 3179815
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6G9720lj0KHeyzrVhYrMGn4q1t1.jpg",
+        "runtime": 18
       },
       {
         "id": "tt12211696:2:1",
         "title": "The Sharkdog Days of Summer / No Fishes in This School / Going Wild",
+        "released": "2022-06-30",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-06-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/2/1/w780.jpg",
-        "moviedb_id": 3804453
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sEXFjeuOzirP803rVgXFQS2qnh5.jpg",
+        "runtime": 25
       },
       {
         "id": "tt12211696:2:2",
         "title": "A Not So Grand Opening / The Fast and the Fishy / The Big Picture",
+        "released": "2022-06-30",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-06-30T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/2/2/w780.jpg",
-        "moviedb_id": 3804456
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uKrZWWJJizlH8J2mPNsfM0GZuzh.jpg",
+        "runtime": 24
       },
       {
         "id": "tt12211696:2:3",
         "title": "Air Sharkdog / Sick as a Sharkdog / The Sharkdog Scoop",
+        "released": "2022-06-30",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-06-30T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/2/3/w780.jpg",
-        "moviedb_id": 3804459
+        "thumbnail": "https://image.tmdb.org/t/p/w500/svijyq44XqSlW6S0SJFjoR9pjlk.jpg",
+        "runtime": 24
       },
       {
         "id": "tt12211696:2:4",
         "title": "The Party Animal / Working Like a Sharkdog / Sharkdog's Get Talent",
+        "released": "2022-06-30",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-06-30T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/2/4/w780.jpg",
-        "moviedb_id": 3804462
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1IRqh26QunWdSlZGV4wimUJ5d6W.jpg",
+        "runtime": 24
       },
       {
         "id": "tt12211696:2:5",
         "title": "Meteor Madness / Pest Friends Forever / Sleeping Like a Baby",
+        "released": "2022-06-30",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-06-30T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/2/5/w780.jpg",
-        "moviedb_id": 3804465
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nAOVFh9QKGic51xYqeZYKQ1WPGS.jpg",
+        "runtime": 24
       },
       {
         "id": "tt12211696:2:6",
         "title": "Ceviche for Dinner / Surf's Up, Sharkdog! / A Star Fish Is Born",
+        "released": "2022-06-30",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-06-30T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/2/6/w780.jpg",
-        "moviedb_id": 3804468
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fJEqNDA88SFg3Q7PbfRlC3grNd0.jpg",
+        "runtime": 24
       },
       {
         "id": "tt12211696:2:7",
         "title": "Sharknapped / Sharkdog Makes a Splash",
+        "released": "2022-06-30",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-06-30T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/2/7/w780.jpg",
-        "moviedb_id": 3804471
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9PzeXQijIqTbOkHh4BpWViPAcTZ.jpg",
+        "runtime": 17
       },
       {
         "id": "tt12211696:3:1",
         "title": "Sharks, Dogs and Sharkdogs / Sharkdoggy Day / Fins That Go Bump in the Night",
+        "released": "2023-04-27",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2023-04-27T00:00:00.000Z",
         "overview": "Sharkdog spends the day on his own. / Barb and Sharkdog search for a secret map. / The boys get spooked after watching a scary movie at a sleepover.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/3/1/w780.jpg",
-        "moviedb_id": 4394567
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5lt1BHPKEtBTzUoMjYXbpaioj0u.jpg",
+        "runtime": 24
       },
       {
         "id": "tt12211696:3:2",
         "title": "Gnome Is Where the Art Is / News Hounds / Sharkdog vs. Sharkdog",
+        "released": "2023-04-27",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2023-04-27T00:00:01.000Z",
         "overview": "Sharkdog tries to help Mr. Heubel win an art contest. / Max and Sharkdog accidentally delete Mom's news report. / Mia gets a new favorite Sharkdog.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/3/2/w780.jpg",
-        "moviedb_id": 4394573
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i9uUBomLw0cmbmrHNbke62tHXwA.jpg",
+        "runtime": 24
       },
       {
         "id": "tt12211696:3:3",
         "title": "All Mapped Out / Sharkdog on Ice / How Barb Got Her Groove Back",
+        "released": "2023-04-27",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2023-04-27T00:00:02.000Z",
         "overview": "The Sharkpack tries to decode a secret map. / Ollie needs to learn how to ice skate... and fast! / Barb is too scared to sail in the cold weather.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/3/3/w780.jpg",
-        "moviedb_id": 4394577
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mlem7TmCcqVDS1kcThpsRWOHWZs.jpg",
+        "runtime": 24
       },
       {
         "id": "tt12211696:3:4",
         "title": "Stranger Fins / Sharkdog and Mia's Eggcellent Adventure / Snow Way Out",
+        "released": "2023-04-27",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2023-04-27T00:00:03.000Z",
         "overview": "The Sharkpack arrives on the secret island to search for more Sharkdogs. / Mia brings a mysterious egg to school. / A Sharkpup crashes Mom's spa day.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/3/4/w780.jpg",
-        "moviedb_id": 4394581
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dxkVf7Cm1mZJbBJULQHaVclMXhj.jpg",
+        "runtime": 24
       },
       {
         "id": "tt12211696:3:5",
         "title": "School of Sharkpups / How to Train Your Sharkpups / Sharkbites and Pupcakes",
+        "released": "2023-04-27",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2023-04-27T00:00:04.000Z",
         "overview": "The Sharkpups get loose in Max's school. / Max and Sharkdog compete to see who's a better Sharkpup trainer. / Max bets Dennis he can sell more dog treats.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/3/5/w780.jpg",
-        "moviedb_id": 4394586
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tm7sosdISlMGy5K3h0qOWFuhX8O.jpg",
+        "runtime": 24
       },
       {
         "id": "tt12211696:3:6",
         "title": "Puptown Funk / Pup, Pup and Away / Sharks on a Boat",
+        "released": "2023-04-27",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2023-04-27T00:00:05.000Z",
         "overview": "What's causing the pups to go into Sharkmode? / The Sharkpups are running wild in Foggy Springs! / Barb and Dad help the Sharkpack wrangle the Sharkpups.",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/3/6/w780.jpg",
-        "moviedb_id": 4394591
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3Pqgxp8zfc20pRN4aSxh7hSzCUm.jpg",
+        "runtime": 24
       },
       {
         "id": "tt12211696:3:7",
         "title": "Return to the Island",
+        "released": "2023-04-27",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2023-04-27T00:00:06.000Z",
         "overview": "The Sharkpack, Barb and Dad embark on an exciting adventure to return the Sharkpups to their island. But will the team make it home in one piece?",
-        "thumbnail": "https://episodes.metahub.space/tt12211696/3/7/w780.jpg",
-        "moviedb_id": 4394595
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jRAVTTNbYfJxMu3un4aZELIrWj2.jpg",
+        "runtime": 17
       }
     ]
   }

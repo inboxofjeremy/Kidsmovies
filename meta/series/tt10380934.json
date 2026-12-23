@@ -15,171 +15,341 @@
     "imdb": "tt10380934",
     "tmdb_id": "99517",
     "tvdb_id": "376599",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2020-12-09",
+        "episode_count": 1,
+        "poster_path": "/nm7RplnxPOcW4ymoY38fTNwOVQf.jpg"
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-02-17",
+        "episode_count": 14,
+        "poster_path": "/25ODCBX6QMf0yj8CKgDwWw46k2X.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4063675,
+        "name": "The True Meaning of Christmas Togetherness Funtime",
+        "overview": "A holiday gathering takes a strange turn when Ashley bumps her head and gets a glimpse of her near-distant future with Tío Victor, Tad, Stick, and Brooke.",
+        "air_date": "2020-12-09",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 29,
+        "still_path": "/wzgijhbwMRJ5r3zXvFpfgYMzS5s.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2167443,
+        "name": "Breath Mint",
+        "overview": "Ashley’s journey begins as she settles in with Tío Victor, reconnects with an old friend and attempts to dabble in romance — for better or worse.",
+        "air_date": "2020-02-17",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 28,
+        "still_path": "/hkPsJzWpYUBZSvLxhc53wiLKF70.jpg",
+        "vote_average": 6.5
+      },
+      {
+        "id": 2167483,
+        "name": "Spin, Doctor",
+        "overview": "Brooke invites Ashley to a girls’ night full of gossip, glamour … and occasional panic. Elsewhere, Tío Victor recruits Stick for an impromptu mission.",
+        "air_date": "2020-02-17",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 27,
+        "still_path": "/6OtbWtLfbJoPnBoDGyOwC6bLLoP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2167485,
+        "name": "Haptics",
+        "overview": "On the heels of fresh heartache, Ashley looks to Brooke for guidance, Tío Victor struggles with his words and Stick lends a helping hand.",
+        "air_date": "2020-02-17",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": "/pxgJh2efWcrKkAqT3e625BHgf02.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2167487,
+        "name": "The Search for Intelligent Life",
+        "overview": "Stick searches for an out after Tad volunteers to be his Quiz Bowl partner. Meanwhile, Tío Victor takes an interest in one of Ashley's mentors.",
+        "air_date": "2020-02-17",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 27,
+        "still_path": "/zi4WYjfsQV03D9u9lk8ZdzACFFM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2167489,
+        "name": "No Scientific Basis Whatsoever",
+        "overview": "Tío Victor works on his image for a Sports Illustrated interview. Stick shares some peculiar research. Ashley grapples with her feelings for Tad.",
+        "air_date": "2020-02-17",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 28,
+        "still_path": "/8XuTpgTCNJSVJSc77SDU1UeCFf4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2167491,
+        "name": "Me Caes Bien",
+        "overview": "After Brooke fails to show support, Ashley forges a new bond. Victor and Ava make a secret plan. Stick’s feelings become a topic of discussion.",
+        "air_date": "2020-02-17",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 28,
+        "still_path": "/fBzO4WPBENZymxVYap46uRvXGPm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2167493,
+        "name": "Hasta La Vista, Baby",
+        "overview": "As Tad battles a mysterious injury, Victor preps for Ava’s next chapter. Stick agrees to help Brooke with a project — and Ashley’s feelings evolve.",
+        "air_date": "2020-02-17",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 29,
+        "still_path": "/dOdiLRLZ0zNDRuGR9sI9M3ikHvu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2167495,
+        "name": "Go to a High School Dance",
+        "overview": "Ashley indulges in glitz and glam when she attends the Fall Ball dance. But who will be her date? Elsewhere, Victor revisits an old passion.",
+        "air_date": "2020-02-17",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 34,
+        "still_path": "/uUEh4HNcUKneJFIeKQFoPkGWEXA.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2392701,
+        "name": "In Tad We Trust",
+        "overview": "After a sweet night of surprises, Ashley attempts to find a new normal with Tad … and Bella. Elsewhere, Stick struggles with Brooke's big plans.",
+        "air_date": "2020-07-20",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 27,
+        "still_path": "/gtlS7iIIQhqfqcQQvC3mnaotGfH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2392702,
+        "name": "Failure Is Not an Option",
+        "overview": "In hopes of joining a JPL mission, Ashley presents Ichabod, her new robot. Brooke revamps her fashion T-shirt line. Tío Victor stirs up drama.",
+        "air_date": "2020-07-20",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 29,
+        "still_path": "/sD7e77GRyMYPAT87L5KIKVuRu4Q.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2392703,
+        "name": "Unintended Consequences",
+        "overview": "Tío reignites an old feud with NFL legend Terrell Owens. Brooke finds a new passion. Ashley and Tad have a dazzling — and disastrous — date night.",
+        "air_date": "2020-07-20",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 29,
+        "still_path": "/vwYvj3dij1hvbyVEXG533rKp3Ol.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2392704,
+        "name": "Count Me In",
+        "overview": "After Tad’s tumble, Ashley plays caretaker and grapples with a guilty secret. Stick perfects his fancy footwork for school musical auditions.",
+        "air_date": "2020-07-20",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 28,
+        "still_path": "/xmPkiKdPT0PK8Vtn2ateI9k6VIi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2392705,
+        "name": "Rewriting Girl Code",
+        "overview": "The musical cast list is officially posted — and full of surprises for Brooke, Tad and Stick. Elsewhere, Tío Victor meets his new office mate.",
+        "air_date": "2020-07-20",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 28,
+        "still_path": "/hzo06pgmqEeUNSCTnlmZjM9VK5j.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2392706,
+        "name": "Another Trip Around the Sun",
+        "overview": "It’s Ashley’s 16th birthday! But a last-minute musical dilemma leaves her feeling less than festive. Can an unexpected twist turn the day around?",
+        "air_date": "2020-07-20",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 31,
+        "still_path": "/58Q7IxrvURH3KVGZ7W3FTQFl7xu.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10380934:0:1",
         "title": "The True Meaning of Christmas Togetherness Funtime",
+        "released": "2020-12-09",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2020-12-09T00:00:00.000Z",
         "overview": "A holiday gathering takes a strange turn when Ashley bumps her head and gets a glimpse of her near-distant future with Tío Victor, Tad, Stick, and Brooke.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/0/1/w780.jpg",
-        "moviedb_id": 4063675
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wzgijhbwMRJ5r3zXvFpfgYMzS5s.jpg",
+        "runtime": 29
       },
       {
         "id": "tt10380934:1:1",
         "title": "Breath Mint",
+        "released": "2020-02-17",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-02-17T00:00:00.000Z",
         "overview": "Ashley’s journey begins as she settles in with Tío Victor, reconnects with an old friend and attempts to dabble in romance — for better or worse.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/1/w780.jpg",
-        "moviedb_id": 2167443
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hkPsJzWpYUBZSvLxhc53wiLKF70.jpg",
+        "runtime": 28
       },
       {
         "id": "tt10380934:1:2",
         "title": "Spin, Doctor",
+        "released": "2020-02-17",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-02-17T00:00:01.000Z",
         "overview": "Brooke invites Ashley to a girls’ night full of gossip, glamour … and occasional panic. Elsewhere, Tío Victor recruits Stick for an impromptu mission.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/2/w780.jpg",
-        "moviedb_id": 2167483
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6OtbWtLfbJoPnBoDGyOwC6bLLoP.jpg",
+        "runtime": 27
       },
       {
         "id": "tt10380934:1:3",
         "title": "Haptics",
+        "released": "2020-02-17",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-02-17T00:00:02.000Z",
         "overview": "On the heels of fresh heartache, Ashley looks to Brooke for guidance, Tío Victor struggles with his words and Stick lends a helping hand.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/3/w780.jpg",
-        "moviedb_id": 2167485
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pxgJh2efWcrKkAqT3e625BHgf02.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10380934:1:4",
         "title": "The Search for Intelligent Life",
+        "released": "2020-02-17",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-02-17T00:00:03.000Z",
         "overview": "Stick searches for an out after Tad volunteers to be his Quiz Bowl partner. Meanwhile, Tío Victor takes an interest in one of Ashley's mentors.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/4/w780.jpg",
-        "moviedb_id": 2167487
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zi4WYjfsQV03D9u9lk8ZdzACFFM.jpg",
+        "runtime": 27
       },
       {
         "id": "tt10380934:1:5",
         "title": "No Scientific Basis Whatsoever",
+        "released": "2020-02-17",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-02-17T00:00:04.000Z",
         "overview": "Tío Victor works on his image for a Sports Illustrated interview. Stick shares some peculiar research. Ashley grapples with her feelings for Tad.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/5/w780.jpg",
-        "moviedb_id": 2167489
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8XuTpgTCNJSVJSc77SDU1UeCFf4.jpg",
+        "runtime": 28
       },
       {
         "id": "tt10380934:1:6",
         "title": "Me Caes Bien",
+        "released": "2020-02-17",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-02-17T00:00:05.000Z",
         "overview": "After Brooke fails to show support, Ashley forges a new bond. Victor and Ava make a secret plan. Stick’s feelings become a topic of discussion.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/6/w780.jpg",
-        "moviedb_id": 2167491
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fBzO4WPBENZymxVYap46uRvXGPm.jpg",
+        "runtime": 28
       },
       {
         "id": "tt10380934:1:7",
         "title": "Hasta La Vista, Baby",
+        "released": "2020-02-17",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-02-17T00:00:06.000Z",
         "overview": "As Tad battles a mysterious injury, Victor preps for Ava’s next chapter. Stick agrees to help Brooke with a project — and Ashley’s feelings evolve.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/7/w780.jpg",
-        "moviedb_id": 2167493
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dOdiLRLZ0zNDRuGR9sI9M3ikHvu.jpg",
+        "runtime": 29
       },
       {
         "id": "tt10380934:1:8",
         "title": "Go to a High School Dance",
+        "released": "2020-02-17",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-02-17T00:00:07.000Z",
         "overview": "Ashley indulges in glitz and glam when she attends the Fall Ball dance. But who will be her date? Elsewhere, Victor revisits an old passion.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/8/w780.jpg",
-        "moviedb_id": 2167495
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uUEh4HNcUKneJFIeKQFoPkGWEXA.jpg",
+        "runtime": 34
       },
       {
         "id": "tt10380934:1:9",
         "title": "In Tad We Trust",
+        "released": "2020-07-20",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2020-07-20T00:00:00.000Z",
         "overview": "After a sweet night of surprises, Ashley attempts to find a new normal with Tad … and Bella. Elsewhere, Stick struggles with Brooke's big plans.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/9/w780.jpg",
-        "moviedb_id": 2392701
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gtlS7iIIQhqfqcQQvC3mnaotGfH.jpg",
+        "runtime": 27
       },
       {
         "id": "tt10380934:1:10",
         "title": "Failure Is Not an Option",
+        "released": "2020-07-20",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2020-07-20T00:00:01.000Z",
         "overview": "In hopes of joining a JPL mission, Ashley presents Ichabod, her new robot. Brooke revamps her fashion T-shirt line. Tío Victor stirs up drama.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/10/w780.jpg",
-        "moviedb_id": 2392702
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sD7e77GRyMYPAT87L5KIKVuRu4Q.jpg",
+        "runtime": 29
       },
       {
         "id": "tt10380934:1:11",
         "title": "Unintended Consequences",
+        "released": "2020-07-20",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2020-07-20T00:00:02.000Z",
         "overview": "Tío reignites an old feud with NFL legend Terrell Owens. Brooke finds a new passion. Ashley and Tad have a dazzling — and disastrous — date night.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/11/w780.jpg",
-        "moviedb_id": 2392703
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vwYvj3dij1hvbyVEXG533rKp3Ol.jpg",
+        "runtime": 29
       },
       {
         "id": "tt10380934:1:12",
         "title": "Count Me In",
+        "released": "2020-07-20",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2020-07-20T00:00:03.000Z",
         "overview": "After Tad’s tumble, Ashley plays caretaker and grapples with a guilty secret. Stick perfects his fancy footwork for school musical auditions.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/12/w780.jpg",
-        "moviedb_id": 2392704
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xmPkiKdPT0PK8Vtn2ateI9k6VIi.jpg",
+        "runtime": 28
       },
       {
         "id": "tt10380934:1:13",
         "title": "Rewriting Girl Code",
+        "released": "2020-07-20",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2020-07-20T00:00:04.000Z",
         "overview": "The musical cast list is officially posted — and full of surprises for Brooke, Tad and Stick. Elsewhere, Tío Victor meets his new office mate.",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/13/w780.jpg",
-        "moviedb_id": 2392705
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hzo06pgmqEeUNSCTnlmZjM9VK5j.jpg",
+        "runtime": 28
       },
       {
         "id": "tt10380934:1:14",
         "title": "Another Trip Around the Sun",
+        "released": "2020-07-20",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2020-07-20T00:00:05.000Z",
         "overview": "It’s Ashley’s 16th birthday! But a last-minute musical dilemma leaves her feeling less than festive. Can an unexpected twist turn the day around?",
-        "thumbnail": "https://episodes.metahub.space/tt10380934/1/14/w780.jpg",
-        "moviedb_id": 2392706
+        "thumbnail": "https://image.tmdb.org/t/p/w500/58Q7IxrvURH3KVGZ7W3FTQFl7xu.jpg",
+        "runtime": 31
       }
     ]
   }

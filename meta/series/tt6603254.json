@@ -19,138 +19,269 @@
     "imdb": "tt6603254",
     "tmdb_id": "70784",
     "tvdb_id": "326174",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2017-03-10",
+        "episode_count": 12,
+        "poster_path": "/7pVWqdxfm8lvf4UtWdsgczabfnV.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1288914,
+        "name": "Dream Machine",
+        "overview": "Rocket and Groot find their dream ship in the Broker's Junkyard, but encounter one very expensive problem before they can buy it.",
+        "air_date": "2017-03-10",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 2,
+        "still_path": "/oAXVoWX4UhKAph8OOyHt8psOtej.jpg",
+        "vote_average": 6.8
+      },
+      {
+        "id": 1299756,
+        "name": "A Piece of Cake",
+        "overview": "In search of easy credits, Rocket and Groot take on what seems like a cute and fuzzy bounty...but it goes horribly wrong!",
+        "air_date": "2017-03-16",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 2,
+        "still_path": "/1o7USAX0SJoyEPDYhuhtAUQaugo.jpg",
+        "vote_average": 6.2
+      },
+      {
+        "id": 1299757,
+        "name": "Black Tie Only",
+        "overview": "When his search for a bounty leads to a five-star restaurant, Rocket must defy all odds...mainly, his personal hygiene.",
+        "air_date": "2017-03-23",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 2,
+        "still_path": "/sohYFId9U9PmGDJU88g8C3g4ccM.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 1299758,
+        "name": "The Space Race",
+        "overview": "Rocket's scheme to win a space race gets thwarted by his arch-nemesis, Blackjack O'Hare.",
+        "air_date": "2017-03-24",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 2,
+        "still_path": "/yz3IsQ7j9a7iYa9lYogaOAlxeYc.jpg",
+        "vote_average": 6.6
+      },
+      {
+        "id": 1299759,
+        "name": "Space Walk",
+        "overview": "A makeshift repair leaves the duo floating in space.",
+        "air_date": "2017-05-01",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 2,
+        "still_path": "/p3EXBHKwhT2V3busM1HSHVolbRR.jpg",
+        "vote_average": 7.2
+      },
+      {
+        "id": 1299760,
+        "name": "Shapeshifter",
+        "overview": "Rocket and Groot's friendship is put to the test!",
+        "air_date": "2017-05-01",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 2,
+        "still_path": "/pZhTTVmlrCFatZWMfbg4QHInXDf.jpg",
+        "vote_average": 6.8
+      },
+      {
+        "id": 1299761,
+        "name": "Golden Nuggets",
+        "overview": "Rocket's on the hunt for some very valuable minerals.",
+        "air_date": "2017-05-01",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 2,
+        "still_path": "/w6buwFyuT3KaByW5yfOvkJcTQAT.jpg",
+        "vote_average": 6.4
+      },
+      {
+        "id": 1299762,
+        "name": "Short Cut",
+        "overview": "Rocket attempts a shortcut to Groot's favorite diner.",
+        "air_date": "2017-05-01",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 2,
+        "still_path": "/t7B4ku1JhQt7fiw2vRODTNJSzth.jpg",
+        "vote_average": 6.6
+      },
+      {
+        "id": 1299763,
+        "name": "Distractions",
+        "overview": "Rocket and Groot crash a fancy dinner party.",
+        "air_date": "2017-05-01",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 2,
+        "still_path": "/2PgUoiHelRMKoUgZv4J1MEsrQr8.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 1299764,
+        "name": "It's the Little Things",
+        "overview": "Rocket faces off against a wire-eating rodent.",
+        "air_date": "2017-05-01",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 2,
+        "still_path": "/g9yhpGmPQ4wIwso7LQIS1sU1YxE.jpg",
+        "vote_average": 6.6
+      },
+      {
+        "id": 1299765,
+        "name": "Desperate Measures",
+        "overview": "Rocket is torn between credits and friendship.",
+        "air_date": "2017-05-01",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 2,
+        "still_path": "/ukiSlv9xb3Kh3wAUWucPv0mux17.jpg",
+        "vote_average": 6.8
+      },
+      {
+        "id": 1299766,
+        "name": "That New Ship Smell",
+        "overview": "",
+        "air_date": "2017-05-01",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 2,
+        "still_path": "/qNtXkoakJTRSr5zO9KO0vWYIuC1.jpg",
+        "vote_average": 6
+      }
+    ],
     "videos": [
       {
         "id": "tt6603254:1:1",
         "title": "Dream Machine",
+        "released": "2017-03-10",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2017-03-10T00:00:00.000Z",
         "overview": "Rocket and Groot find their dream ship in the Broker's Junkyard, but encounter one very expensive problem before they can buy it.",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/1/w780.jpg",
-        "moviedb_id": 1288914
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oAXVoWX4UhKAph8OOyHt8psOtej.jpg",
+        "runtime": 2
       },
       {
         "id": "tt6603254:1:2",
         "title": "A Piece of Cake",
+        "released": "2017-03-16",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2017-03-16T00:00:00.000Z",
         "overview": "In search of easy credits, Rocket and Groot take on what seems like a cute and fuzzy bounty...but it goes horribly wrong!",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/2/w780.jpg",
-        "moviedb_id": 1299756
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1o7USAX0SJoyEPDYhuhtAUQaugo.jpg",
+        "runtime": 2
       },
       {
         "id": "tt6603254:1:3",
         "title": "Black Tie Only",
+        "released": "2017-03-23",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2017-03-23T00:00:00.000Z",
         "overview": "When his search for a bounty leads to a five-star restaurant, Rocket must defy all odds...mainly, his personal hygiene.",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/3/w780.jpg",
-        "moviedb_id": 1299757
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sohYFId9U9PmGDJU88g8C3g4ccM.jpg",
+        "runtime": 2
       },
       {
         "id": "tt6603254:1:4",
         "title": "The Space Race",
+        "released": "2017-03-24",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2017-03-24T00:00:00.000Z",
         "overview": "Rocket's scheme to win a space race gets thwarted by his arch-nemesis, Blackjack O'Hare.",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/4/w780.jpg",
-        "moviedb_id": 1299758
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yz3IsQ7j9a7iYa9lYogaOAlxeYc.jpg",
+        "runtime": 2
       },
       {
         "id": "tt6603254:1:5",
         "title": "Space Walk",
+        "released": "2017-05-01",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2017-05-01T00:00:00.000Z",
         "overview": "A makeshift repair leaves the duo floating in space.",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/5/w780.jpg",
-        "moviedb_id": 1299759
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p3EXBHKwhT2V3busM1HSHVolbRR.jpg",
+        "runtime": 2
       },
       {
         "id": "tt6603254:1:6",
         "title": "Shapeshifter",
+        "released": "2017-05-01",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2017-05-01T00:00:01.000Z",
         "overview": "Rocket and Groot's friendship is put to the test!",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/6/w780.jpg",
-        "moviedb_id": 1299760
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pZhTTVmlrCFatZWMfbg4QHInXDf.jpg",
+        "runtime": 2
       },
       {
         "id": "tt6603254:1:7",
         "title": "Golden Nuggets",
+        "released": "2017-05-01",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2017-05-01T00:00:02.000Z",
         "overview": "Rocket's on the hunt for some very valuable minerals.",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/7/w780.jpg",
-        "moviedb_id": 1299761
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w6buwFyuT3KaByW5yfOvkJcTQAT.jpg",
+        "runtime": 2
       },
       {
         "id": "tt6603254:1:8",
         "title": "Short Cut",
+        "released": "2017-05-01",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2017-05-01T00:00:03.000Z",
         "overview": "Rocket attempts a shortcut to Groot's favorite diner.",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/8/w780.jpg",
-        "moviedb_id": 1299762
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t7B4ku1JhQt7fiw2vRODTNJSzth.jpg",
+        "runtime": 2
       },
       {
         "id": "tt6603254:1:9",
         "title": "Distractions",
+        "released": "2017-05-01",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2017-05-01T00:00:04.000Z",
         "overview": "Rocket and Groot crash a fancy dinner party.",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/9/w780.jpg",
-        "moviedb_id": 1299763
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2PgUoiHelRMKoUgZv4J1MEsrQr8.jpg",
+        "runtime": 2
       },
       {
         "id": "tt6603254:1:10",
         "title": "It's the Little Things",
+        "released": "2017-05-01",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2017-05-01T00:00:05.000Z",
         "overview": "Rocket faces off against a wire-eating rodent.",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/10/w780.jpg",
-        "moviedb_id": 1299764
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g9yhpGmPQ4wIwso7LQIS1sU1YxE.jpg",
+        "runtime": 2
       },
       {
         "id": "tt6603254:1:11",
         "title": "Desperate Measures",
+        "released": "2017-05-01",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2017-05-01T00:00:06.000Z",
         "overview": "Rocket is torn between credits and friendship.",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/11/w780.jpg",
-        "moviedb_id": 1299765
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ukiSlv9xb3Kh3wAUWucPv0mux17.jpg",
+        "runtime": 2
       },
       {
         "id": "tt6603254:1:12",
         "title": "That New Ship Smell",
+        "released": "2017-05-01",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2017-05-01T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt6603254/1/12/w780.jpg",
-        "moviedb_id": 1299766
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qNtXkoakJTRSr5zO9KO0vWYIuC1.jpg",
+        "runtime": 2
       }
     ]
   }

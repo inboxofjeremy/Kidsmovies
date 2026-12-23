@@ -17,732 +17,1420 @@
     "imdb": "tt21055930",
     "tmdb_id": "204136",
     "tvdb_id": "422778",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2023-07-21",
+        "episode_count": 10,
+        "poster_path": "/mzwxQC8CQ3kwAh9W1evDCFpYqu2.jpg"
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Get ready for musical fun and new friends, as we follow the daily lives of Zed, Addison, and the entire Seabrook crew. Using A-Spen’s alien time warp technology, Zed and Addison start their senior year all over again, so they can redo it with all their friends! And this senior year is going to be the best one ever, with the crew hanging out, having fun, and doing everything from saving the town to saving their favorite drink in the cafeteria. At Seabrook, even an ordinary day in high school can turn into a wild, ridiculous adventure.",
+        "air_date": "2024-09-21",
+        "episode_count": 37,
+        "poster_path": "/dBuElqZoPt0tL25R0esZWu0E2iN.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Welcome to another season of adventures with Zed, Addison, and the rest of the Seabrook crew - plus a mischievous new student who’s bound to make this senior redo even wilder.",
+        "air_date": "2026-10-27",
+        "episode_count": 19,
+        "poster_path": "/f8TR2dwZ0ce2tbzxAsmEebhb7Q3.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3786211,
+        "name": "Endless Summer",
+        "overview": "Join Zed, Addison, Willa and the rest of their friends in a series of shorts that are jam-packed with music, adventure, fun, and…a carnivorous plant monster?! Will they get trapped in a never-ending summer time-loop and try to sing their way out? Probably! Will they face off against a horrifying mega-cricket??? Again, probably!",
+        "air_date": "2023-07-21",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 3,
+        "still_path": "/9f14tfCXhrUV3nhtRj1jyThPSux.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 4414497,
+        "name": "Solstice Slasher",
+        "overview": "\"Solstice Slasher\"! Willa tries to scare Addison with the terrifying legend of the Solstice Slasher, but when the Slasher crashes their party, they realize it might not be just a legend after all!",
+        "air_date": "2023-07-28",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": 3,
+        "still_path": "/idWdTONxsIpn5wDDo4vhLrL7rMX.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 4414498,
+        "name": "Grill Or Be Grilled",
+        "overview": "Zed and Addison use lime soda to try to win a barbecue contest, but instead they create a culinary disaster: a pizza monster that wants THEM on a plate!",
+        "air_date": "2023-08-04",
+        "season_number": 0,
+        "episode_number": 3,
+        "runtime": 3,
+        "still_path": "/k3vdnTLIpMjqoPjfetMrpoGyiMf.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 4414499,
+        "name": "Cabin In The House",
+        "overview": "Zed wants Eliza to go camping, but she has already programmed a perfectly lifelike, virtual campsite inside her bedroom, and she refuses to leave her VR world without a fight.",
+        "air_date": "2023-08-11",
+        "season_number": 0,
+        "episode_number": 4,
+        "runtime": 3,
+        "still_path": "/plcLgRF3JdguXzrWngOvqsZRJMe.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 4414500,
+        "name": "Suddenly Seabrook",
+        "overview": "Addison, Zed, and Eliza accidentally turn a carnivorous plant into a ferocious two-headed monster. Can they uproot this vicious vegetation before it devours them and Bucky?",
+        "air_date": "2023-09-01",
+        "season_number": 0,
+        "episode_number": 5,
+        "runtime": 3,
+        "still_path": "/o8wao5sCUgLv4Tk6jponYhMARCT.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 4414501,
+        "name": "I Think We're a Clone Now",
+        "overview": "Addison makes clones of herself to help with her busy schedule, but when the clones go rogue, she must add one more task to her to-do list: stop clones from destroying Seabrook!",
+        "air_date": "2023-09-08",
+        "season_number": 0,
+        "episode_number": 6,
+        "runtime": 3,
+        "still_path": "/cU1W1kc5siclyqBzgSfmaZPqIsE.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 4414502,
+        "name": "Coach's Cat",
+        "overview": "Zed and his friends try to get out of taking the state fitness test in PE, but Coach and his mysterious pet have other plans.",
+        "air_date": "2023-09-15",
+        "season_number": 0,
+        "episode_number": 7,
+        "runtime": 3,
+        "still_path": "/9d8peUDCnBjheIBX4cjsccsensn.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 4414503,
+        "name": "Robot Space Bear",
+        "overview": "A sci-fi robot-bear has Zed and Addison cornered, but their debate--fight it or talk to it?--raises a greater question: should they call it Robot Space Bear, or Space Bear Robot?",
+        "air_date": "2023-09-22",
+        "season_number": 0,
+        "episode_number": 8,
+        "runtime": 3,
+        "still_path": "/9Uq0WQ3fUMxD3vY8VFC6NEy7pOl.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 4414504,
+        "name": "Wynter Transport",
+        "overview": "Wynter uses Eliza's matter transporter to teleport home and retrieve an assignment, but when she returns, her friends discover that she has somehow mutated into a giant cricket.",
+        "air_date": "2023-09-29",
+        "season_number": 0,
+        "episode_number": 9,
+        "runtime": 3,
+        "still_path": "/5kBfxaFc321hjirt34CYiVoUJxL.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 5760391,
+        "name": "Santler Claws is Comin' to Town",
+        "overview": "Zed sets out to throw his best zombie holiday party yet; Wynter wants to prove that the holiday monster, Santler Claws, is real; Wyatt searches for the perfect gift for Eliza.",
+        "air_date": "2024-12-07",
+        "season_number": 0,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": "/djXjzGh8prOQi6OUOvJAUHPtKqH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5335879,
+        "name": "Re-Senior Year",
+        "overview": "Zed, Addison, and the Seabrook crew get to redo their senior year together!",
+        "air_date": "2024-09-22",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/fyzK5EKBRjuTlEvh4HK0VKMxlin.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5317473,
+        "name": "I Scream Soda",
+        "overview": "Zed creates a new drink called zoda that turns the entire school into zoda-obsessed zombies!",
+        "air_date": "2024-06-28",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": "/vwZ7KrWQtxOdcYATE2hI8vKH6tM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5335880,
+        "name": "Rage Against the Vending Machine",
+        "overview": "Eliza and Bucky compete to see whose vending machine is better.",
+        "air_date": "2024-06-28",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": "/jUXBUEzlqlhccQUUidHyEskmVtU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5335881,
+        "name": "Young, Wild, and Free Period",
+        "overview": "Zed and Addison use their free period to help the stressed-out A-Spen learn to let loose.",
+        "air_date": "2024-06-28",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": "/w2ApJjJQGZlWfuil8AmsNsS9MuM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5335882,
+        "name": "These Boots Were Made for Willa",
+        "overview": "When Willa’s favorite boots go missing, she teams up with Lost ‘n’ Found Detective Bree to track them down.",
+        "air_date": "2024-07-06",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": "/c6URvLYzwCUTcjdqxeEyiaDpaPv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5335883,
+        "name": "Double Troubled",
+        "overview": "Zed and Addison’s clones turn on them and try to steal their lives.",
+        "air_date": "2024-07-06",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": "/hKy2DwCt2eXXQvQucMzC2pW7CHJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422154,
+        "name": "Alien vs. Shredator",
+        "overview": "Wynter and A-Spen start a band! But can they reconcile their differing musical visions?",
+        "air_date": "2024-07-06",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": "/wWPYc8qv69e786g0fciDUUnsjw1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422155,
+        "name": "A Wyatt Place",
+        "overview": "Willa and Bucky put Wyatt through an “alpha-dog-boot camp” to help him win over Eliza.",
+        "air_date": "2024-07-06",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": "/6FAvvZrCTEFKTcOTGYJk9aKs3oW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422157,
+        "name": "Invasion of the Bucky Snatchers",
+        "overview": "Bucky turns the school into a Bucky-themed dystopia.",
+        "air_date": "2024-07-13",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 13,
+        "still_path": "/epDQ1DJfQrQBF7NCdnb9dGfOeWO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422158,
+        "name": "The Dining",
+        "overview": "When Bonzo discovers mysterious blueprints in the diner, he becomes possessed by the desire to build a spaghetti waterfall!",
+        "air_date": "2024-07-13",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 13,
+        "still_path": "/4igP4CPIEpah1I8AA7ae6D6Oexa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422159,
+        "name": "Training Dae",
+        "overview": "Addison is determined to help Dae, the quirky new witch at school, feel welcome.",
+        "air_date": "2024-07-13",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 13,
+        "still_path": "/oiSfmxFepXA62ftf32cLcnChemr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422161,
+        "name": "Youngins & Dragons",
+        "overview": "Zed and little sister Zoey must team up to fight a monster hunter.",
+        "air_date": "2024-07-13",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 13,
+        "still_path": "/abibTJ8f5Kt2Eb8LwDe4FMq7svK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422163,
+        "name": "Foul Play",
+        "overview": "The stress of directing the school play causes Addison’s alien energy to fritz.",
+        "air_date": "2024-07-20",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 13,
+        "still_path": "/9NSnKP2dYeUnbJwEvaIKXRCXgo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422164,
+        "name": "Catch Meat If You Can",
+        "overview": "Wyatt teams up with Eliza to help him keep a secret from the wolf pack.",
+        "air_date": "2024-07-20",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 13,
+        "still_path": "/zM6raPRNexHOhq3GPTrkFcp59Qi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422165,
+        "name": "When Bucky Met Barky",
+        "overview": "Bucky adopts a zombie dog named Barky to boost his followers online.",
+        "air_date": "2024-07-20",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 13,
+        "still_path": "/vW4AAqO8kFSpYediwqXeMLZ3zak.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422166,
+        "name": "The More, The Burier",
+        "overview": "Wyatt teams up with a monster who promises to help him get over his fight with Eliza.",
+        "air_date": "2024-07-20",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 13,
+        "still_path": "/y1Z0gigIiBG7A8VouXGtTvwRV2M.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422167,
+        "name": "No Woman BFF'd Behind",
+        "overview": "Worried that they’re drifting apart, Addison and Bree set out to rekindle their BFF connection.",
+        "air_date": "2024-07-27",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 13,
+        "still_path": "/lxif847hilDZfU78l3H6Evekslz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422168,
+        "name": "Pet Peeves",
+        "overview": "Addison and Zed open a supernatural pet-sitting business.",
+        "air_date": "2024-07-27",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 13,
+        "still_path": "/d7qElmLXtL78kETBgrFOwYoO4Ki.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422169,
+        "name": "Something to Tok About",
+        "overview": "Zed watches funny videos on ShrimpTok and ends up having to save humanity.",
+        "air_date": "2024-07-27",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 13,
+        "still_path": "/98jE6CCAnDeuNDIa8RpAoRqUqIk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5422170,
+        "name": "Last Fan Standing",
+        "overview": "Dae and Bree use dark magic to prove they are their favorite band’s number-one fans.",
+        "air_date": "2024-07-27",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 13,
+        "still_path": "/yQDBu6jOIZok18xkkT08ohRp3e1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5470222,
+        "name": "Reality Check, Please!",
+        "overview": "Mothership produces a reality show starring all of A-Spen's friends.",
+        "air_date": "2024-08-03",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 13,
+        "still_path": "/A20SJ5IGk0OO4LIzp3v0oowqv3s.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5470223,
+        "name": "Their Guy Sasquatch",
+        "overview": "Eliza gets involved in a feud between werewolves and Sasquatches.",
+        "air_date": "2024-08-03",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 13,
+        "still_path": "/xmPtZEMO2Qb2CChucafRREgDSD6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5627495,
+        "name": "Screambrook",
+        "overview": "Visiting an alternate universe where humans, zombies, and werewolves square off in a dance battle on the night of Halloween.",
+        "air_date": "2024-10-05",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 26,
+        "still_path": "/88nMx6DOJ3vzMCqpXKo0Ez37IUV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5627496,
+        "name": "The Return of the Living Zed",
+        "overview": "Zed is haunted by a digital phantom of his younger self.",
+        "air_date": "2024-10-12",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 13,
+        "still_path": "/kIKDOi7fNo5WgbKBzGfqzhq61ve.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5627497,
+        "name": "Paint it Blech",
+        "overview": "Addison must find a way to silence her inner critic before she gives up on art altogether.",
+        "air_date": "2024-10-12",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 13,
+        "still_path": "/7uFoWCHwBL7TUZ6N2DQKiUlSuqn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5627499,
+        "name": "The Dark Side of the Moonies",
+        "overview": "Bucky experiences what it’s like to be a werewolf.",
+        "air_date": "2024-10-19",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 13,
+        "still_path": "/owapfL8fKHYttQQVoSteh9zLFU2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5627506,
+        "name": "AWOOtiful Mind",
+        "overview": "Determined to win Seabrook’s quiz bowl, Eliza builds a W-band to help her partner Wynter focus.",
+        "air_date": "2024-10-19",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 13,
+        "still_path": "/yzxW9QwetBWjhAtoev28pq6ML8i.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5627507,
+        "name": "Teeny Witch",
+        "overview": "Dae’s lack of self-confidence causes her to shrink!",
+        "air_date": "2024-10-26",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 12,
+        "still_path": "/7Fp8buzNPwadOjGRaAC5CAHSh0D.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5627508,
+        "name": "The Hunter Games",
+        "overview": "Monster hunter Harley returns to Seabrook and tries to destroy the werewolves’ moonstone.",
+        "air_date": "2024-10-26",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 13,
+        "still_path": "/iSkIvlqWb9le7XH9d9Ofqert3wJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668930,
+        "name": "A Fridge Too Far",
+        "overview": "Zed and his friends find a mini fridge, but it is too mini for them to share.",
+        "air_date": "2024-11-02",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 12,
+        "still_path": "/gj3ukELq6iKE2gyK8n9JFJRLCJz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668931,
+        "name": "The Ter-meh-nator",
+        "overview": "Bree wants to get into the Cheer Hall(way) of Fame, but a negative comment destroys her confidence.",
+        "air_date": "2024-11-02",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 12,
+        "still_path": "/fwYfCPLlA8ZAUX6JwlFnWwxZ21w.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668933,
+        "name": "Waved and Confused",
+        "overview": "Zed gets tutored by a Debate Bot. Addison and Willa debate the importance of waving.",
+        "air_date": "2024-11-09",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 12,
+        "still_path": "/blo2Kp4z1SRh5DkbKQ4ChoS0ZlS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668934,
+        "name": "Abandon Zip",
+        "overview": "When a dangerous sinkhole forms in the hallway, Zed and Addison build a zipline to zip over it.",
+        "air_date": "2024-11-09",
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 12,
+        "still_path": "/5MZ57ZJDJBMRPskeobBGffa2mJ1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668935,
+        "name": "Crazy, Stupid, Crush",
+        "overview": "Eliza and Wyatt both want to ask the other to the school dance, but mishaps keep getting in their way.",
+        "air_date": "2024-11-16",
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 11,
+        "still_path": "/oFK4EdQOtWRf8rfLx9jZEl20mlf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668936,
+        "name": "Ready Player Wynter",
+        "overview": "Feeling pressured to plan her future, Wynter uses VR to find her dream job.",
+        "air_date": "2024-11-16",
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 12,
+        "still_path": "/2F9TXKlFNPw0CNtfdPdCcssaUeZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668937,
+        "name": "I Wanna Dance with SomeZombie",
+        "overview": "Addison uses advanced alien powers that she’s not ready for yet and inadvertently causes destruction at the big school dance.",
+        "air_date": "2024-11-23",
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 23,
+        "still_path": "/bdKNqYeboMztqcAosNy4VmuhRwn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5869790,
+        "name": "Santler Claws Is Comin' to Town",
+        "overview": "Zed wants to throw the best zombie holiday party ever.",
+        "air_date": "2024-12-07",
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 24,
+        "still_path": "/eCozd5z4wc972lcZ977yZZAotuM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657028,
+        "name": "Fiends in High Places",
+        "overview": "Addison and friends try to solve the mystery of Seabrook Senior Searchnanigans Day.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/2UCkYfAkuNfX3H9cYpxNixcH75j.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657029,
+        "name": "GET OUT (please)",
+        "overview": "Zed fixes up his basement to be the ultimate hangout spot, but Bonzo's art project may ruin it.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": "/2EH46MgiUDOtDTbgUKrdchdu8GM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657030,
+        "name": "Buckventures in Babysitting",
+        "overview": "Bucky's new magical face cream accidentally turns his friends into babies.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": "/bHxQUKIWJ7pJxPa87iz16qiEZjw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657031,
+        "name": "Werecity Blues",
+        "overview": "Addison films a documentary about Wynter, who has become a football hero due to her game-winning catch.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": "/sJUcFJTqeCyg2AKMKQUrKriPJ4c.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657032,
+        "name": "Impractical Magic",
+        "overview": "Dae needs to form a coven to complete her \"Trials of Seven\" and become an adult witch.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": "/hH2fFdcAK3D7OOBB6koS33Mgil9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657033,
+        "name": "Bond Over Backwards",
+        "overview": "Addison and Wyatt try to fix their awkward friendship before it destroys their relationships.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": "/7cEB0ttN1IZDCTxcC9Wiw1KMRYP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657034,
+        "name": "Pandora's Prawx",
+        "overview": "Zed and Bucky bond over their love of Prawx body spray and try to make their own.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": "/R0hTzOBiP3e3JjFltwuXdPZVEb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657035,
+        "name": "Game Fright",
+        "overview": "The kids try to keep Addison away from game night, before she becomes an over-competitive monster.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": "/cgoC1KDlB1hj76dlTz1dakQiasI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657036,
+        "name": "Untrue Detective",
+        "overview": "Zoey does a project about Lost and Found detectives and becomes a rookie recruit.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 13,
+        "still_path": "/rJPEcULJ3qDS4gfMuiSthcbvMBW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657037,
+        "name": "Room for Improv-ment",
+        "overview": "Willa fails an improv class, so she recruits Demón to help her.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 13,
+        "still_path": "/uxtaWri9TZI3E4sWdRBAvzxYBzR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657038,
+        "name": "Sk8er Wolf",
+        "overview": "Willa is a superstar scorer in Luma Ball, but her spotlight hogging frustrates her teammate Addison.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 13,
+        "still_path": "/nRgfoSj8TRN4COgyAPtXmZ4AxKn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657039,
+        "name": "Friend-day the 13th",
+        "overview": "Addison enlists her clone to go see a Pumpkinface horror movie with Bree.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 13,
+        "still_path": "/zKGPaNIbWX0JyHk2PJCSq9OImkS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657040,
+        "name": "The Fairy Prankster",
+        "overview": "Fiona, a fairy with a mischievous side, shows up for her first day at Seabrook High.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 13,
+        "still_path": "/kCTQpijizk3i5RGCFgw3Z4QTau3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657041,
+        "name": "Swarmed and Dangerous",
+        "overview": "Zed is to be crowned King of the Shrimp Boil, but a butterfly swarm threatens his coronation.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 13,
+        "still_path": "/AumindqS0f22v0ikuqR0P8RqKLj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657042,
+        "name": "Spookiest Dae of the Year",
+        "overview": "For Halloween, Dae takes her aunt's place telling spooky stories to the Witches of the Cauldron. But when the monsters from her stories come to life, can Dae somehow save Seabrook?",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 26,
+        "still_path": "/nIDN6L8sOQbVa3SmMlnDUZ6QCW8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657043,
+        "name": "Girl, Wynterrupted",
+        "overview": "Afraid she's being labeled \"a goofball,\" Wynter takes on a more serious identity.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 13,
+        "still_path": "/3A3bk0vePJDzZZDUsV4D2e99SpC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657044,
+        "name": "Bunny Games",
+        "overview": "Usually \"too cool\" for toys, Fiona falls in love with Bun-Kins and magically brings them to life.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 13,
+        "still_path": "/dyxdJMd4AUeI3n4Z68TaTFC30Mn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657045,
+        "name": "Bree-Cast News",
+        "overview": "When Skullberries attack the town, can Bree's A.M. TV show still make her viewers smile?",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 13,
+        "still_path": "/lDgDvCFV1mCzsrVDrGunBDl2STY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7657046,
+        "name": "The Z-O-M-B-I-E-S: The Re-Animated Series Karaoke Singalong Spectacular",
+        "overview": "Due to a cursed karaoke machine, Zed, Addison and friends must sing for three demon judges.",
+        "air_date": "2026-10-27",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 13,
+        "still_path": "/tmJivuNayxjFKrjubZiAgNBwWNh.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt21055930:0:1",
         "title": "Endless Summer",
+        "released": "2023-07-21",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2023-07-21T00:00:00.000Z",
         "overview": "Join Zed, Addison, Willa and the rest of their friends in a series of shorts that are jam-packed with music, adventure, fun, and…a carnivorous plant monster?! Will they get trapped in a never-ending summer time-loop and try to sing their way out? Probably! Will they face off against a horrifying mega-cricket??? Again, probably!",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/0/1/w780.jpg",
-        "moviedb_id": 3786211
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9f14tfCXhrUV3nhtRj1jyThPSux.jpg",
+        "runtime": 3
       },
       {
         "id": "tt21055930:0:2",
         "title": "Solstice Slasher",
+        "released": "2023-07-28",
         "season": 0,
         "episode": 2,
-        "number": 2,
-        "released": "2023-07-28T00:00:00.000Z",
         "overview": "\"Solstice Slasher\"! Willa tries to scare Addison with the terrifying legend of the Solstice Slasher, but when the Slasher crashes their party, they realize it might not be just a legend after all!",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/0/2/w780.jpg",
-        "moviedb_id": 4414497
+        "thumbnail": "https://image.tmdb.org/t/p/w500/idWdTONxsIpn5wDDo4vhLrL7rMX.jpg",
+        "runtime": 3
       },
       {
         "id": "tt21055930:0:3",
         "title": "Grill Or Be Grilled",
+        "released": "2023-08-04",
         "season": 0,
         "episode": 3,
-        "number": 3,
-        "released": "2023-08-04T00:00:00.000Z",
         "overview": "Zed and Addison use lime soda to try to win a barbecue contest, but instead they create a culinary disaster: a pizza monster that wants THEM on a plate!",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/0/3/w780.jpg",
-        "moviedb_id": 4414498
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k3vdnTLIpMjqoPjfetMrpoGyiMf.jpg",
+        "runtime": 3
       },
       {
         "id": "tt21055930:0:4",
         "title": "Cabin In The House",
+        "released": "2023-08-11",
         "season": 0,
         "episode": 4,
-        "number": 4,
-        "released": "2023-08-11T00:00:00.000Z",
         "overview": "Zed wants Eliza to go camping, but she has already programmed a perfectly lifelike, virtual campsite inside her bedroom, and she refuses to leave her VR world without a fight.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/0/4/w780.jpg",
-        "moviedb_id": 4414499
+        "thumbnail": "https://image.tmdb.org/t/p/w500/plcLgRF3JdguXzrWngOvqsZRJMe.jpg",
+        "runtime": 3
       },
       {
         "id": "tt21055930:0:5",
         "title": "Suddenly Seabrook",
+        "released": "2023-09-01",
         "season": 0,
         "episode": 5,
-        "number": 5,
-        "released": "2023-09-01T00:00:00.000Z",
         "overview": "Addison, Zed, and Eliza accidentally turn a carnivorous plant into a ferocious two-headed monster. Can they uproot this vicious vegetation before it devours them and Bucky?",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/0/5/w780.jpg",
-        "moviedb_id": 4414500
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o8wao5sCUgLv4Tk6jponYhMARCT.jpg",
+        "runtime": 3
       },
       {
         "id": "tt21055930:0:6",
         "title": "I Think We're a Clone Now",
+        "released": "2023-09-08",
         "season": 0,
         "episode": 6,
-        "number": 6,
-        "released": "2023-09-08T00:00:00.000Z",
         "overview": "Addison makes clones of herself to help with her busy schedule, but when the clones go rogue, she must add one more task to her to-do list: stop clones from destroying Seabrook!",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/0/6/w780.jpg",
-        "moviedb_id": 4414501
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cU1W1kc5siclyqBzgSfmaZPqIsE.jpg",
+        "runtime": 3
       },
       {
         "id": "tt21055930:0:7",
         "title": "Coach's Cat",
+        "released": "2023-09-15",
         "season": 0,
         "episode": 7,
-        "number": 7,
-        "released": "2023-09-15T00:00:00.000Z",
         "overview": "Zed and his friends try to get out of taking the state fitness test in PE, but Coach and his mysterious pet have other plans.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/0/7/w780.jpg",
-        "moviedb_id": 4414502
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9d8peUDCnBjheIBX4cjsccsensn.jpg",
+        "runtime": 3
       },
       {
         "id": "tt21055930:0:8",
         "title": "Robot Space Bear",
+        "released": "2023-09-22",
         "season": 0,
         "episode": 8,
-        "number": 8,
-        "released": "2023-09-22T00:00:00.000Z",
         "overview": "A sci-fi robot-bear has Zed and Addison cornered, but their debate--fight it or talk to it?--raises a greater question: should they call it Robot Space Bear, or Space Bear Robot?",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/0/8/w780.jpg",
-        "moviedb_id": 4414503
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9Uq0WQ3fUMxD3vY8VFC6NEy7pOl.jpg",
+        "runtime": 3
       },
       {
         "id": "tt21055930:0:9",
         "title": "Wynter Transport",
+        "released": "2023-09-29",
         "season": 0,
         "episode": 9,
-        "number": 9,
-        "released": "2023-09-29T00:00:00.000Z",
         "overview": "Wynter uses Eliza's matter transporter to teleport home and retrieve an assignment, but when she returns, her friends discover that she has somehow mutated into a giant cricket.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/0/9/w780.jpg",
-        "moviedb_id": 4414504
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5kBfxaFc321hjirt34CYiVoUJxL.jpg",
+        "runtime": 3
       },
       {
         "id": "tt21055930:0:10",
         "title": "Santler Claws is Comin' to Town",
+        "released": "2024-12-07",
         "season": 0,
         "episode": 10,
-        "number": 10,
-        "released": "2024-12-07T00:00:00.000Z",
         "overview": "Zed sets out to throw his best zombie holiday party yet; Wynter wants to prove that the holiday monster, Santler Claws, is real; Wyatt searches for the perfect gift for Eliza.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/0/10/w780.jpg",
-        "moviedb_id": 5760391
+        "thumbnail": "https://image.tmdb.org/t/p/w500/djXjzGh8prOQi6OUOvJAUHPtKqH.jpg",
+        "runtime": 22
       },
       {
         "id": "tt21055930:1:1",
         "title": "Re-Senior Year",
+        "released": "2024-09-22",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2024-09-22T00:00:00.000Z",
         "overview": "Zed, Addison, and the Seabrook crew get to redo their senior year together!",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/1/w780.jpg",
-        "moviedb_id": 5335879
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fyzK5EKBRjuTlEvh4HK0VKMxlin.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:2",
         "title": "I Scream Soda",
+        "released": "2024-06-28",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-09-22T00:00:01.000Z",
         "overview": "Zed creates a new drink called zoda that turns the entire school into zoda-obsessed zombies!",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/2/w780.jpg",
-        "moviedb_id": 5317473
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vwZ7KrWQtxOdcYATE2hI8vKH6tM.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:3",
         "title": "Rage Against the Vending Machine",
+        "released": "2024-06-28",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-09-22T00:00:02.000Z",
         "overview": "Eliza and Bucky compete to see whose vending machine is better.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/3/w780.jpg",
-        "moviedb_id": 5335880
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jUXBUEzlqlhccQUUidHyEskmVtU.jpg",
+        "runtime": 12
       },
       {
         "id": "tt21055930:1:4",
         "title": "Young, Wild, and Free Period",
+        "released": "2024-06-28",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2024-09-22T00:00:03.000Z",
         "overview": "Zed and Addison use their free period to help the stressed-out A-Spen learn to let loose.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/4/w780.jpg",
-        "moviedb_id": 5335881
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w2ApJjJQGZlWfuil8AmsNsS9MuM.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:5",
         "title": "These Boots Were Made for Willa",
+        "released": "2024-07-06",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2024-09-22T00:00:04.000Z",
         "overview": "When Willa’s favorite boots go missing, she teams up with Lost ‘n’ Found Detective Bree to track them down.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/5/w780.jpg",
-        "moviedb_id": 5335882
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c6URvLYzwCUTcjdqxeEyiaDpaPv.jpg",
+        "runtime": 12
       },
       {
         "id": "tt21055930:1:6",
         "title": "Double Troubled",
+        "released": "2024-07-06",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2024-09-22T00:00:05.000Z",
         "overview": "Zed and Addison’s clones turn on them and try to steal their lives.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/6/w780.jpg",
-        "moviedb_id": 5335883
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hKy2DwCt2eXXQvQucMzC2pW7CHJ.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:7",
         "title": "Alien vs. Shredator",
+        "released": "2024-07-06",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2024-09-22T00:00:06.000Z",
         "overview": "Wynter and A-Spen start a band! But can they reconcile their differing musical visions?",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/7/w780.jpg",
-        "moviedb_id": 5422154
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wWPYc8qv69e786g0fciDUUnsjw1.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:8",
         "title": "A Wyatt Place",
+        "released": "2024-07-06",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2024-09-22T00:00:07.000Z",
         "overview": "Willa and Bucky put Wyatt through an “alpha-dog-boot camp” to help him win over Eliza.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/8/w780.jpg",
-        "moviedb_id": 5422155
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6FAvvZrCTEFKTcOTGYJk9aKs3oW.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:9",
         "title": "Invasion of the Bucky Snatchers",
+        "released": "2024-07-13",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2024-09-22T00:00:08.000Z",
         "overview": "Bucky turns the school into a Bucky-themed dystopia.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/9/w780.jpg",
-        "moviedb_id": 5422157
+        "thumbnail": "https://image.tmdb.org/t/p/w500/epDQ1DJfQrQBF7NCdnb9dGfOeWO.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:10",
         "title": "The Dining",
+        "released": "2024-07-13",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2024-09-22T00:00:09.000Z",
         "overview": "When Bonzo discovers mysterious blueprints in the diner, he becomes possessed by the desire to build a spaghetti waterfall!",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/10/w780.jpg",
-        "moviedb_id": 5422158
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4igP4CPIEpah1I8AA7ae6D6Oexa.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:11",
         "title": "Training Dae",
+        "released": "2024-07-13",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2024-09-22T00:00:10.000Z",
         "overview": "Addison is determined to help Dae, the quirky new witch at school, feel welcome.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/11/w780.jpg",
-        "moviedb_id": 5422159
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oiSfmxFepXA62ftf32cLcnChemr.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:12",
         "title": "Youngins & Dragons",
+        "released": "2024-07-13",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2024-09-22T00:00:11.000Z",
         "overview": "Zed and little sister Zoey must team up to fight a monster hunter.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/12/w780.jpg",
-        "moviedb_id": 5422161
+        "thumbnail": "https://image.tmdb.org/t/p/w500/abibTJ8f5Kt2Eb8LwDe4FMq7svK.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:13",
         "title": "Foul Play",
+        "released": "2024-07-20",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2024-09-22T00:00:12.000Z",
         "overview": "The stress of directing the school play causes Addison’s alien energy to fritz.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/13/w780.jpg",
-        "moviedb_id": 5422163
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9NSnKP2dYeUnbJwEvaIKXRCXgo.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:14",
         "title": "Catch Meat If You Can",
+        "released": "2024-07-20",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2024-09-22T00:00:13.000Z",
         "overview": "Wyatt teams up with Eliza to help him keep a secret from the wolf pack.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/14/w780.jpg",
-        "moviedb_id": 5422164
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zM6raPRNexHOhq3GPTrkFcp59Qi.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:15",
         "title": "When Bucky Met Barky",
+        "released": "2024-07-20",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2024-09-22T00:00:14.000Z",
         "overview": "Bucky adopts a zombie dog named Barky to boost his followers online.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/15/w780.jpg",
-        "moviedb_id": 5422165
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vW4AAqO8kFSpYediwqXeMLZ3zak.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:16",
         "title": "The More, The Burier",
+        "released": "2024-07-20",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2024-09-22T00:00:15.000Z",
         "overview": "Wyatt teams up with a monster who promises to help him get over his fight with Eliza.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/16/w780.jpg",
-        "moviedb_id": 5422166
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y1Z0gigIiBG7A8VouXGtTvwRV2M.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:17",
         "title": "No Woman BFF'd Behind",
+        "released": "2024-07-27",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2024-09-22T00:00:16.000Z",
         "overview": "Worried that they’re drifting apart, Addison and Bree set out to rekindle their BFF connection.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/17/w780.jpg",
-        "moviedb_id": 5422167
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lxif847hilDZfU78l3H6Evekslz.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:18",
         "title": "Pet Peeves",
+        "released": "2024-07-27",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2024-09-22T00:00:17.000Z",
         "overview": "Addison and Zed open a supernatural pet-sitting business.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/18/w780.jpg",
-        "moviedb_id": 5422168
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d7qElmLXtL78kETBgrFOwYoO4Ki.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:19",
         "title": "Something to Tok About",
+        "released": "2024-07-27",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2024-09-22T00:00:18.000Z",
         "overview": "Zed watches funny videos on ShrimpTok and ends up having to save humanity.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/19/w780.jpg",
-        "moviedb_id": 5422169
+        "thumbnail": "https://image.tmdb.org/t/p/w500/98jE6CCAnDeuNDIa8RpAoRqUqIk.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:20",
         "title": "Last Fan Standing",
+        "released": "2024-07-27",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2024-09-22T00:00:19.000Z",
         "overview": "Dae and Bree use dark magic to prove they are their favorite band’s number-one fans.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/20/w780.jpg",
-        "moviedb_id": 5422170
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yQDBu6jOIZok18xkkT08ohRp3e1.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:21",
         "title": "Reality Check, Please!",
+        "released": "2024-08-03",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2024-09-22T00:00:20.000Z",
         "overview": "Mothership produces a reality show starring all of A-Spen's friends.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/21/w780.jpg",
-        "moviedb_id": 5470222
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A20SJ5IGk0OO4LIzp3v0oowqv3s.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:22",
         "title": "Their Guy Sasquatch",
+        "released": "2024-08-03",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2024-09-22T00:00:21.000Z",
         "overview": "Eliza gets involved in a feud between werewolves and Sasquatches.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/22/w780.jpg",
-        "moviedb_id": 5470223
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xmPtZEMO2Qb2CChucafRREgDSD6.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:23",
         "title": "Screambrook",
+        "released": "2024-10-05",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2024-10-05T00:00:00.000Z",
         "overview": "Visiting an alternate universe where humans, zombies, and werewolves square off in a dance battle on the night of Halloween.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/23/w780.jpg",
-        "moviedb_id": 5627495
+        "thumbnail": "https://image.tmdb.org/t/p/w500/88nMx6DOJ3vzMCqpXKo0Ez37IUV.jpg",
+        "runtime": 26
       },
       {
         "id": "tt21055930:1:24",
         "title": "The Return of the Living Zed",
+        "released": "2024-10-12",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2024-10-12T00:00:00.000Z",
         "overview": "Zed is haunted by a digital phantom of his younger self.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/24/w780.jpg",
-        "moviedb_id": 5627496
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kIKDOi7fNo5WgbKBzGfqzhq61ve.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:25",
         "title": "Paint it Blech",
+        "released": "2024-10-12",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2024-10-12T00:00:01.000Z",
         "overview": "Addison must find a way to silence her inner critic before she gives up on art altogether.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/25/w780.jpg",
-        "moviedb_id": 5627497
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7uFoWCHwBL7TUZ6N2DQKiUlSuqn.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:26",
         "title": "The Dark Side of the Moonies",
+        "released": "2024-10-19",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2024-10-19T00:00:00.000Z",
         "overview": "Bucky experiences what it’s like to be a werewolf.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/26/w780.jpg",
-        "moviedb_id": 5627499
+        "thumbnail": "https://image.tmdb.org/t/p/w500/owapfL8fKHYttQQVoSteh9zLFU2.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:27",
         "title": "AWOOtiful Mind",
+        "released": "2024-10-19",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2024-10-19T00:00:01.000Z",
         "overview": "Determined to win Seabrook’s quiz bowl, Eliza builds a W-band to help her partner Wynter focus.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/27/w780.jpg",
-        "moviedb_id": 5627506
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yzxW9QwetBWjhAtoev28pq6ML8i.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:28",
         "title": "Teeny Witch",
+        "released": "2024-10-26",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2024-10-26T00:00:00.000Z",
         "overview": "Dae’s lack of self-confidence causes her to shrink!",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/28/w780.jpg",
-        "moviedb_id": 5627507
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7Fp8buzNPwadOjGRaAC5CAHSh0D.jpg",
+        "runtime": 12
       },
       {
         "id": "tt21055930:1:29",
         "title": "The Hunter Games",
+        "released": "2024-10-26",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "2024-10-26T00:00:01.000Z",
         "overview": "Monster hunter Harley returns to Seabrook and tries to destroy the werewolves’ moonstone.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/29/w780.jpg",
-        "moviedb_id": 5627508
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iSkIvlqWb9le7XH9d9Ofqert3wJ.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:1:30",
         "title": "A Fridge Too Far",
+        "released": "2024-11-02",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "2024-11-02T00:00:00.000Z",
         "overview": "Zed and his friends find a mini fridge, but it is too mini for them to share.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/30/w780.jpg",
-        "moviedb_id": 5668930
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gj3ukELq6iKE2gyK8n9JFJRLCJz.jpg",
+        "runtime": 12
       },
       {
         "id": "tt21055930:1:31",
         "title": "The Ter-meh-nator",
+        "released": "2024-11-02",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "2024-11-02T00:00:01.000Z",
         "overview": "Bree wants to get into the Cheer Hall(way) of Fame, but a negative comment destroys her confidence.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/31/w780.jpg",
-        "moviedb_id": 5668931
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fwYfCPLlA8ZAUX6JwlFnWwxZ21w.jpg",
+        "runtime": 12
       },
       {
         "id": "tt21055930:1:32",
         "title": "Waved and Confused",
+        "released": "2024-11-09",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "2024-11-09T00:00:00.000Z",
         "overview": "Zed gets tutored by a Debate Bot. Addison and Willa debate the importance of waving.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/32/w780.jpg",
-        "moviedb_id": 5668933
+        "thumbnail": "https://image.tmdb.org/t/p/w500/blo2Kp4z1SRh5DkbKQ4ChoS0ZlS.jpg",
+        "runtime": 12
       },
       {
         "id": "tt21055930:1:33",
         "title": "Abandon Zip",
+        "released": "2024-11-09",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "2024-11-09T00:00:01.000Z",
         "overview": "When a dangerous sinkhole forms in the hallway, Zed and Addison build a zipline to zip over it.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/33/w780.jpg",
-        "moviedb_id": 5668934
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5MZ57ZJDJBMRPskeobBGffa2mJ1.jpg",
+        "runtime": 12
       },
       {
         "id": "tt21055930:1:34",
         "title": "Crazy, Stupid, Crush",
+        "released": "2024-11-16",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "2024-11-16T00:00:00.000Z",
         "overview": "Eliza and Wyatt both want to ask the other to the school dance, but mishaps keep getting in their way.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/34/w780.jpg",
-        "moviedb_id": 5668935
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oFK4EdQOtWRf8rfLx9jZEl20mlf.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21055930:1:35",
         "title": "Ready Player Wynter",
+        "released": "2024-11-16",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "2024-11-16T00:00:01.000Z",
         "overview": "Feeling pressured to plan her future, Wynter uses VR to find her dream job.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/35/w780.jpg",
-        "moviedb_id": 5668936
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2F9TXKlFNPw0CNtfdPdCcssaUeZ.jpg",
+        "runtime": 12
       },
       {
         "id": "tt21055930:1:36",
         "title": "I Wanna Dance with SomeZombie",
+        "released": "2024-11-23",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "2024-11-23T00:00:00.000Z",
         "overview": "Addison uses advanced alien powers that she’s not ready for yet and inadvertently causes destruction at the big school dance.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/36/w780.jpg",
-        "moviedb_id": 5668937
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bdKNqYeboMztqcAosNy4VmuhRwn.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21055930:1:37",
         "title": "Santler Claws Is Comin' to Town",
+        "released": "2024-12-07",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "2024-12-07T00:00:00.000Z",
         "overview": "Zed wants to throw the best zombie holiday party ever.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/1/37/w780.jpg",
-        "moviedb_id": 5869790
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eCozd5z4wc972lcZ977yZZAotuM.jpg",
+        "runtime": 24
       },
       {
         "id": "tt21055930:2:1",
         "title": "Fiends in High Places",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2026-10-27T00:00:00.000Z",
         "overview": "Addison and friends try to solve the mystery of Seabrook Senior Searchnanigans Day.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/1/w780.jpg",
-        "moviedb_id": 7657028
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2UCkYfAkuNfX3H9cYpxNixcH75j.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:2",
         "title": "GET OUT (please)",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2026-10-27T00:00:01.000Z",
         "overview": "Zed fixes up his basement to be the ultimate hangout spot, but Bonzo's art project may ruin it.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/2/w780.jpg",
-        "moviedb_id": 7657029
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2EH46MgiUDOtDTbgUKrdchdu8GM.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:3",
         "title": "Buckventures in Babysitting",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2026-10-27T00:00:02.000Z",
         "overview": "Bucky's new magical face cream accidentally turns his friends into babies.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/3/w780.jpg",
-        "moviedb_id": 7657030
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bHxQUKIWJ7pJxPa87iz16qiEZjw.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:4",
         "title": "Werecity Blues",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2026-10-27T00:00:03.000Z",
         "overview": "Addison films a documentary about Wynter, who has become a football hero due to her game-winning catch.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/4/w780.jpg",
-        "moviedb_id": 7657031
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sJUcFJTqeCyg2AKMKQUrKriPJ4c.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:5",
         "title": "Impractical Magic",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2026-10-27T00:00:04.000Z",
         "overview": "Dae needs to form a coven to complete her \"Trials of Seven\" and become an adult witch.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/5/w780.jpg",
-        "moviedb_id": 7657032
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hH2fFdcAK3D7OOBB6koS33Mgil9.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:6",
         "title": "Bond Over Backwards",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2026-10-27T00:00:05.000Z",
         "overview": "Addison and Wyatt try to fix their awkward friendship before it destroys their relationships.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/6/w780.jpg",
-        "moviedb_id": 7657033
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7cEB0ttN1IZDCTxcC9Wiw1KMRYP.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:7",
         "title": "Pandora's Prawx",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2026-10-27T00:00:06.000Z",
         "overview": "Zed and Bucky bond over their love of Prawx body spray and try to make their own.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/7/w780.jpg",
-        "moviedb_id": 7657034
+        "thumbnail": "https://image.tmdb.org/t/p/w500/R0hTzOBiP3e3JjFltwuXdPZVEb.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:8",
         "title": "Game Fright",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2026-10-27T00:00:07.000Z",
         "overview": "The kids try to keep Addison away from game night, before she becomes an over-competitive monster.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/8/w780.jpg",
-        "moviedb_id": 7657035
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cgoC1KDlB1hj76dlTz1dakQiasI.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:9",
         "title": "Untrue Detective",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2026-10-27T00:00:08.000Z",
         "overview": "Zoey does a project about Lost and Found detectives and becomes a rookie recruit.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/9/w780.jpg",
-        "moviedb_id": 7657036
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rJPEcULJ3qDS4gfMuiSthcbvMBW.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:10",
         "title": "Room for Improv-ment",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2026-10-27T00:00:09.000Z",
         "overview": "Willa fails an improv class, so she recruits Demón to help her.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/10/w780.jpg",
-        "moviedb_id": 7657037
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uxtaWri9TZI3E4sWdRBAvzxYBzR.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:11",
         "title": "Sk8er Wolf",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2026-10-27T00:00:10.000Z",
         "overview": "Willa is a superstar scorer in Luma Ball, but her spotlight hogging frustrates her teammate Addison.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/11/w780.jpg",
-        "moviedb_id": 7657038
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nRgfoSj8TRN4COgyAPtXmZ4AxKn.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:12",
         "title": "Friend-day the 13th",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2026-10-27T00:00:11.000Z",
         "overview": "Addison enlists her clone to go see a Pumpkinface horror movie with Bree.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/12/w780.jpg",
-        "moviedb_id": 7657039
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zKGPaNIbWX0JyHk2PJCSq9OImkS.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:13",
         "title": "The Fairy Prankster",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2026-10-27T00:00:12.000Z",
         "overview": "Fiona, a fairy with a mischievous side, shows up for her first day at Seabrook High.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/13/w780.jpg",
-        "moviedb_id": 7657040
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kCTQpijizk3i5RGCFgw3Z4QTau3.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:14",
         "title": "Swarmed and Dangerous",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2026-10-27T00:00:13.000Z",
         "overview": "Zed is to be crowned King of the Shrimp Boil, but a butterfly swarm threatens his coronation.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/14/w780.jpg",
-        "moviedb_id": 7657041
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AumindqS0f22v0ikuqR0P8RqKLj.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:15",
         "title": "Spookiest Dae of the Year",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2026-10-27T00:00:14.000Z",
         "overview": "For Halloween, Dae takes her aunt's place telling spooky stories to the Witches of the Cauldron. But when the monsters from her stories come to life, can Dae somehow save Seabrook?",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/15/w780.jpg",
-        "moviedb_id": 7657042
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nIDN6L8sOQbVa3SmMlnDUZ6QCW8.jpg",
+        "runtime": 26
       },
       {
         "id": "tt21055930:2:16",
         "title": "Girl, Wynterrupted",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2026-10-27T00:00:15.000Z",
         "overview": "Afraid she's being labeled \"a goofball,\" Wynter takes on a more serious identity.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/16/w780.jpg",
-        "moviedb_id": 7657043
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3A3bk0vePJDzZZDUsV4D2e99SpC.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:17",
         "title": "Bunny Games",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2026-10-27T00:00:16.000Z",
         "overview": "Usually \"too cool\" for toys, Fiona falls in love with Bun-Kins and magically brings them to life.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/17/w780.jpg",
-        "moviedb_id": 7657044
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dyxdJMd4AUeI3n4Z68TaTFC30Mn.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:18",
         "title": "Bree-Cast News",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2026-10-27T00:00:17.000Z",
         "overview": "When Skullberries attack the town, can Bree's A.M. TV show still make her viewers smile?",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/18/w780.jpg",
-        "moviedb_id": 7657045
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lDgDvCFV1mCzsrVDrGunBDl2STY.jpg",
+        "runtime": 13
       },
       {
         "id": "tt21055930:2:19",
         "title": "The Z-O-M-B-I-E-S: The Re-Animated Series Karaoke Singalong Spectacular",
+        "released": "2026-10-27",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2026-10-27T00:00:18.000Z",
         "overview": "Due to a cursed karaoke machine, Zed, Addison and friends must sing for three demon judges.",
-        "thumbnail": "https://episodes.metahub.space/tt21055930/2/19/w780.jpg",
-        "moviedb_id": 7657046
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tmJivuNayxjFKrjubZiAgNBwWNh.jpg",
+        "runtime": 13
       }
     ]
   }

@@ -18,149 +18,273 @@
     "imdb": "tt0115795",
     "tmdb_id": "4375",
     "tvdb_id": "77033",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1996-02-03",
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1996-09-21",
+        "episode_count": 10,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 302575,
+        "name": "Rap Van Winkle",
+        "overview": "C Bear visits the future with Jamal to show him the sad effects of sleeping through his education.",
+        "air_date": "1996-02-03",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 302577,
+        "name": "Emperor's New Gear",
+        "overview": "C Bear arranges Jamal to meet the \"Duke\" in hopes Jamal realizes the clothes he wears do not matter. It's the person he is that counts.",
+        "air_date": "1996-02-10",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 302576,
+        "name": "Big",
+        "overview": "On his 10th birthday, Jamal learns that being an adult has its disadvantages.",
+        "air_date": "1996-02-17",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 302579,
+        "name": "Teeing Off",
+        "overview": "After failing to make it on the school's golf team, Jamal learns he has talent in other key areas.",
+        "air_date": "1996-09-21",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 302580,
+        "name": "The Prince and the Po' Boy",
+        "overview": "Jamal meets a rich cousin and becomes embarrassed about being \"middle-class\". He begins a charade of wealth and high manners, which almost alienates his friends. Jamal learns to appreciate the things money can't buy - family, friends, and love.",
+        "air_date": "1996-09-28",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 302581,
+        "name": "Raging Bully",
+        "overview": "Jamal is teased at school so C Bear teaches Jamal that words can hurt more than fists, and that bullies are in need of friendship and additional understanding.",
+        "air_date": "1996-10-12",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 302583,
+        "name": "Hanging with Mr. Wingo",
+        "overview": "Jamal realizes his dad's job isn't very exciting and begins to lose respect for his dad. C Bear shares with him the value of hard work.",
+        "air_date": "1996-11-02",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 302584,
+        "name": "Big Head Jamal",
+        "overview": "Jamal is fired from a commercial and must apologize to his friends for his obnoxious attitude.",
+        "air_date": "1996-11-09",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 302582,
+        "name": "Sleepless in South Central",
+        "overview": "When Jamal's father goes on a date, Jamal gets jealous and tries to ruin the experience.",
+        "air_date": "1996-11-16",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 302585,
+        "name": "Dumbing Down",
+        "overview": "Jamal convinces Maya to act dumb and lower her test scores before she loses all her friends. C Bear convinces Jamal that he gave Maya the wrong advice.",
+        "air_date": "1996-11-23",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6212800,
+        "name": "The Truth and Nothing But the Truth",
+        "overview": "In order to be an advice columnist for the school paper, Jamal lies. When he can no longer lie, he tells the truth and realizes the truth can hurt.",
+        "air_date": "1997-02-01",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6212801,
+        "name": "Puppy Love",
+        "overview": "After unsuccessful attempts of asking a girl to the dance, Jamal learns it's best to be himself.",
+        "air_date": "1997-02-15",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6212802,
+        "name": "Most Valuable Grandpa",
+        "overview": "Jamal's respect for his grandfather grows when he steps in for Jamal's father at a school picnic.",
+        "air_date": "1997-02-22",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0115795:1:1",
         "title": "Rap Van Winkle",
+        "released": "1996-02-03",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1996-02-03T00:00:00.000Z",
-        "overview": "C Bear visits the future with Jamal to show him the sad effects of sleeping through his education.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/1/1/w780.jpg",
-        "moviedb_id": 302575
+        "overview": "C Bear visits the future with Jamal to show him the sad effects of sleeping through his education."
       },
       {
         "id": "tt0115795:1:2",
         "title": "Emperor's New Gear",
+        "released": "1996-02-10",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1996-02-10T00:00:00.000Z",
-        "overview": "C Bear arranges Jamal to meet the \"Duke\" in hopes Jamal realizes the clothes he wears do not matter. It's the person he is that counts.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/1/2/w780.jpg",
-        "moviedb_id": 302577
+        "overview": "C Bear arranges Jamal to meet the \"Duke\" in hopes Jamal realizes the clothes he wears do not matter. It's the person he is that counts."
       },
       {
         "id": "tt0115795:1:3",
         "title": "Big",
+        "released": "1996-02-17",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1996-02-17T00:00:00.000Z",
-        "overview": "On his 10th birthday, Jamal learns that being an adult has its disadvantages.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/1/3/w780.jpg",
-        "moviedb_id": 302576
+        "overview": "On his 10th birthday, Jamal learns that being an adult has its disadvantages."
       },
       {
         "id": "tt0115795:2:1",
         "title": "Teeing Off",
+        "released": "1996-09-21",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1996-09-21T00:00:00.000Z",
-        "overview": "After failing to make it on the school's golf team, Jamal learns he has talent in other key areas.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/2/1/w780.jpg",
-        "moviedb_id": 302579
+        "overview": "After failing to make it on the school's golf team, Jamal learns he has talent in other key areas."
       },
       {
         "id": "tt0115795:2:2",
         "title": "The Prince and the Po' Boy",
+        "released": "1996-09-28",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1996-09-28T00:00:00.000Z",
-        "overview": "Jamal meets a rich cousin and becomes embarrassed about being \"middle-class\". He begins a charade of wealth and high manners, which almost alienates his friends. Jamal learns to appreciate the things money can't buy - family, friends, and love.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/2/2/w780.jpg",
-        "moviedb_id": 302580
+        "overview": "Jamal meets a rich cousin and becomes embarrassed about being \"middle-class\". He begins a charade of wealth and high manners, which almost alienates his friends. Jamal learns to appreciate the things money can't buy - family, friends, and love."
       },
       {
         "id": "tt0115795:2:3",
         "title": "Raging Bully",
+        "released": "1996-10-12",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1996-10-12T00:00:00.000Z",
-        "overview": "Jamal is teased at school so C Bear teaches Jamal that words can hurt more than fists, and that bullies are in need of friendship and additional understanding.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/2/3/w780.jpg",
-        "moviedb_id": 302581
+        "overview": "Jamal is teased at school so C Bear teaches Jamal that words can hurt more than fists, and that bullies are in need of friendship and additional understanding."
       },
       {
         "id": "tt0115795:2:4",
         "title": "Hanging with Mr. Wingo",
+        "released": "1996-11-02",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1996-11-02T00:00:00.000Z",
-        "overview": "Jamal realizes his dad's job isn't very exciting and begins to lose respect for his dad. C Bear shares with him the value of hard work.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/2/4/w780.jpg",
-        "moviedb_id": 302583
+        "overview": "Jamal realizes his dad's job isn't very exciting and begins to lose respect for his dad. C Bear shares with him the value of hard work."
       },
       {
         "id": "tt0115795:2:5",
         "title": "Big Head Jamal",
+        "released": "1996-11-09",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1996-11-09T00:00:00.000Z",
-        "overview": "Jamal is fired from a commercial and must apologize to his friends for his obnoxious attitude.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/2/5/w780.jpg",
-        "moviedb_id": 302584
+        "overview": "Jamal is fired from a commercial and must apologize to his friends for his obnoxious attitude."
       },
       {
         "id": "tt0115795:2:6",
         "title": "Sleepless in South Central",
+        "released": "1996-11-16",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1996-11-16T00:00:00.000Z",
-        "overview": "When Jamal's father goes on a date, Jamal gets jealous and tries to ruin the experience.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/2/6/w780.jpg",
-        "moviedb_id": 302582
+        "overview": "When Jamal's father goes on a date, Jamal gets jealous and tries to ruin the experience."
       },
       {
         "id": "tt0115795:2:7",
         "title": "Dumbing Down",
+        "released": "1996-11-23",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1996-11-23T00:00:00.000Z",
-        "overview": "Jamal convinces Maya to act dumb and lower her test scores before she loses all her friends. C Bear convinces Jamal that he gave Maya the wrong advice.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/2/7/w780.jpg",
-        "moviedb_id": 302585
+        "overview": "Jamal convinces Maya to act dumb and lower her test scores before she loses all her friends. C Bear convinces Jamal that he gave Maya the wrong advice."
       },
       {
         "id": "tt0115795:2:8",
         "title": "The Truth and Nothing But the Truth",
+        "released": "1997-02-01",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1997-02-01T00:00:00.000Z",
-        "overview": "In order to be an advice columnist for the school paper, Jamal lies. When he can no longer lie, he tells the truth and realizes the truth can hurt.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/2/8/w780.jpg",
-        "moviedb_id": 6212800
+        "overview": "In order to be an advice columnist for the school paper, Jamal lies. When he can no longer lie, he tells the truth and realizes the truth can hurt."
       },
       {
         "id": "tt0115795:2:9",
         "title": "Puppy Love",
+        "released": "1997-02-15",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1997-02-15T00:00:00.000Z",
-        "overview": "After unsuccessful attempts of asking a girl to the dance, Jamal learns it's best to be himself.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/2/9/w780.jpg",
-        "moviedb_id": 6212801
+        "overview": "After unsuccessful attempts of asking a girl to the dance, Jamal learns it's best to be himself."
       },
       {
         "id": "tt0115795:2:10",
         "title": "Most Valuable Grandpa",
+        "released": "1997-02-22",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1997-02-22T00:00:00.000Z",
-        "overview": "Jamal's respect for his grandfather grows when he steps in for Jamal's father at a school picnic.",
-        "thumbnail": "https://episodes.metahub.space/tt0115795/2/10/w780.jpg",
-        "moviedb_id": 6212802
+        "overview": "Jamal's respect for his grandfather grows when he steps in for Jamal's father at a school picnic."
       }
     ]
   }

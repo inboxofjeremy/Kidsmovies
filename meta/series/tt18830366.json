@@ -16,182 +16,362 @@
     "imdb": "tt18830366",
     "tmdb_id": "195352",
     "tvdb_id": "417923",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-04-07",
+        "episode_count": 8,
+        "poster_path": "/98qW6e6rKVG8doUkuezYOpkd8eJ.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2023-02-02",
+        "episode_count": 8,
+        "poster_path": "/mBWFiRzNWrAlLdVRLY4X9TaNJmz.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3602521,
+        "name": "The Pwettiest Pony / Try This Club on for Size",
+        "overview": "Pony wants to enter a cuteness competition, and Pinecone handles it like a true warrior. Pinecone takes rainbow-conjuring to the next level.",
+        "air_date": "2022-04-07",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/yhBzsVgZsPGSCT1OeiFPvFSVFVr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3602562,
+        "name": "Lance or Not / Treat Your Creature",
+        "overview": "Pinecone accidentally breaks her mom's lance and tries to fix it instead of coming clean. Pinecone's competitive nature takes over Pony's special day.",
+        "air_date": "2022-04-07",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/5T7SOqf3VHgEYQpAixpoPMRzcRV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3602564,
+        "name": "O Prickly, Where Art Thou? / Big Trouble in Lil Labyrinth",
+        "overview": "Keeping her stuffy a secret creates a problem for Pinecone. The Lil Rumblers learn their everyday skills can be as powerful as their warrior skills.",
+        "air_date": "2022-04-07",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/5XuQ281I0SZbfnU9ik1tqWRjQpJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3602566,
+        "name": "This Calls for Courage / The Straight and Arrow",
+        "overview": "Pinecone refuses to call for help during her and Pony's first solo mission. Pinecone meets her archery hero, but he isn't what she expected.",
+        "air_date": "2022-04-07",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/dkmGDzvYXEzgg1wT4Jw4mGq5RZO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3602574,
+        "name": "It's a Pony Thing / Hawthorn the Adventurer",
+        "overview": "A well-meaning Pinecone pulls Pony away from his cocoon-sitting duties. Pinecone helps Hawthorn prepare for his Wiz Kids adventure.",
+        "air_date": "2022-04-07",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/pafLMkhVT791eOY5TJQoO20769X.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3602580,
+        "name": "In Plain Sight / Belt or Bust",
+        "overview": "Pinecone is too distracted to help Fauna care for a special plant. A merchant sells the kids fancy new belts in exchange for their treasured possessions.",
+        "air_date": "2022-04-07",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/s3IORbxsNCGDgIf2u1Uz07QX1AM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3602584,
+        "name": "You're On! / The Pony Express",
+        "overview": "Family game night reveals an unusual side of Kimya that Pinecone's never seen. A wood imp stirs up trouble for Pinecone and Annabelle.",
+        "air_date": "2022-04-07",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/sYELlhEhA3IidtAJgBzkytehShV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3602589,
+        "name": "What Would Freda Do? / A Token of Toughness",
+        "overview": "Pinecone insists her Freda the Fierce song is perfect the way it is. A quest to prove her toughness puts Pinecone face to face with a dragon.",
+        "air_date": "2022-04-07",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/iqEnRbffe823xvQhjAeYFPS1NjW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4190690,
+        "name": "Hero Soup / Sleepless at the Sleepover",
+        "overview": "Pinecone tries to make a legendary get-well-soon gift for Gladys. Hawthorn trains with his dad to advance his sleepover skills.",
+        "air_date": "2023-02-02",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/zzMkwWELjhj3AGCAdqUqcy7kRaf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4213178,
+        "name": "The Harvest Spirit / Speak from the Art",
+        "overview": "Pony, Pinecone, and Hawthorn set off to uncover the truth behind a Sturdystone legend. Pinecone gives Annabelle a new perspective on family.",
+        "air_date": "2023-02-02",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/zDUMcFYPscijBIMvzlScR2wdzHf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4213180,
+        "name": "One Night Only / Fountains of Youths",
+        "overview": "Pinecone will do whatever it takes to attend her favorite shows. Hawthorn and Pinecone meet a kid who doesn't know what he wants to be.",
+        "air_date": "2023-02-02",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/bmkrpTmQPg1dcNTcOoi1zqa4k3K.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4213182,
+        "name": "Good Night, Bad Knight / A Life of Adventure",
+        "overview": "The Night Knight visits Pinecone in her dreams. Following Gladys around shows Pinecone there's more to her mentor than she thought.",
+        "air_date": "2023-02-02",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/u5KCQPV2va6rGO1MjISccx0EVPm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4217193,
+        "name": "Pinecone and Horse / Once in a Violetmoon",
+        "overview": "Magpie curses Pinecone and Pony into an alternate life. Hawthorn's spell to repair an old friendship backfires.",
+        "air_date": "2023-02-02",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/fRYmzjbFWMIpWuajRplmK63DIvL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4217195,
+        "name": "Festival of Might / Sage Advice",
+        "overview": "As Keeper of the Crystal for this year's festival, Sturdystone must host Prince Randolf. Pinecone and Pony encounter a giant.",
+        "air_date": "2023-02-02",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/47Y5V5IRZ6co6czFU8NI9mgAUQZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4217197,
+        "name": "Next in Line / A Spell of Your Own",
+        "overview": "Pinecone opens a “help ya” booth that only leads to more problems. The wizard-fencing tournament teaches Hawthorn that it's OK to fail sometimes.",
+        "air_date": "2023-02-02",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/d4fsg0p5Yqh6gYgVsT20TDw9coi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4217199,
+        "name": "The Sturdy Stone",
+        "overview": "When a stone monster threatens to destroy Sturdystone, Pinecone tries to protect the town.",
+        "air_date": "2023-02-02",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/iPTZGrwitEyvtnscey34ABwK3Zx.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt18830366:1:1",
         "title": "The Pwettiest Pony / Try This Club on for Size",
+        "released": "2022-04-07",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-04-07T00:00:00.000Z",
         "overview": "Pony wants to enter a cuteness competition, and Pinecone handles it like a true warrior. Pinecone takes rainbow-conjuring to the next level.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/1/1/w780.jpg",
-        "moviedb_id": 3602521
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yhBzsVgZsPGSCT1OeiFPvFSVFVr.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:1:2",
         "title": "Lance or Not / Treat Your Creature",
+        "released": "2022-04-07",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-04-07T00:00:01.000Z",
         "overview": "Pinecone accidentally breaks her mom's lance and tries to fix it instead of coming clean. Pinecone's competitive nature takes over Pony's special day.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/1/2/w780.jpg",
-        "moviedb_id": 3602562
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5T7SOqf3VHgEYQpAixpoPMRzcRV.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:1:3",
         "title": "O Prickly, Where Art Thou? / Big Trouble in Lil Labyrinth",
+        "released": "2022-04-07",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-04-07T00:00:02.000Z",
         "overview": "Keeping her stuffy a secret creates a problem for Pinecone. The Lil Rumblers learn their everyday skills can be as powerful as their warrior skills.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/1/3/w780.jpg",
-        "moviedb_id": 3602564
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5XuQ281I0SZbfnU9ik1tqWRjQpJ.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:1:4",
         "title": "This Calls for Courage / The Straight and Arrow",
+        "released": "2022-04-07",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-04-07T00:00:03.000Z",
         "overview": "Pinecone refuses to call for help during her and Pony's first solo mission. Pinecone meets her archery hero, but he isn't what she expected.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/1/4/w780.jpg",
-        "moviedb_id": 3602566
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dkmGDzvYXEzgg1wT4Jw4mGq5RZO.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:1:5",
         "title": "It's a Pony Thing / Hawthorn the Adventurer",
+        "released": "2022-04-07",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-04-07T00:00:04.000Z",
         "overview": "A well-meaning Pinecone pulls Pony away from his cocoon-sitting duties. Pinecone helps Hawthorn prepare for his Wiz Kids adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/1/5/w780.jpg",
-        "moviedb_id": 3602574
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pafLMkhVT791eOY5TJQoO20769X.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:1:6",
         "title": "In Plain Sight / Belt or Bust",
+        "released": "2022-04-07",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-04-07T00:00:05.000Z",
         "overview": "Pinecone is too distracted to help Fauna care for a special plant. A merchant sells the kids fancy new belts in exchange for their treasured possessions.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/1/6/w780.jpg",
-        "moviedb_id": 3602580
+        "thumbnail": "https://image.tmdb.org/t/p/w500/s3IORbxsNCGDgIf2u1Uz07QX1AM.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:1:7",
         "title": "You're On! / The Pony Express",
+        "released": "2022-04-07",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-04-07T00:00:06.000Z",
         "overview": "Family game night reveals an unusual side of Kimya that Pinecone's never seen. A wood imp stirs up trouble for Pinecone and Annabelle.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/1/7/w780.jpg",
-        "moviedb_id": 3602584
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sYELlhEhA3IidtAJgBzkytehShV.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:1:8",
         "title": "What Would Freda Do? / A Token of Toughness",
+        "released": "2022-04-07",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-04-07T00:00:07.000Z",
         "overview": "Pinecone insists her Freda the Fierce song is perfect the way it is. A quest to prove her toughness puts Pinecone face to face with a dragon.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/1/8/w780.jpg",
-        "moviedb_id": 3602589
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iqEnRbffe823xvQhjAeYFPS1NjW.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:2:1",
         "title": "Hero Soup / Sleepless at the Sleepover",
+        "released": "2023-02-02",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-02-02T00:00:00.000Z",
         "overview": "Pinecone tries to make a legendary get-well-soon gift for Gladys. Hawthorn trains with his dad to advance his sleepover skills.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/2/1/w780.jpg",
-        "moviedb_id": 4190690
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zzMkwWELjhj3AGCAdqUqcy7kRaf.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:2:2",
         "title": "The Harvest Spirit / Speak from the Art",
+        "released": "2023-02-02",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-02-02T00:00:01.000Z",
         "overview": "Pony, Pinecone, and Hawthorn set off to uncover the truth behind a Sturdystone legend. Pinecone gives Annabelle a new perspective on family.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/2/2/w780.jpg",
-        "moviedb_id": 4213178
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zDUMcFYPscijBIMvzlScR2wdzHf.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:2:3",
         "title": "One Night Only / Fountains of Youths",
+        "released": "2023-02-02",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-02-02T00:00:02.000Z",
         "overview": "Pinecone will do whatever it takes to attend her favorite shows. Hawthorn and Pinecone meet a kid who doesn't know what he wants to be.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/2/3/w780.jpg",
-        "moviedb_id": 4213180
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bmkrpTmQPg1dcNTcOoi1zqa4k3K.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:2:4",
         "title": "Good Night, Bad Knight / A Life of Adventure",
+        "released": "2023-02-02",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-02-02T00:00:03.000Z",
         "overview": "The Night Knight visits Pinecone in her dreams. Following Gladys around shows Pinecone there's more to her mentor than she thought.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/2/4/w780.jpg",
-        "moviedb_id": 4213182
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u5KCQPV2va6rGO1MjISccx0EVPm.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:2:5",
         "title": "Pinecone and Horse / Once in a Violetmoon",
+        "released": "2023-02-02",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-02-02T00:00:04.000Z",
         "overview": "Magpie curses Pinecone and Pony into an alternate life. Hawthorn's spell to repair an old friendship backfires.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/2/5/w780.jpg",
-        "moviedb_id": 4217193
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fRYmzjbFWMIpWuajRplmK63DIvL.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:2:6",
         "title": "Festival of Might / Sage Advice",
+        "released": "2023-02-02",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-02-02T00:00:05.000Z",
         "overview": "As Keeper of the Crystal for this year's festival, Sturdystone must host Prince Randolf. Pinecone and Pony encounter a giant.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/2/6/w780.jpg",
-        "moviedb_id": 4217195
+        "thumbnail": "https://image.tmdb.org/t/p/w500/47Y5V5IRZ6co6czFU8NI9mgAUQZ.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:2:7",
         "title": "Next in Line / A Spell of Your Own",
+        "released": "2023-02-02",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-02-02T00:00:06.000Z",
         "overview": "Pinecone opens a “help ya” booth that only leads to more problems. The wizard-fencing tournament teaches Hawthorn that it's OK to fail sometimes.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/2/7/w780.jpg",
-        "moviedb_id": 4217197
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d4fsg0p5Yqh6gYgVsT20TDw9coi.jpg",
+        "runtime": 23
       },
       {
         "id": "tt18830366:2:8",
         "title": "The Sturdy Stone",
+        "released": "2023-02-02",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-02-02T00:00:07.000Z",
         "overview": "When a stone monster threatens to destroy Sturdystone, Pinecone tries to protect the town.",
-        "thumbnail": "https://episodes.metahub.space/tt18830366/2/8/w780.jpg",
-        "moviedb_id": 4217199
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iPTZGrwitEyvtnscey34ABwK3Zx.jpg",
+        "runtime": 23
       }
     ]
   }

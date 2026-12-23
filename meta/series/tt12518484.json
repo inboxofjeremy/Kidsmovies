@@ -14,424 +14,793 @@
     "imdb": "tt12518484",
     "tmdb_id": "206233",
     "tvdb_id": "405132",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2014-06-18",
+        "episode_count": 11,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2016-03-26",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Rise of the Dinomaster",
+        "overview": "",
+        "air_date": "2021-07-17",
+        "episode_count": 18,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2018-01-10",
+        "episode_count": 2,
+        "poster_path": null
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2019-01-13",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 6,
+        "name": "Season 6 (New series Season 1)",
+        "overview": "",
+        "air_date": "2020-02-21",
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 7,
+        "name": "Season 7 (New Series season 2)",
+        "overview": "",
+        "air_date": "2021-01-01",
+        "episode_count": 2,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3841276,
+        "name": "Play Doh Surprise eggs with Jake & The Neverland Pirates Toys",
+        "overview": "Aaron opens play doh eggs. This is the first episode in what would eventually become T-Rex Ranch.",
+        "air_date": "2014-06-18",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 3841285,
+        "name": "Hydro wheels XXL dump truck pool party!",
+        "overview": "Aaron and LB play with toys in the pool.",
+        "air_date": "2015-07-28",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3841286,
+        "name": "Jurassic World backpack and surprise toys",
+        "overview": "",
+        "air_date": "2015-08-08",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3841301,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2015-08-20",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3841302,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2015-10-05",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3841303,
+        "name": "New Star Wars Toys",
+        "overview": "",
+        "air_date": "2015-10-05",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3841304,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2015-10-29",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3841305,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2015-11-05",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3841306,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "2015-11-12",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3841307,
+        "name": "Giant Star Wars egg opening",
+        "overview": "Darth LB guards a Star Wars mystery egg while Aaron trains to become a Jedi and stop him.",
+        "air_date": "2015-12-16",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 3841308,
+        "name": "Fun at Six Flags amusement park!",
+        "overview": "",
+        "air_date": "2016-01-07",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4941338,
+        "name": "Toy hunt in Dino park",
+        "overview": "",
+        "air_date": "2016-03-26",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 4941339,
+        "name": "Max and Bella's Eggcellent Adventure",
+        "overview": "In this BRAND NEW T-Rex Ranch Episode for kids, the park rangers come across a glowing mystery egg! What will be inside?",
+        "air_date": "2021-07-17",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 5644544,
+        "name": "The Cool Down",
+        "overview": "The park rangers have a mystery dinosaur egg that starts to hatch! What will be inside? Find out in this brand new T-Rex Ranch episode for kids'!",
+        "air_date": "2021-07-24",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644545,
+        "name": "And Park Ranger Bella As Ridley Jones",
+        "overview": "Park Ranger Bella's new favorite character, Ridley Jones, is the inspiration for an adventure at the museum, but the Park Rangers get more adventure than they bargained for when Asher loses a baby T-Rex inside the building!",
+        "air_date": "2021-07-30",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644546,
+        "name": "Dino Surplus! Cute Baby Dinosaur Eggs",
+        "overview": "In this brand new T-Rex Ranch adventure, the Dinomaster makes a return! The park rangers need to watch out and protect the baby dinosaur eggs!",
+        "air_date": "2021-08-14",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644547,
+        "name": "Birthday Cake Surprise for Park Ranger Orson",
+        "overview": "Park Ranger Orson gets an awesome Birthday cake surprise!",
+        "air_date": "2021-08-28",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644548,
+        "name": "Dino Hide and Seek",
+        "overview": "The park rangers go on a mission to capture a Velociraptor!",
+        "air_date": "2021-09-04",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644549,
+        "name": "The Smores Mission - Play with the Park Rangers",
+        "overview": "The park rangers are playing a new game called Spiny Golf when the ball gets caught in a Brachiosaurus' mouth!",
+        "air_date": "2021-09-11",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644550,
+        "name": "Dino Master's Super Secret Mission",
+        "overview": "The Dino Master has put Park Ranger Asher into a trance! While the other rangers are off on a Dino Translation Trip within the park, Park Ranger Asher is hypnotized into giving the baby Brachiosaurus to the evil Dino Master. Can Rangers Maisie, Bella, and Wyatt save him before they lose the baby dino?",
+        "air_date": "2021-09-21",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644551,
+        "name": "Leapin' Lava",
+        "overview": "With Park Ranger Orson away, Maisie, Bella and Asher turn to the Dino Master for advice when they can't figure out why their last dino egg won't hatch!",
+        "air_date": "2021-09-25",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644552,
+        "name": "Park Ranger S.A.M",
+        "overview": "The Dino Master sends his most devious invention yet! A robot girl named S.A.M., (the Secret Autonomous Machine) -- to try and steal T-Rex Ranch's new baby Triceratops, but the Park Rangers turn the tables just in time and end up with a powerful new ally!",
+        "air_date": "2021-10-09",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644553,
+        "name": "Now You See Him...",
+        "overview": "Asher wants to impress his fellow Park Rangers with a magic trick! He discovers the Dino Master's old Invisibility Cloak but when a raptor gets hold of the cloak, the park rangers must think quickly to save the day!",
+        "air_date": "2021-10-16",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644554,
+        "name": "Night of the Were-Dino",
+        "overview": "Someone is emptying the fridge in Dino HQ every night, but who could it be? Orson’s bet is on the sneaky baby dinos, but Asher thinks it might be the mysterious Were-Dino; half-Raptor, half-Werewolf of T-Rex Ranch lore!",
+        "air_date": "2021-10-23",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644556,
+        "name": "The Great Gadget Off",
+        "overview": "When Orson asks the Park Rangers to come up with new dino gadgets, Asher effortlessly comes up with dozens while Sam struggles to come up with just one. Meanwhile, Bella and Maisie try to teach the baby dinos how to fetch.",
+        "air_date": "2021-11-13",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644558,
+        "name": "Rainbow Reptiles",
+        "overview": "Park Ranger Asher finds a rainbow ray and makes the T-Rex Ranch dinosaurs different colors!",
+        "air_date": "2021-11-20",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644559,
+        "name": "Dino Remote Control",
+        "overview": "Park Ranger Asher gets an awesome new Dino-Gadget that allows him to pause and rewind dinosaurs!",
+        "air_date": "2021-11-27",
+        "season_number": 3,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644560,
+        "name": "T-Rexmas: A T-Rex Ranch Holiday Musical",
+        "overview": "December 11, 2021\n\nMaisie rescues the Park Rangers from their holiday doldrums when she tells them all about her favorite holiday, T-Rexmas! Unfortunately, the excitement is short-lived when everyone discovers that the Dino Master has (seemingly) stolen their baby Parasaurolophus!",
+        "air_date": "2021-12-11",
+        "season_number": 3,
+        "episode_number": 16,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644562,
+        "name": "Sinister Siblings",
+        "overview": "",
+        "air_date": "2021-12-18",
+        "season_number": 3,
+        "episode_number": 17,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5644571,
+        "name": "Babysitter Trouble",
+        "overview": "The Park Rangers become the unlikely caretakers of the Dino Master’s nephew, Finn! His aspirations to follow in his Uncle’s disruptive footsteps prove challenging as Bella tries to finish a homework assignment.",
+        "air_date": "2021-12-25",
+        "season_number": 3,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4941340,
+        "name": "Dino egg rescue & NERF battle!",
+        "overview": "",
+        "air_date": "2018-01-10",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 4941343,
+        "name": "Jurassic World Fallen Kingdom surprise toys with Chris Pratt & Bryce Dallas Howard",
+        "overview": "",
+        "air_date": "2018-01-17",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 4941342,
+        "name": "Dinosaur surprise Birthday Party!",
+        "overview": "Aaron and LB open toys for Aaron's Birthday party.",
+        "air_date": "2019-01-13",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 4941382,
+        "name": "Dinosaur Escape",
+        "overview": "",
+        "air_date": "2020-02-21",
+        "season_number": 6,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 7
+      },
+      {
+        "id": 6264984,
+        "name": "Scaredactyl",
+        "overview": "",
+        "air_date": "2020-12-05",
+        "season_number": 6,
+        "episode_number": 21,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6264985,
+        "name": "Tiny Dinos",
+        "overview": "",
+        "air_date": "2020-12-12",
+        "season_number": 6,
+        "episode_number": 22,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5071821,
+        "name": "Dino bubbles",
+        "overview": "",
+        "air_date": "2021-01-01",
+        "season_number": 7,
+        "episode_number": 1,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 4
+      },
+      {
+        "id": 6264986,
+        "name": "The Scavenger Hunt",
+        "overview": "",
+        "air_date": "2021-01-08",
+        "season_number": 7,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt12518484:1:1",
         "title": "Play Doh Surprise eggs with Jake & The Neverland Pirates Toys",
+        "released": "2014-06-18",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2014-06-18T00:00:00.000Z",
-        "overview": "Aaron opens play doh eggs. This is the first episode in what would eventually become T-Rex Ranch.",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/1/1/w780.jpg",
-        "moviedb_id": 3841276
+        "overview": "Aaron opens play doh eggs. This is the first episode in what would eventually become T-Rex Ranch."
       },
       {
         "id": "tt12518484:1:2",
         "title": "Hydro wheels XXL dump truck pool party!",
+        "released": "2015-07-28",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2015-07-28T00:00:00.000Z",
-        "overview": "Aaron and LB play with toys in the pool.",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/1/2/w780.jpg",
-        "moviedb_id": 3841285
+        "overview": "Aaron and LB play with toys in the pool."
       },
       {
         "id": "tt12518484:1:3",
         "title": "Jurassic World backpack and surprise toys",
+        "released": "2015-08-08",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "2015-08-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/1/3/w780.jpg",
-        "moviedb_id": 3841286
+        "episode": 3
       },
       {
         "id": "tt12518484:1:4",
         "title": "Episode 4",
+        "released": "2015-08-20",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "2015-08-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/1/4/w780.jpg",
-        "moviedb_id": 3841301
+        "episode": 4
       },
       {
         "id": "tt12518484:1:5",
         "title": "Episode 5",
+        "released": "2015-10-05",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "2015-10-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/1/5/w780.jpg",
-        "moviedb_id": 3841302
+        "episode": 5
       },
       {
         "id": "tt12518484:1:6",
         "title": "New Star Wars Toys",
+        "released": "2015-10-05",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "2015-10-05T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/1/6/w780.jpg",
-        "moviedb_id": 3841303
+        "episode": 6
       },
       {
         "id": "tt12518484:1:7",
         "title": "Episode 7",
+        "released": "2015-10-29",
         "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "2015-10-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/1/7/w780.jpg",
-        "moviedb_id": 3841304
+        "episode": 7
       },
       {
         "id": "tt12518484:1:8",
         "title": "Episode 8",
+        "released": "2015-11-05",
         "season": 1,
-        "episode": 8,
-        "number": 8,
-        "released": "2015-11-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/1/8/w780.jpg",
-        "moviedb_id": 3841305
+        "episode": 8
       },
       {
         "id": "tt12518484:1:9",
         "title": "Episode 9",
+        "released": "2015-11-12",
         "season": 1,
-        "episode": 9,
-        "number": 9,
-        "released": "2015-11-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/1/9/w780.jpg",
-        "moviedb_id": 3841306
+        "episode": 9
       },
       {
         "id": "tt12518484:1:10",
         "title": "Giant Star Wars egg opening",
+        "released": "2015-12-16",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2015-12-16T00:00:00.000Z",
-        "overview": "Darth LB guards a Star Wars mystery egg while Aaron trains to become a Jedi and stop him.",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/1/10/w780.jpg",
-        "moviedb_id": 3841307
+        "overview": "Darth LB guards a Star Wars mystery egg while Aaron trains to become a Jedi and stop him."
       },
       {
         "id": "tt12518484:1:11",
         "title": "Fun at Six Flags amusement park!",
+        "released": "2016-01-07",
         "season": 1,
-        "episode": 11,
-        "number": 11,
-        "released": "2016-01-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/1/11/w780.jpg",
-        "moviedb_id": 3841308
+        "episode": 11
       },
       {
         "id": "tt12518484:2:1",
         "title": "Toy hunt in Dino park",
+        "released": "2016-03-26",
         "season": 2,
-        "episode": 1,
-        "number": 1,
-        "released": "2016-03-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/2/1/w780.jpg",
-        "moviedb_id": 4941338
+        "episode": 1
       },
       {
         "id": "tt12518484:3:1",
         "title": "Max and Bella's Eggcellent Adventure",
+        "released": "2021-07-17",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2021-07-17T00:00:00.000Z",
         "overview": "In this BRAND NEW T-Rex Ranch Episode for kids, the park rangers come across a glowing mystery egg! What will be inside?",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/1/w780.jpg",
-        "moviedb_id": 4941339
+        "runtime": 10
       },
       {
         "id": "tt12518484:3:2",
         "title": "The Cool Down",
+        "released": "2021-07-24",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2021-07-24T00:00:00.000Z",
         "overview": "The park rangers have a mystery dinosaur egg that starts to hatch! What will be inside? Find out in this brand new T-Rex Ranch episode for kids'!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/2/w780.jpg",
-        "moviedb_id": 5644544
+        "runtime": 10
       },
       {
         "id": "tt12518484:3:3",
         "title": "And Park Ranger Bella As Ridley Jones",
+        "released": "2021-07-30",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2021-07-30T00:00:00.000Z",
         "overview": "Park Ranger Bella's new favorite character, Ridley Jones, is the inspiration for an adventure at the museum, but the Park Rangers get more adventure than they bargained for when Asher loses a baby T-Rex inside the building!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/3/w780.jpg",
-        "moviedb_id": 5644545
+        "runtime": 10
       },
       {
         "id": "tt12518484:3:4",
         "title": "Dino Surplus! Cute Baby Dinosaur Eggs",
+        "released": "2021-08-14",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2021-08-14T00:00:00.000Z",
         "overview": "In this brand new T-Rex Ranch adventure, the Dinomaster makes a return! The park rangers need to watch out and protect the baby dinosaur eggs!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/4/w780.jpg",
-        "moviedb_id": 5644546
+        "runtime": 11
       },
       {
         "id": "tt12518484:3:5",
         "title": "Birthday Cake Surprise for Park Ranger Orson",
+        "released": "2021-08-28",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2021-08-28T00:00:00.000Z",
         "overview": "Park Ranger Orson gets an awesome Birthday cake surprise!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/5/w780.jpg",
-        "moviedb_id": 5644547
+        "runtime": 11
       },
       {
         "id": "tt12518484:3:6",
         "title": "Dino Hide and Seek",
+        "released": "2021-09-04",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2021-09-04T00:00:00.000Z",
         "overview": "The park rangers go on a mission to capture a Velociraptor!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/6/w780.jpg",
-        "moviedb_id": 5644548
+        "runtime": 10
       },
       {
         "id": "tt12518484:3:7",
         "title": "The Smores Mission - Play with the Park Rangers",
+        "released": "2021-09-11",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2021-09-11T00:00:00.000Z",
         "overview": "The park rangers are playing a new game called Spiny Golf when the ball gets caught in a Brachiosaurus' mouth!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/7/w780.jpg",
-        "moviedb_id": 5644549
+        "runtime": 10
       },
       {
         "id": "tt12518484:3:8",
         "title": "Dino Master's Super Secret Mission",
+        "released": "2021-09-21",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2021-09-21T00:00:00.000Z",
         "overview": "The Dino Master has put Park Ranger Asher into a trance! While the other rangers are off on a Dino Translation Trip within the park, Park Ranger Asher is hypnotized into giving the baby Brachiosaurus to the evil Dino Master. Can Rangers Maisie, Bella, and Wyatt save him before they lose the baby dino?",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/8/w780.jpg",
-        "moviedb_id": 5644550
+        "runtime": 9
       },
       {
         "id": "tt12518484:3:9",
         "title": "Leapin' Lava",
+        "released": "2021-09-25",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2021-09-25T00:00:00.000Z",
         "overview": "With Park Ranger Orson away, Maisie, Bella and Asher turn to the Dino Master for advice when they can't figure out why their last dino egg won't hatch!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/9/w780.jpg",
-        "moviedb_id": 5644551
+        "runtime": 12
       },
       {
         "id": "tt12518484:3:10",
         "title": "Park Ranger S.A.M",
+        "released": "2021-10-09",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2021-10-09T00:00:00.000Z",
         "overview": "The Dino Master sends his most devious invention yet! A robot girl named S.A.M., (the Secret Autonomous Machine) -- to try and steal T-Rex Ranch's new baby Triceratops, but the Park Rangers turn the tables just in time and end up with a powerful new ally!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/10/w780.jpg",
-        "moviedb_id": 5644552
+        "runtime": 11
       },
       {
         "id": "tt12518484:3:11",
         "title": "Now You See Him...",
+        "released": "2021-10-16",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2021-10-16T00:00:00.000Z",
         "overview": "Asher wants to impress his fellow Park Rangers with a magic trick! He discovers the Dino Master's old Invisibility Cloak but when a raptor gets hold of the cloak, the park rangers must think quickly to save the day!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/11/w780.jpg",
-        "moviedb_id": 5644553
+        "runtime": 11
       },
       {
         "id": "tt12518484:3:12",
         "title": "Night of the Were-Dino",
+        "released": "2021-10-23",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2021-10-23T00:00:00.000Z",
         "overview": "Someone is emptying the fridge in Dino HQ every night, but who could it be? Orson’s bet is on the sneaky baby dinos, but Asher thinks it might be the mysterious Were-Dino; half-Raptor, half-Werewolf of T-Rex Ranch lore!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/12/w780.jpg",
-        "moviedb_id": 5644554
+        "runtime": 11
       },
       {
         "id": "tt12518484:3:13",
         "title": "The Great Gadget Off",
+        "released": "2021-11-13",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2021-11-13T00:00:00.000Z",
         "overview": "When Orson asks the Park Rangers to come up with new dino gadgets, Asher effortlessly comes up with dozens while Sam struggles to come up with just one. Meanwhile, Bella and Maisie try to teach the baby dinos how to fetch.",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/13/w780.jpg",
-        "moviedb_id": 5644556
+        "runtime": 9
       },
       {
         "id": "tt12518484:3:14",
         "title": "Rainbow Reptiles",
+        "released": "2021-11-20",
         "season": 3,
         "episode": 14,
-        "number": 14,
-        "released": "2021-11-20T00:00:00.000Z",
         "overview": "Park Ranger Asher finds a rainbow ray and makes the T-Rex Ranch dinosaurs different colors!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/14/w780.jpg",
-        "moviedb_id": 5644558
+        "runtime": 10
       },
       {
         "id": "tt12518484:3:15",
         "title": "Dino Remote Control",
+        "released": "2021-11-27",
         "season": 3,
         "episode": 15,
-        "number": 15,
-        "released": "2021-11-27T00:00:00.000Z",
         "overview": "Park Ranger Asher gets an awesome new Dino-Gadget that allows him to pause and rewind dinosaurs!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/15/w780.jpg",
-        "moviedb_id": 5644559
+        "runtime": 11
       },
       {
         "id": "tt12518484:3:16",
         "title": "T-Rexmas: A T-Rex Ranch Holiday Musical",
+        "released": "2021-12-11",
         "season": 3,
         "episode": 16,
-        "number": 16,
-        "released": "2021-12-11T00:00:00.000Z",
         "overview": "December 11, 2021\n\nMaisie rescues the Park Rangers from their holiday doldrums when she tells them all about her favorite holiday, T-Rexmas! Unfortunately, the excitement is short-lived when everyone discovers that the Dino Master has (seemingly) stolen their baby Parasaurolophus!",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/16/w780.jpg",
-        "moviedb_id": 5644560
+        "runtime": 15
       },
       {
         "id": "tt12518484:3:17",
         "title": "Sinister Siblings",
+        "released": "2021-12-18",
         "season": 3,
         "episode": 17,
-        "number": 17,
-        "released": "2021-12-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/17/w780.jpg",
-        "moviedb_id": 5644562
+        "runtime": 12
       },
       {
         "id": "tt12518484:3:18",
         "title": "Babysitter Trouble",
+        "released": "2021-12-25",
         "season": 3,
         "episode": 18,
-        "number": 18,
-        "released": "2021-12-25T00:00:00.000Z",
         "overview": "The Park Rangers become the unlikely caretakers of the Dino Master’s nephew, Finn! His aspirations to follow in his Uncle’s disruptive footsteps prove challenging as Bella tries to finish a homework assignment.",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/3/18/w780.jpg",
-        "moviedb_id": 5644571
+        "runtime": 11
       },
       {
         "id": "tt12518484:4:1",
         "title": "Dino egg rescue & NERF battle!",
+        "released": "2018-01-10",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2021-12-25T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/4/1/w780.jpg",
-        "moviedb_id": 4941340
+        "runtime": 12
       },
       {
         "id": "tt12518484:4:2",
         "title": "Jurassic World Fallen Kingdom surprise toys with Chris Pratt & Bryce Dallas Howard",
+        "released": "2018-01-17",
         "season": 4,
-        "episode": 2,
-        "number": 2,
-        "released": "2021-12-25T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/4/2/w780.jpg",
-        "moviedb_id": 4941343
+        "episode": 2
       },
       {
         "id": "tt12518484:5:1",
         "title": "Dinosaur surprise Birthday Party!",
+        "released": "2019-01-13",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2021-12-25T00:00:03.000Z",
-        "overview": "Aaron and LB open toys for Aaron's Birthday party.",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/5/1/w780.jpg",
-        "moviedb_id": 4941342
+        "overview": "Aaron and LB open toys for Aaron's Birthday party."
       },
       {
         "id": "tt12518484:6:1",
         "title": "Dinosaur Escape",
+        "released": "2020-02-21",
         "season": 6,
-        "episode": 1,
-        "number": 1,
-        "released": "2021-12-25T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/6/1/w780.jpg",
-        "moviedb_id": 4941382
+        "episode": 1
       },
       {
         "id": "tt12518484:6:21",
         "title": "Scaredactyl",
+        "released": "2020-12-05",
         "season": 6,
         "episode": 21,
-        "number": 21,
-        "released": "2021-12-25T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/6/21/w780.jpg",
-        "moviedb_id": 6264984
+        "runtime": 12
       },
       {
         "id": "tt12518484:6:22",
         "title": "Tiny Dinos",
+        "released": "2020-12-12",
         "season": 6,
         "episode": 22,
-        "number": 22,
-        "released": "2021-12-25T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/6/22/w780.jpg",
-        "moviedb_id": 6264985
+        "runtime": 13
       },
       {
         "id": "tt12518484:7:1",
         "title": "Dino bubbles",
+        "released": "2021-01-01",
         "season": 7,
         "episode": 1,
-        "number": 1,
-        "released": "2021-12-25T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/7/1/w780.jpg",
-        "moviedb_id": 5071821
+        "runtime": 10
       },
       {
         "id": "tt12518484:7:2",
         "title": "The Scavenger Hunt",
+        "released": "2021-01-08",
         "season": 7,
-        "episode": 2,
-        "number": 2,
-        "released": "2021-12-25T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt12518484/7/2/w780.jpg",
-        "moviedb_id": 6264986
+        "episode": 2
       }
     ]
   }

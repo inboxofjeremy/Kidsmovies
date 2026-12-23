@@ -16,149 +16,265 @@
     "imdb": "tt0372062",
     "tmdb_id": "10072",
     "tvdb_id": "139531",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2003-06-26",
+        "episode_count": 13,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 416818,
+        "name": "Inherit the Cheese",
+        "overview": "",
+        "air_date": "2003-06-26",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416819,
+        "name": "Spring of Love",
+        "overview": "",
+        "air_date": "2003-07-03",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416820,
+        "name": "Rat Day Afternoon",
+        "overview": "",
+        "air_date": "2003-07-10",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416821,
+        "name": "Manrattan",
+        "overview": "",
+        "air_date": "2003-07-17",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416822,
+        "name": "Mergers and Acquisitions",
+        "overview": "",
+        "air_date": "2003-07-24",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416823,
+        "name": "Sleeps with the Fishes",
+        "overview": "",
+        "air_date": "2003-07-31",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416824,
+        "name": "The Reunion",
+        "overview": "",
+        "air_date": "2003-08-07",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416825,
+        "name": "Old Flame",
+        "overview": "",
+        "air_date": "2003-08-14",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416826,
+        "name": "Strange Bedfellows",
+        "overview": "",
+        "air_date": "2003-09-28",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416827,
+        "name": "This Is Not a Pipe",
+        "overview": "",
+        "air_date": "2003-10-05",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416828,
+        "name": "Catch Me If You Can",
+        "overview": "",
+        "air_date": "2003-11-25",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416829,
+        "name": "Future Ex-Wife",
+        "overview": "",
+        "air_date": "2003-12-02",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 416830,
+        "name": "A Good Execution",
+        "overview": "",
+        "air_date": "2003-12-11",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0372062:1:1",
         "title": "Inherit the Cheese",
+        "released": "2003-06-26",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2003-06-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/1/w780.jpg",
-        "moviedb_id": 416818
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:2",
         "title": "Spring of Love",
+        "released": "2003-07-03",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2003-07-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/2/w780.jpg",
-        "moviedb_id": 416819
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:3",
         "title": "Rat Day Afternoon",
+        "released": "2003-07-10",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2003-07-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/3/w780.jpg",
-        "moviedb_id": 416820
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:4",
         "title": "Manrattan",
+        "released": "2003-07-17",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2003-07-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/4/w780.jpg",
-        "moviedb_id": 416821
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:5",
         "title": "Mergers and Acquisitions",
+        "released": "2003-07-24",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2003-07-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/5/w780.jpg",
-        "moviedb_id": 416822
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:6",
         "title": "Sleeps with the Fishes",
+        "released": "2003-07-31",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2003-07-31T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/6/w780.jpg",
-        "moviedb_id": 416823
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:7",
         "title": "The Reunion",
+        "released": "2003-08-07",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2003-08-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/7/w780.jpg",
-        "moviedb_id": 416824
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:8",
         "title": "Old Flame",
+        "released": "2003-08-14",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2003-08-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/8/w780.jpg",
-        "moviedb_id": 416825
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:9",
         "title": "Strange Bedfellows",
+        "released": "2003-09-28",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2003-09-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/9/w780.jpg",
-        "moviedb_id": 416826
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:10",
         "title": "This Is Not a Pipe",
+        "released": "2003-10-05",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2003-10-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/10/w780.jpg",
-        "moviedb_id": 416827
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:11",
         "title": "Catch Me If You Can",
+        "released": "2003-11-25",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2003-11-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/11/w780.jpg",
-        "moviedb_id": 416828
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:12",
         "title": "Future Ex-Wife",
+        "released": "2003-12-02",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2003-12-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/12/w780.jpg",
-        "moviedb_id": 416829
+        "runtime": 30
       },
       {
         "id": "tt0372062:1:13",
         "title": "A Good Execution",
+        "released": "2003-12-11",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2003-12-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0372062/1/13/w780.jpg",
-        "moviedb_id": 416830
+        "runtime": 30
       }
     ]
   }

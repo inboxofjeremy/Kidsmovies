@@ -16,186 +16,311 @@
     "imdb": "tt0819085",
     "tmdb_id": "10676",
     "tvdb_id": "85125",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2006-10-18",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2008-10-09",
+        "episode_count": 2,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 433258,
+        "name": "Movie Theater",
+        "overview": "Shane and David make a movie (directed by Puppet), then search for the movie theatre to watch it.",
+        "air_date": "2006-10-18",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433260,
+        "name": "Barbershop",
+        "overview": "After visiting The Very Hairy room, Shane is apprehensive about getting a hair cut. David and his blanket Bob help Shane get to the barbershop",
+        "air_date": "2006-10-20",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433259,
+        "name": "Art Museum",
+        "overview": "After finding no place to hang his newly created masterpiece; Shane, along with David, search for the art museum to hang it.",
+        "air_date": "2006-10-16",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433261,
+        "name": "Pet Shop",
+        "overview": "Yearning for a relationship like that between Fido and Shane, David decides he needs a pet and after Shane and David visit the Puppy Room, where they find out where you can buy dogs, cats, rabbits or anything: the pet shop, they look for the pet shop.",
+        "air_date": "2006-10-23",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433262,
+        "name": "Camping",
+        "overview": "After their bedrooms disappear, the boys search for another place to sleep.",
+        "air_date": "2006-10-25",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433263,
+        "name": "Picnic",
+        "overview": "Shane and David take Fido the Fly on his first-ever picnic",
+        "air_date": "2006-10-27",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433265,
+        "name": "Airport",
+        "overview": "Shane and David volunteer to pick up Puppet's cousin (Mary Annette) at the airport, but have to find it first",
+        "air_date": "2006-10-30",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433264,
+        "name": "Beach",
+        "overview": "After losing the beach ball they were playing with, Shane and David search for the beach to find it",
+        "air_date": "2006-11-01",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433268,
+        "name": "Marching Band",
+        "overview": "Shane and David invent imaginary musical instruments and set out to join a marching band.",
+        "air_date": "2006-11-06",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433266,
+        "name": "Birthday Party",
+        "overview": "Shane and David are invited to a surprise birthday party that turns out to be for them!",
+        "air_date": "2006-11-08",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433267,
+        "name": "Farm",
+        "overview": "Shane and David's band, the Talking Airheads, faces a setback when David's cow bell (which just so happens to be attached to an imaginary cow) disappears",
+        "air_date": "2006-10-13",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433269,
+        "name": "Ice Cream Truck",
+        "overview": "Shane and David seek to discover the delicious, delectable, and DEEE-LIIIGHT-FUUUUL joys of the frozen treat known as ICE CREAM. They also need to get three imaginary pets out of their way: Evan the Pig, Helen the Baby Hippo, and Giorgio the Caterpillar.",
+        "air_date": "2006-11-10",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433270,
+        "name": "Mini Golf",
+        "overview": "Shane and David are baffled when a mysterious orange thing appears in their living room. They use deductive reasoning to narrow down what it actually is like, and where it belongs",
+        "air_date": "2006-11-13",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433271,
+        "name": "Halloween",
+        "overview": "Shane and David are going trick-or-treat.",
+        "air_date": "2008-10-09",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 433272,
+        "name": "Football",
+        "overview": "Shane and David are ready for the Football game.",
+        "air_date": "2008-11-08",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
-        "name": "Movie theater",
-        "season": 1,
-        "number": 1,
-        "firstAired": "2006-10-16T00:00:00.000Z",
-        "tvdb_id": 436327,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/1/w780.jpg",
         "id": "tt0819085:1:1",
-        "released": "2006-10-16T00:00:00.000Z",
-        "episode": 1
+        "title": "Movie Theater",
+        "released": "2006-10-18",
+        "season": 1,
+        "episode": 1,
+        "overview": "Shane and David make a movie (directed by Puppet), then search for the movie theatre to watch it."
       },
       {
-        "name": "Barbershop",
-        "season": 1,
-        "number": 2,
-        "firstAired": "2006-10-17T00:00:00.000Z",
-        "tvdb_id": 436328,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/2/w780.jpg",
         "id": "tt0819085:1:2",
-        "released": "2006-10-17T00:00:00.000Z",
-        "episode": 2
+        "title": "Barbershop",
+        "released": "2006-10-20",
+        "season": 1,
+        "episode": 2,
+        "overview": "After visiting The Very Hairy room, Shane is apprehensive about getting a hair cut. David and his blanket Bob help Shane get to the barbershop"
       },
       {
-        "name": "Art Museum",
-        "season": 1,
-        "number": 3,
-        "firstAired": "2006-10-18T00:00:00.000Z",
-        "tvdb_id": 436329,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/3/w780.jpg",
         "id": "tt0819085:1:3",
-        "released": "2006-10-18T00:00:00.000Z",
-        "episode": 3
+        "title": "Art Museum",
+        "released": "2006-10-16",
+        "season": 1,
+        "episode": 3,
+        "overview": "After finding no place to hang his newly created masterpiece; Shane, along with David, search for the art museum to hang it."
       },
       {
-        "name": "Pet Shop",
-        "season": 1,
-        "number": 4,
-        "firstAired": "2006-10-19T00:00:00.000Z",
-        "tvdb_id": 436330,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/4/w780.jpg",
         "id": "tt0819085:1:4",
-        "released": "2006-10-19T00:00:00.000Z",
-        "episode": 4
+        "title": "Pet Shop",
+        "released": "2006-10-23",
+        "season": 1,
+        "episode": 4,
+        "overview": "Yearning for a relationship like that between Fido and Shane, David decides he needs a pet and after Shane and David visit the Puppy Room, where they find out where you can buy dogs, cats, rabbits or anything: the pet shop, they look for the pet shop."
       },
       {
-        "name": "Camping",
-        "season": 1,
-        "number": 5,
-        "firstAired": "2006-10-20T00:00:00.000Z",
-        "tvdb_id": 436331,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/5/w780.jpg",
         "id": "tt0819085:1:5",
-        "released": "2006-10-20T00:00:00.000Z",
-        "episode": 5
+        "title": "Camping",
+        "released": "2006-10-25",
+        "season": 1,
+        "episode": 5,
+        "overview": "After their bedrooms disappear, the boys search for another place to sleep."
       },
       {
-        "name": "Picnic",
-        "season": 1,
-        "number": 6,
-        "firstAired": "2006-11-02T00:00:00.000Z",
-        "tvdb_id": 436332,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/6/w780.jpg",
         "id": "tt0819085:1:6",
-        "released": "2006-11-02T00:00:00.000Z",
-        "episode": 6
+        "title": "Picnic",
+        "released": "2006-10-27",
+        "season": 1,
+        "episode": 6,
+        "overview": "Shane and David take Fido the Fly on his first-ever picnic"
       },
       {
-        "name": "Airport",
-        "season": 1,
-        "number": 7,
-        "firstAired": "2006-11-03T00:00:00.000Z",
-        "tvdb_id": 436333,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/7/w780.jpg",
         "id": "tt0819085:1:7",
-        "released": "2006-11-03T00:00:00.000Z",
-        "episode": 7
+        "title": "Airport",
+        "released": "2006-10-30",
+        "season": 1,
+        "episode": 7,
+        "overview": "Shane and David volunteer to pick up Puppet's cousin (Mary Annette) at the airport, but have to find it first"
       },
       {
-        "name": "Beach",
-        "season": 1,
-        "number": 8,
-        "firstAired": "2006-11-04T00:00:00.000Z",
-        "tvdb_id": 436334,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/8/w780.jpg",
         "id": "tt0819085:1:8",
-        "released": "2006-11-04T00:00:00.000Z",
-        "episode": 8
+        "title": "Beach",
+        "released": "2006-11-01",
+        "season": 1,
+        "episode": 8,
+        "overview": "After losing the beach ball they were playing with, Shane and David search for the beach to find it"
       },
       {
-        "name": "Marching Band",
-        "season": 1,
-        "number": 9,
-        "firstAired": "2006-11-05T00:00:00.000Z",
-        "tvdb_id": 436335,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/9/w780.jpg",
         "id": "tt0819085:1:9",
-        "released": "2006-11-05T00:00:00.000Z",
-        "episode": 9
+        "title": "Marching Band",
+        "released": "2006-11-06",
+        "season": 1,
+        "episode": 9,
+        "overview": "Shane and David invent imaginary musical instruments and set out to join a marching band."
       },
       {
-        "name": "Birthday Party",
-        "season": 1,
-        "number": 10,
-        "firstAired": "2007-01-05T00:00:00.000Z",
-        "tvdb_id": 436336,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/10/w780.jpg",
         "id": "tt0819085:1:10",
-        "released": "2007-01-05T00:00:00.000Z",
-        "episode": 10
+        "title": "Birthday Party",
+        "released": "2006-11-08",
+        "season": 1,
+        "episode": 10,
+        "overview": "Shane and David are invited to a surprise birthday party that turns out to be for them!"
       },
       {
-        "name": "Farm",
-        "season": 1,
-        "number": 11,
-        "firstAired": "2007-01-10T00:00:00.000Z",
-        "tvdb_id": 436337,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/11/w780.jpg",
         "id": "tt0819085:1:11",
-        "released": "2007-01-10T00:00:00.000Z",
-        "episode": 11
+        "title": "Farm",
+        "released": "2006-10-13",
+        "season": 1,
+        "episode": 11,
+        "overview": "Shane and David's band, the Talking Airheads, faces a setback when David's cow bell (which just so happens to be attached to an imaginary cow) disappears"
       },
       {
-        "name": "Ice Cream Truck",
-        "season": 1,
-        "number": 12,
-        "firstAired": "2007-01-17T00:00:00.000Z",
-        "tvdb_id": 436338,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/12/w780.jpg",
         "id": "tt0819085:1:12",
-        "released": "2007-01-17T00:00:00.000Z",
-        "episode": 12
-      },
-      {
-        "name": "Mini Golf",
+        "title": "Ice Cream Truck",
+        "released": "2006-11-10",
         "season": 1,
-        "number": 13,
-        "firstAired": "2007-02-02T00:00:00.000Z",
-        "tvdb_id": 436339,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/1/13/w780.jpg",
+        "episode": 12,
+        "overview": "Shane and David seek to discover the delicious, delectable, and DEEE-LIIIGHT-FUUUUL joys of the frozen treat known as ICE CREAM. They also need to get three imaginary pets out of their way: Evan the Pig, Helen the Baby Hippo, and Giorgio the Caterpillar."
+      },
+      {
         "id": "tt0819085:1:13",
-        "released": "2007-02-02T00:00:00.000Z",
-        "episode": 13
+        "title": "Mini Golf",
+        "released": "2006-11-13",
+        "season": 1,
+        "episode": 13,
+        "overview": "Shane and David are baffled when a mysterious orange thing appears in their living room. They use deductive reasoning to narrow down what it actually is like, and where it belongs"
       },
       {
-        "name": "Halloween",
-        "season": 2,
-        "number": 1,
-        "firstAired": "2008-10-09T00:00:00.000Z",
-        "tvdb_id": 1655191,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/2/1/w780.jpg",
         "id": "tt0819085:2:1",
-        "released": "2008-10-09T00:00:00.000Z",
-        "episode": 1
+        "title": "Halloween",
+        "released": "2008-10-09",
+        "season": 2,
+        "episode": 1,
+        "overview": "Shane and David are going trick-or-treat."
       },
       {
-        "name": "Football",
-        "season": 2,
-        "number": 2,
-        "firstAired": "2008-11-08T00:00:00.000Z",
-        "tvdb_id": 1655201,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0819085/2/2/w780.jpg",
         "id": "tt0819085:2:2",
-        "released": "2008-11-08T00:00:00.000Z",
-        "episode": 2
+        "title": "Football",
+        "released": "2008-11-08",
+        "season": 2,
+        "episode": 2,
+        "overview": "Shane and David are ready for the Football game."
       }
     ]
   }

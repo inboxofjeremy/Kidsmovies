@@ -17,743 +17,1307 @@
     "imdb": "tt0296385",
     "tmdb_id": "5476",
     "tvdb_id": "72540",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1972-01-03",
+        "episode_count": 58,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 3,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 362709,
+        "name": "Brain",
+        "overview": "Charlie wants to activate Freddie's brain, but Emmy Jo and Doug teach him that wisdom results from thoughtfully using the heart as well as the head.",
+        "air_date": "1972-01-03",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362710,
+        "name": "Manners",
+        "overview": "The gang is upset by Freddie's rudeness, which proves that he has plenty of manners - and they're all bad.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362711,
+        "name": "Ocean",
+        "overview": "Freddie's dreams of becoming a pirate on the ocean turns into a nightmare when his anchor floats and the boat sinks.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362712,
+        "name": "Understanding",
+        "overview": "Henriette feels misunderstood when she cannot understand why everyone keeps avoiding her.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362713,
+        "name": "Friendship",
+        "overview": "Henrietta Hippo learns that sharing is a part of friendship, and that in order to have a friend, you need to be a friend.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362714,
+        "name": "Progess",
+        "overview": "When Henrietta's modern appliances act up, down and sideways, she years for the simpler good old days.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362715,
+        "name": "Movement",
+        "overview": "Poor Freddie! He wants to move away because he does not fell he can move, until he learns that being moved inside leads to movement outside.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362716,
+        "name": "Art",
+        "overview": "Emmy Jo demonstrates that art has many forms as Doug and Henrietta paint, Charlie sculpts and Freddie explodes a mountain.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362717,
+        "name": "Spring",
+        "overview": "Charlie is puzzled when everyone is excited on the first day of spring, until he remembers an old girlfriend and gets spring fever.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362718,
+        "name": "Time",
+        "overview": "Freddie tries to use his time wisely but then finds that he does not have time for important things like playing and sleeping.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362719,
+        "name": "Good Deeds",
+        "overview": "Freddie is taught that a good deed should not be performed for a reward, but who can resist Henrietta's marshmallow cake?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362720,
+        "name": "Hate",
+        "overview": "Henrietta throws a tantrum when Freddie delivers a dozen cream puffs and there is one short.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362721,
+        "name": "Laughter",
+        "overview": "Nothing seems funny to Freddie so the gang puts on a vaudeville show in an effort to make him laugh.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362722,
+        "name": "Courage",
+        "overview": "Freddie learns the meaning of courage as he tries to stop his knees from shaking when he has to give a speech before the whole class at school.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362723,
+        "name": "Love",
+        "overview": "Freddie discovers that love is giving, so he sells his beloved record player to buy a community swing that everyone loves to use.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362692,
+        "name": "Health",
+        "overview": "When Charlie comes down with a cold and gets a lot of attention, Freddie and Henrietta decide that being sick is not such a bad idea.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362740,
+        "name": "Knowledge",
+        "overview": "Charlie the Owl thinks he knows everything there is to know, but finds out no one knows all the answers when he fails to win a quiz show contest.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362741,
+        "name": "Promises",
+        "overview": "Everyone learns the importance of being responsible for promises when Emmy Jo passes a promise made o Charlie on to Henrietta who then forgets to keep it.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362742,
+        "name": "Pride",
+        "overview": "When Henrietta, Charlie and Freddie enter separate State Fair contests, Freddie does such a sloppy job building his model airplane that the judges refuse to give him a prize.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362693,
+        "name": "Sharing",
+        "overview": "Doug and Emmy Jo plan a scheme with Freddie to teach Henrietta and Charlie the importance of sharing possessions with others.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362694,
+        "name": "Winter",
+        "overview": "Doug and Charlie do not like winter but make up a game about how much fun it can be, learning that if you try hard enough you can find something good in any season.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362695,
+        "name": "Sounds",
+        "overview": "Charlie wants peace and quiet, and mounts a campaign against noise pollution.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362743,
+        "name": "Kindness",
+        "overview": "Charlie is too concerned with his own problems to give Freddie a sympathetic ear when he needs it and learns that kindness to others is a two-way street.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362696,
+        "name": "Talking",
+        "overview": "The whole New Zoo gang learns that you cannot solve problems by yelling at each other.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362744,
+        "name": "Loneliness",
+        "overview": "When Charlie decides he must board up his house and tell others to stay away in order to find peace and quiet, he finds out how lonely it can be to live without friends.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362697,
+        "name": "Dreams",
+        "overview": "Freddie is scared by his nightmare and learns the difference between nightmares, dreams and daydreams.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362745,
+        "name": "Rules",
+        "overview": "When Doug appoints Charlie to make rules to govern Freddie's drum playing, Charlie makes them do stringent that everyone realizes that rules only work if they are fair.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362746,
+        "name": "Growing Up",
+        "overview": "Freddie tries to become an instant grown-up and learns that there is a lot of responsibility he is not ready for that goes along with being an adult.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362747,
+        "name": "Imagination",
+        "overview": "Freddie thinks he has lost his imagination but the gang helps him understand when imagination really is, and that he has one like everyone else.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362748,
+        "name": "Vacation",
+        "overview": "Henrietta thinks that life is one big vacation and is disappointed when she wins a free trip instead of a new dress.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362749,
+        "name": "Confidence",
+        "overview": "Henrietta learns that true confidence must come from within oneself, not from others.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362750,
+        "name": "The Sun",
+        "overview": "Freddie learns a great deal about the sun including the fact that even a green frog can get a sunburn.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362751,
+        "name": "Telling the Truth",
+        "overview": "Charlie and Freddie learn that it is best in the long run to admit the truth when you have made a mistake.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362698,
+        "name": "Greed",
+        "overview": "Freddie learns that greedy people do not have friends.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362753,
+        "name": "Sleep",
+        "overview": "Charlie has trouble sleeping and learns that the proper rest is essential to staying alert and healthy.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362754,
+        "name": "Involvement",
+        "overview": "Henrietta learns that true friendship consists of helping others when they are in need. Friends are not just to use for your own benefit.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362757,
+        "name": "Seeing",
+        "overview": "Freddie learns that far too often we look but really do not see what we are looking at.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362758,
+        "name": "Nature",
+        "overview": "While working on a school project, Freddie learns from Doug, Emmy Jo, Henrietta and Charlie that nature consists of more than rocks and plants.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362759,
+        "name": "Fun",
+        "overview": "Freddie learns that even chores can be fun if they are done with the right spirit.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362761,
+        "name": "Thinking",
+        "overview": "When Henrietta tries to get too many opinions about redecorating her house, she discovers she has to make her own decisions because everyone has  their own idea on how something should be done.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 40,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362762,
+        "name": "Fall",
+        "overview": "When Charlie becomes upset because Summer is nearly over and he has not done all he wanted to do, the group points out the advantages of the fall season to him.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 41,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362763,
+        "name": "Fantasy",
+        "overview": "When the others are carried away with their fantasizing, Charlie scoffs until he is shown the value of stretching one's imagination.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 42,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362764,
+        "name": "Happiness",
+        "overview": "Each of the gang has a separate reason for being unhappy, but they soon find that happiness is something that comes from within.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 43,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362735,
+        "name": "Work",
+        "overview": "Henrietta thinks she is too good to do her everyday chores, so the others show her that there is no job not worth doing.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 45,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362765,
+        "name": "Listening",
+        "overview": "When Henrietta gets carries away listening to her own voice, the others prove that you miss a lot if you do not listen to others.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 46,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362766,
+        "name": "Touching",
+        "overview": "When Charlie objects to having his things handled, the others point out to him that touching is a way of communicating and learning.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 47,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362767,
+        "name": "Celebrating",
+        "overview": "When Freddie wants to celebrate Christmas, he cannot understand why the spirit of happiness and giving should be confined to a certain time of year.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 48,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362768,
+        "name": "Music",
+        "overview": "Charlie takes over the task of teaching Henrietta and Freddie how to sing so the three of them can enter the glee club contest.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 49,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362769,
+        "name": "Optimism",
+        "overview": "When Charlie plays a joke on Henrietta, she loses confidence in herself and Emmy Jo comes to the rescue.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 50,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362699,
+        "name": "Rain",
+        "overview": "A rainy day dampens the plans of Emmy Jo, Freddie and Charlie. Their disappointment is only alleviated when they are shown the beneficial effects of rain and its necessity.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 51,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362770,
+        "name": "Fairness",
+        "overview": "When Henrietta's newly baked cake disappears, she accuses Freddie of taking it and discovers it is not wise to make accusations before knowing all the facts.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 52,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362771,
+        "name": "Persistence",
+        "overview": "The gang teach Emmy Jo that if you want something badly enough, it is worthwhile to be persistent.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 53,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362772,
+        "name": "Light",
+        "overview": "Freddie learns not to be afraid of the dark when the power goes out in the community and he huddles with the others for protection.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 54,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362773,
+        "name": "Leadership",
+        "overview": "Henrietta and Freddie campaign for the presidency of the community, and Freddie learns what it is to be a leader.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 55,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362774,
+        "name": "Eating",
+        "overview": "When Freddie doesn't want to eat his vegetables the others let him eat only what he wants. After living on popcorn for four days, Freddie learns the advantages of a balanced diet.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 56,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362775,
+        "name": "Safety",
+        "overview": "When Doug gets careless about leaving things around that could cause accidents, the gang teach him a lesson on safety.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 57,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362776,
+        "name": "Adventure",
+        "overview": "Emmy Jo shows the others that an adventure is merely doing something new and unusual.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 58,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362739,
+        "name": "Summer",
+        "overview": "When Freddie is upset because he cannot go to camp, the others raise the money to he can go. He then realizes that staying with his friends is what he wants to do for the summer.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 59,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362700,
+        "name": "School",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362702,
+        "name": "Drugs",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362701,
+        "name": "Money",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362703,
+        "name": "Forgiving",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362704,
+        "name": "Loyalty",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362705,
+        "name": "Temper Tantrums",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362707,
+        "name": "Patience",
+        "overview": "",
+        "air_date": null,
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362706,
+        "name": "Advice",
+        "overview": "",
+        "air_date": null,
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 362708,
+        "name": "Responsibility",
+        "overview": "",
+        "air_date": null,
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0296385:1:1",
         "title": "Brain",
+        "released": "1972-01-03",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1972-01-03T00:00:00.000Z",
         "overview": "Charlie wants to activate Freddie's brain, but Emmy Jo and Doug teach him that wisdom results from thoughtfully using the heart as well as the head.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/1/w780.jpg",
-        "moviedb_id": 362709
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:2",
         "title": "Manners",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1972-01-03T00:00:01.000Z",
         "overview": "The gang is upset by Freddie's rudeness, which proves that he has plenty of manners - and they're all bad.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/2/w780.jpg",
-        "moviedb_id": 362710
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:3",
         "title": "Ocean",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1972-01-03T00:00:02.000Z",
         "overview": "Freddie's dreams of becoming a pirate on the ocean turns into a nightmare when his anchor floats and the boat sinks.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/3/w780.jpg",
-        "moviedb_id": 362711
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:4",
         "title": "Understanding",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1972-01-03T00:00:03.000Z",
         "overview": "Henriette feels misunderstood when she cannot understand why everyone keeps avoiding her.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/4/w780.jpg",
-        "moviedb_id": 362712
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:5",
         "title": "Friendship",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1972-01-03T00:00:04.000Z",
         "overview": "Henrietta Hippo learns that sharing is a part of friendship, and that in order to have a friend, you need to be a friend.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/5/w780.jpg",
-        "moviedb_id": 362713
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:6",
         "title": "Progess",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1972-01-03T00:00:05.000Z",
         "overview": "When Henrietta's modern appliances act up, down and sideways, she years for the simpler good old days.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/6/w780.jpg",
-        "moviedb_id": 362714
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:7",
         "title": "Movement",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1972-01-03T00:00:06.000Z",
         "overview": "Poor Freddie! He wants to move away because he does not fell he can move, until he learns that being moved inside leads to movement outside.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/7/w780.jpg",
-        "moviedb_id": 362715
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:8",
         "title": "Art",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1972-01-03T00:00:07.000Z",
         "overview": "Emmy Jo demonstrates that art has many forms as Doug and Henrietta paint, Charlie sculpts and Freddie explodes a mountain.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/8/w780.jpg",
-        "moviedb_id": 362716
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:9",
         "title": "Spring",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1972-01-03T00:00:08.000Z",
         "overview": "Charlie is puzzled when everyone is excited on the first day of spring, until he remembers an old girlfriend and gets spring fever.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/9/w780.jpg",
-        "moviedb_id": 362717
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:10",
         "title": "Time",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1972-01-03T00:00:09.000Z",
         "overview": "Freddie tries to use his time wisely but then finds that he does not have time for important things like playing and sleeping.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/10/w780.jpg",
-        "moviedb_id": 362718
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:11",
         "title": "Good Deeds",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1972-01-03T00:00:10.000Z",
         "overview": "Freddie is taught that a good deed should not be performed for a reward, but who can resist Henrietta's marshmallow cake?",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/11/w780.jpg",
-        "moviedb_id": 362719
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:12",
         "title": "Hate",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1972-01-03T00:00:11.000Z",
         "overview": "Henrietta throws a tantrum when Freddie delivers a dozen cream puffs and there is one short.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/12/w780.jpg",
-        "moviedb_id": 362720
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:13",
         "title": "Laughter",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1972-01-03T00:00:12.000Z",
         "overview": "Nothing seems funny to Freddie so the gang puts on a vaudeville show in an effort to make him laugh.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/13/w780.jpg",
-        "moviedb_id": 362721
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:14",
         "title": "Courage",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1972-01-03T00:00:13.000Z",
         "overview": "Freddie learns the meaning of courage as he tries to stop his knees from shaking when he has to give a speech before the whole class at school.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/14/w780.jpg",
-        "moviedb_id": 362722
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:15",
         "title": "Love",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1972-01-03T00:00:14.000Z",
         "overview": "Freddie discovers that love is giving, so he sells his beloved record player to buy a community swing that everyone loves to use.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/15/w780.jpg",
-        "moviedb_id": 362723
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:16",
         "title": "Health",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1972-01-03T00:00:15.000Z",
         "overview": "When Charlie comes down with a cold and gets a lot of attention, Freddie and Henrietta decide that being sick is not such a bad idea.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/16/w780.jpg",
-        "moviedb_id": 362692
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:17",
         "title": "Knowledge",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1972-01-03T00:00:16.000Z",
         "overview": "Charlie the Owl thinks he knows everything there is to know, but finds out no one knows all the answers when he fails to win a quiz show contest.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/17/w780.jpg",
-        "moviedb_id": 362740
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:18",
         "title": "Promises",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "1972-01-03T00:00:17.000Z",
         "overview": "Everyone learns the importance of being responsible for promises when Emmy Jo passes a promise made o Charlie on to Henrietta who then forgets to keep it.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/18/w780.jpg",
-        "moviedb_id": 362741
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:19",
         "title": "Pride",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "1972-01-03T00:00:18.000Z",
         "overview": "When Henrietta, Charlie and Freddie enter separate State Fair contests, Freddie does such a sloppy job building his model airplane that the judges refuse to give him a prize.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/19/w780.jpg",
-        "moviedb_id": 362742
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:20",
         "title": "Sharing",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "1972-01-03T00:00:19.000Z",
         "overview": "Doug and Emmy Jo plan a scheme with Freddie to teach Henrietta and Charlie the importance of sharing possessions with others.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/20/w780.jpg",
-        "moviedb_id": 362693
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:21",
         "title": "Winter",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "1972-01-03T00:00:20.000Z",
         "overview": "Doug and Charlie do not like winter but make up a game about how much fun it can be, learning that if you try hard enough you can find something good in any season.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/21/w780.jpg",
-        "moviedb_id": 362694
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:22",
         "title": "Sounds",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "1972-01-03T00:00:21.000Z",
         "overview": "Charlie wants peace and quiet, and mounts a campaign against noise pollution.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/22/w780.jpg",
-        "moviedb_id": 362695
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:23",
         "title": "Kindness",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "1972-01-03T00:00:22.000Z",
         "overview": "Charlie is too concerned with his own problems to give Freddie a sympathetic ear when he needs it and learns that kindness to others is a two-way street.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/23/w780.jpg",
-        "moviedb_id": 362743
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:24",
         "title": "Talking",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "1972-01-03T00:00:23.000Z",
         "overview": "The whole New Zoo gang learns that you cannot solve problems by yelling at each other.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/24/w780.jpg",
-        "moviedb_id": 362696
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:25",
         "title": "Loneliness",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "1972-01-03T00:00:24.000Z",
         "overview": "When Charlie decides he must board up his house and tell others to stay away in order to find peace and quiet, he finds out how lonely it can be to live without friends.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/25/w780.jpg",
-        "moviedb_id": 362744
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:26",
         "title": "Dreams",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "1972-01-03T00:00:25.000Z",
         "overview": "Freddie is scared by his nightmare and learns the difference between nightmares, dreams and daydreams.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/26/w780.jpg",
-        "moviedb_id": 362697
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:27",
         "title": "Rules",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "1972-01-03T00:00:26.000Z",
         "overview": "When Doug appoints Charlie to make rules to govern Freddie's drum playing, Charlie makes them do stringent that everyone realizes that rules only work if they are fair.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/27/w780.jpg",
-        "moviedb_id": 362745
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:28",
         "title": "Growing Up",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "1972-01-03T00:00:27.000Z",
         "overview": "Freddie tries to become an instant grown-up and learns that there is a lot of responsibility he is not ready for that goes along with being an adult.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/28/w780.jpg",
-        "moviedb_id": 362746
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:29",
         "title": "Imagination",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "1972-01-03T00:00:28.000Z",
         "overview": "Freddie thinks he has lost his imagination but the gang helps him understand when imagination really is, and that he has one like everyone else.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/29/w780.jpg",
-        "moviedb_id": 362747
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:30",
         "title": "Vacation",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "1972-01-03T00:00:29.000Z",
         "overview": "Henrietta thinks that life is one big vacation and is disappointed when she wins a free trip instead of a new dress.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/30/w780.jpg",
-        "moviedb_id": 362748
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:31",
         "title": "Confidence",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "1972-01-03T00:00:30.000Z",
         "overview": "Henrietta learns that true confidence must come from within oneself, not from others.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/31/w780.jpg",
-        "moviedb_id": 362749
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:32",
         "title": "The Sun",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "1972-01-03T00:00:31.000Z",
         "overview": "Freddie learns a great deal about the sun including the fact that even a green frog can get a sunburn.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/32/w780.jpg",
-        "moviedb_id": 362750
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:33",
         "title": "Telling the Truth",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "1972-01-03T00:00:32.000Z",
         "overview": "Charlie and Freddie learn that it is best in the long run to admit the truth when you have made a mistake.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/33/w780.jpg",
-        "moviedb_id": 362751
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:34",
         "title": "Greed",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "1972-01-03T00:00:33.000Z",
         "overview": "Freddie learns that greedy people do not have friends.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/34/w780.jpg",
-        "moviedb_id": 362698
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:35",
         "title": "Sleep",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "1972-01-03T00:00:34.000Z",
         "overview": "Charlie has trouble sleeping and learns that the proper rest is essential to staying alert and healthy.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/35/w780.jpg",
-        "moviedb_id": 362753
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:36",
         "title": "Involvement",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "1972-01-03T00:00:35.000Z",
         "overview": "Henrietta learns that true friendship consists of helping others when they are in need. Friends are not just to use for your own benefit.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/36/w780.jpg",
-        "moviedb_id": 362754
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:37",
         "title": "Seeing",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "1972-01-03T00:00:36.000Z",
         "overview": "Freddie learns that far too often we look but really do not see what we are looking at.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/37/w780.jpg",
-        "moviedb_id": 362757
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:38",
         "title": "Nature",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "1972-01-03T00:00:37.000Z",
         "overview": "While working on a school project, Freddie learns from Doug, Emmy Jo, Henrietta and Charlie that nature consists of more than rocks and plants.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/38/w780.jpg",
-        "moviedb_id": 362758
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:39",
         "title": "Fun",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "1972-01-03T00:00:38.000Z",
         "overview": "Freddie learns that even chores can be fun if they are done with the right spirit.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/39/w780.jpg",
-        "moviedb_id": 362759
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:40",
         "title": "Thinking",
         "season": 1,
         "episode": 40,
-        "number": 40,
-        "released": "1972-01-03T00:00:39.000Z",
         "overview": "When Henrietta tries to get too many opinions about redecorating her house, she discovers she has to make her own decisions because everyone has  their own idea on how something should be done.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/40/w780.jpg",
-        "moviedb_id": 362761
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:41",
         "title": "Fall",
         "season": 1,
         "episode": 41,
-        "number": 41,
-        "released": "1972-01-03T00:00:40.000Z",
         "overview": "When Charlie becomes upset because Summer is nearly over and he has not done all he wanted to do, the group points out the advantages of the fall season to him.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/41/w780.jpg",
-        "moviedb_id": 362762
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:42",
         "title": "Fantasy",
         "season": 1,
         "episode": 42,
-        "number": 42,
-        "released": "1972-01-03T00:00:41.000Z",
         "overview": "When the others are carried away with their fantasizing, Charlie scoffs until he is shown the value of stretching one's imagination.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/42/w780.jpg",
-        "moviedb_id": 362763
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:43",
         "title": "Happiness",
         "season": 1,
         "episode": 43,
-        "number": 43,
-        "released": "1972-01-03T00:00:42.000Z",
         "overview": "Each of the gang has a separate reason for being unhappy, but they soon find that happiness is something that comes from within.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/43/w780.jpg",
-        "moviedb_id": 362764
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:45",
         "title": "Work",
         "season": 1,
         "episode": 45,
-        "number": 45,
-        "released": "1972-01-03T00:00:43.000Z",
         "overview": "Henrietta thinks she is too good to do her everyday chores, so the others show her that there is no job not worth doing.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/45/w780.jpg",
-        "moviedb_id": 362735
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:46",
         "title": "Listening",
         "season": 1,
         "episode": 46,
-        "number": 46,
-        "released": "1972-01-03T00:00:44.000Z",
         "overview": "When Henrietta gets carries away listening to her own voice, the others prove that you miss a lot if you do not listen to others.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/46/w780.jpg",
-        "moviedb_id": 362765
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:47",
         "title": "Touching",
         "season": 1,
         "episode": 47,
-        "number": 47,
-        "released": "1972-01-03T00:00:45.000Z",
         "overview": "When Charlie objects to having his things handled, the others point out to him that touching is a way of communicating and learning.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/47/w780.jpg",
-        "moviedb_id": 362766
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:48",
         "title": "Celebrating",
         "season": 1,
         "episode": 48,
-        "number": 48,
-        "released": "1972-01-03T00:00:46.000Z",
         "overview": "When Freddie wants to celebrate Christmas, he cannot understand why the spirit of happiness and giving should be confined to a certain time of year.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/48/w780.jpg",
-        "moviedb_id": 362767
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:49",
         "title": "Music",
         "season": 1,
         "episode": 49,
-        "number": 49,
-        "released": "1972-01-03T00:00:47.000Z",
         "overview": "Charlie takes over the task of teaching Henrietta and Freddie how to sing so the three of them can enter the glee club contest.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/49/w780.jpg",
-        "moviedb_id": 362768
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:50",
         "title": "Optimism",
         "season": 1,
         "episode": 50,
-        "number": 50,
-        "released": "1972-01-03T00:00:48.000Z",
         "overview": "When Charlie plays a joke on Henrietta, she loses confidence in herself and Emmy Jo comes to the rescue.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/50/w780.jpg",
-        "moviedb_id": 362769
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:51",
         "title": "Rain",
         "season": 1,
         "episode": 51,
-        "number": 51,
-        "released": "1972-01-03T00:00:49.000Z",
         "overview": "A rainy day dampens the plans of Emmy Jo, Freddie and Charlie. Their disappointment is only alleviated when they are shown the beneficial effects of rain and its necessity.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/51/w780.jpg",
-        "moviedb_id": 362699
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:52",
         "title": "Fairness",
         "season": 1,
         "episode": 52,
-        "number": 52,
-        "released": "1972-01-03T00:00:50.000Z",
         "overview": "When Henrietta's newly baked cake disappears, she accuses Freddie of taking it and discovers it is not wise to make accusations before knowing all the facts.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/52/w780.jpg",
-        "moviedb_id": 362770
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:53",
         "title": "Persistence",
         "season": 1,
         "episode": 53,
-        "number": 53,
-        "released": "1972-01-03T00:00:51.000Z",
         "overview": "The gang teach Emmy Jo that if you want something badly enough, it is worthwhile to be persistent.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/53/w780.jpg",
-        "moviedb_id": 362771
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:54",
         "title": "Light",
         "season": 1,
         "episode": 54,
-        "number": 54,
-        "released": "1972-01-03T00:00:52.000Z",
         "overview": "Freddie learns not to be afraid of the dark when the power goes out in the community and he huddles with the others for protection.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/54/w780.jpg",
-        "moviedb_id": 362772
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:55",
         "title": "Leadership",
         "season": 1,
         "episode": 55,
-        "number": 55,
-        "released": "1972-01-03T00:00:53.000Z",
         "overview": "Henrietta and Freddie campaign for the presidency of the community, and Freddie learns what it is to be a leader.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/55/w780.jpg",
-        "moviedb_id": 362773
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:56",
         "title": "Eating",
         "season": 1,
         "episode": 56,
-        "number": 56,
-        "released": "1972-01-03T00:00:54.000Z",
         "overview": "When Freddie doesn't want to eat his vegetables the others let him eat only what he wants. After living on popcorn for four days, Freddie learns the advantages of a balanced diet.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/56/w780.jpg",
-        "moviedb_id": 362774
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:57",
         "title": "Safety",
         "season": 1,
         "episode": 57,
-        "number": 57,
-        "released": "1972-01-03T00:00:55.000Z",
         "overview": "When Doug gets careless about leaving things around that could cause accidents, the gang teach him a lesson on safety.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/57/w780.jpg",
-        "moviedb_id": 362775
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:58",
         "title": "Adventure",
         "season": 1,
         "episode": 58,
-        "number": 58,
-        "released": "1972-01-03T00:00:56.000Z",
         "overview": "Emmy Jo shows the others that an adventure is merely doing something new and unusual.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/58/w780.jpg",
-        "moviedb_id": 362776
+        "runtime": 30
       },
       {
         "id": "tt0296385:1:59",
         "title": "Summer",
         "season": 1,
         "episode": 59,
-        "number": 59,
-        "released": "1972-01-03T00:00:57.000Z",
         "overview": "When Freddie is upset because he cannot go to camp, the others raise the money to he can go. He then realizes that staying with his friends is what he wants to do for the summer.",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/1/59/w780.jpg",
-        "moviedb_id": 362739
+        "runtime": 30
       },
       {
         "id": "tt0296385:2:1",
         "title": "School",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1972-01-03T00:00:58.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/2/1/w780.jpg",
-        "moviedb_id": 362700
+        "runtime": 30
       },
       {
         "id": "tt0296385:2:2",
         "title": "Drugs",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1972-01-03T00:00:59.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/2/2/w780.jpg",
-        "moviedb_id": 362702
+        "runtime": 30
       },
       {
         "id": "tt0296385:2:3",
         "title": "Money",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1972-01-03T00:01:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/2/3/w780.jpg",
-        "moviedb_id": 362701
+        "runtime": 30
       },
       {
         "id": "tt0296385:3:1",
         "title": "Forgiving",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "1972-01-03T00:01:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/3/1/w780.jpg",
-        "moviedb_id": 362703
+        "runtime": 30
       },
       {
         "id": "tt0296385:3:2",
         "title": "Loyalty",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "1972-01-03T00:01:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/3/2/w780.jpg",
-        "moviedb_id": 362704
+        "runtime": 30
       },
       {
         "id": "tt0296385:3:3",
         "title": "Temper Tantrums",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "1972-01-03T00:01:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/3/3/w780.jpg",
-        "moviedb_id": 362705
+        "runtime": 30
       },
       {
         "id": "tt0296385:4:1",
         "title": "Patience",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "1972-01-03T00:01:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/4/1/w780.jpg",
-        "moviedb_id": 362707
+        "runtime": 30
       },
       {
         "id": "tt0296385:4:2",
         "title": "Advice",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "1972-01-03T00:01:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/4/2/w780.jpg",
-        "moviedb_id": 362706
+        "runtime": 30
       },
       {
         "id": "tt0296385:4:3",
         "title": "Responsibility",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "1972-01-03T00:01:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296385/4/3/w780.jpg",
-        "moviedb_id": 362708
+        "runtime": 30
       }
     ]
   }

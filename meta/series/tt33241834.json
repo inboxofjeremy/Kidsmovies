@@ -17,61 +17,123 @@
     "imdb": "tt33241834",
     "tmdb_id": "262153",
     "tvdb_id": "453636",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Miniseries",
+        "overview": "Sing along with Miguel in the Land of the Dead, help Merida and her triplet brothers through a \"beary\" rocky situation, take an epic field trip with Nemo, Marlin, and Dory, watch the Parr family try to save their neighborhood from Syndrome, and join Mater as he prepares Lightning McQueen for his next big race!",
+        "air_date": "2024-09-04",
+        "episode_count": 5,
+        "poster_path": "/pIJebpXG2uzkKntRhR9EKojnZbQ.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5540546,
+        "name": "Trust Yer Ol' Pal, Mater",
+        "overview": "When McQueen needs a few repairs, Mater hooks him up with fixes that add everything but speed.",
+        "air_date": "2024-09-04",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 9,
+        "still_path": "/fgjq2gTulKgkbKeoMHnirFw5mtk.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 5540545,
+        "name": "Patience Is a Bear",
+        "overview": "When solstice magic gets Merida's brothers into trouble, she enlists the help of an old friend.",
+        "air_date": "2024-09-04",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 9,
+        "still_path": "/rkYB6LigcaLaRMA98RSsrUPuQvo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5540544,
+        "name": "Pizza Night",
+        "overview": "Dash and Violet take on Syndrome and a MIA Jack-Jack as Bob faces his toughest foe yet: dinner.",
+        "air_date": "2024-09-04",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 9,
+        "still_path": "/A5dMSoUfWhS99iQn6C5BcUVXhm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5540547,
+        "name": "Field Trip",
+        "overview": "When Nemo's class goes on a field trip, Marlin and Dory lend a fin as chaperones.",
+        "air_date": "2024-09-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 10,
+        "still_path": "/6EEFMysQS22aFxhrtU4BJhrtnj9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5540543,
+        "name": "Family Bands Together",
+        "overview": "It's the Battle of the Bands, and Miguel needs support from his familia to sing a winning song.",
+        "air_date": "2024-09-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 10,
+        "still_path": "/dJHX1LKpD66453nq26ZIzKISIcn.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt33241834:1:1",
         "title": "Trust Yer Ol' Pal, Mater",
+        "released": "2024-09-04",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2024-09-04T00:00:00.000Z",
         "overview": "When McQueen needs a few repairs, Mater hooks him up with fixes that add everything but speed.",
-        "thumbnail": "https://episodes.metahub.space/tt33241834/1/1/w780.jpg",
-        "moviedb_id": 5540546
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fgjq2gTulKgkbKeoMHnirFw5mtk.jpg",
+        "runtime": 9
       },
       {
         "id": "tt33241834:1:2",
         "title": "Patience Is a Bear",
+        "released": "2024-09-04",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-09-04T00:00:01.000Z",
         "overview": "When solstice magic gets Merida's brothers into trouble, she enlists the help of an old friend.",
-        "thumbnail": "https://episodes.metahub.space/tt33241834/1/2/w780.jpg",
-        "moviedb_id": 5540545
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rkYB6LigcaLaRMA98RSsrUPuQvo.jpg",
+        "runtime": 9
       },
       {
         "id": "tt33241834:1:3",
         "title": "Pizza Night",
+        "released": "2024-09-04",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-09-04T00:00:02.000Z",
         "overview": "Dash and Violet take on Syndrome and a MIA Jack-Jack as Bob faces his toughest foe yet: dinner.",
-        "thumbnail": "https://episodes.metahub.space/tt33241834/1/3/w780.jpg",
-        "moviedb_id": 5540544
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A5dMSoUfWhS99iQn6C5BcUVXhm.jpg",
+        "runtime": 9
       },
       {
         "id": "tt33241834:1:4",
         "title": "Field Trip",
+        "released": "2024-09-04",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2024-09-04T00:00:03.000Z",
         "overview": "When Nemo's class goes on a field trip, Marlin and Dory lend a fin as chaperones.",
-        "thumbnail": "https://episodes.metahub.space/tt33241834/1/4/w780.jpg",
-        "moviedb_id": 5540547
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6EEFMysQS22aFxhrtU4BJhrtnj9.jpg",
+        "runtime": 10
       },
       {
         "id": "tt33241834:1:5",
         "title": "Family Bands Together",
+        "released": "2024-09-04",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2024-09-04T00:00:04.000Z",
         "overview": "It's the Battle of the Bands, and Miguel needs support from his familia to sing a winning song.",
-        "thumbnail": "https://episodes.metahub.space/tt33241834/1/5/w780.jpg",
-        "moviedb_id": 5540543
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dJHX1LKpD66453nq26ZIzKISIcn.jpg",
+        "runtime": 10
       }
     ]
   }

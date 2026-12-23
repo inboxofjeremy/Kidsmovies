@@ -14,193 +14,356 @@
     "imdb": "tt21942724",
     "tmdb_id": "209130",
     "tvdb_id": "424288",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-11-03",
+        "episode_count": 8,
+        "poster_path": "/u2IiG2DF5KGrXnpKXtZKAuRbTRA.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2027-02-04",
+        "episode_count": 9,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3919775,
+        "name": "Yak the Amazing Juggler / Keep on Running",
+        "overview": "Yak discovers an exciting talent but feels overshadowed by her new siblings. Fox attempts to hide his tears after getting hurt.",
+        "air_date": "2022-11-03",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 21,
+        "still_path": "/uixxFH6u0LKe0wgDJcRtWPj7D7V.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4041296,
+        "name": "Sunny Day Cupcakes / It's Great to Be a Bigfoot",
+        "overview": "Sloth and Yak enjoy fun in the kitchen until a mishap leads to conflicting emotions. Bigfoot's self-esteem is tested after he gets teased.",
+        "air_date": "2022-11-03",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": "/dEGln0WMB3ZdbzXGsjTnEQOdHt8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4041300,
+        "name": "Unicorn's Box of Great Ideas / Bigfoot's Family Ukulele",
+        "overview": "Bigfoot and Fox accidentally hurt Unicorn's feelings during a playdate. Bigfoot makes a mistake and learns about unconditional love.",
+        "air_date": "2022-11-03",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 21,
+        "still_path": "/1WnNI25sMTGlzbCQm0WmyCBEFzB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4041304,
+        "name": "Super Speedy Spin Cone / Special Collection",
+        "overview": "Fox struggles when his friends play with a toy he doesn't have. Sloth loves to give Unicorn gifts but worries it's the only reason they are friends.",
+        "air_date": "2022-11-03",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 21,
+        "still_path": "/dBu2Ji9oUBDoJYs6bBDFVIulkDQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4041307,
+        "name": "When You Gotta Go / Let's Go Fix a Kite",
+        "overview": "Bigfoot feels anxious over a bathroom emergency. Sloth and Fox have their first big fight and must repair their friendship.",
+        "air_date": "2022-11-03",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": "/1myUKTCdWkH9qmgudallyNnUoWo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4041321,
+        "name": "When Things Change / Bigfoot's First Sleepover",
+        "overview": "Fox has a hard time with change when his family moves to a new home. Bigfoot has his first sleepover with Fox but misses his dad at bedtime.",
+        "air_date": "2022-11-03",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 21,
+        "still_path": "/onoK369xS0O4gzVfZrhLaNtmwQ6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4041339,
+        "name": "Yak's Perfect Day / Imagine Myself to Sleep",
+        "overview": "Yak tries to have the best day ever, but nothing seems to go her way. Sloth is afraid of the dark when he imagines shadows coming to life.",
+        "air_date": "2022-11-03",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": "/68AvovE6v0uKs0pgSuK89MCwaN3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4041357,
+        "name": "Bug-a-Pest Hotel / The Grass Is Greener at Bigfoot's",
+        "overview": "Unicorn feels left out of her friendship with Yak and Fox. Yak compares her home to Bigfoot's and worries it's too noisy and messy.",
+        "air_date": "2022-11-03",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 21,
+        "still_path": "/4WULdX8pku4HxwOss1WktB7nj2m.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 8138114,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2027-02-04",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8138115,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2027-02-04",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8138116,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2027-02-04",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8138117,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2027-02-04",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8138118,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2027-02-04",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8138119,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2027-02-04",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8138120,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2027-02-04",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8138122,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2027-02-04",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8138124,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "2027-02-04",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt21942724:1:1",
         "title": "Yak the Amazing Juggler / Keep on Running",
+        "released": "2022-11-03",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-11-03T00:00:00.000Z",
         "overview": "Yak discovers an exciting talent but feels overshadowed by her new siblings. Fox attempts to hide his tears after getting hurt.",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/1/1/w780.jpg",
-        "moviedb_id": 3919775
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uixxFH6u0LKe0wgDJcRtWPj7D7V.jpg",
+        "runtime": 21
       },
       {
         "id": "tt21942724:1:2",
         "title": "Sunny Day Cupcakes / It's Great to Be a Bigfoot",
+        "released": "2022-11-03",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-11-03T00:00:01.000Z",
         "overview": "Sloth and Yak enjoy fun in the kitchen until a mishap leads to conflicting emotions. Bigfoot's self-esteem is tested after he gets teased.",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/1/2/w780.jpg",
-        "moviedb_id": 4041296
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dEGln0WMB3ZdbzXGsjTnEQOdHt8.jpg",
+        "runtime": 22
       },
       {
         "id": "tt21942724:1:3",
         "title": "Unicorn's Box of Great Ideas / Bigfoot's Family Ukulele",
+        "released": "2022-11-03",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-11-03T00:00:02.000Z",
         "overview": "Bigfoot and Fox accidentally hurt Unicorn's feelings during a playdate. Bigfoot makes a mistake and learns about unconditional love.",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/1/3/w780.jpg",
-        "moviedb_id": 4041300
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1WnNI25sMTGlzbCQm0WmyCBEFzB.jpg",
+        "runtime": 21
       },
       {
         "id": "tt21942724:1:4",
         "title": "Super Speedy Spin Cone / Special Collection",
+        "released": "2022-11-03",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-11-03T00:00:03.000Z",
         "overview": "Fox struggles when his friends play with a toy he doesn't have. Sloth loves to give Unicorn gifts but worries it's the only reason they are friends.",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/1/4/w780.jpg",
-        "moviedb_id": 4041304
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dBu2Ji9oUBDoJYs6bBDFVIulkDQ.jpg",
+        "runtime": 21
       },
       {
         "id": "tt21942724:1:5",
         "title": "When You Gotta Go / Let's Go Fix a Kite",
+        "released": "2022-11-03",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-11-03T00:00:04.000Z",
         "overview": "Bigfoot feels anxious over a bathroom emergency. Sloth and Fox have their first big fight and must repair their friendship.",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/1/5/w780.jpg",
-        "moviedb_id": 4041307
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1myUKTCdWkH9qmgudallyNnUoWo.jpg",
+        "runtime": 22
       },
       {
         "id": "tt21942724:1:6",
         "title": "When Things Change / Bigfoot's First Sleepover",
+        "released": "2022-11-03",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-11-03T00:00:05.000Z",
         "overview": "Fox has a hard time with change when his family moves to a new home. Bigfoot has his first sleepover with Fox but misses his dad at bedtime.",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/1/6/w780.jpg",
-        "moviedb_id": 4041321
+        "thumbnail": "https://image.tmdb.org/t/p/w500/onoK369xS0O4gzVfZrhLaNtmwQ6.jpg",
+        "runtime": 21
       },
       {
         "id": "tt21942724:1:7",
         "title": "Yak's Perfect Day / Imagine Myself to Sleep",
+        "released": "2022-11-03",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-11-03T00:00:06.000Z",
         "overview": "Yak tries to have the best day ever, but nothing seems to go her way. Sloth is afraid of the dark when he imagines shadows coming to life.",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/1/7/w780.jpg",
-        "moviedb_id": 4041339
+        "thumbnail": "https://image.tmdb.org/t/p/w500/68AvovE6v0uKs0pgSuK89MCwaN3.jpg",
+        "runtime": 22
       },
       {
         "id": "tt21942724:1:8",
         "title": "Bug-a-Pest Hotel / The Grass Is Greener at Bigfoot's",
+        "released": "2022-11-03",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-11-03T00:00:07.000Z",
         "overview": "Unicorn feels left out of her friendship with Yak and Fox. Yak compares her home to Bigfoot's and worries it's too noisy and messy.",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/1/8/w780.jpg",
-        "moviedb_id": 4041357
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4WULdX8pku4HxwOss1WktB7nj2m.jpg",
+        "runtime": 21
       },
       {
         "id": "tt21942724:2:1",
         "title": "Episode 1",
+        "released": "2027-02-04",
         "season": 2,
-        "episode": 1,
-        "number": 1,
-        "released": "2027-02-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/2/1/w780.jpg",
-        "moviedb_id": 8138114
+        "episode": 1
       },
       {
         "id": "tt21942724:2:2",
         "title": "Episode 2",
+        "released": "2027-02-04",
         "season": 2,
-        "episode": 2,
-        "number": 2,
-        "released": "2027-02-04T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/2/2/w780.jpg",
-        "moviedb_id": 8138115
+        "episode": 2
       },
       {
         "id": "tt21942724:2:3",
         "title": "Episode 3",
+        "released": "2027-02-04",
         "season": 2,
-        "episode": 3,
-        "number": 3,
-        "released": "2027-02-04T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/2/3/w780.jpg",
-        "moviedb_id": 8138116
+        "episode": 3
       },
       {
         "id": "tt21942724:2:4",
         "title": "Episode 4",
+        "released": "2027-02-04",
         "season": 2,
-        "episode": 4,
-        "number": 4,
-        "released": "2027-02-04T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/2/4/w780.jpg",
-        "moviedb_id": 8138117
+        "episode": 4
       },
       {
         "id": "tt21942724:2:5",
         "title": "Episode 5",
+        "released": "2027-02-04",
         "season": 2,
-        "episode": 5,
-        "number": 5,
-        "released": "2027-02-04T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/2/5/w780.jpg",
-        "moviedb_id": 8138118
+        "episode": 5
       },
       {
         "id": "tt21942724:2:6",
         "title": "Episode 6",
+        "released": "2027-02-04",
         "season": 2,
-        "episode": 6,
-        "number": 6,
-        "released": "2027-02-04T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/2/6/w780.jpg",
-        "moviedb_id": 8138119
+        "episode": 6
       },
       {
         "id": "tt21942724:2:7",
         "title": "Episode 7",
+        "released": "2027-02-04",
         "season": 2,
-        "episode": 7,
-        "number": 7,
-        "released": "2027-02-04T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/2/7/w780.jpg",
-        "moviedb_id": 8138120
+        "episode": 7
       },
       {
         "id": "tt21942724:2:8",
         "title": "Episode 8",
+        "released": "2027-02-04",
         "season": 2,
-        "episode": 8,
-        "number": 8,
-        "released": "2027-02-04T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/2/8/w780.jpg",
-        "moviedb_id": 8138122
+        "episode": 8
       },
       {
         "id": "tt21942724:2:9",
         "title": "Episode 9",
+        "released": "2027-02-04",
         "season": 2,
-        "episode": 9,
-        "number": 9,
-        "released": "2027-02-04T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt21942724/2/9/w780.jpg",
-        "moviedb_id": 8138124
+        "episode": 9
       }
     ]
   }

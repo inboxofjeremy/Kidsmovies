@@ -20,336 +20,631 @@
     "imdb": "tt15527308",
     "tmdb_id": "10779",
     "tvdb_id": "413642",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-01-04",
+        "episode_count": 19,
+        "poster_path": "/wfxxHIAPQSYUGJpCXLyoIt4FjF1.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "episode_count": 11,
+        "poster_path": "/bwOoOunvHSeDMOPSqLiRK7SMdsQ.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3389287,
+        "name": "Fright At The Museum",
+        "overview": "Watts, Wren, Clay and Treena search for sneaky dinosaur bone burglars.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 28,
+        "still_path": "/oUJzSNYFqyIIdB1kHB7L9aSskG6.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4255771,
+        "name": "Catching Cold",
+        "overview": "The Action Pack shakes off snowballs when Cold Snap arrives and freezes the city.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 27,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3389288,
+        "name": "Mason Impossible",
+        "overview": "Treena's friend Mason makes a big mess when he can't control his feelings.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 28,
+        "still_path": "/wmhN42J5eb03sSMX7tajmJePrni.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255770,
+        "name": "Hero Of The Day",
+        "overview": "Mason gets ready for his first mission and helps track down a trowel thief.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 29,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3389289,
+        "name": "Awesome Possum",
+        "overview": "A pretty possum's on the run after sneaking into the Action Pack's MegaVan.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 27,
+        "still_path": "/hUMSk3skmcTA0USJlPg85fmtym0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255768,
+        "name": "Frozen Fiasco",
+        "overview": "Watts' electric charge causes Cold Snap's gadget to freeze the crew.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3427807,
+        "name": "Sky's The Limit",
+        "overview": "Clay's little sister makes herself a giant so she can hang out with the big kids.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 29,
+        "still_path": "/i04336B1uktCcq0UAWQASvfoHEj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255765,
+        "name": "All That Llama Drama",
+        "overview": "Wren uses her animal abilities to save a llama trapped in a tunnel.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3427808,
+        "name": "A Good Day To Dino",
+        "overview": "Desperate to host a dinosaur-themed tea party, devious Dinah Rex turns the entire town into various dinos using Action Pack's stolen changing ray.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 28,
+        "still_path": "/dQCRbBNcm1e5sQYtwzKO7uVxzIL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3427809,
+        "name": "Trophy Trouble",
+        "overview": "The team competes for a coveted trophy when the academy's superintendent suddenly appears.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 29,
+        "still_path": "/xdmsbEr31djSnlyP09ZlInUaQqR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255764,
+        "name": "Meet Mr. Villainman",
+        "overview": "A suspicious substitute sneaks in to steal a powerful wand.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3427810,
+        "name": "Power Nap",
+        "overview": "The Pack tries to power down the town with naps after Watts spreads contagious spark fizzles.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 15,
+        "still_path": "/ou3bALynRqYXLxnMMnmZSZi5xK5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255763,
+        "name": "The Crimson Cape Returns",
+        "overview": "The crew helps the Crimson Cape pass Teamwork class.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3427811,
+        "name": "Action-Packed Party",
+        "overview": "Mr. Villainman steals Clay's wish-granting birthday hat.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 15,
+        "still_path": "/hth3AIRGRBGmeJLzjLMGwLsmvB6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255762,
+        "name": "Dog Daze",
+        "overview": "Wren tries getting robot dog Plunky back from a schoolmate before Mr. Ernesto finds out.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3427812,
+        "name": "Picture Perfect",
+        "overview": "The team scrambles to change Wren back from a polar bear before taking their class photo.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 15,
+        "still_path": "/b4AuSa4H1xYVidbGCgXE2dokDA9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255761,
+        "name": "Cookie Chaos",
+        "overview": "Cowboy cookie sidekicks try snatching a special spatula.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3427813,
+        "name": "A Half-Baked Scheme",
+        "overview": "Clay must cast off his doubts and didge donuts from the Baker Bandit.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 15,
+        "still_path": "/2fjN4cbRxQk25RJw73eFelb4W6y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255759,
+        "name": "Heroism Is a Piece of Cake",
+        "overview": "The Baker Bandit nabs Phil Donut and tries to spoil the squad's level-up ceremony.",
+        "air_date": "2022-01-04",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3731310,
+        "name": "Super Meowzers",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 29,
+        "still_path": "/aOSaiS4su3GdBuwmqIM3owiHWoe.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 4255721,
+        "name": "Story Crime",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 29,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3764802,
+        "name": "The Importance of Being Ernesto",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 29,
+        "still_path": "/92jIk8n66s0mKEzyQO73VTUP3AK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255720,
+        "name": "The Cool Kid",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3764811,
+        "name": "Pterodactyl Troubles",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 29,
+        "still_path": "/wjBEXT3BjjADueadfs7NiTbnfCx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255718,
+        "name": "Super Tiny MegaPlane",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3764817,
+        "name": "Chores Galore",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 15,
+        "still_path": "/hxO5DcM1tJDoT5vLHOsiSRIjp2S.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255717,
+        "name": "Play Time",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3764826,
+        "name": "The Rakhi Rundown",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 15,
+        "still_path": "/2VEmfKcaQ7Pm9crWFRYRjDzxlr0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4255716,
+        "name": "Gaming the System",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3764831,
+        "name": "Once in a Blue Noon",
+        "overview": "",
+        "air_date": "2022-06-06",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 28,
+        "still_path": "/mT9pmv8JvpCXe7RbPNo1WZyDpt7.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt15527308:1:1",
         "title": "Fright At The Museum",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-01-04T00:00:00.000Z",
         "overview": "Watts, Wren, Clay and Treena search for sneaky dinosaur bone burglars.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/1/w780.jpg",
-        "moviedb_id": 3389287
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oUJzSNYFqyIIdB1kHB7L9aSskG6.jpg",
+        "runtime": 28
       },
       {
         "id": "tt15527308:1:2",
         "title": "Catching Cold",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-01-04T00:00:01.000Z",
         "overview": "The Action Pack shakes off snowballs when Cold Snap arrives and freezes the city.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/2/w780.jpg",
-        "moviedb_id": 4255771
+        "runtime": 27
       },
       {
         "id": "tt15527308:1:3",
         "title": "Mason Impossible",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-01-04T00:00:02.000Z",
         "overview": "Treena's friend Mason makes a big mess when he can't control his feelings.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/3/w780.jpg",
-        "moviedb_id": 3389288
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wmhN42J5eb03sSMX7tajmJePrni.jpg",
+        "runtime": 28
       },
       {
         "id": "tt15527308:1:4",
         "title": "Hero Of The Day",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-01-04T00:00:03.000Z",
         "overview": "Mason gets ready for his first mission and helps track down a trowel thief.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/4/w780.jpg",
-        "moviedb_id": 4255770
+        "runtime": 29
       },
       {
         "id": "tt15527308:1:5",
         "title": "Awesome Possum",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-01-04T00:00:04.000Z",
         "overview": "A pretty possum's on the run after sneaking into the Action Pack's MegaVan.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/5/w780.jpg",
-        "moviedb_id": 3389289
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hUMSk3skmcTA0USJlPg85fmtym0.jpg",
+        "runtime": 27
       },
       {
         "id": "tt15527308:1:6",
         "title": "Frozen Fiasco",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-01-04T00:00:05.000Z",
         "overview": "Watts' electric charge causes Cold Snap's gadget to freeze the crew.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/6/w780.jpg",
-        "moviedb_id": 4255768
+        "runtime": 28
       },
       {
         "id": "tt15527308:1:7",
         "title": "Sky's The Limit",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-01-04T00:00:06.000Z",
         "overview": "Clay's little sister makes herself a giant so she can hang out with the big kids.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/7/w780.jpg",
-        "moviedb_id": 3427807
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i04336B1uktCcq0UAWQASvfoHEj.jpg",
+        "runtime": 29
       },
       {
         "id": "tt15527308:1:8",
         "title": "All That Llama Drama",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-01-04T00:00:07.000Z",
         "overview": "Wren uses her animal abilities to save a llama trapped in a tunnel.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/8/w780.jpg",
-        "moviedb_id": 4255765
+        "runtime": 28
       },
       {
         "id": "tt15527308:1:9",
         "title": "A Good Day To Dino",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-01-04T00:00:08.000Z",
         "overview": "Desperate to host a dinosaur-themed tea party, devious Dinah Rex turns the entire town into various dinos using Action Pack's stolen changing ray.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/9/w780.jpg",
-        "moviedb_id": 3427808
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dQCRbBNcm1e5sQYtwzKO7uVxzIL.jpg",
+        "runtime": 28
       },
       {
         "id": "tt15527308:1:10",
         "title": "Trophy Trouble",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-01-04T00:00:09.000Z",
         "overview": "The team competes for a coveted trophy when the academy's superintendent suddenly appears.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/10/w780.jpg",
-        "moviedb_id": 3427809
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xdmsbEr31djSnlyP09ZlInUaQqR.jpg",
+        "runtime": 29
       },
       {
         "id": "tt15527308:1:11",
         "title": "Meet Mr. Villainman",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2022-01-04T00:00:10.000Z",
         "overview": "A suspicious substitute sneaks in to steal a powerful wand.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/11/w780.jpg",
-        "moviedb_id": 4255764
+        "runtime": 15
       },
       {
         "id": "tt15527308:1:12",
         "title": "Power Nap",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2022-01-04T00:00:11.000Z",
         "overview": "The Pack tries to power down the town with naps after Watts spreads contagious spark fizzles.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/12/w780.jpg",
-        "moviedb_id": 3427810
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ou3bALynRqYXLxnMMnmZSZi5xK5.jpg",
+        "runtime": 15
       },
       {
         "id": "tt15527308:1:13",
         "title": "The Crimson Cape Returns",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2022-01-04T00:00:12.000Z",
         "overview": "The crew helps the Crimson Cape pass Teamwork class.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/13/w780.jpg",
-        "moviedb_id": 4255763
+        "runtime": 15
       },
       {
         "id": "tt15527308:1:14",
         "title": "Action-Packed Party",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2022-01-04T00:00:13.000Z",
         "overview": "Mr. Villainman steals Clay's wish-granting birthday hat.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/14/w780.jpg",
-        "moviedb_id": 3427811
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hth3AIRGRBGmeJLzjLMGwLsmvB6.jpg",
+        "runtime": 15
       },
       {
         "id": "tt15527308:1:15",
         "title": "Dog Daze",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2022-01-04T00:00:14.000Z",
         "overview": "Wren tries getting robot dog Plunky back from a schoolmate before Mr. Ernesto finds out.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/15/w780.jpg",
-        "moviedb_id": 4255762
+        "runtime": 15
       },
       {
         "id": "tt15527308:1:16",
         "title": "Picture Perfect",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2022-01-04T00:00:15.000Z",
         "overview": "The team scrambles to change Wren back from a polar bear before taking their class photo.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/16/w780.jpg",
-        "moviedb_id": 3427812
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b4AuSa4H1xYVidbGCgXE2dokDA9.jpg",
+        "runtime": 15
       },
       {
         "id": "tt15527308:1:17",
         "title": "Cookie Chaos",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2022-01-04T00:00:16.000Z",
         "overview": "Cowboy cookie sidekicks try snatching a special spatula.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/17/w780.jpg",
-        "moviedb_id": 4255761
+        "runtime": 15
       },
       {
         "id": "tt15527308:1:18",
         "title": "A Half-Baked Scheme",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2022-01-04T00:00:17.000Z",
         "overview": "Clay must cast off his doubts and didge donuts from the Baker Bandit.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/18/w780.jpg",
-        "moviedb_id": 3427813
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2fjN4cbRxQk25RJw73eFelb4W6y.jpg",
+        "runtime": 15
       },
       {
         "id": "tt15527308:1:19",
         "title": "Heroism Is a Piece of Cake",
+        "released": "2022-01-04",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2022-01-04T00:00:18.000Z",
         "overview": "The Baker Bandit nabs Phil Donut and tries to spoil the squad's level-up ceremony.",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/1/19/w780.jpg",
-        "moviedb_id": 4255759
+        "runtime": 15
       },
       {
         "id": "tt15527308:2:1",
         "title": "Super Meowzers",
+        "released": "2022-06-06",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-06-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/2/1/w780.jpg",
-        "moviedb_id": 3731310
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aOSaiS4su3GdBuwmqIM3owiHWoe.jpg",
+        "runtime": 29
       },
       {
         "id": "tt15527308:2:2",
         "title": "Story Crime",
+        "released": "2022-06-06",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-06-06T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/2/2/w780.jpg",
-        "moviedb_id": 4255721
+        "runtime": 29
       },
       {
         "id": "tt15527308:2:3",
         "title": "The Importance of Being Ernesto",
+        "released": "2022-06-06",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-06-06T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/2/3/w780.jpg",
-        "moviedb_id": 3764802
+        "thumbnail": "https://image.tmdb.org/t/p/w500/92jIk8n66s0mKEzyQO73VTUP3AK.jpg",
+        "runtime": 29
       },
       {
         "id": "tt15527308:2:4",
         "title": "The Cool Kid",
+        "released": "2022-06-06",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-06-06T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/2/4/w780.jpg",
-        "moviedb_id": 4255720
+        "runtime": 28
       },
       {
         "id": "tt15527308:2:5",
         "title": "Pterodactyl Troubles",
+        "released": "2022-06-06",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-06-06T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/2/5/w780.jpg",
-        "moviedb_id": 3764811
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wjBEXT3BjjADueadfs7NiTbnfCx.jpg",
+        "runtime": 29
       },
       {
         "id": "tt15527308:2:6",
         "title": "Super Tiny MegaPlane",
+        "released": "2022-06-06",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-06-06T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/2/6/w780.jpg",
-        "moviedb_id": 4255718
+        "runtime": 28
       },
       {
         "id": "tt15527308:2:7",
         "title": "Chores Galore",
+        "released": "2022-06-06",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-06-06T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/2/7/w780.jpg",
-        "moviedb_id": 3764817
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hxO5DcM1tJDoT5vLHOsiSRIjp2S.jpg",
+        "runtime": 15
       },
       {
         "id": "tt15527308:2:8",
         "title": "Play Time",
+        "released": "2022-06-06",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2022-06-06T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/2/8/w780.jpg",
-        "moviedb_id": 4255717
+        "runtime": 15
       },
       {
         "id": "tt15527308:2:9",
         "title": "The Rakhi Rundown",
+        "released": "2022-06-06",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2022-06-06T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/2/9/w780.jpg",
-        "moviedb_id": 3764826
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2VEmfKcaQ7Pm9crWFRYRjDzxlr0.jpg",
+        "runtime": 15
       },
       {
         "id": "tt15527308:2:10",
         "title": "Gaming the System",
+        "released": "2022-06-06",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2022-06-06T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/2/10/w780.jpg",
-        "moviedb_id": 4255716
+        "runtime": 15
       },
       {
         "id": "tt15527308:2:11",
         "title": "Once in a Blue Noon",
+        "released": "2022-06-06",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2022-06-06T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15527308/2/11/w780.jpg",
-        "moviedb_id": 3764831
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mT9pmv8JvpCXe7RbPNo1WZyDpt7.jpg",
+        "runtime": 28
       }
     ]
   }

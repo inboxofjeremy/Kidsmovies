@@ -15,72 +15,126 @@
     "imdb": "tt0161124",
     "tmdb_id": "27752",
     "tvdb_id": "381156",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Series 1",
+        "overview": "",
+        "air_date": "1987-11-17",
+        "episode_count": 6,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5958909,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "1987-11-18",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5958910,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "1987-11-25",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5958911,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "1987-12-02",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5958913,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "1987-12-09",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5958914,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "1987-12-16",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5958915,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "1987-12-23",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0161124:1:1",
         "title": "Episode 1",
+        "released": "1987-11-18",
         "season": 1,
-        "episode": 1,
-        "number": 1,
-        "released": "1987-11-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0161124/1/1/w780.jpg",
-        "moviedb_id": 5958909
+        "episode": 1
       },
       {
         "id": "tt0161124:1:2",
         "title": "Episode 2",
+        "released": "1987-11-25",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "1987-11-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0161124/1/2/w780.jpg",
-        "moviedb_id": 5958910
+        "episode": 2
       },
       {
         "id": "tt0161124:1:3",
         "title": "Episode 3",
+        "released": "1987-12-02",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "1987-12-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0161124/1/3/w780.jpg",
-        "moviedb_id": 5958911
+        "episode": 3
       },
       {
         "id": "tt0161124:1:4",
         "title": "Episode 4",
+        "released": "1987-12-09",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "1987-12-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0161124/1/4/w780.jpg",
-        "moviedb_id": 5958913
+        "episode": 4
       },
       {
         "id": "tt0161124:1:5",
         "title": "Episode 5",
+        "released": "1987-12-16",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "1987-12-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0161124/1/5/w780.jpg",
-        "moviedb_id": 5958914
+        "episode": 5
       },
       {
         "id": "tt0161124:1:6",
         "title": "Episode 6",
+        "released": "1987-12-23",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "1987-12-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0161124/1/6/w780.jpg",
-        "moviedb_id": 5958915
+        "episode": 6
       }
     ]
   }

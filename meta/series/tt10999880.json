@@ -15,149 +15,290 @@
     "imdb": "tt10999880",
     "tmdb_id": "238332",
     "tvdb_id": "370971",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2019-09-28",
+        "episode_count": 5,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2021-01-02",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2021-10-02",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2022-10-01",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2023-10-07",
+        "episode_count": 5,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4870564,
+        "name": "Songs, Sweets, and Space",
+        "overview": "Two Hollywood music producers explain the science behind your favorite pop hits, an inventor who engineered a sweet twist on ice cream, and a NASA roboticist explains what it takes to drive the Mars Curiosity rover. LaurDIY shows how to make colorful \"Liquid Lava\" at home.",
+        "air_date": "2019-09-28",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4870566,
+        "name": "Tools, Teeth, and Tusks",
+        "overview": "",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4870567,
+        "name": "Nets, Neighborhoods and NASA",
+        "overview": "",
+        "air_date": "2019-10-12",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4870568,
+        "name": "Bots, Bears, and Bones",
+        "overview": "",
+        "air_date": "2019-10-19",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4870569,
+        "name": "Teeth, Tremors and Tech",
+        "overview": "",
+        "air_date": "2019-10-26",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4870575,
+        "name": "Caves, Chemistry, and Crickets",
+        "overview": "",
+        "air_date": "2021-01-02",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4870577,
+        "name": "Beats, Bugs, and Bismuth",
+        "overview": "",
+        "air_date": "2021-10-02",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 4870578,
+        "name": "Bivalves, Bits and Biofuel",
+        "overview": "",
+        "air_date": "2022-10-01",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 4870579,
+        "name": "Soy, Shells and Simple Math",
+        "overview": "A chemical engineer makes fuel out of soybean oil; the mother of GPS; a scientist uses seashells to help human bones grow; a mathematician shows tricks to make math fun.",
+        "air_date": "2023-10-07",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 4870580,
+        "name": "Fusion, Focus and Footsteps",
+        "overview": "Uncovering the prehistoric giants hiding below one of America's biggest cities; nuclear fusion; the dangers of distracted driving; a structural engineer who can make buildings as sensitive as humans.",
+        "air_date": "2023-10-14",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 4870581,
+        "name": "Beaches, Bulbs and Botany",
+        "overview": "The science behind surfboards; the power of a Tesla coil; the effects of carbon dioxide in the environment; the senses of cephalopods.",
+        "air_date": "2023-10-21",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 4870582,
+        "name": "Materials, Makeup and Mars",
+        "overview": "How different surfaces react differently to falling objects; a coach for the U.S. women's soccer team uses science to keep her players in shape; Miranda gets made into a woodland fairy with special effects makeup; driving the Mars Curiosity rover.",
+        "air_date": "2023-10-28",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 5016250,
+        "name": "Sealife, Self-Talk and Stargazing",
+        "overview": "The CEO of an aquarium shows how they work to restore wildlife; why talking to oneself matters; stargazing tips; how people taste and experience food.",
+        "air_date": "2023-11-04",
+        "season_number": 5,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      }
+    ],
     "videos": [
       {
         "id": "tt10999880:1:1",
         "title": "Songs, Sweets, and Space",
+        "released": "2019-09-28",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-09-28T00:00:00.000Z",
-        "overview": "Two Hollywood music producers explain the science behind your favorite pop hits, an inventor who engineered a sweet twist on ice cream, and a NASA roboticist explains what it takes to drive the Mars Curiosity rover. LaurDIY shows how to make colorful \"Liquid Lava\" at home.",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/1/1/w780.jpg",
-        "moviedb_id": 4870564
+        "overview": "Two Hollywood music producers explain the science behind your favorite pop hits, an inventor who engineered a sweet twist on ice cream, and a NASA roboticist explains what it takes to drive the Mars Curiosity rover. LaurDIY shows how to make colorful \"Liquid Lava\" at home."
       },
       {
         "id": "tt10999880:1:2",
         "title": "Tools, Teeth, and Tusks",
+        "released": "2019-10-05",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "2019-10-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/1/2/w780.jpg",
-        "moviedb_id": 4870566
+        "episode": 2
       },
       {
         "id": "tt10999880:1:3",
         "title": "Nets, Neighborhoods and NASA",
+        "released": "2019-10-12",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "2019-10-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/1/3/w780.jpg",
-        "moviedb_id": 4870567
+        "episode": 3
       },
       {
         "id": "tt10999880:1:4",
         "title": "Bots, Bears, and Bones",
+        "released": "2019-10-19",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "2019-10-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/1/4/w780.jpg",
-        "moviedb_id": 4870568
+        "episode": 4
       },
       {
         "id": "tt10999880:1:5",
         "title": "Teeth, Tremors and Tech",
+        "released": "2019-10-26",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "2019-10-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/1/5/w780.jpg",
-        "moviedb_id": 4870569
+        "episode": 5
       },
       {
         "id": "tt10999880:2:1",
         "title": "Caves, Chemistry, and Crickets",
+        "released": "2021-01-02",
         "season": 2,
-        "episode": 1,
-        "number": 1,
-        "released": "2021-01-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/2/1/w780.jpg",
-        "moviedb_id": 4870575
+        "episode": 1
       },
       {
         "id": "tt10999880:3:1",
         "title": "Beats, Bugs, and Bismuth",
+        "released": "2021-10-02",
         "season": 3,
-        "episode": 1,
-        "number": 1,
-        "released": "2021-10-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/3/1/w780.jpg",
-        "moviedb_id": 4870577
+        "episode": 1
       },
       {
         "id": "tt10999880:4:1",
         "title": "Bivalves, Bits and Biofuel",
+        "released": "2022-10-01",
         "season": 4,
-        "episode": 1,
-        "number": 1,
-        "released": "2022-10-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/4/1/w780.jpg",
-        "moviedb_id": 4870578
+        "episode": 1
       },
       {
         "id": "tt10999880:5:1",
         "title": "Soy, Shells and Simple Math",
+        "released": "2023-10-07",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2023-10-07T00:00:00.000Z",
-        "overview": "A chemical engineer makes fuel out of soybean oil; the mother of GPS; a scientist uses seashells to help human bones grow; a mathematician shows tricks to make math fun.",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/5/1/w780.jpg",
-        "moviedb_id": 4870579
+        "overview": "A chemical engineer makes fuel out of soybean oil; the mother of GPS; a scientist uses seashells to help human bones grow; a mathematician shows tricks to make math fun."
       },
       {
         "id": "tt10999880:5:2",
         "title": "Fusion, Focus and Footsteps",
+        "released": "2023-10-14",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "2023-10-14T00:00:00.000Z",
-        "overview": "Uncovering the prehistoric giants hiding below one of America's biggest cities; nuclear fusion; the dangers of distracted driving; a structural engineer who can make buildings as sensitive as humans.",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/5/2/w780.jpg",
-        "moviedb_id": 4870580
+        "overview": "Uncovering the prehistoric giants hiding below one of America's biggest cities; nuclear fusion; the dangers of distracted driving; a structural engineer who can make buildings as sensitive as humans."
       },
       {
         "id": "tt10999880:5:3",
         "title": "Beaches, Bulbs and Botany",
+        "released": "2023-10-21",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "2023-10-21T00:00:00.000Z",
-        "overview": "The science behind surfboards; the power of a Tesla coil; the effects of carbon dioxide in the environment; the senses of cephalopods.",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/5/3/w780.jpg",
-        "moviedb_id": 4870581
+        "overview": "The science behind surfboards; the power of a Tesla coil; the effects of carbon dioxide in the environment; the senses of cephalopods."
       },
       {
         "id": "tt10999880:5:4",
         "title": "Materials, Makeup and Mars",
+        "released": "2023-10-28",
         "season": 5,
         "episode": 4,
-        "number": 4,
-        "released": "2023-10-28T00:00:00.000Z",
-        "overview": "How different surfaces react differently to falling objects; a coach for the U.S. women's soccer team uses science to keep her players in shape; Miranda gets made into a woodland fairy with special effects makeup; driving the Mars Curiosity rover.",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/5/4/w780.jpg",
-        "moviedb_id": 4870582
+        "overview": "How different surfaces react differently to falling objects; a coach for the U.S. women's soccer team uses science to keep her players in shape; Miranda gets made into a woodland fairy with special effects makeup; driving the Mars Curiosity rover."
       },
       {
         "id": "tt10999880:5:5",
         "title": "Sealife, Self-Talk and Stargazing",
+        "released": "2023-11-04",
         "season": 5,
         "episode": 5,
-        "number": 5,
-        "released": "2023-11-04T00:00:00.000Z",
-        "overview": "The CEO of an aquarium shows how they work to restore wildlife; why talking to oneself matters; stargazing tips; how people taste and experience food.",
-        "thumbnail": "https://episodes.metahub.space/tt10999880/5/5/w780.jpg",
-        "moviedb_id": 5016250
+        "overview": "The CEO of an aquarium shows how they work to restore wildlife; why talking to oneself matters; stargazing tips; how people taste and experience food."
       }
     ]
   }

@@ -16,204 +16,404 @@
     "imdb": "tt2197822",
     "tmdb_id": "219056",
     "tvdb_id": "430221",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2023-04-27",
+        "episode_count": 9,
+        "poster_path": "/wkZlNJTY9QdkoPP9eln3amlvrwn.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2024-05-30",
+        "episode_count": 9,
+        "poster_path": "/jDWTTWNzieMiqNBVfXmTZG18J18.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4190578,
+        "name": "Cookies / The Letter",
+        "overview": "Frog and Toad try to resist a batch of yummy cookies. Frog finds out Toad has never gotten mail before, so he writes Toad a letter.",
+        "air_date": "2023-04-27",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/2BI5BVHcKV960bM6xQjZ2enGUma.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4386002,
+        "name": "Ice Cream / A Lost Button",
+        "overview": "Toad's delivery of refreshing ice cream to Frog turns into a melty disaster. Frog and Toad go to great lengths to find a button.",
+        "air_date": "2023-04-27",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/tzvvnT1ngLWSgoXw4TJneOIPyyH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4386003,
+        "name": "Spring / Dragons and Giants",
+        "overview": "Frog wants Toad to spend the first day of spring with him. To prove they're brave, Frog and Toad set off to climb Mount Gloom.",
+        "air_date": "2023-04-27",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/jIOrTPccc8C5Y2MJreZa31vsu8K.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4386004,
+        "name": "The Garden / A Cake",
+        "overview": "Toad thinks the seeds in his new garden are afraid to grow. Frog wants to bake a cake for Toad, even though he doesn't know how.",
+        "air_date": "2023-04-27",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/2xeDqxytDrzdsxUBToS6G0bV7PF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4386005,
+        "name": "The Kite / Lost",
+        "overview": "Frog and Toad attempt to fly their homemade kite despite some doubting Robins. Frog handles being lost differently than Toad does.",
+        "air_date": "2023-04-27",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/goKs919LDIxhqRylB6AjI6yKoOt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4386007,
+        "name": "The Story / A List",
+        "overview": "Toad goes on an epic quest to find a story to tell an unwell Frog. When Toad loses his to-do list, he's stumped about what to do next.",
+        "air_date": "2023-04-27",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/9z7fwBkkrfC3UgLd9jiQMhbi7wR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4386008,
+        "name": "New Shoes / A Night Out",
+        "overview": "Toad is excited about his new shoes—until they cause nothing but trouble. Frog aims to rescue Toad's fancy jacket from a lonely closet.",
+        "air_date": "2023-04-27",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/8nyHiSA1sp4wgqVtdvOgsAZd5zQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4386010,
+        "name": "Waking Up / The Squash",
+        "overview": "After a long night's sleep, Toad realizes Frog's been busy without him. Frog helps Toad feel OK about plans not going perfectly.",
+        "air_date": "2023-04-27",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/cu9zOOUABrhhgWc55g2knaHnMKq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4785994,
+        "name": "Christmas Eve",
+        "overview": "Frog gets sidetracked while running a last-minute errand on Christmas Eve, causing Toad to wonder about where his friend could be.",
+        "air_date": "2023-12-01",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": "/9aAn8oq4TKBOkUYXi1v9E6lyygj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5344917,
+        "name": "Frog and Toad and Stick / Spring Cleaning",
+        "overview": "Toad feels left out when Frog gives all his attention to his amazing, most perfect stick. Frog helps Toad tidy up.",
+        "air_date": "2024-05-30",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/5KPF5slYL3y78mwGO4AuLK7Axj2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5345238,
+        "name": "The Present / Down the Hill",
+        "overview": "Toad struggles to find a gift fit for a fancy box. Frog gives Toad the courage to go sledding.",
+        "air_date": "2024-05-30",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/lb6AJmgsHQX1tzJL0ZW3zgnFwoK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5345239,
+        "name": "A Swim / The Surprise",
+        "overview": "Frog reassures a swimsuit-shy Toad that he doesn’t look funny at all. Frog and Toad secretly plan to surprise each other.",
+        "air_date": "2024-05-30",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/tII8C6WbGyuR1s8yR2HXQDpwyKb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5345241,
+        "name": "Tomorrow / The Hat",
+        "overview": "Thoughts of chores piling up make it hard for Toad to relax. Frog’s birthday gift for Toad goes over well except for a “small” issue.",
+        "air_date": "2024-05-30",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/qul8q8ZSqrHzV5AAItqzP7xIDbP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5345242,
+        "name": "The Corner / The Amazing Toad",
+        "overview": "Frog and Toad set off on a search for spring. Toad steps in as a last-minute performer but runs into trouble when he can’t see Frog.",
+        "air_date": "2024-05-30",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/t6pgtRK0vOYrYd5HXMvkSYamU4w.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5345243,
+        "name": "Night Calls / Shivers",
+        "overview": "Frog convinces Toad to go camping, but the forest creates quite the disturbance. Frog hopes his spooky story gets a reaction from Toad.",
+        "air_date": "2024-05-30",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": "/4gfOP4JqwdzgEKK4llq1yPvn8w7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5345244,
+        "name": "The Umbrella / A Vacation",
+        "overview": "Frog and Toad try to reunite a lost umbrella with its owner. Vacation plans hit a snag when Toad worries about what to pack.",
+        "air_date": "2024-05-30",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/8XvMXvSyUg6BNRES4lGPiLuvMJn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5345245,
+        "name": "Stargazing / The Flood",
+        "overview": "A picnic dinner stretches well past bedtime for a celestial sighting. Toad comes to the rescue after Frog’s roof springs a leak.",
+        "air_date": "2024-05-30",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": "/nGdD8OsNceeE6oyy2w1klm0FJ5T.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5345246,
+        "name": "Music / Alone",
+        "overview": "Toad sets out to pair Frog with the ideal instrument. Frog leaves a note that stirs up a flurry of feelings for Toad.",
+        "air_date": "2024-05-30",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": "/ppwvwFpGIU2n7dCta7d1kFaH3vg.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt2197822:1:1",
         "title": "Cookies / The Letter",
+        "released": "2023-04-27",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-04-27T00:00:00.000Z",
         "overview": "Frog and Toad try to resist a batch of yummy cookies. Frog finds out Toad has never gotten mail before, so he writes Toad a letter.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/1/1/w780.jpg",
-        "moviedb_id": 4190578
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2BI5BVHcKV960bM6xQjZ2enGUma.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:1:2",
         "title": "Ice Cream / A Lost Button",
+        "released": "2023-04-27",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2023-04-27T00:00:01.000Z",
         "overview": "Toad's delivery of refreshing ice cream to Frog turns into a melty disaster. Frog and Toad go to great lengths to find a button.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/1/2/w780.jpg",
-        "moviedb_id": 4386002
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tzvvnT1ngLWSgoXw4TJneOIPyyH.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:1:3",
         "title": "Spring / Dragons and Giants",
+        "released": "2023-04-27",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2023-04-27T00:00:02.000Z",
         "overview": "Frog wants Toad to spend the first day of spring with him. To prove they're brave, Frog and Toad set off to climb Mount Gloom.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/1/3/w780.jpg",
-        "moviedb_id": 4386003
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jIOrTPccc8C5Y2MJreZa31vsu8K.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:1:4",
         "title": "The Garden / A Cake",
+        "released": "2023-04-27",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2023-04-27T00:00:03.000Z",
         "overview": "Toad thinks the seeds in his new garden are afraid to grow. Frog wants to bake a cake for Toad, even though he doesn't know how.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/1/4/w780.jpg",
-        "moviedb_id": 4386004
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2xeDqxytDrzdsxUBToS6G0bV7PF.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:1:5",
         "title": "The Kite / Lost",
+        "released": "2023-04-27",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2023-04-27T00:00:04.000Z",
         "overview": "Frog and Toad attempt to fly their homemade kite despite some doubting Robins. Frog handles being lost differently than Toad does.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/1/5/w780.jpg",
-        "moviedb_id": 4386005
+        "thumbnail": "https://image.tmdb.org/t/p/w500/goKs919LDIxhqRylB6AjI6yKoOt.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:1:6",
         "title": "The Story / A List",
+        "released": "2023-04-27",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2023-04-27T00:00:05.000Z",
         "overview": "Toad goes on an epic quest to find a story to tell an unwell Frog. When Toad loses his to-do list, he's stumped about what to do next.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/1/6/w780.jpg",
-        "moviedb_id": 4386007
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9z7fwBkkrfC3UgLd9jiQMhbi7wR.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:1:7",
         "title": "New Shoes / A Night Out",
+        "released": "2023-04-27",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2023-04-27T00:00:06.000Z",
         "overview": "Toad is excited about his new shoes—until they cause nothing but trouble. Frog aims to rescue Toad's fancy jacket from a lonely closet.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/1/7/w780.jpg",
-        "moviedb_id": 4386008
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8nyHiSA1sp4wgqVtdvOgsAZd5zQ.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:1:8",
         "title": "Waking Up / The Squash",
+        "released": "2023-04-27",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2023-04-27T00:00:07.000Z",
         "overview": "After a long night's sleep, Toad realizes Frog's been busy without him. Frog helps Toad feel OK about plans not going perfectly.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/1/8/w780.jpg",
-        "moviedb_id": 4386010
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cu9zOOUABrhhgWc55g2knaHnMKq.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:1:9",
         "title": "Christmas Eve",
+        "released": "2023-12-01",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2023-12-01T00:00:00.000Z",
         "overview": "Frog gets sidetracked while running a last-minute errand on Christmas Eve, causing Toad to wonder about where his friend could be.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/1/9/w780.jpg",
-        "moviedb_id": 4785994
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9aAn8oq4TKBOkUYXi1v9E6lyygj.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:2:1",
         "title": "Frog and Toad and Stick / Spring Cleaning",
+        "released": "2024-05-30",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-05-30T00:00:00.000Z",
         "overview": "Toad feels left out when Frog gives all his attention to his amazing, most perfect stick. Frog helps Toad tidy up.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/2/1/w780.jpg",
-        "moviedb_id": 5344917
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5KPF5slYL3y78mwGO4AuLK7Axj2.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:2:2",
         "title": "The Present / Down the Hill",
+        "released": "2024-05-30",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2024-05-30T00:00:01.000Z",
         "overview": "Toad struggles to find a gift fit for a fancy box. Frog gives Toad the courage to go sledding.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/2/2/w780.jpg",
-        "moviedb_id": 5345238
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lb6AJmgsHQX1tzJL0ZW3zgnFwoK.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:2:3",
         "title": "A Swim / The Surprise",
+        "released": "2024-05-30",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2024-05-30T00:00:02.000Z",
         "overview": "Frog reassures a swimsuit-shy Toad that he doesn’t look funny at all. Frog and Toad secretly plan to surprise each other.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/2/3/w780.jpg",
-        "moviedb_id": 5345239
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tII8C6WbGyuR1s8yR2HXQDpwyKb.jpg",
+        "runtime": 24
       },
       {
         "id": "tt2197822:2:4",
         "title": "Tomorrow / The Hat",
+        "released": "2024-05-30",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2024-05-30T00:00:03.000Z",
         "overview": "Thoughts of chores piling up make it hard for Toad to relax. Frog’s birthday gift for Toad goes over well except for a “small” issue.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/2/4/w780.jpg",
-        "moviedb_id": 5345241
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qul8q8ZSqrHzV5AAItqzP7xIDbP.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:2:5",
         "title": "The Corner / The Amazing Toad",
+        "released": "2024-05-30",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2024-05-30T00:00:04.000Z",
         "overview": "Frog and Toad set off on a search for spring. Toad steps in as a last-minute performer but runs into trouble when he can’t see Frog.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/2/5/w780.jpg",
-        "moviedb_id": 5345242
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t6pgtRK0vOYrYd5HXMvkSYamU4w.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:2:6",
         "title": "Night Calls / Shivers",
+        "released": "2024-05-30",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2024-05-30T00:00:05.000Z",
         "overview": "Frog convinces Toad to go camping, but the forest creates quite the disturbance. Frog hopes his spooky story gets a reaction from Toad.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/2/6/w780.jpg",
-        "moviedb_id": 5345243
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4gfOP4JqwdzgEKK4llq1yPvn8w7.jpg",
+        "runtime": 22
       },
       {
         "id": "tt2197822:2:7",
         "title": "The Umbrella / A Vacation",
+        "released": "2024-05-30",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2024-05-30T00:00:06.000Z",
         "overview": "Frog and Toad try to reunite a lost umbrella with its owner. Vacation plans hit a snag when Toad worries about what to pack.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/2/7/w780.jpg",
-        "moviedb_id": 5345244
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8XvMXvSyUg6BNRES4lGPiLuvMJn.jpg",
+        "runtime": 23
       },
       {
         "id": "tt2197822:2:8",
         "title": "Stargazing / The Flood",
+        "released": "2024-05-30",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2024-05-30T00:00:07.000Z",
         "overview": "A picnic dinner stretches well past bedtime for a celestial sighting. Toad comes to the rescue after Frog’s roof springs a leak.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/2/8/w780.jpg",
-        "moviedb_id": 5345245
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nGdD8OsNceeE6oyy2w1klm0FJ5T.jpg",
+        "runtime": 22
       },
       {
         "id": "tt2197822:2:9",
         "title": "Music / Alone",
+        "released": "2024-05-30",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2024-05-30T00:00:08.000Z",
         "overview": "Toad sets out to pair Frog with the ideal instrument. Frog leaves a note that stirs up a flurry of feelings for Toad.",
-        "thumbnail": "https://episodes.metahub.space/tt2197822/2/9/w780.jpg",
-        "moviedb_id": 5345246
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ppwvwFpGIU2n7dCta7d1kFaH3vg.jpg",
+        "runtime": 22
       }
     ]
   }

@@ -16,842 +16,1484 @@
     "imdb": "tt0060002",
     "tmdb_id": "31216",
     "tvdb_id": "70463",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "(1966) season 1",
+        "overview": "",
+        "air_date": "1966-09-10",
+        "episode_count": 39,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "(1966) season 2",
+        "overview": "",
+        "air_date": "1967-09-09",
+        "episode_count": 37,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 753368,
+        "name": "The Trickster",
+        "overview": "An old West version of the Joker kidnaps a state authority and is holding him for ransom. Can the Lone Ranger and Tonto out trick the Trickster?",
+        "air_date": "1966-09-10",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753369,
+        "name": "The Crack of Doom",
+        "overview": "When an earthquake splits open a mountain side, near an Indian village, An Indian girl is taken inside by a cave dweller. As Tonto and Taka go back into the mountain to look for the girl, they find the crack of doom leads back to a world of dinosaurs and flying reptiles.",
+        "air_date": "1966-09-10",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753370,
+        "name": "The Human Dynamo",
+        "overview": "The Lone Ranger and Tonto battle the Human Dynamo ... a foe who has gained control of electricity.",
+        "air_date": "1966-09-10",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753371,
+        "name": "Ghost Riders",
+        "overview": "",
+        "air_date": "1966-09-17",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 8
+      },
+      {
+        "id": 753372,
+        "name": "Wrath of the Sun God",
+        "overview": "",
+        "air_date": "1966-09-17",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 7
+      },
+      {
+        "id": 753373,
+        "name": "Day of the Dragon",
+        "overview": "Telegraph lines clear across the west tell of a fire dragon destroying cities. As the Lone Ranger and Tonto come to the rescue, they fine the dragon is a mechanical monster with gun ports and traction wheels.",
+        "air_date": "1966-09-17",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 6
+      },
+      {
+        "id": 753374,
+        "name": "The Secret Army of General X",
+        "overview": "",
+        "air_date": "1966-09-24",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 6
+      },
+      {
+        "id": 753375,
+        "name": "The Cat People",
+        "overview": "",
+        "air_date": "1966-09-24",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 7
+      },
+      {
+        "id": 753376,
+        "name": "Night of the Vampire",
+        "overview": "",
+        "air_date": "1966-09-24",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 8
+      },
+      {
+        "id": 753377,
+        "name": "Bear Claw",
+        "overview": "",
+        "air_date": "1966-10-01",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753378,
+        "name": "Hunter and Hunted",
+        "overview": "",
+        "air_date": "1966-10-01",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753379,
+        "name": "Mephisto",
+        "overview": "",
+        "air_date": "1966-10-01",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753380,
+        "name": "Revenge of the Mole",
+        "overview": "",
+        "air_date": "1966-10-08",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753381,
+        "name": "The Frog People",
+        "overview": "",
+        "air_date": "1966-10-08",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753382,
+        "name": "Terror in Toyland",
+        "overview": "",
+        "air_date": "1966-10-08",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753383,
+        "name": "Black Mask of Revenge",
+        "overview": "",
+        "air_date": "1966-10-15",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753384,
+        "name": "The Sacrifice",
+        "overview": "",
+        "air_date": "1966-10-15",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753385,
+        "name": "Puppet Master",
+        "overview": "",
+        "air_date": "1966-10-15",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753386,
+        "name": "Valley of the Dead",
+        "overview": "",
+        "air_date": "1966-10-22",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753387,
+        "name": "The Forest of Death",
+        "overview": "",
+        "air_date": "1966-10-22",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753388,
+        "name": "The Fly",
+        "overview": "A medicine man aids the masked man and Tonto in tracking down an outlaw. Clayton Moore, Jay Silverheels.",
+        "air_date": "1966-10-22",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753389,
+        "name": "A Time to Die",
+        "overview": "",
+        "air_date": "1966-10-29",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753390,
+        "name": "The Ghost Tribe of Comanche Flats",
+        "overview": "",
+        "air_date": "1966-10-29",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753391,
+        "name": "Attack of the Lilliputians",
+        "overview": "",
+        "air_date": "1966-10-29",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753392,
+        "name": "Circus of Death",
+        "overview": "",
+        "air_date": "1966-11-05",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753393,
+        "name": "The Brave",
+        "overview": "",
+        "air_date": "1966-11-05",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324549,
+        "name": "Cult of the Black Widow",
+        "overview": "",
+        "air_date": "1966-11-05",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324550,
+        "name": "El Conquistador",
+        "overview": "",
+        "air_date": "1966-11-12",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324551,
+        "name": "Snow Creature",
+        "overview": "",
+        "air_date": "1966-11-12",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324552,
+        "name": "The Prairie Pirate",
+        "overview": "",
+        "air_date": "1966-11-12",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324553,
+        "name": "Man of Silver",
+        "overview": "A bandit pulls an unusually small robbery. Lone Ranger: Clayton Moore. Tonto: Jay Silverheels.",
+        "air_date": "1966-11-19",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324554,
+        "name": "Nightmare in Whispering Pine",
+        "overview": "",
+        "air_date": "1966-11-19",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324555,
+        "name": "Sabotage",
+        "overview": "",
+        "air_date": "1966-11-19",
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324556,
+        "name": "Mastermind",
+        "overview": "",
+        "air_date": "1967-01-07",
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324557,
+        "name": "The Lost Tribe of Golden Giants",
+        "overview": "",
+        "air_date": "1967-01-07",
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324558,
+        "name": "The Monster of Scavenger Crossing",
+        "overview": "",
+        "air_date": "1967-01-07",
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324559,
+        "name": "The Black Panther",
+        "overview": "The masked man sets out after a bank robber.",
+        "air_date": "1967-01-14",
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324560,
+        "name": "Thomas the Great",
+        "overview": "",
+        "air_date": "1967-01-14",
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324561,
+        "name": "Island of the Black Widow",
+        "overview": "The Lone Ranger dons a disguise to rescue three ladies. Clayton Moore.",
+        "air_date": "1967-01-14",
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753394,
+        "name": "The Paddle Wheeling Pirates",
+        "overview": "The Lone Ranger vs. Big Jim Folsom's gang. Clayton Moore, Jay Silverheels.",
+        "air_date": "1967-09-09",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753395,
+        "name": "Day at Death's Head Pass",
+        "overview": "The Lone Ranger and Tonto embark on an adventure involving a missing page from a journal. Clayton Moore, Jay Silverheels.",
+        "air_date": "1967-09-09",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753396,
+        "name": "The Mad, Mad, Mad, Mad Scientist",
+        "overview": "",
+        "air_date": "1967-09-09",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 753397,
+        "name": "The Kid",
+        "overview": "",
+        "air_date": "1967-09-16",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324562,
+        "name": "Stone Hawk",
+        "overview": "",
+        "air_date": "1967-09-16",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324563,
+        "name": "Sky Raiders",
+        "overview": "",
+        "air_date": "1967-09-16",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324564,
+        "name": "The Man from Pinkerton",
+        "overview": "Outlaws pose as rainmakers. Clayton Moore, Jay Silverheels.",
+        "air_date": "1967-09-23",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324565,
+        "name": "Tonto and the Devil Spirits",
+        "overview": "",
+        "air_date": "1967-09-23",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324566,
+        "name": "The Deadly Glassman",
+        "overview": "",
+        "air_date": "1967-09-23",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324567,
+        "name": "The Black Knight of Death",
+        "overview": "",
+        "air_date": "1967-09-30",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324568,
+        "name": "Taka",
+        "overview": "",
+        "air_date": "1967-09-30",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324569,
+        "name": "Fire Rain",
+        "overview": "The masked man and Tonto try to find their way out of a desert. Clayton Moore.",
+        "air_date": "1967-09-30",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324570,
+        "name": "The Secret of Warlock",
+        "overview": "",
+        "air_date": "1967-10-07",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324571,
+        "name": "Wolfmaster",
+        "overview": "A pair of men defraud the families of men who died in the Civil War. Clayton Moore, Jay Silverheels.",
+        "air_date": "1967-10-07",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324572,
+        "name": "Death Hunt",
+        "overview": "An actress and her accomplices use disguises to conceal crimes. Clayton Moore, Jay Silverheels.",
+        "air_date": "1967-10-07",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324573,
+        "name": "Terrible Tiny Tom",
+        "overview": "",
+        "air_date": "1967-10-14",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324574,
+        "name": "Fire Monster",
+        "overview": "",
+        "air_date": "1967-10-14",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324575,
+        "name": "The Iron Giant",
+        "overview": "",
+        "air_date": "1967-10-14",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324576,
+        "name": "Town Tamers, Inc.",
+        "overview": "",
+        "air_date": "1967-10-21",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324577,
+        "name": "Curse of the Devil Doll",
+        "overview": "",
+        "air_date": "1967-10-21",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324578,
+        "name": "It Came from Below",
+        "overview": "",
+        "air_date": "1967-10-21",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324579,
+        "name": "Black Arrow",
+        "overview": "",
+        "air_date": "1967-10-28",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324580,
+        "name": "The Rainmaker",
+        "overview": "",
+        "air_date": "1967-10-28",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324581,
+        "name": "Flight of the Hawk",
+        "overview": "",
+        "air_date": "1967-10-28",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324582,
+        "name": "The Avenger",
+        "overview": "",
+        "air_date": "1967-11-04",
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324585,
+        "name": "Battle at Barnaby's Bend",
+        "overview": "",
+        "air_date": "1967-11-04",
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324589,
+        "name": "The Puppet Master's Revenge",
+        "overview": "",
+        "air_date": "1967-11-04",
+        "season_number": 2,
+        "episode_number": 27,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324590,
+        "name": "Reign of the Queen Bee",
+        "overview": "",
+        "air_date": "1967-11-11",
+        "season_number": 2,
+        "episode_number": 28,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324591,
+        "name": "Kingdom of Terror",
+        "overview": "",
+        "air_date": "1967-11-11",
+        "season_number": 2,
+        "episode_number": 29,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324592,
+        "name": "Quicksilver",
+        "overview": "",
+        "air_date": "1967-11-11",
+        "season_number": 2,
+        "episode_number": 30,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324593,
+        "name": "The Legend of Cherokee Smith",
+        "overview": "",
+        "air_date": "1967-11-18",
+        "season_number": 2,
+        "episode_number": 31,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324594,
+        "name": "The Day the West Stood Still",
+        "overview": "",
+        "air_date": "1967-11-18",
+        "season_number": 2,
+        "episode_number": 32,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324595,
+        "name": "The Border Rats",
+        "overview": "",
+        "air_date": "1967-11-18",
+        "season_number": 2,
+        "episode_number": 33,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324598,
+        "name": "The Lash and the Arrow",
+        "overview": "",
+        "air_date": "1968-01-06",
+        "season_number": 2,
+        "episode_number": 34,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324601,
+        "name": "The Spectre of Death",
+        "overview": "",
+        "air_date": "1968-01-06",
+        "season_number": 2,
+        "episode_number": 35,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324602,
+        "name": "Mr. Happy",
+        "overview": "",
+        "air_date": "1968-01-06",
+        "season_number": 2,
+        "episode_number": 36,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4324603,
+        "name": "Mister Midas",
+        "overview": "",
+        "air_date": "1968-01-13",
+        "season_number": 2,
+        "episode_number": 37,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0060002:1:1",
         "title": "The Trickster",
+        "released": "1966-09-10",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1966-09-10T00:00:00.000Z",
         "overview": "An old West version of the Joker kidnaps a state authority and is holding him for ransom. Can the Lone Ranger and Tonto out trick the Trickster?",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/1/w780.jpg",
-        "moviedb_id": 753368
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:2",
         "title": "The Crack of Doom",
+        "released": "1966-09-10",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1966-09-10T00:00:01.000Z",
         "overview": "When an earthquake splits open a mountain side, near an Indian village, An Indian girl is taken inside by a cave dweller. As Tonto and Taka go back into the mountain to look for the girl, they find the crack of doom leads back to a world of dinosaurs and flying reptiles.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/2/w780.jpg",
-        "moviedb_id": 753369
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:3",
         "title": "The Human Dynamo",
+        "released": "1966-09-10",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1966-09-10T00:00:02.000Z",
         "overview": "The Lone Ranger and Tonto battle the Human Dynamo ... a foe who has gained control of electricity.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/3/w780.jpg",
-        "moviedb_id": 753370
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:4",
         "title": "Ghost Riders",
+        "released": "1966-09-17",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1966-09-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/4/w780.jpg",
-        "moviedb_id": 753371
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:5",
         "title": "Wrath of the Sun God",
+        "released": "1966-09-17",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1966-09-17T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/5/w780.jpg",
-        "moviedb_id": 753372
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:6",
         "title": "Day of the Dragon",
+        "released": "1966-09-17",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1966-09-17T00:00:02.000Z",
         "overview": "Telegraph lines clear across the west tell of a fire dragon destroying cities. As the Lone Ranger and Tonto come to the rescue, they fine the dragon is a mechanical monster with gun ports and traction wheels.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/6/w780.jpg",
-        "moviedb_id": 753373
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:7",
         "title": "The Secret Army of General X",
+        "released": "1966-09-24",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1966-09-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/7/w780.jpg",
-        "moviedb_id": 753374
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:8",
         "title": "The Cat People",
+        "released": "1966-09-24",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1966-09-24T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/8/w780.jpg",
-        "moviedb_id": 753375
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:9",
         "title": "Night of the Vampire",
+        "released": "1966-09-24",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1966-09-24T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/9/w780.jpg",
-        "moviedb_id": 753376
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:10",
         "title": "Bear Claw",
+        "released": "1966-10-01",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1966-10-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/10/w780.jpg",
-        "moviedb_id": 753377
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:11",
         "title": "Hunter and Hunted",
+        "released": "1966-10-01",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1966-10-01T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/11/w780.jpg",
-        "moviedb_id": 753378
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:12",
         "title": "Mephisto",
+        "released": "1966-10-01",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1966-10-01T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/12/w780.jpg",
-        "moviedb_id": 753379
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:13",
         "title": "Revenge of the Mole",
+        "released": "1966-10-08",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1966-10-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/13/w780.jpg",
-        "moviedb_id": 753380
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:14",
         "title": "The Frog People",
+        "released": "1966-10-08",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1966-10-08T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/14/w780.jpg",
-        "moviedb_id": 753381
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:15",
         "title": "Terror in Toyland",
+        "released": "1966-10-08",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1966-10-08T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/15/w780.jpg",
-        "moviedb_id": 753382
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:16",
         "title": "Black Mask of Revenge",
+        "released": "1966-10-15",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1966-10-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/16/w780.jpg",
-        "moviedb_id": 753383
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:17",
         "title": "The Sacrifice",
+        "released": "1966-10-15",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1966-10-15T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/17/w780.jpg",
-        "moviedb_id": 753384
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:18",
         "title": "Puppet Master",
+        "released": "1966-10-15",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "1966-10-15T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/18/w780.jpg",
-        "moviedb_id": 753385
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:19",
         "title": "Valley of the Dead",
+        "released": "1966-10-22",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "1966-10-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/19/w780.jpg",
-        "moviedb_id": 753386
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:20",
         "title": "The Forest of Death",
+        "released": "1966-10-22",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "1966-10-22T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/20/w780.jpg",
-        "moviedb_id": 753387
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:21",
         "title": "The Fly",
+        "released": "1966-10-22",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "1966-10-22T00:00:02.000Z",
         "overview": "A medicine man aids the masked man and Tonto in tracking down an outlaw. Clayton Moore, Jay Silverheels.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/21/w780.jpg",
-        "moviedb_id": 753388
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:22",
         "title": "A Time to Die",
+        "released": "1966-10-29",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "1966-10-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/22/w780.jpg",
-        "moviedb_id": 753389
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:23",
         "title": "The Ghost Tribe of Comanche Flats",
+        "released": "1966-10-29",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "1966-10-29T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/23/w780.jpg",
-        "moviedb_id": 753390
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:24",
         "title": "Attack of the Lilliputians",
+        "released": "1966-10-29",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "1966-10-29T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/24/w780.jpg",
-        "moviedb_id": 753391
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:25",
         "title": "Circus of Death",
+        "released": "1966-11-05",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "1966-11-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/25/w780.jpg",
-        "moviedb_id": 753392
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:26",
         "title": "The Brave",
+        "released": "1966-11-05",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "1966-11-05T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/26/w780.jpg",
-        "moviedb_id": 753393
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:27",
         "title": "Cult of the Black Widow",
+        "released": "1966-11-05",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "1966-11-05T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/27/w780.jpg",
-        "moviedb_id": 4324549
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:28",
         "title": "El Conquistador",
+        "released": "1966-11-12",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "1966-11-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/28/w780.jpg",
-        "moviedb_id": 4324550
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:29",
         "title": "Snow Creature",
+        "released": "1966-11-12",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "1966-11-12T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/29/w780.jpg",
-        "moviedb_id": 4324551
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:30",
         "title": "The Prairie Pirate",
+        "released": "1966-11-12",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "1966-11-12T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/30/w780.jpg",
-        "moviedb_id": 4324552
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:31",
         "title": "Man of Silver",
+        "released": "1966-11-19",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "1966-11-19T00:00:00.000Z",
         "overview": "A bandit pulls an unusually small robbery. Lone Ranger: Clayton Moore. Tonto: Jay Silverheels.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/31/w780.jpg",
-        "moviedb_id": 4324553
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:32",
         "title": "Nightmare in Whispering Pine",
+        "released": "1966-11-19",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "1966-11-19T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/32/w780.jpg",
-        "moviedb_id": 4324554
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:33",
         "title": "Sabotage",
+        "released": "1966-11-19",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "1966-11-19T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/33/w780.jpg",
-        "moviedb_id": 4324555
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:34",
         "title": "Mastermind",
+        "released": "1967-01-07",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "1967-01-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/34/w780.jpg",
-        "moviedb_id": 4324556
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:35",
         "title": "The Lost Tribe of Golden Giants",
+        "released": "1967-01-07",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "1967-01-07T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/35/w780.jpg",
-        "moviedb_id": 4324557
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:36",
         "title": "The Monster of Scavenger Crossing",
+        "released": "1967-01-07",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "1967-01-07T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/36/w780.jpg",
-        "moviedb_id": 4324558
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:37",
         "title": "The Black Panther",
+        "released": "1967-01-14",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "1967-01-14T00:00:00.000Z",
         "overview": "The masked man sets out after a bank robber.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/37/w780.jpg",
-        "moviedb_id": 4324559
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:38",
         "title": "Thomas the Great",
+        "released": "1967-01-14",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "1967-01-14T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/38/w780.jpg",
-        "moviedb_id": 4324560
+        "runtime": 7
       },
       {
         "id": "tt0060002:1:39",
         "title": "Island of the Black Widow",
+        "released": "1967-01-14",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "1967-01-14T00:00:02.000Z",
         "overview": "The Lone Ranger dons a disguise to rescue three ladies. Clayton Moore.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/1/39/w780.jpg",
-        "moviedb_id": 4324561
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:1",
         "title": "The Paddle Wheeling Pirates",
+        "released": "1967-09-09",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1967-09-09T00:00:00.000Z",
         "overview": "The Lone Ranger vs. Big Jim Folsom's gang. Clayton Moore, Jay Silverheels.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/1/w780.jpg",
-        "moviedb_id": 753394
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:2",
         "title": "Day at Death's Head Pass",
+        "released": "1967-09-09",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1967-09-09T00:00:01.000Z",
         "overview": "The Lone Ranger and Tonto embark on an adventure involving a missing page from a journal. Clayton Moore, Jay Silverheels.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/2/w780.jpg",
-        "moviedb_id": 753395
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:3",
         "title": "The Mad, Mad, Mad, Mad Scientist",
+        "released": "1967-09-09",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1967-09-09T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/3/w780.jpg",
-        "moviedb_id": 753396
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:4",
         "title": "The Kid",
+        "released": "1967-09-16",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1967-09-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/4/w780.jpg",
-        "moviedb_id": 753397
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:5",
         "title": "Stone Hawk",
+        "released": "1967-09-16",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1967-09-16T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/5/w780.jpg",
-        "moviedb_id": 4324562
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:6",
         "title": "Sky Raiders",
+        "released": "1967-09-16",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1967-09-16T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/6/w780.jpg",
-        "moviedb_id": 4324563
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:7",
         "title": "The Man from Pinkerton",
+        "released": "1967-09-23",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1967-09-23T00:00:00.000Z",
         "overview": "Outlaws pose as rainmakers. Clayton Moore, Jay Silverheels.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/7/w780.jpg",
-        "moviedb_id": 4324564
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:8",
         "title": "Tonto and the Devil Spirits",
+        "released": "1967-09-23",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1967-09-23T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/8/w780.jpg",
-        "moviedb_id": 4324565
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:9",
         "title": "The Deadly Glassman",
+        "released": "1967-09-23",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1967-09-23T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/9/w780.jpg",
-        "moviedb_id": 4324566
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:10",
         "title": "The Black Knight of Death",
+        "released": "1967-09-30",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1967-09-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/10/w780.jpg",
-        "moviedb_id": 4324567
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:11",
         "title": "Taka",
+        "released": "1967-09-30",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "1967-09-30T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/11/w780.jpg",
-        "moviedb_id": 4324568
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:12",
         "title": "Fire Rain",
+        "released": "1967-09-30",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "1967-09-30T00:00:02.000Z",
         "overview": "The masked man and Tonto try to find their way out of a desert. Clayton Moore.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/12/w780.jpg",
-        "moviedb_id": 4324569
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:13",
         "title": "The Secret of Warlock",
+        "released": "1967-10-07",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "1967-10-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/13/w780.jpg",
-        "moviedb_id": 4324570
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:14",
         "title": "Wolfmaster",
+        "released": "1967-10-07",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "1967-10-07T00:00:01.000Z",
         "overview": "A pair of men defraud the families of men who died in the Civil War. Clayton Moore, Jay Silverheels.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/14/w780.jpg",
-        "moviedb_id": 4324571
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:15",
         "title": "Death Hunt",
+        "released": "1967-10-07",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "1967-10-07T00:00:02.000Z",
         "overview": "An actress and her accomplices use disguises to conceal crimes. Clayton Moore, Jay Silverheels.",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/15/w780.jpg",
-        "moviedb_id": 4324572
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:16",
         "title": "Terrible Tiny Tom",
+        "released": "1967-10-14",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "1967-10-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/16/w780.jpg",
-        "moviedb_id": 4324573
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:17",
         "title": "Fire Monster",
+        "released": "1967-10-14",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "1967-10-14T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/17/w780.jpg",
-        "moviedb_id": 4324574
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:18",
         "title": "The Iron Giant",
+        "released": "1967-10-14",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "1967-10-14T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/18/w780.jpg",
-        "moviedb_id": 4324575
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:19",
         "title": "Town Tamers, Inc.",
+        "released": "1967-10-21",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "1967-10-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/19/w780.jpg",
-        "moviedb_id": 4324576
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:20",
         "title": "Curse of the Devil Doll",
+        "released": "1967-10-21",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "1967-10-21T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/20/w780.jpg",
-        "moviedb_id": 4324577
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:21",
         "title": "It Came from Below",
+        "released": "1967-10-21",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "1967-10-21T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/21/w780.jpg",
-        "moviedb_id": 4324578
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:22",
         "title": "Black Arrow",
+        "released": "1967-10-28",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "1967-10-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/22/w780.jpg",
-        "moviedb_id": 4324579
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:23",
         "title": "The Rainmaker",
+        "released": "1967-10-28",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "1967-10-28T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/23/w780.jpg",
-        "moviedb_id": 4324580
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:24",
         "title": "Flight of the Hawk",
+        "released": "1967-10-28",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "1967-10-28T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/24/w780.jpg",
-        "moviedb_id": 4324581
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:25",
         "title": "The Avenger",
+        "released": "1967-11-04",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "1967-11-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/25/w780.jpg",
-        "moviedb_id": 4324582
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:26",
         "title": "Battle at Barnaby's Bend",
+        "released": "1967-11-04",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "1967-11-04T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/26/w780.jpg",
-        "moviedb_id": 4324585
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:27",
         "title": "The Puppet Master's Revenge",
+        "released": "1967-11-04",
         "season": 2,
         "episode": 27,
-        "number": 27,
-        "released": "1967-11-04T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/27/w780.jpg",
-        "moviedb_id": 4324589
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:28",
         "title": "Reign of the Queen Bee",
+        "released": "1967-11-11",
         "season": 2,
         "episode": 28,
-        "number": 28,
-        "released": "1967-11-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/28/w780.jpg",
-        "moviedb_id": 4324590
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:29",
         "title": "Kingdom of Terror",
+        "released": "1967-11-11",
         "season": 2,
         "episode": 29,
-        "number": 29,
-        "released": "1967-11-11T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/29/w780.jpg",
-        "moviedb_id": 4324591
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:30",
         "title": "Quicksilver",
+        "released": "1967-11-11",
         "season": 2,
         "episode": 30,
-        "number": 30,
-        "released": "1967-11-11T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/30/w780.jpg",
-        "moviedb_id": 4324592
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:31",
         "title": "The Legend of Cherokee Smith",
+        "released": "1967-11-18",
         "season": 2,
         "episode": 31,
-        "number": 31,
-        "released": "1967-11-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/31/w780.jpg",
-        "moviedb_id": 4324593
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:32",
         "title": "The Day the West Stood Still",
+        "released": "1967-11-18",
         "season": 2,
         "episode": 32,
-        "number": 32,
-        "released": "1967-11-18T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/32/w780.jpg",
-        "moviedb_id": 4324594
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:33",
         "title": "The Border Rats",
+        "released": "1967-11-18",
         "season": 2,
         "episode": 33,
-        "number": 33,
-        "released": "1967-11-18T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/33/w780.jpg",
-        "moviedb_id": 4324595
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:34",
         "title": "The Lash and the Arrow",
+        "released": "1968-01-06",
         "season": 2,
         "episode": 34,
-        "number": 34,
-        "released": "1968-01-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/34/w780.jpg",
-        "moviedb_id": 4324598
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:35",
         "title": "The Spectre of Death",
+        "released": "1968-01-06",
         "season": 2,
         "episode": 35,
-        "number": 35,
-        "released": "1968-01-06T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/35/w780.jpg",
-        "moviedb_id": 4324601
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:36",
         "title": "Mr. Happy",
+        "released": "1968-01-06",
         "season": 2,
         "episode": 36,
-        "number": 36,
-        "released": "1968-01-06T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/36/w780.jpg",
-        "moviedb_id": 4324602
+        "runtime": 7
       },
       {
         "id": "tt0060002:2:37",
         "title": "Mister Midas",
+        "released": "1968-01-13",
         "season": 2,
         "episode": 37,
-        "number": 37,
-        "released": "1968-01-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0060002/2/37/w780.jpg",
-        "moviedb_id": 4324603
+        "runtime": 7
       }
     ]
   }

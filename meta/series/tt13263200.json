@@ -17,182 +17,354 @@
     "imdb": "tt13263200",
     "tmdb_id": "121073",
     "tvdb_id": "249589",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "In the cartoons that star Crazylegs Crane, he always goes through various misadventures, often accompanied by his son Crazylegs Crane Jr. and often deals with his frenemy, a fire-breathing dragonfly.",
+        "air_date": "1978-09-09",
+        "episode_count": 16,
+        "poster_path": "/3pu793fCgs3ixM6ULDhrmMiQZgP.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2803034,
+        "name": "Crane Brained",
+        "overview": "Crazy Legs Crane is shamed into going out and catching food for his young son but tries to catch a fire breathing dragonfly!",
+        "air_date": "1978-09-09",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/5Oqnv8tPE2euoARJLAVmD9gIGAi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803062,
+        "name": "Life with Feather",
+        "overview": "Crazylegs Jr. wants to be proud of his father, but his father can't do anything right.",
+        "air_date": "1978-09-16",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/yerAV3NL7kwr8u3skC4IND8xJN5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803065,
+        "name": "King of the Swamp",
+        "overview": "A tough and tall bird takes over Crazylegs' swamp and tries to get him out the way.",
+        "air_date": "1978-09-23",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": "/A8Obq4GHI76d6r1Wr5IXPEgnehl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803067,
+        "name": "Winter Blunderland",
+        "overview": "Crazy Legs Crane is freezing in the winter snow and ice, so he tries to find a hot meal with a fire breathing dragon fly.",
+        "air_date": "1978-09-30",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": "/l9WN4EUaIoMhwFMzvaKNFnSKYjq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803070,
+        "name": "Sonic Broom",
+        "overview": "Crazy Legs and a witch fight over who gets to snatch the dragonfly.",
+        "air_date": "1978-10-07",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": "/apxJ8XLRybCqUVf4IXT0MDyQRI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803071,
+        "name": "Storky and Hatch",
+        "overview": "Crazylegs Crane chases after a cue ball he thinks is a egg left on his nest.",
+        "air_date": "1978-10-14",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/hhIEEQYReh7BKSgfULs65lHdD6m.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803072,
+        "name": "Bug Off",
+        "overview": "Crazylegs' conscience tries to teach him how to fly and get the dragonfly.",
+        "air_date": "1978-10-21",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": "/imRqPk89XuqsKNOOPa7k2L6Nd2N.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803075,
+        "name": "Animal Crack-Ups",
+        "overview": "Crazylegs Crane promises his son a dragonfly, and the chase takes him to the local circus.",
+        "air_date": "1978-10-28",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": "/m2Ux9rTnBeLLs6UILYFy84Gacke.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803078,
+        "name": "Fly by Knight",
+        "overview": "Crazy Legs decides to enroll in knight school in order to impress his son.",
+        "air_date": "1978-11-04",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": "/eESrxuuKzRHuuKqhkt3NgnZfI38.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803083,
+        "name": "Sneaker Snack",
+        "overview": "Crazylegs is after the little dragonfly again, but this time he goes up against his old pal Crumley for it.",
+        "air_date": "1978-11-11",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 7,
+        "still_path": "/uwo7HMUjQJFxMKZi3PBY2cghwwG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803085,
+        "name": "Barnacle Bird",
+        "overview": "Crazylegs Crane has problems with a shark and a dog to get the dragonfly on a ship.",
+        "air_date": "1978-11-18",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 7,
+        "still_path": "/4lnVAwGjwv400dqKfXB3cR3IYTM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803086,
+        "name": "Jet Feathers",
+        "overview": "Crazylegs Crane tries to fly again to pursue the dragonfly.",
+        "air_date": "1978-11-25",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 7,
+        "still_path": "/aeR7IV01pAzRS58Bk6BzJhT3DcV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803090,
+        "name": "Beach Bummer",
+        "overview": "It's a hot day, so Crazylegs Crane is trying to stay cool at the beach but doesn't want to pay a one dollar fee, so he tries to avoid a security dog.",
+        "air_date": "1978-12-02",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 7,
+        "still_path": "/pCwMLMhLAY57r2OPlg2SMU92fC8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803092,
+        "name": "Nest Quest",
+        "overview": "Crazylegs wants to live in a house instead of his nest. He began to build one but he's really in for a mess of trouble.",
+        "air_date": "1978-12-09",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 7,
+        "still_path": "/kgmNFpN91NY5YSmzaSvZ3TtcjwP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803099,
+        "name": "Flower Power",
+        "overview": "Crane is watering his garden flowers when a weed pulls out his precious flower.",
+        "air_date": "1978-12-16",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 7,
+        "still_path": "/lriemM13FPOM4im3g9kCdHWypBk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2803108,
+        "name": "Trail of the Lonesome Mine",
+        "overview": "Crazy Legs is led on a wild goose chase to find the dragonfly's secret gold mine.",
+        "air_date": "1978-12-23",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 7,
+        "still_path": "/ihOsi5PbxYKlrPdyLpSdNQqIaIK.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt13263200:1:1",
         "title": "Crane Brained",
+        "released": "1978-09-09",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1978-09-09T00:00:00.000Z",
         "overview": "Crazy Legs Crane is shamed into going out and catching food for his young son but tries to catch a fire breathing dragonfly!",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/1/w780.jpg",
-        "moviedb_id": 2803034
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Oqnv8tPE2euoARJLAVmD9gIGAi.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:2",
         "title": "Life with Feather",
+        "released": "1978-09-16",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1978-09-16T00:00:00.000Z",
         "overview": "Crazylegs Jr. wants to be proud of his father, but his father can't do anything right.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/2/w780.jpg",
-        "moviedb_id": 2803062
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yerAV3NL7kwr8u3skC4IND8xJN5.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:3",
         "title": "King of the Swamp",
+        "released": "1978-09-23",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1978-09-23T00:00:00.000Z",
         "overview": "A tough and tall bird takes over Crazylegs' swamp and tries to get him out the way.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/3/w780.jpg",
-        "moviedb_id": 2803065
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A8Obq4GHI76d6r1Wr5IXPEgnehl.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:4",
         "title": "Winter Blunderland",
+        "released": "1978-09-30",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1978-09-30T00:00:00.000Z",
         "overview": "Crazy Legs Crane is freezing in the winter snow and ice, so he tries to find a hot meal with a fire breathing dragon fly.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/4/w780.jpg",
-        "moviedb_id": 2803067
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l9WN4EUaIoMhwFMzvaKNFnSKYjq.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:5",
         "title": "Sonic Broom",
+        "released": "1978-10-07",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1978-10-07T00:00:00.000Z",
         "overview": "Crazy Legs and a witch fight over who gets to snatch the dragonfly.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/5/w780.jpg",
-        "moviedb_id": 2803070
+        "thumbnail": "https://image.tmdb.org/t/p/w500/apxJ8XLRybCqUVf4IXT0MDyQRI.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:6",
         "title": "Storky and Hatch",
+        "released": "1978-10-14",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1978-10-14T00:00:00.000Z",
         "overview": "Crazylegs Crane chases after a cue ball he thinks is a egg left on his nest.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/6/w780.jpg",
-        "moviedb_id": 2803071
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hhIEEQYReh7BKSgfULs65lHdD6m.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:7",
         "title": "Bug Off",
+        "released": "1978-10-21",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1978-10-21T00:00:00.000Z",
         "overview": "Crazylegs' conscience tries to teach him how to fly and get the dragonfly.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/7/w780.jpg",
-        "moviedb_id": 2803072
+        "thumbnail": "https://image.tmdb.org/t/p/w500/imRqPk89XuqsKNOOPa7k2L6Nd2N.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:8",
         "title": "Animal Crack-Ups",
+        "released": "1978-10-28",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1978-10-28T00:00:00.000Z",
         "overview": "Crazylegs Crane promises his son a dragonfly, and the chase takes him to the local circus.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/8/w780.jpg",
-        "moviedb_id": 2803075
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m2Ux9rTnBeLLs6UILYFy84Gacke.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:9",
         "title": "Fly by Knight",
+        "released": "1978-11-04",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1978-11-04T00:00:00.000Z",
         "overview": "Crazy Legs decides to enroll in knight school in order to impress his son.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/9/w780.jpg",
-        "moviedb_id": 2803078
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eESrxuuKzRHuuKqhkt3NgnZfI38.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:10",
         "title": "Sneaker Snack",
+        "released": "1978-11-11",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1978-11-11T00:00:00.000Z",
         "overview": "Crazylegs is after the little dragonfly again, but this time he goes up against his old pal Crumley for it.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/10/w780.jpg",
-        "moviedb_id": 2803083
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uwo7HMUjQJFxMKZi3PBY2cghwwG.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:11",
         "title": "Barnacle Bird",
+        "released": "1978-11-18",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1978-11-18T00:00:00.000Z",
         "overview": "Crazylegs Crane has problems with a shark and a dog to get the dragonfly on a ship.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/11/w780.jpg",
-        "moviedb_id": 2803085
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4lnVAwGjwv400dqKfXB3cR3IYTM.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:12",
         "title": "Jet Feathers",
+        "released": "1978-11-25",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1978-11-25T00:00:00.000Z",
         "overview": "Crazylegs Crane tries to fly again to pursue the dragonfly.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/12/w780.jpg",
-        "moviedb_id": 2803086
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aeR7IV01pAzRS58Bk6BzJhT3DcV.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:13",
         "title": "Beach Bummer",
+        "released": "1978-12-02",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1978-12-02T00:00:00.000Z",
         "overview": "It's a hot day, so Crazylegs Crane is trying to stay cool at the beach but doesn't want to pay a one dollar fee, so he tries to avoid a security dog.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/13/w780.jpg",
-        "moviedb_id": 2803090
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pCwMLMhLAY57r2OPlg2SMU92fC8.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:14",
         "title": "Nest Quest",
+        "released": "1978-12-09",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1978-12-09T00:00:00.000Z",
         "overview": "Crazylegs wants to live in a house instead of his nest. He began to build one but he's really in for a mess of trouble.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/14/w780.jpg",
-        "moviedb_id": 2803092
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kgmNFpN91NY5YSmzaSvZ3TtcjwP.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:15",
         "title": "Flower Power",
+        "released": "1978-12-16",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1978-12-16T00:00:00.000Z",
         "overview": "Crane is watering his garden flowers when a weed pulls out his precious flower.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/15/w780.jpg",
-        "moviedb_id": 2803099
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lriemM13FPOM4im3g9kCdHWypBk.jpg",
+        "runtime": 7
       },
       {
         "id": "tt13263200:1:16",
         "title": "Trail of the Lonesome Mine",
+        "released": "1978-12-23",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1978-12-23T00:00:00.000Z",
         "overview": "Crazy Legs is led on a wild goose chase to find the dragonfly's secret gold mine.",
-        "thumbnail": "https://episodes.metahub.space/tt13263200/1/16/w780.jpg",
-        "moviedb_id": 2803108
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ihOsi5PbxYKlrPdyLpSdNQqIaIK.jpg",
+        "runtime": 7
       }
     ]
   }

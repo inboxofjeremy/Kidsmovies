@@ -17,864 +17,1624 @@
     "imdb": "tt0260628",
     "tmdb_id": "25985",
     "tvdb_id": "71479",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Kipper is on the trail of adventure and magical capers with his faithful and valued friends.",
+        "air_date": "1997-09-05",
+        "episode_count": 13,
+        "poster_path": "/3Tjm1b5oIgEdTtREmwXI6cvg2wV.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Kipper continues on his search for adventure; making new friends, discovering huge insects and a cure for the hiccups!",
+        "air_date": "1998-09-24",
+        "episode_count": 13,
+        "poster_path": "/f9mWCahVVYuaIGiDSRX8F8FFjL0.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "Kipper's adventure-filled journey carries on as he enjoys splashing in puddles, searching for hidden treasures, and spending time at the beach!",
+        "air_date": "1999-01-21",
+        "episode_count": 13,
+        "poster_path": "/3mtBIu8TGfjvvqCKcOaxeRJ79xE.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "Kipper's antics continue, including a visit to the funfair, playing pirates, crazy golf and rescuing hungry ducks!",
+        "air_date": "1999-09-23",
+        "episode_count": 13,
+        "poster_path": "/gD1g0SzHc8ppOubVQ8rpJsc7U06.jpg"
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "Kipper launches a rocket, tracks a hedgehog, and more on the trail of adventure.",
+        "air_date": "2000-01-20",
+        "episode_count": 13,
+        "poster_path": "/qheY3fHcBY9jV2hImKWhLcArr3U.jpg"
+      },
+      {
+        "season_number": 6,
+        "name": "Season 6",
+        "overview": "Join Kipper on his charming escapades, including exploring a fairground, playing imaginative games, and lending a helping paw to his friends.",
+        "air_date": "2000-09-28",
+        "episode_count": 13,
+        "poster_path": "/12guEtr45Ks0xT8yzXTI0ADOKXA.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2968594,
+        "name": "The Visitor",
+        "overview": "Kipper is disturbed in the night by a visitor. He quickly takes on the role of parent, which keeps him very busy!",
+        "air_date": "1997-09-05",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 9,
+        "still_path": "/issGnGBXwXrN56ePHX8w0hEQQWL.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 664153,
+        "name": "The Umbrella",
+        "overview": "Kipper's friend invites him to go fishing, but the only thing he can find to use as a fishing pole is an umbrella, which brings a lot of unexpected adventures on the way to meet his friend.",
+        "air_date": "1997-09-12",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 9,
+        "still_path": "/6rCjT2yKi0ITHel7qBuBQ3NRapQ.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 664154,
+        "name": "The Seaside",
+        "overview": "Kipper and his friend Tiger go to the beach and are having a great time when the tide comes in.  Unexpectedly, Kipper must come to the rescue.",
+        "air_date": "1997-09-19",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 9,
+        "still_path": "/puv2Ur995LXS0r0fUD3kvmbSacs.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 664147,
+        "name": "Nothing Ever Happens",
+        "overview": "It's a boring day, so Kipper complains that nothing ever really happens around his house. The tables are turned after a trip into the attic reveals magic just out of sight.",
+        "air_date": "1997-09-26",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 9,
+        "still_path": "/iK2AuG98VJw4PCyfjZtftms2wzK.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 664148,
+        "name": "Pig's Present",
+        "overview": "Kipper has the perfect present for his friend Pig, a hamster. But Kipper soon becomes reluctant to give up the cute little critter.",
+        "air_date": "1997-10-03",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 7
+      },
+      {
+        "id": 664149,
+        "name": "The Rainbow Puddle",
+        "overview": "When Kipper finds a magic frog in a puddle at the end of a rainbow, he's granted wishes. But when the frog has a wish of his own, Kipper must find a way to give his wish away and help his new friend.",
+        "air_date": "1997-10-10",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 8
+      },
+      {
+        "id": 664150,
+        "name": "The Butterfly",
+        "overview": "Kipper and Pig want to catch a beautiful butterfly. They're in luck when they discover the butterfly likes the color purple. In the end, they decide that the butterfly is better off flying free.",
+        "air_date": "1997-10-17",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 8
+      },
+      {
+        "id": 664151,
+        "name": "The Bleepers",
+        "overview": "Kipper meets aliens from another planet. After an accident with their spacecraft, it's up to Kipper to resolve the problem!",
+        "air_date": "1997-10-24",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 9,
+        "still_path": "/ph4IXEcpIqS9lJwRewih0F6k29v.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 664152,
+        "name": "Snowy Day",
+        "overview": "Kipper must take advantage of the weather after he wakes up one morning to find everything covered in snow.",
+        "air_date": "1997-10-31",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664162,
+        "name": "Pig's Cousin",
+        "overview": "Pig has to babysit his adventuresome little cousin Arnold, so Kipper and Pig take him to the park to play.",
+        "air_date": "1997-11-07",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664157,
+        "name": "The Paddling Pool",
+        "overview": "On a hot, sunny summer's day, Kipper sets up his paddling pool, or at least he tries to.",
+        "air_date": "1997-10-14",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664159,
+        "name": "Tiger's Torch",
+        "overview": "When Tiger gets a new flashlight, Kipper and his friend are inspired to go camping. But when the two get spooked in the dark, they have to find a way to feel safe again.",
+        "air_date": "1997-11-21",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 664158,
+        "name": "The Conker Tree",
+        "overview": "Kipper and Tiger find a kitten stuck in the branches of a huge tree. They try to rescue it but end up having to save someone else instead.",
+        "air_date": "1999-03-09",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664185,
+        "name": "The Goldfish",
+        "overview": "Kipper finds a goldfish and tries to take care of it while Tiger's on holiday.",
+        "air_date": "1998-09-24",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 664186,
+        "name": "Sleepless Night",
+        "overview": "Kipper has a hard time sleeping due to a brief thunderstorm and a couple of phone calls from his good friend, Tiger.",
+        "air_date": "1998-10-01",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664187,
+        "name": "The Camping Trip",
+        "overview": "Kipper and Tiger go on a camping trip. When it rains, however, the only shelter they soon have is a nearby rabbit hole.",
+        "air_date": "1998-10-08",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664188,
+        "name": "The Igloo",
+        "overview": "Kipper and Tiger build an igloo one cool Winter's day, but when Pig and his cousin, Arnold arrive, Pig discovers that he is too big to fit in it. Then, it rains with hailstones and the gang have to have fun with umbrellas. Shortly after the rain, however, the igloo collapses in the sunshine, forcing Pig's cousin, Arnold to have his own igloo home.",
+        "air_date": "1998-10-15",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664189,
+        "name": "Hiccups",
+        "overview": "Poor Kipper gets the hiccups one warm Summer's day while having some quiet time in his inflatable paddling pool and his friends, first Pig, then Jake, and finally Tiger give him various suggestions on how to cure them, like standing upside-down and making music and drinking a glass of water from the wrong side, that is until an unexpected and musical surprise cures the hiccups forever.",
+        "air_date": "1998-10-22",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664190,
+        "name": "The Little Ghost",
+        "overview": "A ghost visits Kipper's house, but he's not very scary, so Kipper offers to make him scary, using Tiger.",
+        "air_date": "1998-10-29",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664191,
+        "name": "Space Invaders",
+        "overview": "Kipper finds what seems to be a toy spaceship, but never discovers that it is very real.",
+        "air_date": "1998-11-05",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664192,
+        "name": "The Magnifying Glass",
+        "overview": "Kipper looks at things with his magnifying glass and becomes distraught when he loses it. Then a lost Arnold finds a lollipop that happens to not taste very good.",
+        "air_date": "1999-12-07",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664193,
+        "name": "Kipper Is Unwell",
+        "overview": "Everybody thinks that Kipper is feeling sick because he has big red circles on his face from an accident while painting a big red rocket earlier on.",
+        "air_date": "1999-12-07",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664194,
+        "name": "The Nest",
+        "overview": "Kipper and Tiger help a baby bird to get back up into a tree, and they make their very own nest.",
+        "air_date": "1998-11-26",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664195,
+        "name": "The Magic Lamp",
+        "overview": "Kipper finds an old bike headlight that grants every wish that he and Tiger make. They find a door behind Tiger's wallpaper, go up a very high staircase and also go on a roller coaster that takes them to a planet where a very scary dragon lives.",
+        "air_date": "1998-12-03",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664196,
+        "name": "The Gismo",
+        "overview": "Kipper and Tiger go to the duck pond to sail Tiger's new boat, but it gets stuck amongst some lily pads. Now, how can a hairdryer help solve the problem?",
+        "air_date": "1998-12-10",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664197,
+        "name": "Kipper's Circus",
+        "overview": "Kipper and Tiger play circus and can do pretty much everything perceiving to it except doing a handstand. And Pig and Arnold are the exact opposite!",
+        "air_date": "1998-12-17",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664211,
+        "name": "The Lost Mug",
+        "overview": "Arnold loses his mug in the woods, so he, Kipper, and Pig set out to find it. Soon, Arnold meets a squirrel who happily drops acorns on passing people.",
+        "air_date": "1999-01-21",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664212,
+        "name": "The Rescue",
+        "overview": "Arnold finds a pedalboat at the beach and desperately wants a ride. He soon gets his chance when Kipper and Tiger get marooned on a desert island.",
+        "air_date": "1999-01-28",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664213,
+        "name": "The Picnic",
+        "overview": "Kipper and Tiger try to have a late summer picnic, but Pig, Arnold, ants, ducks, wasps, and even apples are not letting them settle down in one place.",
+        "air_date": "1999-02-04",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664214,
+        "name": "The Treasure Hunt",
+        "overview": "Kipper and Tiger go on a treasure hunt with Tiger's metal detector, but they can find no real treasure besides a screw, a water pipe, and Arnold's toys.",
+        "air_date": "1999-02-11",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664215,
+        "name": "Jake's Bird",
+        "overview": "Pig accidentally causes Jake's bird, Fluff to go missing.",
+        "air_date": "1999-02-18",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664216,
+        "name": "The Dinosaur",
+        "overview": "Kipper and Tiger are led to believing that there's a dinosaur in the park.",
+        "air_date": "1999-02-25",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664217,
+        "name": "Tiger's Sled",
+        "overview": "Tiger gets a new sledge, so Kipper and Tiger go for a ride.",
+        "air_date": "1999-03-04",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664218,
+        "name": "The Swimming Pool",
+        "overview": "Kipper, Tiger, Pig, and Arnold go to the pool, but Tiger isn't getting in due to his poor swimming ability.",
+        "air_date": "1999-03-11",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664219,
+        "name": "Arnold's Balloon Trip",
+        "overview": "Arnold is blown away on a balloon to a candy mountain, so Kipper, Tiger, and Pig try their best to rescue him.",
+        "air_date": "1999-03-18",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664220,
+        "name": "The Magic Act",
+        "overview": "Kipper does a magic act and makes everyone, including himself, think that he has made Arnold disappear for good.",
+        "air_date": "1999-03-25",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664222,
+        "name": "Cakes and Tails",
+        "overview": "Kipper and Tiger cannot find Pig when they plan to meet him at the park. They are getting anxious because Pig has a cake with him. They also have been talking about beasts.",
+        "air_date": "1999-04-01",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664221,
+        "name": "The Long Walk",
+        "overview": "Kipper and Tiger get lost on a nature walk, and Tiger's new coat, that is supposed to help, isn't helping whatsoever.",
+        "air_date": "1999-04-08",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 664225,
+        "name": "Christmas Eve",
+        "overview": "Kipper gives his friends some presents and picks out the perfect Christmas tree - in the woods.",
+        "air_date": "1999-04-15",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586663,
+        "name": "Surprise Party",
+        "overview": "Jake can't believe that all his friends have forgotten his birthday. Luckily Kipper arrives and can't keep a secret.",
+        "air_date": "1999-09-23",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586664,
+        "name": "The Ball",
+        "overview": "After Kipper gets a knock at the front door, he finds a ball that is no ordinary ball and seems to have a life its own.",
+        "air_date": "1999-09-30",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586665,
+        "name": "Pirates",
+        "overview": "Kipper and Tiger play pirates on an island with a spooky surprise.",
+        "air_date": "1999-10-07",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586666,
+        "name": "Tiger's Cold",
+        "overview": "Kipper visits Tiger who is in bed with a really bad cold. Tiger is a demanding patient and none of the things Kipper has brought to cheer him up seem to work. In the end Kipper calls Pig and Arnold in to give the patient some of his medicine.",
+        "air_date": "1999-10-14",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586667,
+        "name": "Looking After Arnold",
+        "overview": "Kipper is looking after Arnold, who pig has assured him is very tired and won't be any trouble at all. Kipper makes Arnold a house under the table, reads to him and turns a cardboard box into a railway engine. By the time Pig returns it's Kipper who can't keep his eyes open.",
+        "air_date": "1999-10-21",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586668,
+        "name": "The Mouse",
+        "overview": "Kipper can't understand where the contents of his cereal packet have gone, or why his toys are littered all over the place when he knows he put them away. Then he discovers he's got a little visitor - and life may never be the same again.",
+        "air_date": "1999-10-28",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": "/deBaMialfRhZjy3lxXZCvgGUWZ9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3586669,
+        "name": "Clouds",
+        "overview": "In Clouds, Kipper and Pig see kangaroos and helicopters in the cloud shapes. Suddenly Arnold walks up a rainbow and Kipper has to go and find him. Is it all a dream?",
+        "air_date": "1999-11-04",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586670,
+        "name": "Crazy Golf",
+        "overview": "Tiger wants to show everyone how good he is at crazy golf. He's a bit upset when Kipper manages to get the ball through the windmill - and he doesn't.",
+        "air_date": "1999-11-11",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586671,
+        "name": "Echo Echo",
+        "overview": "Kipper meets a parrot belonging to Pig's Aunt.",
+        "air_date": "1999-11-18",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586672,
+        "name": "The Big Freeze",
+        "overview": "Kipper helps some ducks when their pond freezes over in winter.",
+        "air_date": "1999-11-25",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586673,
+        "name": "Jake's Friend",
+        "overview": "Jake has an imaginary friend called Wilbur.",
+        "air_date": "1999-12-02",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586675,
+        "name": "The Fair",
+        "overview": "Kipper, Pig and Arnold go to a fair.",
+        "air_date": "1999-12-09",
+        "season_number": 4,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586676,
+        "name": "Big Owl's Bath",
+        "overview": "Kipper and Tiger decide to give all their things a bath, but, outside, the windy weather is making everything more and more ruined.",
+        "air_date": "1999-12-16",
+        "season_number": 4,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586680,
+        "name": "Tiger's Joke Box",
+        "overview": "Pig with a blue mouth from eating a blue sweet, Kipper with a black eye from a telescope with an inked eyepiece, Jake itching from itching powder - Tiger has fun with his joke box but the joke is on him when the others decide enough is enough!",
+        "air_date": "2000-01-20",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586681,
+        "name": "Tiger's Rocket",
+        "overview": "Tiger's very excited when his new rocket arrives. He's not so excited when it refuses to take off. With a bit of help from Kipper and Sock Thing, everything works out fine.",
+        "air_date": "2000-01-27",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586682,
+        "name": "The Jumble Sale",
+        "overview": "Pig suggests Kipper takes some of his unwanted things to a jumble sale. He points out that if Kipper gets rid of old stuff, he will have more room for new stuff. Kipper is almost convinced until he realizes his precious comics have to go.",
+        "air_date": "2000-02-03",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586683,
+        "name": "Water Water Everywhere",
+        "overview": "Kipper and Tiger are having great fun with the hosepipe and paddling pool. Unfortunately Tiger didn't attach the hosepipe to the tap properly and suddenly there's water everywhere.",
+        "air_date": "2000-02-10",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586684,
+        "name": "Pig's Shop",
+        "overview": "Pig sets up a sweet shop with Arnold as his assistant. Kipper says he'd like one of each but Pig wants to be paid. He says he'll take a conker in exchange for a gobstopper. But he's made the same offer to Tiger - and in a game of conkers with Kipper, it turns out Tiger's world beating conker is, in fact, a gobstopper on a string.",
+        "air_date": "2000-02-17",
+        "season_number": 5,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586685,
+        "name": "Hide and Seek",
+        "overview": "Kipper plays a game of hide-and-seek with Mouse.",
+        "air_date": "2000-02-24",
+        "season_number": 5,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586686,
+        "name": "The Costume Party",
+        "overview": "Tiger decides to invite everyone to a fancy dress party. Kipper, Pig and Jake don't know what Tiger's going to be dressed as - but the invitation says no one is to come as a pirate!",
+        "air_date": "2000-03-02",
+        "season_number": 5,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586687,
+        "name": "Hedgehog Watch",
+        "overview": "Tiger is spending the night at Kipper's house. They're on hedgehog watch but every time the hedgehog turns up, they're doing something else and don't see him. Then they find a bite taken out of a donut. Kipper knows he didn't do it. Tiger didn't do it. So who did?",
+        "air_date": "2000-03-09",
+        "season_number": 5,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586688,
+        "name": "Skates",
+        "overview": "Tiger and Kipper go to the park to try out Tiger's new roller blades. Tiger crashes and hurts his thumb. He tells Pig he's so badly injured he can't use roller blades anymore and Pig can borrow them. But Pig is quite happy on Kipper's roller skates and does a ballet dance to show them.",
+        "air_date": "2000-03-16",
+        "season_number": 5,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586689,
+        "name": "Cousins",
+        "overview": "Mouse's two cousins come to stay at Kipper's house. At first it seems like a good idea, although Kipper is confused as to which mouse is which. But the cousins are always hungry and they make a lot of noise. Kipper and Mouse would like them to go - but how do they set about it?",
+        "air_date": "2000-03-23",
+        "season_number": 5,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586690,
+        "name": "The Flying Machine",
+        "overview": "Kipper decides to make something out of old bits and pieces he finds lying around. He thinks he's making a flying machine, but in fact it turns out to be something much more useful for a hot day.",
+        "air_date": "2000-03-30",
+        "season_number": 5,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586691,
+        "name": "Arnold's Drum",
+        "overview": "Arnold gets a new drum. He plays it non-stop at Kipper's, Tiger's and Pig's picnic, throwing the big day into chaos.",
+        "air_date": "2000-04-06",
+        "season_number": 5,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586692,
+        "name": "The Key",
+        "overview": "Kipper finds an old key and remembers it's for a clockwork mouse in his toybox. His friend Mouse is unimpressed - it's not like a real mouse. Kipper decides the two mice should have a race and when the clockwork mouse wins, Mouse has had enough. She decides to hide the key.",
+        "air_date": "2000-04-13",
+        "season_number": 5,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586693,
+        "name": "The Holiday",
+        "overview": "At the seaside Tiger just wants to read his book. Kipper keeps interrupting him so Tiger tells him to go for a swim. Kipper plays ball with a friendly sea lion but Tiger doesn't believe him. He finishes his book and Kipper starts reading - now he wants to be left alone. Tiger meets the sea lion too and soon all three of them play happily together, book forgotten.",
+        "air_date": "2000-09-28",
+        "season_number": 6,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586694,
+        "name": "The Big Race",
+        "overview": "Kipper, Tiger and Pig decide to have a race. The prize is one of Pig's chocolate cakes. Tiger goes on his tricycle and ends up in the duck pond but Kipper keeps running. Arnold gets a lift with Jake on his scooter. Guess who gets the chocolate cake?",
+        "air_date": "2000-10-05",
+        "season_number": 6,
+        "episode_number": 2,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586695,
+        "name": "Arnold on Wheels",
+        "overview": "Pig leaves Arnold with Kipper and wobbles off on his bicycle. Kipper lends Arnold his first bike and, with the help of stabilizers, they have a wonderful ride round Big Hill. Pig can't believe its Arnold hurtling towards him on his return - a better bike rider than Pig will ever be.",
+        "air_date": "2000-10-12",
+        "season_number": 6,
+        "episode_number": 3,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586696,
+        "name": "Pig's Sweater",
+        "overview": "Pig is very proud of his new purple woolly sweater and shows it off to Kipper. Arnold spots a big red arrow, and then another, and they follow them into the woods. Pig doesn't notice he has caught his sweater on a branch. The arrows were Tiger's idea and he laughs at them from a tree he's hiding in. Then he realizes they're lost. The unraveled wool from Pig's sweater leads them back home.",
+        "air_date": "2000-10-19",
+        "season_number": 6,
+        "episode_number": 4,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586697,
+        "name": "Buried Treasure",
+        "overview": "Jake has lost something in the park - it's a surprise so he can't tell Kipper and Tiger what it is. They find a treasure map signed by Bluebeard the pirate and follow the clues. When they all meet up again Kipper and Tiger realise Jake lost the map. The treasure hunt was to be a surprise for Kipper's birthday, but Jake's even go the date wrong!",
+        "air_date": "2000-10-26",
+        "season_number": 6,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586698,
+        "name": "Clay Time",
+        "overview": "Kipper finds Tiger messily trying to make a clay pot on his new potter's wheel. They decide to make some pots together and Tiger tells Kipper how difficult it is. Pig gives Arnold a ride on the potter's wheels thinking it is a car without wheels. They find the pots Tiger and Kipper have been making and think they're chocolate cookies. Tiger has some explaining to do.",
+        "air_date": "2000-11-02",
+        "season_number": 6,
+        "episode_number": 6,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586699,
+        "name": "The Purple Park Monster",
+        "overview": "Kipper hears a rustling noise in the park. It's Tiger looking for the Park Monster. Kipper says there aren't any monsters in the park but Tiger says it is just a game. Then they see something large and shadowy in the grass... they set a trap for it using sweets but it turns out the monster is someone they know quite well.",
+        "air_date": "2000-11-09",
+        "season_number": 6,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586700,
+        "name": "The River Trip",
+        "overview": "Kipper and his friends take a trip on the river.",
+        "air_date": "2000-11-16",
+        "season_number": 6,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586701,
+        "name": "The Robot",
+        "overview": "Kipper is waiting for Pig and Arnold at the duck pond when a small friendly robot clanks out of the water. At Kipper's house it tries a piece of bread, a milk shake and some chocolate cookies but when Kipper introduces Hippo, to his horror, the robot eats him too! Happily Kipper and Hippo are reunited at the duck pond.",
+        "air_date": "2000-11-23",
+        "season_number": 6,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586702,
+        "name": "The Missing Tape Mystery",
+        "overview": "It's Arnold's birthday and he's got some great presents. Pig has given him a cassette player - but the tape is missing. They want to play musical chairs - who has the tape? Everyone thinks everyone else has it until Tiger asks some searching questions. And the tape is in Tiger's.... well, that would be telling wouldn't it?",
+        "air_date": "2000-11-30",
+        "season_number": 6,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586703,
+        "name": "Kipper the Hero",
+        "overview": "Kipper thinks the Wonder Dog books are great and decides to be Kipper the Super Dog.",
+        "air_date": "2000-12-07",
+        "season_number": 6,
+        "episode_number": 11,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586704,
+        "name": "The Magic Carpet",
+        "overview": "A magic carpet, complete with three wishes, turns up in Kipper's house. He wishes himself and Hippo to the moon to meet the Bleepers. The carpet tips Hippo off when they reach the moon and the Bleepers find him and wonder what he is and how he got there. When Kipper turns up the Bleepers wonder how he got there. He tells them about the carpet but they laugh. He gives them a ride right round the moon and at last they believe him.",
+        "air_date": "2000-12-14",
+        "season_number": 6,
+        "episode_number": 12,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3586705,
+        "name": "The Farm",
+        "overview": "Kipper, Tiger (wearing his proper farmer's boots), Pig and Arnold are off to the farm. Arnold finds a large white egg and makes a nest for it in his buggy. The others tease him, but soon the egg hatches and a duckling appears. It joins it's mother duck and six brothers and sisters and soon Kipper with Arnold on his shoulders, Tiger slipping in the mud as he carries the buggy, and finally Pig, join the end of the fluffy procession.",
+        "air_date": "2000-12-21",
+        "season_number": 6,
+        "episode_number": 13,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0260628:1:1",
         "title": "The Visitor",
+        "released": "1997-09-05",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1997-09-05T00:00:00.000Z",
         "overview": "Kipper is disturbed in the night by a visitor. He quickly takes on the role of parent, which keeps him very busy!",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/1/w780.jpg",
-        "moviedb_id": 2968594
+        "thumbnail": "https://image.tmdb.org/t/p/w500/issGnGBXwXrN56ePHX8w0hEQQWL.jpg",
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:2",
         "title": "The Umbrella",
+        "released": "1997-09-12",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1997-09-12T00:00:00.000Z",
         "overview": "Kipper's friend invites him to go fishing, but the only thing he can find to use as a fishing pole is an umbrella, which brings a lot of unexpected adventures on the way to meet his friend.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/2/w780.jpg",
-        "moviedb_id": 664153
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6rCjT2yKi0ITHel7qBuBQ3NRapQ.jpg",
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:3",
         "title": "The Seaside",
+        "released": "1997-09-19",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1997-09-19T00:00:00.000Z",
         "overview": "Kipper and his friend Tiger go to the beach and are having a great time when the tide comes in.  Unexpectedly, Kipper must come to the rescue.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/3/w780.jpg",
-        "moviedb_id": 664154
+        "thumbnail": "https://image.tmdb.org/t/p/w500/puv2Ur995LXS0r0fUD3kvmbSacs.jpg",
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:4",
         "title": "Nothing Ever Happens",
+        "released": "1997-09-26",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1997-09-26T00:00:00.000Z",
         "overview": "It's a boring day, so Kipper complains that nothing ever really happens around his house. The tables are turned after a trip into the attic reveals magic just out of sight.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/4/w780.jpg",
-        "moviedb_id": 664147
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iK2AuG98VJw4PCyfjZtftms2wzK.jpg",
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:5",
         "title": "Pig's Present",
+        "released": "1997-10-03",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1997-10-03T00:00:00.000Z",
         "overview": "Kipper has the perfect present for his friend Pig, a hamster. But Kipper soon becomes reluctant to give up the cute little critter.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/5/w780.jpg",
-        "moviedb_id": 664148
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:6",
         "title": "The Rainbow Puddle",
+        "released": "1997-10-10",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1997-10-10T00:00:00.000Z",
         "overview": "When Kipper finds a magic frog in a puddle at the end of a rainbow, he's granted wishes. But when the frog has a wish of his own, Kipper must find a way to give his wish away and help his new friend.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/6/w780.jpg",
-        "moviedb_id": 664149
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:7",
         "title": "The Butterfly",
+        "released": "1997-10-17",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1997-10-17T00:00:00.000Z",
         "overview": "Kipper and Pig want to catch a beautiful butterfly. They're in luck when they discover the butterfly likes the color purple. In the end, they decide that the butterfly is better off flying free.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/7/w780.jpg",
-        "moviedb_id": 664150
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:8",
         "title": "The Bleepers",
+        "released": "1997-10-24",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1997-10-24T00:00:00.000Z",
         "overview": "Kipper meets aliens from another planet. After an accident with their spacecraft, it's up to Kipper to resolve the problem!",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/8/w780.jpg",
-        "moviedb_id": 664151
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ph4IXEcpIqS9lJwRewih0F6k29v.jpg",
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:9",
         "title": "Snowy Day",
+        "released": "1997-10-31",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1997-10-31T00:00:00.000Z",
         "overview": "Kipper must take advantage of the weather after he wakes up one morning to find everything covered in snow.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/9/w780.jpg",
-        "moviedb_id": 664152
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:10",
         "title": "Pig's Cousin",
+        "released": "1997-11-07",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1997-11-07T00:00:00.000Z",
         "overview": "Pig has to babysit his adventuresome little cousin Arnold, so Kipper and Pig take him to the park to play.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/10/w780.jpg",
-        "moviedb_id": 664162
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:11",
         "title": "The Paddling Pool",
+        "released": "1997-10-14",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1997-11-07T00:00:01.000Z",
         "overview": "On a hot, sunny summer's day, Kipper sets up his paddling pool, or at least he tries to.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/11/w780.jpg",
-        "moviedb_id": 664157
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:12",
         "title": "Tiger's Torch",
+        "released": "1997-11-21",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1997-11-21T00:00:00.000Z",
         "overview": "When Tiger gets a new flashlight, Kipper and his friend are inspired to go camping. But when the two get spooked in the dark, they have to find a way to feel safe again.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/12/w780.jpg",
-        "moviedb_id": 664159
+        "runtime": 9
       },
       {
         "id": "tt0260628:1:13",
         "title": "The Conker Tree",
+        "released": "1999-03-09",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1999-03-09T00:00:00.000Z",
         "overview": "Kipper and Tiger find a kitten stuck in the branches of a huge tree. They try to rescue it but end up having to save someone else instead.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/1/13/w780.jpg",
-        "moviedb_id": 664158
+        "runtime": 9
       },
       {
         "id": "tt0260628:2:1",
         "title": "The Goldfish",
+        "released": "1998-09-24",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1999-03-09T00:00:01.000Z",
         "overview": "Kipper finds a goldfish and tries to take care of it while Tiger's on holiday.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/1/w780.jpg",
-        "moviedb_id": 664185
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:2",
         "title": "Sleepless Night",
+        "released": "1998-10-01",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1999-03-09T00:00:02.000Z",
         "overview": "Kipper has a hard time sleeping due to a brief thunderstorm and a couple of phone calls from his good friend, Tiger.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/2/w780.jpg",
-        "moviedb_id": 664186
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:3",
         "title": "The Camping Trip",
+        "released": "1998-10-08",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1999-03-09T00:00:03.000Z",
         "overview": "Kipper and Tiger go on a camping trip. When it rains, however, the only shelter they soon have is a nearby rabbit hole.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/3/w780.jpg",
-        "moviedb_id": 664187
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:4",
         "title": "The Igloo",
+        "released": "1998-10-15",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1999-03-09T00:00:04.000Z",
         "overview": "Kipper and Tiger build an igloo one cool Winter's day, but when Pig and his cousin, Arnold arrive, Pig discovers that he is too big to fit in it. Then, it rains with hailstones and the gang have to have fun with umbrellas. Shortly after the rain, however, the igloo collapses in the sunshine, forcing Pig's cousin, Arnold to have his own igloo home.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/4/w780.jpg",
-        "moviedb_id": 664188
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:5",
         "title": "Hiccups",
+        "released": "1998-10-22",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1999-03-09T00:00:05.000Z",
         "overview": "Poor Kipper gets the hiccups one warm Summer's day while having some quiet time in his inflatable paddling pool and his friends, first Pig, then Jake, and finally Tiger give him various suggestions on how to cure them, like standing upside-down and making music and drinking a glass of water from the wrong side, that is until an unexpected and musical surprise cures the hiccups forever.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/5/w780.jpg",
-        "moviedb_id": 664189
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:6",
         "title": "The Little Ghost",
+        "released": "1998-10-29",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1999-03-09T00:00:06.000Z",
         "overview": "A ghost visits Kipper's house, but he's not very scary, so Kipper offers to make him scary, using Tiger.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/6/w780.jpg",
-        "moviedb_id": 664190
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:7",
         "title": "Space Invaders",
+        "released": "1998-11-05",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1999-03-09T00:00:07.000Z",
         "overview": "Kipper finds what seems to be a toy spaceship, but never discovers that it is very real.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/7/w780.jpg",
-        "moviedb_id": 664191
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:8",
         "title": "The Magnifying Glass",
+        "released": "1999-12-07",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1999-12-07T00:00:00.000Z",
         "overview": "Kipper looks at things with his magnifying glass and becomes distraught when he loses it. Then a lost Arnold finds a lollipop that happens to not taste very good.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/8/w780.jpg",
-        "moviedb_id": 664192
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:9",
         "title": "Kipper Is Unwell",
+        "released": "1999-12-07",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1999-12-07T00:00:01.000Z",
         "overview": "Everybody thinks that Kipper is feeling sick because he has big red circles on his face from an accident while painting a big red rocket earlier on.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/9/w780.jpg",
-        "moviedb_id": 664193
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:10",
         "title": "The Nest",
+        "released": "1998-11-26",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1999-12-07T00:00:02.000Z",
         "overview": "Kipper and Tiger help a baby bird to get back up into a tree, and they make their very own nest.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/10/w780.jpg",
-        "moviedb_id": 664194
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:11",
         "title": "The Magic Lamp",
+        "released": "1998-12-03",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "1999-12-07T00:00:03.000Z",
         "overview": "Kipper finds an old bike headlight that grants every wish that he and Tiger make. They find a door behind Tiger's wallpaper, go up a very high staircase and also go on a roller coaster that takes them to a planet where a very scary dragon lives.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/11/w780.jpg",
-        "moviedb_id": 664195
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:12",
         "title": "The Gismo",
+        "released": "1998-12-10",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "1999-12-07T00:00:04.000Z",
         "overview": "Kipper and Tiger go to the duck pond to sail Tiger's new boat, but it gets stuck amongst some lily pads. Now, how can a hairdryer help solve the problem?",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/12/w780.jpg",
-        "moviedb_id": 664196
+        "runtime": 30
       },
       {
         "id": "tt0260628:2:13",
         "title": "Kipper's Circus",
+        "released": "1998-12-17",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "1999-12-07T00:00:05.000Z",
         "overview": "Kipper and Tiger play circus and can do pretty much everything perceiving to it except doing a handstand. And Pig and Arnold are the exact opposite!",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/2/13/w780.jpg",
-        "moviedb_id": 664197
+        "runtime": 30
       },
       {
         "id": "tt0260628:3:1",
         "title": "The Lost Mug",
+        "released": "1999-01-21",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "1999-12-07T00:00:06.000Z",
         "overview": "Arnold loses his mug in the woods, so he, Kipper, and Pig set out to find it. Soon, Arnold meets a squirrel who happily drops acorns on passing people.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/1/w780.jpg",
-        "moviedb_id": 664211
+        "runtime": 30
       },
       {
         "id": "tt0260628:3:2",
         "title": "The Rescue",
+        "released": "1999-01-28",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "1999-12-07T00:00:07.000Z",
         "overview": "Arnold finds a pedalboat at the beach and desperately wants a ride. He soon gets his chance when Kipper and Tiger get marooned on a desert island.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/2/w780.jpg",
-        "moviedb_id": 664212
+        "runtime": 9
       },
       {
         "id": "tt0260628:3:3",
         "title": "The Picnic",
+        "released": "1999-02-04",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "1999-12-07T00:00:08.000Z",
         "overview": "Kipper and Tiger try to have a late summer picnic, but Pig, Arnold, ants, ducks, wasps, and even apples are not letting them settle down in one place.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/3/w780.jpg",
-        "moviedb_id": 664213
+        "runtime": 30
       },
       {
         "id": "tt0260628:3:4",
         "title": "The Treasure Hunt",
+        "released": "1999-02-11",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "1999-12-07T00:00:09.000Z",
         "overview": "Kipper and Tiger go on a treasure hunt with Tiger's metal detector, but they can find no real treasure besides a screw, a water pipe, and Arnold's toys.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/4/w780.jpg",
-        "moviedb_id": 664214
+        "runtime": 9
       },
       {
         "id": "tt0260628:3:5",
         "title": "Jake's Bird",
+        "released": "1999-02-18",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "1999-12-07T00:00:10.000Z",
         "overview": "Pig accidentally causes Jake's bird, Fluff to go missing.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/5/w780.jpg",
-        "moviedb_id": 664215
+        "runtime": 30
       },
       {
         "id": "tt0260628:3:6",
         "title": "The Dinosaur",
+        "released": "1999-02-25",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "1999-12-07T00:00:11.000Z",
         "overview": "Kipper and Tiger are led to believing that there's a dinosaur in the park.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/6/w780.jpg",
-        "moviedb_id": 664216
+        "runtime": 30
       },
       {
         "id": "tt0260628:3:7",
         "title": "Tiger's Sled",
+        "released": "1999-03-04",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "1999-12-07T00:00:12.000Z",
         "overview": "Tiger gets a new sledge, so Kipper and Tiger go for a ride.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/7/w780.jpg",
-        "moviedb_id": 664217
+        "runtime": 30
       },
       {
         "id": "tt0260628:3:8",
         "title": "The Swimming Pool",
+        "released": "1999-03-11",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "1999-12-07T00:00:13.000Z",
         "overview": "Kipper, Tiger, Pig, and Arnold go to the pool, but Tiger isn't getting in due to his poor swimming ability.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/8/w780.jpg",
-        "moviedb_id": 664218
+        "runtime": 30
       },
       {
         "id": "tt0260628:3:9",
         "title": "Arnold's Balloon Trip",
+        "released": "1999-03-18",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "1999-12-07T00:00:14.000Z",
         "overview": "Arnold is blown away on a balloon to a candy mountain, so Kipper, Tiger, and Pig try their best to rescue him.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/9/w780.jpg",
-        "moviedb_id": 664219
+        "runtime": 30
       },
       {
         "id": "tt0260628:3:10",
         "title": "The Magic Act",
+        "released": "1999-03-25",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "1999-12-07T00:00:15.000Z",
         "overview": "Kipper does a magic act and makes everyone, including himself, think that he has made Arnold disappear for good.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/10/w780.jpg",
-        "moviedb_id": 664220
+        "runtime": 30
       },
       {
         "id": "tt0260628:3:11",
         "title": "Cakes and Tails",
+        "released": "1999-04-01",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "1999-12-07T00:00:16.000Z",
         "overview": "Kipper and Tiger cannot find Pig when they plan to meet him at the park. They are getting anxious because Pig has a cake with him. They also have been talking about beasts.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/11/w780.jpg",
-        "moviedb_id": 664222
+        "runtime": 30
       },
       {
         "id": "tt0260628:3:12",
         "title": "The Long Walk",
+        "released": "1999-04-08",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "1999-12-07T00:00:17.000Z",
         "overview": "Kipper and Tiger get lost on a nature walk, and Tiger's new coat, that is supposed to help, isn't helping whatsoever.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/12/w780.jpg",
-        "moviedb_id": 664221
+        "runtime": 30
       },
       {
         "id": "tt0260628:3:13",
         "title": "Christmas Eve",
+        "released": "1999-04-15",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "1999-12-07T00:00:18.000Z",
         "overview": "Kipper gives his friends some presents and picks out the perfect Christmas tree - in the woods.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/3/13/w780.jpg",
-        "moviedb_id": 664225
+        "runtime": 30
       },
       {
         "id": "tt0260628:4:1",
         "title": "Surprise Party",
+        "released": "1999-09-23",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "1999-12-07T00:00:19.000Z",
         "overview": "Jake can't believe that all his friends have forgotten his birthday. Luckily Kipper arrives and can't keep a secret.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/1/w780.jpg",
-        "moviedb_id": 3586663
+        "runtime": 30
       },
       {
         "id": "tt0260628:4:2",
         "title": "The Ball",
+        "released": "1999-09-30",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "1999-12-07T00:00:20.000Z",
         "overview": "After Kipper gets a knock at the front door, he finds a ball that is no ordinary ball and seems to have a life its own.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/2/w780.jpg",
-        "moviedb_id": 3586664
+        "runtime": 30
       },
       {
         "id": "tt0260628:4:3",
         "title": "Pirates",
+        "released": "1999-10-07",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "1999-12-07T00:00:21.000Z",
         "overview": "Kipper and Tiger play pirates on an island with a spooky surprise.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/3/w780.jpg",
-        "moviedb_id": 3586665
+        "runtime": 30
       },
       {
         "id": "tt0260628:4:4",
         "title": "Tiger's Cold",
+        "released": "1999-10-14",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "1999-12-07T00:00:22.000Z",
         "overview": "Kipper visits Tiger who is in bed with a really bad cold. Tiger is a demanding patient and none of the things Kipper has brought to cheer him up seem to work. In the end Kipper calls Pig and Arnold in to give the patient some of his medicine.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/4/w780.jpg",
-        "moviedb_id": 3586666
+        "runtime": 30
       },
       {
         "id": "tt0260628:4:5",
         "title": "Looking After Arnold",
+        "released": "1999-10-21",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "1999-12-07T00:00:23.000Z",
         "overview": "Kipper is looking after Arnold, who pig has assured him is very tired and won't be any trouble at all. Kipper makes Arnold a house under the table, reads to him and turns a cardboard box into a railway engine. By the time Pig returns it's Kipper who can't keep his eyes open.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/5/w780.jpg",
-        "moviedb_id": 3586667
+        "runtime": 8
       },
       {
         "id": "tt0260628:4:6",
         "title": "The Mouse",
+        "released": "1999-10-28",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "1999-12-07T00:00:24.000Z",
         "overview": "Kipper can't understand where the contents of his cereal packet have gone, or why his toys are littered all over the place when he knows he put them away. Then he discovers he's got a little visitor - and life may never be the same again.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/6/w780.jpg",
-        "moviedb_id": 3586668
+        "thumbnail": "https://image.tmdb.org/t/p/w500/deBaMialfRhZjy3lxXZCvgGUWZ9.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0260628:4:7",
         "title": "Clouds",
+        "released": "1999-11-04",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "1999-12-07T00:00:25.000Z",
         "overview": "In Clouds, Kipper and Pig see kangaroos and helicopters in the cloud shapes. Suddenly Arnold walks up a rainbow and Kipper has to go and find him. Is it all a dream?",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/7/w780.jpg",
-        "moviedb_id": 3586669
+        "runtime": 8
       },
       {
         "id": "tt0260628:4:8",
         "title": "Crazy Golf",
+        "released": "1999-11-11",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "1999-12-07T00:00:26.000Z",
         "overview": "Tiger wants to show everyone how good he is at crazy golf. He's a bit upset when Kipper manages to get the ball through the windmill - and he doesn't.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/8/w780.jpg",
-        "moviedb_id": 3586670
+        "runtime": 8
       },
       {
         "id": "tt0260628:4:9",
         "title": "Echo Echo",
+        "released": "1999-11-18",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "1999-12-07T00:00:27.000Z",
         "overview": "Kipper meets a parrot belonging to Pig's Aunt.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/9/w780.jpg",
-        "moviedb_id": 3586671
+        "runtime": 30
       },
       {
         "id": "tt0260628:4:10",
         "title": "The Big Freeze",
+        "released": "1999-11-25",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "1999-12-07T00:00:28.000Z",
         "overview": "Kipper helps some ducks when their pond freezes over in winter.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/10/w780.jpg",
-        "moviedb_id": 3586672
+        "runtime": 30
       },
       {
         "id": "tt0260628:4:11",
         "title": "Jake's Friend",
+        "released": "1999-12-02",
         "season": 4,
         "episode": 11,
-        "number": 11,
-        "released": "1999-12-07T00:00:29.000Z",
         "overview": "Jake has an imaginary friend called Wilbur.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/11/w780.jpg",
-        "moviedb_id": 3586673
+        "runtime": 30
       },
       {
         "id": "tt0260628:4:12",
         "title": "The Fair",
+        "released": "1999-12-09",
         "season": 4,
         "episode": 12,
-        "number": 12,
-        "released": "1999-12-09T00:00:00.000Z",
         "overview": "Kipper, Pig and Arnold go to a fair.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/12/w780.jpg",
-        "moviedb_id": 3586675
+        "runtime": 30
       },
       {
         "id": "tt0260628:4:13",
         "title": "Big Owl's Bath",
+        "released": "1999-12-16",
         "season": 4,
         "episode": 13,
-        "number": 13,
-        "released": "1999-12-16T00:00:00.000Z",
         "overview": "Kipper and Tiger decide to give all their things a bath, but, outside, the windy weather is making everything more and more ruined.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/4/13/w780.jpg",
-        "moviedb_id": 3586676
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:1",
         "title": "Tiger's Joke Box",
+        "released": "2000-01-20",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2000-01-20T00:00:00.000Z",
         "overview": "Pig with a blue mouth from eating a blue sweet, Kipper with a black eye from a telescope with an inked eyepiece, Jake itching from itching powder - Tiger has fun with his joke box but the joke is on him when the others decide enough is enough!",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/1/w780.jpg",
-        "moviedb_id": 3586680
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:2",
         "title": "Tiger's Rocket",
+        "released": "2000-01-27",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "2000-01-27T00:00:00.000Z",
         "overview": "Tiger's very excited when his new rocket arrives. He's not so excited when it refuses to take off. With a bit of help from Kipper and Sock Thing, everything works out fine.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/2/w780.jpg",
-        "moviedb_id": 3586681
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:3",
         "title": "The Jumble Sale",
+        "released": "2000-02-03",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "2000-02-03T00:00:00.000Z",
         "overview": "Pig suggests Kipper takes some of his unwanted things to a jumble sale. He points out that if Kipper gets rid of old stuff, he will have more room for new stuff. Kipper is almost convinced until he realizes his precious comics have to go.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/3/w780.jpg",
-        "moviedb_id": 3586682
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:4",
         "title": "Water Water Everywhere",
+        "released": "2000-02-10",
         "season": 5,
         "episode": 4,
-        "number": 4,
-        "released": "2000-02-10T00:00:00.000Z",
         "overview": "Kipper and Tiger are having great fun with the hosepipe and paddling pool. Unfortunately Tiger didn't attach the hosepipe to the tap properly and suddenly there's water everywhere.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/4/w780.jpg",
-        "moviedb_id": 3586683
+        "runtime": 8
       },
       {
         "id": "tt0260628:5:5",
         "title": "Pig's Shop",
+        "released": "2000-02-17",
         "season": 5,
         "episode": 5,
-        "number": 5,
-        "released": "2000-02-17T00:00:00.000Z",
         "overview": "Pig sets up a sweet shop with Arnold as his assistant. Kipper says he'd like one of each but Pig wants to be paid. He says he'll take a conker in exchange for a gobstopper. But he's made the same offer to Tiger - and in a game of conkers with Kipper, it turns out Tiger's world beating conker is, in fact, a gobstopper on a string.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/5/w780.jpg",
-        "moviedb_id": 3586684
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:6",
         "title": "Hide and Seek",
+        "released": "2000-02-24",
         "season": 5,
         "episode": 6,
-        "number": 6,
-        "released": "2000-02-24T00:00:00.000Z",
         "overview": "Kipper plays a game of hide-and-seek with Mouse.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/6/w780.jpg",
-        "moviedb_id": 3586685
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:7",
         "title": "The Costume Party",
+        "released": "2000-03-02",
         "season": 5,
         "episode": 7,
-        "number": 7,
-        "released": "2000-03-02T00:00:00.000Z",
         "overview": "Tiger decides to invite everyone to a fancy dress party. Kipper, Pig and Jake don't know what Tiger's going to be dressed as - but the invitation says no one is to come as a pirate!",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/7/w780.jpg",
-        "moviedb_id": 3586686
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:8",
         "title": "Hedgehog Watch",
+        "released": "2000-03-09",
         "season": 5,
         "episode": 8,
-        "number": 8,
-        "released": "2000-03-09T00:00:00.000Z",
         "overview": "Tiger is spending the night at Kipper's house. They're on hedgehog watch but every time the hedgehog turns up, they're doing something else and don't see him. Then they find a bite taken out of a donut. Kipper knows he didn't do it. Tiger didn't do it. So who did?",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/8/w780.jpg",
-        "moviedb_id": 3586687
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:9",
         "title": "Skates",
+        "released": "2000-03-16",
         "season": 5,
         "episode": 9,
-        "number": 9,
-        "released": "2000-03-16T00:00:00.000Z",
         "overview": "Tiger and Kipper go to the park to try out Tiger's new roller blades. Tiger crashes and hurts his thumb. He tells Pig he's so badly injured he can't use roller blades anymore and Pig can borrow them. But Pig is quite happy on Kipper's roller skates and does a ballet dance to show them.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/9/w780.jpg",
-        "moviedb_id": 3586688
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:10",
         "title": "Cousins",
+        "released": "2000-03-23",
         "season": 5,
         "episode": 10,
-        "number": 10,
-        "released": "2000-03-23T00:00:00.000Z",
         "overview": "Mouse's two cousins come to stay at Kipper's house. At first it seems like a good idea, although Kipper is confused as to which mouse is which. But the cousins are always hungry and they make a lot of noise. Kipper and Mouse would like them to go - but how do they set about it?",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/10/w780.jpg",
-        "moviedb_id": 3586689
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:11",
         "title": "The Flying Machine",
+        "released": "2000-03-30",
         "season": 5,
         "episode": 11,
-        "number": 11,
-        "released": "2000-03-30T00:00:00.000Z",
         "overview": "Kipper decides to make something out of old bits and pieces he finds lying around. He thinks he's making a flying machine, but in fact it turns out to be something much more useful for a hot day.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/11/w780.jpg",
-        "moviedb_id": 3586690
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:12",
         "title": "Arnold's Drum",
+        "released": "2000-04-06",
         "season": 5,
         "episode": 12,
-        "number": 12,
-        "released": "2000-04-06T00:00:00.000Z",
         "overview": "Arnold gets a new drum. He plays it non-stop at Kipper's, Tiger's and Pig's picnic, throwing the big day into chaos.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/12/w780.jpg",
-        "moviedb_id": 3586691
+        "runtime": 30
       },
       {
         "id": "tt0260628:5:13",
         "title": "The Key",
+        "released": "2000-04-13",
         "season": 5,
         "episode": 13,
-        "number": 13,
-        "released": "2000-04-13T00:00:00.000Z",
         "overview": "Kipper finds an old key and remembers it's for a clockwork mouse in his toybox. His friend Mouse is unimpressed - it's not like a real mouse. Kipper decides the two mice should have a race and when the clockwork mouse wins, Mouse has had enough. She decides to hide the key.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/5/13/w780.jpg",
-        "moviedb_id": 3586692
+        "runtime": 30
       },
       {
         "id": "tt0260628:6:1",
         "title": "The Holiday",
+        "released": "2000-09-28",
         "season": 6,
         "episode": 1,
-        "number": 1,
-        "released": "2000-09-28T00:00:00.000Z",
         "overview": "At the seaside Tiger just wants to read his book. Kipper keeps interrupting him so Tiger tells him to go for a swim. Kipper plays ball with a friendly sea lion but Tiger doesn't believe him. He finishes his book and Kipper starts reading - now he wants to be left alone. Tiger meets the sea lion too and soon all three of them play happily together, book forgotten.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/1/w780.jpg",
-        "moviedb_id": 3586693
+        "runtime": 30
       },
       {
         "id": "tt0260628:6:2",
         "title": "The Big Race",
+        "released": "2000-10-05",
         "season": 6,
         "episode": 2,
-        "number": 2,
-        "released": "2000-10-05T00:00:00.000Z",
         "overview": "Kipper, Tiger and Pig decide to have a race. The prize is one of Pig's chocolate cakes. Tiger goes on his tricycle and ends up in the duck pond but Kipper keeps running. Arnold gets a lift with Jake on his scooter. Guess who gets the chocolate cake?",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/2/w780.jpg",
-        "moviedb_id": 3586694
+        "runtime": 8
       },
       {
         "id": "tt0260628:6:3",
         "title": "Arnold on Wheels",
+        "released": "2000-10-12",
         "season": 6,
         "episode": 3,
-        "number": 3,
-        "released": "2000-10-12T00:00:00.000Z",
         "overview": "Pig leaves Arnold with Kipper and wobbles off on his bicycle. Kipper lends Arnold his first bike and, with the help of stabilizers, they have a wonderful ride round Big Hill. Pig can't believe its Arnold hurtling towards him on his return - a better bike rider than Pig will ever be.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/3/w780.jpg",
-        "moviedb_id": 3586695
+        "runtime": 8
       },
       {
         "id": "tt0260628:6:4",
         "title": "Pig's Sweater",
+        "released": "2000-10-19",
         "season": 6,
         "episode": 4,
-        "number": 4,
-        "released": "2000-10-19T00:00:00.000Z",
         "overview": "Pig is very proud of his new purple woolly sweater and shows it off to Kipper. Arnold spots a big red arrow, and then another, and they follow them into the woods. Pig doesn't notice he has caught his sweater on a branch. The arrows were Tiger's idea and he laughs at them from a tree he's hiding in. Then he realizes they're lost. The unraveled wool from Pig's sweater leads them back home.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/4/w780.jpg",
-        "moviedb_id": 3586696
+        "runtime": 8
       },
       {
         "id": "tt0260628:6:5",
         "title": "Buried Treasure",
+        "released": "2000-10-26",
         "season": 6,
         "episode": 5,
-        "number": 5,
-        "released": "2000-10-26T00:00:00.000Z",
         "overview": "Jake has lost something in the park - it's a surprise so he can't tell Kipper and Tiger what it is. They find a treasure map signed by Bluebeard the pirate and follow the clues. When they all meet up again Kipper and Tiger realise Jake lost the map. The treasure hunt was to be a surprise for Kipper's birthday, but Jake's even go the date wrong!",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/5/w780.jpg",
-        "moviedb_id": 3586697
+        "runtime": 30
       },
       {
         "id": "tt0260628:6:6",
         "title": "Clay Time",
+        "released": "2000-11-02",
         "season": 6,
         "episode": 6,
-        "number": 6,
-        "released": "2000-11-02T00:00:00.000Z",
         "overview": "Kipper finds Tiger messily trying to make a clay pot on his new potter's wheel. They decide to make some pots together and Tiger tells Kipper how difficult it is. Pig gives Arnold a ride on the potter's wheels thinking it is a car without wheels. They find the pots Tiger and Kipper have been making and think they're chocolate cookies. Tiger has some explaining to do.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/6/w780.jpg",
-        "moviedb_id": 3586698
+        "runtime": 8
       },
       {
         "id": "tt0260628:6:7",
         "title": "The Purple Park Monster",
+        "released": "2000-11-09",
         "season": 6,
         "episode": 7,
-        "number": 7,
-        "released": "2000-11-09T00:00:00.000Z",
         "overview": "Kipper hears a rustling noise in the park. It's Tiger looking for the Park Monster. Kipper says there aren't any monsters in the park but Tiger says it is just a game. Then they see something large and shadowy in the grass... they set a trap for it using sweets but it turns out the monster is someone they know quite well.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/7/w780.jpg",
-        "moviedb_id": 3586699
+        "runtime": 30
       },
       {
         "id": "tt0260628:6:8",
         "title": "The River Trip",
+        "released": "2000-11-16",
         "season": 6,
         "episode": 8,
-        "number": 8,
-        "released": "2000-11-16T00:00:00.000Z",
         "overview": "Kipper and his friends take a trip on the river.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/8/w780.jpg",
-        "moviedb_id": 3586700
+        "runtime": 30
       },
       {
         "id": "tt0260628:6:9",
         "title": "The Robot",
+        "released": "2000-11-23",
         "season": 6,
         "episode": 9,
-        "number": 9,
-        "released": "2000-11-23T00:00:00.000Z",
         "overview": "Kipper is waiting for Pig and Arnold at the duck pond when a small friendly robot clanks out of the water. At Kipper's house it tries a piece of bread, a milk shake and some chocolate cookies but when Kipper introduces Hippo, to his horror, the robot eats him too! Happily Kipper and Hippo are reunited at the duck pond.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/9/w780.jpg",
-        "moviedb_id": 3586701
+        "runtime": 30
       },
       {
         "id": "tt0260628:6:10",
         "title": "The Missing Tape Mystery",
+        "released": "2000-11-30",
         "season": 6,
         "episode": 10,
-        "number": 10,
-        "released": "2000-11-30T00:00:00.000Z",
         "overview": "It's Arnold's birthday and he's got some great presents. Pig has given him a cassette player - but the tape is missing. They want to play musical chairs - who has the tape? Everyone thinks everyone else has it until Tiger asks some searching questions. And the tape is in Tiger's.... well, that would be telling wouldn't it?",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/10/w780.jpg",
-        "moviedb_id": 3586702
+        "runtime": 30
       },
       {
         "id": "tt0260628:6:11",
         "title": "Kipper the Hero",
+        "released": "2000-12-07",
         "season": 6,
         "episode": 11,
-        "number": 11,
-        "released": "2000-12-07T00:00:00.000Z",
         "overview": "Kipper thinks the Wonder Dog books are great and decides to be Kipper the Super Dog.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/11/w780.jpg",
-        "moviedb_id": 3586703
+        "runtime": 8
       },
       {
         "id": "tt0260628:6:12",
         "title": "The Magic Carpet",
+        "released": "2000-12-14",
         "season": 6,
         "episode": 12,
-        "number": 12,
-        "released": "2000-12-14T00:00:00.000Z",
         "overview": "A magic carpet, complete with three wishes, turns up in Kipper's house. He wishes himself and Hippo to the moon to meet the Bleepers. The carpet tips Hippo off when they reach the moon and the Bleepers find him and wonder what he is and how he got there. When Kipper turns up the Bleepers wonder how he got there. He tells them about the carpet but they laugh. He gives them a ride right round the moon and at last they believe him.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/12/w780.jpg",
-        "moviedb_id": 3586704
+        "runtime": 8
       },
       {
         "id": "tt0260628:6:13",
         "title": "The Farm",
+        "released": "2000-12-21",
         "season": 6,
         "episode": 13,
-        "number": 13,
-        "released": "2000-12-21T00:00:00.000Z",
         "overview": "Kipper, Tiger (wearing his proper farmer's boots), Pig and Arnold are off to the farm. Arnold finds a large white egg and makes a nest for it in his buggy. The others tease him, but soon the egg hatches and a duckling appears. It joins it's mother duck and six brothers and sisters and soon Kipper with Arnold on his shoulders, Tiger slipping in the mud as he carries the buggy, and finally Pig, join the end of the fluffy procession.",
-        "thumbnail": "https://episodes.metahub.space/tt0260628/6/13/w780.jpg",
-        "moviedb_id": 3586705
+        "runtime": 8
       }
     ]
   }

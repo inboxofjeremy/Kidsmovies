@@ -16,94 +16,178 @@
     "imdb": "tt14423998",
     "tmdb_id": "205996",
     "tvdb_id": "413745",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-05-14",
+        "episode_count": 8,
+        "poster_path": "/u2hSWwmJ8QJIx7gMcw5FHez5k93.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3835292,
+        "name": "Pizza Delivery",
+        "overview": "Tom Kenny and Jill Talley recap their favorite SpongeBob SquarePants episode with the help of some playful puppets!",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 6,
+        "still_path": "/nSLzYaaYlU6PoSu90CaUz1JS3ul.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3839638,
+        "name": "Fry Cook Games",
+        "overview": "Tom Kenny and Bill Fagerbakke recap their favorite SpongeBob SquarePants episode with the help of some playful puppets.",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 6,
+        "still_path": "/prVoP9pH3PDnWsdGZpWQEDKEdxw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3839641,
+        "name": "Band Geeks",
+        "overview": "Jill Talley and Billy Fagerbakke recap their favorite SpongeBob SquarePants episode with the help of some playful puppets.",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": "/gUDEtHgDKi1m4phIMu7asfGbLrM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3839642,
+        "name": "Karate Choppers",
+        "overview": "",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 6,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3839643,
+        "name": "F.U.N.",
+        "overview": "",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3839644,
+        "name": "Pickles",
+        "overview": "",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 6,
+        "still_path": "/qE1PBun1LmU59icVmve25Cpvuyk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3839645,
+        "name": "Ripped Pants",
+        "overview": "",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 6,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3839646,
+        "name": "The Chaperone",
+        "overview": "",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 6,
+        "still_path": "/54INWRmZdPbgz4XYfqyszGT6PF6.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt14423998:1:1",
         "title": "Pizza Delivery",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-05-14T00:00:00.000Z",
         "overview": "Tom Kenny and Jill Talley recap their favorite SpongeBob SquarePants episode with the help of some playful puppets!",
-        "thumbnail": "https://episodes.metahub.space/tt14423998/1/1/w780.jpg",
-        "moviedb_id": 3835292
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nSLzYaaYlU6PoSu90CaUz1JS3ul.jpg",
+        "runtime": 6
       },
       {
         "id": "tt14423998:1:2",
         "title": "Fry Cook Games",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-05-14T00:00:01.000Z",
         "overview": "Tom Kenny and Bill Fagerbakke recap their favorite SpongeBob SquarePants episode with the help of some playful puppets.",
-        "thumbnail": "https://episodes.metahub.space/tt14423998/1/2/w780.jpg",
-        "moviedb_id": 3839638
+        "thumbnail": "https://image.tmdb.org/t/p/w500/prVoP9pH3PDnWsdGZpWQEDKEdxw.jpg",
+        "runtime": 6
       },
       {
         "id": "tt14423998:1:3",
         "title": "Band Geeks",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-05-14T00:00:02.000Z",
         "overview": "Jill Talley and Billy Fagerbakke recap their favorite SpongeBob SquarePants episode with the help of some playful puppets.",
-        "thumbnail": "https://episodes.metahub.space/tt14423998/1/3/w780.jpg",
-        "moviedb_id": 3839641
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gUDEtHgDKi1m4phIMu7asfGbLrM.jpg",
+        "runtime": 7
       },
       {
         "id": "tt14423998:1:4",
         "title": "Karate Choppers",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-05-14T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14423998/1/4/w780.jpg",
-        "moviedb_id": 3839642
+        "runtime": 6
       },
       {
         "id": "tt14423998:1:5",
         "title": "F.U.N.",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-05-14T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14423998/1/5/w780.jpg",
-        "moviedb_id": 3839643
+        "runtime": 7
       },
       {
         "id": "tt14423998:1:6",
         "title": "Pickles",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-05-14T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14423998/1/6/w780.jpg",
-        "moviedb_id": 3839644
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qE1PBun1LmU59icVmve25Cpvuyk.jpg",
+        "runtime": 6
       },
       {
         "id": "tt14423998:1:7",
         "title": "Ripped Pants",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-05-14T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14423998/1/7/w780.jpg",
-        "moviedb_id": 3839645
+        "runtime": 6
       },
       {
         "id": "tt14423998:1:8",
         "title": "The Chaperone",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-05-14T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14423998/1/8/w780.jpg",
-        "moviedb_id": 3839646
+        "thumbnail": "https://image.tmdb.org/t/p/w500/54INWRmZdPbgz4XYfqyszGT6PF6.jpg",
+        "runtime": 6
       }
     ]
   }

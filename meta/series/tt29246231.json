@@ -15,17 +15,37 @@
     "imdb": "tt29246231",
     "tmdb_id": "283081",
     "tvdb_id": "458363",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2023-10-23",
+        "episode_count": 1,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5942432,
+        "name": "In A Jam",
+        "overview": "It is only a matter of time before ArachnoFly escapes the pot of sticky jam in which Bird-Bee has trapped him, and he will not need any help from Pea-Bean or anyone.",
+        "air_date": "2023-10-23",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt29246231:1:1",
         "title": "In A Jam",
+        "released": "2023-10-23",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-10-23T00:00:00.000Z",
-        "overview": "It is only a matter of time before ArachnoFly escapes the pot of sticky jam in which Bird-Bee has trapped him, and he will not need any help from Pea-Bean or anyone.",
-        "thumbnail": "https://episodes.metahub.space/tt29246231/1/1/w780.jpg",
-        "moviedb_id": 5942432
+        "overview": "It is only a matter of time before ArachnoFly escapes the pot of sticky jam in which Bird-Bee has trapped him, and he will not need any help from Pea-Bean or anyone."
       }
     ]
   }

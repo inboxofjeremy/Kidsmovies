@@ -15,204 +15,378 @@
     "imdb": "tt11110498",
     "tmdb_id": "94463",
     "tvdb_id": "370410",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2019-10-05",
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2021-03-19",
+        "episode_count": 8,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1949761,
+        "name": "Moving In",
+        "overview": "Amelia moves into a new apartment with her best friends, Vinny and Poppy. Wallace auditions to become their weird neighbour and a hipster genie causes beard-based havoc.",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": "/hRoYULH8yKE0OyJNn0Gzi0sWD4d.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1949762,
+        "name": "Technology",
+        "overview": "Amelia encounters a passive-aggressive lift. Vinny and Poppy endure a treacherous journey to get their hands on a spoon.",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": "/u1hh9oiGx6ZVpk35lWOHQULAzCf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1949763,
+        "name": "Animals",
+        "overview": "Amelia and Vinny search for a pet. Wallace and Poppy hold a funeral for a dead spider and the UK’s teachers are released from captivity.",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": "/num1PT2uIASNOJroUVbCfsh3tHW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1949764,
+        "name": "Health and Fitness",
+        "overview": "Poppy becomes Amelia’s personal trainer, but they accidentally break the space-time continuum. Wallace falls victim to a sarcasm epidemic.",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": "/yRYpq2QQ061jFtynYuoxZ0oYaR6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1949765,
+        "name": "Holidays",
+        "overview": "Amelia and Wallace book a holiday to the Costa Del Generica. Poppy and Vinny venture to the Dull World theme park.",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": "/wLAsTBGpxJci4DgiU77UNxKKQhz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1949766,
+        "name": "Horror",
+        "overview": "Amelia must act fast as Wallace becomes possessed by an evil toaster. Poppy and Vinny visit a ghost support group.",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": "/km3VN1rbQNeGzn01ZTH5xkd9RlM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1949767,
+        "name": "Love",
+        "overview": "Amelia sets Vinny up on a series of strange dates. Wallace gets engaged to a cake.",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": "/tbdXOT3zi4yQK6cxS5NBDPOcZU1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1949768,
+        "name": "Food",
+        "overview": "With nothing left in the fridge, Amelia and Poppy go cabbage hunting. Wallace thinks he has found the world’s last dragon egg.",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": "/acgeOl0BgYtzN5Zm4ScbIDLjVU6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1949769,
+        "name": "Jobs",
+        "overview": "Realising they can’t afford to live in the flat, everyone looks for jobs. Amelia reveals a harrowing past and Poppy takes over the show.",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": "/sWoBgv8EHOXL8I3HNXJjX2GeN24.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1949770,
+        "name": "Party",
+        "overview": "Amelia and her friends hold the series wrap party in the flat. Poppy goes into organiser mode and Amelia has a gruesome incident with a piñata.",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": "/r1tFnEbPevFGkah5U7Z5mNYhRIp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2813422,
+        "name": "Now pick that up, Judith",
+        "overview": "Amelia and her flatmates buy a super-smart TV which leads them into infinite parallel universes – with hilariously disastrous consequences.",
+        "air_date": "2021-03-19",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2813423,
+        "name": "Carrots are for losers",
+        "overview": "Amelia is elected Prime Minister and immediately imposes a system of malevolent despotic rule – with hilariously oppressive consequences.",
+        "air_date": "2021-03-19",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2813424,
+        "name": "The Cult of the Mitochondria",
+        "overview": "To flesh out the characters’ backstories, Amelia insists we meet all their families – with hilariously harrowing consequences.",
+        "air_date": "2021-03-19",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2813425,
+        "name": "Just let me lick a traveller’s cheque",
+        "overview": "After Poppy eats everyone’s money, they must find a way to pay the rent. Contains scenes some viewers may find televisual.",
+        "air_date": "2021-03-19",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2813426,
+        "name": "Merry Christmas, humans",
+        "overview": "It’s time for a non-seasonal Christmas special, but things go awry when Amelia and friends accidentally put Santa in a critical condition.",
+        "air_date": "2021-03-19",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2813427,
+        "name": "Lemon Lemon Lemon Lemon Lemon?!",
+        "overview": "Someone is sabotaging this episode for their own personal gain. Amelia must find out who before the whole show goes down the televisual toilet – and several bidets.",
+        "air_date": "2021-03-19",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2813429,
+        "name": "I’m just organs and skeleton under here",
+        "overview": "The show’s extras have become zombies and want to take over the programme. Can Amelia and friends save the world within an 18-minute episode duration?",
+        "air_date": "2021-03-19",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2813430,
+        "name": "A Mighty Wasp Overlord Best Of",
+        "overview": "In a distant, post-apocalyptic future, the cast reflect on the defining moments of The Amelia Gething Complex. Contains clips from previous episodes for budgetary reasons.",
+        "air_date": "2021-03-19",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt11110498:1:1",
         "title": "Moving In",
+        "released": "2019-10-05",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-10-05T00:00:00.000Z",
         "overview": "Amelia moves into a new apartment with her best friends, Vinny and Poppy. Wallace auditions to become their weird neighbour and a hipster genie causes beard-based havoc.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/1/1/w780.jpg",
-        "moviedb_id": 1949761
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hRoYULH8yKE0OyJNn0Gzi0sWD4d.jpg"
       },
       {
         "id": "tt11110498:1:2",
         "title": "Technology",
+        "released": "2019-10-05",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2019-10-05T00:00:01.000Z",
         "overview": "Amelia encounters a passive-aggressive lift. Vinny and Poppy endure a treacherous journey to get their hands on a spoon.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/1/2/w780.jpg",
-        "moviedb_id": 1949762
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u1hh9oiGx6ZVpk35lWOHQULAzCf.jpg"
       },
       {
         "id": "tt11110498:1:3",
         "title": "Animals",
+        "released": "2019-10-05",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2019-10-05T00:00:02.000Z",
         "overview": "Amelia and Vinny search for a pet. Wallace and Poppy hold a funeral for a dead spider and the UK’s teachers are released from captivity.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/1/3/w780.jpg",
-        "moviedb_id": 1949763
+        "thumbnail": "https://image.tmdb.org/t/p/w500/num1PT2uIASNOJroUVbCfsh3tHW.jpg"
       },
       {
         "id": "tt11110498:1:4",
         "title": "Health and Fitness",
+        "released": "2019-10-05",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2019-10-05T00:00:03.000Z",
         "overview": "Poppy becomes Amelia’s personal trainer, but they accidentally break the space-time continuum. Wallace falls victim to a sarcasm epidemic.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/1/4/w780.jpg",
-        "moviedb_id": 1949764
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yRYpq2QQ061jFtynYuoxZ0oYaR6.jpg"
       },
       {
         "id": "tt11110498:1:5",
         "title": "Holidays",
+        "released": "2019-10-05",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2019-10-05T00:00:04.000Z",
         "overview": "Amelia and Wallace book a holiday to the Costa Del Generica. Poppy and Vinny venture to the Dull World theme park.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/1/5/w780.jpg",
-        "moviedb_id": 1949765
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wLAsTBGpxJci4DgiU77UNxKKQhz.jpg"
       },
       {
         "id": "tt11110498:1:6",
         "title": "Horror",
+        "released": "2019-10-05",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2019-10-05T00:00:05.000Z",
         "overview": "Amelia must act fast as Wallace becomes possessed by an evil toaster. Poppy and Vinny visit a ghost support group.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/1/6/w780.jpg",
-        "moviedb_id": 1949766
+        "thumbnail": "https://image.tmdb.org/t/p/w500/km3VN1rbQNeGzn01ZTH5xkd9RlM.jpg"
       },
       {
         "id": "tt11110498:1:7",
         "title": "Love",
+        "released": "2019-10-05",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2019-10-05T00:00:06.000Z",
         "overview": "Amelia sets Vinny up on a series of strange dates. Wallace gets engaged to a cake.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/1/7/w780.jpg",
-        "moviedb_id": 1949767
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tbdXOT3zi4yQK6cxS5NBDPOcZU1.jpg"
       },
       {
         "id": "tt11110498:1:8",
         "title": "Food",
+        "released": "2019-10-05",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2019-10-05T00:00:07.000Z",
         "overview": "With nothing left in the fridge, Amelia and Poppy go cabbage hunting. Wallace thinks he has found the world’s last dragon egg.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/1/8/w780.jpg",
-        "moviedb_id": 1949768
+        "thumbnail": "https://image.tmdb.org/t/p/w500/acgeOl0BgYtzN5Zm4ScbIDLjVU6.jpg"
       },
       {
         "id": "tt11110498:1:9",
         "title": "Jobs",
+        "released": "2019-10-05",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2019-10-05T00:00:08.000Z",
         "overview": "Realising they can’t afford to live in the flat, everyone looks for jobs. Amelia reveals a harrowing past and Poppy takes over the show.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/1/9/w780.jpg",
-        "moviedb_id": 1949769
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sWoBgv8EHOXL8I3HNXJjX2GeN24.jpg"
       },
       {
         "id": "tt11110498:1:10",
         "title": "Party",
+        "released": "2019-10-05",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2019-10-05T00:00:09.000Z",
         "overview": "Amelia and her friends hold the series wrap party in the flat. Poppy goes into organiser mode and Amelia has a gruesome incident with a piñata.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/1/10/w780.jpg",
-        "moviedb_id": 1949770
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r1tFnEbPevFGkah5U7Z5mNYhRIp.jpg"
       },
       {
         "id": "tt11110498:2:1",
         "title": "Now pick that up, Judith",
+        "released": "2021-03-19",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2021-03-19T00:00:00.000Z",
-        "overview": "Amelia and her flatmates buy a super-smart TV which leads them into infinite parallel universes – with hilariously disastrous consequences.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/2/1/w780.jpg",
-        "moviedb_id": 2813422
+        "overview": "Amelia and her flatmates buy a super-smart TV which leads them into infinite parallel universes – with hilariously disastrous consequences."
       },
       {
         "id": "tt11110498:2:2",
         "title": "Carrots are for losers",
+        "released": "2021-03-19",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2021-03-19T00:00:01.000Z",
-        "overview": "Amelia is elected Prime Minister and immediately imposes a system of malevolent despotic rule – with hilariously oppressive consequences.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/2/2/w780.jpg",
-        "moviedb_id": 2813423
+        "overview": "Amelia is elected Prime Minister and immediately imposes a system of malevolent despotic rule – with hilariously oppressive consequences."
       },
       {
         "id": "tt11110498:2:3",
         "title": "The Cult of the Mitochondria",
+        "released": "2021-03-19",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2021-03-19T00:00:02.000Z",
-        "overview": "To flesh out the characters’ backstories, Amelia insists we meet all their families – with hilariously harrowing consequences.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/2/3/w780.jpg",
-        "moviedb_id": 2813424
+        "overview": "To flesh out the characters’ backstories, Amelia insists we meet all their families – with hilariously harrowing consequences."
       },
       {
         "id": "tt11110498:2:4",
         "title": "Just let me lick a traveller’s cheque",
+        "released": "2021-03-19",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2021-03-19T00:00:03.000Z",
-        "overview": "After Poppy eats everyone’s money, they must find a way to pay the rent. Contains scenes some viewers may find televisual.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/2/4/w780.jpg",
-        "moviedb_id": 2813425
+        "overview": "After Poppy eats everyone’s money, they must find a way to pay the rent. Contains scenes some viewers may find televisual."
       },
       {
         "id": "tt11110498:2:5",
         "title": "Merry Christmas, humans",
+        "released": "2021-03-19",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2021-03-19T00:00:04.000Z",
-        "overview": "It’s time for a non-seasonal Christmas special, but things go awry when Amelia and friends accidentally put Santa in a critical condition.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/2/5/w780.jpg",
-        "moviedb_id": 2813426
+        "overview": "It’s time for a non-seasonal Christmas special, but things go awry when Amelia and friends accidentally put Santa in a critical condition."
       },
       {
         "id": "tt11110498:2:6",
         "title": "Lemon Lemon Lemon Lemon Lemon?!",
+        "released": "2021-03-19",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2021-03-19T00:00:05.000Z",
-        "overview": "Someone is sabotaging this episode for their own personal gain. Amelia must find out who before the whole show goes down the televisual toilet – and several bidets.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/2/6/w780.jpg",
-        "moviedb_id": 2813427
+        "overview": "Someone is sabotaging this episode for their own personal gain. Amelia must find out who before the whole show goes down the televisual toilet – and several bidets."
       },
       {
         "id": "tt11110498:2:7",
         "title": "I’m just organs and skeleton under here",
+        "released": "2021-03-19",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2021-03-19T00:00:06.000Z",
-        "overview": "The show’s extras have become zombies and want to take over the programme. Can Amelia and friends save the world within an 18-minute episode duration?",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/2/7/w780.jpg",
-        "moviedb_id": 2813429
+        "overview": "The show’s extras have become zombies and want to take over the programme. Can Amelia and friends save the world within an 18-minute episode duration?"
       },
       {
         "id": "tt11110498:2:8",
         "title": "A Mighty Wasp Overlord Best Of",
+        "released": "2021-03-19",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2021-03-19T00:00:07.000Z",
-        "overview": "In a distant, post-apocalyptic future, the cast reflect on the defining moments of The Amelia Gething Complex. Contains clips from previous episodes for budgetary reasons.",
-        "thumbnail": "https://episodes.metahub.space/tt11110498/2/8/w780.jpg",
-        "moviedb_id": 2813430
+        "overview": "In a distant, post-apocalyptic future, the cast reflect on the defining moments of The Amelia Gething Complex. Contains clips from previous episodes for budgetary reasons."
       }
     ]
   }

@@ -16,402 +16,782 @@
     "imdb": "tt15113594",
     "tmdb_id": "156190",
     "tvdb_id": "417946",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-02-27",
+        "episode_count": 10,
+        "poster_path": "/uOV2SK4BDakhdqLjiTX7DxmSrmv.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2022-09-18",
+        "episode_count": 10,
+        "poster_path": "/fJdJBiDYbcWXdURd4EE4uEubd1c.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2023-09-30",
+        "episode_count": 8,
+        "poster_path": "/8MI79cPC2TP4UKKn5eDcZNu3TR0.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2024-09-08",
+        "episode_count": 8,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3464081,
+        "name": "I Wish He Were Still Here",
+        "overview": "Upon moving to a new town with her dad, Ruby discovers a magic well that shows her the wish of a woman in town. Ruby, with the help of her new friends Sam and Mina, works to help reunite the woman's family.",
+        "air_date": "2022-02-27",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 44,
+        "still_path": "/j4szc3VMyQIrEbSiNAG1GMiv17.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3493695,
+        "name": "I Wish I Knew Where to Start",
+        "overview": "Ruby, Sam, and Mina fulfill the wish of the town librarian, leading them on a treasure hunt to uncover a centuries-old mystery and Emerald’s best-kept secret. Meanwhile, Daniel attempts to fix his old home with help from a new friend.",
+        "air_date": "2022-02-27",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 44,
+        "still_path": "/ecL5ns9CD2njMdGufaxXzjYLxJr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3493696,
+        "name": "I Wish I Could Walk With Her",
+        "overview": "Ruby, Sam, and Mina try to fulfill the wish of a local family to save a wedding, and in the process, they learn not to judge a book by its cover. Daniel discovers more revelations about Old Tom's property.",
+        "air_date": "2022-02-27",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 44,
+        "still_path": "/rXuyJc5ZCU2GAiYYeAgWi6Bp44W.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3538790,
+        "name": "I Wish She Would Trust Me",
+        "overview": "Trust is brought into question when Ruby wonders if she can tell her dad about the magical well. Daniel meets a military friend of his father's who sheds some light on the past.",
+        "air_date": "2022-02-27",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 44,
+        "still_path": "/5Sv0D6Q9WMIbgYPPShmwoKPIoPy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3538805,
+        "name": "I Wish I Got the Credit I Deserve",
+        "overview": "Ruby, Sam, and Mina help a science camp teacher get the credit she deserves. Daniel investigates Ruby’s good deeds around town.",
+        "air_date": "2022-02-27",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 44,
+        "still_path": "/iyfRkJHeZuwVcOqDEPmrZPWZTog.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3538816,
+        "name": "I Wish I Could Stop Pretending",
+        "overview": "Ruby, Sam, and Mina learn the importance of telling the truth when they bring a long-kept secret to light. Meanwhile, Daniel and Paula try to win over a developer interested in Emerald who could potentially put the town back in business.",
+        "air_date": "2022-02-27",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 44,
+        "still_path": "/7NtPgpsncmjjyV8yqmC9GgAVXQ2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3538823,
+        "name": "I Wish I Could Have Another Chance",
+        "overview": "The Emerald Apple Festival is back and reveals a new, unusual wish for Ruby to fulfill. Daniel and Paula revive the festival’s apple cart race and a longstanding tradition of competition between the Prices and the O’Reillys.",
+        "air_date": "2022-02-27",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 44,
+        "still_path": "/x8ETB5MGzKCGvatWF59SuXjre1c.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3538829,
+        "name": "I Wish I Could Meet My Family",
+        "overview": "Ruby wrestles with how to solve a wish that hits close to home, involving Sam's desire to meet his biological family. Ruby’s maternal grandparents come to town for a visit.",
+        "air_date": "2022-02-27",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 44,
+        "still_path": "/xQK0sFoNxH7YO0XsWqtj44yTJLy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3538852,
+        "name": "I Wish I Could Get Back at Her",
+        "overview": "Development endangers Ruby's wishing well, while Daniel makes a wish of his own. Ruby and Sam learn about the consequences of seeking revenge when they discover a wish regarding two feuding actors.",
+        "air_date": "2022-02-27",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 44,
+        "still_path": "/5QHr6MreTBeAZRllIF1uUirVcLw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3538859,
+        "name": "I Wish We'd Stayed Friends",
+        "overview": "Ruby discovers a wish from beyond the grave that needs to be fulfilled. Daniel fights for the preservation of the wishing well, but the development company has other ideas.",
+        "air_date": "2022-02-27",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 44,
+        "still_path": "/xXEJ8c8ZadskFslFFtyqsTTKBj5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3989206,
+        "name": "I Wish Things Could've Turned Out Differently",
+        "overview": "After a wishless winter, Ruby struggles to save the well while granting the wish of an enemy of the town. Are these two tricky missions somehow intertwined? Meanwhile, Daniel and Paula plan to delay a construction crew poised to demolish the well.",
+        "air_date": "2022-09-18",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 45,
+        "still_path": "/bY4yC3x1h80NALDV2q67hfeg1Ob.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3989207,
+        "name": "I Wish I Could Find Her",
+        "overview": "Ruby’s latest wisher hopes to find someone, but figuring out who turns out to be the hardest part of the wish. Meanwhile, Daniel is bombarded by calls from his father who wants Daniel and Ruby to give up the orchard and leave Emerald for good.",
+        "air_date": "2022-09-18",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 45,
+        "still_path": "/2hhZGIPzW1MdsgNE7NHXmlklbRk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3989208,
+        "name": "I Wish I Could Get Away",
+        "overview": "As Ruby and her friends tackle a new wish, they run into a strange new problem: the wish appears to be granting itself. Meanwhile, Ruby worries her dad is lonely in Emerald and embarks on a mission to find him some new friends.",
+        "air_date": "2022-09-18",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 45,
+        "still_path": "/tqAbl3QpJoLZ8BwMJ2eaKuM0TGM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3989209,
+        "name": "I Wish We Could Get Back Together",
+        "overview": "Ruby receives a musical wish that involves a local celebrity and a broken friendship, while Daniel and Paula organize a benefit concert.",
+        "air_date": "2022-09-18",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 45,
+        "still_path": "/uGvfe2R1EoY54KfkT3uwQjFJYmb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3989210,
+        "name": "I Wish I Could Spend Time With Her",
+        "overview": "As Ruby embarks on her newest wish, she rekindles the search for a long-missing Emerald resident. Meanwhile, Daniel’s efforts to bring back the O’Reilly apple tree uncover a brand new mystery.",
+        "air_date": "2022-09-18",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 45,
+        "still_path": "/82XEihlPSl3rJJWNbhaJ4atfPvP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3989211,
+        "name": "I Wish They Would Just Listen",
+        "overview": "After the well gives Ruby clues but no wish, Ruby must figure out what that means. Only then can she help a wisher enjoy their wish to travel. Meanwhile, Daniel’s efforts to solve a mystery set off a misunderstanding among Emerald’s residents.",
+        "air_date": "2022-10-01",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 45,
+        "still_path": "/lhkT8bIvMybQVCvWuw8QKQnkZsw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3989212,
+        "name": "I Wish I Had Some Space",
+        "overview": "Ruby and her friends struggle to grant the wish of a very intimidating and mysterious wisher. Meanwhile, Ruby and Daniel are both unsure how to handle an important date on the calendar: what would’ve been Summer’s birthday.",
+        "air_date": "2022-10-01",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 45,
+        "still_path": "/lmuh4IMSehoZsTYWDsIvsUyujiw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3989213,
+        "name": "I Wish I Could Get It Back",
+        "overview": "Ruby and her friends embark on a thrilling and unexpected adventure close to home as they try to recover something precious lost by a wisher. Meanwhile, Ava and Daniel bond over raising teenage daughters.",
+        "air_date": "2022-10-01",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 45,
+        "still_path": "/qfRdisxi3ueZHow1wNGLIztaNIU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3989214,
+        "name": "I Wish I Could Stop Hurting",
+        "overview": "A confusing wish challenges Ruby with brokering peace after a longstanding family feud. Meanwhile, Daniel and Sam take a journey through the orchard and discover more about Ruby’s well-keeping ancestors.",
+        "air_date": "2022-10-01",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 45,
+        "still_path": "/6TVan3lUQDxqFFboeh6P98nRkNx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3989215,
+        "name": "I Wish the Well Would Let Us Be",
+        "overview": "Ruby receives her toughest wish yet from someone who knows all about the well’s magic. If the wisher is who she thinks it is, granting this wish could mean the end of the wishing well itself.",
+        "air_date": "2022-10-01",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 45,
+        "still_path": "/FaWkhONfReKaIqhwbjuvNYrBHr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4792146,
+        "name": "I Wish I Knew Where It Was",
+        "overview": "A famous bank robbery in Emerald's past becomes the focus of Ruby's latest wish, but the wisher is the last person she would've suspected. After a lifetime of keeping a crushing secret, the wisher worries the past is about to catch up with them.",
+        "air_date": "2023-09-30",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 45,
+        "still_path": "/hvD338M47xUwGYcveTlG2CEoCbF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4792147,
+        "name": "I Wish I Could Stop This Monster",
+        "overview": "A wish expressed in barks instead of words leads Ruby to help a rural veterinarian struggling with a lot more than panicky pets. But she soon realizes the monster he's facing is scarier than she thought.",
+        "air_date": "2023-09-30",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 45,
+        "still_path": "/xOpclJDUBkRXutDuajoeRReRyhD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4792148,
+        "name": "I Wish I Could Rest In Peace",
+        "overview": "The well gives Ruby a wish from beyond the grave from Viole O’Reilly, the Victorian well keeper from her previous visions. This wish is part of All Souls Day, the Irish day of the dead, which means Ruby only has until midnight tomorrow to grant it.",
+        "air_date": "2023-09-30",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 45,
+        "still_path": "/f716GM17rGFTnTs6Z0FR6wMzIxX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4792149,
+        "name": "I Wish He Knew the Whole Story",
+        "overview": "Sam and his mom find themselves on opposite sides of a hot-button community issue. Meanwhile, Ruby receives a wish so vague that it's going to take all her and Mina's legwork even to make a dent in it.",
+        "air_date": "2023-09-30",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 45,
+        "still_path": "/kSqRwVyxG54MZE40r4HwiLbHCNm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4792150,
+        "name": "I Wish He Was Dead",
+        "overview": "After missing an important family event, Ruby is racked with guilt. Worse, she receives a wish too awful to grant! Mina and Sam are ready to take over for her and manage to supply Ruby and her dad with a much-needed bonding opportunity.",
+        "air_date": "2023-09-30",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 45,
+        "still_path": "/mVFzCmHzxsIKqIYmSruhrWpcylF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4792151,
+        "name": "I Wish I Could Feel Love Again",
+        "overview": "Ruby and Sam join forces to help someone who wants to “feel love again”. But after the wisher is discovered, a misunderstanding leads to a possibly disastrous revelation. Now, they must figure out what the wish really means before it’s too late.",
+        "air_date": "2023-09-30",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 45,
+        "still_path": "/2qkKkYYLQPcYUK4NRV9FCTqyiml.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4792153,
+        "name": "I Wish She Was Out of the Way",
+        "overview": "Ruby believes that a wisher wants to get rid of rivals for Daniel's affections– including her mom's memory. Given the growing importance of family in Ruby’s life, that is a step too far! That is unless Ruby is wrong about the intent of the wish.",
+        "air_date": "2023-09-30",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 45,
+        "still_path": "/7C8IeDQKNecjYcFrxBqwHrGHvYL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4792154,
+        "name": "I Wish I Was the Next Well Keeper",
+        "overview": "After struggling to balance wish granting with regular teen life, Ruby’s now ready to rock her next challenge. But when she gets the worst possible wish, will she find a way out? Meanwhile, Seb is onto Mina and the secret she’s keeping from him.",
+        "air_date": "2023-09-30",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 45,
+        "still_path": "/arGFIh8XYLqRiCXAduTw0f1Emjd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5552232,
+        "name": "I wish... I wish... I wish...",
+        "overview": "Ruby returns to Emerald from Ireland with fresh concerns about keeping the well alive. She receives three different visions of wishes to fulfill with the help of Mina and Sam. Meanwhile, Dan and Leah have an awkward reunion--and a new secret.",
+        "air_date": "2024-09-08",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5552233,
+        "name": "I wish I could land a sweet deal",
+        "overview": "Ruby has her hands full with a particularly ambitious wish from powerhouse realtor Amanda \"The Wolf\" Wilczek, which includes working with the most haunted house in Emerald. Meanwhile, Dan helps out the local firehouse, sparking a dream of his own.",
+        "air_date": "2024-09-15",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5552235,
+        "name": "I Wish I Was a Kid Again",
+        "overview": "Ruby and her friends search for a wisher who wants to be a kid again. When they find that it's another kid, they dig deep to find an extra special answer. Dan starts his journey as a probationary volunteer fireman with an unlucky Emerald resident.",
+        "air_date": "2024-09-22",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5552236,
+        "name": "I Wish I Knew What She Was Hiding",
+        "overview": "Ruby's fear of losing the well intensifies when she sees a vision of video footage at the well. She, Mina, and Sam launch an investigation into vintage items to find the videographer. Meanwhile, Dan helps Mrs. Martin look for a newer, safer home.",
+        "air_date": "2024-09-29",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5552237,
+        "name": "Ecnahc Rehtona Dah I Hsiw I",
+        "overview": "Ruby receives a garbled clue from the well that forces her, Mina, and Sam to think in a different direction. Dan runs interference between Amanda and her sudden interest in the magical well.",
+        "air_date": "2024-10-06",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5552238,
+        "name": "I Wish Tom Didn't Ruin Everything",
+        "overview": "With more scrutiny than ever before, Ruby uses her wish to keep the well healthy and secret. Meanwhile, Emerald's Thanksgiving dinner could be ruined if the wish isn't fulfilled in time. Dan and Brea work together to get Wally to join the fun.",
+        "air_date": "2024-10-13",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5552239,
+        "name": "I Wish I Wouldn't Lose",
+        "overview": "The well's clues are the most garbled and blurry yet. Ruby worries that she will lose the well forever. She, Mina, and Sam still work to fulfill the wish and get involved in the world of football. Dan continues to cope with the idea of Ruby leaving.",
+        "air_date": "2024-10-20",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5552240,
+        "name": "I Wish...",
+        "overview": "Ruby hopes that her wish is the next to come out of the well--but is shocked when it's Dan's that comes next. Time is running out for the well as Mrs. Rivers-Snyder asks more questions. A surprise visitor provides answers about the failing well.",
+        "air_date": "2024-10-27",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt15113594:1:1",
         "title": "I Wish He Were Still Here",
+        "released": "2022-02-27",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-02-27T00:00:00.000Z",
         "overview": "Upon moving to a new town with her dad, Ruby discovers a magic well that shows her the wish of a woman in town. Ruby, with the help of her new friends Sam and Mina, works to help reunite the woman's family.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/1/1/w780.jpg",
-        "moviedb_id": 3464081
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j4szc3VMyQIrEbSiNAG1GMiv17.jpg",
+        "runtime": 44
       },
       {
         "id": "tt15113594:1:2",
         "title": "I Wish I Knew Where to Start",
+        "released": "2022-02-27",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-02-27T00:00:01.000Z",
         "overview": "Ruby, Sam, and Mina fulfill the wish of the town librarian, leading them on a treasure hunt to uncover a centuries-old mystery and Emerald’s best-kept secret. Meanwhile, Daniel attempts to fix his old home with help from a new friend.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/1/2/w780.jpg",
-        "moviedb_id": 3493695
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ecL5ns9CD2njMdGufaxXzjYLxJr.jpg",
+        "runtime": 44
       },
       {
         "id": "tt15113594:1:3",
         "title": "I Wish I Could Walk With Her",
+        "released": "2022-02-27",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-02-27T00:00:02.000Z",
         "overview": "Ruby, Sam, and Mina try to fulfill the wish of a local family to save a wedding, and in the process, they learn not to judge a book by its cover. Daniel discovers more revelations about Old Tom's property.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/1/3/w780.jpg",
-        "moviedb_id": 3493696
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rXuyJc5ZCU2GAiYYeAgWi6Bp44W.jpg",
+        "runtime": 44
       },
       {
         "id": "tt15113594:1:4",
         "title": "I Wish She Would Trust Me",
+        "released": "2022-02-27",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-02-27T00:00:03.000Z",
         "overview": "Trust is brought into question when Ruby wonders if she can tell her dad about the magical well. Daniel meets a military friend of his father's who sheds some light on the past.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/1/4/w780.jpg",
-        "moviedb_id": 3538790
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Sv0D6Q9WMIbgYPPShmwoKPIoPy.jpg",
+        "runtime": 44
       },
       {
         "id": "tt15113594:1:5",
         "title": "I Wish I Got the Credit I Deserve",
+        "released": "2022-02-27",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-02-27T00:00:04.000Z",
         "overview": "Ruby, Sam, and Mina help a science camp teacher get the credit she deserves. Daniel investigates Ruby’s good deeds around town.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/1/5/w780.jpg",
-        "moviedb_id": 3538805
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iyfRkJHeZuwVcOqDEPmrZPWZTog.jpg",
+        "runtime": 44
       },
       {
         "id": "tt15113594:1:6",
         "title": "I Wish I Could Stop Pretending",
+        "released": "2022-02-27",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-02-27T00:00:05.000Z",
         "overview": "Ruby, Sam, and Mina learn the importance of telling the truth when they bring a long-kept secret to light. Meanwhile, Daniel and Paula try to win over a developer interested in Emerald who could potentially put the town back in business.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/1/6/w780.jpg",
-        "moviedb_id": 3538816
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7NtPgpsncmjjyV8yqmC9GgAVXQ2.jpg",
+        "runtime": 44
       },
       {
         "id": "tt15113594:1:7",
         "title": "I Wish I Could Have Another Chance",
+        "released": "2022-02-27",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-02-27T00:00:06.000Z",
         "overview": "The Emerald Apple Festival is back and reveals a new, unusual wish for Ruby to fulfill. Daniel and Paula revive the festival’s apple cart race and a longstanding tradition of competition between the Prices and the O’Reillys.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/1/7/w780.jpg",
-        "moviedb_id": 3538823
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x8ETB5MGzKCGvatWF59SuXjre1c.jpg",
+        "runtime": 44
       },
       {
         "id": "tt15113594:1:8",
         "title": "I Wish I Could Meet My Family",
+        "released": "2022-02-27",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-02-27T00:00:07.000Z",
         "overview": "Ruby wrestles with how to solve a wish that hits close to home, involving Sam's desire to meet his biological family. Ruby’s maternal grandparents come to town for a visit.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/1/8/w780.jpg",
-        "moviedb_id": 3538829
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xQK0sFoNxH7YO0XsWqtj44yTJLy.jpg",
+        "runtime": 44
       },
       {
         "id": "tt15113594:1:9",
         "title": "I Wish I Could Get Back at Her",
+        "released": "2022-02-27",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-02-27T00:00:08.000Z",
         "overview": "Development endangers Ruby's wishing well, while Daniel makes a wish of his own. Ruby and Sam learn about the consequences of seeking revenge when they discover a wish regarding two feuding actors.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/1/9/w780.jpg",
-        "moviedb_id": 3538852
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5QHr6MreTBeAZRllIF1uUirVcLw.jpg",
+        "runtime": 44
       },
       {
         "id": "tt15113594:1:10",
         "title": "I Wish We'd Stayed Friends",
+        "released": "2022-02-27",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-02-27T00:00:09.000Z",
         "overview": "Ruby discovers a wish from beyond the grave that needs to be fulfilled. Daniel fights for the preservation of the wishing well, but the development company has other ideas.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/1/10/w780.jpg",
-        "moviedb_id": 3538859
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xXEJ8c8ZadskFslFFtyqsTTKBj5.jpg",
+        "runtime": 44
       },
       {
         "id": "tt15113594:2:1",
         "title": "I Wish Things Could've Turned Out Differently",
+        "released": "2022-09-18",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-09-18T00:00:00.000Z",
         "overview": "After a wishless winter, Ruby struggles to save the well while granting the wish of an enemy of the town. Are these two tricky missions somehow intertwined? Meanwhile, Daniel and Paula plan to delay a construction crew poised to demolish the well.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/2/1/w780.jpg",
-        "moviedb_id": 3989206
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bY4yC3x1h80NALDV2q67hfeg1Ob.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:2:2",
         "title": "I Wish I Could Find Her",
+        "released": "2022-09-18",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-09-18T00:00:01.000Z",
         "overview": "Ruby’s latest wisher hopes to find someone, but figuring out who turns out to be the hardest part of the wish. Meanwhile, Daniel is bombarded by calls from his father who wants Daniel and Ruby to give up the orchard and leave Emerald for good.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/2/2/w780.jpg",
-        "moviedb_id": 3989207
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2hhZGIPzW1MdsgNE7NHXmlklbRk.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:2:3",
         "title": "I Wish I Could Get Away",
+        "released": "2022-09-18",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-09-18T00:00:02.000Z",
         "overview": "As Ruby and her friends tackle a new wish, they run into a strange new problem: the wish appears to be granting itself. Meanwhile, Ruby worries her dad is lonely in Emerald and embarks on a mission to find him some new friends.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/2/3/w780.jpg",
-        "moviedb_id": 3989208
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tqAbl3QpJoLZ8BwMJ2eaKuM0TGM.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:2:4",
         "title": "I Wish We Could Get Back Together",
+        "released": "2022-09-18",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-09-18T00:00:03.000Z",
         "overview": "Ruby receives a musical wish that involves a local celebrity and a broken friendship, while Daniel and Paula organize a benefit concert.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/2/4/w780.jpg",
-        "moviedb_id": 3989209
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uGvfe2R1EoY54KfkT3uwQjFJYmb.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:2:5",
         "title": "I Wish I Could Spend Time With Her",
+        "released": "2022-09-18",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-09-18T00:00:04.000Z",
         "overview": "As Ruby embarks on her newest wish, she rekindles the search for a long-missing Emerald resident. Meanwhile, Daniel’s efforts to bring back the O’Reilly apple tree uncover a brand new mystery.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/2/5/w780.jpg",
-        "moviedb_id": 3989210
+        "thumbnail": "https://image.tmdb.org/t/p/w500/82XEihlPSl3rJJWNbhaJ4atfPvP.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:2:6",
         "title": "I Wish They Would Just Listen",
+        "released": "2022-10-01",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-10-01T00:00:00.000Z",
         "overview": "After the well gives Ruby clues but no wish, Ruby must figure out what that means. Only then can she help a wisher enjoy their wish to travel. Meanwhile, Daniel’s efforts to solve a mystery set off a misunderstanding among Emerald’s residents.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/2/6/w780.jpg",
-        "moviedb_id": 3989211
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lhkT8bIvMybQVCvWuw8QKQnkZsw.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:2:7",
         "title": "I Wish I Had Some Space",
+        "released": "2022-10-01",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-10-01T00:00:01.000Z",
         "overview": "Ruby and her friends struggle to grant the wish of a very intimidating and mysterious wisher. Meanwhile, Ruby and Daniel are both unsure how to handle an important date on the calendar: what would’ve been Summer’s birthday.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/2/7/w780.jpg",
-        "moviedb_id": 3989212
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lmuh4IMSehoZsTYWDsIvsUyujiw.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:2:8",
         "title": "I Wish I Could Get It Back",
+        "released": "2022-10-01",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2022-10-01T00:00:02.000Z",
         "overview": "Ruby and her friends embark on a thrilling and unexpected adventure close to home as they try to recover something precious lost by a wisher. Meanwhile, Ava and Daniel bond over raising teenage daughters.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/2/8/w780.jpg",
-        "moviedb_id": 3989213
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qfRdisxi3ueZHow1wNGLIztaNIU.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:2:9",
         "title": "I Wish I Could Stop Hurting",
+        "released": "2022-10-01",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2022-10-01T00:00:03.000Z",
         "overview": "A confusing wish challenges Ruby with brokering peace after a longstanding family feud. Meanwhile, Daniel and Sam take a journey through the orchard and discover more about Ruby’s well-keeping ancestors.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/2/9/w780.jpg",
-        "moviedb_id": 3989214
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6TVan3lUQDxqFFboeh6P98nRkNx.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:2:10",
         "title": "I Wish the Well Would Let Us Be",
+        "released": "2022-10-01",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2022-10-01T00:00:04.000Z",
         "overview": "Ruby receives her toughest wish yet from someone who knows all about the well’s magic. If the wisher is who she thinks it is, granting this wish could mean the end of the wishing well itself.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/2/10/w780.jpg",
-        "moviedb_id": 3989215
+        "thumbnail": "https://image.tmdb.org/t/p/w500/FaWkhONfReKaIqhwbjuvNYrBHr.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:3:1",
         "title": "I Wish I Knew Where It Was",
+        "released": "2023-09-30",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2023-09-30T00:00:00.000Z",
         "overview": "A famous bank robbery in Emerald's past becomes the focus of Ruby's latest wish, but the wisher is the last person she would've suspected. After a lifetime of keeping a crushing secret, the wisher worries the past is about to catch up with them.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/3/1/w780.jpg",
-        "moviedb_id": 4792146
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hvD338M47xUwGYcveTlG2CEoCbF.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:3:2",
         "title": "I Wish I Could Stop This Monster",
+        "released": "2023-09-30",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2023-09-30T00:00:01.000Z",
         "overview": "A wish expressed in barks instead of words leads Ruby to help a rural veterinarian struggling with a lot more than panicky pets. But she soon realizes the monster he's facing is scarier than she thought.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/3/2/w780.jpg",
-        "moviedb_id": 4792147
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xOpclJDUBkRXutDuajoeRReRyhD.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:3:3",
         "title": "I Wish I Could Rest In Peace",
+        "released": "2023-09-30",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2023-09-30T00:00:02.000Z",
         "overview": "The well gives Ruby a wish from beyond the grave from Viole O’Reilly, the Victorian well keeper from her previous visions. This wish is part of All Souls Day, the Irish day of the dead, which means Ruby only has until midnight tomorrow to grant it.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/3/3/w780.jpg",
-        "moviedb_id": 4792148
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f716GM17rGFTnTs6Z0FR6wMzIxX.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:3:4",
         "title": "I Wish He Knew the Whole Story",
+        "released": "2023-09-30",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2023-09-30T00:00:03.000Z",
         "overview": "Sam and his mom find themselves on opposite sides of a hot-button community issue. Meanwhile, Ruby receives a wish so vague that it's going to take all her and Mina's legwork even to make a dent in it.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/3/4/w780.jpg",
-        "moviedb_id": 4792149
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kSqRwVyxG54MZE40r4HwiLbHCNm.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:3:5",
         "title": "I Wish He Was Dead",
+        "released": "2023-09-30",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2023-09-30T00:00:04.000Z",
         "overview": "After missing an important family event, Ruby is racked with guilt. Worse, she receives a wish too awful to grant! Mina and Sam are ready to take over for her and manage to supply Ruby and her dad with a much-needed bonding opportunity.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/3/5/w780.jpg",
-        "moviedb_id": 4792150
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mVFzCmHzxsIKqIYmSruhrWpcylF.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:3:6",
         "title": "I Wish I Could Feel Love Again",
+        "released": "2023-09-30",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2023-09-30T00:00:05.000Z",
         "overview": "Ruby and Sam join forces to help someone who wants to “feel love again”. But after the wisher is discovered, a misunderstanding leads to a possibly disastrous revelation. Now, they must figure out what the wish really means before it’s too late.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/3/6/w780.jpg",
-        "moviedb_id": 4792151
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2qkKkYYLQPcYUK4NRV9FCTqyiml.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:3:7",
         "title": "I Wish She Was Out of the Way",
+        "released": "2023-09-30",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2023-09-30T00:00:06.000Z",
         "overview": "Ruby believes that a wisher wants to get rid of rivals for Daniel's affections– including her mom's memory. Given the growing importance of family in Ruby’s life, that is a step too far! That is unless Ruby is wrong about the intent of the wish.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/3/7/w780.jpg",
-        "moviedb_id": 4792153
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7C8IeDQKNecjYcFrxBqwHrGHvYL.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:3:8",
         "title": "I Wish I Was the Next Well Keeper",
+        "released": "2023-09-30",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2023-09-30T00:00:07.000Z",
         "overview": "After struggling to balance wish granting with regular teen life, Ruby’s now ready to rock her next challenge. But when she gets the worst possible wish, will she find a way out? Meanwhile, Seb is onto Mina and the secret she’s keeping from him.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/3/8/w780.jpg",
-        "moviedb_id": 4792154
+        "thumbnail": "https://image.tmdb.org/t/p/w500/arGFIh8XYLqRiCXAduTw0f1Emjd.jpg",
+        "runtime": 45
       },
       {
         "id": "tt15113594:4:1",
         "title": "I wish... I wish... I wish...",
+        "released": "2024-09-08",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2024-09-08T00:00:00.000Z",
-        "overview": "Ruby returns to Emerald from Ireland with fresh concerns about keeping the well alive. She receives three different visions of wishes to fulfill with the help of Mina and Sam. Meanwhile, Dan and Leah have an awkward reunion--and a new secret.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/4/1/w780.jpg",
-        "moviedb_id": 5552232
+        "overview": "Ruby returns to Emerald from Ireland with fresh concerns about keeping the well alive. She receives three different visions of wishes to fulfill with the help of Mina and Sam. Meanwhile, Dan and Leah have an awkward reunion--and a new secret."
       },
       {
         "id": "tt15113594:4:2",
         "title": "I wish I could land a sweet deal",
+        "released": "2024-09-15",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2024-09-15T00:00:00.000Z",
-        "overview": "Ruby has her hands full with a particularly ambitious wish from powerhouse realtor Amanda \"The Wolf\" Wilczek, which includes working with the most haunted house in Emerald. Meanwhile, Dan helps out the local firehouse, sparking a dream of his own.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/4/2/w780.jpg",
-        "moviedb_id": 5552233
+        "overview": "Ruby has her hands full with a particularly ambitious wish from powerhouse realtor Amanda \"The Wolf\" Wilczek, which includes working with the most haunted house in Emerald. Meanwhile, Dan helps out the local firehouse, sparking a dream of his own."
       },
       {
         "id": "tt15113594:4:3",
         "title": "I Wish I Was a Kid Again",
+        "released": "2024-09-22",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2024-09-22T00:00:00.000Z",
-        "overview": "Ruby and her friends search for a wisher who wants to be a kid again. When they find that it's another kid, they dig deep to find an extra special answer. Dan starts his journey as a probationary volunteer fireman with an unlucky Emerald resident.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/4/3/w780.jpg",
-        "moviedb_id": 5552235
+        "overview": "Ruby and her friends search for a wisher who wants to be a kid again. When they find that it's another kid, they dig deep to find an extra special answer. Dan starts his journey as a probationary volunteer fireman with an unlucky Emerald resident."
       },
       {
         "id": "tt15113594:4:4",
         "title": "I Wish I Knew What She Was Hiding",
+        "released": "2024-09-29",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2024-09-29T00:00:00.000Z",
-        "overview": "Ruby's fear of losing the well intensifies when she sees a vision of video footage at the well. She, Mina, and Sam launch an investigation into vintage items to find the videographer. Meanwhile, Dan helps Mrs. Martin look for a newer, safer home.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/4/4/w780.jpg",
-        "moviedb_id": 5552236
+        "overview": "Ruby's fear of losing the well intensifies when she sees a vision of video footage at the well. She, Mina, and Sam launch an investigation into vintage items to find the videographer. Meanwhile, Dan helps Mrs. Martin look for a newer, safer home."
       },
       {
         "id": "tt15113594:4:5",
         "title": "Ecnahc Rehtona Dah I Hsiw I",
+        "released": "2024-10-06",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2024-10-06T00:00:00.000Z",
-        "overview": "Ruby receives a garbled clue from the well that forces her, Mina, and Sam to think in a different direction. Dan runs interference between Amanda and her sudden interest in the magical well.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/4/5/w780.jpg",
-        "moviedb_id": 5552237
+        "overview": "Ruby receives a garbled clue from the well that forces her, Mina, and Sam to think in a different direction. Dan runs interference between Amanda and her sudden interest in the magical well."
       },
       {
         "id": "tt15113594:4:6",
         "title": "I Wish Tom Didn't Ruin Everything",
+        "released": "2024-10-13",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2024-10-13T00:00:00.000Z",
-        "overview": "With more scrutiny than ever before, Ruby uses her wish to keep the well healthy and secret. Meanwhile, Emerald's Thanksgiving dinner could be ruined if the wish isn't fulfilled in time. Dan and Brea work together to get Wally to join the fun.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/4/6/w780.jpg",
-        "moviedb_id": 5552238
+        "overview": "With more scrutiny than ever before, Ruby uses her wish to keep the well healthy and secret. Meanwhile, Emerald's Thanksgiving dinner could be ruined if the wish isn't fulfilled in time. Dan and Brea work together to get Wally to join the fun."
       },
       {
         "id": "tt15113594:4:7",
         "title": "I Wish I Wouldn't Lose",
+        "released": "2024-10-20",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2024-10-20T00:00:00.000Z",
-        "overview": "The well's clues are the most garbled and blurry yet. Ruby worries that she will lose the well forever. She, Mina, and Sam still work to fulfill the wish and get involved in the world of football. Dan continues to cope with the idea of Ruby leaving.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/4/7/w780.jpg",
-        "moviedb_id": 5552239
+        "overview": "The well's clues are the most garbled and blurry yet. Ruby worries that she will lose the well forever. She, Mina, and Sam still work to fulfill the wish and get involved in the world of football. Dan continues to cope with the idea of Ruby leaving."
       },
       {
         "id": "tt15113594:4:8",
         "title": "I Wish...",
+        "released": "2024-10-27",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2024-10-27T00:00:00.000Z",
-        "overview": "Ruby hopes that her wish is the next to come out of the well--but is shocked when it's Dan's that comes next. Time is running out for the well as Mrs. Rivers-Snyder asks more questions. A surprise visitor provides answers about the failing well.",
-        "thumbnail": "https://episodes.metahub.space/tt15113594/4/8/w780.jpg",
-        "moviedb_id": 5552240
+        "overview": "Ruby hopes that her wish is the next to come out of the well--but is shocked when it's Dan's that comes next. Time is running out for the well as Mrs. Rivers-Snyder asks more questions. A surprise visitor provides answers about the failing well."
       }
     ]
   }

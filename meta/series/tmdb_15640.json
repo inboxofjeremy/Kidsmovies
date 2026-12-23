@@ -16,6 +16,96 @@
     "imdb_id": null,
     "imdb": null,
     "tmdb_id": "15640",
-    "tvdb_id": "70472"
+    "tvdb_id": "70472",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1968-11-09",
+        "episode_count": 4,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 540716,
+        "name": "The Tiny Sea",
+        "overview": "",
+        "air_date": "1968-11-09",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 540717,
+        "name": "The Dangerous Desert",
+        "overview": "",
+        "air_date": "1968-11-23",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 540718,
+        "name": "The Backyard Jungle",
+        "overview": "",
+        "air_date": "1968-12-07",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 540719,
+        "name": "Exploring an Ant Colony",
+        "overview": "",
+        "air_date": "1968-12-21",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
+    "videos": [
+      {
+        "id": "tmdb:15640:1:1",
+        "title": "The Tiny Sea",
+        "released": "1968-11-09",
+        "season": 1,
+        "episode": 1,
+        "runtime": 5
+      },
+      {
+        "id": "tmdb:15640:1:2",
+        "title": "The Dangerous Desert",
+        "released": "1968-11-23",
+        "season": 1,
+        "episode": 2,
+        "runtime": 5
+      },
+      {
+        "id": "tmdb:15640:1:3",
+        "title": "The Backyard Jungle",
+        "released": "1968-12-07",
+        "season": 1,
+        "episode": 3,
+        "runtime": 5
+      },
+      {
+        "id": "tmdb:15640:1:4",
+        "title": "Exploring an Ant Colony",
+        "released": "1968-12-21",
+        "season": 1,
+        "episode": 4,
+        "runtime": 5
+      }
+    ]
   }
 }

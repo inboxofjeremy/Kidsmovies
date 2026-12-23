@@ -17,743 +17,1442 @@
     "imdb": "tt20674124",
     "tmdb_id": "202998",
     "tvdb_id": "420658",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2023-03-27",
+        "episode_count": 12,
+        "poster_path": "/1r08en75HpCYCxoUnQQWZW1RFvX.jpg"
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Set during the High Republic era and the prime of the Jedi Order, follow Jedi younglings as they study the ways of the Force, explore the galaxy, help citizens and creatures in need, and learn valuable skills needed to become Jedi along the way.",
+        "air_date": "2023-05-04",
+        "episode_count": 25,
+        "poster_path": "/oqTS9LOmp8ibRY1nsjBjP660mCb.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2024-08-14",
+        "episode_count": 23,
+        "poster_path": "/hWydZFPESXxrFYNwwIzZwMKJN0g.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2025-12-08",
+        "episode_count": 7,
+        "poster_path": "/4xhXfT6Ht5na7ExChq5tWFUciAV.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4423760,
+        "name": "Meet the Young Jedi",
+        "overview": "Kai, Lys, and Nubs work together to battle a training droid at the Jedi Temple on Tenoo.",
+        "air_date": "2023-03-27",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 5,
+        "still_path": "/6pSy4xyG73AxGLLNPAVtj8RFBUh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4423761,
+        "name": "Lys' Creature Caper",
+        "overview": "Lys follows the clues to retrieve an adorable creature running amok through the Jedi Temple.",
+        "air_date": "2023-03-27",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": 5,
+        "still_path": "/xuT7mc3kKACgedBd5u9wme5lXJa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4423762,
+        "name": "Kai's Daring Droid Rescue",
+        "overview": "When her droid RJ-83 is in trouble, Nash calls on Kai to help rescue him.",
+        "air_date": "2023-03-27",
+        "season_number": 0,
+        "episode_number": 3,
+        "runtime": 6,
+        "still_path": "/dEAx5or9B9XummEjzV4coUAglhP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4423763,
+        "name": "Nubs and the Flower Fiasco",
+        "overview": "While on a mission to get a special flower, nature-lover Nubs uses some high-flying heroics to avoid a creature who also wants it.",
+        "air_date": "2023-04-03",
+        "season_number": 0,
+        "episode_number": 4,
+        "runtime": 5,
+        "still_path": "/wKVGRFZoHGKjOQJQlyTZH0qE8eW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4423764,
+        "name": "Nash's Firehawk Frenzy",
+        "overview": "Aboard Nash’s starship, The Crimson Firehawk, the young Jedi must evade Taborr’s ship.",
+        "air_date": "2023-04-17",
+        "season_number": 0,
+        "episode_number": 5,
+        "runtime": 6,
+        "still_path": "/li6jFw1ARY6maJY4X9nbXEloLW1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4423765,
+        "name": "Taborr's Pirate Showdown",
+        "overview": "hen Taborr and his band of pirates pillage the Kublop Springs marketplace, Kai, Lys, and Nubs spring into action to stop them.",
+        "air_date": "2023-04-24",
+        "season_number": 0,
+        "episode_number": 6,
+        "runtime": 5,
+        "still_path": "/ktEC4vUep6XAJCtx7UNlyAaO5l3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5511266,
+        "name": "Firehawk Rescue",
+        "overview": "The Jedi must stop pirates from stealing a ship.",
+        "air_date": "2024-08-02",
+        "season_number": 0,
+        "episode_number": 7,
+        "runtime": 6,
+        "still_path": "/nRrCScPWZjR53hakd3EFYShCmLT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5511267,
+        "name": "Skyring Soaring",
+        "overview": "Kai flies through a challenging obstacle course.",
+        "air_date": "2024-08-02",
+        "season_number": 0,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": "/8IRgWGZCrFQ9SJnKaDb4DM1vn7h.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5511268,
+        "name": "A Droid's Mission",
+        "overview": "Droids RJ-83 and R0-M1 team up to find a rare part.",
+        "air_date": "2024-08-02",
+        "season_number": 0,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": "/lR8SkTAGN9yWQ7Ask9ovmSXy60D.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5511269,
+        "name": "Younglings in the Wild",
+        "overview": "Lys leads younglings on a wilderness adventure.",
+        "air_date": "2024-08-02",
+        "season_number": 0,
+        "episode_number": 10,
+        "runtime": 6,
+        "still_path": "/wcG8RAfPwJcjjuWS9HiDLZEb5VG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5511270,
+        "name": "Junkyard Joust",
+        "overview": "Kai and Taborr face off in Marlaa’s junkyard.",
+        "air_date": "2024-08-02",
+        "season_number": 0,
+        "episode_number": 11,
+        "runtime": 6,
+        "still_path": "/ulm9CimONCzCIqTrrAswMD2rx7t.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5511271,
+        "name": "Nubs-tacle Course",
+        "overview": "Nubs tries to stay calm during a training exercise.",
+        "air_date": "2024-08-02",
+        "season_number": 0,
+        "episode_number": 12,
+        "runtime": 7,
+        "still_path": "/tkR0y5HcmyFFUfUI2KthVcHyClU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4224148,
+        "name": "The Young Jedi / Yoda's Mission",
+        "overview": "Jedi younglings Kai, Lys, and Nubs go on their first adventure. Yoda gives the younglings a mission.",
+        "air_date": "2023-05-04",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 27,
+        "still_path": "/gRdrRpigydH9dw1dP4viA2bSOOI.jpg",
+        "vote_average": 3.667
+      },
+      {
+        "id": 4382284,
+        "name": "Nash's Race Day / The Lost Jedi Ship",
+        "overview": "Nash's Jedi friends help her compete in a race. The young Jedi find a long-lost Jedi ship.",
+        "air_date": "2023-05-04",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 27,
+        "still_path": "/l2fWF8wXNr02uMhJ5hB4xSOs4ye.jpg",
+        "vote_average": 3.6
+      },
+      {
+        "id": 4382287,
+        "name": "Get Well Nubs / The Junk Giant",
+        "overview": "Kai and Lys seek out a cure for Nubs' illness. The young Jedi set out to catch a thief.",
+        "air_date": "2023-05-04",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 27,
+        "still_path": "/qacXxdVGMtxywJ97ip9ekwteXc9.jpg",
+        "vote_average": 3.6
+      },
+      {
+        "id": 4382289,
+        "name": "Lys and the Snowy Mountain Rescue / Attack of the Training Droids",
+        "overview": "The younglings help wrangle creatures. Kai causes problems when he attempts to program droids to clean the temple.",
+        "air_date": "2023-05-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 27,
+        "still_path": "/oeTQ2Dwq16UiOrjtEP8sPKZlEFC.jpg",
+        "vote_average": 3.6
+      },
+      {
+        "id": 4382292,
+        "name": "The Jellyfruit Pursuit / Creature Safari",
+        "overview": "Nash and the young Jedi pursue stolen jellyfruit. The younglings discover a bird-like creature.",
+        "air_date": "2023-05-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 27,
+        "still_path": "/q5mZ0dHobV3gnZ4IF18LLyzWIfj.jpg",
+        "vote_average": 3.6
+      },
+      {
+        "id": 4411676,
+        "name": "Squadron / Forest Defenders",
+        "overview": "The Jedi put their flying skills to the test. Kai and friends defend the forest creatures' homes.",
+        "air_date": "2023-05-04",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 27,
+        "still_path": "/3h5Mv4ELKpqYFXSAChx7htAhWrL.jpg",
+        "vote_average": 4.2
+      },
+      {
+        "id": 4411688,
+        "name": "The Jedi and the Thief / The Missing Kibbin",
+        "overview": "Kai and Master Zia must get back her stolen ship. The young Jedi help a bounty hunter find a lost pet.",
+        "air_date": "2023-05-04",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 27,
+        "still_path": "/oNzW8r7UePy2FhwX1ojd4PNYMKH.jpg",
+        "vote_average": 3.7
+      },
+      {
+        "id": 4581875,
+        "name": "The Girl and Her Gargantua / The Show Must Go On",
+        "overview": "The younglings track an escaped creature. Nash's Jedi friends help reunite her favorite band.",
+        "air_date": "2023-08-02",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 27,
+        "still_path": "/lPv4114i0roC187ivFvu6u2Tooj.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 4581878,
+        "name": "The Princess and the Jedi / Kai's Bad Day",
+        "overview": "Nash and the young Jedi transport a princess. Kai's bad day worsens when a simple mission goes awry.",
+        "air_date": "2023-08-02",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 27,
+        "still_path": "/hXET1eYEIouHALFw6gzGuyVqer.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 4581881,
+        "name": "Visitor's Day / The Growing Green Danger",
+        "overview": "Jedi track down artifacts stolen from the town fair. Nubs plants a seed that grows out of control.",
+        "air_date": "2023-08-02",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 27,
+        "still_path": "/tLj1pZ7K14d80BBwvvmD4PotfgO.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 4581884,
+        "name": "The Ganguls / Bad Eggs",
+        "overview": "Nash's Jedi friends set out to find her missing speeder. Hap's kitchen is overrun by creatures.",
+        "air_date": "2023-08-02",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 27,
+        "still_path": "/1muAWeCrTRXXcrsT63NLKuwYs0Q.jpg",
+        "vote_average": 3.7
+      },
+      {
+        "id": 4581886,
+        "name": "Off the Rails / The Thieves of Tharnaka",
+        "overview": "Kai and the Jedi must stop Taborr's train heist. The Jedi set out to recover a mysterious artifact.",
+        "air_date": "2023-08-02",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 27,
+        "still_path": "/1lJjG9U0Dt5b0EbZjtNc13rCK7D.jpg",
+        "vote_average": 3.7
+      },
+      {
+        "id": 4581889,
+        "name": "Tree Troubles / Big Brother's Bounty",
+        "overview": "Nubs and the Jedi protect his favorite tree. The Jedi help a young bounty hunter find her brother.",
+        "air_date": "2023-08-02",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 27,
+        "still_path": "/llocDDd46wXavUXQxyE7XQq1DA4.jpg",
+        "vote_average": 3.7
+      },
+      {
+        "id": 4905808,
+        "name": "Charhound Chase / Creature Comforts",
+        "overview": "Kai helps Bell find his runaway charhound. Lys gets attached to a lost wild creature.",
+        "air_date": "2023-11-08",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 27,
+        "still_path": "/vEM4bsjNyFexGEvGWs8s62tD6dE.jpg",
+        "vote_average": 3.7
+      },
+      {
+        "id": 4905810,
+        "name": "An Adventure with Yoda / The Talon Takeover",
+        "overview": "Yoda teams up with the young Jedi to stop pirates. The Jedi must rescue Taborr from the Ganguls.",
+        "air_date": "2023-11-08",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 27,
+        "still_path": "/1UTYaIVNwl3oVAz4DU1nAph3T10.jpg",
+        "vote_average": 3.7
+      },
+      {
+        "id": 4905812,
+        "name": "Mystery of the Opal Cave / Clash",
+        "overview": "The young Jedi investigate a haunted cave. Kai and rival Jedi Djovi team up for a mission.",
+        "air_date": "2023-11-08",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 27,
+        "still_path": "/pOFXd1f7IqdHVtN2zcKzKDVkwhf.jpg",
+        "vote_average": 3.7
+      },
+      {
+        "id": 4905815,
+        "name": "Stuck in the Muck / Junkyard Sleepover",
+        "overview": "The Jedi respond to a distress call. The younglings investigate odd noises in the junkyard.",
+        "air_date": "2023-11-08",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 27,
+        "still_path": "/8jTo0aDdtYripQ2MkKBOGf81AWy.jpg",
+        "vote_average": 3.7
+      },
+      {
+        "id": 4905817,
+        "name": "The Great Leaf Glide / The Harvest Feast",
+        "overview": "The young Jedi learn how to sky surf. Kai and his friends help a family unite for a feast.",
+        "air_date": "2023-11-08",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 27,
+        "still_path": "/63nEpvYBzOOqltmUCc5URMyVrxO.jpg",
+        "vote_average": 3.7
+      },
+      {
+        "id": 4905820,
+        "name": "Life Day / Raxlo Strikes Back",
+        "overview": "The Jedi help a Wookiee prepare for Life Day. The younglings protect wellagrin eggs from Raxlo.",
+        "air_date": "2023-11-08",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 27,
+        "still_path": "/zBPC2miFkhjikK0GrrDCsUkTwzB.jpg",
+        "vote_average": 3.7
+      },
+      {
+        "id": 5142136,
+        "name": "Aftershock / Feather Frenzy",
+        "overview": "Jedi help a prince. Creatures take over Nash's garage.",
+        "air_date": "2024-02-14",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 27,
+        "still_path": "/68g6NeE2JY9uL3VS4FaqfiFzvru.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 5142138,
+        "name": "Best Friends / Happy Trails, Nubs",
+        "overview": "Kai and Nubs team up. Nubs is captured by the Ganguls.",
+        "air_date": "2024-02-14",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 27,
+        "still_path": "/6lgEWq11BO81ELs4X7bHaahqBfH.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 5142140,
+        "name": "The Tale of Short Spire / The Team Up",
+        "overview": "Jedi help on Batuu. Taborr and the Jedi work together.",
+        "air_date": "2024-02-14",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 27,
+        "still_path": "/5vXopBVkWqFQhwe9GHqoZeUATSE.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 5142142,
+        "name": "The Caves of Batuu / Finders Keepers",
+        "overview": "Kai explores a mystic cave. The Jedi help a scrapper.",
+        "air_date": "2024-02-14",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 27,
+        "still_path": "/6oK1bzKiTqtExGnvfrgJaiwpIwy.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 5142144,
+        "name": "The Starship Show / Nash's Super Busy Day",
+        "overview": "Draiven steals a ship. Kai offers to help a busy Nash.",
+        "air_date": "2024-02-14",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 27,
+        "still_path": "/3UgxZ0KYz0MekBaaoqnlCuh7p6y.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 5142147,
+        "name": "The Prince and the Pirate",
+        "overview": "The Jedi must stop Taborr's plans on Starlight Beacon.",
+        "air_date": "2024-02-14",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 27,
+        "still_path": "/1Tc9hPksVGcFBo3bCjcf0FeHpjb.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 5409786,
+        "name": "Heroes and Hotshots / A Jedi or a Pirate",
+        "overview": "A new Padawan arrives on Tenoo. Kai helps a youngling.",
+        "air_date": "2024-08-14",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 27,
+        "still_path": "/bzzn4krnd6KgjukZDqnQLH9IPUJ.jpg",
+        "vote_average": 3.4
+      },
+      {
+        "id": 5503077,
+        "name": "The Rustler Roundup / A New Discovery",
+        "overview": "Kai rounds up nerfs. Lys tracks a rare creature.",
+        "air_date": "2024-08-14",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 26,
+        "still_path": "/9Q2CbinMJCelHxiurqx3a0W6Zud.jpg",
+        "vote_average": 3.2
+      },
+      {
+        "id": 5503078,
+        "name": "A Pirate's Pet / The Secret Ship",
+        "overview": "Taborr traps a creature. Nash flies in Inaya's ship.",
+        "air_date": "2024-08-14",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 27,
+        "still_path": "/t5Gf7uB134O7ioaSf6Q3EAW8h6h.jpg",
+        "vote_average": 3.4
+      },
+      {
+        "id": 5503079,
+        "name": "Nubs's Big Mistake / The Jedi Rescue",
+        "overview": "Yoda joins Nubs on a mission. Wes is captured.",
+        "air_date": "2024-08-14",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 27,
+        "still_path": "/bSZc37cLpZp351LmgKywmk0IfSC.jpg",
+        "vote_average": 3.4
+      },
+      {
+        "id": 5503080,
+        "name": "The Terror of Tenoo / The Prince of Masks",
+        "overview": "A pirate ship is discovered. Cyrus' village needs help.",
+        "air_date": "2024-08-14",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 27,
+        "still_path": "/1A31bgZ9izBhgWcaPXPMLb1DHCj.jpg",
+        "vote_average": 3.4
+      },
+      {
+        "id": 5515733,
+        "name": "Battle for the Band / Uprooted",
+        "overview": "Hap joins a Jedi mission. Nubs searches for a plant.",
+        "air_date": "2024-08-14",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 27,
+        "still_path": "/44TIajEt0un521HzI5pDICBc6V5.jpg",
+        "vote_average": 3.4
+      },
+      {
+        "id": 5530085,
+        "name": "Mine and Ours / The Andraven Circuit",
+        "overview": "The Jedi save a party. A Jedi friend needs help.",
+        "air_date": "2024-08-14",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 27,
+        "still_path": "/nVVsKclydwJ3HgWQjm0EtO1Go6.jpg",
+        "vote_average": 3.2
+      },
+      {
+        "id": 5530086,
+        "name": "The Great Gomgourd Quest / A Sticky Situation",
+        "overview": "Nubs recovers a stolen harvest. Kai must face a fear.",
+        "air_date": "2024-08-14",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 26,
+        "still_path": "/faQ6eD7ODuOXvD0RPepdOPPjcZv.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 5530087,
+        "name": "The Missing Life Day Feast / The Lost Treasure of Tenoo",
+        "overview": "The Jedi save Life Day. Kai and Djovi face Blackbolt.",
+        "air_date": "2024-08-14",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 27,
+        "still_path": "/AjE2Xu1G9Q4NnI1zq0PUrLicAS.jpg",
+        "vote_average": 3.8
+      },
+      {
+        "id": 5530088,
+        "name": "The Wild Aklyrr / Lys' Lost Lightsaber",
+        "overview": "The Jedi help their friend. Lys' lightsaber is stolen.",
+        "air_date": "2024-08-14",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 27,
+        "still_path": "/mOIjhgKm0TLC3k4aEahLMWxQ9Ni.jpg",
+        "vote_average": 3.8
+      },
+      {
+        "id": 5530089,
+        "name": "Tower Run / The Jumping Jetpack",
+        "overview": "The Jedi escape Yarrum Tower. Maz Kanata visits Tenoo.",
+        "air_date": "2024-08-14",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 27,
+        "still_path": "/y3iG2uOUwSStTaVE3HMvIXCRPkr.jpg",
+        "vote_average": 3.8
+      },
+      {
+        "id": 5968084,
+        "name": "Unmasked",
+        "overview": "The Jedi help Cyrus defend his home against pirates.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 26,
+        "still_path": "/lCYoefgaVXbdiMI8ZUpDNVOW0B3.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 5968085,
+        "name": "Just Like Wes / Raxlo to the Rescue",
+        "overview": "Pirates disrupt a mission. Raxlo’s harvester is taken.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 27,
+        "still_path": "/z9hE8PsauH2EOxYQf7ykiz5MxOL.jpg",
+        "vote_average": 2
+      },
+      {
+        "id": 5968086,
+        "name": "The Helpful Harvester / Little Lost Droid",
+        "overview": "Raxlo helps with a rescue. The Jedi look for a droid.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 26,
+        "still_path": "/qnc0IQLGm5STA32MEsjMtgebTNO.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 5968087,
+        "name": "Tenoo's Fastest / Home Sweet Temple",
+        "overview": "Nash helps a racer. Kai must team up with a thief.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 26,
+        "still_path": "/ixoRTMz6zoubUWSuYi2ipG7iKDu.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 6037550,
+        "name": "The Firehawk Feud / The Chop Shop Calamity",
+        "overview": "Lys helps a foe. Nash and the droids recover a part.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 26,
+        "still_path": "/f88sg0fABnhRnJezWMOkpbxDaxk.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 6037562,
+        "name": "Big Pooba Problems / Best Bounty Buddies",
+        "overview": "Nubs meets an adult Pooba. Bounty hunters team up.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 26,
+        "still_path": "/a2YMTjquqLBzMm4IeXnboxewKwT.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 6037573,
+        "name": "The Rainy Day Beast / Upgraded",
+        "overview": "The Jedi search for a creature. Kai must stop a thief.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 26,
+        "still_path": "/iP7kUGcjSZ9nYnCfcYTiyLVizC3.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6037585,
+        "name": "Journey to the Bracca Badlands / The Search for the Missing Dunnels",
+        "overview": "Jedi aid in a search. Lys wrangles escaped creatures.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 26,
+        "still_path": "/sgV77lh8iWFC0hYC0GvYV0h50JJ.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 6037725,
+        "name": "The Spaceport Setback / The Mission Mixup",
+        "overview": "Kai’s calm day goes awry. The Jedi have two missions.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 26,
+        "still_path": "/rWYANzHzKPAsabTnrGSrDOuzKxR.jpg",
+        "vote_average": 3
+      },
+      {
+        "id": 6058883,
+        "name": "Yoda Rescue / Fossil Hunt",
+        "overview": "The young Jedi rescue Yoda. Kai protects a fossil.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 26,
+        "still_path": "/eb26T07CN1qdQceHL9vGv2zn3lw.jpg",
+        "vote_average": 2
+      },
+      {
+        "id": 6058884,
+        "name": "A Mission to Remember / The Bounty Hunter and the Thief",
+        "overview": "The Jedi help a droid. An odd partnership is formed.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 26,
+        "still_path": "/w4fuI3UUWMKxYwWY6R8ItxgqGox.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 6058885,
+        "name": "The Battle of Tenoo",
+        "overview": "When pirates invade Tenoo, the Jedi fight back.",
+        "air_date": "2025-03-19",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 27,
+        "still_path": "/7i2pejukBqQeFUaPenobJO3ecna.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 6693707,
+        "name": "The New Droid Friends / Batuu Bonanza",
+        "overview": "The Jedi recover a stolen part from a troublemaking droidsmith; Kai loses a package on Batuu.",
+        "air_date": "2025-12-08",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 26,
+        "still_path": null,
+        "vote_average": 3
+      },
+      {
+        "id": 6693708,
+        "name": "Music Mayhem / The Night Lights of Tenoo",
+        "overview": "The Jedi save a concert from a troublemaking Rek; a camping trip to see nightlights goes awry.",
+        "air_date": "2025-12-08",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 26,
+        "still_path": null,
+        "vote_average": 2
+      },
+      {
+        "id": 6693709,
+        "name": "Journey to the Bottom of Naboo / Speeder Surprise",
+        "overview": "The Jedi go underwater to recover a lost artifact. Kai helps a cub get back to his family.",
+        "air_date": "2025-12-08",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 2
+      },
+      {
+        "id": 6693710,
+        "name": "Scrapping for a Song / Bell and the Band",
+        "overview": "The Jedi help Nash find her mom a birthday gift; Bell and Kai use music to save pets.",
+        "air_date": "2025-12-08",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 26,
+        "still_path": null,
+        "vote_average": 3
+      },
+      {
+        "id": 6693711,
+        "name": "To Do Good / Nubs and the Bumbling Bandits",
+        "overview": "Captured by Rek, Taborr asks the Jedi for help; Nubs chases bandits who stole from their ship.",
+        "air_date": "2025-12-08",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 26,
+        "still_path": null,
+        "vote_average": 4
+      },
+      {
+        "id": 6706027,
+        "name": "Apexx Awakens / Harvester Madness",
+        "overview": "Rek builds a new droid to stop the Jedi. Raxlo's old harvester falls into the hands of a foe.",
+        "air_date": "2025-12-08",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 26,
+        "still_path": null,
+        "vote_average": 4
+      },
+      {
+        "id": 6706028,
+        "name": "Making Friends",
+        "overview": "When their festival is threatened, the Jedi team up with Rek to stop Apexx and his droid army.",
+        "air_date": "2025-12-08",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 26,
+        "still_path": null,
+        "vote_average": 5
+      }
+    ],
     "videos": [
       {
         "id": "tt20674124:0:1",
         "title": "Meet the Young Jedi",
+        "released": "2023-03-27",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2023-03-27T00:00:00.000Z",
         "overview": "Kai, Lys, and Nubs work together to battle a training droid at the Jedi Temple on Tenoo.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/1/w780.jpg",
-        "moviedb_id": 4423760
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6pSy4xyG73AxGLLNPAVtj8RFBUh.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20674124:0:2",
         "title": "Lys' Creature Caper",
+        "released": "2023-03-27",
         "season": 0,
         "episode": 2,
-        "number": 2,
-        "released": "2023-03-27T00:00:01.000Z",
         "overview": "Lys follows the clues to retrieve an adorable creature running amok through the Jedi Temple.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/2/w780.jpg",
-        "moviedb_id": 4423761
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xuT7mc3kKACgedBd5u9wme5lXJa.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20674124:0:3",
         "title": "Kai's Daring Droid Rescue",
+        "released": "2023-03-27",
         "season": 0,
         "episode": 3,
-        "number": 3,
-        "released": "2023-03-27T00:00:02.000Z",
         "overview": "When her droid RJ-83 is in trouble, Nash calls on Kai to help rescue him.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/3/w780.jpg",
-        "moviedb_id": 4423762
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dEAx5or9B9XummEjzV4coUAglhP.jpg",
+        "runtime": 6
       },
       {
         "id": "tt20674124:0:4",
         "title": "Nubs and the Flower Fiasco",
+        "released": "2023-04-03",
         "season": 0,
         "episode": 4,
-        "number": 4,
-        "released": "2023-04-03T00:00:00.000Z",
         "overview": "While on a mission to get a special flower, nature-lover Nubs uses some high-flying heroics to avoid a creature who also wants it.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/4/w780.jpg",
-        "moviedb_id": 4423763
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wKVGRFZoHGKjOQJQlyTZH0qE8eW.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20674124:0:5",
         "title": "Nash's Firehawk Frenzy",
+        "released": "2023-04-17",
         "season": 0,
         "episode": 5,
-        "number": 5,
-        "released": "2023-04-17T00:00:00.000Z",
         "overview": "Aboard Nash’s starship, The Crimson Firehawk, the young Jedi must evade Taborr’s ship.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/5/w780.jpg",
-        "moviedb_id": 4423764
+        "thumbnail": "https://image.tmdb.org/t/p/w500/li6jFw1ARY6maJY4X9nbXEloLW1.jpg",
+        "runtime": 6
       },
       {
         "id": "tt20674124:0:6",
         "title": "Taborr's Pirate Showdown",
+        "released": "2023-04-24",
         "season": 0,
         "episode": 6,
-        "number": 6,
-        "released": "2023-04-24T00:00:00.000Z",
         "overview": "hen Taborr and his band of pirates pillage the Kublop Springs marketplace, Kai, Lys, and Nubs spring into action to stop them.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/6/w780.jpg",
-        "moviedb_id": 4423765
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ktEC4vUep6XAJCtx7UNlyAaO5l3.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20674124:0:7",
         "title": "Firehawk Rescue",
+        "released": "2024-08-02",
         "season": 0,
         "episode": 7,
-        "number": 7,
-        "released": "2024-08-02T00:00:00.000Z",
         "overview": "The Jedi must stop pirates from stealing a ship.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/7/w780.jpg",
-        "moviedb_id": 5511266
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nRrCScPWZjR53hakd3EFYShCmLT.jpg",
+        "runtime": 6
       },
       {
         "id": "tt20674124:0:8",
         "title": "Skyring Soaring",
+        "released": "2024-08-02",
         "season": 0,
         "episode": 8,
-        "number": 8,
-        "released": "2024-08-02T00:00:01.000Z",
         "overview": "Kai flies through a challenging obstacle course.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/8/w780.jpg",
-        "moviedb_id": 5511267
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8IRgWGZCrFQ9SJnKaDb4DM1vn7h.jpg",
+        "runtime": 7
       },
       {
         "id": "tt20674124:0:9",
         "title": "A Droid's Mission",
+        "released": "2024-08-02",
         "season": 0,
         "episode": 9,
-        "number": 9,
-        "released": "2024-08-02T00:00:02.000Z",
         "overview": "Droids RJ-83 and R0-M1 team up to find a rare part.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/9/w780.jpg",
-        "moviedb_id": 5511268
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lR8SkTAGN9yWQ7Ask9ovmSXy60D.jpg",
+        "runtime": 7
       },
       {
         "id": "tt20674124:0:10",
         "title": "Younglings in the Wild",
+        "released": "2024-08-02",
         "season": 0,
         "episode": 10,
-        "number": 10,
-        "released": "2024-08-02T00:00:03.000Z",
         "overview": "Lys leads younglings on a wilderness adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/10/w780.jpg",
-        "moviedb_id": 5511269
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wcG8RAfPwJcjjuWS9HiDLZEb5VG.jpg",
+        "runtime": 6
       },
       {
         "id": "tt20674124:0:11",
         "title": "Junkyard Joust",
+        "released": "2024-08-02",
         "season": 0,
         "episode": 11,
-        "number": 11,
-        "released": "2024-08-02T00:00:04.000Z",
         "overview": "Kai and Taborr face off in Marlaa’s junkyard.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/11/w780.jpg",
-        "moviedb_id": 5511270
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ulm9CimONCzCIqTrrAswMD2rx7t.jpg",
+        "runtime": 6
       },
       {
         "id": "tt20674124:0:12",
         "title": "Nubs-tacle Course",
+        "released": "2024-08-02",
         "season": 0,
         "episode": 12,
-        "number": 12,
-        "released": "2024-08-02T00:00:05.000Z",
         "overview": "Nubs tries to stay calm during a training exercise.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/0/12/w780.jpg",
-        "moviedb_id": 5511271
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tkR0y5HcmyFFUfUI2KthVcHyClU.jpg",
+        "runtime": 7
       },
       {
         "id": "tt20674124:1:1",
         "title": "The Young Jedi / Yoda's Mission",
+        "released": "2023-05-04",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-05-04T00:00:00.000Z",
         "overview": "Jedi younglings Kai, Lys, and Nubs go on their first adventure. Yoda gives the younglings a mission.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/1/w780.jpg",
-        "moviedb_id": 4224148
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gRdrRpigydH9dw1dP4viA2bSOOI.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:2",
         "title": "Nash's Race Day / The Lost Jedi Ship",
+        "released": "2023-05-04",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2023-05-04T00:00:01.000Z",
         "overview": "Nash's Jedi friends help her compete in a race. The young Jedi find a long-lost Jedi ship.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/2/w780.jpg",
-        "moviedb_id": 4382284
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l2fWF8wXNr02uMhJ5hB4xSOs4ye.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:3",
         "title": "Get Well Nubs / The Junk Giant",
+        "released": "2023-05-04",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2023-05-04T00:00:02.000Z",
         "overview": "Kai and Lys seek out a cure for Nubs' illness. The young Jedi set out to catch a thief.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/3/w780.jpg",
-        "moviedb_id": 4382287
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qacXxdVGMtxywJ97ip9ekwteXc9.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:4",
         "title": "Lys and the Snowy Mountain Rescue / Attack of the Training Droids",
+        "released": "2023-05-04",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2023-05-04T00:00:03.000Z",
         "overview": "The younglings help wrangle creatures. Kai causes problems when he attempts to program droids to clean the temple.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/4/w780.jpg",
-        "moviedb_id": 4382289
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oeTQ2Dwq16UiOrjtEP8sPKZlEFC.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:5",
         "title": "The Jellyfruit Pursuit / Creature Safari",
+        "released": "2023-05-04",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2023-05-04T00:00:04.000Z",
         "overview": "Nash and the young Jedi pursue stolen jellyfruit. The younglings discover a bird-like creature.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/5/w780.jpg",
-        "moviedb_id": 4382292
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q5mZ0dHobV3gnZ4IF18LLyzWIfj.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:6",
         "title": "Squadron / Forest Defenders",
+        "released": "2023-05-04",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2023-05-04T00:00:05.000Z",
         "overview": "The Jedi put their flying skills to the test. Kai and friends defend the forest creatures' homes.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/6/w780.jpg",
-        "moviedb_id": 4411676
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3h5Mv4ELKpqYFXSAChx7htAhWrL.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:7",
         "title": "The Jedi and the Thief / The Missing Kibbin",
+        "released": "2023-05-04",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2023-05-04T00:00:06.000Z",
         "overview": "Kai and Master Zia must get back her stolen ship. The young Jedi help a bounty hunter find a lost pet.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/7/w780.jpg",
-        "moviedb_id": 4411688
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oNzW8r7UePy2FhwX1ojd4PNYMKH.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:8",
         "title": "The Girl and Her Gargantua / The Show Must Go On",
+        "released": "2023-08-02",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2023-08-02T00:00:00.000Z",
         "overview": "The younglings track an escaped creature. Nash's Jedi friends help reunite her favorite band.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/8/w780.jpg",
-        "moviedb_id": 4581875
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lPv4114i0roC187ivFvu6u2Tooj.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:9",
         "title": "The Princess and the Jedi / Kai's Bad Day",
+        "released": "2023-08-02",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2023-08-02T00:00:01.000Z",
         "overview": "Nash and the young Jedi transport a princess. Kai's bad day worsens when a simple mission goes awry.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/9/w780.jpg",
-        "moviedb_id": 4581878
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hXET1eYEIouHALFw6gzGuyVqer.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:10",
         "title": "Visitor's Day / The Growing Green Danger",
+        "released": "2023-08-02",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2023-08-02T00:00:02.000Z",
         "overview": "Jedi track down artifacts stolen from the town fair. Nubs plants a seed that grows out of control.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/10/w780.jpg",
-        "moviedb_id": 4581881
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tLj1pZ7K14d80BBwvvmD4PotfgO.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:11",
         "title": "The Ganguls / Bad Eggs",
+        "released": "2023-08-02",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2023-08-02T00:00:03.000Z",
         "overview": "Nash's Jedi friends set out to find her missing speeder. Hap's kitchen is overrun by creatures.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/11/w780.jpg",
-        "moviedb_id": 4581884
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1muAWeCrTRXXcrsT63NLKuwYs0Q.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:12",
         "title": "Off the Rails / The Thieves of Tharnaka",
+        "released": "2023-08-02",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2023-08-02T00:00:04.000Z",
         "overview": "Kai and the Jedi must stop Taborr's train heist. The Jedi set out to recover a mysterious artifact.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/12/w780.jpg",
-        "moviedb_id": 4581886
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1lJjG9U0Dt5b0EbZjtNc13rCK7D.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:13",
         "title": "Tree Troubles / Big Brother's Bounty",
+        "released": "2023-08-02",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2023-08-02T00:00:05.000Z",
         "overview": "Nubs and the Jedi protect his favorite tree. The Jedi help a young bounty hunter find her brother.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/13/w780.jpg",
-        "moviedb_id": 4581889
+        "thumbnail": "https://image.tmdb.org/t/p/w500/llocDDd46wXavUXQxyE7XQq1DA4.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:14",
         "title": "Charhound Chase / Creature Comforts",
+        "released": "2023-11-08",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2023-11-08T00:00:00.000Z",
         "overview": "Kai helps Bell find his runaway charhound. Lys gets attached to a lost wild creature.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/14/w780.jpg",
-        "moviedb_id": 4905808
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vEM4bsjNyFexGEvGWs8s62tD6dE.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:15",
         "title": "An Adventure with Yoda / The Talon Takeover",
+        "released": "2023-11-08",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2023-11-08T00:00:01.000Z",
         "overview": "Yoda teams up with the young Jedi to stop pirates. The Jedi must rescue Taborr from the Ganguls.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/15/w780.jpg",
-        "moviedb_id": 4905810
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1UTYaIVNwl3oVAz4DU1nAph3T10.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:16",
         "title": "Mystery of the Opal Cave / Clash",
+        "released": "2023-11-08",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2023-11-08T00:00:02.000Z",
         "overview": "The young Jedi investigate a haunted cave. Kai and rival Jedi Djovi team up for a mission.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/16/w780.jpg",
-        "moviedb_id": 4905812
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pOFXd1f7IqdHVtN2zcKzKDVkwhf.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:17",
         "title": "Stuck in the Muck / Junkyard Sleepover",
+        "released": "2023-11-08",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2023-11-08T00:00:03.000Z",
         "overview": "The Jedi respond to a distress call. The younglings investigate odd noises in the junkyard.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/17/w780.jpg",
-        "moviedb_id": 4905815
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8jTo0aDdtYripQ2MkKBOGf81AWy.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:18",
         "title": "The Great Leaf Glide / The Harvest Feast",
+        "released": "2023-11-08",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2023-11-08T00:00:04.000Z",
         "overview": "The young Jedi learn how to sky surf. Kai and his friends help a family unite for a feast.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/18/w780.jpg",
-        "moviedb_id": 4905817
+        "thumbnail": "https://image.tmdb.org/t/p/w500/63nEpvYBzOOqltmUCc5URMyVrxO.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:19",
         "title": "Life Day / Raxlo Strikes Back",
+        "released": "2023-11-08",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2023-11-08T00:00:05.000Z",
         "overview": "The Jedi help a Wookiee prepare for Life Day. The younglings protect wellagrin eggs from Raxlo.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/19/w780.jpg",
-        "moviedb_id": 4905820
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zBPC2miFkhjikK0GrrDCsUkTwzB.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:20",
         "title": "Aftershock / Feather Frenzy",
+        "released": "2024-02-14",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2024-02-14T00:00:00.000Z",
         "overview": "Jedi help a prince. Creatures take over Nash's garage.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/20/w780.jpg",
-        "moviedb_id": 5142136
+        "thumbnail": "https://image.tmdb.org/t/p/w500/68g6NeE2JY9uL3VS4FaqfiFzvru.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:21",
         "title": "Best Friends / Happy Trails, Nubs",
+        "released": "2024-02-14",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2024-02-14T00:00:01.000Z",
         "overview": "Kai and Nubs team up. Nubs is captured by the Ganguls.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/21/w780.jpg",
-        "moviedb_id": 5142138
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6lgEWq11BO81ELs4X7bHaahqBfH.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:22",
         "title": "The Tale of Short Spire / The Team Up",
+        "released": "2024-02-14",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2024-02-14T00:00:02.000Z",
         "overview": "Jedi help on Batuu. Taborr and the Jedi work together.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/22/w780.jpg",
-        "moviedb_id": 5142140
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5vXopBVkWqFQhwe9GHqoZeUATSE.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:23",
         "title": "The Caves of Batuu / Finders Keepers",
+        "released": "2024-02-14",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2024-02-14T00:00:03.000Z",
         "overview": "Kai explores a mystic cave. The Jedi help a scrapper.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/23/w780.jpg",
-        "moviedb_id": 5142142
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6oK1bzKiTqtExGnvfrgJaiwpIwy.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:24",
         "title": "The Starship Show / Nash's Super Busy Day",
+        "released": "2024-02-14",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2024-02-14T00:00:04.000Z",
         "overview": "Draiven steals a ship. Kai offers to help a busy Nash.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/24/w780.jpg",
-        "moviedb_id": 5142144
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3UgxZ0KYz0MekBaaoqnlCuh7p6y.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:1:25",
         "title": "The Prince and the Pirate",
+        "released": "2024-02-14",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2024-02-14T00:00:05.000Z",
         "overview": "The Jedi must stop Taborr's plans on Starlight Beacon.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/1/25/w780.jpg",
-        "moviedb_id": 5142147
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1Tc9hPksVGcFBo3bCjcf0FeHpjb.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:2:1",
         "title": "Heroes and Hotshots / A Jedi or a Pirate",
+        "released": "2024-08-14",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-08-14T00:00:00.000Z",
         "overview": "A new Padawan arrives on Tenoo. Kai helps a youngling.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/1/w780.jpg",
-        "moviedb_id": 5409786
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bzzn4krnd6KgjukZDqnQLH9IPUJ.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:2:2",
         "title": "The Rustler Roundup / A New Discovery",
+        "released": "2024-08-14",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2024-08-14T00:00:01.000Z",
         "overview": "Kai rounds up nerfs. Lys tracks a rare creature.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/2/w780.jpg",
-        "moviedb_id": 5503077
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9Q2CbinMJCelHxiurqx3a0W6Zud.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:3",
         "title": "A Pirate's Pet / The Secret Ship",
+        "released": "2024-08-14",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2024-08-14T00:00:02.000Z",
         "overview": "Taborr traps a creature. Nash flies in Inaya's ship.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/3/w780.jpg",
-        "moviedb_id": 5503078
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t5Gf7uB134O7ioaSf6Q3EAW8h6h.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:2:4",
         "title": "Nubs's Big Mistake / The Jedi Rescue",
+        "released": "2024-08-14",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2024-08-14T00:00:03.000Z",
         "overview": "Yoda joins Nubs on a mission. Wes is captured.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/4/w780.jpg",
-        "moviedb_id": 5503079
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bSZc37cLpZp351LmgKywmk0IfSC.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:2:5",
         "title": "The Terror of Tenoo / The Prince of Masks",
+        "released": "2024-08-14",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2024-08-14T00:00:04.000Z",
         "overview": "A pirate ship is discovered. Cyrus' village needs help.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/5/w780.jpg",
-        "moviedb_id": 5503080
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1A31bgZ9izBhgWcaPXPMLb1DHCj.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:2:6",
         "title": "Battle for the Band / Uprooted",
+        "released": "2024-08-14",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2024-08-14T00:00:05.000Z",
         "overview": "Hap joins a Jedi mission. Nubs searches for a plant.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/6/w780.jpg",
-        "moviedb_id": 5515733
+        "thumbnail": "https://image.tmdb.org/t/p/w500/44TIajEt0un521HzI5pDICBc6V5.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:2:7",
         "title": "Mine and Ours / The Andraven Circuit",
+        "released": "2024-08-14",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2024-08-14T00:00:06.000Z",
         "overview": "The Jedi save a party. A Jedi friend needs help.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/7/w780.jpg",
-        "moviedb_id": 5530085
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nVVsKclydwJ3HgWQjm0EtO1Go6.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:2:8",
         "title": "The Great Gomgourd Quest / A Sticky Situation",
+        "released": "2024-08-14",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2024-08-14T00:00:07.000Z",
         "overview": "Nubs recovers a stolen harvest. Kai must face a fear.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/8/w780.jpg",
-        "moviedb_id": 5530086
+        "thumbnail": "https://image.tmdb.org/t/p/w500/faQ6eD7ODuOXvD0RPepdOPPjcZv.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:9",
         "title": "The Missing Life Day Feast / The Lost Treasure of Tenoo",
+        "released": "2024-08-14",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2024-08-14T00:00:08.000Z",
         "overview": "The Jedi save Life Day. Kai and Djovi face Blackbolt.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/9/w780.jpg",
-        "moviedb_id": 5530087
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AjE2Xu1G9Q4NnI1zq0PUrLicAS.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:2:10",
         "title": "The Wild Aklyrr / Lys' Lost Lightsaber",
+        "released": "2024-08-14",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2024-08-14T00:00:09.000Z",
         "overview": "The Jedi help their friend. Lys' lightsaber is stolen.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/10/w780.jpg",
-        "moviedb_id": 5530088
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mOIjhgKm0TLC3k4aEahLMWxQ9Ni.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:2:11",
         "title": "Tower Run / The Jumping Jetpack",
+        "released": "2024-08-14",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2024-08-14T00:00:10.000Z",
         "overview": "The Jedi escape Yarrum Tower. Maz Kanata visits Tenoo.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/11/w780.jpg",
-        "moviedb_id": 5530089
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y3iG2uOUwSStTaVE3HMvIXCRPkr.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:2:12",
         "title": "Unmasked",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2025-03-19T00:00:00.000Z",
         "overview": "The Jedi help Cyrus defend his home against pirates.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/12/w780.jpg",
-        "moviedb_id": 5968084
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lCYoefgaVXbdiMI8ZUpDNVOW0B3.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:13",
         "title": "Just Like Wes / Raxlo to the Rescue",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2025-03-19T00:00:01.000Z",
         "overview": "Pirates disrupt a mission. Raxlo’s harvester is taken.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/13/w780.jpg",
-        "moviedb_id": 5968085
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z9hE8PsauH2EOxYQf7ykiz5MxOL.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:2:14",
         "title": "The Helpful Harvester / Little Lost Droid",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2025-03-19T00:00:02.000Z",
         "overview": "Raxlo helps with a rescue. The Jedi look for a droid.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/14/w780.jpg",
-        "moviedb_id": 5968086
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qnc0IQLGm5STA32MEsjMtgebTNO.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:15",
         "title": "Tenoo's Fastest / Home Sweet Temple",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2025-03-19T00:00:03.000Z",
         "overview": "Nash helps a racer. Kai must team up with a thief.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/15/w780.jpg",
-        "moviedb_id": 5968087
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ixoRTMz6zoubUWSuYi2ipG7iKDu.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:16",
         "title": "The Firehawk Feud / The Chop Shop Calamity",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2025-03-19T00:00:04.000Z",
         "overview": "Lys helps a foe. Nash and the droids recover a part.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/16/w780.jpg",
-        "moviedb_id": 6037550
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f88sg0fABnhRnJezWMOkpbxDaxk.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:17",
         "title": "Big Pooba Problems / Best Bounty Buddies",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2025-03-19T00:00:05.000Z",
         "overview": "Nubs meets an adult Pooba. Bounty hunters team up.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/17/w780.jpg",
-        "moviedb_id": 6037562
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a2YMTjquqLBzMm4IeXnboxewKwT.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:18",
         "title": "The Rainy Day Beast / Upgraded",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2025-03-19T00:00:06.000Z",
         "overview": "The Jedi search for a creature. Kai must stop a thief.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/18/w780.jpg",
-        "moviedb_id": 6037573
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iP7kUGcjSZ9nYnCfcYTiyLVizC3.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:19",
         "title": "Journey to the Bracca Badlands / The Search for the Missing Dunnels",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2025-03-19T00:00:07.000Z",
         "overview": "Jedi aid in a search. Lys wrangles escaped creatures.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/19/w780.jpg",
-        "moviedb_id": 6037585
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sgV77lh8iWFC0hYC0GvYV0h50JJ.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:20",
         "title": "The Spaceport Setback / The Mission Mixup",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2025-03-19T00:00:08.000Z",
         "overview": "Kai’s calm day goes awry. The Jedi have two missions.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/20/w780.jpg",
-        "moviedb_id": 6037725
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rWYANzHzKPAsabTnrGSrDOuzKxR.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:21",
         "title": "Yoda Rescue / Fossil Hunt",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2025-03-19T00:00:09.000Z",
         "overview": "The young Jedi rescue Yoda. Kai protects a fossil.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/21/w780.jpg",
-        "moviedb_id": 6058883
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eb26T07CN1qdQceHL9vGv2zn3lw.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:22",
         "title": "A Mission to Remember / The Bounty Hunter and the Thief",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2025-03-19T00:00:10.000Z",
         "overview": "The Jedi help a droid. An odd partnership is formed.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/22/w780.jpg",
-        "moviedb_id": 6058884
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w4fuI3UUWMKxYwWY6R8ItxgqGox.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20674124:2:23",
         "title": "The Battle of Tenoo",
+        "released": "2025-03-19",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2025-03-19T00:00:11.000Z",
         "overview": "When pirates invade Tenoo, the Jedi fight back.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/2/23/w780.jpg",
-        "moviedb_id": 6058885
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7i2pejukBqQeFUaPenobJO3ecna.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20674124:3:1",
         "title": "The New Droid Friends / Batuu Bonanza",
+        "released": "2025-12-08",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2025-12-08T00:00:00.000Z",
         "overview": "The Jedi recover a stolen part from a troublemaking droidsmith; Kai loses a package on Batuu.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/3/1/w780.jpg",
-        "moviedb_id": 6693707
+        "runtime": 26
       },
       {
         "id": "tt20674124:3:2",
         "title": "Music Mayhem / The Night Lights of Tenoo",
+        "released": "2025-12-08",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2025-12-08T00:00:01.000Z",
         "overview": "The Jedi save a concert from a troublemaking Rek; a camping trip to see nightlights goes awry.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/3/2/w780.jpg",
-        "moviedb_id": 6693708
+        "runtime": 26
       },
       {
         "id": "tt20674124:3:3",
         "title": "Journey to the Bottom of Naboo / Speeder Surprise",
+        "released": "2025-12-08",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2025-12-08T00:00:02.000Z",
         "overview": "The Jedi go underwater to recover a lost artifact. Kai helps a cub get back to his family.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/3/3/w780.jpg",
-        "moviedb_id": 6693709
+        "runtime": 25
       },
       {
         "id": "tt20674124:3:4",
         "title": "Scrapping for a Song / Bell and the Band",
+        "released": "2025-12-08",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2025-12-08T00:00:03.000Z",
         "overview": "The Jedi help Nash find her mom a birthday gift; Bell and Kai use music to save pets.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/3/4/w780.jpg",
-        "moviedb_id": 6693710
+        "runtime": 26
       },
       {
         "id": "tt20674124:3:5",
         "title": "To Do Good / Nubs and the Bumbling Bandits",
+        "released": "2025-12-08",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2025-12-08T00:00:04.000Z",
         "overview": "Captured by Rek, Taborr asks the Jedi for help; Nubs chases bandits who stole from their ship.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/3/5/w780.jpg",
-        "moviedb_id": 6693711
+        "runtime": 26
       },
       {
         "id": "tt20674124:3:6",
         "title": "Apexx Awakens / Harvester Madness",
+        "released": "2025-12-08",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2025-12-08T00:00:05.000Z",
         "overview": "Rek builds a new droid to stop the Jedi. Raxlo's old harvester falls into the hands of a foe.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/3/6/w780.jpg",
-        "moviedb_id": 6706027
+        "runtime": 26
       },
       {
         "id": "tt20674124:3:7",
         "title": "Making Friends",
+        "released": "2025-12-08",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2025-12-08T00:00:06.000Z",
         "overview": "When their festival is threatened, the Jedi team up with Rek to stop Apexx and his droid army.",
-        "thumbnail": "https://episodes.metahub.space/tt20674124/3/7/w780.jpg",
-        "moviedb_id": 6706028
+        "runtime": 26
       }
     ]
   }

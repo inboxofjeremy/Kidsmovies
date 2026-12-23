@@ -16,94 +16,194 @@
     "imdb": "tt12762562",
     "tmdb_id": "121021",
     "tvdb_id": "398293",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Imagine classic SpongeBob moments being told through the lens of documentary shows like E! True Hollywood Stories, Dateline, Behind the Music etc. Each episode takes an overly dramatic look into classic SpongeBob storylines",
+        "air_date": "2020-05-13",
+        "episode_count": 8,
+        "poster_path": "/k6IC2KADtm8ilqna5e4M7RCVcUy.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 0,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2801811,
+        "name": "Origins of a Chef",
+        "overview": "How does a bright-eyed sponge get the most coveted fast food job in the town? And what happens when he loses it? Host Kent Shocknek takes us through the rise and apparent fall of one of the greatest patty flippers of our time: SpongeBob SquarePants.",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": "/nqhoBM8ot8lwifSfYnsZHH0WDcF.jpg",
+        "vote_average": 6.3
+      },
+      {
+        "id": 2801907,
+        "name": "The Nasty Patty",
+        "overview": "Is it really murder if it's an accident? What if it was no accident at all? Host Kent Shocknek takes us through the disturbing events that brought one crab and one sponge to their darkest places.",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": "/s4KEwu2tg9xIxyoBPzfHtqY4mvG.jpg",
+        "vote_average": 5.5
+      },
+      {
+        "id": 2801909,
+        "name": "The Hash-Slinging Slasher",
+        "overview": "What happens when corporate greed pushes employees into danger? What if that danger is... from beyond our world? Host Kent Shocknek takes an inside look at one of the most disturbing haunts in Bikini Bottom history.",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": "/dUMtQcns7e9LX0kN0KX1VwAXSJe.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 2801910,
+        "name": "The Fry Cook Games",
+        "overview": "There is no event more highly anticipated or prestigious than the Fry Cook Games. Now, host Kent Shocknek takes us through the legendary 21st Annual Fry Cook Games–– one centered around a rivalry that changed the world forever.",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 18,
+        "still_path": "/y7apdcO9BNtqWqp9WiCb2BvDPmL.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 2801911,
+        "name": "The Rise of Eugene Krabs",
+        "overview": "In today's world, business tycoons are essentially gods. It is easy to forget that hidden behind the shell of their riches, they are people too. Kent Shocknek takes us behind the curtain of one of the most infamous industry leaders, Eugene Krabs.",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 14,
+        "still_path": "/5iWANvzaUaHheVm9qzgkIVv7tAL.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 2801913,
+        "name": "The Making of Sweet Victory",
+        "overview": "While many know of the performance that shocked the world, few know of how it actually came to be. Host Kent Shocknek takes a deeper look at the making of everyone's favorite song, Sweet Victory.",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 14,
+        "still_path": "/jTHJOWj56OALk0wqLZYr4dA41xj.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 2801914,
+        "name": "When Sea Creatures Attack",
+        "overview": "There's a host of dangerous sea creatures across the deep blue, but what happens when they're right in your backyard? Host Kent Shocknek gives us a disturbing glimpse of some of the not-so-friendly inhabitants of Bikini Bottom.",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/laU24lz0xWwB0azurkfVTTwbgXq.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 2801915,
+        "name": "A Lobster's Journey",
+        "overview": "Larry the Lobster–– one of the most muscular crustaceans in the entire sea. Some say he can take on any challenge with only half of his strength. Host Kent Shocknek takes a look at what happens when muscles aren't enough.",
+        "air_date": "2020-05-14",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 12,
+        "still_path": "/mHMaGdHFggVNJsuO5uHoTWkp0f0.jpg",
+        "vote_average": 6
+      }
+    ],
     "videos": [
       {
         "id": "tt12762562:1:1",
         "title": "Origins of a Chef",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-05-14T00:00:00.000Z",
         "overview": "How does a bright-eyed sponge get the most coveted fast food job in the town? And what happens when he loses it? Host Kent Shocknek takes us through the rise and apparent fall of one of the greatest patty flippers of our time: SpongeBob SquarePants.",
-        "thumbnail": "https://episodes.metahub.space/tt12762562/1/1/w780.jpg",
-        "moviedb_id": 2801811
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nqhoBM8ot8lwifSfYnsZHH0WDcF.jpg",
+        "runtime": 14
       },
       {
         "id": "tt12762562:1:2",
         "title": "The Nasty Patty",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-05-14T00:00:01.000Z",
         "overview": "Is it really murder if it's an accident? What if it was no accident at all? Host Kent Shocknek takes us through the disturbing events that brought one crab and one sponge to their darkest places.",
-        "thumbnail": "https://episodes.metahub.space/tt12762562/1/2/w780.jpg",
-        "moviedb_id": 2801907
+        "thumbnail": "https://image.tmdb.org/t/p/w500/s4KEwu2tg9xIxyoBPzfHtqY4mvG.jpg",
+        "runtime": 13
       },
       {
         "id": "tt12762562:1:3",
         "title": "The Hash-Slinging Slasher",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-05-14T00:00:02.000Z",
         "overview": "What happens when corporate greed pushes employees into danger? What if that danger is... from beyond our world? Host Kent Shocknek takes an inside look at one of the most disturbing haunts in Bikini Bottom history.",
-        "thumbnail": "https://episodes.metahub.space/tt12762562/1/3/w780.jpg",
-        "moviedb_id": 2801909
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dUMtQcns7e9LX0kN0KX1VwAXSJe.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12762562:1:4",
         "title": "The Fry Cook Games",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-05-14T00:00:03.000Z",
         "overview": "There is no event more highly anticipated or prestigious than the Fry Cook Games. Now, host Kent Shocknek takes us through the legendary 21st Annual Fry Cook Games–– one centered around a rivalry that changed the world forever.",
-        "thumbnail": "https://episodes.metahub.space/tt12762562/1/4/w780.jpg",
-        "moviedb_id": 2801910
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y7apdcO9BNtqWqp9WiCb2BvDPmL.jpg",
+        "runtime": 18
       },
       {
         "id": "tt12762562:1:5",
         "title": "The Rise of Eugene Krabs",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-05-14T00:00:04.000Z",
         "overview": "In today's world, business tycoons are essentially gods. It is easy to forget that hidden behind the shell of their riches, they are people too. Kent Shocknek takes us behind the curtain of one of the most infamous industry leaders, Eugene Krabs.",
-        "thumbnail": "https://episodes.metahub.space/tt12762562/1/5/w780.jpg",
-        "moviedb_id": 2801911
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5iWANvzaUaHheVm9qzgkIVv7tAL.jpg",
+        "runtime": 14
       },
       {
         "id": "tt12762562:1:6",
         "title": "The Making of Sweet Victory",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-05-14T00:00:05.000Z",
         "overview": "While many know of the performance that shocked the world, few know of how it actually came to be. Host Kent Shocknek takes a deeper look at the making of everyone's favorite song, Sweet Victory.",
-        "thumbnail": "https://episodes.metahub.space/tt12762562/1/6/w780.jpg",
-        "moviedb_id": 2801913
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jTHJOWj56OALk0wqLZYr4dA41xj.jpg",
+        "runtime": 14
       },
       {
         "id": "tt12762562:1:7",
         "title": "When Sea Creatures Attack",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-05-14T00:00:06.000Z",
         "overview": "There's a host of dangerous sea creatures across the deep blue, but what happens when they're right in your backyard? Host Kent Shocknek gives us a disturbing glimpse of some of the not-so-friendly inhabitants of Bikini Bottom.",
-        "thumbnail": "https://episodes.metahub.space/tt12762562/1/7/w780.jpg",
-        "moviedb_id": 2801914
+        "thumbnail": "https://image.tmdb.org/t/p/w500/laU24lz0xWwB0azurkfVTTwbgXq.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12762562:1:8",
         "title": "A Lobster's Journey",
+        "released": "2020-05-14",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-05-14T00:00:07.000Z",
         "overview": "Larry the Lobster–– one of the most muscular crustaceans in the entire sea. Some say he can take on any challenge with only half of his strength. Host Kent Shocknek takes a look at what happens when muscles aren't enough.",
-        "thumbnail": "https://episodes.metahub.space/tt12762562/1/8/w780.jpg",
-        "moviedb_id": 2801915
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mHMaGdHFggVNJsuO5uHoTWkp0f0.jpg",
+        "runtime": 12
       }
     ]
   }

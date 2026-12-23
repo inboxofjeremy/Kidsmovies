@@ -20,90 +20,158 @@
     "imdb": "tt0075491",
     "tmdb_id": "6226",
     "tvdb_id": "71832",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1977-01-10",
+        "episode_count": 7,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 372420,
+        "name": "Into The Circle",
+        "overview": "Adam Brake, an astrophysicist, and his son Matt arrive at the village of Milbury, where they plan to do research on the giant stones that encircle the village.  They possess a painting depicting an ancient ritual in which a circle of people are turned to stone by a light beam shooting into the sky.  They meet some of the villagers:  Mrs. Crabtree, the housekeeper for the cottage where they are staying; Raphael Hendrick, the Lord of the Manor and their landlord; Margaret Smythe, the curator of the village museum; and Dai, an old poacher.  At school, Matt notices that some of the students, \"\"The Happy Ones,\"\" are very good at mathematics and cannot be hurt physically; aside from Matt, there are three other students who are not \"\"happy\"\"--Kevin Lyle, the son of the village doctor; Sandra Smythe, Margaret's daughter; and Jimmo Browning.  In the meantime, Adam touches one of the stones and experiences psychic phenomena.",
+        "air_date": "1977-01-10",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 372421,
+        "name": "Circle Of Fear",
+        "overview": "Dai tells Matt to come to his home, \"\"The Sanctuary,\"\" if he ever needs help.  Adam discovers that there is an underground rock dish beneath the village with the stones at its perimeter.  Matt suggests that psychic lines emanating from the stones delineate an inner circle surrounding Hendrick's manor house. Later that night, he finds the villagers forming a ring around the manor house and chanting.  When he tries to get closer, Dai grabs him and throws him against a stone.",
+        "air_date": "1977-01-17",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 372422,
+        "name": "Serpent In The Circle",
+        "overview": "Matt awakens back at the cottage and tries to tell his father what happened to him, but Adam thinks his son was just sleepwalking.  At school, Jimmo has become very good at mathematics and has obviously joined \"\"The Happy Ones.\"\"  Dai explains to Matt that he was protecting him from the stones the night before.  He suggests that the circle within the stones is a maze with the treasure of knowledge at its center.  Dai is protected from the stones' power by an amulet with a serpent on it.  In the meantime, Adam is told by Hendrick that the stones align in space with a black hole, which he discovered--Hendrick's Supernova.",
+        "air_date": "1977-01-24",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 372423,
+        "name": "Narrowing Circle",
+        "overview": "Kevin and his father Dr. Lyle are planning to leave the village to visit an old patient.  Matt touches a pair of gloves inadvertently left behind by Dr. Lyle and sees a vision of the Lyles being stopped at the edge of the village by the stones.  When questioned later, however, the Lyles deny that anything happened to them, but it is obvious that they have become \"\"happy.\"\"  Matt and Sandra find Dai's dead body, his hand clutching the fragments of his broken amulet.",
+        "air_date": "1977-01-31",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 372424,
+        "name": "Charmed Circle",
+        "overview": "When Adam and Hendrick go to investigate Dai's death, the body is gone.  Matt uses Sandra's scarf to watch psychically what happens to Margaret and Sandra when they go to Hendrick's place for dinner.  Matt \"\"sees\"\" Hendrick perform a ceremony where the Smythes are transformed into \"\"Happy Ones.\"\"",
+        "air_date": "1977-02-07",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 372425,
+        "name": "Squaring The Circle",
+        "overview": "The transformed Smythes join the other villagers who have encircled the manor house, but later back at the cottage they deny that anything has happened to them.  The next day, Adam decides that he and Matt are leaving the village.  However, as they drive out of the village, they are stopped by the stones, just as the Lyles had been.  They wake up in Hendrick's house and are prevented from leaving by the villagers who are ringing the house again for the next transformation ceremony.",
+        "air_date": "1977-02-14",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 372426,
+        "name": "Full Circle",
+        "overview": "Speculating that the black hole is involved in the transformation process, Matt and Adam sabotage Hendrick's clocks so that he will misjudge the position of the black hole during the tranfromation ceremony.  However, believing that the transformation has been successful, he sends Matt and Adam to join the other villagers.  Adam touches Margaret's hand, breaking the spell over the villagers.  A beam of light changes Hendrick into an ancient priest and some of the villagers into stone.  Matt and Adam escape to The Sanctuary, where they spend the night.  The next morning, they find Dai and the other villagers alive and well, and leave the village.",
+        "air_date": "1977-02-21",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
-        "name": "Into The Circle",
-        "season": 1,
-        "number": 1,
-        "firstAired": "1977-01-10T00:00:00.000Z",
-        "tvdb_id": 61777,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075491/1/1/w780.jpg",
         "id": "tt0075491:1:1",
-        "released": "1977-01-10T00:00:00.000Z",
-        "episode": 1
+        "title": "Into The Circle",
+        "released": "1977-01-10",
+        "season": 1,
+        "episode": 1,
+        "overview": "Adam Brake, an astrophysicist, and his son Matt arrive at the village of Milbury, where they plan to do research on the giant stones that encircle the village.  They possess a painting depicting an ancient ritual in which a circle of people are turned to stone by a light beam shooting into the sky.  They meet some of the villagers:  Mrs. Crabtree, the housekeeper for the cottage where they are staying; Raphael Hendrick, the Lord of the Manor and their landlord; Margaret Smythe, the curator of the village museum; and Dai, an old poacher.  At school, Matt notices that some of the students, \"\"The Happy Ones,\"\" are very good at mathematics and cannot be hurt physically; aside from Matt, there are three other students who are not \"\"happy\"\"--Kevin Lyle, the son of the village doctor; Sandra Smythe, Margaret's daughter; and Jimmo Browning.  In the meantime, Adam touches one of the stones and experiences psychic phenomena.",
+        "runtime": 30
       },
       {
-        "name": "Circle Of Fear",
-        "season": 1,
-        "number": 2,
-        "firstAired": "1977-01-17T00:00:00.000Z",
-        "tvdb_id": 61778,
-        "rating": "6.0",
-        "thumbnail": "https://episodes.metahub.space/tt0075491/1/2/w780.jpg",
         "id": "tt0075491:1:2",
-        "released": "1977-01-17T00:00:00.000Z",
-        "episode": 2
+        "title": "Circle Of Fear",
+        "released": "1977-01-17",
+        "season": 1,
+        "episode": 2,
+        "overview": "Dai tells Matt to come to his home, \"\"The Sanctuary,\"\" if he ever needs help.  Adam discovers that there is an underground rock dish beneath the village with the stones at its perimeter.  Matt suggests that psychic lines emanating from the stones delineate an inner circle surrounding Hendrick's manor house. Later that night, he finds the villagers forming a ring around the manor house and chanting.  When he tries to get closer, Dai grabs him and throws him against a stone.",
+        "runtime": 30
       },
       {
-        "name": "Serpent In The Circle",
-        "season": 1,
-        "number": 3,
-        "firstAired": "1977-01-24T00:00:00.000Z",
-        "tvdb_id": 61779,
-        "rating": "4.0",
-        "thumbnail": "https://episodes.metahub.space/tt0075491/1/3/w780.jpg",
         "id": "tt0075491:1:3",
-        "released": "1977-01-24T00:00:00.000Z",
-        "episode": 3
+        "title": "Serpent In The Circle",
+        "released": "1977-01-24",
+        "season": 1,
+        "episode": 3,
+        "overview": "Matt awakens back at the cottage and tries to tell his father what happened to him, but Adam thinks his son was just sleepwalking.  At school, Jimmo has become very good at mathematics and has obviously joined \"\"The Happy Ones.\"\"  Dai explains to Matt that he was protecting him from the stones the night before.  He suggests that the circle within the stones is a maze with the treasure of knowledge at its center.  Dai is protected from the stones' power by an amulet with a serpent on it.  In the meantime, Adam is told by Hendrick that the stones align in space with a black hole, which he discovered--Hendrick's Supernova.",
+        "runtime": 30
       },
       {
-        "name": "Narrowing Circle",
-        "season": 1,
-        "number": 4,
-        "firstAired": "1977-01-31T00:00:00.000Z",
-        "tvdb_id": 61780,
-        "rating": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075491/1/4/w780.jpg",
         "id": "tt0075491:1:4",
-        "released": "1977-01-31T00:00:00.000Z",
-        "episode": 4
+        "title": "Narrowing Circle",
+        "released": "1977-01-31",
+        "season": 1,
+        "episode": 4,
+        "overview": "Kevin and his father Dr. Lyle are planning to leave the village to visit an old patient.  Matt touches a pair of gloves inadvertently left behind by Dr. Lyle and sees a vision of the Lyles being stopped at the edge of the village by the stones.  When questioned later, however, the Lyles deny that anything happened to them, but it is obvious that they have become \"\"happy.\"\"  Matt and Sandra find Dai's dead body, his hand clutching the fragments of his broken amulet.",
+        "runtime": 30
       },
       {
-        "name": "Charmed Circle",
-        "season": 1,
-        "number": 5,
-        "firstAired": "1977-02-07T00:00:00.000Z",
-        "tvdb_id": 61781,
-        "rating": "8.0",
-        "thumbnail": "https://episodes.metahub.space/tt0075491/1/5/w780.jpg",
         "id": "tt0075491:1:5",
-        "released": "1977-02-07T00:00:00.000Z",
-        "episode": 5
+        "title": "Charmed Circle",
+        "released": "1977-02-07",
+        "season": 1,
+        "episode": 5,
+        "overview": "When Adam and Hendrick go to investigate Dai's death, the body is gone.  Matt uses Sandra's scarf to watch psychically what happens to Margaret and Sandra when they go to Hendrick's place for dinner.  Matt \"\"sees\"\" Hendrick perform a ceremony where the Smythes are transformed into \"\"Happy Ones.\"\"",
+        "runtime": 30
       },
       {
-        "name": "Squaring The Circle",
-        "season": 1,
-        "number": 6,
-        "firstAired": "1977-02-14T00:00:00.000Z",
-        "tvdb_id": 61782,
-        "rating": "6.0",
-        "thumbnail": "https://episodes.metahub.space/tt0075491/1/6/w780.jpg",
         "id": "tt0075491:1:6",
-        "released": "1977-02-14T00:00:00.000Z",
-        "episode": 6
+        "title": "Squaring The Circle",
+        "released": "1977-02-14",
+        "season": 1,
+        "episode": 6,
+        "overview": "The transformed Smythes join the other villagers who have encircled the manor house, but later back at the cottage they deny that anything has happened to them.  The next day, Adam decides that he and Matt are leaving the village.  However, as they drive out of the village, they are stopped by the stones, just as the Lyles had been.  They wake up in Hendrick's house and are prevented from leaving by the villagers who are ringing the house again for the next transformation ceremony.",
+        "runtime": 30
       },
       {
-        "name": "Full Circle",
-        "season": 1,
-        "number": 7,
-        "firstAired": "1977-02-21T00:00:00.000Z",
-        "tvdb_id": 61783,
-        "rating": "4.0",
-        "thumbnail": "https://episodes.metahub.space/tt0075491/1/7/w780.jpg",
         "id": "tt0075491:1:7",
-        "released": "1977-02-21T00:00:00.000Z",
-        "episode": 7
+        "title": "Full Circle",
+        "released": "1977-02-21",
+        "season": 1,
+        "episode": 7,
+        "overview": "Speculating that the black hole is involved in the transformation process, Matt and Adam sabotage Hendrick's clocks so that he will misjudge the position of the black hole during the tranfromation ceremony.  However, believing that the transformation has been successful, he sends Matt and Adam to join the other villagers.  Adam touches Margaret's hand, breaking the spell over the villagers.  A beam of light changes Hendrick into an ancient priest and some of the villagers into stone.  Matt and Adam escape to The Sanctuary, where they spend the night.  The next morning, they find Dai and the other villagers alive and well, and leave the village.",
+        "runtime": 30
       }
     ]
   }

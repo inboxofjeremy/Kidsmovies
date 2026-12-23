@@ -18,149 +18,281 @@
     "imdb": "tt6435118",
     "tmdb_id": "99342",
     "tvdb_id": "362700",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Three unlikely bug buddies, Fly, Spider and Worm, fly, spin, and jump into all kinds of adventures in the big world around them. Imagine hopping a ride on a furry dog or dodging raindrops bigger than your house! Using their unique insect abilities, our tiny heroes find ways to help themselves and others out of sticky situations and record their stories in their bug diaries!",
+        "air_date": "2019-04-12",
+        "episode_count": 5,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Three unlikely bug buddies, Fly, Spider and Worm, fly, spin, and jump into all kinds of adventures in the big world around them. Imagine hopping a ride on a furry dog or dodging raindrops bigger than your house! Using their unique insect abilities, our tiny heroes find ways to help themselves and others out of sticky situations and record their stories in their bug diaries!",
+        "air_date": "2020-01-03",
+        "episode_count": 7,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2020-10-02",
+        "episode_count": 1,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2161225,
+        "name": "Canine Cruise",
+        "overview": "When Mookie the dog knocks over the schoolhouse, Fly comes up with a daring plan to get him to stop.",
+        "air_date": "2019-04-12",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2161230,
+        "name": "House Spider",
+        "overview": "When Spider must move into Lucas's house for the winter, Fly and Worm help him explore his new surroundings, making exciting discoveries and new friends.",
+        "air_date": "2019-04-12",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2161231,
+        "name": "Fly's Picnic Problem",
+        "overview": "Fly accidentally flies into a tree, and though she isn't injured, she's so unnerved by the event that she becomes afraid to fly. Meanwhile, Spider and Worm decide they want to be great inventors.",
+        "air_date": "2019-04-12",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2161232,
+        "name": "Worm's New Digs",
+        "overview": "Fly and Spider help their friend Worm try to search for the perfect underground space for his new bedroom.",
+        "air_date": "2019-04-12",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2161233,
+        "name": "Dump Of Dreams",
+        "overview": "When Mookie the dog knocks over the schoolhouse, Fly comes up with a daring plan to get him to stop.",
+        "air_date": "2019-04-12",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2161234,
+        "name": "Fly Girl to the Rescue!",
+        "overview": "Fly pretends to be her superhero alter-ego - Fly Girl - and goes on a mission to rescue a Dung Beetle's run away home and newborn larvae. It's too big of a job for one super bug so she joins with her friends to form a superhero team to save the day.",
+        "air_date": "2020-01-03",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2161236,
+        "name": "The Great Spidero",
+        "overview": "When Spider won't stop doing magic tricks in class, his teacher Mrs. Mulch has him stay after school. But instead of being punished, Mrs. Mulch takes him on a fieldtrip and shows him the magic of nature. Meanwhile, not finding Spider in the classroom, Fly and Worm thinking he's finally mastered his magic trick and turned himself into a jellybean.",
+        "air_date": "2020-01-03",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2161237,
+        "name": "A Nightcrawler to Remember",
+        "overview": "Encouraged by Mrs. Mulch to observe something \"big\" in their lives, Fly and Spider pick Lucas, and Worm picks his moms. When Worm joins Mama at work that night in the garden, Spider and Fly see Lucas capture them--along with Cricket and Centipede--and launch an urgent rescue mission to get into the house and rescue their bug bugs!",
+        "air_date": "2020-01-03",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2161238,
+        "name": "Spider's Tire Trouble",
+        "overview": "Lucas puts a tire swing on the Bug Tree, disrupting the lives of all the bugs who live there.",
+        "air_date": "2020-01-03",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2161240,
+        "name": "Fly Baby Blues",
+        "overview": "Because of her hundreds of little brothers and sisters, Fly is not getting the attention she craves -- and now there's a new baby on the way. When a strange light going on and off creates even more chaos in her home, Fly sets out to solve the problem, but it's only with the help of her siblings (and of Worm and Spider, of course) that she succeeds in her mission. Fly gets home just in time to see her new sister hatch out, and she realizes that being part of a big family can have its advantages.",
+        "air_date": "2020-01-03",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2161241,
+        "name": "Worm, Play Ball!",
+        "overview": "On the day of their big tee-ball game, Worm, Fly and Spider find themselves unexpectedly caught in a big storm, and try to seek shelter from it.",
+        "air_date": "2020-01-03",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6657059,
+        "name": "Halloween Bug-A-Boo!",
+        "overview": "Each of our heroes has a Halloween wish: Fly wants to break her record for most collected treats, Worm wants to have a good costume (for once), and Spider would like to make it through the night without scaring somebody - including himself.",
+        "air_date": "2020-10-01",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4081112,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2020-10-02",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt6435118:1:1",
         "title": "Canine Cruise",
+        "released": "2019-04-12",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-04-12T00:00:00.000Z",
-        "overview": "When Mookie the dog knocks over the schoolhouse, Fly comes up with a daring plan to get him to stop.",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/1/1/w780.jpg",
-        "moviedb_id": 2161225
+        "overview": "When Mookie the dog knocks over the schoolhouse, Fly comes up with a daring plan to get him to stop."
       },
       {
         "id": "tt6435118:1:2",
         "title": "House Spider",
+        "released": "2019-04-12",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2019-04-12T00:00:01.000Z",
-        "overview": "When Spider must move into Lucas's house for the winter, Fly and Worm help him explore his new surroundings, making exciting discoveries and new friends.",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/1/2/w780.jpg",
-        "moviedb_id": 2161230
+        "overview": "When Spider must move into Lucas's house for the winter, Fly and Worm help him explore his new surroundings, making exciting discoveries and new friends."
       },
       {
         "id": "tt6435118:1:3",
         "title": "Fly's Picnic Problem",
+        "released": "2019-04-12",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2019-04-12T00:00:02.000Z",
-        "overview": "Fly accidentally flies into a tree, and though she isn't injured, she's so unnerved by the event that she becomes afraid to fly. Meanwhile, Spider and Worm decide they want to be great inventors.",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/1/3/w780.jpg",
-        "moviedb_id": 2161231
+        "overview": "Fly accidentally flies into a tree, and though she isn't injured, she's so unnerved by the event that she becomes afraid to fly. Meanwhile, Spider and Worm decide they want to be great inventors."
       },
       {
         "id": "tt6435118:1:4",
         "title": "Worm's New Digs",
+        "released": "2019-04-12",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2019-04-12T00:00:03.000Z",
-        "overview": "Fly and Spider help their friend Worm try to search for the perfect underground space for his new bedroom.",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/1/4/w780.jpg",
-        "moviedb_id": 2161232
+        "overview": "Fly and Spider help their friend Worm try to search for the perfect underground space for his new bedroom."
       },
       {
         "id": "tt6435118:1:5",
         "title": "Dump Of Dreams",
+        "released": "2019-04-12",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2019-04-12T00:00:04.000Z",
-        "overview": "When Mookie the dog knocks over the schoolhouse, Fly comes up with a daring plan to get him to stop.",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/1/5/w780.jpg",
-        "moviedb_id": 2161233
+        "overview": "When Mookie the dog knocks over the schoolhouse, Fly comes up with a daring plan to get him to stop."
       },
       {
         "id": "tt6435118:2:1",
         "title": "Fly Girl to the Rescue!",
+        "released": "2020-01-03",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2020-01-03T00:00:00.000Z",
-        "overview": "Fly pretends to be her superhero alter-ego - Fly Girl - and goes on a mission to rescue a Dung Beetle's run away home and newborn larvae. It's too big of a job for one super bug so she joins with her friends to form a superhero team to save the day.",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/2/1/w780.jpg",
-        "moviedb_id": 2161234
+        "overview": "Fly pretends to be her superhero alter-ego - Fly Girl - and goes on a mission to rescue a Dung Beetle's run away home and newborn larvae. It's too big of a job for one super bug so she joins with her friends to form a superhero team to save the day."
       },
       {
         "id": "tt6435118:2:2",
         "title": "The Great Spidero",
+        "released": "2020-01-03",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2020-01-03T00:00:01.000Z",
-        "overview": "When Spider won't stop doing magic tricks in class, his teacher Mrs. Mulch has him stay after school. But instead of being punished, Mrs. Mulch takes him on a fieldtrip and shows him the magic of nature. Meanwhile, not finding Spider in the classroom, Fly and Worm thinking he's finally mastered his magic trick and turned himself into a jellybean.",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/2/2/w780.jpg",
-        "moviedb_id": 2161236
+        "overview": "When Spider won't stop doing magic tricks in class, his teacher Mrs. Mulch has him stay after school. But instead of being punished, Mrs. Mulch takes him on a fieldtrip and shows him the magic of nature. Meanwhile, not finding Spider in the classroom, Fly and Worm thinking he's finally mastered his magic trick and turned himself into a jellybean."
       },
       {
         "id": "tt6435118:2:3",
         "title": "A Nightcrawler to Remember",
+        "released": "2020-01-03",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2020-01-03T00:00:02.000Z",
-        "overview": "Encouraged by Mrs. Mulch to observe something \"big\" in their lives, Fly and Spider pick Lucas, and Worm picks his moms. When Worm joins Mama at work that night in the garden, Spider and Fly see Lucas capture them--along with Cricket and Centipede--and launch an urgent rescue mission to get into the house and rescue their bug bugs!",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/2/3/w780.jpg",
-        "moviedb_id": 2161237
+        "overview": "Encouraged by Mrs. Mulch to observe something \"big\" in their lives, Fly and Spider pick Lucas, and Worm picks his moms. When Worm joins Mama at work that night in the garden, Spider and Fly see Lucas capture them--along with Cricket and Centipede--and launch an urgent rescue mission to get into the house and rescue their bug bugs!"
       },
       {
         "id": "tt6435118:2:4",
         "title": "Spider's Tire Trouble",
+        "released": "2020-01-03",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2020-01-03T00:00:03.000Z",
-        "overview": "Lucas puts a tire swing on the Bug Tree, disrupting the lives of all the bugs who live there.",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/2/4/w780.jpg",
-        "moviedb_id": 2161238
+        "overview": "Lucas puts a tire swing on the Bug Tree, disrupting the lives of all the bugs who live there."
       },
       {
         "id": "tt6435118:2:5",
         "title": "Fly Baby Blues",
+        "released": "2020-01-03",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2020-01-03T00:00:04.000Z",
-        "overview": "Because of her hundreds of little brothers and sisters, Fly is not getting the attention she craves -- and now there's a new baby on the way. When a strange light going on and off creates even more chaos in her home, Fly sets out to solve the problem, but it's only with the help of her siblings (and of Worm and Spider, of course) that she succeeds in her mission. Fly gets home just in time to see her new sister hatch out, and she realizes that being part of a big family can have its advantages.",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/2/5/w780.jpg",
-        "moviedb_id": 2161240
+        "overview": "Because of her hundreds of little brothers and sisters, Fly is not getting the attention she craves -- and now there's a new baby on the way. When a strange light going on and off creates even more chaos in her home, Fly sets out to solve the problem, but it's only with the help of her siblings (and of Worm and Spider, of course) that she succeeds in her mission. Fly gets home just in time to see her new sister hatch out, and she realizes that being part of a big family can have its advantages."
       },
       {
         "id": "tt6435118:2:6",
         "title": "Worm, Play Ball!",
+        "released": "2020-01-03",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2020-01-03T00:00:05.000Z",
-        "overview": "On the day of their big tee-ball game, Worm, Fly and Spider find themselves unexpectedly caught in a big storm, and try to seek shelter from it.",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/2/6/w780.jpg",
-        "moviedb_id": 2161241
+        "overview": "On the day of their big tee-ball game, Worm, Fly and Spider find themselves unexpectedly caught in a big storm, and try to seek shelter from it."
       },
       {
         "id": "tt6435118:2:7",
         "title": "Halloween Bug-A-Boo!",
+        "released": "2020-10-01",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2020-10-01T00:00:00.000Z",
-        "overview": "Each of our heroes has a Halloween wish: Fly wants to break her record for most collected treats, Worm wants to have a good costume (for once), and Spider would like to make it through the night without scaring somebody - including himself.",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/2/7/w780.jpg",
-        "moviedb_id": 6657059
+        "overview": "Each of our heroes has a Halloween wish: Fly wants to break her record for most collected treats, Worm wants to have a good costume (for once), and Spider would like to make it through the night without scaring somebody - including himself."
       },
       {
         "id": "tt6435118:3:1",
         "title": "Episode 1",
+        "released": "2020-10-02",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2020-10-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt6435118/3/1/w780.jpg",
-        "moviedb_id": 4081112
+        "runtime": 23
       }
     ]
   }

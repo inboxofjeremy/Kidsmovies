@@ -14,347 +14,669 @@
     "imdb": "tt29922560",
     "tmdb_id": "257726",
     "tvdb_id": "456420",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2024-11-14",
+        "episode_count": 31,
+        "poster_path": "/oL397kRjjcBZGBHWMIlaaYFxmBb.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5432209,
+        "name": "The Plushie Collection/The Bouncy Ball Collection",
+        "overview": "Carl needs help organizing his plushie collection. / Carl loses his bouncy ball collection.",
+        "air_date": "2024-11-14",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/oXikU6vCvdOtTjnL5Uub9Ww4QNU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767741,
+        "name": "The Fake Mustache Collection/The Lint Dinosaur Collection",
+        "overview": "Nico is tired of being mistaken for Arugula. / Carl is excited to play Lint Dino Monday!",
+        "air_date": "2024-11-15",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/kIveXK3Acl9p4pWDDWMAqRuKpbA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767742,
+        "name": "Lemons!/The Butterfly Collection",
+        "overview": "Carl learns about Sheldon’s fear. / Carl is excited to start a butterfly collection.",
+        "air_date": "2024-11-18",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/gUjGbtkVPNvdtEk9eZuwFh3ASD3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767743,
+        "name": "Whole Lotta Lotta/Leaf it to Carl",
+        "overview": "Lotta is upset when Skyler calls her “headphone girl.” / There’s a new kid in school.",
+        "air_date": "2024-11-19",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/yNzTacsvBnLT1ehpfL49Qa3fegp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767744,
+        "name": "The Tool Collection/The Stick Collection",
+        "overview": "Carl gets a universal screwdriver. / A storm creates a hole in the walkway to Carl’s house.",
+        "air_date": "2024-11-20",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/lOtCqQBHHW9r32guyL73l0KFcRZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767745,
+        "name": "The Fall/The Word Collection",
+        "overview": "Carl doesn’t know what to do when Nico falls. / Carl learns a new word - shindig.",
+        "air_date": "2024-11-21",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/8DMLpFwI4k6gye8EJbTG6mAkX5U.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767746,
+        "name": "The Remote Control Collection/The Super Blue Moon Sleepover",
+        "overview": "Forrest can’t control himself to wait his turn. / Carl has big plans for his sleepover.",
+        "air_date": "2024-11-25",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/aWKPZmNbpzOheSPJwhx2L9HtX4D.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767747,
+        "name": "A Forrest of Plans/The Marble Collection",
+        "overview": "Forrest makes too many plans on the same day. / Carl and Arugula build an epic marble run.",
+        "air_date": "2024-11-26",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/yyswI3XemhsEEkTR7UgimpB9UcA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767748,
+        "name": "The Magic Trick Collection/Listen Coach",
+        "overview": "Arugula gets torn between Carl and Nico. / Can Sheldon help Carl become a good listener?",
+        "air_date": "2024-11-27",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": "/fYuBFOxZI3GwcsWJljf8i79o4dA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767749,
+        "name": "The Sticker Collection/The Baby Stuff Collection",
+        "overview": "Carl’s scratch-n-sniff sticker lost its sniff! / Carl’s baby blanket has a mysterious hole.",
+        "air_date": "2024-11-28",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 23,
+        "still_path": "/eyoip1BT37MAA55aHQgMkwNCLlr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767750,
+        "name": "The Puffball Collection/The Bottle Cap Collection",
+        "overview": "Lotta competes in the Music Maker Championship. / Carl forgot his bottle caps at his dad’s.",
+        "air_date": "2024-12-02",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": "/85JMcxOkEJx4IvuDepHQmPsOHO2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767751,
+        "name": "A Wiggle Waggle Worries/The Pine Cone Collection",
+        "overview": "Sheldon can’t wait for Carl to play his favorite beach game. / Lotta lost her blanket.",
+        "air_date": "2024-12-03",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 23,
+        "still_path": "/lylavBJZxVqrSXFFq4wOBGhJn5i.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767752,
+        "name": "The Autograph Collection/the Rope Collection",
+        "overview": "Carl wants to prove that bikes aren’t for babies. / Carl and his friends build a tree fort.",
+        "air_date": "2024-12-04",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 23,
+        "still_path": "/72ULoovETdTJgpFRqUvL0LGgEEG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5767753,
+        "name": "A Collection to Get Rid Of/The Button Collection",
+        "overview": "Carl and his friends clean up the park. / Carl accidentally breaks Sheldon’s birthday present for his mom.",
+        "air_date": "2024-12-05",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 23,
+        "still_path": "/q3X1fmSF6DzxfvzKw5wSaYOXHtI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6487400,
+        "name": "Rhythm Blues/Giving Up the Ship",
+        "overview": "Lotta experiences music in her own way. / Sheldon doesn’t want to play pirates anymore.",
+        "air_date": "2025-03-31",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 23,
+        "still_path": "/a5ItLu7RmluEDRNJoLPbliNLwZd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6487401,
+        "name": "Twin Sister Hamster Sitters Incorporated/The Sneaker Collection",
+        "overview": "Nico and Arugula start a hamster sitter business! / Carl’s new sneakers hurt his feet!",
+        "air_date": "2025-04-01",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 23,
+        "still_path": "/hF2vGcAQdKGblI9rSrjBpX5sVNv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6487403,
+        "name": "The Gratitude Collection/The Pet Rock Collection",
+        "overview": "Carl and Sheldon are on a THANK YOU mission! / Carl shares his pet rocks with his friends.",
+        "air_date": "2025-04-02",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 23,
+        "still_path": "/w0ZROilzCayeQ5GL60bd9cWO4HS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6487404,
+        "name": "The Artifact Collection/Mothership Day",
+        "overview": "Arugula and Carl go on an archaeologist adventure! / Carl spots a UFO on Mother’s Day!",
+        "air_date": "2025-04-03",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 23,
+        "still_path": "/bFdaFJT762shvyXbg4XaXbvcYpB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6487405,
+        "name": "The Lost Yo-Yo/Rainy Day",
+        "overview": "Carl’s medium-sized fuchsia yo-yo is missing! / A rainy day changes Carl’s pool day plans.",
+        "air_date": "2025-04-04",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 23,
+        "still_path": "/c2rV7hPrRvJmpqFcOecKuG31Iwp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6606349,
+        "name": "A New Friend/Lotta the Copycat",
+        "overview": "Carl makes a new friend, Paolo. / Lotta thinks if she copies Nico, everyone will like her!",
+        "air_date": "2025-10-13",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 23,
+        "still_path": "/nQcEFL0u2oxzafeVeRUlwZCuNfZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6577071,
+        "name": "The Potato Collection/Nico and the Nutty Buddies",
+        "overview": "Carl has an idea for school spirit day. / Nico wants to join the Junior Nutty Buddy Club.",
+        "air_date": "2025-10-14",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 23,
+        "still_path": "/9KI2aaNXprnkUTIYE1wFvqc6pQD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6577072,
+        "name": "The Green Piece/The Fuzzyworld Book of Records",
+        "overview": "Dylan is excited to play his new board game. / Carl enters the FuzzyWorld Book of Records.",
+        "air_date": "2025-10-15",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 23,
+        "still_path": "/bzTSTwFWyucGLYfQPQZMmT7yULV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6577070,
+        "name": "A Fuzzytown Halloween",
+        "overview": "Carl and his pals are excited about trick-or-treating until Forrest shares a spooky rumor that Mr. Price is a wizard who turns kids into chicken noodle soup.",
+        "air_date": "2025-10-16",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 23,
+        "still_path": "/3NsJLG3Dj2oexewKPiHSyWyeM5b.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7128777,
+        "name": "The Crayonverters Collection/Lotta's New Instrument",
+        "overview": "Carl thinks Nico broke his special crayon. / Lotta tries to learn a new instrument.",
+        "air_date": "2026-03-30",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 23,
+        "still_path": "/rtqv8R5qFYSRGu5YQBfpyaFTsxY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7128780,
+        "name": "The Meltdown/Carl's Cast",
+        "overview": "Carl can’t wait for the ice cream festival! / Carl’s upset he has to wear a cast!",
+        "air_date": "2026-03-31",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 23,
+        "still_path": "/90dOdsjgmdt47jT3sCqnqnIa4V.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7128782,
+        "name": "The Sweater Collection/New Bus Stop",
+        "overview": "Carl’s Pop Pop knit him a new sweater. / Uh oh, Carl has a new school bus stop.",
+        "air_date": "2026-04-01",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 23,
+        "still_path": "/eS5TtA5EWNUv1n6FInGqdASowlc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7128783,
+        "name": "Show And Smell/The Campfire Conundrum",
+        "overview": "Carl takes his friends on a smell tour of Fuzzytown. / Carl and his friends go camping.",
+        "air_date": "2026-04-02",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 23,
+        "still_path": "/6RRAK4g86orVK3uRmU7SZflbMBI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7717889,
+        "name": "Lotta and the Watch Party/Yes Chefs!",
+        "overview": "Lotta needs time to recharge after school. / The students compete in a chef competition!",
+        "air_date": "2026-08-31",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 23,
+        "still_path": "/qvGFABRv0poiy54y76HfQZxcynK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7717899,
+        "name": "The Karate Belt Collection/Sprout Watch",
+        "overview": "Carl wants more karate belts. / Carl's upset when his cucumber seeds don't sprout.",
+        "air_date": "2026-09-01",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 23,
+        "still_path": "/kirzvLw3C2T0i2D6AEVdAYFEyrI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7717908,
+        "name": "The Square Dance/The Process",
+        "overview": "Dylan realizes he doesn't love square-dancing. / Nico wants to learn how to ride a bike.",
+        "air_date": "2026-09-02",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 23,
+        "still_path": "/dG9Hyiuul7HkLvcqm0F4MCikthq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7717910,
+        "name": "The Bark Banquet/Carl's Collection of To-Dos",
+        "overview": "Sheldon invites Carl to his family's beaver tradition. / Carl must complete his to-do list.",
+        "air_date": "2026-09-03",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 23,
+        "still_path": "/2DKy46wdXdGZnjUMnlMrCCmD69T.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt29922560:1:1",
         "title": "The Plushie Collection/The Bouncy Ball Collection",
+        "released": "2024-11-14",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2024-11-14T00:00:00.000Z",
         "overview": "Carl needs help organizing his plushie collection. / Carl loses his bouncy ball collection.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/1/w780.jpg",
-        "moviedb_id": 5432209
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oXikU6vCvdOtTjnL5Uub9Ww4QNU.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:2",
         "title": "The Fake Mustache Collection/The Lint Dinosaur Collection",
+        "released": "2024-11-15",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-11-15T00:00:00.000Z",
         "overview": "Nico is tired of being mistaken for Arugula. / Carl is excited to play Lint Dino Monday!",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/2/w780.jpg",
-        "moviedb_id": 5767741
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kIveXK3Acl9p4pWDDWMAqRuKpbA.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:3",
         "title": "Lemons!/The Butterfly Collection",
+        "released": "2024-11-18",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-11-18T00:00:00.000Z",
         "overview": "Carl learns about Sheldon’s fear. / Carl is excited to start a butterfly collection.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/3/w780.jpg",
-        "moviedb_id": 5767742
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gUjGbtkVPNvdtEk9eZuwFh3ASD3.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:4",
         "title": "Whole Lotta Lotta/Leaf it to Carl",
+        "released": "2024-11-19",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2024-11-19T00:00:00.000Z",
         "overview": "Lotta is upset when Skyler calls her “headphone girl.” / There’s a new kid in school.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/4/w780.jpg",
-        "moviedb_id": 5767743
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yNzTacsvBnLT1ehpfL49Qa3fegp.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:5",
         "title": "The Tool Collection/The Stick Collection",
+        "released": "2024-11-20",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2024-11-20T00:00:00.000Z",
         "overview": "Carl gets a universal screwdriver. / A storm creates a hole in the walkway to Carl’s house.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/5/w780.jpg",
-        "moviedb_id": 5767744
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lOtCqQBHHW9r32guyL73l0KFcRZ.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:6",
         "title": "The Fall/The Word Collection",
+        "released": "2024-11-21",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2024-11-21T00:00:00.000Z",
         "overview": "Carl doesn’t know what to do when Nico falls. / Carl learns a new word - shindig.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/6/w780.jpg",
-        "moviedb_id": 5767745
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8DMLpFwI4k6gye8EJbTG6mAkX5U.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:7",
         "title": "The Remote Control Collection/The Super Blue Moon Sleepover",
+        "released": "2024-11-25",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2024-11-25T00:00:00.000Z",
         "overview": "Forrest can’t control himself to wait his turn. / Carl has big plans for his sleepover.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/7/w780.jpg",
-        "moviedb_id": 5767746
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aWKPZmNbpzOheSPJwhx2L9HtX4D.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:8",
         "title": "A Forrest of Plans/The Marble Collection",
+        "released": "2024-11-26",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2024-11-26T00:00:00.000Z",
         "overview": "Forrest makes too many plans on the same day. / Carl and Arugula build an epic marble run.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/8/w780.jpg",
-        "moviedb_id": 5767747
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yyswI3XemhsEEkTR7UgimpB9UcA.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:9",
         "title": "The Magic Trick Collection/Listen Coach",
+        "released": "2024-11-27",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2024-11-27T00:00:00.000Z",
         "overview": "Arugula gets torn between Carl and Nico. / Can Sheldon help Carl become a good listener?",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/9/w780.jpg",
-        "moviedb_id": 5767748
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fYuBFOxZI3GwcsWJljf8i79o4dA.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:10",
         "title": "The Sticker Collection/The Baby Stuff Collection",
+        "released": "2024-11-28",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2024-11-28T00:00:00.000Z",
         "overview": "Carl’s scratch-n-sniff sticker lost its sniff! / Carl’s baby blanket has a mysterious hole.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/10/w780.jpg",
-        "moviedb_id": 5767749
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eyoip1BT37MAA55aHQgMkwNCLlr.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:11",
         "title": "The Puffball Collection/The Bottle Cap Collection",
+        "released": "2024-12-02",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2024-12-02T00:00:00.000Z",
         "overview": "Lotta competes in the Music Maker Championship. / Carl forgot his bottle caps at his dad’s.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/11/w780.jpg",
-        "moviedb_id": 5767750
+        "thumbnail": "https://image.tmdb.org/t/p/w500/85JMcxOkEJx4IvuDepHQmPsOHO2.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:12",
         "title": "A Wiggle Waggle Worries/The Pine Cone Collection",
+        "released": "2024-12-03",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2024-12-03T00:00:00.000Z",
         "overview": "Sheldon can’t wait for Carl to play his favorite beach game. / Lotta lost her blanket.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/12/w780.jpg",
-        "moviedb_id": 5767751
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lylavBJZxVqrSXFFq4wOBGhJn5i.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:13",
         "title": "The Autograph Collection/the Rope Collection",
+        "released": "2024-12-04",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2024-12-04T00:00:00.000Z",
         "overview": "Carl wants to prove that bikes aren’t for babies. / Carl and his friends build a tree fort.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/13/w780.jpg",
-        "moviedb_id": 5767752
+        "thumbnail": "https://image.tmdb.org/t/p/w500/72ULoovETdTJgpFRqUvL0LGgEEG.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:14",
         "title": "A Collection to Get Rid Of/The Button Collection",
+        "released": "2024-12-05",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2024-12-05T00:00:00.000Z",
         "overview": "Carl and his friends clean up the park. / Carl accidentally breaks Sheldon’s birthday present for his mom.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/14/w780.jpg",
-        "moviedb_id": 5767753
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q3X1fmSF6DzxfvzKw5wSaYOXHtI.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:15",
         "title": "Rhythm Blues/Giving Up the Ship",
+        "released": "2025-03-31",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2025-03-31T00:00:00.000Z",
         "overview": "Lotta experiences music in her own way. / Sheldon doesn’t want to play pirates anymore.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/15/w780.jpg",
-        "moviedb_id": 6487400
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a5ItLu7RmluEDRNJoLPbliNLwZd.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:16",
         "title": "Twin Sister Hamster Sitters Incorporated/The Sneaker Collection",
+        "released": "2025-04-01",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2025-04-01T00:00:00.000Z",
         "overview": "Nico and Arugula start a hamster sitter business! / Carl’s new sneakers hurt his feet!",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/16/w780.jpg",
-        "moviedb_id": 6487401
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hF2vGcAQdKGblI9rSrjBpX5sVNv.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:17",
         "title": "The Gratitude Collection/The Pet Rock Collection",
+        "released": "2025-04-02",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2025-04-02T00:00:00.000Z",
         "overview": "Carl and Sheldon are on a THANK YOU mission! / Carl shares his pet rocks with his friends.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/17/w780.jpg",
-        "moviedb_id": 6487403
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w0ZROilzCayeQ5GL60bd9cWO4HS.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:18",
         "title": "The Artifact Collection/Mothership Day",
+        "released": "2025-04-03",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2025-04-03T00:00:00.000Z",
         "overview": "Arugula and Carl go on an archaeologist adventure! / Carl spots a UFO on Mother’s Day!",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/18/w780.jpg",
-        "moviedb_id": 6487404
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bFdaFJT762shvyXbg4XaXbvcYpB.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:19",
         "title": "The Lost Yo-Yo/Rainy Day",
+        "released": "2025-04-04",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2025-04-04T00:00:00.000Z",
         "overview": "Carl’s medium-sized fuchsia yo-yo is missing! / A rainy day changes Carl’s pool day plans.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/19/w780.jpg",
-        "moviedb_id": 6487405
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c2rV7hPrRvJmpqFcOecKuG31Iwp.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:20",
         "title": "A New Friend/Lotta the Copycat",
+        "released": "2025-10-13",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2025-10-13T00:00:00.000Z",
         "overview": "Carl makes a new friend, Paolo. / Lotta thinks if she copies Nico, everyone will like her!",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/20/w780.jpg",
-        "moviedb_id": 6606349
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nQcEFL0u2oxzafeVeRUlwZCuNfZ.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:21",
         "title": "The Potato Collection/Nico and the Nutty Buddies",
+        "released": "2025-10-14",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2025-10-14T00:00:00.000Z",
         "overview": "Carl has an idea for school spirit day. / Nico wants to join the Junior Nutty Buddy Club.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/21/w780.jpg",
-        "moviedb_id": 6577071
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9KI2aaNXprnkUTIYE1wFvqc6pQD.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:22",
         "title": "The Green Piece/The Fuzzyworld Book of Records",
+        "released": "2025-10-15",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2025-10-15T00:00:00.000Z",
         "overview": "Dylan is excited to play his new board game. / Carl enters the FuzzyWorld Book of Records.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/22/w780.jpg",
-        "moviedb_id": 6577072
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bzTSTwFWyucGLYfQPQZMmT7yULV.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:23",
         "title": "A Fuzzytown Halloween",
+        "released": "2025-10-16",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2025-10-16T00:00:00.000Z",
         "overview": "Carl and his pals are excited about trick-or-treating until Forrest shares a spooky rumor that Mr. Price is a wizard who turns kids into chicken noodle soup.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/23/w780.jpg",
-        "moviedb_id": 6577070
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3NsJLG3Dj2oexewKPiHSyWyeM5b.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:24",
         "title": "The Crayonverters Collection/Lotta's New Instrument",
+        "released": "2026-03-30",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2026-03-30T00:00:00.000Z",
         "overview": "Carl thinks Nico broke his special crayon. / Lotta tries to learn a new instrument.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/24/w780.jpg",
-        "moviedb_id": 7128777
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rtqv8R5qFYSRGu5YQBfpyaFTsxY.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:25",
         "title": "The Meltdown/Carl's Cast",
+        "released": "2026-03-31",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2026-03-31T00:00:00.000Z",
         "overview": "Carl can’t wait for the ice cream festival! / Carl’s upset he has to wear a cast!",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/25/w780.jpg",
-        "moviedb_id": 7128780
+        "thumbnail": "https://image.tmdb.org/t/p/w500/90dOdsjgmdt47jT3sCqnqnIa4V.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:26",
         "title": "The Sweater Collection/New Bus Stop",
+        "released": "2026-04-01",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2026-04-01T00:00:00.000Z",
         "overview": "Carl’s Pop Pop knit him a new sweater. / Uh oh, Carl has a new school bus stop.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/26/w780.jpg",
-        "moviedb_id": 7128782
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eS5TtA5EWNUv1n6FInGqdASowlc.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:27",
         "title": "Show And Smell/The Campfire Conundrum",
+        "released": "2026-04-02",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2026-04-02T00:00:00.000Z",
         "overview": "Carl takes his friends on a smell tour of Fuzzytown. / Carl and his friends go camping.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/27/w780.jpg",
-        "moviedb_id": 7128783
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6RRAK4g86orVK3uRmU7SZflbMBI.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:28",
         "title": "Lotta and the Watch Party/Yes Chefs!",
+        "released": "2026-08-31",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2026-08-31T00:00:00.000Z",
         "overview": "Lotta needs time to recharge after school. / The students compete in a chef competition!",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/28/w780.jpg",
-        "moviedb_id": 7717889
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qvGFABRv0poiy54y76HfQZxcynK.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:29",
         "title": "The Karate Belt Collection/Sprout Watch",
+        "released": "2026-09-01",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "2026-09-01T00:00:00.000Z",
         "overview": "Carl wants more karate belts. / Carl's upset when his cucumber seeds don't sprout.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/29/w780.jpg",
-        "moviedb_id": 7717899
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kirzvLw3C2T0i2D6AEVdAYFEyrI.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:30",
         "title": "The Square Dance/The Process",
+        "released": "2026-09-02",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "2026-09-02T00:00:00.000Z",
         "overview": "Dylan realizes he doesn't love square-dancing. / Nico wants to learn how to ride a bike.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/30/w780.jpg",
-        "moviedb_id": 7717908
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dG9Hyiuul7HkLvcqm0F4MCikthq.jpg",
+        "runtime": 23
       },
       {
         "id": "tt29922560:1:31",
         "title": "The Bark Banquet/Carl's Collection of To-Dos",
+        "released": "2026-09-03",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "2026-09-03T00:00:00.000Z",
         "overview": "Sheldon invites Carl to his family's beaver tradition. / Carl must complete his to-do list.",
-        "thumbnail": "https://episodes.metahub.space/tt29922560/1/31/w780.jpg",
-        "moviedb_id": 7717910
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2DKy46wdXdGZnjUMnlMrCCmD69T.jpg",
+        "runtime": 23
       }
     ]
   }

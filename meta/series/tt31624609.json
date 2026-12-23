@@ -15,270 +15,518 @@
     "imdb": "tt31624609",
     "tmdb_id": "219004",
     "tvdb_id": "429155",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-10-01",
+        "episode_count": 3,
+        "poster_path": "/dc1Q8hyqblJFio2DsenMuh4YVOe.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 3,
+        "poster_path": "/yrrxyZBUIX6OD4fEaZaggsXIaek.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 3,
+        "poster_path": "/s1fXZ2FSlYCzftTtyVOgprbXg6j.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 3,
+        "poster_path": "/a9iwJpyvcs1fuB2K1P5MegzjCO.jpg"
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 6,
+        "name": "Season 6",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 7,
+        "name": "Season 7",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 8,
+        "name": "Season 8",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 3,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4188449,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2022-10-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 75,
+        "still_path": "/tHfU2Szhx3bEIjAi5UX7hpdoBtt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4306333,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2022-10-08",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 76,
+        "still_path": "/NAzMlijVPTPOXaOn8Wm7C8Y36p.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4306336,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2022-10-15",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 73,
+        "still_path": "/nebgmEIszNhLdvURTNvmHLRsKHp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4306339,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 71,
+        "still_path": "/lR2OCg7Xdtu3JtqX72Fyrgljawq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4306340,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 70,
+        "still_path": "/8CkcagWDuWn3e5SeqQ8JvsMaYOh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4306341,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 69,
+        "still_path": "/jMg4ONysFOyfucwi7uoYmEX0ZKO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4713461,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 71,
+        "still_path": "/7FDHn2xKhmcY1C8WHw2RroxD1Ju.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4713462,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 67,
+        "still_path": "/ubrzv37xHtAAXKSs3pLQ56xJ5EL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4713463,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 64,
+        "still_path": "/1Sdk5nMwgp0fVwYM8PcjYah6nsg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5322834,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": null,
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 61,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5322835,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": null,
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 61,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5322837,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": null,
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6937791,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": null,
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 65,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6937792,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": null,
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": 66,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6937793,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": null,
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": 63,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6937794,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": null,
+        "season_number": 6,
+        "episode_number": 1,
+        "runtime": 61,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6937795,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": null,
+        "season_number": 6,
+        "episode_number": 2,
+        "runtime": 61,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6937796,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": null,
+        "season_number": 6,
+        "episode_number": 3,
+        "runtime": 61,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6937797,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": null,
+        "season_number": 7,
+        "episode_number": 1,
+        "runtime": 61,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6937798,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": null,
+        "season_number": 7,
+        "episode_number": 2,
+        "runtime": 59,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6937799,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": null,
+        "season_number": 7,
+        "episode_number": 3,
+        "runtime": 62,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7124094,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": null,
+        "season_number": 8,
+        "episode_number": 1,
+        "runtime": 62,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7124095,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": null,
+        "season_number": 8,
+        "episode_number": 2,
+        "runtime": 62,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7124096,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": null,
+        "season_number": 8,
+        "episode_number": 3,
+        "runtime": 62,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt31624609:1:1",
         "title": "Episode 1",
+        "released": "2022-10-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/1/1/w780.jpg",
-        "moviedb_id": 4188449
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tHfU2Szhx3bEIjAi5UX7hpdoBtt.jpg",
+        "runtime": 75
       },
       {
         "id": "tt31624609:1:2",
         "title": "Episode 2",
+        "released": "2022-10-08",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/1/2/w780.jpg",
-        "moviedb_id": 4306333
+        "thumbnail": "https://image.tmdb.org/t/p/w500/NAzMlijVPTPOXaOn8Wm7C8Y36p.jpg",
+        "runtime": 76
       },
       {
         "id": "tt31624609:1:3",
         "title": "Episode 3",
+        "released": "2022-10-15",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/1/3/w780.jpg",
-        "moviedb_id": 4306336
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nebgmEIszNhLdvURTNvmHLRsKHp.jpg",
+        "runtime": 73
       },
       {
         "id": "tt31624609:2:1",
         "title": "Episode 1",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-15T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/2/1/w780.jpg",
-        "moviedb_id": 4306339
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lR2OCg7Xdtu3JtqX72Fyrgljawq.jpg",
+        "runtime": 71
       },
       {
         "id": "tt31624609:2:2",
         "title": "Episode 2",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-15T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/2/2/w780.jpg",
-        "moviedb_id": 4306340
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8CkcagWDuWn3e5SeqQ8JvsMaYOh.jpg",
+        "runtime": 70
       },
       {
         "id": "tt31624609:2:3",
         "title": "Episode 3",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-15T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/2/3/w780.jpg",
-        "moviedb_id": 4306341
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jMg4ONysFOyfucwi7uoYmEX0ZKO.jpg",
+        "runtime": 69
       },
       {
         "id": "tt31624609:3:1",
         "title": "Episode 1",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-15T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/3/1/w780.jpg",
-        "moviedb_id": 4713461
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7FDHn2xKhmcY1C8WHw2RroxD1Ju.jpg",
+        "runtime": 71
       },
       {
         "id": "tt31624609:3:2",
         "title": "Episode 2",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-15T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/3/2/w780.jpg",
-        "moviedb_id": 4713462
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ubrzv37xHtAAXKSs3pLQ56xJ5EL.jpg",
+        "runtime": 67
       },
       {
         "id": "tt31624609:3:3",
         "title": "Episode 3",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-15T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/3/3/w780.jpg",
-        "moviedb_id": 4713463
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1Sdk5nMwgp0fVwYM8PcjYah6nsg.jpg",
+        "runtime": 64
       },
       {
         "id": "tt31624609:4:1",
         "title": "Episode 1",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-15T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/4/1/w780.jpg",
-        "moviedb_id": 5322834
+        "runtime": 61
       },
       {
         "id": "tt31624609:4:2",
         "title": "Episode 2",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-15T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/4/2/w780.jpg",
-        "moviedb_id": 5322835
+        "runtime": 61
       },
       {
         "id": "tt31624609:4:3",
         "title": "Episode 3",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-15T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/4/3/w780.jpg",
-        "moviedb_id": 5322837
+        "runtime": 60
       },
       {
         "id": "tt31624609:5:1",
         "title": "Episode 1",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-15T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/5/1/w780.jpg",
-        "moviedb_id": 6937791
+        "runtime": 65
       },
       {
         "id": "tt31624609:5:2",
         "title": "Episode 2",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-15T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/5/2/w780.jpg",
-        "moviedb_id": 6937792
+        "runtime": 66
       },
       {
         "id": "tt31624609:5:3",
         "title": "Episode 3",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-15T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/5/3/w780.jpg",
-        "moviedb_id": 6937793
+        "runtime": 63
       },
       {
         "id": "tt31624609:6:1",
         "title": "Episode 1",
         "season": 6,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-15T00:00:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/6/1/w780.jpg",
-        "moviedb_id": 6937794
+        "runtime": 61
       },
       {
         "id": "tt31624609:6:2",
         "title": "Episode 2",
         "season": 6,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-15T00:00:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/6/2/w780.jpg",
-        "moviedb_id": 6937795
+        "runtime": 61
       },
       {
         "id": "tt31624609:6:3",
         "title": "Episode 3",
         "season": 6,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-15T00:00:15.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/6/3/w780.jpg",
-        "moviedb_id": 6937796
+        "runtime": 61
       },
       {
         "id": "tt31624609:7:1",
         "title": "Episode 1",
         "season": 7,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-15T00:00:16.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/7/1/w780.jpg",
-        "moviedb_id": 6937797
+        "runtime": 61
       },
       {
         "id": "tt31624609:7:2",
         "title": "Episode 2",
         "season": 7,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-15T00:00:17.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/7/2/w780.jpg",
-        "moviedb_id": 6937798
+        "runtime": 59
       },
       {
         "id": "tt31624609:7:3",
         "title": "Episode 3",
         "season": 7,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-15T00:00:18.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/7/3/w780.jpg",
-        "moviedb_id": 6937799
+        "runtime": 62
       },
       {
         "id": "tt31624609:8:1",
         "title": "Episode 1",
         "season": 8,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-15T00:00:19.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/8/1/w780.jpg",
-        "moviedb_id": 7124094
+        "runtime": 62
       },
       {
         "id": "tt31624609:8:2",
         "title": "Episode 2",
         "season": 8,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-15T00:00:20.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/8/2/w780.jpg",
-        "moviedb_id": 7124095
+        "runtime": 62
       },
       {
         "id": "tt31624609:8:3",
         "title": "Episode 3",
         "season": 8,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-15T00:00:21.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt31624609/8/3/w780.jpg",
-        "moviedb_id": 7124096
+        "runtime": 62
       }
     ]
   }

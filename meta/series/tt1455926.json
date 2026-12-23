@@ -14,578 +14,1082 @@
     "imdb": "tt1455926",
     "tmdb_id": "80391",
     "tvdb_id": "273295",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "When ordinary schoolboy, Matt Hatter, discovers a hidden portal in his family's movie theatre, he is transported to a mirror dimension where he becomes defender of the Multiverse. With his friends Roxie and Gomez, the new Hatter Hero must battle Super Villains, defend the realms, and save his Grandpa!",
+        "air_date": "2011-10-31",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "When ordinary schoolboy, Matt Hatter, discovers a hidden portal in his family's movie theatre, he is transported to a mirror dimension where he becomes defender of the Multiverse. With his friends Roxie and Gomez, the new Hatter Hero must battle Super Villains, defend the realms, and save his Grandpa!",
+        "air_date": "2012-03-08",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "When ordinary schoolboy, Matt Hatter, discovers a hidden portal in his family's movie theatre, he is transported to a mirror dimension where he becomes defender of the Multiverse. With his friends Roxie and Gomez, the new Hatter Hero must battle Super Villains, defend the realms, and save his Grandpa!",
+        "air_date": "2014-09-13",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "When ordinary schoolboy, Matt Hatter, discovers a hidden portal in his family's movie theatre, he is transported to a mirror dimension where he becomes defender of the Multiverse. With his friends Roxie and Gomez, the new Hatter Hero must battle Super Villains, defend the realms, and save his Grandpa!",
+        "air_date": "2015-09-13",
+        "episode_count": 13,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1510982,
+        "name": "Knights of the Multiverse",
+        "overview": "American schoolboy Matt Hatter arrives at the Coronet theatre in London to discover his Grandpa is missing and a gateway to another dimension. There, he must face Lord Tenoroc and his emissary of evil  - The Black Knight!",
+        "air_date": "2011-10-31",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926052,
+        "name": "Sting of Scorpiotron",
+        "overview": "Matt, Roxie & Gomez race against time to prevent man-machine Scorpiotron from draining all the oases in the Sea of Sands and depriving the citizens of Al-Harbar of their precious water supply.",
+        "air_date": "2011-11-01",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926053,
+        "name": "Skull of the Black Raven",
+        "overview": "Gomez is shanghaied by Ghost Pirate Redbeard in the mistaken belief he can help locate the lost Skull of the Black Raven, which will grant Redbeard the power to control minds. Matt and Roxie to the rescue!",
+        "air_date": "2011-11-02",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926054,
+        "name": "The Rise of the Mummy",
+        "overview": "Tenoroc unleashes the Mummy, with orders to find the Eye of Ra and burn the Sea of Sands to a cinder. Matt, Roxie, Gomez and a flatulent camel called Priscilla are all that stand between him and catastrophe!",
+        "air_date": "2011-11-03",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926055,
+        "name": "The Sand Warrior",
+        "overview": "The race to end all races is on - and the prize is gravity itself. It's Matt, Roxie & Gomez vs the revved up speed demon known as Cyber Racer and his mean machine the Dune Basher. Ready, get set - go!",
+        "air_date": "2011-11-07",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926056,
+        "name": "Doc Fossil",
+        "overview": "The evil Lord Tenoroc despatches deranged dino-hunter Doc Fossil to unearth the legendary demon beast, Terrorsaurus Rex. Matt, Roxie & Gomez must stop him - but first they have to face a small army of hungry Eoraptors!",
+        "air_date": "2011-11-07",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926057,
+        "name": "Little Box of Horrors",
+        "overview": "Tenoroc summons Pandora, who assumes the guise of a young girl. Thanks to Gomez and a pterodactyl called Eunice, Pandora's wicked dual nature is revealed... but too late to stop her unlocking fearsome telekinetic powers.",
+        "air_date": "2011-11-21",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926058,
+        "name": "The Maze of the Minotaur",
+        "overview": "Roxie and Gomez find a Holo-Locket, containing a clue to Grandpa Alfred's location. Tenoroc summons Minotaur, who ensnares Matt, Roxie and Gomez in a maddening energy maze and unleashes his mind-warping dread breath!",
+        "air_date": "2011-11-28",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926059,
+        "name": "The Lost Skeleton Key",
+        "overview": "When two explorers uncover the Lost Skeleton Key, Tenoroc sends Cyclops to steal it and locate the invisible portal to Tenoroc's prison dimension. Matt realizes that if the Key can free Tenoroc... it can also free his Grandpa Alfred.",
+        "air_date": "2011-12-05",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926060,
+        "name": "Twisted Genie",
+        "overview": "Evil, surfer-dude genie, Basim, goes in search of his magic lamp on behalf of Tenoroc whose goal is to unleash the Ultimate Wish. Unless Matt can find a way to destroy the lamp, the Multiverse will fall!",
+        "air_date": "2011-12-12",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926061,
+        "name": "Fire Phoenix Rising",
+        "overview": "Tenoroc commands fiery Flint Phoenix to hatch the eggs of the Firedrake releasing an army of fire-breathing monsters. Matt challenges the hot-tempered Phoenix to a daredevil race to prevent him reaching the Gem Mines.",
+        "air_date": "2012-03-05",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926062,
+        "name": "Medusa and the Stone Army",
+        "overview": "Snake-haired Medusa rises at Tenoroc's command and sets about transforming the Harmonians into Stone Warriors. When Roxie is transformed into stone, Matt and Gomez must confront and defeat an entire army without her.",
+        "air_date": "2012-03-06",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926063,
+        "name": "Chamber of Doom",
+        "overview": "In a lost temple, Professor Gorsky seeks the Lightstone, which will grant him eternal life. If Matt, Roxie and Gomez can't stop Gorsky, he will spread fear and terror throughout the Multiverse forever!",
+        "air_date": "2012-03-07",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926077,
+        "name": "Werewolf King",
+        "overview": "Lycan searches for the Lunadisc, an artefact that can create an army of werewolves. Roxie falls for the attractive Lycan, despite Matt's misgivings, and when his true Werewolf nature is revealed the race is on to find the Lunadisc first.",
+        "air_date": "2012-03-08",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926078,
+        "name": "The Curse of the Crystal Kingdom",
+        "overview": "After damaging Roxie's staff, Monkey King proceeds to transport the Harmonians and Gomez to his Crystal Kingdom. Matt and Roxie manage to free Gomez but must still find a way to destroy the Crystal Kingdom and liberate the Harmonians.",
+        "air_date": "2012-03-12",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926079,
+        "name": "Captain Lightning",
+        "overview": "When a rare 'blue lightning' storm hits Carnival City, Tenoroc seeks to harness its energy by playing Captain Lightning! Matt, Roxie and Gomez race against time to prevent Lightning erecting the final, fateful lightning catcher on the Skytower.",
+        "air_date": "2012-03-13",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926080,
+        "name": "The Dark Sorcerer",
+        "overview": "Tenoroc instructs Merlin the Sorcerer to use his astrological alchemy to precipitate an explosion mighty enough to break open his prison. Matt, Roxie and Gomez bid to stop him before an alignment of the Multiverse's twin moons creates the necessary power.",
+        "air_date": "2012-03-14",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926081,
+        "name": "Raider of the Lost Tomb",
+        "overview": "When Craw accidentally damages the Triple Sphere, Tenoroc sends Prowler to find a replacement Star Crystal. She tricks Matt, Roxie & Gomez into helping her before abandoning them to the deadly traps of the Temple of the Sun.",
+        "air_date": "2012-03-15",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926082,
+        "name": "Flight of the Witch",
+        "overview": "Arcana the Witch is at large, gathering ingredients for her Ultimate Potion, which will steal the life essence of the imprisoned Alfred Hatter. And what she needs most of all... is the 'hair of a Hatter'.",
+        "air_date": "2012-06-25",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926083,
+        "name": "Trick or Treat",
+        "overview": "When Candy Cane ensnares the Street Kids with his irresistible and will-sapping candy treats, Matt, Roxie & Gomez pick up the search for kinetic power cells that will complete their work and destroy the Triple Sphere forever.",
+        "air_date": "2012-06-26",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926084,
+        "name": "Double Trouble",
+        "overview": "Seeking the Navi-Cube, a device that can locate pocket dimensions, Henry Jekyll enlists the aid of Matt, Roxie & Gomez. But he can't restrain his dark side, the bestial Hyde, who only wants revenge on the Hatters!",
+        "air_date": "2012-06-27",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926085,
+        "name": "Solar Eclipse",
+        "overview": "Isis seals the portal connecting the Coronet to the Multiverse, trapping Matt in limbo. Roxie and Gomez must find a way to release him and defeat Isis, who is growing in power as she brings the sun closer and closer.",
+        "air_date": "2012-06-28",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926086,
+        "name": "Heart of a Vampire",
+        "overview": "Tenoroc resurrects Count Venom, who turns Roxie into his vampire slave and has her lure Matt into the Multiverse - and into his deadly clutches. Venom is searching for his Sanctuary Chamber, in which lies his immortal dark heart.",
+        "air_date": "2012-07-02",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926087,
+        "name": "Monster from the Dark Lagoon",
+        "overview": "Tenoroc vows to flush out the Street Kids by filling the sewers with toxic swamp gas, but the monstrous, water-breathing Phibious wants the whole city rendered uninhabitable. For Matt, Roxie & Gomez it's a race against time to stop him.",
+        "air_date": "2012-07-03",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926088,
+        "name": "Night of the Living Dread",
+        "overview": "On the run from Zombie Boss's zombies, Matt strikes a desperate deal with old enemy, Captain Lightning. But can he be trusted? Or will Zombie Boss succeed in eating the brains of all the super-villains in the Chronicles?",
+        "air_date": "2012-07-04",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1926089,
+        "name": "Return of the Shape Shifter",
+        "overview": "Tenoroc's been weakened enough for Grandpa Alfred to send a signal beacon to guide Matt towards his prison realm - somewhere in the Multiverse. In response, Tenoroc urgently despatches shape-shifter, Switch, to ensure that Matt's quest fails.",
+        "air_date": "2012-07-05",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214336,
+        "name": "Cell Blaster Reboot",
+        "overview": "Using his re-empowered Triple Sphere, Tenoroc unleashes Magnifico, a part-man, part-toy wrestler, to bring the Multiverse to heel. Matt, Roxie and Gomez confront him in the Region of Ruins but doubting his ability to be a Hatter Hero Matt initially falters. When Magnifico threatens the Street Kids, Matt fights back, leading to an all-out smackdown in Carnival City.",
+        "air_date": "2014-09-13",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214337,
+        "name": "Villain Vault Escape",
+        "overview": "Determined to take back the Life Cells Matt has filled with captive villains, Tenoroc sends tomb raider Prowler to steal the Chronicles. In the Sea of Sands, the conniving Prowler steals a flying carpet and lures Matt, Roxie and Gomez into ambush after ambush. Too late, Matt realizes what Tenoroc's true plan is, and the scene is set for a showdown in the Temple of the Sun.",
+        "air_date": "2014-09-20",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214338,
+        "name": "Jurassic City",
+        "overview": "Eager to awaken an army of dinosaurs under Carnival City, Tenoroc plays Doc Fossil with orders to reanimate the fossils with the power of his amber heart. Fossil seems more powerful than ever and Carnival City is soon overrun. Matt, Roxie and Gomez and a baby raptor named Spike must defeat both the dinosaur infestation and the monstrous Terrorsaurus Rex.",
+        "air_date": "2014-09-27",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214339,
+        "name": "Alliance of Evil",
+        "overview": "With the Triple Sphere at full power, Tenoroc sends three villains (Redbeard, Mummy and Medusa) into the Multiverse at once. Medusa immobilizes the Sea of Sands, the Mummy menaces Carnival City and Redbeard terrorizes the Region of Ruins. Matt, Roxie and Gomez must divide and conquer, but that's exactly what Tenoroc wants.",
+        "air_date": "2014-10-04",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214340,
+        "name": "Flight of the Golden Arrow",
+        "overview": "When a Sky Rip appears above the Region of Ruins, Tenoroc sends master-archer Cupid to find Apollo's Bow and fire an arrow into it that will shatter the walls of his prison. Matt, Roxie and Gomez race to find the artefact first, by following a series of cryptic clues, but the trouble-making Cupid is never far behind - and Matt is surplus to requirements.",
+        "air_date": "2014-10-11",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214341,
+        "name": "Return to the Future",
+        "overview": "Tenoroc plays time-bending villain Tick Tock. But when Matt frustrates Tick Tock's efforts to free previously booked villains one by one, Tenoroc decides to focus instead on the critical moment when Grandpa Alfred captured him with a Prison Orb atop Temple Mount in the Region of Ruins. Can Matt, Roxie and Gomez prevent the rise of Tenoroc and the fall of the Multiverse?",
+        "air_date": "2014-10-18",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214342,
+        "name": "The Doom Stone",
+        "overview": "Determined to turn the life-giving rain that nourishes the Multiverse into lethal acid rain, Tenoroc despatches the dim-witted Troll to find the evil Doom Stone, and use it to corrupt the Enchanted Forest's mystical Stone Circle. Virtually unstoppable thanks to his stone skin, Matt, Roxie and Gomez find Troll one of their toughest opponents, and time is running out - for the whole Multiverse.",
+        "air_date": "2014-10-25",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214343,
+        "name": "The Warrior's Code",
+        "overview": "The Black Knight returns - despatched by Tenoroc to absorb the ancient knowledge of the venerable Council of Trees. Determined to safeguard the Council, Matt, Roxie and Gomez throw every bit of strength, ingenuity and daredevil tactics at their fearsome opponent, but this time it may simply not be enough, as the Black Knight shrugs off their best efforts with contemptuous ease.",
+        "air_date": "2014-11-01",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214344,
+        "name": "Forest of Fears",
+        "overview": "Matt, Roxie and Gomez have to contend with not one but two deadly foes - the incendiary Fire Phoenix and the bull-headed Minotaur - as Tenoroc bids to bend the inhabitants of the Enchanted Forest to his will. But even empowered with his incredible Jet Suit, thanks to Minotaur's nerve-shredding Dread Breath Matt finds that the greatest enemy... is fear itself.",
+        "air_date": "2014-11-08",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214345,
+        "name": "Lightning Strikes Twice",
+        "overview": "When a meteor storm splits Captain Lightning into two Captain Lightnings, Tenoroc pits the pair of live wires against each other to find some Multivisium ore - a rare substance Tenoroc needs to progress his master plan. Matt, Roxie and Gomez have two problems at once - defeating the Lightnings and saving Carnival City's Street Kids, who are suffering from deadly Multivisium poisoning.",
+        "air_date": "2014-11-15",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214346,
+        "name": "The Tiger's Eye",
+        "overview": "Tenoroc unleashes the fearsome Shintora, tiger-ninja, to steal Roxie's staff. He plans to tap into the Forest's power at the mystical Neverglade. But Matt, Roxie and Gomez are on the striped super-villain's tail...",
+        "air_date": "2014-11-22",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214347,
+        "name": "Shrinking Gas",
+        "overview": "Small he may be, but Tenoroc's latest super-villain, Gangster Bug, can go where no other super-villain (or hero) can. In this case, it's into the critical Airways that run under the Enchanted Forest, and unless Matt, Roxie and Gomez can find a way to stop him - they'll be choked by Gangster Bug's toxic stink bombs. Matt needs a small solution to a BIG problem.",
+        "air_date": "2014-11-29",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214348,
+        "name": "The Key of Realms",
+        "overview": "The Race is on to find the Key of Realms. The Key could free Matt's Grandpa - or let Tenoroc loose, if he grabs it first. Tenoroc deploys the mighty wrecker-bot Slamdroid, to slow Matt, Roxie and Gomez down.",
+        "air_date": "2014-12-06",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214314,
+        "name": "On Wings of Doom",
+        "overview": "Matt faces his toughest challenge yet, as the winged terror Icarus seeks to claim a recently uncovered bit of Hatter tech, the Anti-Matter Blaster. In Tenoroc's hands, Samuel Hatter's invention could be corrupted and turned into a deadly weapon, so Matt must take to the skies in an awesome aerial duel... with the fate of the entire Multiverse hanging in the balance.",
+        "air_date": "2015-09-13",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214315,
+        "name": "Cave of the Keepers",
+        "overview": "Lord Tenoroc's scheming mind is set on finding the ultra-destructive Quake Hammer - and Roxie, it seems, is helping him track it down! Matt must prevent the mighty Cyclops using the Hammer to obliterate the Sea of Sands. Time is running out, but Gomez - for once - is up for the fight, having armed himself with a secret weapon from the mysterious Keepers' Cave.",
+        "air_date": "2015-09-20",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214317,
+        "name": "Many Happy Returns",
+        "overview": "It's Dad's birthday and Matt has a problem. How can Grandpa Alfred send Harry his traditional 'happy returns' of the day from his far-flung prison realm? And there are also unhappy returns in the shape of the turbo-charged Cyber-Racer, hell-bent on plunging Carnival City into never-ending darkness! The race is on but when the chequered flag falls, who will be left standing?",
+        "air_date": "2015-09-27",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214318,
+        "name": "The Root of All Evil",
+        "overview": "Count Venom is back from the dead. His broken vampire heart has been restored by Tenoroc, who has a malevolent mission for his fiendishly fanged accomplice - to poison the Enchanted Forest. Matt answers Roxie's urgent summons to find that she and Gomez are facing not just the Count, but vampire Tuk Tuks, too! And the Tuk Tuks aren't the only old friends who have turned to the dark side...",
+        "air_date": "2015-10-04",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214320,
+        "name": "Super Villain Showdown",
+        "overview": "The brawling bulldozer Slamdroid is back and the unstoppable demolition droid has the Region of Ruins in its sights, determined to reduce tranquil Harmonia to rubble. Matt, Roxie and Gomez rush to the defence of the community but if they can't withstand the bludgeoning force of Slamdroid, Matt must put all their hopes in the crushing claws of one of his most fearsome enemies - Scorpiotron!",
+        "air_date": "2015-10-11",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214321,
+        "name": "The Crime of Chaos",
+        "overview": "Tenoroc's plan to bring ruin to Carnival City nearly goes awry when his latest super-villain recruit - the dangerous but dim-witted bell-ringer Igor - takes a shine to Roxie. But his evil scheme to ring out the Chaos Bell is soon back on track. Matt must call on all his courage, wits and Hatter Tech if he is to stop Igor sounding the death-knell for the Street Kids' City home.",
+        "air_date": "2015-10-18",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214327,
+        "name": "No Strings Attached",
+        "overview": "It's no laughing matter when Puppet Master rolls into town - his mesmerising mannequins and spellbinding Harlequin Horn are enslaving the Street Kids and drawing Matt, Roxie and Gomez into a sinister sideshow ambush. Unless Matt can deliver a showstopper, this cracked command performance will net Tenoroc the Astral Map of the Multiverse and the key to absolute power.",
+        "air_date": "2015-10-25",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214329,
+        "name": "Desert of Ice",
+        "overview": "Zerona - the blood-chilling, battle-hungry ice-warrior - has brought winter to the Sea of Sands. She and her ferocious Frostbiters are deep-freezing the desert realm, at Tenoroc's bidding. It's down to Matt, Roxie and Gomez to free the Sands from Zerona's icy grip. They'll need all the help they can get from their Al Harbarian friends - and Priscilla the camel, too!",
+        "air_date": "2015-11-01",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214330,
+        "name": "Ghost in the Chronicles",
+        "overview": "As if Carnival City wasn't spooky enough, now it's got a ghost to contend with in the shape of Tenoroc's latest villain, Toxic Jack. Matt, Roxie and Gomez must brave a haunted warehouse and the spine-tingling terrors within, unaware that Jack's true plan involves a mass prison break from the Chronicles and a city full of rampaging Super Villains, all with a score to settle with Matt.",
+        "air_date": "2015-11-08",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214331,
+        "name": "Hunt of the Amber Dragon",
+        "overview": "An ancient, sacred creature has woken from its slumber to revitalise the Enchanted Forest - unless Lord Tenoroc can stop it! Tenoroc sets loose the blustering Colonel Buckshot to hunt down the Amber Dragon, and so spell doom for the Forest realm. But when the callous Colonel starts trapping Tuk Tuks for Dragon-bait, Roxie isn't about to let him get away with it...",
+        "air_date": "2015-11-15",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214333,
+        "name": "Return of the Witch",
+        "overview": "Roxie's a camel! Matt's a tasty snack for the Sand-Snakes! And the only person between Arcana the Witch and the All-Seeing Eye of Argos... is Gomez! It's time for the last of the Keepers to stand up and be counted, as Tenoroc searches for his Vault of Mystery and the evil arsenal it contains. Can Gomez defeat the mistress of malicious magic and save his friends?",
+        "air_date": "2015-11-22",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214334,
+        "name": "The All Seeing Eye",
+        "overview": "There's a shock in store for Matt in the Region of Ruins - and for once, it's a pleasant surprise! Friends and Realm Elders from across the Multiverse have come together to relive and celebrate Matt's achievements as Hatter Hero. For Lord Tenoroc, such a gathering offers too tempting a target to resist. He dispatches the mighty Magnifico, supercharged muscleman, to spoil the party.",
+        "air_date": "2015-11-29",
+        "season_number": 4,
+        "episode_number": 12,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4214335,
+        "name": "The Chaos Coin",
+        "overview": "Lowdown leprechaun Flipster uses his probability-altering Chaos Coins to swap Matt with something far-flung and remove him permanently, leaving the way clear for Tenoroc to conquer the Multiverse. But both Flipster and Tenoroc get more than they bargained for with the unexpected return of Grandpa Alfred, the previous Hatter Hero! One thing's for sure, nothing will ever be the same again!",
+        "air_date": "2015-12-06",
+        "season_number": 4,
+        "episode_number": 13,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt1455926:1:1",
         "title": "Knights of the Multiverse",
+        "released": "2011-10-31",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2011-10-31T00:00:00.000Z",
         "overview": "American schoolboy Matt Hatter arrives at the Coronet theatre in London to discover his Grandpa is missing and a gateway to another dimension. There, he must face Lord Tenoroc and his emissary of evil  - The Black Knight!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/1/w780.jpg",
-        "moviedb_id": 1510982
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:2",
         "title": "Sting of Scorpiotron",
+        "released": "2011-11-01",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2011-11-01T00:00:00.000Z",
         "overview": "Matt, Roxie & Gomez race against time to prevent man-machine Scorpiotron from draining all the oases in the Sea of Sands and depriving the citizens of Al-Harbar of their precious water supply.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/2/w780.jpg",
-        "moviedb_id": 1926052
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:3",
         "title": "Skull of the Black Raven",
+        "released": "2011-11-02",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2011-11-02T00:00:00.000Z",
         "overview": "Gomez is shanghaied by Ghost Pirate Redbeard in the mistaken belief he can help locate the lost Skull of the Black Raven, which will grant Redbeard the power to control minds. Matt and Roxie to the rescue!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/3/w780.jpg",
-        "moviedb_id": 1926053
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:4",
         "title": "The Rise of the Mummy",
+        "released": "2011-11-03",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2011-11-03T00:00:00.000Z",
         "overview": "Tenoroc unleashes the Mummy, with orders to find the Eye of Ra and burn the Sea of Sands to a cinder. Matt, Roxie, Gomez and a flatulent camel called Priscilla are all that stand between him and catastrophe!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/4/w780.jpg",
-        "moviedb_id": 1926054
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:5",
         "title": "The Sand Warrior",
+        "released": "2011-11-07",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2011-11-07T00:00:00.000Z",
         "overview": "The race to end all races is on - and the prize is gravity itself. It's Matt, Roxie & Gomez vs the revved up speed demon known as Cyber Racer and his mean machine the Dune Basher. Ready, get set - go!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/5/w780.jpg",
-        "moviedb_id": 1926055
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:6",
         "title": "Doc Fossil",
+        "released": "2011-11-07",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2011-11-07T00:00:01.000Z",
         "overview": "The evil Lord Tenoroc despatches deranged dino-hunter Doc Fossil to unearth the legendary demon beast, Terrorsaurus Rex. Matt, Roxie & Gomez must stop him - but first they have to face a small army of hungry Eoraptors!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/6/w780.jpg",
-        "moviedb_id": 1926056
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:7",
         "title": "Little Box of Horrors",
+        "released": "2011-11-21",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2011-11-21T00:00:00.000Z",
         "overview": "Tenoroc summons Pandora, who assumes the guise of a young girl. Thanks to Gomez and a pterodactyl called Eunice, Pandora's wicked dual nature is revealed... but too late to stop her unlocking fearsome telekinetic powers.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/7/w780.jpg",
-        "moviedb_id": 1926057
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:8",
         "title": "The Maze of the Minotaur",
+        "released": "2011-11-28",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2011-11-28T00:00:00.000Z",
         "overview": "Roxie and Gomez find a Holo-Locket, containing a clue to Grandpa Alfred's location. Tenoroc summons Minotaur, who ensnares Matt, Roxie and Gomez in a maddening energy maze and unleashes his mind-warping dread breath!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/8/w780.jpg",
-        "moviedb_id": 1926058
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:9",
         "title": "The Lost Skeleton Key",
+        "released": "2011-12-05",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2011-12-05T00:00:00.000Z",
         "overview": "When two explorers uncover the Lost Skeleton Key, Tenoroc sends Cyclops to steal it and locate the invisible portal to Tenoroc's prison dimension. Matt realizes that if the Key can free Tenoroc... it can also free his Grandpa Alfred.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/9/w780.jpg",
-        "moviedb_id": 1926059
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:10",
         "title": "Twisted Genie",
+        "released": "2011-12-12",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2011-12-12T00:00:00.000Z",
         "overview": "Evil, surfer-dude genie, Basim, goes in search of his magic lamp on behalf of Tenoroc whose goal is to unleash the Ultimate Wish. Unless Matt can find a way to destroy the lamp, the Multiverse will fall!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/10/w780.jpg",
-        "moviedb_id": 1926060
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:11",
         "title": "Fire Phoenix Rising",
+        "released": "2012-03-05",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2012-03-05T00:00:00.000Z",
         "overview": "Tenoroc commands fiery Flint Phoenix to hatch the eggs of the Firedrake releasing an army of fire-breathing monsters. Matt challenges the hot-tempered Phoenix to a daredevil race to prevent him reaching the Gem Mines.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/11/w780.jpg",
-        "moviedb_id": 1926061
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:12",
         "title": "Medusa and the Stone Army",
+        "released": "2012-03-06",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2012-03-06T00:00:00.000Z",
         "overview": "Snake-haired Medusa rises at Tenoroc's command and sets about transforming the Harmonians into Stone Warriors. When Roxie is transformed into stone, Matt and Gomez must confront and defeat an entire army without her.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/12/w780.jpg",
-        "moviedb_id": 1926062
+        "runtime": 22
       },
       {
         "id": "tt1455926:1:13",
         "title": "Chamber of Doom",
+        "released": "2012-03-07",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2012-03-07T00:00:00.000Z",
         "overview": "In a lost temple, Professor Gorsky seeks the Lightstone, which will grant him eternal life. If Matt, Roxie and Gomez can't stop Gorsky, he will spread fear and terror throughout the Multiverse forever!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/1/13/w780.jpg",
-        "moviedb_id": 1926063
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:1",
         "title": "Werewolf King",
+        "released": "2012-03-08",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2012-03-08T00:00:00.000Z",
         "overview": "Lycan searches for the Lunadisc, an artefact that can create an army of werewolves. Roxie falls for the attractive Lycan, despite Matt's misgivings, and when his true Werewolf nature is revealed the race is on to find the Lunadisc first.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/1/w780.jpg",
-        "moviedb_id": 1926077
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:2",
         "title": "The Curse of the Crystal Kingdom",
+        "released": "2012-03-12",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2012-03-12T00:00:00.000Z",
         "overview": "After damaging Roxie's staff, Monkey King proceeds to transport the Harmonians and Gomez to his Crystal Kingdom. Matt and Roxie manage to free Gomez but must still find a way to destroy the Crystal Kingdom and liberate the Harmonians.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/2/w780.jpg",
-        "moviedb_id": 1926078
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:3",
         "title": "Captain Lightning",
+        "released": "2012-03-13",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2012-03-13T00:00:00.000Z",
         "overview": "When a rare 'blue lightning' storm hits Carnival City, Tenoroc seeks to harness its energy by playing Captain Lightning! Matt, Roxie and Gomez race against time to prevent Lightning erecting the final, fateful lightning catcher on the Skytower.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/3/w780.jpg",
-        "moviedb_id": 1926079
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:4",
         "title": "The Dark Sorcerer",
+        "released": "2012-03-14",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2012-03-14T00:00:00.000Z",
         "overview": "Tenoroc instructs Merlin the Sorcerer to use his astrological alchemy to precipitate an explosion mighty enough to break open his prison. Matt, Roxie and Gomez bid to stop him before an alignment of the Multiverse's twin moons creates the necessary power.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/4/w780.jpg",
-        "moviedb_id": 1926080
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:5",
         "title": "Raider of the Lost Tomb",
+        "released": "2012-03-15",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2012-03-15T00:00:00.000Z",
         "overview": "When Craw accidentally damages the Triple Sphere, Tenoroc sends Prowler to find a replacement Star Crystal. She tricks Matt, Roxie & Gomez into helping her before abandoning them to the deadly traps of the Temple of the Sun.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/5/w780.jpg",
-        "moviedb_id": 1926081
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:6",
         "title": "Flight of the Witch",
+        "released": "2012-06-25",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2012-06-25T00:00:00.000Z",
         "overview": "Arcana the Witch is at large, gathering ingredients for her Ultimate Potion, which will steal the life essence of the imprisoned Alfred Hatter. And what she needs most of all... is the 'hair of a Hatter'.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/6/w780.jpg",
-        "moviedb_id": 1926082
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:7",
         "title": "Trick or Treat",
+        "released": "2012-06-26",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2012-06-26T00:00:00.000Z",
         "overview": "When Candy Cane ensnares the Street Kids with his irresistible and will-sapping candy treats, Matt, Roxie & Gomez pick up the search for kinetic power cells that will complete their work and destroy the Triple Sphere forever.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/7/w780.jpg",
-        "moviedb_id": 1926083
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:8",
         "title": "Double Trouble",
+        "released": "2012-06-27",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2012-06-27T00:00:00.000Z",
         "overview": "Seeking the Navi-Cube, a device that can locate pocket dimensions, Henry Jekyll enlists the aid of Matt, Roxie & Gomez. But he can't restrain his dark side, the bestial Hyde, who only wants revenge on the Hatters!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/8/w780.jpg",
-        "moviedb_id": 1926084
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:9",
         "title": "Solar Eclipse",
+        "released": "2012-06-28",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2012-06-28T00:00:00.000Z",
         "overview": "Isis seals the portal connecting the Coronet to the Multiverse, trapping Matt in limbo. Roxie and Gomez must find a way to release him and defeat Isis, who is growing in power as she brings the sun closer and closer.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/9/w780.jpg",
-        "moviedb_id": 1926085
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:10",
         "title": "Heart of a Vampire",
+        "released": "2012-07-02",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2012-07-02T00:00:00.000Z",
         "overview": "Tenoroc resurrects Count Venom, who turns Roxie into his vampire slave and has her lure Matt into the Multiverse - and into his deadly clutches. Venom is searching for his Sanctuary Chamber, in which lies his immortal dark heart.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/10/w780.jpg",
-        "moviedb_id": 1926086
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:11",
         "title": "Monster from the Dark Lagoon",
+        "released": "2012-07-03",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2012-07-03T00:00:00.000Z",
         "overview": "Tenoroc vows to flush out the Street Kids by filling the sewers with toxic swamp gas, but the monstrous, water-breathing Phibious wants the whole city rendered uninhabitable. For Matt, Roxie & Gomez it's a race against time to stop him.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/11/w780.jpg",
-        "moviedb_id": 1926087
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:12",
         "title": "Night of the Living Dread",
+        "released": "2012-07-04",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2012-07-04T00:00:00.000Z",
         "overview": "On the run from Zombie Boss's zombies, Matt strikes a desperate deal with old enemy, Captain Lightning. But can he be trusted? Or will Zombie Boss succeed in eating the brains of all the super-villains in the Chronicles?",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/12/w780.jpg",
-        "moviedb_id": 1926088
+        "runtime": 22
       },
       {
         "id": "tt1455926:2:13",
         "title": "Return of the Shape Shifter",
+        "released": "2012-07-05",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2012-07-05T00:00:00.000Z",
         "overview": "Tenoroc's been weakened enough for Grandpa Alfred to send a signal beacon to guide Matt towards his prison realm - somewhere in the Multiverse. In response, Tenoroc urgently despatches shape-shifter, Switch, to ensure that Matt's quest fails.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/2/13/w780.jpg",
-        "moviedb_id": 1926089
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:1",
         "title": "Cell Blaster Reboot",
+        "released": "2014-09-13",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2014-09-13T00:00:00.000Z",
         "overview": "Using his re-empowered Triple Sphere, Tenoroc unleashes Magnifico, a part-man, part-toy wrestler, to bring the Multiverse to heel. Matt, Roxie and Gomez confront him in the Region of Ruins but doubting his ability to be a Hatter Hero Matt initially falters. When Magnifico threatens the Street Kids, Matt fights back, leading to an all-out smackdown in Carnival City.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/1/w780.jpg",
-        "moviedb_id": 4214336
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:2",
         "title": "Villain Vault Escape",
+        "released": "2014-09-20",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2014-09-20T00:00:00.000Z",
         "overview": "Determined to take back the Life Cells Matt has filled with captive villains, Tenoroc sends tomb raider Prowler to steal the Chronicles. In the Sea of Sands, the conniving Prowler steals a flying carpet and lures Matt, Roxie and Gomez into ambush after ambush. Too late, Matt realizes what Tenoroc's true plan is, and the scene is set for a showdown in the Temple of the Sun.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/2/w780.jpg",
-        "moviedb_id": 4214337
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:3",
         "title": "Jurassic City",
+        "released": "2014-09-27",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2014-09-27T00:00:00.000Z",
         "overview": "Eager to awaken an army of dinosaurs under Carnival City, Tenoroc plays Doc Fossil with orders to reanimate the fossils with the power of his amber heart. Fossil seems more powerful than ever and Carnival City is soon overrun. Matt, Roxie and Gomez and a baby raptor named Spike must defeat both the dinosaur infestation and the monstrous Terrorsaurus Rex.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/3/w780.jpg",
-        "moviedb_id": 4214338
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:4",
         "title": "Alliance of Evil",
+        "released": "2014-10-04",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2014-10-04T00:00:00.000Z",
         "overview": "With the Triple Sphere at full power, Tenoroc sends three villains (Redbeard, Mummy and Medusa) into the Multiverse at once. Medusa immobilizes the Sea of Sands, the Mummy menaces Carnival City and Redbeard terrorizes the Region of Ruins. Matt, Roxie and Gomez must divide and conquer, but that's exactly what Tenoroc wants.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/4/w780.jpg",
-        "moviedb_id": 4214339
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:5",
         "title": "Flight of the Golden Arrow",
+        "released": "2014-10-11",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2014-10-11T00:00:00.000Z",
         "overview": "When a Sky Rip appears above the Region of Ruins, Tenoroc sends master-archer Cupid to find Apollo's Bow and fire an arrow into it that will shatter the walls of his prison. Matt, Roxie and Gomez race to find the artefact first, by following a series of cryptic clues, but the trouble-making Cupid is never far behind - and Matt is surplus to requirements.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/5/w780.jpg",
-        "moviedb_id": 4214340
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:6",
         "title": "Return to the Future",
+        "released": "2014-10-18",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2014-10-18T00:00:00.000Z",
         "overview": "Tenoroc plays time-bending villain Tick Tock. But when Matt frustrates Tick Tock's efforts to free previously booked villains one by one, Tenoroc decides to focus instead on the critical moment when Grandpa Alfred captured him with a Prison Orb atop Temple Mount in the Region of Ruins. Can Matt, Roxie and Gomez prevent the rise of Tenoroc and the fall of the Multiverse?",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/6/w780.jpg",
-        "moviedb_id": 4214341
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:7",
         "title": "The Doom Stone",
+        "released": "2014-10-25",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2014-10-25T00:00:00.000Z",
         "overview": "Determined to turn the life-giving rain that nourishes the Multiverse into lethal acid rain, Tenoroc despatches the dim-witted Troll to find the evil Doom Stone, and use it to corrupt the Enchanted Forest's mystical Stone Circle. Virtually unstoppable thanks to his stone skin, Matt, Roxie and Gomez find Troll one of their toughest opponents, and time is running out - for the whole Multiverse.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/7/w780.jpg",
-        "moviedb_id": 4214342
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:8",
         "title": "The Warrior's Code",
+        "released": "2014-11-01",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2014-11-01T00:00:00.000Z",
         "overview": "The Black Knight returns - despatched by Tenoroc to absorb the ancient knowledge of the venerable Council of Trees. Determined to safeguard the Council, Matt, Roxie and Gomez throw every bit of strength, ingenuity and daredevil tactics at their fearsome opponent, but this time it may simply not be enough, as the Black Knight shrugs off their best efforts with contemptuous ease.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/8/w780.jpg",
-        "moviedb_id": 4214343
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:9",
         "title": "Forest of Fears",
+        "released": "2014-11-08",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2014-11-08T00:00:00.000Z",
         "overview": "Matt, Roxie and Gomez have to contend with not one but two deadly foes - the incendiary Fire Phoenix and the bull-headed Minotaur - as Tenoroc bids to bend the inhabitants of the Enchanted Forest to his will. But even empowered with his incredible Jet Suit, thanks to Minotaur's nerve-shredding Dread Breath Matt finds that the greatest enemy... is fear itself.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/9/w780.jpg",
-        "moviedb_id": 4214344
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:10",
         "title": "Lightning Strikes Twice",
+        "released": "2014-11-15",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2014-11-15T00:00:00.000Z",
         "overview": "When a meteor storm splits Captain Lightning into two Captain Lightnings, Tenoroc pits the pair of live wires against each other to find some Multivisium ore - a rare substance Tenoroc needs to progress his master plan. Matt, Roxie and Gomez have two problems at once - defeating the Lightnings and saving Carnival City's Street Kids, who are suffering from deadly Multivisium poisoning.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/10/w780.jpg",
-        "moviedb_id": 4214345
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:11",
         "title": "The Tiger's Eye",
+        "released": "2014-11-22",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2014-11-22T00:00:00.000Z",
         "overview": "Tenoroc unleashes the fearsome Shintora, tiger-ninja, to steal Roxie's staff. He plans to tap into the Forest's power at the mystical Neverglade. But Matt, Roxie and Gomez are on the striped super-villain's tail...",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/11/w780.jpg",
-        "moviedb_id": 4214346
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:12",
         "title": "Shrinking Gas",
+        "released": "2014-11-29",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2014-11-29T00:00:00.000Z",
         "overview": "Small he may be, but Tenoroc's latest super-villain, Gangster Bug, can go where no other super-villain (or hero) can. In this case, it's into the critical Airways that run under the Enchanted Forest, and unless Matt, Roxie and Gomez can find a way to stop him - they'll be choked by Gangster Bug's toxic stink bombs. Matt needs a small solution to a BIG problem.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/12/w780.jpg",
-        "moviedb_id": 4214347
+        "runtime": 22
       },
       {
         "id": "tt1455926:3:13",
         "title": "The Key of Realms",
+        "released": "2014-12-06",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2014-12-06T00:00:00.000Z",
         "overview": "The Race is on to find the Key of Realms. The Key could free Matt's Grandpa - or let Tenoroc loose, if he grabs it first. Tenoroc deploys the mighty wrecker-bot Slamdroid, to slow Matt, Roxie and Gomez down.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/3/13/w780.jpg",
-        "moviedb_id": 4214348
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:1",
         "title": "On Wings of Doom",
+        "released": "2015-09-13",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2015-09-13T00:00:00.000Z",
         "overview": "Matt faces his toughest challenge yet, as the winged terror Icarus seeks to claim a recently uncovered bit of Hatter tech, the Anti-Matter Blaster. In Tenoroc's hands, Samuel Hatter's invention could be corrupted and turned into a deadly weapon, so Matt must take to the skies in an awesome aerial duel... with the fate of the entire Multiverse hanging in the balance.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/1/w780.jpg",
-        "moviedb_id": 4214314
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:2",
         "title": "Cave of the Keepers",
+        "released": "2015-09-20",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2015-09-20T00:00:00.000Z",
         "overview": "Lord Tenoroc's scheming mind is set on finding the ultra-destructive Quake Hammer - and Roxie, it seems, is helping him track it down! Matt must prevent the mighty Cyclops using the Hammer to obliterate the Sea of Sands. Time is running out, but Gomez - for once - is up for the fight, having armed himself with a secret weapon from the mysterious Keepers' Cave.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/2/w780.jpg",
-        "moviedb_id": 4214315
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:3",
         "title": "Many Happy Returns",
+        "released": "2015-09-27",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2015-09-27T00:00:00.000Z",
         "overview": "It's Dad's birthday and Matt has a problem. How can Grandpa Alfred send Harry his traditional 'happy returns' of the day from his far-flung prison realm? And there are also unhappy returns in the shape of the turbo-charged Cyber-Racer, hell-bent on plunging Carnival City into never-ending darkness! The race is on but when the chequered flag falls, who will be left standing?",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/3/w780.jpg",
-        "moviedb_id": 4214317
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:4",
         "title": "The Root of All Evil",
+        "released": "2015-10-04",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2015-10-04T00:00:00.000Z",
         "overview": "Count Venom is back from the dead. His broken vampire heart has been restored by Tenoroc, who has a malevolent mission for his fiendishly fanged accomplice - to poison the Enchanted Forest. Matt answers Roxie's urgent summons to find that she and Gomez are facing not just the Count, but vampire Tuk Tuks, too! And the Tuk Tuks aren't the only old friends who have turned to the dark side...",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/4/w780.jpg",
-        "moviedb_id": 4214318
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:5",
         "title": "Super Villain Showdown",
+        "released": "2015-10-11",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2015-10-11T00:00:00.000Z",
         "overview": "The brawling bulldozer Slamdroid is back and the unstoppable demolition droid has the Region of Ruins in its sights, determined to reduce tranquil Harmonia to rubble. Matt, Roxie and Gomez rush to the defence of the community but if they can't withstand the bludgeoning force of Slamdroid, Matt must put all their hopes in the crushing claws of one of his most fearsome enemies - Scorpiotron!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/5/w780.jpg",
-        "moviedb_id": 4214320
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:6",
         "title": "The Crime of Chaos",
+        "released": "2015-10-18",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2015-10-18T00:00:00.000Z",
         "overview": "Tenoroc's plan to bring ruin to Carnival City nearly goes awry when his latest super-villain recruit - the dangerous but dim-witted bell-ringer Igor - takes a shine to Roxie. But his evil scheme to ring out the Chaos Bell is soon back on track. Matt must call on all his courage, wits and Hatter Tech if he is to stop Igor sounding the death-knell for the Street Kids' City home.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/6/w780.jpg",
-        "moviedb_id": 4214321
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:7",
         "title": "No Strings Attached",
+        "released": "2015-10-25",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2015-10-25T00:00:00.000Z",
         "overview": "It's no laughing matter when Puppet Master rolls into town - his mesmerising mannequins and spellbinding Harlequin Horn are enslaving the Street Kids and drawing Matt, Roxie and Gomez into a sinister sideshow ambush. Unless Matt can deliver a showstopper, this cracked command performance will net Tenoroc the Astral Map of the Multiverse and the key to absolute power.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/7/w780.jpg",
-        "moviedb_id": 4214327
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:8",
         "title": "Desert of Ice",
+        "released": "2015-11-01",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2015-11-01T00:00:00.000Z",
         "overview": "Zerona - the blood-chilling, battle-hungry ice-warrior - has brought winter to the Sea of Sands. She and her ferocious Frostbiters are deep-freezing the desert realm, at Tenoroc's bidding. It's down to Matt, Roxie and Gomez to free the Sands from Zerona's icy grip. They'll need all the help they can get from their Al Harbarian friends - and Priscilla the camel, too!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/8/w780.jpg",
-        "moviedb_id": 4214329
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:9",
         "title": "Ghost in the Chronicles",
+        "released": "2015-11-08",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "2015-11-08T00:00:00.000Z",
         "overview": "As if Carnival City wasn't spooky enough, now it's got a ghost to contend with in the shape of Tenoroc's latest villain, Toxic Jack. Matt, Roxie and Gomez must brave a haunted warehouse and the spine-tingling terrors within, unaware that Jack's true plan involves a mass prison break from the Chronicles and a city full of rampaging Super Villains, all with a score to settle with Matt.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/9/w780.jpg",
-        "moviedb_id": 4214330
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:10",
         "title": "Hunt of the Amber Dragon",
+        "released": "2015-11-15",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "2015-11-15T00:00:00.000Z",
         "overview": "An ancient, sacred creature has woken from its slumber to revitalise the Enchanted Forest - unless Lord Tenoroc can stop it! Tenoroc sets loose the blustering Colonel Buckshot to hunt down the Amber Dragon, and so spell doom for the Forest realm. But when the callous Colonel starts trapping Tuk Tuks for Dragon-bait, Roxie isn't about to let him get away with it...",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/10/w780.jpg",
-        "moviedb_id": 4214331
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:11",
         "title": "Return of the Witch",
+        "released": "2015-11-22",
         "season": 4,
         "episode": 11,
-        "number": 11,
-        "released": "2015-11-22T00:00:00.000Z",
         "overview": "Roxie's a camel! Matt's a tasty snack for the Sand-Snakes! And the only person between Arcana the Witch and the All-Seeing Eye of Argos... is Gomez! It's time for the last of the Keepers to stand up and be counted, as Tenoroc searches for his Vault of Mystery and the evil arsenal it contains. Can Gomez defeat the mistress of malicious magic and save his friends?",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/11/w780.jpg",
-        "moviedb_id": 4214333
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:12",
         "title": "The All Seeing Eye",
+        "released": "2015-11-29",
         "season": 4,
         "episode": 12,
-        "number": 12,
-        "released": "2015-11-29T00:00:00.000Z",
         "overview": "There's a shock in store for Matt in the Region of Ruins - and for once, it's a pleasant surprise! Friends and Realm Elders from across the Multiverse have come together to relive and celebrate Matt's achievements as Hatter Hero. For Lord Tenoroc, such a gathering offers too tempting a target to resist. He dispatches the mighty Magnifico, supercharged muscleman, to spoil the party.",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/12/w780.jpg",
-        "moviedb_id": 4214334
+        "runtime": 22
       },
       {
         "id": "tt1455926:4:13",
         "title": "The Chaos Coin",
+        "released": "2015-12-06",
         "season": 4,
         "episode": 13,
-        "number": 13,
-        "released": "2015-12-06T00:00:00.000Z",
         "overview": "Lowdown leprechaun Flipster uses his probability-altering Chaos Coins to swap Matt with something far-flung and remove him permanently, leaving the way clear for Tenoroc to conquer the Multiverse. But both Flipster and Tenoroc get more than they bargained for with the unexpected return of Grandpa Alfred, the previous Hatter Hero! One thing's for sure, nothing will ever be the same again!",
-        "thumbnail": "https://episodes.metahub.space/tt1455926/4/13/w780.jpg",
-        "moviedb_id": 4214335
+        "runtime": 22
       }
     ]
   }

@@ -18,578 +18,1163 @@
     "imdb": "tt11714912",
     "tmdb_id": "109330",
     "tvdb_id": "387162",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-09-07",
+        "episode_count": 6,
+        "poster_path": "/p0SZdycjCUndYvnrTDTDaygx7i9.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2020-12-11",
+        "episode_count": 6,
+        "poster_path": "/t2Ygye99YD6effhgnyZykCdaLyQ.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2021-05-27",
+        "episode_count": 7,
+        "poster_path": "/aDH8KwNlWLb3zttQVbo2Z9Q1aMR.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2021-08-06",
+        "episode_count": 6,
+        "poster_path": "/k22ySeRLGBCofr30cUqljP44mdo.jpg"
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2021-11-11",
+        "episode_count": 7,
+        "poster_path": "/uemtkIr16GVuHyMbocbnIRRLLK5.jpg"
+      },
+      {
+        "season_number": 6,
+        "name": "Season 6",
+        "overview": "",
+        "air_date": "2022-01-13",
+        "episode_count": 6,
+        "poster_path": "/7iYIfy2AUH3tjpNExOZxt7CvKM9.jpg"
+      },
+      {
+        "season_number": 7,
+        "name": "Season 7",
+        "overview": "",
+        "air_date": "2022-04-04",
+        "episode_count": 6,
+        "poster_path": "/y958a2nRnKUJy1OTorOP5bVqsPs.jpg"
+      },
+      {
+        "season_number": 8,
+        "name": "Season 8",
+        "overview": "",
+        "air_date": "2022-06-30",
+        "episode_count": 8,
+        "poster_path": "/tGjSC0LxLDCDr0ujl67X2cXhvmj.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2421786,
+        "name": "The Bear Necessities",
+        "overview": "When their favorite zoo visitor loses his teddy bear, our gang goes on a wild adventure through New York City to return it to him - and in the process Marty learns that some things in life can't be found in an instruction manual.",
+        "air_date": "2020-09-07",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/yAxk2FjQ3DZ92DfA5LTtJzmvfPp.jpg",
+        "vote_average": 8.2
+      },
+      {
+        "id": 2422675,
+        "name": "Melman at the Movies",
+        "overview": "Melman finds a lucky flower and is convinced that today will be his best day ever. But when a series of unlucky events threatens to ruin his day, he's faced with the choice to drown in his sorrows or \"take back the day.\"",
+        "air_date": "2020-09-07",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/o0QjwytYY2evMiCCBTCq9b5DwCx.jpg",
+        "vote_average": 9.4
+      },
+      {
+        "id": 2422676,
+        "name": "Everybody Loves a (Sea) Lion",
+        "overview": "When the happy-go-lucky sea lions draw crowds away from his show, Alex decides that he needs to act like the sea lions. But upon finding his attempts to compete with them don’t bring back the crowds, Alex learns to be true to himself.",
+        "air_date": "2020-09-07",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/ndSf4OiiegNworvKihIHMPfCU37.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2422677,
+        "name": "Hippo Lake",
+        "overview": "Gloria's belief in herself is tested when she auditions for \"Swan Lake\" and gets rejected because she's a hippo. With some help from her friends, she learns that she doesn't need someone else to decide she's a prima hipporina—she already is.",
+        "air_date": "2020-09-07",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/j3zGyqBbe8oyOTrGnoEfNBwtPsD.jpg",
+        "vote_average": 9.8
+      },
+      {
+        "id": 2422678,
+        "name": "Best Fans Forever",
+        "overview": "The gang heads to \"Best Fans Day\" at NY's Giraffe Stadium, where Alex gets caught up in the attention of rooting for the winning team. When his behavior ends up hurting Marty's feelings, Alex learns that his friends are the only team that matters.",
+        "air_date": "2020-09-07",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/wdfZYhOA9lbesbQiBUhNxz0PXch.jpg",
+        "vote_average": 9.8
+      },
+      {
+        "id": 2422679,
+        "name": "Gloriasaurus",
+        "overview": "The gang plans to celebrate Melman’s birthday at an outer space exhibit featuring a cool space-rover vehicle. But when Gloria becomes obsessed with a handheld game, she misses out on special moments with her friends and learns the value of living in the present.",
+        "air_date": "2020-09-07",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/tyMkNINhe9oqYRggHZDYPSnQG6C.jpg",
+        "vote_average": 9.8
+      },
+      {
+        "id": 2555761,
+        "name": "A Tale of Two Kitties",
+        "overview": "Alex is mistaken for a Maine Coon and takes over that cat’s life in the penthouse. At first, comfortable with his shmancy new life, Alex grows to miss his old life and learns that it’s lonely at the top.",
+        "air_date": "2020-12-11",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/9gF12T97ZT7x6kgVqR5VheSUJQW.jpg",
+        "vote_average": 8.6
+      },
+      {
+        "id": 2555763,
+        "name": "Fire Marshal Melman",
+        "overview": "On Junior Marshals’ Day at the fire station, Melman gets stuck in a firetruck on its way to a real emergency. With Alex’s help, Melman must overcome his fear of heights to help save a stuck cat, and learn that even heroes get scared sometimes.",
+        "air_date": "2020-12-11",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/cQ3PYkQuRA2GOma4CMYf0uaBnSf.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2555764,
+        "name": "Fancy Fifths",
+        "overview": "When Marty accidentally “steals” a pair of slippers from a department store, he plans an elaborate “heist” to return them and learns in the end that it’s easier to own up to your mistakes than to cover them up.",
+        "air_date": "2020-12-11",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/1a0PhQqbO8imodKIErROO2ybCt3.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2555765,
+        "name": "Hedgehog Sitters Club",
+        "overview": "When a litter of hedgehogs are temporarily relocated to the habitat, Alex, Marty, Melman, and Gloria become their “babysitters.”",
+        "air_date": "2020-12-11",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/exMlQ8bFv46XJKSYEoaFJiIIkNE.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2555766,
+        "name": "CupKate",
+        "overview": "It‘s Kate‘s birthday and everyone in the habitat has something amazing planned, but Melman is worried that his homemade/hoof-made gift won’t measure up.",
+        "air_date": "2020-12-11",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/x72jsDvbPP0OBNaBybqll95gzHy.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2555767,
+        "name": "Pest Side Story",
+        "overview": "Gloria becomes determined to earn her Queen of Kindness Kidizen badge and welcomes some free-spirited rats who need a place to stay into the habitat.",
+        "air_date": "2020-12-11",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/jvf1HJ40C2l9ffN09uHpFjPIebR.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2982045,
+        "name": "Alex and Behemoth",
+        "overview": "When Alex realizes he’s too small to climb onto his new habitat “stage”, he feels too small for his dreams- until he hears of a big, new roller coaster at Coney Island and figures if he can ride the big coaster, that’ll prove that he’s a BIG deal!",
+        "air_date": "2021-05-27",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/WkDksNuhAQB2P1OlKJYaokBSIo.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2982046,
+        "name": "I Love Lucia",
+        "overview": "The habitat is celebrating “Sloth Day” in honor of its newest arrival: cool, chill, Lucia the sloth, who just arrived from Costa Rica!",
+        "air_date": "2021-05-27",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/nmSLyTnLAef1OinakocBznqp1z2.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2982047,
+        "name": "Happy Snooze Year",
+        "overview": "When Melman learns that his friends stay up late every New Year’s Eve to watch the ball drop in Times Square, he’s determined to stay up with the big kids and join the fun.",
+        "air_date": "2021-05-27",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/cUdoDp9ArfWOPwcDgrv4hQNhPjR.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2982048,
+        "name": "A Tadpole Tale",
+        "overview": "When fun-loving, water-dwelling tadpole LALA shows up in Gloria’s tank, the two become underwater besties!",
+        "air_date": "2021-05-27",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/k9j6vN4qHEvimLTh0wbeH2BgNi1.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2982051,
+        "name": "Groundhog Day",
+        "overview": "Gloria wants spring to come! She’s SICK of winter and is counting down the days until the Central Park pond melts so she can retrieve a toy she lost in the water before it froze!",
+        "air_date": "2021-05-27",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/p5rgsT9Jq6hLn4TL3EtSgCiA438.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2982055,
+        "name": "Whatever Floats Your Float",
+        "overview": "Marty relishes his role as producer/organizer of the annual Animal Pride Parade. So when an unusual striped animal arrives, Marty tries to figure out which animal float ODEE ELIOT belongs on.",
+        "air_date": "2021-05-27",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/axZfRwkkEvI6U92mYNr4kVVSWUl.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2982058,
+        "name": "A Roar Is Born",
+        "overview": "Alex lands a role in a big Hollywood movie, but his part is threatened by a diva-like bull. Alex nearly gives up, but with the help of his friends, learns that no one can bully him out of what he loves to do.",
+        "air_date": "2021-05-27",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/nkAuK36tgzSRO4HWCyTLyIkVZi2.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3111281,
+        "name": "The First Lost Tooth",
+        "overview": "When Melman loses his first tooth, he fears he won't be Kate's baby any more and goes on a city-wide chase to recover his tooth before Kate can replace him with a younger, cuter animal.",
+        "air_date": "2021-08-06",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/3VpguYNCqC8DBZEVmpBLksVgpy2.jpg",
+        "vote_average": 8.3
+      },
+      {
+        "id": 3111282,
+        "name": "The Lone Park Ranger",
+        "overview": "When Ranger Hoof invites Marty on a Junior Ranger night trot in Central Park, Marty is determined to prove he's got what it takes to do the job - but when Alex tags along for the ride, Marty learns that \"what it takes' is a whole lot of teamwork.",
+        "air_date": "2021-08-06",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/1W7sMZuCzxZgtIaET1s0xUGOnP0.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3111283,
+        "name": "The Year of the Lion",
+        "overview": "During the Lunar New Year festival, Alex is disappointed to learn that there's no Year of the Lion. Determined to be somebody important, he sets out to become the star of the festival by taking on the role of the Dragon - but he eventually learns that every role has importance and realises the costume that fits him best is his own fur.",
+        "air_date": "2021-08-06",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/qxH33vH0CGT0koRgcoL4SiGAbfz.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3111284,
+        "name": "A Frog-let Tale",
+        "overview": "Lala, who's grown into a froglet, is ready to finally join the gang on a big adventure in the city! But she relies on her water bowl to get around, and Gloria goes overboard in trying to protect her tiny friend in the big world… Only to realise that she underestimated all Lala is capable of doing.",
+        "air_date": "2021-08-06",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/jPpI7p3Fg1bi2qUw6TXtAwXZ8qL.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3111285,
+        "name": "Snow Day",
+        "overview": "When a snowstorm blocks Kate from accessing the zoo, Melman decides to become \"substitute Kate\" and make sure the animals are cared for. But when the animals go wild in the snow, Melman's future-paramedic skills are put to the test during an outbreak of stubbed toes and boo-boos. A series of stumbles makes Melman question whether he's cut out to be a paramedic - until he learns that mastering a goal takes grit!",
+        "air_date": "2021-08-06",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/9fg0gI7oioSQoVUTND0camU4VZx.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3111286,
+        "name": "Hermit Fab",
+        "overview": "When Gloria meets a shy hermit crab, named Starlene, with a secret talent of tap dancing, Gloria plans a flashy production for Starlene’s debut so she can share her talent with the world!",
+        "air_date": "2021-08-06",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/ziHSjdkH56N0LKRWweWbH51ojl9.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3332467,
+        "name": "A Frog Tale",
+        "overview": "When Lala announces she's moving out of the habitat, Gloria feels sad. But instead of admitting it, she puts all her energy into throwing the \"happiest\" goodbye party for her tank mate's last day in the habitat.",
+        "air_date": "2021-11-11",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/jjHG4pwmzJRH4P2u7ssnSVHIgB1.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3333536,
+        "name": "A Little Too Wild",
+        "overview": "When the gang goes camping in vacant part of the zoo, Melman is nervous for his first ever sleepover away from the habitat and relies on his friends to scare-proof the experience for him.",
+        "air_date": "2021-11-11",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/h5iSh07LItFVKKO0TfXFOrqqAMD.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3333537,
+        "name": "Journey to the Secret Playground",
+        "overview": "When the gang gets bored of their old toys, a mysterious treasure map appears to be the answer to their problems. But when the treasure isn't what they expected, the gang learns that you can make your own fun.",
+        "air_date": "2021-11-11",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/enwFUOUOSFG1EVYfPN16SSATpUM.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3333538,
+        "name": "The Losing Game",
+        "overview": "When the gang plans a habitat-wide, friendly basketball tournament, Gloria becomes overly competitive in her quest to win. After she resorts to cheating, Gloria realises that real winners are good sports, and everyone has more fun when they play fair and square.",
+        "air_date": "2021-11-11",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/ykwPJDLbVQJKKYEwUfkQ89m4k8R.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3333539,
+        "name": "Pizza Pigeon",
+        "overview": "Alex prepares an acrobatic performance which he wants to perform on Mary Sue and Todd's new live talk show! But when Ant'ney unexpectedly goes viral and is invited on the show instead, Alex is determined to outshine his friend and learns that a friend's success doesn't diminish his own.",
+        "air_date": "2021-11-11",
+        "season_number": 5,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/ioMoWVstnCn8hv40cMIUffvR4e1.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3333541,
+        "name": "Library Lockout",
+        "overview": "When the gang asks him to read aloud their new favourite mystery book, Marty is too embarrassed to admit that he hasn't yet mastered reading. Marty obsesses so hard on his reading practice that he gets locked inside the library overnight with one of the library's therapy dogs, leaving the pair to team up and bust out before sunrise.",
+        "air_date": "2021-11-11",
+        "season_number": 5,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/5mz8aLOyfwb8pkq4Y04uIfJ3z9N.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5895120,
+        "name": "Holiday Goose Chase",
+        "overview": "During the holidays in the habitat, Melman’s determined to add one more sticker to his yearly “nice” list.",
+        "air_date": "2021-11-18",
+        "season_number": 5,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/qzq7kyIIJTJ8sT6O3la0ZxdWQxs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3438654,
+        "name": "Lost and Pound",
+        "overview": "Marty finds a puppy and, deeming it a Lost and Found item, resolves to locate its owner- until the pup turns out to be a wild Arctic Wolf Pup, and much more of a handful than Marty anticipated.",
+        "air_date": "2022-01-13",
+        "season_number": 6,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/hH1evqdjdeQKmeR8ztYJwVCXri6.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3447175,
+        "name": "Strictly Salsa",
+        "overview": "When a famous salsa-dancing parrot from Cuba comes to the guest habitat, Gloria’s determined to reunite the icon with her estranged dance partner, ultimately learning to mind her own business in matters of the heart!",
+        "air_date": "2022-01-13",
+        "season_number": 6,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/txtRfDsic1oSauooreznRXQgBHD.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3447176,
+        "name": "King of the Humble",
+        "overview": "When Bartholomew the Bat’s wing is healed, and he’s returned to the wilds of New Jersey, the gang decides to pay him a visit.",
+        "air_date": "2022-01-13",
+        "season_number": 6,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/A69Fy5XlCZYuOqHIRXBdQ7HDYNg.jpg",
+        "vote_average": 9.5
+      },
+      {
+        "id": 3447177,
+        "name": "Ambulance Ambush",
+        "overview": "On the night of a much-anticipated toy-car race, Melman discovers a popped tired on his toy ambulance. Assuming that someone did it on purpose, Melman enlists Marty and the gang in a noir-like search to find the misbehaving tirepopper.",
+        "air_date": "2022-01-13",
+        "season_number": 6,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/l167BzDAuBLXBh4I5eNNDR8G4N6.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3447178,
+        "name": "Gloria’s Got ‘Em All",
+        "overview": "The gang gets their paws on some CRITTER CARDS, NYC’s latest toy craze, and Gloria is determined to collect them all! But when Gloria loses Melman’s rare and special card, the gang goes on an adventure in the city to get it back.",
+        "air_date": "2022-01-13",
+        "season_number": 6,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/AKSp5RTffXeUqxT8f6aF4uMgmn.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3447179,
+        "name": "What About Bill",
+        "overview": "When Bill the Flamingo moves into the guest habitat, the nosy new neighbor discovers our gang sneaking out for Alex’s big cat food audition- and insists on joining their adventure.",
+        "air_date": "2022-01-13",
+        "season_number": 6,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/kCO1EKHiqYfqJ08x7fJmR369BlL.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3645348,
+        "name": "The Pigeon and the Egg",
+        "overview": "To prove to his Ma that he’s responsible enough to move into a nest of his own, Ant’ney sets out to safely return a lost egg.",
+        "air_date": "2022-04-04",
+        "season_number": 7,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/nVyskd9SgLimQryOuevHaNJbZbu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3645349,
+        "name": "Race to the Rangers",
+        "overview": "When Ranger Hoof invites Marty to Junior Ranger Horse training, Marty insists on playing by the book- the ranger rulebook.",
+        "air_date": "2022-04-04",
+        "season_number": 7,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/2RrNwIrRlGoQw2wb79e80WkINCG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3645350,
+        "name": "Fine Art Flop",
+        "overview": "During an animal painting exhibition at the NYC Art Museum, Melman (whose crayon-artworks at the Habitat is legendary) worries that his classic-cute style isn’t up to snuff.",
+        "air_date": "2022-04-04",
+        "season_number": 7,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/clWDkhRhvBQ6ZTWtoqqKWxNmdJk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3645351,
+        "name": "The Daily Glo",
+        "overview": "When newly minted journalist Gloria creates her own Habitat podcast, The Daily Glo (“For animals, by animals!”), she’s eager to cover all the “scoops” around the zoo.",
+        "air_date": "2022-04-04",
+        "season_number": 7,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/7mNmgFWMVhb0oQc71gyu0RkaIV0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3645352,
+        "name": "The Secret of the Dumpling",
+        "overview": "Alex decides he wants to become a celebrity chef, but his food leaves much to be desired.",
+        "air_date": "2022-04-04",
+        "season_number": 7,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/nDHkRPacxTlTvUDfboCaem51WSY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3645353,
+        "name": "A Lil Baa Country",
+        "overview": "After hearing Melman perform a fantastic, original country song during his daily bath, Ant'ney signs Melman up to open for a huge country star, Lil Baa, at an all animal concert called Farm-a-Palooza.",
+        "air_date": "2022-04-04",
+        "season_number": 7,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/lehP3kEXwWRvfDR7nlB5m3ktRmw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3813233,
+        "name": "Rats",
+        "overview": "When Rocky asks Alex if he’ll direct his original musical, RATS, Alex accepts, despite having zero directing experience. When the show devolves into disaster, Alex realizes he should’ve told Rocky he was a newbie at directing, and still has lots to learn.",
+        "air_date": "2022-06-30",
+        "season_number": 8,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/Bsn2uuMdRbLJFaBfc6bxVtsZCD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3813234,
+        "name": "Ant’ney’s Got Talent",
+        "overview": "Ant’ney’s got dreams of becoming a corner crooner, but when it’s time for him to take over the family business (a pigeon-version of a bodega) Ant’ney hides his true passion from his family.",
+        "air_date": "2022-06-30",
+        "season_number": 8,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/iTClUWjGXnmcaxmMYZ7qDy8F4X7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3813236,
+        "name": "Beached",
+        "overview": "When Gloria enters a surf festival, Marty sets out to earn a Junior Ranger Badge by spearheading a beach cleanup day.",
+        "air_date": "2022-06-30",
+        "season_number": 8,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/mUE8e9yDLugigcmZ3w9DMTHl23t.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3813237,
+        "name": "Odd Frog Out",
+        "overview": "When Gloria decides to spend a day at the Central Park Pond with Lala, she's shocked and intimidated to find Lala leaping high into the sky with her new frog friends.",
+        "air_date": "2022-06-30",
+        "season_number": 8,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/kvF9nXUzSd6HDf4G1Ac71n3vdlM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3813240,
+        "name": "A Bronx (Zoo) Tale",
+        "overview": "The Nature Channel prompts Melman to believe that he and the gang are too different to live under one roof; Melman escapes to the Bronx Zoo to find his real herd: other giraffes.",
+        "air_date": "2022-06-30",
+        "season_number": 8,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/iKKikLYd79kDTDMjnxPgsZt5oTc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3813241,
+        "name": "Marty’s Big Break",
+        "overview": "When Marty catches the eye of Hoof’s human ranger, he’s offered the chance to skip the rest of junior ranger training and become New York’s first Zebra Ranger Horse!",
+        "air_date": "2022-06-30",
+        "season_number": 8,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/vJsMD8wTfclv6up1PnOhkhdhaPK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3813242,
+        "name": "The Final Fur-tier",
+        "overview": "With his friends pursuing their own ‘things,’ Alex feels like he’s being left behind! When he undertakes an epic adventure of his own – a trip to space – Alex learns that even through life changes, the bonds of friendship don’t have to.",
+        "air_date": "2022-06-30",
+        "season_number": 8,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/gfAlOv2TrUhehETQvinT6Rqyy4F.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6612029,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2022-07-07",
+        "season_number": 8,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt11714912:1:1",
         "title": "The Bear Necessities",
+        "released": "2020-09-07",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-09-07T00:00:00.000Z",
         "overview": "When their favorite zoo visitor loses his teddy bear, our gang goes on a wild adventure through New York City to return it to him - and in the process Marty learns that some things in life can't be found in an instruction manual.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/1/1/w780.jpg",
-        "moviedb_id": 2421786
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yAxk2FjQ3DZ92DfA5LTtJzmvfPp.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:1:2",
         "title": "Melman at the Movies",
+        "released": "2020-09-07",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-09-07T00:00:01.000Z",
         "overview": "Melman finds a lucky flower and is convinced that today will be his best day ever. But when a series of unlucky events threatens to ruin his day, he's faced with the choice to drown in his sorrows or \"take back the day.\"",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/1/2/w780.jpg",
-        "moviedb_id": 2422675
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o0QjwytYY2evMiCCBTCq9b5DwCx.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:1:3",
         "title": "Everybody Loves a (Sea) Lion",
+        "released": "2020-09-07",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-09-07T00:00:02.000Z",
         "overview": "When the happy-go-lucky sea lions draw crowds away from his show, Alex decides that he needs to act like the sea lions. But upon finding his attempts to compete with them don’t bring back the crowds, Alex learns to be true to himself.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/1/3/w780.jpg",
-        "moviedb_id": 2422676
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ndSf4OiiegNworvKihIHMPfCU37.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:1:4",
         "title": "Hippo Lake",
+        "released": "2020-09-07",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-09-07T00:00:03.000Z",
         "overview": "Gloria's belief in herself is tested when she auditions for \"Swan Lake\" and gets rejected because she's a hippo. With some help from her friends, she learns that she doesn't need someone else to decide she's a prima hipporina—she already is.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/1/4/w780.jpg",
-        "moviedb_id": 2422677
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j3zGyqBbe8oyOTrGnoEfNBwtPsD.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:1:5",
         "title": "Best Fans Forever",
+        "released": "2020-09-07",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-09-07T00:00:04.000Z",
         "overview": "The gang heads to \"Best Fans Day\" at NY's Giraffe Stadium, where Alex gets caught up in the attention of rooting for the winning team. When his behavior ends up hurting Marty's feelings, Alex learns that his friends are the only team that matters.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/1/5/w780.jpg",
-        "moviedb_id": 2422678
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wdfZYhOA9lbesbQiBUhNxz0PXch.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:1:6",
         "title": "Gloriasaurus",
+        "released": "2020-09-07",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-09-07T00:00:05.000Z",
         "overview": "The gang plans to celebrate Melman’s birthday at an outer space exhibit featuring a cool space-rover vehicle. But when Gloria becomes obsessed with a handheld game, she misses out on special moments with her friends and learns the value of living in the present.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/1/6/w780.jpg",
-        "moviedb_id": 2422679
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tyMkNINhe9oqYRggHZDYPSnQG6C.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:2:1",
         "title": "A Tale of Two Kitties",
+        "released": "2020-12-11",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2020-12-11T00:00:00.000Z",
         "overview": "Alex is mistaken for a Maine Coon and takes over that cat’s life in the penthouse. At first, comfortable with his shmancy new life, Alex grows to miss his old life and learns that it’s lonely at the top.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/2/1/w780.jpg",
-        "moviedb_id": 2555761
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9gF12T97ZT7x6kgVqR5VheSUJQW.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:2:2",
         "title": "Fire Marshal Melman",
+        "released": "2020-12-11",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2020-12-11T00:00:01.000Z",
         "overview": "On Junior Marshals’ Day at the fire station, Melman gets stuck in a firetruck on its way to a real emergency. With Alex’s help, Melman must overcome his fear of heights to help save a stuck cat, and learn that even heroes get scared sometimes.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/2/2/w780.jpg",
-        "moviedb_id": 2555763
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cQ3PYkQuRA2GOma4CMYf0uaBnSf.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:2:3",
         "title": "Fancy Fifths",
+        "released": "2020-12-11",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2020-12-11T00:00:02.000Z",
         "overview": "When Marty accidentally “steals” a pair of slippers from a department store, he plans an elaborate “heist” to return them and learns in the end that it’s easier to own up to your mistakes than to cover them up.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/2/3/w780.jpg",
-        "moviedb_id": 2555764
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1a0PhQqbO8imodKIErROO2ybCt3.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:2:4",
         "title": "Hedgehog Sitters Club",
+        "released": "2020-12-11",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2020-12-11T00:00:03.000Z",
         "overview": "When a litter of hedgehogs are temporarily relocated to the habitat, Alex, Marty, Melman, and Gloria become their “babysitters.”",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/2/4/w780.jpg",
-        "moviedb_id": 2555765
+        "thumbnail": "https://image.tmdb.org/t/p/w500/exMlQ8bFv46XJKSYEoaFJiIIkNE.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:2:5",
         "title": "CupKate",
+        "released": "2020-12-11",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2020-12-11T00:00:04.000Z",
         "overview": "It‘s Kate‘s birthday and everyone in the habitat has something amazing planned, but Melman is worried that his homemade/hoof-made gift won’t measure up.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/2/5/w780.jpg",
-        "moviedb_id": 2555766
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x72jsDvbPP0OBNaBybqll95gzHy.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:2:6",
         "title": "Pest Side Story",
+        "released": "2020-12-11",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2020-12-11T00:00:05.000Z",
         "overview": "Gloria becomes determined to earn her Queen of Kindness Kidizen badge and welcomes some free-spirited rats who need a place to stay into the habitat.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/2/6/w780.jpg",
-        "moviedb_id": 2555767
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jvf1HJ40C2l9ffN09uHpFjPIebR.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:3:1",
         "title": "Alex and Behemoth",
+        "released": "2021-05-27",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2021-05-27T00:00:00.000Z",
         "overview": "When Alex realizes he’s too small to climb onto his new habitat “stage”, he feels too small for his dreams- until he hears of a big, new roller coaster at Coney Island and figures if he can ride the big coaster, that’ll prove that he’s a BIG deal!",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/3/1/w780.jpg",
-        "moviedb_id": 2982045
+        "thumbnail": "https://image.tmdb.org/t/p/w500/WkDksNuhAQB2P1OlKJYaokBSIo.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:3:2",
         "title": "I Love Lucia",
+        "released": "2021-05-27",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2021-05-27T00:00:01.000Z",
         "overview": "The habitat is celebrating “Sloth Day” in honor of its newest arrival: cool, chill, Lucia the sloth, who just arrived from Costa Rica!",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/3/2/w780.jpg",
-        "moviedb_id": 2982046
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nmSLyTnLAef1OinakocBznqp1z2.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:3:3",
         "title": "Happy Snooze Year",
+        "released": "2021-05-27",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2021-05-27T00:00:02.000Z",
         "overview": "When Melman learns that his friends stay up late every New Year’s Eve to watch the ball drop in Times Square, he’s determined to stay up with the big kids and join the fun.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/3/3/w780.jpg",
-        "moviedb_id": 2982047
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cUdoDp9ArfWOPwcDgrv4hQNhPjR.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:3:4",
         "title": "A Tadpole Tale",
+        "released": "2021-05-27",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2021-05-27T00:00:03.000Z",
         "overview": "When fun-loving, water-dwelling tadpole LALA shows up in Gloria’s tank, the two become underwater besties!",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/3/4/w780.jpg",
-        "moviedb_id": 2982048
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k9j6vN4qHEvimLTh0wbeH2BgNi1.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:3:5",
         "title": "Groundhog Day",
+        "released": "2021-05-27",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2021-05-27T00:00:04.000Z",
         "overview": "Gloria wants spring to come! She’s SICK of winter and is counting down the days until the Central Park pond melts so she can retrieve a toy she lost in the water before it froze!",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/3/5/w780.jpg",
-        "moviedb_id": 2982051
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p5rgsT9Jq6hLn4TL3EtSgCiA438.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:3:6",
         "title": "Whatever Floats Your Float",
+        "released": "2021-05-27",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2021-05-27T00:00:05.000Z",
         "overview": "Marty relishes his role as producer/organizer of the annual Animal Pride Parade. So when an unusual striped animal arrives, Marty tries to figure out which animal float ODEE ELIOT belongs on.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/3/6/w780.jpg",
-        "moviedb_id": 2982055
+        "thumbnail": "https://image.tmdb.org/t/p/w500/axZfRwkkEvI6U92mYNr4kVVSWUl.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:3:7",
         "title": "A Roar Is Born",
+        "released": "2021-05-27",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2021-05-27T00:00:06.000Z",
         "overview": "Alex lands a role in a big Hollywood movie, but his part is threatened by a diva-like bull. Alex nearly gives up, but with the help of his friends, learns that no one can bully him out of what he loves to do.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/3/7/w780.jpg",
-        "moviedb_id": 2982058
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nkAuK36tgzSRO4HWCyTLyIkVZi2.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:4:1",
         "title": "The First Lost Tooth",
+        "released": "2021-08-06",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2021-08-06T00:00:00.000Z",
         "overview": "When Melman loses his first tooth, he fears he won't be Kate's baby any more and goes on a city-wide chase to recover his tooth before Kate can replace him with a younger, cuter animal.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/4/1/w780.jpg",
-        "moviedb_id": 3111281
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3VpguYNCqC8DBZEVmpBLksVgpy2.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:4:2",
         "title": "The Lone Park Ranger",
+        "released": "2021-08-06",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2021-08-06T00:00:01.000Z",
         "overview": "When Ranger Hoof invites Marty on a Junior Ranger night trot in Central Park, Marty is determined to prove he's got what it takes to do the job - but when Alex tags along for the ride, Marty learns that \"what it takes' is a whole lot of teamwork.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/4/2/w780.jpg",
-        "moviedb_id": 3111282
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1W7sMZuCzxZgtIaET1s0xUGOnP0.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:4:3",
         "title": "The Year of the Lion",
+        "released": "2021-08-06",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2021-08-06T00:00:02.000Z",
         "overview": "During the Lunar New Year festival, Alex is disappointed to learn that there's no Year of the Lion. Determined to be somebody important, he sets out to become the star of the festival by taking on the role of the Dragon - but he eventually learns that every role has importance and realises the costume that fits him best is his own fur.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/4/3/w780.jpg",
-        "moviedb_id": 3111283
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qxH33vH0CGT0koRgcoL4SiGAbfz.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:4:4",
         "title": "A Frog-let Tale",
+        "released": "2021-08-06",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2021-08-06T00:00:03.000Z",
         "overview": "Lala, who's grown into a froglet, is ready to finally join the gang on a big adventure in the city! But she relies on her water bowl to get around, and Gloria goes overboard in trying to protect her tiny friend in the big world… Only to realise that she underestimated all Lala is capable of doing.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/4/4/w780.jpg",
-        "moviedb_id": 3111284
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jPpI7p3Fg1bi2qUw6TXtAwXZ8qL.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:4:5",
         "title": "Snow Day",
+        "released": "2021-08-06",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2021-08-06T00:00:04.000Z",
         "overview": "When a snowstorm blocks Kate from accessing the zoo, Melman decides to become \"substitute Kate\" and make sure the animals are cared for. But when the animals go wild in the snow, Melman's future-paramedic skills are put to the test during an outbreak of stubbed toes and boo-boos. A series of stumbles makes Melman question whether he's cut out to be a paramedic - until he learns that mastering a goal takes grit!",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/4/5/w780.jpg",
-        "moviedb_id": 3111285
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9fg0gI7oioSQoVUTND0camU4VZx.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:4:6",
         "title": "Hermit Fab",
+        "released": "2021-08-06",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2021-08-06T00:00:05.000Z",
         "overview": "When Gloria meets a shy hermit crab, named Starlene, with a secret talent of tap dancing, Gloria plans a flashy production for Starlene’s debut so she can share her talent with the world!",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/4/6/w780.jpg",
-        "moviedb_id": 3111286
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ziHSjdkH56N0LKRWweWbH51ojl9.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:5:1",
         "title": "A Frog Tale",
+        "released": "2021-11-11",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2021-11-11T00:00:00.000Z",
         "overview": "When Lala announces she's moving out of the habitat, Gloria feels sad. But instead of admitting it, she puts all her energy into throwing the \"happiest\" goodbye party for her tank mate's last day in the habitat.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/5/1/w780.jpg",
-        "moviedb_id": 3332467
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jjHG4pwmzJRH4P2u7ssnSVHIgB1.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:5:2",
         "title": "A Little Too Wild",
+        "released": "2021-11-11",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "2021-11-11T00:00:01.000Z",
         "overview": "When the gang goes camping in vacant part of the zoo, Melman is nervous for his first ever sleepover away from the habitat and relies on his friends to scare-proof the experience for him.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/5/2/w780.jpg",
-        "moviedb_id": 3333536
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h5iSh07LItFVKKO0TfXFOrqqAMD.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:5:3",
         "title": "Journey to the Secret Playground",
+        "released": "2021-11-11",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "2021-11-11T00:00:02.000Z",
         "overview": "When the gang gets bored of their old toys, a mysterious treasure map appears to be the answer to their problems. But when the treasure isn't what they expected, the gang learns that you can make your own fun.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/5/3/w780.jpg",
-        "moviedb_id": 3333537
+        "thumbnail": "https://image.tmdb.org/t/p/w500/enwFUOUOSFG1EVYfPN16SSATpUM.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:5:4",
         "title": "The Losing Game",
+        "released": "2021-11-11",
         "season": 5,
         "episode": 4,
-        "number": 4,
-        "released": "2021-11-11T00:00:03.000Z",
         "overview": "When the gang plans a habitat-wide, friendly basketball tournament, Gloria becomes overly competitive in her quest to win. After she resorts to cheating, Gloria realises that real winners are good sports, and everyone has more fun when they play fair and square.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/5/4/w780.jpg",
-        "moviedb_id": 3333538
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ykwPJDLbVQJKKYEwUfkQ89m4k8R.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:5:5",
         "title": "Pizza Pigeon",
+        "released": "2021-11-11",
         "season": 5,
         "episode": 5,
-        "number": 5,
-        "released": "2021-11-11T00:00:04.000Z",
         "overview": "Alex prepares an acrobatic performance which he wants to perform on Mary Sue and Todd's new live talk show! But when Ant'ney unexpectedly goes viral and is invited on the show instead, Alex is determined to outshine his friend and learns that a friend's success doesn't diminish his own.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/5/5/w780.jpg",
-        "moviedb_id": 3333539
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ioMoWVstnCn8hv40cMIUffvR4e1.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:5:6",
         "title": "Library Lockout",
+        "released": "2021-11-11",
         "season": 5,
         "episode": 6,
-        "number": 6,
-        "released": "2021-11-11T00:00:05.000Z",
         "overview": "When the gang asks him to read aloud their new favourite mystery book, Marty is too embarrassed to admit that he hasn't yet mastered reading. Marty obsesses so hard on his reading practice that he gets locked inside the library overnight with one of the library's therapy dogs, leaving the pair to team up and bust out before sunrise.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/5/6/w780.jpg",
-        "moviedb_id": 3333541
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5mz8aLOyfwb8pkq4Y04uIfJ3z9N.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:5:7",
         "title": "Holiday Goose Chase",
+        "released": "2021-11-18",
         "season": 5,
         "episode": 7,
-        "number": 7,
-        "released": "2021-11-18T00:00:00.000Z",
         "overview": "During the holidays in the habitat, Melman’s determined to add one more sticker to his yearly “nice” list.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/5/7/w780.jpg",
-        "moviedb_id": 5895120
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qzq7kyIIJTJ8sT6O3la0ZxdWQxs.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:6:1",
         "title": "Lost and Pound",
+        "released": "2022-01-13",
         "season": 6,
         "episode": 1,
-        "number": 1,
-        "released": "2022-01-13T00:00:00.000Z",
         "overview": "Marty finds a puppy and, deeming it a Lost and Found item, resolves to locate its owner- until the pup turns out to be a wild Arctic Wolf Pup, and much more of a handful than Marty anticipated.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/6/1/w780.jpg",
-        "moviedb_id": 3438654
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hH1evqdjdeQKmeR8ztYJwVCXri6.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:6:2",
         "title": "Strictly Salsa",
+        "released": "2022-01-13",
         "season": 6,
         "episode": 2,
-        "number": 2,
-        "released": "2022-01-13T00:00:01.000Z",
         "overview": "When a famous salsa-dancing parrot from Cuba comes to the guest habitat, Gloria’s determined to reunite the icon with her estranged dance partner, ultimately learning to mind her own business in matters of the heart!",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/6/2/w780.jpg",
-        "moviedb_id": 3447175
+        "thumbnail": "https://image.tmdb.org/t/p/w500/txtRfDsic1oSauooreznRXQgBHD.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:6:3",
         "title": "King of the Humble",
+        "released": "2022-01-13",
         "season": 6,
         "episode": 3,
-        "number": 3,
-        "released": "2022-01-13T00:00:02.000Z",
         "overview": "When Bartholomew the Bat’s wing is healed, and he’s returned to the wilds of New Jersey, the gang decides to pay him a visit.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/6/3/w780.jpg",
-        "moviedb_id": 3447176
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A69Fy5XlCZYuOqHIRXBdQ7HDYNg.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:6:4",
         "title": "Ambulance Ambush",
+        "released": "2022-01-13",
         "season": 6,
         "episode": 4,
-        "number": 4,
-        "released": "2022-01-13T00:00:03.000Z",
         "overview": "On the night of a much-anticipated toy-car race, Melman discovers a popped tired on his toy ambulance. Assuming that someone did it on purpose, Melman enlists Marty and the gang in a noir-like search to find the misbehaving tirepopper.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/6/4/w780.jpg",
-        "moviedb_id": 3447177
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l167BzDAuBLXBh4I5eNNDR8G4N6.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:6:5",
         "title": "Gloria’s Got ‘Em All",
+        "released": "2022-01-13",
         "season": 6,
         "episode": 5,
-        "number": 5,
-        "released": "2022-01-13T00:00:04.000Z",
         "overview": "The gang gets their paws on some CRITTER CARDS, NYC’s latest toy craze, and Gloria is determined to collect them all! But when Gloria loses Melman’s rare and special card, the gang goes on an adventure in the city to get it back.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/6/5/w780.jpg",
-        "moviedb_id": 3447178
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AKSp5RTffXeUqxT8f6aF4uMgmn.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:6:6",
         "title": "What About Bill",
+        "released": "2022-01-13",
         "season": 6,
         "episode": 6,
-        "number": 6,
-        "released": "2022-01-13T00:00:05.000Z",
         "overview": "When Bill the Flamingo moves into the guest habitat, the nosy new neighbor discovers our gang sneaking out for Alex’s big cat food audition- and insists on joining their adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/6/6/w780.jpg",
-        "moviedb_id": 3447179
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kCO1EKHiqYfqJ08x7fJmR369BlL.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:7:1",
         "title": "The Pigeon and the Egg",
+        "released": "2022-04-04",
         "season": 7,
         "episode": 1,
-        "number": 1,
-        "released": "2022-04-04T00:00:00.000Z",
         "overview": "To prove to his Ma that he’s responsible enough to move into a nest of his own, Ant’ney sets out to safely return a lost egg.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/7/1/w780.jpg",
-        "moviedb_id": 3645348
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nVyskd9SgLimQryOuevHaNJbZbu.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:7:2",
         "title": "Race to the Rangers",
+        "released": "2022-04-04",
         "season": 7,
         "episode": 2,
-        "number": 2,
-        "released": "2022-04-04T00:00:01.000Z",
         "overview": "When Ranger Hoof invites Marty to Junior Ranger Horse training, Marty insists on playing by the book- the ranger rulebook.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/7/2/w780.jpg",
-        "moviedb_id": 3645349
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2RrNwIrRlGoQw2wb79e80WkINCG.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:7:3",
         "title": "Fine Art Flop",
+        "released": "2022-04-04",
         "season": 7,
         "episode": 3,
-        "number": 3,
-        "released": "2022-04-04T00:00:02.000Z",
         "overview": "During an animal painting exhibition at the NYC Art Museum, Melman (whose crayon-artworks at the Habitat is legendary) worries that his classic-cute style isn’t up to snuff.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/7/3/w780.jpg",
-        "moviedb_id": 3645350
+        "thumbnail": "https://image.tmdb.org/t/p/w500/clWDkhRhvBQ6ZTWtoqqKWxNmdJk.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:7:4",
         "title": "The Daily Glo",
+        "released": "2022-04-04",
         "season": 7,
         "episode": 4,
-        "number": 4,
-        "released": "2022-04-04T00:00:03.000Z",
         "overview": "When newly minted journalist Gloria creates her own Habitat podcast, The Daily Glo (“For animals, by animals!”), she’s eager to cover all the “scoops” around the zoo.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/7/4/w780.jpg",
-        "moviedb_id": 3645351
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7mNmgFWMVhb0oQc71gyu0RkaIV0.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:7:5",
         "title": "The Secret of the Dumpling",
+        "released": "2022-04-04",
         "season": 7,
         "episode": 5,
-        "number": 5,
-        "released": "2022-04-04T00:00:04.000Z",
         "overview": "Alex decides he wants to become a celebrity chef, but his food leaves much to be desired.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/7/5/w780.jpg",
-        "moviedb_id": 3645352
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nDHkRPacxTlTvUDfboCaem51WSY.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:7:6",
         "title": "A Lil Baa Country",
+        "released": "2022-04-04",
         "season": 7,
         "episode": 6,
-        "number": 6,
-        "released": "2022-04-04T00:00:05.000Z",
         "overview": "After hearing Melman perform a fantastic, original country song during his daily bath, Ant'ney signs Melman up to open for a huge country star, Lil Baa, at an all animal concert called Farm-a-Palooza.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/7/6/w780.jpg",
-        "moviedb_id": 3645353
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lehP3kEXwWRvfDR7nlB5m3ktRmw.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:8:1",
         "title": "Rats",
+        "released": "2022-06-30",
         "season": 8,
         "episode": 1,
-        "number": 1,
-        "released": "2022-06-30T00:00:00.000Z",
         "overview": "When Rocky asks Alex if he’ll direct his original musical, RATS, Alex accepts, despite having zero directing experience. When the show devolves into disaster, Alex realizes he should’ve told Rocky he was a newbie at directing, and still has lots to learn.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/8/1/w780.jpg",
-        "moviedb_id": 3813233
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Bsn2uuMdRbLJFaBfc6bxVtsZCD.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:8:2",
         "title": "Ant’ney’s Got Talent",
+        "released": "2022-06-30",
         "season": 8,
         "episode": 2,
-        "number": 2,
-        "released": "2022-06-30T00:00:01.000Z",
         "overview": "Ant’ney’s got dreams of becoming a corner crooner, but when it’s time for him to take over the family business (a pigeon-version of a bodega) Ant’ney hides his true passion from his family.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/8/2/w780.jpg",
-        "moviedb_id": 3813234
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iTClUWjGXnmcaxmMYZ7qDy8F4X7.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:8:3",
         "title": "Beached",
+        "released": "2022-06-30",
         "season": 8,
         "episode": 3,
-        "number": 3,
-        "released": "2022-06-30T00:00:02.000Z",
         "overview": "When Gloria enters a surf festival, Marty sets out to earn a Junior Ranger Badge by spearheading a beach cleanup day.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/8/3/w780.jpg",
-        "moviedb_id": 3813236
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mUE8e9yDLugigcmZ3w9DMTHl23t.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:8:4",
         "title": "Odd Frog Out",
+        "released": "2022-06-30",
         "season": 8,
         "episode": 4,
-        "number": 4,
-        "released": "2022-06-30T00:00:03.000Z",
         "overview": "When Gloria decides to spend a day at the Central Park Pond with Lala, she's shocked and intimidated to find Lala leaping high into the sky with her new frog friends.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/8/4/w780.jpg",
-        "moviedb_id": 3813237
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kvF9nXUzSd6HDf4G1Ac71n3vdlM.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:8:5",
         "title": "A Bronx (Zoo) Tale",
+        "released": "2022-06-30",
         "season": 8,
         "episode": 5,
-        "number": 5,
-        "released": "2022-06-30T00:00:04.000Z",
         "overview": "The Nature Channel prompts Melman to believe that he and the gang are too different to live under one roof; Melman escapes to the Bronx Zoo to find his real herd: other giraffes.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/8/5/w780.jpg",
-        "moviedb_id": 3813240
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iKKikLYd79kDTDMjnxPgsZt5oTc.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:8:6",
         "title": "Marty’s Big Break",
+        "released": "2022-06-30",
         "season": 8,
         "episode": 6,
-        "number": 6,
-        "released": "2022-06-30T00:00:05.000Z",
         "overview": "When Marty catches the eye of Hoof’s human ranger, he’s offered the chance to skip the rest of junior ranger training and become New York’s first Zebra Ranger Horse!",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/8/6/w780.jpg",
-        "moviedb_id": 3813241
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vJsMD8wTfclv6up1PnOhkhdhaPK.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:8:7",
         "title": "The Final Fur-tier",
+        "released": "2022-06-30",
         "season": 8,
         "episode": 7,
-        "number": 7,
-        "released": "2022-06-30T00:00:06.000Z",
         "overview": "With his friends pursuing their own ‘things,’ Alex feels like he’s being left behind! When he undertakes an epic adventure of his own – a trip to space – Alex learns that even through life changes, the bonds of friendship don’t have to.",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/8/7/w780.jpg",
-        "moviedb_id": 3813242
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gfAlOv2TrUhehETQvinT6Rqyy4F.jpg",
+        "runtime": 23
       },
       {
         "id": "tt11714912:8:8",
         "title": "Episode 8",
+        "released": "2022-07-07",
         "season": 8,
-        "episode": 8,
-        "number": 8,
-        "released": "2022-07-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11714912/8/8/w780.jpg",
-        "moviedb_id": 6612029
+        "episode": 8
       }
     ]
   }

@@ -21,94 +21,194 @@
     "imdb": "tt11547516",
     "tmdb_id": "96420",
     "tvdb_id": "373770",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2020-11-05",
+        "episode_count": 1,
+        "poster_path": "/fPdCWz1lExeRd7E4v2Den1EMdBN.jpg"
+      },
+      {
+        "season_number": 1,
+        "name": "Miniseries",
+        "overview": "",
+        "air_date": "2020-01-15",
+        "episode_count": 7,
+        "poster_path": "/ypJ8Scc90i2zAX8TBTkgBbucm7M.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2486705,
+        "name": "The Gathering of Stars",
+        "overview": "Leon visits the Isle of Armor to meet up with his former mentor, Mustard. The Pokémon League Champion is looking for guidance as he plans to gather the best Trainers from across the Galar region to create a tournament unlike any that has been seen before.",
+        "air_date": "2020-11-05",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 6,
+        "still_path": "/rUua1sU3AeJsWQCpqPVZPe3eiOo.jpg",
+        "vote_average": 7.7
+      },
+      {
+        "id": 2014286,
+        "name": "Letter",
+        "overview": "John is a young boy who's been hospital-bound from an early age. Ever since he saw his first Pokémon battle on TV, he's been a big fan of Champion Leon — and he's dreamed of watching one of Leon's matches in a stadium. Could a visit from Chairman Rose pave the way for his dreams to come true?",
+        "air_date": "2020-01-15",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 6,
+        "still_path": "/iVFMroE8VzFoGomMvB2adMCfinV.jpg",
+        "vote_average": 8.6
+      },
+      {
+        "id": 2014291,
+        "name": "Training",
+        "overview": "After losing to Galar's Champion, Leon, Fighting-type Gym Leader Bea sets out with her Pokémon to elevate their training. Will she find her inner resolve and grow stronger... or will she succumb to the pressure of defeat?",
+        "air_date": "2020-02-18",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/oS24XIxp0zxVmbtVbbA2u5Tabp4.jpg",
+        "vote_average": 7.5
+      },
+      {
+        "id": 2014292,
+        "name": "Buddy",
+        "overview": "Hop is to busy watching Champion Leon's match on TV, making his Wooloo jealous. Wooloo ends up wandering off on its own.  What could possibly happen to it?",
+        "air_date": "2020-03-17",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 6,
+        "still_path": "/oLJZUJsFZjDV9Qcj0S2aQ3OEuZt.jpg",
+        "vote_average": 7.5
+      },
+      {
+        "id": 2014293,
+        "name": "Early-Evening Waves",
+        "overview": "Reintroducing Nessa: beloved Galar region Gym Leader and model! She strives to be the best in both fields... but Chairman Rose advises her to focus on one path to have the most success. Will she sacrifice one dream in pursuit of the other?",
+        "air_date": "2020-04-17",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 6,
+        "still_path": "/pokAkbniPkSGz8dHoudB1RwdB3R.jpg",
+        "vote_average": 8.5
+      },
+      {
+        "id": 2014294,
+        "name": "Assistant",
+        "overview": "Rose may be the Chairman, but it's Oleana who keeps things running in Galar.",
+        "air_date": "2020-06-05",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 6,
+        "still_path": "/kW0MY893XY8dbyI6HqlOlmc6YbI.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 2014295,
+        "name": "Moonlight",
+        "overview": "After getting into an argument with his friend John, Tommy wants to make amends. He enlists Allister, Galar's Ghost-type Gym Leader, to help in a most unusual way.",
+        "air_date": "2020-07-03",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/c1yv9T0jGoMkalC5DJWKrvGnGUH.jpg",
+        "vote_average": 7.8
+      },
+      {
+        "id": 2014296,
+        "name": "Sky",
+        "overview": "It's all come down to this.",
+        "air_date": "2020-08-06",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 10,
+        "still_path": "/9efk29snHGB20AKrVfwJUohV7uV.jpg",
+        "vote_average": 8.2
+      }
+    ],
     "videos": [
       {
         "id": "tt11547516:0:1",
         "title": "The Gathering of Stars",
+        "released": "2020-11-05",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2020-11-05T00:00:00.000Z",
         "overview": "Leon visits the Isle of Armor to meet up with his former mentor, Mustard. The Pokémon League Champion is looking for guidance as he plans to gather the best Trainers from across the Galar region to create a tournament unlike any that has been seen before.",
-        "thumbnail": "https://episodes.metahub.space/tt11547516/0/1/w780.jpg",
-        "moviedb_id": 2486705
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rUua1sU3AeJsWQCpqPVZPe3eiOo.jpg",
+        "runtime": 6
       },
       {
         "id": "tt11547516:1:1",
         "title": "Letter",
+        "released": "2020-01-15",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-01-15T00:00:00.000Z",
         "overview": "John is a young boy who's been hospital-bound from an early age. Ever since he saw his first Pokémon battle on TV, he's been a big fan of Champion Leon — and he's dreamed of watching one of Leon's matches in a stadium. Could a visit from Chairman Rose pave the way for his dreams to come true?",
-        "thumbnail": "https://episodes.metahub.space/tt11547516/1/1/w780.jpg",
-        "moviedb_id": 2014286
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iVFMroE8VzFoGomMvB2adMCfinV.jpg",
+        "runtime": 6
       },
       {
         "id": "tt11547516:1:2",
         "title": "Training",
+        "released": "2020-02-18",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-02-18T00:00:00.000Z",
         "overview": "After losing to Galar's Champion, Leon, Fighting-type Gym Leader Bea sets out with her Pokémon to elevate their training. Will she find her inner resolve and grow stronger... or will she succumb to the pressure of defeat?",
-        "thumbnail": "https://episodes.metahub.space/tt11547516/1/2/w780.jpg",
-        "moviedb_id": 2014291
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oS24XIxp0zxVmbtVbbA2u5Tabp4.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11547516:1:3",
         "title": "Buddy",
+        "released": "2020-03-17",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-03-17T00:00:00.000Z",
         "overview": "Hop is to busy watching Champion Leon's match on TV, making his Wooloo jealous. Wooloo ends up wandering off on its own.  What could possibly happen to it?",
-        "thumbnail": "https://episodes.metahub.space/tt11547516/1/3/w780.jpg",
-        "moviedb_id": 2014292
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oLJZUJsFZjDV9Qcj0S2aQ3OEuZt.jpg",
+        "runtime": 6
       },
       {
         "id": "tt11547516:1:4",
         "title": "Early-Evening Waves",
+        "released": "2020-04-17",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-04-17T00:00:00.000Z",
         "overview": "Reintroducing Nessa: beloved Galar region Gym Leader and model! She strives to be the best in both fields... but Chairman Rose advises her to focus on one path to have the most success. Will she sacrifice one dream in pursuit of the other?",
-        "thumbnail": "https://episodes.metahub.space/tt11547516/1/4/w780.jpg",
-        "moviedb_id": 2014293
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pokAkbniPkSGz8dHoudB1RwdB3R.jpg",
+        "runtime": 6
       },
       {
         "id": "tt11547516:1:5",
         "title": "Assistant",
+        "released": "2020-06-05",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-06-05T00:00:00.000Z",
         "overview": "Rose may be the Chairman, but it's Oleana who keeps things running in Galar.",
-        "thumbnail": "https://episodes.metahub.space/tt11547516/1/5/w780.jpg",
-        "moviedb_id": 2014294
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kW0MY893XY8dbyI6HqlOlmc6YbI.jpg",
+        "runtime": 6
       },
       {
         "id": "tt11547516:1:6",
         "title": "Moonlight",
+        "released": "2020-07-03",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-07-03T00:00:00.000Z",
         "overview": "After getting into an argument with his friend John, Tommy wants to make amends. He enlists Allister, Galar's Ghost-type Gym Leader, to help in a most unusual way.",
-        "thumbnail": "https://episodes.metahub.space/tt11547516/1/6/w780.jpg",
-        "moviedb_id": 2014295
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c1yv9T0jGoMkalC5DJWKrvGnGUH.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11547516:1:7",
         "title": "Sky",
+        "released": "2020-08-06",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-08-06T00:00:00.000Z",
         "overview": "It's all come down to this.",
-        "thumbnail": "https://episodes.metahub.space/tt11547516/1/7/w780.jpg",
-        "moviedb_id": 2014296
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9efk29snHGB20AKrVfwJUohV7uV.jpg",
+        "runtime": 10
       }
     ]
   }

@@ -18,578 +18,1118 @@
     "imdb": "tt3863590",
     "tmdb_id": "110416",
     "tvdb_id": "283889",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2014-07-12",
+        "episode_count": 26,
+        "poster_path": "/3MszjTXqchA98zG02AwSBvChjS4.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2014-10-16",
+        "episode_count": 26,
+        "poster_path": "/3MszjTXqchA98zG02AwSBvChjS4.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2436597,
+        "name": "Spic 'n' Span",
+        "overview": "Comet and friends learn working together is the best way to get a job done when they have to clean up after a messy group of customers.",
+        "air_date": "2014-07-12",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": "/536yWJRIazdDvIUcUXiqKjyw9kk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375729,
+        "name": "Smoothie Operator",
+        "overview": "A banana shortage forces Comet to try a new type of smoothie.",
+        "air_date": "2014-07-12",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": "/gaWKyphfqwzsDzsL5xECYSLo7Gf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375730,
+        "name": "Take Off!",
+        "overview": "A broken ship forces Comet to miss a competition he was sure he was going to win.",
+        "air_date": "2014-07-12",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": "/iX3vdOcYgoSjbZC1CKQ7WZ6msUj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375732,
+        "name": "Oh, Brother…",
+        "overview": "Comet's older brother Flash stops by and shakes up the snack shack.",
+        "air_date": "2014-07-13",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": "/j8CrczvxsdgthefOJduOpwe4c3W.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375733,
+        "name": "Bend it Like Radar",
+        "overview": "Radar's refusal to play in a soccer game almost forces Comet and the team to forfeit; Radar feels guilty about lying to get out of it and admits he didn't want to play because he's not very good.",
+        "air_date": "2014-07-13",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": "/azWqeb0CEKiwdrv4ugq2r9fMu70.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375772,
+        "name": "Lost and Found",
+        "overview": "Halley calls a frustrated Comet to help find her lost key.",
+        "air_date": "2014-07-14",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": "/89wdeXKD5UH6uq6UjuWdEXhlllT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375773,
+        "name": "I'll Save You!",
+        "overview": "Comet gets on everyone's nerves emulating his favorite superhero.",
+        "air_date": "2014-07-14",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 12,
+        "still_path": "/6YSOM8ouSsF9AirWz5D1qnjzgla.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375774,
+        "name": "Growin' Crazy",
+        "overview": "Taking care of Sputnik's peach tree proves hard for Comet, who ends up feeding it too much fertilizer.",
+        "air_date": "2014-07-15",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 12,
+        "still_path": "/jBSfbm7NyKpOi2Gt32FBSBIX2Ev.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375775,
+        "name": "Twice the Talent",
+        "overview": "Sputnik and Comet try teaming up for a talent show, but it turns out collaboration is more complicated than it sounds.",
+        "air_date": "2014-07-15",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 12,
+        "still_path": "/pUF1wlhr9ZHXsWRoh1MhwShwMWW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375776,
+        "name": "Building the Perfect Present",
+        "overview": "Comet competes with other gift givers.",
+        "air_date": "2014-07-16",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": "/5zp0MEr4oDRs4WlZ60TqzFvpSnl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375777,
+        "name": "Glippi's Visit",
+        "overview": "Sputnik's excited to host her pen pal, Glippi, at the space station but they have different ideas about things to do, the friends clash--but end up learning from each other.",
+        "air_date": "2014-07-16",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 12,
+        "still_path": "/34Mw8hovWcoDBuzX8Y5bhqOrn05.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375778,
+        "name": "Don't Touch!",
+        "overview": "Radar breaks a toy that Comet treasures and tries everything to avoid admitting it but eventually admits breaking it.",
+        "air_date": "2014-07-17",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 12,
+        "still_path": "/sf2xmk6ZNfEfRLE9PVQGIvoU0wr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375779,
+        "name": "Are You My Piffin?",
+        "overview": "Halley discovers an adorable baby piffin, and the whole crew falls in love with the lost little guy.",
+        "air_date": "2014-07-17",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 12,
+        "still_path": "/z6hDxR3SFIVxQtn8FMAPhBmBECV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375780,
+        "name": "Halley's Wannabe",
+        "overview": "After Sputnik takes her first ride on one of Halley's Starscreamer surfboards, she realizes how totally awesome her more adventurous friend really is--and starts imitating everything she does.",
+        "air_date": "2014-07-18",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 12,
+        "still_path": "/usqX8CAW6vAjaoiODJyeu3vXwtR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375781,
+        "name": "Sputnik the Spoiler",
+        "overview": "An overly-excited Sputnik shares her thoughts on the endings of movies, books and games.",
+        "air_date": "2014-07-18",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 12,
+        "still_path": "/pcBsFXcX4wEFSnADM4thM6lDuOB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375782,
+        "name": "Don’t Fear the Surfboard",
+        "overview": "Halley's late with a large order of smoothies leaving her questioning her job performance.",
+        "air_date": "2014-07-19",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 12,
+        "still_path": "/7bHVzFhXnFOZhc2RyIMo6o4LLBF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375783,
+        "name": "Billy Starrider",
+        "overview": "Radar's friends team up to show him that it's important to find a balance of activities.",
+        "air_date": "2014-07-20",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 12,
+        "still_path": "/ifjOrpJfGj7vXDi5FvmHzMmwfEx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375784,
+        "name": "Sore Loser",
+        "overview": "When Comet beats Radar at one of his favorite games, Radar turns out to be a sore loser.",
+        "air_date": "2014-07-21",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 12,
+        "still_path": "/h5Viplf3FNGs1R0vQEcldiAx94h.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375785,
+        "name": "Halley Goes Solo",
+        "overview": "Halley steps up to run the Frosty Star alone, with the help of a new one-man smoothie-making machine. She's excited to show off her solo-smoothie-making skills, but when the café is overrun with customers, it's unclear if she'll succeed.",
+        "air_date": "2014-07-22",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 12,
+        "still_path": "/ba9mNfHRZl0INe2Qy2EtsCsoJsr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375786,
+        "name": "Z-Max Mania",
+        "overview": "A video game drags the Astroblast crew apart and isolates them in their own little worlds.",
+        "air_date": "2014-07-22",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 12,
+        "still_path": "/dTXAKd33JmLWv2eIUEax8h6Hxto.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375787,
+        "name": "What a Mess!",
+        "overview": "Radar forgets to clean up after himself which frustrates the crew and turns the station into a mess.",
+        "air_date": "2014-07-23",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 12,
+        "still_path": "/j94eFI9idZ4VxuYPG38uDJeA3rd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375788,
+        "name": "Beck and Call",
+        "overview": "Halley twists her ankle and enjoys being taken care of by the rest of the crew a little too much.",
+        "air_date": "2014-07-23",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 12,
+        "still_path": "/AiCBYqKGQnbA3T5bJr7D01pZ5s1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375789,
+        "name": "Sputnik Takes Charge",
+        "overview": "Sputnik gives the cafe a makeover. Reorganizing the kitchen throws a wrench in the crew's workflow.",
+        "air_date": "2014-07-24",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 12,
+        "still_path": "/tBrnKVAsf7X40n9kmMeXTh0cEBR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375790,
+        "name": "The Clean Machine",
+        "overview": "Sal invents a cleaning robot, but it malfunctions.",
+        "air_date": "2014-08-05",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 12,
+        "still_path": "/zT3mLF7zmiLiPgALsfq1bbO22XC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375791,
+        "name": "Comet's Gift",
+        "overview": "Comet doesn't want to give a gift at the secret gift exchange.",
+        "air_date": "2014-10-08",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 12,
+        "still_path": "/q6kjUb59CdlGOJYw563JRm8CBZg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375792,
+        "name": "A Star Is Born",
+        "overview": "When Team Astroblast puts on a show, Comet learns a lesson about upstaging his friends.",
+        "air_date": "2014-10-15",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 12,
+        "still_path": "/1yGjeNh98vMOfATGXr74E0QVnuK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405148,
+        "name": "A Bird in the Hand",
+        "overview": "When Sputnik sees a mysterious bird, she has trouble convincing the rest of the crew that it's real.",
+        "air_date": "2014-10-16",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": "/7P10gy3jKrSBBywWYoxo3rULxvA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405149,
+        "name": "How Do You Get to Carnegie Nebula?",
+        "overview": "Comet wants to play in a band with the others, but he doesn't play an instrument.",
+        "air_date": "2014-10-17",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": "/8HLsrRwF2yLm9NFpntSiMKX46ML.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405150,
+        "name": "Who Let the Stuffie Out?",
+        "overview": "Comet drops his favorite stuffed animal in front of the whole cafe.",
+        "air_date": "2014-10-18",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": "/8yx00nTMxKytvXips4QII2NtI97.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405151,
+        "name": "Lights Out",
+        "overview": "Comet and Halley learn they aren't quite themselves without a good night's sleep.",
+        "air_date": "2014-10-19",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": "/p3lH4JkG6UOli9zomuD0w8lvyz2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405152,
+        "name": "Shape Up!",
+        "overview": "Radar learns the importance of exercise.",
+        "air_date": "2014-10-20",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": "/lzCNFpuOkXiKfypbrksKbCqwV3T.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405153,
+        "name": "Surfin' Space Safari",
+        "overview": "Halley and Comet learn jumping to conclusions is a bad idea.",
+        "air_date": "2014-10-21",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": "/bfK39t1le5yVSmPJunh02b40UpR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405155,
+        "name": "I Love a Parade! Sometimes...",
+        "overview": "Comet and the crew are psyched for a float-building competition.",
+        "air_date": "2014-10-27",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 12,
+        "still_path": "/ltIM89704CE86KPwfME5CvJMvUm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405156,
+        "name": "Radar Sleeps Over",
+        "overview": "Radar seems excited for a sleepover, but he gets anxious.",
+        "air_date": "2014-10-28",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 12,
+        "still_path": "/b9qMltroD6BnEeAYigjS0GAlerO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405157,
+        "name": "Stop Booging Me!",
+        "overview": "The crew is a little leery of Comet's insect-like Veezleboog collection, but when they learn about the cool things Veezleboogs can do, they welcome them into the Astroblast eco system.",
+        "air_date": "2014-10-29",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 12,
+        "still_path": "/9yEo7CxX1DdF8MxXCgIzAEfcZSp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405158,
+        "name": "Just Peachy",
+        "overview": "When Sputnik's prized giant peach disappears from the Frosty Star, she puts on her detective hat and interviews all the suspects. No one is safe from suspicion...until Sputnik learns she shouldn't have jumped to conclusions.",
+        "air_date": "2015-01-19",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": "/8fcjHwvTyi9g36ghnacfMJH9NUB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405159,
+        "name": "Hole in One",
+        "overview": "A mini golf competition pits Sputnik and Jet against each other where they learn nothing is more important than friends.",
+        "air_date": "2015-01-19",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 12,
+        "still_path": "/duJ8Z5qp3N7IcNEgfxptmexTAkH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405160,
+        "name": "Treasure Hunt",
+        "overview": "When the crew hears a story about hidden treasure in the Frosty Star, they all work together to reach the treasure chest.",
+        "air_date": "2015-01-21",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 12,
+        "still_path": "/r76dZzwBPzwtN6EU85YGI79W92F.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405161,
+        "name": "Something Borrowed, Someone Blue",
+        "overview": "Comet's friends want to borrow his new space pod because it's the fastest in the galaxy.",
+        "air_date": "2015-01-23",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 12,
+        "still_path": "/eolz2kRCrdENL5KWgk2otaEOb1C.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405162,
+        "name": "Be Mine",
+        "overview": "A mailbox mixup leaves Comet questioning his friendship with Halley.",
+        "air_date": "2015-01-28",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 12,
+        "still_path": "/pLf5pjq6rj7u4n3eL8kCaPhoSng.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405163,
+        "name": "GamGam Knows Best",
+        "overview": "When the crew meets Sal's GamGam, they're shocked at how fragile she seems. But when she saves the day, they learn that they jumped to conclusions about what she could do.",
+        "air_date": "2015-01-30",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 12,
+        "still_path": "/4rUQohS1xFTE3BdEEEwUh9mPzwC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405164,
+        "name": "hree's a Crowd",
+        "overview": "Halley gets jealous of sharing friends.",
+        "air_date": "2015-02-02",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 12,
+        "still_path": "/yKkpUUcLIjidaGfdE7g38dp8NDy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405165,
+        "name": "Who's Afraid of the Big Bad Alligator?",
+        "overview": "A family of new customers are scared of Jet, but they learn to trust him after he saves the littlest one from a fall.",
+        "air_date": "2015-02-02",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 12,
+        "still_path": "/G2A27ntIKBLWiS8XsGCMx8X3kT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405166,
+        "name": "Sing Along to the Bouncing Monkey",
+        "overview": "When Radar gets obsessed with the new karaoke machine Comet got for a party, he doesn't want to give anyone else a turn.",
+        "air_date": "2015-02-03",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 12,
+        "still_path": "/8xXS4TqX219Ya2szw54D3zhF0Fj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405168,
+        "name": "I Feel Fine!",
+        "overview": "Sputnik's so excited for a Carly Cosmos concert, she tries to hid the fact that she's sick. But her friends catch on and make her rest--and even bring the fun back home!",
+        "air_date": "2015-02-03",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 12,
+        "still_path": "/3wDiBmXs9VDwCUfNxxj1hFKWaBo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405169,
+        "name": "Shoes Blues",
+        "overview": "Jet needs new shoes.",
+        "air_date": "2015-02-04",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 12,
+        "still_path": "/c5Uzcgaf7BylrOI10t6QqNAnyDE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405170,
+        "name": "Radar for a Day",
+        "overview": "Halley thinks Radar works too slowly.",
+        "air_date": "2015-02-09",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 12,
+        "still_path": "/jdvEoR37B2NhmaXfiWaCs4MIHNq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405171,
+        "name": "A Gift From Halley",
+        "overview": "Halley gives Comet a gift.",
+        "air_date": "2015-02-10",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 12,
+        "still_path": "/cMaEWSskZzdUgrFE5oOVIeXVe6b.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405172,
+        "name": "Best Guests",
+        "overview": "The crew tries to show the customers that they care.",
+        "air_date": "2015-02-11",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 12,
+        "still_path": "/6cTmB5CzXYbIjkuFTVp0RJGTT88.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405173,
+        "name": "Puzzle Hunt",
+        "overview": "The crew stumbles on a scavenger hunt on a lazy afternoon.",
+        "air_date": "2015-02-12",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 12,
+        "still_path": "/45gJlbPNEtUwqTIavh2x1ximXRl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405174,
+        "name": "Bop 'til You Drop",
+        "overview": "Bippity-Bop customers multiply every time they drink a smoothie.",
+        "air_date": "2015-02-13",
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 12,
+        "still_path": "/5AxjpV6NUaJwJj97cSbReDP0Pbr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6405175,
+        "name": "Kapowsers!",
+        "overview": "The Frosty Star garners some attention--the smoothies are the best in the galaxy! But when reporters come to interview the crew, they act differently in front of the cameras. In the end, they learn it's always better to be yourself.",
+        "air_date": "2015-02-14",
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 12,
+        "still_path": "/o1996IPCQHyj6s9SE2YNZuV5LR.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt3863590:1:1",
         "title": "Spic 'n' Span",
+        "released": "2014-07-12",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2014-07-12T00:00:00.000Z",
         "overview": "Comet and friends learn working together is the best way to get a job done when they have to clean up after a messy group of customers.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/1/w780.jpg",
-        "moviedb_id": 2436597
+        "thumbnail": "https://image.tmdb.org/t/p/w500/536yWJRIazdDvIUcUXiqKjyw9kk.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:2",
         "title": "Smoothie Operator",
+        "released": "2014-07-12",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2014-07-12T00:00:01.000Z",
         "overview": "A banana shortage forces Comet to try a new type of smoothie.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/2/w780.jpg",
-        "moviedb_id": 3375729
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gaWKyphfqwzsDzsL5xECYSLo7Gf.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:3",
         "title": "Take Off!",
+        "released": "2014-07-12",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2014-07-12T00:00:02.000Z",
         "overview": "A broken ship forces Comet to miss a competition he was sure he was going to win.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/3/w780.jpg",
-        "moviedb_id": 3375730
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iX3vdOcYgoSjbZC1CKQ7WZ6msUj.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:4",
         "title": "Oh, Brother…",
+        "released": "2014-07-13",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2014-07-13T00:00:00.000Z",
         "overview": "Comet's older brother Flash stops by and shakes up the snack shack.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/4/w780.jpg",
-        "moviedb_id": 3375732
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j8CrczvxsdgthefOJduOpwe4c3W.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:5",
         "title": "Bend it Like Radar",
+        "released": "2014-07-13",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2014-07-13T00:00:01.000Z",
         "overview": "Radar's refusal to play in a soccer game almost forces Comet and the team to forfeit; Radar feels guilty about lying to get out of it and admits he didn't want to play because he's not very good.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/5/w780.jpg",
-        "moviedb_id": 3375733
+        "thumbnail": "https://image.tmdb.org/t/p/w500/azWqeb0CEKiwdrv4ugq2r9fMu70.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:6",
         "title": "Lost and Found",
+        "released": "2014-07-14",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2014-07-14T00:00:00.000Z",
         "overview": "Halley calls a frustrated Comet to help find her lost key.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/6/w780.jpg",
-        "moviedb_id": 3375772
+        "thumbnail": "https://image.tmdb.org/t/p/w500/89wdeXKD5UH6uq6UjuWdEXhlllT.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:7",
         "title": "I'll Save You!",
+        "released": "2014-07-14",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2014-07-14T00:00:01.000Z",
         "overview": "Comet gets on everyone's nerves emulating his favorite superhero.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/7/w780.jpg",
-        "moviedb_id": 3375773
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6YSOM8ouSsF9AirWz5D1qnjzgla.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:8",
         "title": "Growin' Crazy",
+        "released": "2014-07-15",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2014-07-15T00:00:00.000Z",
         "overview": "Taking care of Sputnik's peach tree proves hard for Comet, who ends up feeding it too much fertilizer.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/8/w780.jpg",
-        "moviedb_id": 3375774
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jBSfbm7NyKpOi2Gt32FBSBIX2Ev.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:9",
         "title": "Twice the Talent",
+        "released": "2014-07-15",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2014-07-15T00:00:01.000Z",
         "overview": "Sputnik and Comet try teaming up for a talent show, but it turns out collaboration is more complicated than it sounds.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/9/w780.jpg",
-        "moviedb_id": 3375775
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pUF1wlhr9ZHXsWRoh1MhwShwMWW.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:10",
         "title": "Building the Perfect Present",
+        "released": "2014-07-16",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2014-07-16T00:00:00.000Z",
         "overview": "Comet competes with other gift givers.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/10/w780.jpg",
-        "moviedb_id": 3375776
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5zp0MEr4oDRs4WlZ60TqzFvpSnl.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:11",
         "title": "Glippi's Visit",
+        "released": "2014-07-16",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2014-07-16T00:00:01.000Z",
         "overview": "Sputnik's excited to host her pen pal, Glippi, at the space station but they have different ideas about things to do, the friends clash--but end up learning from each other.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/11/w780.jpg",
-        "moviedb_id": 3375777
+        "thumbnail": "https://image.tmdb.org/t/p/w500/34Mw8hovWcoDBuzX8Y5bhqOrn05.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:12",
         "title": "Don't Touch!",
+        "released": "2014-07-17",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2014-07-17T00:00:00.000Z",
         "overview": "Radar breaks a toy that Comet treasures and tries everything to avoid admitting it but eventually admits breaking it.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/12/w780.jpg",
-        "moviedb_id": 3375778
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sf2xmk6ZNfEfRLE9PVQGIvoU0wr.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:13",
         "title": "Are You My Piffin?",
+        "released": "2014-07-17",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2014-07-17T00:00:01.000Z",
         "overview": "Halley discovers an adorable baby piffin, and the whole crew falls in love with the lost little guy.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/13/w780.jpg",
-        "moviedb_id": 3375779
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z6hDxR3SFIVxQtn8FMAPhBmBECV.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:14",
         "title": "Halley's Wannabe",
+        "released": "2014-07-18",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2014-07-18T00:00:00.000Z",
         "overview": "After Sputnik takes her first ride on one of Halley's Starscreamer surfboards, she realizes how totally awesome her more adventurous friend really is--and starts imitating everything she does.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/14/w780.jpg",
-        "moviedb_id": 3375780
+        "thumbnail": "https://image.tmdb.org/t/p/w500/usqX8CAW6vAjaoiODJyeu3vXwtR.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:15",
         "title": "Sputnik the Spoiler",
+        "released": "2014-07-18",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2014-07-18T00:00:01.000Z",
         "overview": "An overly-excited Sputnik shares her thoughts on the endings of movies, books and games.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/15/w780.jpg",
-        "moviedb_id": 3375781
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pcBsFXcX4wEFSnADM4thM6lDuOB.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:16",
         "title": "Don’t Fear the Surfboard",
+        "released": "2014-07-19",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2014-07-19T00:00:00.000Z",
         "overview": "Halley's late with a large order of smoothies leaving her questioning her job performance.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/16/w780.jpg",
-        "moviedb_id": 3375782
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7bHVzFhXnFOZhc2RyIMo6o4LLBF.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:17",
         "title": "Billy Starrider",
+        "released": "2014-07-20",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2014-07-20T00:00:00.000Z",
         "overview": "Radar's friends team up to show him that it's important to find a balance of activities.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/17/w780.jpg",
-        "moviedb_id": 3375783
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ifjOrpJfGj7vXDi5FvmHzMmwfEx.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:18",
         "title": "Sore Loser",
+        "released": "2014-07-21",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2014-07-21T00:00:00.000Z",
         "overview": "When Comet beats Radar at one of his favorite games, Radar turns out to be a sore loser.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/18/w780.jpg",
-        "moviedb_id": 3375784
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h5Viplf3FNGs1R0vQEcldiAx94h.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:19",
         "title": "Halley Goes Solo",
+        "released": "2014-07-22",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2014-07-22T00:00:00.000Z",
         "overview": "Halley steps up to run the Frosty Star alone, with the help of a new one-man smoothie-making machine. She's excited to show off her solo-smoothie-making skills, but when the café is overrun with customers, it's unclear if she'll succeed.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/19/w780.jpg",
-        "moviedb_id": 3375785
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ba9mNfHRZl0INe2Qy2EtsCsoJsr.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:20",
         "title": "Z-Max Mania",
+        "released": "2014-07-22",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2014-07-22T00:00:01.000Z",
         "overview": "A video game drags the Astroblast crew apart and isolates them in their own little worlds.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/20/w780.jpg",
-        "moviedb_id": 3375786
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dTXAKd33JmLWv2eIUEax8h6Hxto.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:21",
         "title": "What a Mess!",
+        "released": "2014-07-23",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2014-07-23T00:00:00.000Z",
         "overview": "Radar forgets to clean up after himself which frustrates the crew and turns the station into a mess.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/21/w780.jpg",
-        "moviedb_id": 3375787
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j94eFI9idZ4VxuYPG38uDJeA3rd.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:22",
         "title": "Beck and Call",
+        "released": "2014-07-23",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2014-07-23T00:00:01.000Z",
         "overview": "Halley twists her ankle and enjoys being taken care of by the rest of the crew a little too much.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/22/w780.jpg",
-        "moviedb_id": 3375788
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AiCBYqKGQnbA3T5bJr7D01pZ5s1.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:23",
         "title": "Sputnik Takes Charge",
+        "released": "2014-07-24",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2014-07-24T00:00:00.000Z",
         "overview": "Sputnik gives the cafe a makeover. Reorganizing the kitchen throws a wrench in the crew's workflow.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/23/w780.jpg",
-        "moviedb_id": 3375789
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tBrnKVAsf7X40n9kmMeXTh0cEBR.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:24",
         "title": "The Clean Machine",
+        "released": "2014-08-05",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2014-08-05T00:00:00.000Z",
         "overview": "Sal invents a cleaning robot, but it malfunctions.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/24/w780.jpg",
-        "moviedb_id": 3375790
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zT3mLF7zmiLiPgALsfq1bbO22XC.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:25",
         "title": "Comet's Gift",
+        "released": "2014-10-08",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2014-10-08T00:00:00.000Z",
         "overview": "Comet doesn't want to give a gift at the secret gift exchange.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/25/w780.jpg",
-        "moviedb_id": 3375791
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q6kjUb59CdlGOJYw563JRm8CBZg.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:1:26",
         "title": "A Star Is Born",
+        "released": "2014-10-15",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2014-10-15T00:00:00.000Z",
         "overview": "When Team Astroblast puts on a show, Comet learns a lesson about upstaging his friends.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/1/26/w780.jpg",
-        "moviedb_id": 3375792
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1yGjeNh98vMOfATGXr74E0QVnuK.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:1",
         "title": "A Bird in the Hand",
+        "released": "2014-10-16",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2014-10-16T00:00:00.000Z",
         "overview": "When Sputnik sees a mysterious bird, she has trouble convincing the rest of the crew that it's real.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/1/w780.jpg",
-        "moviedb_id": 6405148
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7P10gy3jKrSBBywWYoxo3rULxvA.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:2",
         "title": "How Do You Get to Carnegie Nebula?",
+        "released": "2014-10-17",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2014-10-17T00:00:00.000Z",
         "overview": "Comet wants to play in a band with the others, but he doesn't play an instrument.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/2/w780.jpg",
-        "moviedb_id": 6405149
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8HLsrRwF2yLm9NFpntSiMKX46ML.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:3",
         "title": "Who Let the Stuffie Out?",
+        "released": "2014-10-18",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2014-10-18T00:00:00.000Z",
         "overview": "Comet drops his favorite stuffed animal in front of the whole cafe.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/3/w780.jpg",
-        "moviedb_id": 6405150
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8yx00nTMxKytvXips4QII2NtI97.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:4",
         "title": "Lights Out",
+        "released": "2014-10-19",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2014-10-19T00:00:00.000Z",
         "overview": "Comet and Halley learn they aren't quite themselves without a good night's sleep.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/4/w780.jpg",
-        "moviedb_id": 6405151
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p3lH4JkG6UOli9zomuD0w8lvyz2.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:5",
         "title": "Shape Up!",
+        "released": "2014-10-20",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2014-10-20T00:00:00.000Z",
         "overview": "Radar learns the importance of exercise.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/5/w780.jpg",
-        "moviedb_id": 6405152
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lzCNFpuOkXiKfypbrksKbCqwV3T.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:6",
         "title": "Surfin' Space Safari",
+        "released": "2014-10-21",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2014-10-21T00:00:00.000Z",
         "overview": "Halley and Comet learn jumping to conclusions is a bad idea.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/6/w780.jpg",
-        "moviedb_id": 6405153
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bfK39t1le5yVSmPJunh02b40UpR.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:7",
         "title": "I Love a Parade! Sometimes...",
+        "released": "2014-10-27",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2014-10-27T00:00:00.000Z",
         "overview": "Comet and the crew are psyched for a float-building competition.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/7/w780.jpg",
-        "moviedb_id": 6405155
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ltIM89704CE86KPwfME5CvJMvUm.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:8",
         "title": "Radar Sleeps Over",
+        "released": "2014-10-28",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2014-10-28T00:00:00.000Z",
         "overview": "Radar seems excited for a sleepover, but he gets anxious.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/8/w780.jpg",
-        "moviedb_id": 6405156
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b9qMltroD6BnEeAYigjS0GAlerO.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:9",
         "title": "Stop Booging Me!",
+        "released": "2014-10-29",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2014-10-29T00:00:00.000Z",
         "overview": "The crew is a little leery of Comet's insect-like Veezleboog collection, but when they learn about the cool things Veezleboogs can do, they welcome them into the Astroblast eco system.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/9/w780.jpg",
-        "moviedb_id": 6405157
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9yEo7CxX1DdF8MxXCgIzAEfcZSp.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:10",
         "title": "Just Peachy",
+        "released": "2015-01-19",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2015-01-19T00:00:00.000Z",
         "overview": "When Sputnik's prized giant peach disappears from the Frosty Star, she puts on her detective hat and interviews all the suspects. No one is safe from suspicion...until Sputnik learns she shouldn't have jumped to conclusions.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/10/w780.jpg",
-        "moviedb_id": 6405158
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8fcjHwvTyi9g36ghnacfMJH9NUB.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:11",
         "title": "Hole in One",
+        "released": "2015-01-19",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2015-01-19T00:00:01.000Z",
         "overview": "A mini golf competition pits Sputnik and Jet against each other where they learn nothing is more important than friends.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/11/w780.jpg",
-        "moviedb_id": 6405159
+        "thumbnail": "https://image.tmdb.org/t/p/w500/duJ8Z5qp3N7IcNEgfxptmexTAkH.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:12",
         "title": "Treasure Hunt",
+        "released": "2015-01-21",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2015-01-21T00:00:00.000Z",
         "overview": "When the crew hears a story about hidden treasure in the Frosty Star, they all work together to reach the treasure chest.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/12/w780.jpg",
-        "moviedb_id": 6405160
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r76dZzwBPzwtN6EU85YGI79W92F.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:13",
         "title": "Something Borrowed, Someone Blue",
+        "released": "2015-01-23",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2015-01-23T00:00:00.000Z",
         "overview": "Comet's friends want to borrow his new space pod because it's the fastest in the galaxy.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/13/w780.jpg",
-        "moviedb_id": 6405161
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eolz2kRCrdENL5KWgk2otaEOb1C.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:14",
         "title": "Be Mine",
+        "released": "2015-01-28",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2015-01-28T00:00:00.000Z",
         "overview": "A mailbox mixup leaves Comet questioning his friendship with Halley.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/14/w780.jpg",
-        "moviedb_id": 6405162
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pLf5pjq6rj7u4n3eL8kCaPhoSng.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:15",
         "title": "GamGam Knows Best",
+        "released": "2015-01-30",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2015-01-30T00:00:00.000Z",
         "overview": "When the crew meets Sal's GamGam, they're shocked at how fragile she seems. But when she saves the day, they learn that they jumped to conclusions about what she could do.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/15/w780.jpg",
-        "moviedb_id": 6405163
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4rUQohS1xFTE3BdEEEwUh9mPzwC.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:16",
         "title": "hree's a Crowd",
+        "released": "2015-02-02",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2015-02-02T00:00:00.000Z",
         "overview": "Halley gets jealous of sharing friends.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/16/w780.jpg",
-        "moviedb_id": 6405164
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yKkpUUcLIjidaGfdE7g38dp8NDy.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:17",
         "title": "Who's Afraid of the Big Bad Alligator?",
+        "released": "2015-02-02",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2015-02-02T00:00:01.000Z",
         "overview": "A family of new customers are scared of Jet, but they learn to trust him after he saves the littlest one from a fall.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/17/w780.jpg",
-        "moviedb_id": 6405165
+        "thumbnail": "https://image.tmdb.org/t/p/w500/G2A27ntIKBLWiS8XsGCMx8X3kT.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:18",
         "title": "Sing Along to the Bouncing Monkey",
+        "released": "2015-02-03",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2015-02-03T00:00:00.000Z",
         "overview": "When Radar gets obsessed with the new karaoke machine Comet got for a party, he doesn't want to give anyone else a turn.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/18/w780.jpg",
-        "moviedb_id": 6405166
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8xXS4TqX219Ya2szw54D3zhF0Fj.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:19",
         "title": "I Feel Fine!",
+        "released": "2015-02-03",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2015-02-03T00:00:01.000Z",
         "overview": "Sputnik's so excited for a Carly Cosmos concert, she tries to hid the fact that she's sick. But her friends catch on and make her rest--and even bring the fun back home!",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/19/w780.jpg",
-        "moviedb_id": 6405168
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3wDiBmXs9VDwCUfNxxj1hFKWaBo.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:20",
         "title": "Shoes Blues",
+        "released": "2015-02-04",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2015-02-04T00:00:00.000Z",
         "overview": "Jet needs new shoes.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/20/w780.jpg",
-        "moviedb_id": 6405169
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c5Uzcgaf7BylrOI10t6QqNAnyDE.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:21",
         "title": "Radar for a Day",
+        "released": "2015-02-09",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2015-02-09T00:00:00.000Z",
         "overview": "Halley thinks Radar works too slowly.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/21/w780.jpg",
-        "moviedb_id": 6405170
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jdvEoR37B2NhmaXfiWaCs4MIHNq.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:22",
         "title": "A Gift From Halley",
+        "released": "2015-02-10",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2015-02-10T00:00:00.000Z",
         "overview": "Halley gives Comet a gift.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/22/w780.jpg",
-        "moviedb_id": 6405171
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cMaEWSskZzdUgrFE5oOVIeXVe6b.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:23",
         "title": "Best Guests",
+        "released": "2015-02-11",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2015-02-11T00:00:00.000Z",
         "overview": "The crew tries to show the customers that they care.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/23/w780.jpg",
-        "moviedb_id": 6405172
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6cTmB5CzXYbIjkuFTVp0RJGTT88.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:24",
         "title": "Puzzle Hunt",
+        "released": "2015-02-12",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2015-02-12T00:00:00.000Z",
         "overview": "The crew stumbles on a scavenger hunt on a lazy afternoon.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/24/w780.jpg",
-        "moviedb_id": 6405173
+        "thumbnail": "https://image.tmdb.org/t/p/w500/45gJlbPNEtUwqTIavh2x1ximXRl.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:25",
         "title": "Bop 'til You Drop",
+        "released": "2015-02-13",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2015-02-13T00:00:00.000Z",
         "overview": "Bippity-Bop customers multiply every time they drink a smoothie.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/25/w780.jpg",
-        "moviedb_id": 6405174
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5AxjpV6NUaJwJj97cSbReDP0Pbr.jpg",
+        "runtime": 12
       },
       {
         "id": "tt3863590:2:26",
         "title": "Kapowsers!",
+        "released": "2015-02-14",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2015-02-14T00:00:00.000Z",
         "overview": "The Frosty Star garners some attention--the smoothies are the best in the galaxy! But when reporters come to interview the crew, they act differently in front of the cameras. In the end, they learn it's always better to be yourself.",
-        "thumbnail": "https://episodes.metahub.space/tt3863590/2/26/w780.jpg",
-        "moviedb_id": 6405175
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o1996IPCQHyj6s9SE2YNZuV5LR.jpg",
+        "runtime": 12
       }
     ]
   }

@@ -15,116 +15,228 @@
     "imdb": "tt10687464",
     "tmdb_id": "106753",
     "tvdb_id": "386764",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-08-25",
+        "episode_count": 10,
+        "poster_path": "/5iEyWTmcOSqmVVzPOAN02g9CrLI.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2372668,
+        "name": "Glow Party",
+        "overview": "Emily and the crew get curious about ultraviolet light, then mix up their own fluorescent paint. At-home experiment: lava lamp.",
+        "air_date": "2020-08-25",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": "/wBbBllDlBJ0rcwLokTBsq3J11TT.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2402217,
+        "name": "Walking on Oobleck",
+        "overview": "The kids learn the science behind non-Newtonian fluids, then try to walk — and dance! — across an ooey-gooey pool. At-home experiment: oobleck.",
+        "air_date": "2020-08-25",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 14,
+        "still_path": "/cbA1ibbg8vayhCeMBtN37kTwEl5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2402218,
+        "name": "Rainbow Horse Toothpaste",
+        "overview": "Emily takes her scientists outside to get messy, making colorful explosions with chemical reactions. At-home experiment: rainbow bubbles",
+        "air_date": "2020-08-25",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": "/4RFZWMTAnNr3Ns6kZorYnlMWyhg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2402219,
+        "name": "Tornado Chasers",
+        "overview": "The kids learn all about tornados — then Emily shows them how to make one indoors! At-home experiment: tornado in a bottle.",
+        "air_date": "2020-08-25",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": "/4goPWcCiefT2CfouOfM6MwODd97.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 2402220,
+        "name": "Eggs! Eggs! Eggs!",
+        "overview": "How do you test the strength of ordinary chicken eggs? By walking across a whole floor of them ... barefoot. At-home experiment: egg in a bottle",
+        "air_date": "2020-08-25",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 14,
+        "still_path": "/nvo9HynXXDCZnFRvaw0tSHL0ZiB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2402221,
+        "name": "Slime Time",
+        "overview": "A pool filled with glue helps the gang learn all about cross-linking polymers. (Hint: They're making slime!) At-home experiment: meteorite slime.",
+        "air_date": "2020-08-25",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": "/qP5TOdh3QCICOMufluZPIbucQiJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2402222,
+        "name": "Bowling With Air",
+        "overview": "Brace yourself! The kids are making high-powered air cannons out of shower curtains, bungee cords and trash cans. At-home experiment: cloud in a bottle.",
+        "air_date": "2020-08-25",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": "/2ku8YdhiekwdmusQFGhwidneQfA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2402224,
+        "name": "Balloon Power",
+        "overview": "Inspired by Newton's third law of motion, the kids build balloon-powered cars, then race them to see who wins. At-home experiment: hovercraft.",
+        "air_date": "2020-08-25",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": "/7Avud1WdC6nyYGNALMENRA2X0an.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2402225,
+        "name": "Spooky Science",
+        "overview": "The scientists scare up flying ghosts and bubbling witch’s brew with rising heat and acid-base reactions. At-home experiment: barfing pumpkin.",
+        "air_date": "2020-08-25",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 14,
+        "still_path": "/bNkkVq2wb206n3lruo1gEQZ305P.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2402226,
+        "name": "Solar Bake Off",
+        "overview": "Aluminum foil, plastic wrap and a pizza box are the perfect ingredients for a solar-powered oven. At-home experiment: static electricit",
+        "air_date": "2020-08-25",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": "/umNJuN9w8VPY7pDC6lFQxog729X.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10687464:1:1",
         "title": "Glow Party",
+        "released": "2020-08-25",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-08-25T00:00:00.000Z",
         "overview": "Emily and the crew get curious about ultraviolet light, then mix up their own fluorescent paint. At-home experiment: lava lamp.",
-        "thumbnail": "https://episodes.metahub.space/tt10687464/1/1/w780.jpg",
-        "moviedb_id": 2372668
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wBbBllDlBJ0rcwLokTBsq3J11TT.jpg",
+        "runtime": 12
       },
       {
         "id": "tt10687464:1:2",
         "title": "Walking on Oobleck",
+        "released": "2020-08-25",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-08-25T00:00:01.000Z",
         "overview": "The kids learn the science behind non-Newtonian fluids, then try to walk — and dance! — across an ooey-gooey pool. At-home experiment: oobleck.",
-        "thumbnail": "https://episodes.metahub.space/tt10687464/1/2/w780.jpg",
-        "moviedb_id": 2402217
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cbA1ibbg8vayhCeMBtN37kTwEl5.jpg",
+        "runtime": 14
       },
       {
         "id": "tt10687464:1:3",
         "title": "Rainbow Horse Toothpaste",
+        "released": "2020-08-25",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-08-25T00:00:02.000Z",
         "overview": "Emily takes her scientists outside to get messy, making colorful explosions with chemical reactions. At-home experiment: rainbow bubbles",
-        "thumbnail": "https://episodes.metahub.space/tt10687464/1/3/w780.jpg",
-        "moviedb_id": 2402218
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4RFZWMTAnNr3Ns6kZorYnlMWyhg.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687464:1:4",
         "title": "Tornado Chasers",
+        "released": "2020-08-25",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-08-25T00:00:03.000Z",
         "overview": "The kids learn all about tornados — then Emily shows them how to make one indoors! At-home experiment: tornado in a bottle.",
-        "thumbnail": "https://episodes.metahub.space/tt10687464/1/4/w780.jpg",
-        "moviedb_id": 2402219
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4goPWcCiefT2CfouOfM6MwODd97.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687464:1:5",
         "title": "Eggs! Eggs! Eggs!",
+        "released": "2020-08-25",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-08-25T00:00:04.000Z",
         "overview": "How do you test the strength of ordinary chicken eggs? By walking across a whole floor of them ... barefoot. At-home experiment: egg in a bottle",
-        "thumbnail": "https://episodes.metahub.space/tt10687464/1/5/w780.jpg",
-        "moviedb_id": 2402220
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nvo9HynXXDCZnFRvaw0tSHL0ZiB.jpg",
+        "runtime": 14
       },
       {
         "id": "tt10687464:1:6",
         "title": "Slime Time",
+        "released": "2020-08-25",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-08-25T00:00:05.000Z",
         "overview": "A pool filled with glue helps the gang learn all about cross-linking polymers. (Hint: They're making slime!) At-home experiment: meteorite slime.",
-        "thumbnail": "https://episodes.metahub.space/tt10687464/1/6/w780.jpg",
-        "moviedb_id": 2402221
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qP5TOdh3QCICOMufluZPIbucQiJ.jpg",
+        "runtime": 12
       },
       {
         "id": "tt10687464:1:7",
         "title": "Bowling With Air",
+        "released": "2020-08-25",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-08-25T00:00:06.000Z",
         "overview": "Brace yourself! The kids are making high-powered air cannons out of shower curtains, bungee cords and trash cans. At-home experiment: cloud in a bottle.",
-        "thumbnail": "https://episodes.metahub.space/tt10687464/1/7/w780.jpg",
-        "moviedb_id": 2402222
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2ku8YdhiekwdmusQFGhwidneQfA.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687464:1:8",
         "title": "Balloon Power",
+        "released": "2020-08-25",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-08-25T00:00:07.000Z",
         "overview": "Inspired by Newton's third law of motion, the kids build balloon-powered cars, then race them to see who wins. At-home experiment: hovercraft.",
-        "thumbnail": "https://episodes.metahub.space/tt10687464/1/8/w780.jpg",
-        "moviedb_id": 2402224
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7Avud1WdC6nyYGNALMENRA2X0an.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687464:1:9",
         "title": "Spooky Science",
+        "released": "2020-08-25",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2020-08-25T00:00:08.000Z",
         "overview": "The scientists scare up flying ghosts and bubbling witch’s brew with rising heat and acid-base reactions. At-home experiment: barfing pumpkin.",
-        "thumbnail": "https://episodes.metahub.space/tt10687464/1/9/w780.jpg",
-        "moviedb_id": 2402225
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bNkkVq2wb206n3lruo1gEQZ305P.jpg",
+        "runtime": 14
       },
       {
         "id": "tt10687464:1:10",
         "title": "Solar Bake Off",
+        "released": "2020-08-25",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2020-08-25T00:00:09.000Z",
         "overview": "Aluminum foil, plastic wrap and a pizza box are the perfect ingredients for a solar-powered oven. At-home experiment: static electricit",
-        "thumbnail": "https://episodes.metahub.space/tt10687464/1/10/w780.jpg",
-        "moviedb_id": 2402226
+        "thumbnail": "https://image.tmdb.org/t/p/w500/umNJuN9w8VPY7pDC6lFQxog729X.jpg",
+        "runtime": 12
       }
     ]
   }

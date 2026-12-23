@@ -19,336 +19,612 @@
     "imdb": "tt9654086",
     "tmdb_id": "87024",
     "tvdb_id": "358177",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Fiercely talented Mia earns a scholarship to an elite performing arts school, where she soon clashes with the owner's fashionable and popular daughter.",
+        "air_date": "2019-02-21",
+        "episode_count": 15,
+        "poster_path": "/wrWl7CWNOAHT2iVDU3VZqHVttK2.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Mia embarks on a journey to uncover the truth about her father’s identity while building her career as a singer.",
+        "air_date": "2019-06-19",
+        "episode_count": 15,
+        "poster_path": "/ncL7FzSvC1SqkuXTxSA8hXiLxox.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1712815,
+        "name": "Episode 1",
+        "overview": "Energetic singer-dancer Mia auditions for Saint Mary, a fancy boarding school with a performing arts department. Popular Lupe likes her instantly.",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 40,
+        "still_path": "/svEmRZN5Tg3G36wYpbpqxPDUSUs.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 1712849,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 40,
+        "still_path": "/1ATWXyeXT1uoKSTd0YyrNXdYuSW.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 1712850,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 40,
+        "still_path": "/dF4xKmjk514HAo4yrlgkXoMuFaK.jpg",
+        "vote_average": 8.5
+      },
+      {
+        "id": 1712851,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 40,
+        "still_path": "/qv7DzTwIwOAVeUIvyWaNX5ioIuQ.jpg",
+        "vote_average": 8.2
+      },
+      {
+        "id": 1712852,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 40,
+        "still_path": "/a5gGFvXP7ARXG5eIVYwZbyQpWRe.jpg",
+        "vote_average": 9.7
+      },
+      {
+        "id": 1712853,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 40,
+        "still_path": "/pTaaJRUKHHnPVUFCnvvp2diO1VW.jpg",
+        "vote_average": 9.5
+      },
+      {
+        "id": 1712854,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 40,
+        "still_path": "/wnzDHjc22c8Z3jAYJZX1fzEkiF1.jpg",
+        "vote_average": 9.3
+      },
+      {
+        "id": 1712856,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 40,
+        "still_path": "/vcojDQ92BPtpwGYmwPUkxIElSYl.jpg",
+        "vote_average": 9.3
+      },
+      {
+        "id": 1712859,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 40,
+        "still_path": "/ab2kmInoDrSW7oE3wDHfXbOgQSy.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 1712861,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 40,
+        "still_path": "/3hIMVxCJtcD9oqCPbkJqRAfVoy9.jpg",
+        "vote_average": 9.3
+      },
+      {
+        "id": 1712863,
+        "name": "Episode 11",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 40,
+        "still_path": "/18OCtRTMnRdVk6rKavFxBELt2Zy.jpg",
+        "vote_average": 9.7
+      },
+      {
+        "id": 1712869,
+        "name": "Episode 12",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 40,
+        "still_path": "/xZe4hSo5UnyYhkNRNMWRbLgAe7c.jpg",
+        "vote_average": 9.5
+      },
+      {
+        "id": 1712871,
+        "name": "Episode 13",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 40,
+        "still_path": "/nxOQtdQUcUlX2oCHdVePSOyzlOc.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 1712872,
+        "name": "Episode 14",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 40,
+        "still_path": "/a2JaaCm1l61aq4NSYVb46Udw5ao.jpg",
+        "vote_average": 9.5
+      },
+      {
+        "id": 1712873,
+        "name": "Episode 15",
+        "overview": "",
+        "air_date": "2019-02-22",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 40,
+        "still_path": "/twsXYlOal6SX6VVNVhoBIJiyavn.jpg",
+        "vote_average": 9.8
+      },
+      {
+        "id": 1836424,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 8.5
+      },
+      {
+        "id": 1836425,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1836426,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1836427,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 9
+      },
+      {
+        "id": 1836428,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1836429,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 9.5
+      },
+      {
+        "id": 1836430,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1836431,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1836432,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1836433,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1836434,
+        "name": "Episode 11",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1836435,
+        "name": "Episode 12",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1836436,
+        "name": "Episode 13",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1836437,
+        "name": "Episode 14",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1836438,
+        "name": "Episode 15",
+        "overview": "",
+        "air_date": "2019-06-21",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 10
+      }
+    ],
     "videos": [
       {
         "id": "tt9654086:1:1",
         "title": "Episode 1",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-02-22T00:00:00.000Z",
         "overview": "Energetic singer-dancer Mia auditions for Saint Mary, a fancy boarding school with a performing arts department. Popular Lupe likes her instantly.",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/1/w780.jpg",
-        "moviedb_id": 1712815
+        "thumbnail": "https://image.tmdb.org/t/p/w500/svEmRZN5Tg3G36wYpbpqxPDUSUs.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:2",
         "title": "Episode 2",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2019-02-22T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/2/w780.jpg",
-        "moviedb_id": 1712849
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1ATWXyeXT1uoKSTd0YyrNXdYuSW.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:3",
         "title": "Episode 3",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2019-02-22T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/3/w780.jpg",
-        "moviedb_id": 1712850
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dF4xKmjk514HAo4yrlgkXoMuFaK.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:4",
         "title": "Episode 4",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2019-02-22T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/4/w780.jpg",
-        "moviedb_id": 1712851
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qv7DzTwIwOAVeUIvyWaNX5ioIuQ.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:5",
         "title": "Episode 5",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2019-02-22T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/5/w780.jpg",
-        "moviedb_id": 1712852
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a5gGFvXP7ARXG5eIVYwZbyQpWRe.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:6",
         "title": "Episode 6",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2019-02-22T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/6/w780.jpg",
-        "moviedb_id": 1712853
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pTaaJRUKHHnPVUFCnvvp2diO1VW.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:7",
         "title": "Episode 7",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2019-02-22T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/7/w780.jpg",
-        "moviedb_id": 1712854
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wnzDHjc22c8Z3jAYJZX1fzEkiF1.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:8",
         "title": "Episode 8",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2019-02-22T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/8/w780.jpg",
-        "moviedb_id": 1712856
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vcojDQ92BPtpwGYmwPUkxIElSYl.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:9",
         "title": "Episode 9",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2019-02-22T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/9/w780.jpg",
-        "moviedb_id": 1712859
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ab2kmInoDrSW7oE3wDHfXbOgQSy.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:10",
         "title": "Episode 10",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2019-02-22T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/10/w780.jpg",
-        "moviedb_id": 1712861
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3hIMVxCJtcD9oqCPbkJqRAfVoy9.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:11",
         "title": "Episode 11",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2019-02-22T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/11/w780.jpg",
-        "moviedb_id": 1712863
+        "thumbnail": "https://image.tmdb.org/t/p/w500/18OCtRTMnRdVk6rKavFxBELt2Zy.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:12",
         "title": "Episode 12",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2019-02-22T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/12/w780.jpg",
-        "moviedb_id": 1712869
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xZe4hSo5UnyYhkNRNMWRbLgAe7c.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:13",
         "title": "Episode 13",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2019-02-22T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/13/w780.jpg",
-        "moviedb_id": 1712871
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nxOQtdQUcUlX2oCHdVePSOyzlOc.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:14",
         "title": "Episode 14",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2019-02-22T00:00:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/14/w780.jpg",
-        "moviedb_id": 1712872
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a2JaaCm1l61aq4NSYVb46Udw5ao.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:1:15",
         "title": "Episode 15",
+        "released": "2019-02-22",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2019-02-22T00:00:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/1/15/w780.jpg",
-        "moviedb_id": 1712873
+        "thumbnail": "https://image.tmdb.org/t/p/w500/twsXYlOal6SX6VVNVhoBIJiyavn.jpg",
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:1",
         "title": "Episode 1",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2019-06-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/1/w780.jpg",
-        "moviedb_id": 1836424
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:2",
         "title": "Episode 2",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2019-06-21T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/2/w780.jpg",
-        "moviedb_id": 1836425
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:3",
         "title": "Episode 3",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2019-06-21T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/3/w780.jpg",
-        "moviedb_id": 1836426
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:4",
         "title": "Episode 4",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2019-06-21T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/4/w780.jpg",
-        "moviedb_id": 1836427
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:5",
         "title": "Episode 5",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2019-06-21T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/5/w780.jpg",
-        "moviedb_id": 1836428
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:6",
         "title": "Episode 6",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2019-06-21T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/6/w780.jpg",
-        "moviedb_id": 1836429
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:7",
         "title": "Episode 7",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2019-06-21T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/7/w780.jpg",
-        "moviedb_id": 1836430
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:8",
         "title": "Episode 8",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2019-06-21T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/8/w780.jpg",
-        "moviedb_id": 1836431
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:9",
         "title": "Episode 9",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2019-06-21T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/9/w780.jpg",
-        "moviedb_id": 1836432
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:10",
         "title": "Episode 10",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2019-06-21T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/10/w780.jpg",
-        "moviedb_id": 1836433
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:11",
         "title": "Episode 11",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2019-06-21T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/11/w780.jpg",
-        "moviedb_id": 1836434
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:12",
         "title": "Episode 12",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2019-06-21T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/12/w780.jpg",
-        "moviedb_id": 1836435
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:13",
         "title": "Episode 13",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2019-06-21T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/13/w780.jpg",
-        "moviedb_id": 1836436
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:14",
         "title": "Episode 14",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2019-06-21T00:00:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/14/w780.jpg",
-        "moviedb_id": 1836437
+        "runtime": 40
       },
       {
         "id": "tt9654086:2:15",
         "title": "Episode 15",
+        "released": "2019-06-21",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2019-06-21T00:00:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9654086/2/15/w780.jpg",
-        "moviedb_id": 1836438
+        "runtime": 40
       }
     ]
   }

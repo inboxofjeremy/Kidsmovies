@@ -16,325 +16,585 @@
     "imdb": "tt2555406",
     "tmdb_id": "323914",
     "tvdb_id": "267840",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2012-12-04",
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Rocket and Alli host foster children and embark on magical adventures.",
+        "air_date": "2014-04-14",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "Rocket and Alli host foster children and embark on magical adventures.",
+        "air_date": "2015-09-21",
+        "episode_count": 13,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 7321200,
+        "name": "Episode 1",
+        "overview": "Rocket and Alli welcome their newest foster siblings, Casey and Lena, to The Knot.",
+        "air_date": "2012-12-04",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324246,
+        "name": "Episode 2",
+        "overview": "Rocket's search for the truth will uncover a web of secrets.",
+        "air_date": "2012-12-05",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324249,
+        "name": "Episode 3",
+        "overview": "Alli and Rocket come closer to learning the truth about Casey and Lena.",
+        "air_date": "2012-12-06",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324252,
+        "name": "An Answer for Everything",
+        "overview": "There's a new foster kid coming to stay.",
+        "air_date": "2014-04-14",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324260,
+        "name": "Brandon and the Beast",
+        "overview": "When a mythical creature is sighted in the woods, Rocket is determined to save it from extinction.",
+        "air_date": "2014-04-21",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324265,
+        "name": "The Fairy Queen",
+        "overview": "When an old lady, Mary Mac, comes to stay, Jade discovers that she is the queen of the fairies.",
+        "air_date": "2014-04-28",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324268,
+        "name": "The Golden Egg",
+        "overview": "When Alli breaks a rare bird's egg at school, she embarks on a quest to find a new one.",
+        "air_date": "2014-05-05",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324274,
+        "name": "Alli and the Wish Friend",
+        "overview": "After Alli makes a wish for a best friend, she is shocked to find it comes true.",
+        "air_date": "2014-05-12",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324277,
+        "name": "Fallout",
+        "overview": "Alli and Shada are trapped in a haunted fallout shelter.",
+        "air_date": "2014-05-19",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324280,
+        "name": "The Mermaid's Song",
+        "overview": "Rocket and friends find themselves trapped in a cove with the tide coming in.",
+        "air_date": "2014-05-26",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324298,
+        "name": "The Wolf Tree",
+        "overview": "Rocket learns about the ancient Wolf Tree, which is said to make the old young again.",
+        "air_date": "2014-06-02",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324302,
+        "name": "The Lost Boy",
+        "overview": "When a mysterious new foster kid arrives at the Knot, the others think that he is hiding something.",
+        "air_date": "2014-06-09",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324303,
+        "name": "Rocket's Return",
+        "overview": "When a time machine crash-lands, Archie explains that the stranger is actually a time traveler.",
+        "air_date": "2014-06-16",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324306,
+        "name": "The Goblin Curse",
+        "overview": "Brandon triggers an ancient goblin's curse.",
+        "air_date": "2014-06-23",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324308,
+        "name": "The Ballabungie Detective Agency",
+        "overview": "Rocket and Dibber re-activate the Ballabungie Detective Agency to find who set fire to the school.",
+        "air_date": "2014-06-30",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324310,
+        "name": "The Tearpot",
+        "overview": "Rocket tries to show his mother how much the village loves them at the Ballabungie parade.",
+        "air_date": "2014-07-07",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324312,
+        "name": "Here Be Dragons",
+        "overview": "After Rocket discovers a giant fossil, new foster kid Benjamin thinks he sees a real dragon.",
+        "air_date": "2015-09-21",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324315,
+        "name": "The Tell Stones",
+        "overview": "After Dibber cheats on a school presentation, he appears to become the target of ancient powers.",
+        "air_date": "2015-09-28",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324317,
+        "name": "The Broken Soldier",
+        "overview": "After Archie finds an old toy soldier under his bed, Jade thinks he might have brought it to life.",
+        "air_date": "2015-10-05",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324319,
+        "name": "Madison the Vampire",
+        "overview": "Madison's sudden strange behavior leads the Knot kids to believe that she might be a vampire.",
+        "air_date": "2015-10-12",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324321,
+        "name": "Jade the Magnificent",
+        "overview": "Struck by lightning, Jade appears to have developed potentially dangerous magical powers.",
+        "air_date": "2015-10-19",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324323,
+        "name": "The Mirror of Morglaw",
+        "overview": "After a strange object washes ashore, Rocket embarks on a treasure hunt.",
+        "air_date": "2015-10-26",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324325,
+        "name": "Telling Porkies",
+        "overview": "A new foster kid, the energetic Izzy Wizzy, makes a noisy arrival at the Knot.",
+        "air_date": "2015-11-02",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324327,
+        "name": "The Selkie Boy",
+        "overview": "After a handsome, mythical Selkie arrives, Alli hopes for an end to her loneliness.",
+        "air_date": "2015-11-09",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324330,
+        "name": "Mountain Post",
+        "overview": "A lone mailbox atop a mountain is rumored to be able to send letters to historical figures.",
+        "air_date": "2015-11-16",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324331,
+        "name": "The Knights of Dirgelmor",
+        "overview": "Jade becomes trapped in a ruined castle by ancient knights who defend it.",
+        "air_date": "2015-11-23",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324332,
+        "name": "Izzy Wizzy and the Weeping Oak",
+        "overview": "Rocket believes Izzy Wizzy has been acting strangely because she is possessed by tree sprites.",
+        "air_date": "2015-11-30",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324333,
+        "name": "Goodbye Island",
+        "overview": "Peter tells the family that there will be no new foster kids at the Knot.",
+        "air_date": "2015-12-07",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7324335,
+        "name": "The Dirgeldoor",
+        "overview": "Jane, Archie and Izzy find themselves trapped in the mines while searching for the Dirgeldoor.",
+        "air_date": "2015-12-07",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt2555406:1:1",
         "title": "Episode 1",
+        "released": "2012-12-04",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2012-12-04T00:00:00.000Z",
-        "overview": "Rocket and Alli welcome their newest foster siblings, Casey and Lena, to The Knot.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/1/1/w780.jpg",
-        "moviedb_id": 7321200
+        "overview": "Rocket and Alli welcome their newest foster siblings, Casey and Lena, to The Knot."
       },
       {
         "id": "tt2555406:1:2",
         "title": "Episode 2",
+        "released": "2012-12-05",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2012-12-05T00:00:00.000Z",
-        "overview": "Rocket's search for the truth will uncover a web of secrets.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/1/2/w780.jpg",
-        "moviedb_id": 7324246
+        "overview": "Rocket's search for the truth will uncover a web of secrets."
       },
       {
         "id": "tt2555406:1:3",
         "title": "Episode 3",
+        "released": "2012-12-06",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2012-12-06T00:00:00.000Z",
-        "overview": "Alli and Rocket come closer to learning the truth about Casey and Lena.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/1/3/w780.jpg",
-        "moviedb_id": 7324249
+        "overview": "Alli and Rocket come closer to learning the truth about Casey and Lena."
       },
       {
         "id": "tt2555406:2:1",
         "title": "An Answer for Everything",
+        "released": "2014-04-14",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2014-04-14T00:00:00.000Z",
-        "overview": "There's a new foster kid coming to stay.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/1/w780.jpg",
-        "moviedb_id": 7324252
+        "overview": "There's a new foster kid coming to stay."
       },
       {
         "id": "tt2555406:2:2",
         "title": "Brandon and the Beast",
+        "released": "2014-04-21",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2014-04-21T00:00:00.000Z",
-        "overview": "When a mythical creature is sighted in the woods, Rocket is determined to save it from extinction.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/2/w780.jpg",
-        "moviedb_id": 7324260
+        "overview": "When a mythical creature is sighted in the woods, Rocket is determined to save it from extinction."
       },
       {
         "id": "tt2555406:2:3",
         "title": "The Fairy Queen",
+        "released": "2014-04-28",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2014-04-28T00:00:00.000Z",
-        "overview": "When an old lady, Mary Mac, comes to stay, Jade discovers that she is the queen of the fairies.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/3/w780.jpg",
-        "moviedb_id": 7324265
+        "overview": "When an old lady, Mary Mac, comes to stay, Jade discovers that she is the queen of the fairies."
       },
       {
         "id": "tt2555406:2:4",
         "title": "The Golden Egg",
+        "released": "2014-05-05",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2014-05-05T00:00:00.000Z",
-        "overview": "When Alli breaks a rare bird's egg at school, she embarks on a quest to find a new one.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/4/w780.jpg",
-        "moviedb_id": 7324268
+        "overview": "When Alli breaks a rare bird's egg at school, she embarks on a quest to find a new one."
       },
       {
         "id": "tt2555406:2:5",
         "title": "Alli and the Wish Friend",
+        "released": "2014-05-12",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2014-05-12T00:00:00.000Z",
-        "overview": "After Alli makes a wish for a best friend, she is shocked to find it comes true.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/5/w780.jpg",
-        "moviedb_id": 7324274
+        "overview": "After Alli makes a wish for a best friend, she is shocked to find it comes true."
       },
       {
         "id": "tt2555406:2:6",
         "title": "Fallout",
+        "released": "2014-05-19",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2014-05-19T00:00:00.000Z",
-        "overview": "Alli and Shada are trapped in a haunted fallout shelter.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/6/w780.jpg",
-        "moviedb_id": 7324277
+        "overview": "Alli and Shada are trapped in a haunted fallout shelter."
       },
       {
         "id": "tt2555406:2:7",
         "title": "The Mermaid's Song",
+        "released": "2014-05-26",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2014-05-26T00:00:00.000Z",
-        "overview": "Rocket and friends find themselves trapped in a cove with the tide coming in.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/7/w780.jpg",
-        "moviedb_id": 7324280
+        "overview": "Rocket and friends find themselves trapped in a cove with the tide coming in."
       },
       {
         "id": "tt2555406:2:8",
         "title": "The Wolf Tree",
+        "released": "2014-06-02",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2014-06-02T00:00:00.000Z",
-        "overview": "Rocket learns about the ancient Wolf Tree, which is said to make the old young again.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/8/w780.jpg",
-        "moviedb_id": 7324298
+        "overview": "Rocket learns about the ancient Wolf Tree, which is said to make the old young again."
       },
       {
         "id": "tt2555406:2:9",
         "title": "The Lost Boy",
+        "released": "2014-06-09",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2014-06-09T00:00:00.000Z",
-        "overview": "When a mysterious new foster kid arrives at the Knot, the others think that he is hiding something.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/9/w780.jpg",
-        "moviedb_id": 7324302
+        "overview": "When a mysterious new foster kid arrives at the Knot, the others think that he is hiding something."
       },
       {
         "id": "tt2555406:2:10",
         "title": "Rocket's Return",
+        "released": "2014-06-16",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2014-06-16T00:00:00.000Z",
-        "overview": "When a time machine crash-lands, Archie explains that the stranger is actually a time traveler.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/10/w780.jpg",
-        "moviedb_id": 7324303
+        "overview": "When a time machine crash-lands, Archie explains that the stranger is actually a time traveler."
       },
       {
         "id": "tt2555406:2:11",
         "title": "The Goblin Curse",
+        "released": "2014-06-23",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2014-06-23T00:00:00.000Z",
-        "overview": "Brandon triggers an ancient goblin's curse.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/11/w780.jpg",
-        "moviedb_id": 7324306
+        "overview": "Brandon triggers an ancient goblin's curse."
       },
       {
         "id": "tt2555406:2:12",
         "title": "The Ballabungie Detective Agency",
+        "released": "2014-06-30",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2014-06-30T00:00:00.000Z",
-        "overview": "Rocket and Dibber re-activate the Ballabungie Detective Agency to find who set fire to the school.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/12/w780.jpg",
-        "moviedb_id": 7324308
+        "overview": "Rocket and Dibber re-activate the Ballabungie Detective Agency to find who set fire to the school."
       },
       {
         "id": "tt2555406:2:13",
         "title": "The Tearpot",
+        "released": "2014-07-07",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2014-07-07T00:00:00.000Z",
-        "overview": "Rocket tries to show his mother how much the village loves them at the Ballabungie parade.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/2/13/w780.jpg",
-        "moviedb_id": 7324310
+        "overview": "Rocket tries to show his mother how much the village loves them at the Ballabungie parade."
       },
       {
         "id": "tt2555406:3:1",
         "title": "Here Be Dragons",
+        "released": "2015-09-21",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2015-09-21T00:00:00.000Z",
-        "overview": "After Rocket discovers a giant fossil, new foster kid Benjamin thinks he sees a real dragon.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/1/w780.jpg",
-        "moviedb_id": 7324312
+        "overview": "After Rocket discovers a giant fossil, new foster kid Benjamin thinks he sees a real dragon."
       },
       {
         "id": "tt2555406:3:2",
         "title": "The Tell Stones",
+        "released": "2015-09-28",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2015-09-28T00:00:00.000Z",
-        "overview": "After Dibber cheats on a school presentation, he appears to become the target of ancient powers.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/2/w780.jpg",
-        "moviedb_id": 7324315
+        "overview": "After Dibber cheats on a school presentation, he appears to become the target of ancient powers."
       },
       {
         "id": "tt2555406:3:3",
         "title": "The Broken Soldier",
+        "released": "2015-10-05",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2015-10-05T00:00:00.000Z",
-        "overview": "After Archie finds an old toy soldier under his bed, Jade thinks he might have brought it to life.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/3/w780.jpg",
-        "moviedb_id": 7324317
+        "overview": "After Archie finds an old toy soldier under his bed, Jade thinks he might have brought it to life."
       },
       {
         "id": "tt2555406:3:4",
         "title": "Madison the Vampire",
+        "released": "2015-10-12",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2015-10-12T00:00:00.000Z",
-        "overview": "Madison's sudden strange behavior leads the Knot kids to believe that she might be a vampire.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/4/w780.jpg",
-        "moviedb_id": 7324319
+        "overview": "Madison's sudden strange behavior leads the Knot kids to believe that she might be a vampire."
       },
       {
         "id": "tt2555406:3:5",
         "title": "Jade the Magnificent",
+        "released": "2015-10-19",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2015-10-19T00:00:00.000Z",
-        "overview": "Struck by lightning, Jade appears to have developed potentially dangerous magical powers.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/5/w780.jpg",
-        "moviedb_id": 7324321
+        "overview": "Struck by lightning, Jade appears to have developed potentially dangerous magical powers."
       },
       {
         "id": "tt2555406:3:6",
         "title": "The Mirror of Morglaw",
+        "released": "2015-10-26",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2015-10-26T00:00:00.000Z",
-        "overview": "After a strange object washes ashore, Rocket embarks on a treasure hunt.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/6/w780.jpg",
-        "moviedb_id": 7324323
+        "overview": "After a strange object washes ashore, Rocket embarks on a treasure hunt."
       },
       {
         "id": "tt2555406:3:7",
         "title": "Telling Porkies",
+        "released": "2015-11-02",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2015-11-02T00:00:00.000Z",
-        "overview": "A new foster kid, the energetic Izzy Wizzy, makes a noisy arrival at the Knot.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/7/w780.jpg",
-        "moviedb_id": 7324325
+        "overview": "A new foster kid, the energetic Izzy Wizzy, makes a noisy arrival at the Knot."
       },
       {
         "id": "tt2555406:3:8",
         "title": "The Selkie Boy",
+        "released": "2015-11-09",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2015-11-09T00:00:00.000Z",
-        "overview": "After a handsome, mythical Selkie arrives, Alli hopes for an end to her loneliness.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/8/w780.jpg",
-        "moviedb_id": 7324327
+        "overview": "After a handsome, mythical Selkie arrives, Alli hopes for an end to her loneliness."
       },
       {
         "id": "tt2555406:3:9",
         "title": "Mountain Post",
+        "released": "2015-11-16",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2015-11-16T00:00:00.000Z",
-        "overview": "A lone mailbox atop a mountain is rumored to be able to send letters to historical figures.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/9/w780.jpg",
-        "moviedb_id": 7324330
+        "overview": "A lone mailbox atop a mountain is rumored to be able to send letters to historical figures."
       },
       {
         "id": "tt2555406:3:10",
         "title": "The Knights of Dirgelmor",
+        "released": "2015-11-23",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2015-11-23T00:00:00.000Z",
-        "overview": "Jade becomes trapped in a ruined castle by ancient knights who defend it.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/10/w780.jpg",
-        "moviedb_id": 7324331
+        "overview": "Jade becomes trapped in a ruined castle by ancient knights who defend it."
       },
       {
         "id": "tt2555406:3:11",
         "title": "Izzy Wizzy and the Weeping Oak",
+        "released": "2015-11-30",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2015-11-30T00:00:00.000Z",
-        "overview": "Rocket believes Izzy Wizzy has been acting strangely because she is possessed by tree sprites.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/11/w780.jpg",
-        "moviedb_id": 7324332
+        "overview": "Rocket believes Izzy Wizzy has been acting strangely because she is possessed by tree sprites."
       },
       {
         "id": "tt2555406:3:12",
         "title": "Goodbye Island",
+        "released": "2015-12-07",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2015-12-07T00:00:00.000Z",
-        "overview": "Peter tells the family that there will be no new foster kids at the Knot.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/12/w780.jpg",
-        "moviedb_id": 7324333
+        "overview": "Peter tells the family that there will be no new foster kids at the Knot."
       },
       {
         "id": "tt2555406:3:13",
         "title": "The Dirgeldoor",
+        "released": "2015-12-07",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2015-12-07T00:00:01.000Z",
-        "overview": "Jane, Archie and Izzy find themselves trapped in the mines while searching for the Dirgeldoor.",
-        "thumbnail": "https://episodes.metahub.space/tt2555406/3/13/w780.jpg",
-        "moviedb_id": 7324335
+        "overview": "Jane, Archie and Izzy find themselves trapped in the mines while searching for the Dirgeldoor."
       }
     ]
   }

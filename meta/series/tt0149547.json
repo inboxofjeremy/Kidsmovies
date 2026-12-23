@@ -16,149 +16,265 @@
     "imdb": "tt0149547",
     "tmdb_id": "14677",
     "tvdb_id": "78737",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1981-09-12",
+        "episode_count": 13,
+        "poster_path": "/hundJT3Hip8bGERLUi3m0Rk1XCo.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 526345,
+        "name": "Three Is a Crowd",
+        "overview": "",
+        "air_date": "1981-09-12",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526346,
+        "name": "Flash Flood",
+        "overview": "",
+        "air_date": "1981-09-19",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526347,
+        "name": "The Blockade",
+        "overview": "",
+        "air_date": "1981-09-26",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526350,
+        "name": "The Frame",
+        "overview": "",
+        "air_date": "1981-10-03",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526351,
+        "name": "Turnabout",
+        "overview": "",
+        "air_date": "1981-10-10",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526352,
+        "name": "The Tyrant",
+        "overview": "",
+        "air_date": "1981-10-17",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526353,
+        "name": "Terremoto",
+        "overview": "",
+        "air_date": "1981-10-24",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526354,
+        "name": "The Trap",
+        "overview": "",
+        "air_date": "1981-10-31",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526355,
+        "name": "Fort Ramon",
+        "overview": "",
+        "air_date": "1981-11-07",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526356,
+        "name": "The Take Over",
+        "overview": "",
+        "air_date": "1981-11-14",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526348,
+        "name": "Double Trouble",
+        "overview": "",
+        "air_date": "1981-11-21",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526357,
+        "name": "The Conspiracy",
+        "overview": "",
+        "air_date": "1981-11-28",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 526349,
+        "name": "The Mysterious Traveler",
+        "overview": "",
+        "air_date": "1981-12-05",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0149547:1:1",
         "title": "Three Is a Crowd",
+        "released": "1981-09-12",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1981-09-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/1/w780.jpg",
-        "moviedb_id": 526345
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:2",
         "title": "Flash Flood",
+        "released": "1981-09-19",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1981-09-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/2/w780.jpg",
-        "moviedb_id": 526346
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:3",
         "title": "The Blockade",
+        "released": "1981-09-26",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1981-09-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/3/w780.jpg",
-        "moviedb_id": 526347
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:4",
         "title": "The Frame",
+        "released": "1981-10-03",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1981-10-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/4/w780.jpg",
-        "moviedb_id": 526350
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:5",
         "title": "Turnabout",
+        "released": "1981-10-10",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1981-10-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/5/w780.jpg",
-        "moviedb_id": 526351
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:6",
         "title": "The Tyrant",
+        "released": "1981-10-17",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1981-10-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/6/w780.jpg",
-        "moviedb_id": 526352
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:7",
         "title": "Terremoto",
+        "released": "1981-10-24",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1981-10-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/7/w780.jpg",
-        "moviedb_id": 526353
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:8",
         "title": "The Trap",
+        "released": "1981-10-31",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1981-10-31T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/8/w780.jpg",
-        "moviedb_id": 526354
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:9",
         "title": "Fort Ramon",
+        "released": "1981-11-07",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1981-11-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/9/w780.jpg",
-        "moviedb_id": 526355
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:10",
         "title": "The Take Over",
+        "released": "1981-11-14",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1981-11-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/10/w780.jpg",
-        "moviedb_id": 526356
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:11",
         "title": "Double Trouble",
+        "released": "1981-11-21",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1981-11-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/11/w780.jpg",
-        "moviedb_id": 526348
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:12",
         "title": "The Conspiracy",
+        "released": "1981-11-28",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1981-11-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/12/w780.jpg",
-        "moviedb_id": 526357
+        "runtime": 30
       },
       {
         "id": "tt0149547:1:13",
         "title": "The Mysterious Traveler",
+        "released": "1981-12-05",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1981-12-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0149547/1/13/w780.jpg",
-        "moviedb_id": 526349
+        "runtime": 30
       }
     ]
   }

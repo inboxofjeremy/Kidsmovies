@@ -17,215 +17,421 @@
     "imdb": "tt0063907",
     "tmdb_id": "4284",
     "tvdb_id": "73513",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 2,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1969-09-06",
+        "episode_count": 17,
+        "poster_path": "/s9ORN144C2ZeDvQakgLEzswJb4k.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 294627,
+        "name": "Raindrops Keep Falling On My Head",
+        "overview": "",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 294628,
+        "name": "Irving",
+        "overview": "Here's Irving is a 1957 color television pilot produced by Sid and Marty Krofft featuring a wide array of their marionettes. The pilot never aired on television, but it was released in 2003 as a special feature on the H.R. Pufnstuf DVD boxed set",
+        "air_date": "2012-10-06",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 294611,
+        "name": "The Magic Path",
+        "overview": "Jimmy and his magic flute Freddy are lured to Living Island by Witchiepoo's boat. Suddenly, the skies grow dark, and with a wave of Witchiepoo's wand....the boat...attacks. Jimmy fights for his life clutching his magical friend Freddy. Jimmy and Freddy, wash up on shore and are saved by H.R. Pufnstuf and Cling and Clang on the Rescue Racer. H.R. Pufnstuf, the Mayor of living island, helps Jimmy find the Magic Path off the island...but the witch foils the plan.",
+        "air_date": "1969-09-06",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": "/yGRHx059h3wNe2GGB5AaRGC3KlI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294613,
+        "name": "The Wheely Bird",
+        "overview": "Freddy the flute gives himself up to Witchiepoo, in order to save Jimmy from harm. Pufnstuf and Jimmy build a bird on wheels, much like a \"Trojan Horse\" to get into Witchiepoo's castle and save Freddy.",
+        "air_date": "1969-09-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": "/qfA7ZLKAQmpzQfB93MIJ5uEyehd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294610,
+        "name": "Show Biz Witch",
+        "overview": "Pufnstuf and Jimmy visit Ludicrous Lion to find a way off the island. Ludicrous suggests a supersonic pogo stick. But, they don't have enough buttons to pay for it. To raise buttons(buttons are legal tender on Living Island), the gang puts on a talent show. Witchiepoo and her two sidekicks pretend to be an act called \"\"The Three Oranges\"\"",
+        "air_date": "1969-09-20",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": "/zsgK1bqxlxQAwlLlH9Hmkg4uWZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294612,
+        "name": "The Mechanical Boy",
+        "overview": "Jimmy tries to steal Witchiepoo's boat. Whitchiepoo turns him into a mechanical boy, programmed to steal Freddy for her. Pufnstuf brings Jimmy to the Clock People to erase the time spell. While at the Clock People, Whitchiepoo steals Freddy from Dr Blinky's house. Jimmy makes the house sneeze and Freddy is flown safely into his arms...as Whitchiepoo loses her clothes.",
+        "air_date": "1969-09-27",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": "/5Cf7uFwGBTU1Zjz2QaFNTOC1c0o.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294615,
+        "name": "The Stand-In",
+        "overview": "Pufnstuf's movie star sister arrives to make a movie. This gives Puf the idea of keeping the witch busy by making her a stand in so Jimmy and Freddy can sneak into the castle and escape on the witches vroom broom. The witch figures out what's going on and races back to the castle.  Having trouble figuring out how to work the vroom broom Jimmy is delayed long enough for the witch to find him and stop his escape on the broom.",
+        "air_date": "1969-10-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": "/zEQzZLYg9kNfDPbqLhPyxBv7MUv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294614,
+        "name": "The Golden Key",
+        "overview": "Pufnstuf buys a map that gives clues where to find the 3 pieces of a key to the Magic Golden Escape Door. Witchiepoo see them on her viewer and plants fake direction signs that lead them to her dungeon door trapping Pufnstuf in the dungeon. Jimmy uses a sound effect machine to help save Pufnstuf.",
+        "air_date": "1969-10-11",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": "/ovdgdH61gy10ZjK9V7HuKRihVX7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294616,
+        "name": "The Birthday Party",
+        "overview": "Its Jimmy's birthday and Pufnstuf throw's him a party.  The witch and her two henchmen arrive disguised as the music group The Three Lemons and blow laughing gas making everyone laugh themselves uncurious then the witch takes Freddy back to the castle. Orson accidentally gases himself and falls face first into a plate of candy making him look like he has Spotidious. The gang use this ploy to gain entrance to the castle and rescue Freddy.",
+        "air_date": "1969-10-18",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": "/vuXFS77xjHLYaaszlJ8xdLTfD1m.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294617,
+        "name": "The Box Kite Kaper",
+        "overview": "Ludicrous Lion has a kite-flying contest for whoever on Living Island can fly a kite the highest. The grand prize:100 gold buttons (which is the Living Island currency). Jimmy and Freddy want to enter the contest, giving Pufnstuf the idea to build a great big box kite for Jimmy and Freddy to fly home in. Dr. Blinkey helps build the kite by using a special glue of his that sticks things together instantly (even Cling and Clang). Witchiepoo sees this happening and she disguises herself as a Campfire Granny giving away free samples of candy that contains knockout drops. Fortunately Freddy and Cling weren't able to eat any and they escaped the witch, but after she left, the kite was destroyed. Freddy and Cling wake up everyone and they start to rebuild the kite. Later Jimmy and Freddy are on their way home via the box kite, unfortunately, Witchiepoo, Orson, and Seymour fly by on the vroom-broom, destorying the kite again. Jimmy and Freddy make back down safe, but the West Wind blows grusom",
+        "air_date": "1969-10-25",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": "/uniPr2p8Bw5EVdxaZobNLXZmQX6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294618,
+        "name": "You Can't Have Your Cake",
+        "overview": "Witchiepoo uses a giant cake in an effort to catch Jimmy.",
+        "air_date": "1969-11-01",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": "/k4pXkuwsNyqOmHvaSgpA1guhQbP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294620,
+        "name": "Horse with the Golden Throat",
+        "overview": "When a horse accidentally eats Freddy they rush him to Dr. Bleenky's to find a way to get Freedy out of the horse's stomach. Dr. Bleenky is unsure how to get Freddy out. meanwhile the witch has her henchman fake being sick so she can get into the doctors house. when Dr. Bleenky goes out side to see what's wrong, the chimney tells his idea of how to get Freddy out by filling up the house with smoke and making the horse cough Freddy up. this works but the horse coughs so hard Freddy flies right out the window and int the witches hands but all that smoke in the house makes the house sneeze and saves the day.",
+        "air_date": "1969-11-08",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": "/6A3EEonH45ON7ijeW58I07a8PpU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294619,
+        "name": "Dinner for Two",
+        "overview": "An attempt to use a time machine to escape from the island goes awry.",
+        "air_date": "1969-11-15",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": "/dqvu6ANCr76aHJsZWQEdOkwCp4e.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294621,
+        "name": "Book, Flute and Candle",
+        "overview": "Freddy gets turned into a mushroom.",
+        "air_date": "1969-11-22",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": "/A6o4mOaA2hggPMaNxgUvE805fcm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294626,
+        "name": "Tooth for a Tooth",
+        "overview": "Dr. Blinky plots to use a love potion on mean old Witchiepoo.",
+        "air_date": "1969-12-06",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": "/yDsXhBOSwXwISQfoYyYtoUoYLCf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294624,
+        "name": "The Visiting Witch",
+        "overview": "Witchiepoo plans an evil act in honor of Boss Witch's visit.",
+        "air_date": "1969-12-13",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 30,
+        "still_path": "/li1eBsqYvUbgmHXG3uojkOdo7iE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294623,
+        "name": "The Almost Election of Witchiepoo",
+        "overview": "Witchiepoo challenges incumbent Pufnstuf in a mayoralty election.",
+        "air_date": "1969-12-20",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 30,
+        "still_path": "/nhO3bVhRMX0FF0DVqgr5FjXxIfv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294625,
+        "name": "Whaddya Mean The Horse Gets the Girl?",
+        "overview": "A movie is being made on Living Island, and Witchiepoo wants a movie of her own.",
+        "air_date": "1969-12-27",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 30,
+        "still_path": "/e5driAMITgVd6NzFP4VWWCQMANl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 294622,
+        "name": "Jimmy Who?",
+        "overview": "While running from the witch, Jimmy trips and falls getting knocked out. When he comes too he can't remember anything not even his own name. The rest of this story is a series of flash back as first Pufnstuf and the good guys try to jog his memories. When Jimmy wanders off and meets up with the evil trees, they bring him to Witchiepoo who then gives it a shot. Jimmy finally remembers when pieces of the castle ceiling hit him on the head",
+        "air_date": "1970-01-03",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 30,
+        "still_path": "/lIXxXMzbEigpgubroETGXvWlzvq.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0063907:0:1",
         "title": "Raindrops Keep Falling On My Head",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "1970-01-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/0/1/w780.jpg",
-        "moviedb_id": 294627
+        "runtime": 30
       },
       {
         "id": "tt0063907:0:2",
         "title": "Irving",
+        "released": "2012-10-06",
         "season": 0,
         "episode": 2,
-        "number": 2,
-        "released": "2012-10-06T00:00:00.000Z",
         "overview": "Here's Irving is a 1957 color television pilot produced by Sid and Marty Krofft featuring a wide array of their marionettes. The pilot never aired on television, but it was released in 2003 as a special feature on the H.R. Pufnstuf DVD boxed set",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/0/2/w780.jpg",
-        "moviedb_id": 294628
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:1",
         "title": "The Magic Path",
+        "released": "1969-09-06",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1969-09-06T00:00:00.000Z",
         "overview": "Jimmy and his magic flute Freddy are lured to Living Island by Witchiepoo's boat. Suddenly, the skies grow dark, and with a wave of Witchiepoo's wand....the boat...attacks. Jimmy fights for his life clutching his magical friend Freddy. Jimmy and Freddy, wash up on shore and are saved by H.R. Pufnstuf and Cling and Clang on the Rescue Racer. H.R. Pufnstuf, the Mayor of living island, helps Jimmy find the Magic Path off the island...but the witch foils the plan.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/1/w780.jpg",
-        "moviedb_id": 294611
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yGRHx059h3wNe2GGB5AaRGC3KlI.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:2",
         "title": "The Wheely Bird",
+        "released": "1969-09-13",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1969-09-13T00:00:00.000Z",
         "overview": "Freddy the flute gives himself up to Witchiepoo, in order to save Jimmy from harm. Pufnstuf and Jimmy build a bird on wheels, much like a \"Trojan Horse\" to get into Witchiepoo's castle and save Freddy.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/2/w780.jpg",
-        "moviedb_id": 294613
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qfA7ZLKAQmpzQfB93MIJ5uEyehd.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:3",
         "title": "Show Biz Witch",
+        "released": "1969-09-20",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1969-09-20T00:00:00.000Z",
         "overview": "Pufnstuf and Jimmy visit Ludicrous Lion to find a way off the island. Ludicrous suggests a supersonic pogo stick. But, they don't have enough buttons to pay for it. To raise buttons(buttons are legal tender on Living Island), the gang puts on a talent show. Witchiepoo and her two sidekicks pretend to be an act called \"\"The Three Oranges\"\"",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/3/w780.jpg",
-        "moviedb_id": 294610
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zsgK1bqxlxQAwlLlH9Hmkg4uWZ.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:4",
         "title": "The Mechanical Boy",
+        "released": "1969-09-27",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1969-09-27T00:00:00.000Z",
         "overview": "Jimmy tries to steal Witchiepoo's boat. Whitchiepoo turns him into a mechanical boy, programmed to steal Freddy for her. Pufnstuf brings Jimmy to the Clock People to erase the time spell. While at the Clock People, Whitchiepoo steals Freddy from Dr Blinky's house. Jimmy makes the house sneeze and Freddy is flown safely into his arms...as Whitchiepoo loses her clothes.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/4/w780.jpg",
-        "moviedb_id": 294612
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Cf7uFwGBTU1Zjz2QaFNTOC1c0o.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:5",
         "title": "The Stand-In",
+        "released": "1969-10-04",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1969-10-04T00:00:00.000Z",
         "overview": "Pufnstuf's movie star sister arrives to make a movie. This gives Puf the idea of keeping the witch busy by making her a stand in so Jimmy and Freddy can sneak into the castle and escape on the witches vroom broom. The witch figures out what's going on and races back to the castle.  Having trouble figuring out how to work the vroom broom Jimmy is delayed long enough for the witch to find him and stop his escape on the broom.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/5/w780.jpg",
-        "moviedb_id": 294615
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zEQzZLYg9kNfDPbqLhPyxBv7MUv.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:6",
         "title": "The Golden Key",
+        "released": "1969-10-11",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1969-10-11T00:00:00.000Z",
         "overview": "Pufnstuf buys a map that gives clues where to find the 3 pieces of a key to the Magic Golden Escape Door. Witchiepoo see them on her viewer and plants fake direction signs that lead them to her dungeon door trapping Pufnstuf in the dungeon. Jimmy uses a sound effect machine to help save Pufnstuf.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/6/w780.jpg",
-        "moviedb_id": 294614
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ovdgdH61gy10ZjK9V7HuKRihVX7.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:7",
         "title": "The Birthday Party",
+        "released": "1969-10-18",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1969-10-18T00:00:00.000Z",
         "overview": "Its Jimmy's birthday and Pufnstuf throw's him a party.  The witch and her two henchmen arrive disguised as the music group The Three Lemons and blow laughing gas making everyone laugh themselves uncurious then the witch takes Freddy back to the castle. Orson accidentally gases himself and falls face first into a plate of candy making him look like he has Spotidious. The gang use this ploy to gain entrance to the castle and rescue Freddy.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/7/w780.jpg",
-        "moviedb_id": 294616
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vuXFS77xjHLYaaszlJ8xdLTfD1m.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:8",
         "title": "The Box Kite Kaper",
+        "released": "1969-10-25",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1969-10-25T00:00:00.000Z",
         "overview": "Ludicrous Lion has a kite-flying contest for whoever on Living Island can fly a kite the highest. The grand prize:100 gold buttons (which is the Living Island currency). Jimmy and Freddy want to enter the contest, giving Pufnstuf the idea to build a great big box kite for Jimmy and Freddy to fly home in. Dr. Blinkey helps build the kite by using a special glue of his that sticks things together instantly (even Cling and Clang). Witchiepoo sees this happening and she disguises herself as a Campfire Granny giving away free samples of candy that contains knockout drops. Fortunately Freddy and Cling weren't able to eat any and they escaped the witch, but after she left, the kite was destroyed. Freddy and Cling wake up everyone and they start to rebuild the kite. Later Jimmy and Freddy are on their way home via the box kite, unfortunately, Witchiepoo, Orson, and Seymour fly by on the vroom-broom, destorying the kite again. Jimmy and Freddy make back down safe, but the West Wind blows grusom",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/8/w780.jpg",
-        "moviedb_id": 294617
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uniPr2p8Bw5EVdxaZobNLXZmQX6.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:9",
         "title": "You Can't Have Your Cake",
+        "released": "1969-11-01",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1969-11-01T00:00:00.000Z",
         "overview": "Witchiepoo uses a giant cake in an effort to catch Jimmy.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/9/w780.jpg",
-        "moviedb_id": 294618
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k4pXkuwsNyqOmHvaSgpA1guhQbP.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:10",
         "title": "Horse with the Golden Throat",
+        "released": "1969-11-08",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1969-11-08T00:00:00.000Z",
         "overview": "When a horse accidentally eats Freddy they rush him to Dr. Bleenky's to find a way to get Freedy out of the horse's stomach. Dr. Bleenky is unsure how to get Freddy out. meanwhile the witch has her henchman fake being sick so she can get into the doctors house. when Dr. Bleenky goes out side to see what's wrong, the chimney tells his idea of how to get Freddy out by filling up the house with smoke and making the horse cough Freddy up. this works but the horse coughs so hard Freddy flies right out the window and int the witches hands but all that smoke in the house makes the house sneeze and saves the day.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/10/w780.jpg",
-        "moviedb_id": 294620
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6A3EEonH45ON7ijeW58I07a8PpU.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:11",
         "title": "Dinner for Two",
+        "released": "1969-11-15",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1969-11-15T00:00:00.000Z",
         "overview": "An attempt to use a time machine to escape from the island goes awry.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/11/w780.jpg",
-        "moviedb_id": 294619
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dqvu6ANCr76aHJsZWQEdOkwCp4e.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:12",
         "title": "Book, Flute and Candle",
+        "released": "1969-11-22",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1969-11-22T00:00:00.000Z",
         "overview": "Freddy gets turned into a mushroom.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/12/w780.jpg",
-        "moviedb_id": 294621
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A6o4mOaA2hggPMaNxgUvE805fcm.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:13",
         "title": "Tooth for a Tooth",
+        "released": "1969-12-06",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1969-12-06T00:00:00.000Z",
         "overview": "Dr. Blinky plots to use a love potion on mean old Witchiepoo.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/13/w780.jpg",
-        "moviedb_id": 294626
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yDsXhBOSwXwISQfoYyYtoUoYLCf.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:14",
         "title": "The Visiting Witch",
+        "released": "1969-12-13",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1969-12-13T00:00:00.000Z",
         "overview": "Witchiepoo plans an evil act in honor of Boss Witch's visit.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/14/w780.jpg",
-        "moviedb_id": 294624
+        "thumbnail": "https://image.tmdb.org/t/p/w500/li1eBsqYvUbgmHXG3uojkOdo7iE.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:15",
         "title": "The Almost Election of Witchiepoo",
+        "released": "1969-12-20",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1969-12-20T00:00:00.000Z",
         "overview": "Witchiepoo challenges incumbent Pufnstuf in a mayoralty election.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/15/w780.jpg",
-        "moviedb_id": 294623
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nhO3bVhRMX0FF0DVqgr5FjXxIfv.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:16",
         "title": "Whaddya Mean The Horse Gets the Girl?",
+        "released": "1969-12-27",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1969-12-27T00:00:00.000Z",
         "overview": "A movie is being made on Living Island, and Witchiepoo wants a movie of her own.",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/16/w780.jpg",
-        "moviedb_id": 294625
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e5driAMITgVd6NzFP4VWWCQMANl.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0063907:1:17",
         "title": "Jimmy Who?",
+        "released": "1970-01-03",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1970-01-03T00:00:00.000Z",
         "overview": "While running from the witch, Jimmy trips and falls getting knocked out. When he comes too he can't remember anything not even his own name. The rest of this story is a series of flash back as first Pufnstuf and the good guys try to jog his memories. When Jimmy wanders off and meets up with the evil trees, they bring him to Witchiepoo who then gives it a shot. Jimmy finally remembers when pieces of the castle ceiling hit him on the head",
-        "thumbnail": "https://episodes.metahub.space/tt0063907/1/17/w780.jpg",
-        "moviedb_id": 294622
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lIXxXMzbEigpgubroETGXvWlzvq.jpg",
+        "runtime": 30
       }
     ]
   }

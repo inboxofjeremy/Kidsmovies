@@ -19,292 +19,483 @@
     "imdb": "tt0086743",
     "tmdb_id": "11132",
     "tvdb_id": "76560",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1984-09-15",
+        "episode_count": 13,
+        "poster_path": "/ktKlhTBN5wHubnby2UOTNjVybnT.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 13,
+        "poster_path": "/vDIkp71VxO5E7yJqx6moC7zafGT.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 445571,
+        "name": "To Beat the Band",
+        "overview": "On the way to Neon City, the gang finds out that residents are speeding up and in danger of burning out, thanks to the Master Blaster.  Can the gang foil his plans?",
+        "air_date": "1984-09-15",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445573,
+        "name": "The Master Zapper",
+        "overview": "The President of the Kidd Video fan club (and Whiz’s love interest) invites the band to Uptown to play for a town dedication.  While there, the Master Blaster plans to capture the kids with the Master Zapper, a device that turns people into the exact opposite of what they are.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445570,
+        "name": "Woofers and Tweeters",
+        "overview": "While traveling, the Kiddmobile gets stuck in the overgrowth of Lock Stock Forest.  After trying to grab a Woofer and Tweeter to free their vehicle, the kids are imprisoned by the Stereo People, inhabitants of Lock Stock forest who think the gang works for the Master Blaster.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445572,
+        "name": "Barnacolis",
+        "overview": "During Kidd Video’s visit to Lotus Land, the Copy Cats steal the mermaids’ magical instruments for Master Blaster, kidnapping Carla and Glitter’s nephew, Glint, in the process.  The mermaids wail when they realize their instruments are gone, causing Barnacolis to wake and rise from the ocean floor.  He threatens to destroy the city unless quiet is restored.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445569,
+        "name": "The Pink Sphinx",
+        "overview": "Homesick Whiz manages to save the life of Celesta, a leader in the city of Beatburg.  In return, she offers him the Pink Sphinx, who comes to life once a year to grant one wish.  The others take off for a final Flipside fling (roller disco!) and get kidnapped by The Copy Cats.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445574,
+        "name": "Cienega",
+        "overview": "Whiz eats the fruit of the deadly Laughing Bush and contracts a contagious and fatal laughing disease.  Now the whole gang has to go on a mission to Dismal Swamp to find the Ding-A-Ling tree, the only known cure.  They meet Cienega, the swamp monster, who offers her help.  Can the Kidds get past her ugliness, or will judgment cause them to laugh to death?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445578,
+        "name": "The Lost Note",
+        "overview": "Kidd Video ends up in a city where everything, including the people, has turned to stone. After Ash pulls a gold note from of a rock (ala King Arthur) the city becomes alive and colorful…and Ash becomes their new king.  The idea of being king inflates Ash’s ego, especially when he realizes his royal subjects like his bad lyrics.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445576,
+        "name": "Music Sports",
+        "overview": "Control of the Flipside music is up for grabs in the annual Musical Sports meet.  The Master Blaster enters the Copy Cats and helps them cheat to win their events.  The kids discover what they’re up against, but know that cheaters never prosper…",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445575,
+        "name": "Chameleons",
+        "overview": "The Kiddmobile ends up stuck in the middle of the desert, thanks to the Master Blaster.  While the guys work to get their vehicle out of the sand, Carla and Glitter take off for some fun at a hot new dance club.  Will her desire to slack off get the rest of her friends in trouble?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 445577,
+        "name": "Euphonius, the Melodious Dragon",
+        "overview": "Behold Sparkle City, where the land, people, and even the food are made of jewels.  Kidd & Co. get there to find a party is in the works, as Euphonius has just laid an egg.  After the Copy Cats steal the egg for Master Blaster’s breakfast, Euphonius becomes upset and roars.  Sparkle City starts to shatter.  Only Ash can save the day with his bad songs and the Groove Machine.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445579,
+        "name": "Professor Maestro",
+        "overview": "Master Blaster figures out that Ash’s Groove Machine is the reason he is always foiled by Kidd Video.  He sends The Copy Cats to steal it.  Meanwhile, the gang tries to enlist the help of Professor Maestro, the crazy genius that can help them get back home.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445581,
+        "name": "Grooveyard City",
+        "overview": "Poor Glitter has a cold.  Thanks to one of her super sneezes, the Kiddmobile loses control and crashes down the road from Grooveyard City.  When they get out and survey the damage, Master Blaster yanks the vehicle up with a giant magnet and puts it in the center of the haunted town.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445580,
+        "name": "The Stone",
+        "overview": "It's Ash's turn to be homesick.  Out of nowhere, a huge bird flies out of the sky, grabs Ash and takes him away.  Glitter tells the others that the bird belongs to Mirada, a wise man of the Flipside.  They discover that Mirada has sent Ash home through a special stone; the Stone can send the rest of them home too!",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445556,
+        "name": "The Dream Machine",
+        "overview": "The people of West End refuse to pay their music tax to the Master Blaster, who finds out that Whiz has invented a Dream Machine that makes your dreams come true. The Copy Cats steal it and turn it into a Nightmare Machine in order punish the town and get rid of Kidd Video once and for all.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445558,
+        "name": "Double Trouble",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445557,
+        "name": "No Place Like Home",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445562,
+        "name": "Having a Ball",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445565,
+        "name": "Old Time Rocks That Roll",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445561,
+        "name": "Starmaker",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445560,
+        "name": "Narra Takes a Powder",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445566,
+        "name": "Race to Popland",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445559,
+        "name": "Master Blaster Brat",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445563,
+        "name": "Twilight Double Header",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445568,
+        "name": "A Friend in Need",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445564,
+        "name": "Pirates and Puzzles",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 445567,
+        "name": "Who's In the Kitchen With Dinah?",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0086743:1:1",
         "title": "To Beat the Band",
+        "released": "1984-09-15",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1984-09-15T00:00:00.000Z",
-        "overview": "On the way to Neon City, the gang finds out that residents are speeding up and in danger of burning out, thanks to the Master Blaster.  Can the gang foil his plans?",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/1/w780.jpg",
-        "moviedb_id": 445571
+        "overview": "On the way to Neon City, the gang finds out that residents are speeding up and in danger of burning out, thanks to the Master Blaster.  Can the gang foil his plans?"
       },
       {
         "id": "tt0086743:1:2",
         "title": "The Master Zapper",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1984-09-15T00:00:01.000Z",
-        "overview": "The President of the Kidd Video fan club (and Whiz’s love interest) invites the band to Uptown to play for a town dedication.  While there, the Master Blaster plans to capture the kids with the Master Zapper, a device that turns people into the exact opposite of what they are.",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/2/w780.jpg",
-        "moviedb_id": 445573
+        "overview": "The President of the Kidd Video fan club (and Whiz’s love interest) invites the band to Uptown to play for a town dedication.  While there, the Master Blaster plans to capture the kids with the Master Zapper, a device that turns people into the exact opposite of what they are."
       },
       {
         "id": "tt0086743:1:3",
         "title": "Woofers and Tweeters",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1984-09-15T00:00:02.000Z",
-        "overview": "While traveling, the Kiddmobile gets stuck in the overgrowth of Lock Stock Forest.  After trying to grab a Woofer and Tweeter to free their vehicle, the kids are imprisoned by the Stereo People, inhabitants of Lock Stock forest who think the gang works for the Master Blaster.",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/3/w780.jpg",
-        "moviedb_id": 445570
+        "overview": "While traveling, the Kiddmobile gets stuck in the overgrowth of Lock Stock Forest.  After trying to grab a Woofer and Tweeter to free their vehicle, the kids are imprisoned by the Stereo People, inhabitants of Lock Stock forest who think the gang works for the Master Blaster."
       },
       {
         "id": "tt0086743:1:4",
         "title": "Barnacolis",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1984-09-15T00:00:03.000Z",
-        "overview": "During Kidd Video’s visit to Lotus Land, the Copy Cats steal the mermaids’ magical instruments for Master Blaster, kidnapping Carla and Glitter’s nephew, Glint, in the process.  The mermaids wail when they realize their instruments are gone, causing Barnacolis to wake and rise from the ocean floor.  He threatens to destroy the city unless quiet is restored.",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/4/w780.jpg",
-        "moviedb_id": 445572
+        "overview": "During Kidd Video’s visit to Lotus Land, the Copy Cats steal the mermaids’ magical instruments for Master Blaster, kidnapping Carla and Glitter’s nephew, Glint, in the process.  The mermaids wail when they realize their instruments are gone, causing Barnacolis to wake and rise from the ocean floor.  He threatens to destroy the city unless quiet is restored."
       },
       {
         "id": "tt0086743:1:5",
         "title": "The Pink Sphinx",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1984-09-15T00:00:04.000Z",
-        "overview": "Homesick Whiz manages to save the life of Celesta, a leader in the city of Beatburg.  In return, she offers him the Pink Sphinx, who comes to life once a year to grant one wish.  The others take off for a final Flipside fling (roller disco!) and get kidnapped by The Copy Cats.",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/5/w780.jpg",
-        "moviedb_id": 445569
+        "overview": "Homesick Whiz manages to save the life of Celesta, a leader in the city of Beatburg.  In return, she offers him the Pink Sphinx, who comes to life once a year to grant one wish.  The others take off for a final Flipside fling (roller disco!) and get kidnapped by The Copy Cats."
       },
       {
         "id": "tt0086743:1:6",
         "title": "Cienega",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1984-09-15T00:00:05.000Z",
-        "overview": "Whiz eats the fruit of the deadly Laughing Bush and contracts a contagious and fatal laughing disease.  Now the whole gang has to go on a mission to Dismal Swamp to find the Ding-A-Ling tree, the only known cure.  They meet Cienega, the swamp monster, who offers her help.  Can the Kidds get past her ugliness, or will judgment cause them to laugh to death?",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/6/w780.jpg",
-        "moviedb_id": 445574
+        "overview": "Whiz eats the fruit of the deadly Laughing Bush and contracts a contagious and fatal laughing disease.  Now the whole gang has to go on a mission to Dismal Swamp to find the Ding-A-Ling tree, the only known cure.  They meet Cienega, the swamp monster, who offers her help.  Can the Kidds get past her ugliness, or will judgment cause them to laugh to death?"
       },
       {
         "id": "tt0086743:1:7",
         "title": "The Lost Note",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1984-09-15T00:00:06.000Z",
-        "overview": "Kidd Video ends up in a city where everything, including the people, has turned to stone. After Ash pulls a gold note from of a rock (ala King Arthur) the city becomes alive and colorful…and Ash becomes their new king.  The idea of being king inflates Ash’s ego, especially when he realizes his royal subjects like his bad lyrics.",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/7/w780.jpg",
-        "moviedb_id": 445578
+        "overview": "Kidd Video ends up in a city where everything, including the people, has turned to stone. After Ash pulls a gold note from of a rock (ala King Arthur) the city becomes alive and colorful…and Ash becomes their new king.  The idea of being king inflates Ash’s ego, especially when he realizes his royal subjects like his bad lyrics."
       },
       {
         "id": "tt0086743:1:8",
         "title": "Music Sports",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1984-09-15T00:00:07.000Z",
-        "overview": "Control of the Flipside music is up for grabs in the annual Musical Sports meet.  The Master Blaster enters the Copy Cats and helps them cheat to win their events.  The kids discover what they’re up against, but know that cheaters never prosper…",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/8/w780.jpg",
-        "moviedb_id": 445576
+        "overview": "Control of the Flipside music is up for grabs in the annual Musical Sports meet.  The Master Blaster enters the Copy Cats and helps them cheat to win their events.  The kids discover what they’re up against, but know that cheaters never prosper…"
       },
       {
         "id": "tt0086743:1:9",
         "title": "Chameleons",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1984-09-15T00:00:08.000Z",
-        "overview": "The Kiddmobile ends up stuck in the middle of the desert, thanks to the Master Blaster.  While the guys work to get their vehicle out of the sand, Carla and Glitter take off for some fun at a hot new dance club.  Will her desire to slack off get the rest of her friends in trouble?",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/9/w780.jpg",
-        "moviedb_id": 445575
+        "overview": "The Kiddmobile ends up stuck in the middle of the desert, thanks to the Master Blaster.  While the guys work to get their vehicle out of the sand, Carla and Glitter take off for some fun at a hot new dance club.  Will her desire to slack off get the rest of her friends in trouble?"
       },
       {
         "id": "tt0086743:1:10",
         "title": "Euphonius, the Melodious Dragon",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1984-09-15T00:00:09.000Z",
-        "overview": "Behold Sparkle City, where the land, people, and even the food are made of jewels.  Kidd & Co. get there to find a party is in the works, as Euphonius has just laid an egg.  After the Copy Cats steal the egg for Master Blaster’s breakfast, Euphonius becomes upset and roars.  Sparkle City starts to shatter.  Only Ash can save the day with his bad songs and the Groove Machine.",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/10/w780.jpg",
-        "moviedb_id": 445577
+        "overview": "Behold Sparkle City, where the land, people, and even the food are made of jewels.  Kidd & Co. get there to find a party is in the works, as Euphonius has just laid an egg.  After the Copy Cats steal the egg for Master Blaster’s breakfast, Euphonius becomes upset and roars.  Sparkle City starts to shatter.  Only Ash can save the day with his bad songs and the Groove Machine."
       },
       {
         "id": "tt0086743:1:11",
         "title": "Professor Maestro",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1984-09-15T00:00:10.000Z",
-        "overview": "Master Blaster figures out that Ash’s Groove Machine is the reason he is always foiled by Kidd Video.  He sends The Copy Cats to steal it.  Meanwhile, the gang tries to enlist the help of Professor Maestro, the crazy genius that can help them get back home.",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/11/w780.jpg",
-        "moviedb_id": 445579
+        "overview": "Master Blaster figures out that Ash’s Groove Machine is the reason he is always foiled by Kidd Video.  He sends The Copy Cats to steal it.  Meanwhile, the gang tries to enlist the help of Professor Maestro, the crazy genius that can help them get back home."
       },
       {
         "id": "tt0086743:1:12",
         "title": "Grooveyard City",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1984-09-15T00:00:11.000Z",
-        "overview": "Poor Glitter has a cold.  Thanks to one of her super sneezes, the Kiddmobile loses control and crashes down the road from Grooveyard City.  When they get out and survey the damage, Master Blaster yanks the vehicle up with a giant magnet and puts it in the center of the haunted town.",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/12/w780.jpg",
-        "moviedb_id": 445581
+        "overview": "Poor Glitter has a cold.  Thanks to one of her super sneezes, the Kiddmobile loses control and crashes down the road from Grooveyard City.  When they get out and survey the damage, Master Blaster yanks the vehicle up with a giant magnet and puts it in the center of the haunted town."
       },
       {
         "id": "tt0086743:1:13",
         "title": "The Stone",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1984-09-15T00:00:12.000Z",
-        "overview": "It's Ash's turn to be homesick.  Out of nowhere, a huge bird flies out of the sky, grabs Ash and takes him away.  Glitter tells the others that the bird belongs to Mirada, a wise man of the Flipside.  They discover that Mirada has sent Ash home through a special stone; the Stone can send the rest of them home too!",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/1/13/w780.jpg",
-        "moviedb_id": 445580
+        "overview": "It's Ash's turn to be homesick.  Out of nowhere, a huge bird flies out of the sky, grabs Ash and takes him away.  Glitter tells the others that the bird belongs to Mirada, a wise man of the Flipside.  They discover that Mirada has sent Ash home through a special stone; the Stone can send the rest of them home too!"
       },
       {
         "id": "tt0086743:2:1",
         "title": "The Dream Machine",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1984-09-15T00:00:13.000Z",
-        "overview": "The people of West End refuse to pay their music tax to the Master Blaster, who finds out that Whiz has invented a Dream Machine that makes your dreams come true. The Copy Cats steal it and turn it into a Nightmare Machine in order punish the town and get rid of Kidd Video once and for all.",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/1/w780.jpg",
-        "moviedb_id": 445556
+        "overview": "The people of West End refuse to pay their music tax to the Master Blaster, who finds out that Whiz has invented a Dream Machine that makes your dreams come true. The Copy Cats steal it and turn it into a Nightmare Machine in order punish the town and get rid of Kidd Video once and for all."
       },
       {
         "id": "tt0086743:2:2",
         "title": "Double Trouble",
         "season": 2,
-        "episode": 2,
-        "number": 2,
-        "released": "1984-09-15T00:00:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/2/w780.jpg",
-        "moviedb_id": 445558
+        "episode": 2
       },
       {
         "id": "tt0086743:2:3",
         "title": "No Place Like Home",
         "season": 2,
-        "episode": 3,
-        "number": 3,
-        "released": "1984-09-15T00:00:15.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/3/w780.jpg",
-        "moviedb_id": 445557
+        "episode": 3
       },
       {
         "id": "tt0086743:2:4",
         "title": "Having a Ball",
         "season": 2,
-        "episode": 4,
-        "number": 4,
-        "released": "1984-09-15T00:00:16.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/4/w780.jpg",
-        "moviedb_id": 445562
+        "episode": 4
       },
       {
         "id": "tt0086743:2:5",
         "title": "Old Time Rocks That Roll",
         "season": 2,
-        "episode": 5,
-        "number": 5,
-        "released": "1984-09-15T00:00:17.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/5/w780.jpg",
-        "moviedb_id": 445565
+        "episode": 5
       },
       {
         "id": "tt0086743:2:6",
         "title": "Starmaker",
         "season": 2,
-        "episode": 6,
-        "number": 6,
-        "released": "1984-09-15T00:00:18.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/6/w780.jpg",
-        "moviedb_id": 445561
+        "episode": 6
       },
       {
         "id": "tt0086743:2:7",
         "title": "Narra Takes a Powder",
         "season": 2,
-        "episode": 7,
-        "number": 7,
-        "released": "1984-09-15T00:00:19.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/7/w780.jpg",
-        "moviedb_id": 445560
+        "episode": 7
       },
       {
         "id": "tt0086743:2:8",
         "title": "Race to Popland",
         "season": 2,
-        "episode": 8,
-        "number": 8,
-        "released": "1984-09-15T00:00:20.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/8/w780.jpg",
-        "moviedb_id": 445566
+        "episode": 8
       },
       {
         "id": "tt0086743:2:9",
         "title": "Master Blaster Brat",
         "season": 2,
-        "episode": 9,
-        "number": 9,
-        "released": "1984-09-15T00:00:21.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/9/w780.jpg",
-        "moviedb_id": 445559
+        "episode": 9
       },
       {
         "id": "tt0086743:2:10",
         "title": "Twilight Double Header",
         "season": 2,
-        "episode": 10,
-        "number": 10,
-        "released": "1984-09-15T00:00:22.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/10/w780.jpg",
-        "moviedb_id": 445563
+        "episode": 10
       },
       {
         "id": "tt0086743:2:11",
         "title": "A Friend in Need",
         "season": 2,
-        "episode": 11,
-        "number": 11,
-        "released": "1984-09-15T00:00:23.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/11/w780.jpg",
-        "moviedb_id": 445568
+        "episode": 11
       },
       {
         "id": "tt0086743:2:12",
         "title": "Pirates and Puzzles",
         "season": 2,
-        "episode": 12,
-        "number": 12,
-        "released": "1984-09-15T00:00:24.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/12/w780.jpg",
-        "moviedb_id": 445564
+        "episode": 12
       },
       {
         "id": "tt0086743:2:13",
         "title": "Who's In the Kitchen With Dinah?",
         "season": 2,
-        "episode": 13,
-        "number": 13,
-        "released": "1984-09-15T00:00:25.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0086743/2/13/w780.jpg",
-        "moviedb_id": 445567
+        "episode": 13
       }
     ]
   }

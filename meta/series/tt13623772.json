@@ -18,72 +18,144 @@
     "imdb": "tt13623772",
     "tmdb_id": "114481",
     "tvdb_id": "393219",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Miniseries",
+        "overview": "",
+        "air_date": "2024-02-28",
+        "episode_count": 6,
+        "poster_path": "/c7atKW4Qp8kG1a1P2YBfSyxMa4v.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2553167,
+        "name": "Iwájú",
+        "overview": "Tola, a girl from a wealthy area in Lagos, gets a surprising birthday gift from her dad, Tunde.",
+        "air_date": "2024-02-28",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/b35JOB5xtdtrr2GojdKpmX3zRqa.jpg",
+        "vote_average": 3.6
+      },
+      {
+        "id": 5093263,
+        "name": "Bode",
+        "overview": "Tola and Kole learn more about each other's lives, while Bode plans his next kidnapping.",
+        "air_date": "2024-02-28",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 17,
+        "still_path": "/rbL9svAGiz5AbTVDpQz0my0UFuy.jpg",
+        "vote_average": 4.3
+      },
+      {
+        "id": 5093264,
+        "name": "Kole",
+        "overview": "Tola has her “best day ever” at the market with Kole.  Bode pressures him to make a terrible choice.",
+        "air_date": "2024-02-28",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": "/uv5AcbWuK86wCb67bBQqnFp1fUJ.jpg",
+        "vote_average": 4.3
+      },
+      {
+        "id": 5093265,
+        "name": "Tunde",
+        "overview": "Tunde goes to great lengths to rescue his daughter, Tola, while Kole tries to protect his mother.",
+        "air_date": "2024-02-28",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 19,
+        "still_path": "/yK0y2DmCPrDf6baY8k1Y8t1VVNX.jpg",
+        "vote_average": 4.3
+      },
+      {
+        "id": 5093266,
+        "name": "Otin",
+        "overview": "Kole discovers the truth about Tola's pet lizard and teams up with Tunde to save Tola from Bode.",
+        "air_date": "2024-02-28",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 18,
+        "still_path": "/dkKpaQ5lkO3NeVNFjUkmgNt3Q1x.jpg",
+        "vote_average": 4.3
+      },
+      {
+        "id": 5093268,
+        "name": "Tola",
+        "overview": "Bode brings the group back to Tunde and Tola's home but underestimates her ability to save the day.",
+        "air_date": "2024-02-28",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/7fIDzR74CNZpYnrEvnEBF1wNSlH.jpg",
+        "vote_average": 3.5
+      }
+    ],
     "videos": [
       {
         "id": "tt13623772:1:1",
         "title": "Iwájú",
+        "released": "2024-02-28",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2024-02-28T00:00:00.000Z",
         "overview": "Tola, a girl from a wealthy area in Lagos, gets a surprising birthday gift from her dad, Tunde.",
-        "thumbnail": "https://episodes.metahub.space/tt13623772/1/1/w780.jpg",
-        "moviedb_id": 2553167
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b35JOB5xtdtrr2GojdKpmX3zRqa.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13623772:1:2",
         "title": "Bode",
+        "released": "2024-02-28",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-02-28T00:00:01.000Z",
         "overview": "Tola and Kole learn more about each other's lives, while Bode plans his next kidnapping.",
-        "thumbnail": "https://episodes.metahub.space/tt13623772/1/2/w780.jpg",
-        "moviedb_id": 5093263
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rbL9svAGiz5AbTVDpQz0my0UFuy.jpg",
+        "runtime": 17
       },
       {
         "id": "tt13623772:1:3",
         "title": "Kole",
+        "released": "2024-02-28",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-02-28T00:00:02.000Z",
         "overview": "Tola has her “best day ever” at the market with Kole.  Bode pressures him to make a terrible choice.",
-        "thumbnail": "https://episodes.metahub.space/tt13623772/1/3/w780.jpg",
-        "moviedb_id": 5093264
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uv5AcbWuK86wCb67bBQqnFp1fUJ.jpg",
+        "runtime": 22
       },
       {
         "id": "tt13623772:1:4",
         "title": "Tunde",
+        "released": "2024-02-28",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2024-02-28T00:00:03.000Z",
         "overview": "Tunde goes to great lengths to rescue his daughter, Tola, while Kole tries to protect his mother.",
-        "thumbnail": "https://episodes.metahub.space/tt13623772/1/4/w780.jpg",
-        "moviedb_id": 5093265
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yK0y2DmCPrDf6baY8k1Y8t1VVNX.jpg",
+        "runtime": 19
       },
       {
         "id": "tt13623772:1:5",
         "title": "Otin",
+        "released": "2024-02-28",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2024-02-28T00:00:04.000Z",
         "overview": "Kole discovers the truth about Tola's pet lizard and teams up with Tunde to save Tola from Bode.",
-        "thumbnail": "https://episodes.metahub.space/tt13623772/1/5/w780.jpg",
-        "moviedb_id": 5093266
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dkKpaQ5lkO3NeVNFjUkmgNt3Q1x.jpg",
+        "runtime": 18
       },
       {
         "id": "tt13623772:1:6",
         "title": "Tola",
+        "released": "2024-02-28",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2024-02-28T00:00:05.000Z",
         "overview": "Bode brings the group back to Tunde and Tola's home but underestimates her ability to save the day.",
-        "thumbnail": "https://episodes.metahub.space/tt13623772/1/6/w780.jpg",
-        "moviedb_id": 5093268
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7fIDzR74CNZpYnrEvnEBF1wNSlH.jpg",
+        "runtime": 23
       }
     ]
   }

@@ -16,292 +16,580 @@
     "imdb": "tt13715332",
     "tmdb_id": "119450",
     "tvdb_id": "397112",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2021-02-22",
+        "episode_count": 6,
+        "poster_path": "/b7qijmeeMAholgqFJ1E0Dvo9bQR.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2022-02-23",
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2023-10-25",
+        "episode_count": 10,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2752015,
+        "name": "Episode 1",
+        "overview": "Flamboyant art student Archie meets musician Eden. Mariam and Denzel instantly click. And Dom meets Dom.",
+        "air_date": "2021-02-22",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 42,
+        "still_path": "/d9OZXEWqPx3x4hBYJi37l4QlBsG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2752025,
+        "name": "Episode 2",
+        "overview": "Roofer Joe, who gets giddy round girls, has a date with cheerleader Katie. Bristol rapper Freddie meets Ella from Exeter. And Caitlyn and Baillie bond over mental health and steak.",
+        "air_date": "2021-02-22",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 42,
+        "still_path": "/wOkHDh7eCNr5s0g9zmkQygghKT4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2752026,
+        "name": "Episode 3",
+        "overview": "Pia hasn't interacted with boys since primary school. Dylan breeds chickens. Musician Daniel seeks a new direction. And TikTok celeb Jack wants a real-world connection.",
+        "air_date": "2021-02-22",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 42,
+        "still_path": "/qDpCOryZ9Ydio1WugHNKkjUCCrf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2752027,
+        "name": "Episode 4",
+        "overview": "Jake has all the swagger, but is it enough for model and law student Megan? Glamorous Presilian meets Darryl, who apparently is the apple of his mother's eye. But does his date agree?",
+        "air_date": "2021-02-22",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 42,
+        "still_path": "/xqLh8UJDhpj4ytH6BO4EjgRceD7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2752028,
+        "name": "Episode 5",
+        "overview": "Engineering student Lauren seeks a Northerner 'with a dad bod, who's got some moves.' Genevieve is all in pink on her first ever date, while edgy Maisie is all in black. Will opposites attract?",
+        "air_date": "2021-02-22",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 42,
+        "still_path": "/vtcZ9f0IqCIMWiNN4hstoRuH1Vz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2752029,
+        "name": "Episode 6",
+        "overview": "Law student Jasmin, a self-confessed 'legally blonde', seeks 'a nice boy who can drive'. Rima, meanwhile, is looking for a boy who's good enough for her four older brothers.",
+        "air_date": "2021-02-22",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 42,
+        "still_path": "/zo5n2uQ32G4R4P6ZfE8JTfhhh5b.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3627316,
+        "name": "Episode 1",
+        "overview": "Apprentice builder Adam hopes to lay down the foundations for young love. Ilyas leaves his pet tarantula at home for his first ever date. And Harley the poet seeks a muse.",
+        "air_date": "2022-02-23",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 42,
+        "still_path": "/5scS8DUCLRiEOnjonK020ldq7pG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3627317,
+        "name": "Episode 2",
+        "overview": "Fashion student Aliya meets snappy dresser Jaedon, who also believes in aliens. And multi-lingual Alex is yet to master the language of love. Can Nico teach her?",
+        "air_date": "2022-03-02",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 42,
+        "still_path": "/jiNP8vhvCzQ9XTVUBApTLLHuCAR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3627318,
+        "name": "Episode 3",
+        "overview": "Political prodigy Connor meets aspiring prime minister Bella. Alien enthusiast Aliya returns for a second date and tells fellow UFO buff Josh the world is flat!",
+        "air_date": "2022-03-09",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 42,
+        "still_path": "/ohtvFcvuxapFS3Ew4SYkTTlMAHz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3627319,
+        "name": "Episode 4",
+        "overview": "Wannabe rock god Aaron meets student and music-lover Maisie. Never been kissed, never been on a date, Sasha has come all the way from Northern Ireland. Is Lucas worth the ride?",
+        "air_date": "2022-03-16",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 42,
+        "still_path": "/nq9m3XMFjsDx7z1ezRWn3BsX7GS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3627320,
+        "name": "Episode 5",
+        "overview": "A Harry Potter fan swaps fantasy for her first ever real-world date. Patrick bids to finally quit the friend zone on a meet-up with Millie. And Rebecca seeks someone to see past her deafness.",
+        "air_date": "2022-03-23",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 42,
+        "still_path": "/il5rBbTQPJ2KNpzSwJT7dmcV2FO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3627321,
+        "name": "Episode 6",
+        "overview": "Surfer dude Alex seeks a spontaneous brunette. Does Rihanna fit the bill? Image-conscious Troy meets baby-faced Ben and the pair gel so well they even take an unfiltered selfie.",
+        "air_date": "2022-03-30",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 42,
+        "still_path": "/65mjhBeyDntP1xqliIcHRkdLUXb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3627322,
+        "name": "Episode 7",
+        "overview": "Army cadet Eve wants to recruit a lad who shares her love of music. Caelum from Carlisle is on his first date as a trans man and wants a nerdy guy with glasses.",
+        "air_date": "2022-04-06",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 42,
+        "still_path": "/jZEnWMOcuZuSaibuuX0hNdXx7TY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3700934,
+        "name": "Episode 8",
+        "overview": "Part-time lifeguard Jamie-Lee seeks old-school romance and has dressed in pink, 'to make the boys wink!' And high-achieving Tara meets footie-obsessed Alex.",
+        "air_date": "2022-04-13",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 42,
+        "still_path": "/28XIDiN36z6COPY8KpTpdMiES67.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3700936,
+        "name": "Episode 9",
+        "overview": "Aeren's a winner at most things except the game of love. Can gamer Chloe change that? And identical twins Georgia and Courtney seek very different dates on their big night out.",
+        "air_date": "2022-04-20",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 42,
+        "still_path": "/bfnbuXuAh3WucZl2bbQJsKseS0Q.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3700937,
+        "name": "Episode 10",
+        "overview": "Martial arts champ Lois kickstarts the show on a date with a lad from Essex. And agricultural student Jazmine ditches her shovel for a meet-up with farm boy Jacob.",
+        "air_date": "2022-04-27",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 42,
+        "still_path": "/cUjSzApb0vAzVO9peTM3B8Oq4Ie.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4856972,
+        "name": "Episode 1",
+        "overview": "Social media star Josh and footie fan Mason double date twins Isabel and Millie. And farm boy Danny - 'from the 'middle of nowhere' - meets ferret-loving Andrius.",
+        "air_date": "2023-10-25",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 47,
+        "still_path": "/d6ZCA64U2hwv9wgq11GRc4ZAl2R.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4856973,
+        "name": "Episode 2",
+        "overview": "A Disney superfan and a shy lad with a famous dad go dating. Plus: Mia lives for drama, and teen model Leonie secretly loves trainspotting.",
+        "air_date": "2023-11-01",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 47,
+        "still_path": "/fIUhZTtVcvg4snqVAIVUFE1lhp1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4873480,
+        "name": "Episode 3",
+        "overview": "Looking for love this time: an A-Level student who finds boys distracting; a comic illustrator looking for a hero; and a romcom fan hoping for a meet cute",
+        "air_date": "2023-11-08",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 47,
+        "still_path": "/gnwla2tkXc0auFY8k9pEyDnfrNh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4884472,
+        "name": "Episode 4",
+        "overview": "A tongue-tied wrestler, a Friends fanatic plus a Beatles sceptic, and an ex bad boy are just some of the teens out on a date and looking for love",
+        "air_date": "2023-11-15",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 47,
+        "still_path": "/r4JEz8OFo4WkViJkar8VDypYLUo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4908240,
+        "name": "Episode 5",
+        "overview": "Crochet-loving fashionista Kiki meets Ellis the rapper. Will they get hooked? And can serial flirt Owain convince Matilda that he’s real boyfriend material?",
+        "air_date": "2024-02-27",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 47,
+        "still_path": "/51KK0koxbUt46PjPwwb2xSFIe5f.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4908241,
+        "name": "Episode 6",
+        "overview": "Seventeen-year-old 'gentle giant' Harry is a corporal in the air cadets, but he's not in command of his love life. His date, 16-year-old Isobel, is also still getting to grips with her confidence, but will they find romance? Fred Sirieix oversees that liaison, and others.",
+        "air_date": "2024-04-10",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 47,
+        "still_path": "/44Ow2nGCJ4CaGxMm7k2eMd6SBPo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5294224,
+        "name": "Episode 7",
+        "overview": "Can trainee nanny Samantha find some Mary Poppins-style magic in Harvey's old-school charms? And will Mitch live up to Chelsi's strict dress code?",
+        "air_date": "2024-04-17",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 47,
+        "still_path": "/dYPqXxRRh7B6CQEExFfjemYoQ4a.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6152474,
+        "name": "Episode 8",
+        "overview": "Fashion student Genna seeks a man in trendy trainers who's willing to help groom her horse. Mouse from Cornwall bonds with Louis over a love of vintage and chickens.",
+        "air_date": "2024-05-01",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 47,
+        "still_path": "/69eqQ53v52QgjFzW6UeZB3nGfs3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6152476,
+        "name": "Episode 9",
+        "overview": "Gracie seeks a boy with an 'edge and wild side'. Her first date Daniel likes to wrestle. Lamiah wants a family-orientated guy. And can fashion lover Wesley meet a boy who is almost as stylish as him?",
+        "air_date": "2024-05-02",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 47,
+        "still_path": "/hgmn9gQgxY44p9ezJH6cJliVwxE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6152477,
+        "name": "Episode 10",
+        "overview": "Vegan Izzie meets hippy Izaac and everything is groovy - until Izaac orders beef tacos. Josh's only previous date was 'brutal'. Can Jack from Sheffield make it better?",
+        "air_date": "2024-05-03",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 47,
+        "still_path": "/coT2NCDDAvyFFbt3zhSfwAgQUXi.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt13715332:1:1",
         "title": "Episode 1",
+        "released": "2021-02-22",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-02-22T00:00:00.000Z",
         "overview": "Flamboyant art student Archie meets musician Eden. Mariam and Denzel instantly click. And Dom meets Dom.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/1/1/w780.jpg",
-        "moviedb_id": 2752015
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d9OZXEWqPx3x4hBYJi37l4QlBsG.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:1:2",
         "title": "Episode 2",
+        "released": "2021-02-22",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-02-22T00:00:01.000Z",
         "overview": "Roofer Joe, who gets giddy round girls, has a date with cheerleader Katie. Bristol rapper Freddie meets Ella from Exeter. And Caitlyn and Baillie bond over mental health and steak.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/1/2/w780.jpg",
-        "moviedb_id": 2752025
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wOkHDh7eCNr5s0g9zmkQygghKT4.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:1:3",
         "title": "Episode 3",
+        "released": "2021-02-22",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2021-02-22T00:00:02.000Z",
         "overview": "Pia hasn't interacted with boys since primary school. Dylan breeds chickens. Musician Daniel seeks a new direction. And TikTok celeb Jack wants a real-world connection.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/1/3/w780.jpg",
-        "moviedb_id": 2752026
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qDpCOryZ9Ydio1WugHNKkjUCCrf.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:1:4",
         "title": "Episode 4",
+        "released": "2021-02-22",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2021-02-22T00:00:03.000Z",
         "overview": "Jake has all the swagger, but is it enough for model and law student Megan? Glamorous Presilian meets Darryl, who apparently is the apple of his mother's eye. But does his date agree?",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/1/4/w780.jpg",
-        "moviedb_id": 2752027
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xqLh8UJDhpj4ytH6BO4EjgRceD7.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:1:5",
         "title": "Episode 5",
+        "released": "2021-02-22",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2021-02-22T00:00:04.000Z",
         "overview": "Engineering student Lauren seeks a Northerner 'with a dad bod, who's got some moves.' Genevieve is all in pink on her first ever date, while edgy Maisie is all in black. Will opposites attract?",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/1/5/w780.jpg",
-        "moviedb_id": 2752028
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vtcZ9f0IqCIMWiNN4hstoRuH1Vz.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:1:6",
         "title": "Episode 6",
+        "released": "2021-02-22",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2021-02-22T00:00:05.000Z",
         "overview": "Law student Jasmin, a self-confessed 'legally blonde', seeks 'a nice boy who can drive'. Rima, meanwhile, is looking for a boy who's good enough for her four older brothers.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/1/6/w780.jpg",
-        "moviedb_id": 2752029
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zo5n2uQ32G4R4P6ZfE8JTfhhh5b.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:2:1",
         "title": "Episode 1",
+        "released": "2022-02-23",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-02-23T00:00:00.000Z",
         "overview": "Apprentice builder Adam hopes to lay down the foundations for young love. Ilyas leaves his pet tarantula at home for his first ever date. And Harley the poet seeks a muse.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/2/1/w780.jpg",
-        "moviedb_id": 3627316
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5scS8DUCLRiEOnjonK020ldq7pG.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:2:2",
         "title": "Episode 2",
+        "released": "2022-03-02",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-03-02T00:00:00.000Z",
         "overview": "Fashion student Aliya meets snappy dresser Jaedon, who also believes in aliens. And multi-lingual Alex is yet to master the language of love. Can Nico teach her?",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/2/2/w780.jpg",
-        "moviedb_id": 3627317
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jiNP8vhvCzQ9XTVUBApTLLHuCAR.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:2:3",
         "title": "Episode 3",
+        "released": "2022-03-09",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-03-09T00:00:00.000Z",
         "overview": "Political prodigy Connor meets aspiring prime minister Bella. Alien enthusiast Aliya returns for a second date and tells fellow UFO buff Josh the world is flat!",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/2/3/w780.jpg",
-        "moviedb_id": 3627318
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ohtvFcvuxapFS3Ew4SYkTTlMAHz.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:2:4",
         "title": "Episode 4",
+        "released": "2022-03-16",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-03-16T00:00:00.000Z",
         "overview": "Wannabe rock god Aaron meets student and music-lover Maisie. Never been kissed, never been on a date, Sasha has come all the way from Northern Ireland. Is Lucas worth the ride?",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/2/4/w780.jpg",
-        "moviedb_id": 3627319
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nq9m3XMFjsDx7z1ezRWn3BsX7GS.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:2:5",
         "title": "Episode 5",
+        "released": "2022-03-23",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-03-23T00:00:00.000Z",
         "overview": "A Harry Potter fan swaps fantasy for her first ever real-world date. Patrick bids to finally quit the friend zone on a meet-up with Millie. And Rebecca seeks someone to see past her deafness.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/2/5/w780.jpg",
-        "moviedb_id": 3627320
+        "thumbnail": "https://image.tmdb.org/t/p/w500/il5rBbTQPJ2KNpzSwJT7dmcV2FO.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:2:6",
         "title": "Episode 6",
+        "released": "2022-03-30",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-03-30T00:00:00.000Z",
         "overview": "Surfer dude Alex seeks a spontaneous brunette. Does Rihanna fit the bill? Image-conscious Troy meets baby-faced Ben and the pair gel so well they even take an unfiltered selfie.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/2/6/w780.jpg",
-        "moviedb_id": 3627321
+        "thumbnail": "https://image.tmdb.org/t/p/w500/65mjhBeyDntP1xqliIcHRkdLUXb.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:2:7",
         "title": "Episode 7",
+        "released": "2022-04-06",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-04-06T00:00:00.000Z",
         "overview": "Army cadet Eve wants to recruit a lad who shares her love of music. Caelum from Carlisle is on his first date as a trans man and wants a nerdy guy with glasses.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/2/7/w780.jpg",
-        "moviedb_id": 3627322
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jZEnWMOcuZuSaibuuX0hNdXx7TY.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:2:8",
         "title": "Episode 8",
+        "released": "2022-04-13",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2022-04-13T00:00:00.000Z",
         "overview": "Part-time lifeguard Jamie-Lee seeks old-school romance and has dressed in pink, 'to make the boys wink!' And high-achieving Tara meets footie-obsessed Alex.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/2/8/w780.jpg",
-        "moviedb_id": 3700934
+        "thumbnail": "https://image.tmdb.org/t/p/w500/28XIDiN36z6COPY8KpTpdMiES67.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:2:9",
         "title": "Episode 9",
+        "released": "2022-04-20",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2022-04-20T00:00:00.000Z",
         "overview": "Aeren's a winner at most things except the game of love. Can gamer Chloe change that? And identical twins Georgia and Courtney seek very different dates on their big night out.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/2/9/w780.jpg",
-        "moviedb_id": 3700936
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bfnbuXuAh3WucZl2bbQJsKseS0Q.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:2:10",
         "title": "Episode 10",
+        "released": "2022-04-27",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2022-04-27T00:00:00.000Z",
         "overview": "Martial arts champ Lois kickstarts the show on a date with a lad from Essex. And agricultural student Jazmine ditches her shovel for a meet-up with farm boy Jacob.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/2/10/w780.jpg",
-        "moviedb_id": 3700937
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cUjSzApb0vAzVO9peTM3B8Oq4Ie.jpg",
+        "runtime": 42
       },
       {
         "id": "tt13715332:3:1",
         "title": "Episode 1",
+        "released": "2023-10-25",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2023-10-25T00:00:00.000Z",
         "overview": "Social media star Josh and footie fan Mason double date twins Isabel and Millie. And farm boy Danny - 'from the 'middle of nowhere' - meets ferret-loving Andrius.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/3/1/w780.jpg",
-        "moviedb_id": 4856972
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d6ZCA64U2hwv9wgq11GRc4ZAl2R.jpg",
+        "runtime": 47
       },
       {
         "id": "tt13715332:3:2",
         "title": "Episode 2",
+        "released": "2023-11-01",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2023-11-01T00:00:00.000Z",
         "overview": "A Disney superfan and a shy lad with a famous dad go dating. Plus: Mia lives for drama, and teen model Leonie secretly loves trainspotting.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/3/2/w780.jpg",
-        "moviedb_id": 4856973
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fIUhZTtVcvg4snqVAIVUFE1lhp1.jpg",
+        "runtime": 47
       },
       {
         "id": "tt13715332:3:3",
         "title": "Episode 3",
+        "released": "2023-11-08",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2023-11-08T00:00:00.000Z",
         "overview": "Looking for love this time: an A-Level student who finds boys distracting; a comic illustrator looking for a hero; and a romcom fan hoping for a meet cute",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/3/3/w780.jpg",
-        "moviedb_id": 4873480
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gnwla2tkXc0auFY8k9pEyDnfrNh.jpg",
+        "runtime": 47
       },
       {
         "id": "tt13715332:3:4",
         "title": "Episode 4",
+        "released": "2023-11-15",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2023-11-15T00:00:00.000Z",
         "overview": "A tongue-tied wrestler, a Friends fanatic plus a Beatles sceptic, and an ex bad boy are just some of the teens out on a date and looking for love",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/3/4/w780.jpg",
-        "moviedb_id": 4884472
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r4JEz8OFo4WkViJkar8VDypYLUo.jpg",
+        "runtime": 47
       },
       {
         "id": "tt13715332:3:5",
         "title": "Episode 5",
+        "released": "2024-02-27",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2024-02-27T00:00:00.000Z",
         "overview": "Crochet-loving fashionista Kiki meets Ellis the rapper. Will they get hooked? And can serial flirt Owain convince Matilda that he’s real boyfriend material?",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/3/5/w780.jpg",
-        "moviedb_id": 4908240
+        "thumbnail": "https://image.tmdb.org/t/p/w500/51KK0koxbUt46PjPwwb2xSFIe5f.jpg",
+        "runtime": 47
       },
       {
         "id": "tt13715332:3:6",
         "title": "Episode 6",
+        "released": "2024-04-10",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2024-04-10T00:00:00.000Z",
         "overview": "Seventeen-year-old 'gentle giant' Harry is a corporal in the air cadets, but he's not in command of his love life. His date, 16-year-old Isobel, is also still getting to grips with her confidence, but will they find romance? Fred Sirieix oversees that liaison, and others.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/3/6/w780.jpg",
-        "moviedb_id": 4908241
+        "thumbnail": "https://image.tmdb.org/t/p/w500/44Ow2nGCJ4CaGxMm7k2eMd6SBPo.jpg",
+        "runtime": 47
       },
       {
         "id": "tt13715332:3:7",
         "title": "Episode 7",
+        "released": "2024-04-17",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2024-04-17T00:00:00.000Z",
         "overview": "Can trainee nanny Samantha find some Mary Poppins-style magic in Harvey's old-school charms? And will Mitch live up to Chelsi's strict dress code?",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/3/7/w780.jpg",
-        "moviedb_id": 5294224
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dYPqXxRRh7B6CQEExFfjemYoQ4a.jpg",
+        "runtime": 47
       },
       {
         "id": "tt13715332:3:8",
         "title": "Episode 8",
+        "released": "2024-05-01",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2024-05-01T00:00:00.000Z",
         "overview": "Fashion student Genna seeks a man in trendy trainers who's willing to help groom her horse. Mouse from Cornwall bonds with Louis over a love of vintage and chickens.",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/3/8/w780.jpg",
-        "moviedb_id": 6152474
+        "thumbnail": "https://image.tmdb.org/t/p/w500/69eqQ53v52QgjFzW6UeZB3nGfs3.jpg",
+        "runtime": 47
       },
       {
         "id": "tt13715332:3:9",
         "title": "Episode 9",
+        "released": "2024-05-02",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2024-05-02T00:00:00.000Z",
         "overview": "Gracie seeks a boy with an 'edge and wild side'. Her first date Daniel likes to wrestle. Lamiah wants a family-orientated guy. And can fashion lover Wesley meet a boy who is almost as stylish as him?",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/3/9/w780.jpg",
-        "moviedb_id": 6152476
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hgmn9gQgxY44p9ezJH6cJliVwxE.jpg",
+        "runtime": 47
       },
       {
         "id": "tt13715332:3:10",
         "title": "Episode 10",
+        "released": "2024-05-03",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2024-05-03T00:00:00.000Z",
         "overview": "Vegan Izzie meets hippy Izaac and everything is groovy - until Izaac orders beef tacos. Josh's only previous date was 'brutal'. Can Jack from Sheffield make it better?",
-        "thumbnail": "https://episodes.metahub.space/tt13715332/3/10/w780.jpg",
-        "moviedb_id": 6152477
+        "thumbnail": "https://image.tmdb.org/t/p/w500/coT2NCDDAvyFFbt3zhSfwAgQUXi.jpg",
+        "runtime": 47
       }
     ]
   }

@@ -16,479 +16,929 @@
     "imdb": "tt6664596",
     "tmdb_id": "106377",
     "tvdb_id": "344485",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2018-03-12",
+        "episode_count": 22,
+        "poster_path": "/gixca2Gv5O6KKGhiRvW9vixuZuF.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2018-06-13",
+        "episode_count": 21,
+        "poster_path": "/gixca2Gv5O6KKGhiRvW9vixuZuF.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2362853,
+        "name": "Castle Makeover",
+        "overview": "Bob really wants his castle to look more like Bitz's, but how can they lift his Tower-Top Toy Room all the way to the top of his tower.",
+        "air_date": "2018-03-12",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/pww6IK5VvGM18Z4XZI9KzJQ2iVU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266058,
+        "name": "Marmalade Mayhem",
+        "overview": "Bitz is desperate for famous chef Madame Gourmet to taste her yummy Bitz mix marmalade.",
+        "air_date": "2018-03-19",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/tep0eNmrkkf6Kt8t5QMOekDgoBo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266059,
+        "name": "Ready, Set, Check",
+        "overview": "Bob's go-kart becomes a no-go-kart when it starts falling apart during a race.",
+        "air_date": "2018-03-26",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/hzQ4TWodRQHVsVBQ7Uw8s4FhoVC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266060,
+        "name": "Desert Road Trip",
+        "overview": "Bob is excited to see an amazing cactus that only flowers once a year.",
+        "air_date": "2018-04-02",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/MCAORvuvYTGYdScNFLZ26lODxN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266063,
+        "name": "Monster Mountain",
+        "overview": "Bob wants to plant a sign on the top of Mount Robo-Bob.",
+        "air_date": "2018-04-09",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/8AvnyuACT1eELMs5MhlT68qOd3K.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266066,
+        "name": "X Marks the Spot",
+        "overview": "Bitz and Bob have to rescue Purl from the clutches of Pirate Bevelbeard and his shipmates.",
+        "air_date": "2018-04-16",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/c90zjfR6rT5rBoIcPw6DDFSXCea.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266070,
+        "name": "Princess Purl's Big Sleep",
+        "overview": "Naughty fairies Zipsy and Popsy put a spell on Princess Purl.",
+        "air_date": "2018-04-23",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/eoLXF4zjhtx0tXFJ19W7mtaHdyD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266073,
+        "name": "Bob's Balloon Adventure",
+        "overview": "Bob is stuck in a runaway hot-air balloon and needs clear instructions to land it.",
+        "air_date": "2018-04-30",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/mxQ1ykDUmrBPHGMG8eZ0zPDfGS7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266078,
+        "name": "Losing Steam",
+        "overview": "The opening of Purl's ice cream parlour is at risk when the ice cream doesn't arrive.",
+        "air_date": "2018-05-07",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/lkc1a9aaI5ob3dZuvQesZ1tRY55.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266083,
+        "name": "Little Bev Riding Hood",
+        "overview": "Bitz needs to stop the production of Little Bev Riding Hood turning into a disaster.",
+        "air_date": "2018-05-14",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/uol3gQi5loM6o5zLp2XfpoPzBrB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266085,
+        "name": "Brilliant Beach Circus",
+        "overview": "Bitz needs to make Bob's tightrope act not only brilliant, but also safe, how though?",
+        "air_date": "2018-05-21",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/ng9QmZVuwByQT691r7aEMckufsJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266109,
+        "name": "Sinking Feeling",
+        "overview": "Bitz needs to work out how they can pull Bevel from the snow without sinking themselves.",
+        "air_date": "2018-05-28",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/vsdUXIQCwJWLptQMU2rmCURKZQI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266115,
+        "name": "Periscope Peril",
+        "overview": "Bitz has to unfreeze Bob, Bevel and Purl and get a tiara back from two castle trolls.",
+        "air_date": "2018-06-04",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/5dOdmiAeh6fVtkdwBZ6Gkrz5pA0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266119,
+        "name": "Plipp and Zopp",
+        "overview": "Bitz needs to send two stranded aliens back to space in time for their granny's birthday.",
+        "air_date": "2018-06-11",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/8K4VrvZG2AZLLMLOVqfc1bT5VFd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266128,
+        "name": "Princess Purl Day",
+        "overview": "Bob and Princess Purl are trapped on a runaway carriage and Bitz has to stop it, fast!",
+        "air_date": "2018-06-18",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/oUSbks1Vr02S4SgGg2ax4WqK1fR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266134,
+        "name": "Bubble Quest",
+        "overview": "Princess Purl has one more task to complete, and quickly, if she is to remain a princess.",
+        "air_date": "2018-06-25",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/vWs4Cx1jqVcZe1rGxl6UVOE7DyR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266135,
+        "name": "Big Pop on Top",
+        "overview": "When Big Pop and Zip get stuck on a skyscraper, Bitz has to think fast to get them down.",
+        "air_date": "2018-07-02",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/cZTRuo0HaJNDOpfXXFuVlU8DHEE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266136,
+        "name": "Ahoy There",
+        "overview": "When the gang get stranded on Faraway Island, Bitz must find a way to attract rescuers.",
+        "air_date": "2018-07-09",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/70YazW6Yo3UkLZOOSKYTTUfkN9o.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266138,
+        "name": "Jungle Fashion Show",
+        "overview": "Bitz and Bob are excited about their hat-tastic fashion show until all the hats disappear!",
+        "air_date": "2018-07-16",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/pyjj8VNPxtkbcG5TA1v1O3hWE5P.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266139,
+        "name": "Show Bitzness",
+        "overview": "When the curtain doesn't go up on the talent show, Bitz needs to work out how to raise it.",
+        "air_date": "2018-07-23",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/c0CzTJH3R56T3j979EnJQCooXxL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266141,
+        "name": "Rock and Roll",
+        "overview": "Bitz and Bob help famous artist La Purl move a very large, heavy rock across the beach.",
+        "air_date": "2018-07-30",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/hoHwXNjAA1KhUaMsqNVEuIyarnD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3266143,
+        "name": "Bitz's Campout Conundrum",
+        "overview": "Bitz, Bob and Purl need to help a tired Bevel get two cheeky bear cubs to take their nap.",
+        "air_date": "2018-08-06",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/k20FeAcIrI6X8KGfANOlaRPejQI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403797,
+        "name": "Bitz's Big Build",
+        "overview": "Bitz must build a house for the three little pigs that big bad Robo Wolf can't blow down.",
+        "air_date": "2018-06-13",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/o9Za3IuTbFOI9rKHH3o3OAza5Ka.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403798,
+        "name": "Tower Top Princess Party",
+        "overview": "Purl and Bitz have planned the best party ever, but Bob and Bevel didn't get their invite!",
+        "air_date": "2018-06-14",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/w7ci0RIpMqksLkrB2dGBIMq2QWo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403799,
+        "name": "Greatest Gig in Town",
+        "overview": "The Booyahs discover Purl Power is looking for a new band. Is this their big chance?",
+        "air_date": "2018-06-15",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/zDU5k0GBMuotZH3jwYxvaOR5ssx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403801,
+        "name": "Merry-Go-Round",
+        "overview": "Everyone's riding the merry-go-round - except Bevel, who doesn't like going in circles.",
+        "air_date": "2018-06-18",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/97Z6y6IWcpAvvi8130qtJn4j98V.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403803,
+        "name": "Incredible Duck Trek",
+        "overview": "Bitz and Bob need to find the ducklings a new home that really fits the bill!",
+        "air_date": "2018-06-19",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/14Bkm2RFKlvN4vQEcmlv98GhKOJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403804,
+        "name": "Cake Calamity",
+        "overview": "Bitz bakes the best cake ever, but how can she make lots of identical ones all at once?",
+        "air_date": "2018-06-20",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/vOMxwuu36gzrVBz3L529PQGOJd6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403806,
+        "name": "Bitz's Beach Party",
+        "overview": "When it gets too hot to party, Bitz needs to figure out a way to keep everyone cool.",
+        "air_date": "2018-06-21",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/bSkdjAAFN4uwXCn3h5ujiwn95Lc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403807,
+        "name": "Snowy Sports Day",
+        "overview": "It's Snowy Sports Day, but Bitz and the gang are struggling to keep track of the scores.",
+        "air_date": "2018-06-14",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/d9jlepm1zHKAbPD21e9DhZRxNse.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403809,
+        "name": "Snowy Sneezy Goat Gala",
+        "overview": "It's the Snowy Goat Gala, but all Little Bo Purl's goats have caught colds.",
+        "air_date": "2018-08-13",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/xZZt0Xa64zghVwWxcqknN3guiQL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403810,
+        "name": "Bevel Genie's Home Sweet Home",
+        "overview": "Bitz, Bob and Purl's treasure hunt turns into a search for Bevel Genie's lost lamp.",
+        "air_date": "2018-08-14",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/qEtnMAAs0hEqtbXzEsCsgNtvGTG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403811,
+        "name": "Castle Bake Off",
+        "overview": "The pizza bake off is heading for disaster with the kitchen door locked and no key!",
+        "air_date": "2018-08-15",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/neOsneHGVQk4OKc8poxIeaaz9b9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403812,
+        "name": "Amazing Owl Club",
+        "overview": "Everyone needs to figure out how to make Amazing Owl Club badges with flapping wings!",
+        "air_date": "2018-08-16",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/bfLJqDIZppNv89EncmTJXYoZYHJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403813,
+        "name": "Woolly Wonder Girl",
+        "overview": "Police Chief Bevel needs some superhero help to stop two very rowdy rascals in Craft City.",
+        "air_date": "2018-08-17",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/em7nwuZWPHB2bsioORqaNJrFMte.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403814,
+        "name": "A Birthday Surprise",
+        "overview": "It's Purl's birthday, so Bitz and Bob make her a present out of her favourite things.",
+        "air_date": "2018-08-20",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/m9uD7hD310ULDJYqVcrFRG3sp50.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403815,
+        "name": "A-Maze-ing Adventure",
+        "overview": "When the puppy that Bob is looking after gets lost in Bitz's maze, they need to rescue it.",
+        "air_date": "2018-08-21",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/hgXkaQmWuKKpUkm7TlYmGz7VJex.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403816,
+        "name": "The Frog Log Bridge",
+        "overview": "It's froggy dude migration day, so Bevel is guiding them to water, with Bitz's help.",
+        "air_date": "2018-08-22",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/d9gfPGACK8peKiSCn0Uo2hAZg4J.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403817,
+        "name": "Up, Up and Away",
+        "overview": "It's the day of the big kite-flying festival, but why won't Bitz and Bob's kites fly?",
+        "air_date": "2018-08-23",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/x5chaPgmFMSofTSQRKjOLLEaP7h.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403818,
+        "name": "Mayor Bevel's Mega Wheel",
+        "overview": "Bitz needs to complete Mayor Bevel's brand new Mega Wheel without any instructions.",
+        "air_date": "2018-08-24",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/nQ5EWEpsoXerXAC8riAZP88GDzZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403819,
+        "name": "The Every Place Chase Race",
+        "overview": "Bitz and Bob are joined by Roly the dinosaur in a race to win the trophiest trophy ever!",
+        "air_date": "2018-08-27",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/aapsD1vHKtPMm1NOYTTNnw7LFys.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403821,
+        "name": "Bitz and Bob's Toy Shop",
+        "overview": "When Bob's robo-helmet goes missing, Bitz needs to work out how to make him a new one.",
+        "air_date": "2018-08-28",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/rIi3ens5b7XCAa0xv3EZxjTq97k.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6403827,
+        "name": "Gripping Yarn",
+        "overview": "Robo Wolf has locked Ra-Purl-Zel in the tower, so Bitz must engineer a way to rescue her.",
+        "air_date": "2018-08-29",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/4D5FDmnG49OQdUHSm5LKToID5dq.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt6664596:1:1",
         "title": "Castle Makeover",
+        "released": "2018-03-12",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2018-03-12T00:00:00.000Z",
         "overview": "Bob really wants his castle to look more like Bitz's, but how can they lift his Tower-Top Toy Room all the way to the top of his tower.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/1/w780.jpg",
-        "moviedb_id": 2362853
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pww6IK5VvGM18Z4XZI9KzJQ2iVU.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:2",
         "title": "Marmalade Mayhem",
+        "released": "2018-03-19",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2018-03-19T00:00:00.000Z",
         "overview": "Bitz is desperate for famous chef Madame Gourmet to taste her yummy Bitz mix marmalade.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/2/w780.jpg",
-        "moviedb_id": 3266058
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tep0eNmrkkf6Kt8t5QMOekDgoBo.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:3",
         "title": "Ready, Set, Check",
+        "released": "2018-03-26",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2018-03-26T00:00:00.000Z",
         "overview": "Bob's go-kart becomes a no-go-kart when it starts falling apart during a race.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/3/w780.jpg",
-        "moviedb_id": 3266059
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hzQ4TWodRQHVsVBQ7Uw8s4FhoVC.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:4",
         "title": "Desert Road Trip",
+        "released": "2018-04-02",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2018-04-02T00:00:00.000Z",
         "overview": "Bob is excited to see an amazing cactus that only flowers once a year.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/4/w780.jpg",
-        "moviedb_id": 3266060
+        "thumbnail": "https://image.tmdb.org/t/p/w500/MCAORvuvYTGYdScNFLZ26lODxN.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:5",
         "title": "Monster Mountain",
+        "released": "2018-04-09",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2018-04-09T00:00:00.000Z",
         "overview": "Bob wants to plant a sign on the top of Mount Robo-Bob.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/5/w780.jpg",
-        "moviedb_id": 3266063
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8AvnyuACT1eELMs5MhlT68qOd3K.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:6",
         "title": "X Marks the Spot",
+        "released": "2018-04-16",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2018-04-16T00:00:00.000Z",
         "overview": "Bitz and Bob have to rescue Purl from the clutches of Pirate Bevelbeard and his shipmates.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/6/w780.jpg",
-        "moviedb_id": 3266066
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c90zjfR6rT5rBoIcPw6DDFSXCea.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:7",
         "title": "Princess Purl's Big Sleep",
+        "released": "2018-04-23",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2018-04-23T00:00:00.000Z",
         "overview": "Naughty fairies Zipsy and Popsy put a spell on Princess Purl.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/7/w780.jpg",
-        "moviedb_id": 3266070
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eoLXF4zjhtx0tXFJ19W7mtaHdyD.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:8",
         "title": "Bob's Balloon Adventure",
+        "released": "2018-04-30",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2018-04-30T00:00:00.000Z",
         "overview": "Bob is stuck in a runaway hot-air balloon and needs clear instructions to land it.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/8/w780.jpg",
-        "moviedb_id": 3266073
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mxQ1ykDUmrBPHGMG8eZ0zPDfGS7.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:9",
         "title": "Losing Steam",
+        "released": "2018-05-07",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2018-05-07T00:00:00.000Z",
         "overview": "The opening of Purl's ice cream parlour is at risk when the ice cream doesn't arrive.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/9/w780.jpg",
-        "moviedb_id": 3266078
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lkc1a9aaI5ob3dZuvQesZ1tRY55.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:10",
         "title": "Little Bev Riding Hood",
+        "released": "2018-05-14",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2018-05-14T00:00:00.000Z",
         "overview": "Bitz needs to stop the production of Little Bev Riding Hood turning into a disaster.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/10/w780.jpg",
-        "moviedb_id": 3266083
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uol3gQi5loM6o5zLp2XfpoPzBrB.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:11",
         "title": "Brilliant Beach Circus",
+        "released": "2018-05-21",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2018-05-21T00:00:00.000Z",
         "overview": "Bitz needs to make Bob's tightrope act not only brilliant, but also safe, how though?",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/11/w780.jpg",
-        "moviedb_id": 3266085
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ng9QmZVuwByQT691r7aEMckufsJ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:12",
         "title": "Sinking Feeling",
+        "released": "2018-05-28",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2018-05-28T00:00:00.000Z",
         "overview": "Bitz needs to work out how they can pull Bevel from the snow without sinking themselves.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/12/w780.jpg",
-        "moviedb_id": 3266109
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vsdUXIQCwJWLptQMU2rmCURKZQI.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:13",
         "title": "Periscope Peril",
+        "released": "2018-06-04",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2018-06-04T00:00:00.000Z",
         "overview": "Bitz has to unfreeze Bob, Bevel and Purl and get a tiara back from two castle trolls.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/13/w780.jpg",
-        "moviedb_id": 3266115
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5dOdmiAeh6fVtkdwBZ6Gkrz5pA0.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:14",
         "title": "Plipp and Zopp",
+        "released": "2018-06-11",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2018-06-11T00:00:00.000Z",
         "overview": "Bitz needs to send two stranded aliens back to space in time for their granny's birthday.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/14/w780.jpg",
-        "moviedb_id": 3266119
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8K4VrvZG2AZLLMLOVqfc1bT5VFd.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:15",
         "title": "Princess Purl Day",
+        "released": "2018-06-18",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2018-06-18T00:00:00.000Z",
         "overview": "Bob and Princess Purl are trapped on a runaway carriage and Bitz has to stop it, fast!",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/15/w780.jpg",
-        "moviedb_id": 3266128
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oUSbks1Vr02S4SgGg2ax4WqK1fR.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:16",
         "title": "Bubble Quest",
+        "released": "2018-06-25",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2018-06-25T00:00:00.000Z",
         "overview": "Princess Purl has one more task to complete, and quickly, if she is to remain a princess.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/16/w780.jpg",
-        "moviedb_id": 3266134
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vWs4Cx1jqVcZe1rGxl6UVOE7DyR.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:17",
         "title": "Big Pop on Top",
+        "released": "2018-07-02",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2018-07-02T00:00:00.000Z",
         "overview": "When Big Pop and Zip get stuck on a skyscraper, Bitz has to think fast to get them down.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/17/w780.jpg",
-        "moviedb_id": 3266135
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cZTRuo0HaJNDOpfXXFuVlU8DHEE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:18",
         "title": "Ahoy There",
+        "released": "2018-07-09",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2018-07-09T00:00:00.000Z",
         "overview": "When the gang get stranded on Faraway Island, Bitz must find a way to attract rescuers.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/18/w780.jpg",
-        "moviedb_id": 3266136
+        "thumbnail": "https://image.tmdb.org/t/p/w500/70YazW6Yo3UkLZOOSKYTTUfkN9o.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:19",
         "title": "Jungle Fashion Show",
+        "released": "2018-07-16",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2018-07-16T00:00:00.000Z",
         "overview": "Bitz and Bob are excited about their hat-tastic fashion show until all the hats disappear!",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/19/w780.jpg",
-        "moviedb_id": 3266138
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pyjj8VNPxtkbcG5TA1v1O3hWE5P.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:20",
         "title": "Show Bitzness",
+        "released": "2018-07-23",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2018-07-23T00:00:00.000Z",
         "overview": "When the curtain doesn't go up on the talent show, Bitz needs to work out how to raise it.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/20/w780.jpg",
-        "moviedb_id": 3266139
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c0CzTJH3R56T3j979EnJQCooXxL.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:21",
         "title": "Rock and Roll",
+        "released": "2018-07-30",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2018-07-30T00:00:00.000Z",
         "overview": "Bitz and Bob help famous artist La Purl move a very large, heavy rock across the beach.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/21/w780.jpg",
-        "moviedb_id": 3266141
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hoHwXNjAA1KhUaMsqNVEuIyarnD.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:1:22",
         "title": "Bitz's Campout Conundrum",
+        "released": "2018-08-06",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2018-08-06T00:00:00.000Z",
         "overview": "Bitz, Bob and Purl need to help a tired Bevel get two cheeky bear cubs to take their nap.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/1/22/w780.jpg",
-        "moviedb_id": 3266143
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k20FeAcIrI6X8KGfANOlaRPejQI.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:1",
         "title": "Bitz's Big Build",
+        "released": "2018-06-13",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2018-08-06T00:00:01.000Z",
         "overview": "Bitz must build a house for the three little pigs that big bad Robo Wolf can't blow down.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/1/w780.jpg",
-        "moviedb_id": 6403797
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o9Za3IuTbFOI9rKHH3o3OAza5Ka.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:2",
         "title": "Tower Top Princess Party",
+        "released": "2018-06-14",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2018-08-06T00:00:02.000Z",
         "overview": "Purl and Bitz have planned the best party ever, but Bob and Bevel didn't get their invite!",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/2/w780.jpg",
-        "moviedb_id": 6403798
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w7ci0RIpMqksLkrB2dGBIMq2QWo.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:3",
         "title": "Greatest Gig in Town",
+        "released": "2018-06-15",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2018-08-06T00:00:03.000Z",
         "overview": "The Booyahs discover Purl Power is looking for a new band. Is this their big chance?",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/3/w780.jpg",
-        "moviedb_id": 6403799
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zDU5k0GBMuotZH3jwYxvaOR5ssx.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:4",
         "title": "Merry-Go-Round",
+        "released": "2018-06-18",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2018-08-06T00:00:04.000Z",
         "overview": "Everyone's riding the merry-go-round - except Bevel, who doesn't like going in circles.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/4/w780.jpg",
-        "moviedb_id": 6403801
+        "thumbnail": "https://image.tmdb.org/t/p/w500/97Z6y6IWcpAvvi8130qtJn4j98V.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:5",
         "title": "Incredible Duck Trek",
+        "released": "2018-06-19",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2018-08-06T00:00:05.000Z",
         "overview": "Bitz and Bob need to find the ducklings a new home that really fits the bill!",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/5/w780.jpg",
-        "moviedb_id": 6403803
+        "thumbnail": "https://image.tmdb.org/t/p/w500/14Bkm2RFKlvN4vQEcmlv98GhKOJ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:6",
         "title": "Cake Calamity",
+        "released": "2018-06-20",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2018-08-06T00:00:06.000Z",
         "overview": "Bitz bakes the best cake ever, but how can she make lots of identical ones all at once?",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/6/w780.jpg",
-        "moviedb_id": 6403804
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vOMxwuu36gzrVBz3L529PQGOJd6.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:7",
         "title": "Bitz's Beach Party",
+        "released": "2018-06-21",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2018-08-06T00:00:07.000Z",
         "overview": "When it gets too hot to party, Bitz needs to figure out a way to keep everyone cool.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/7/w780.jpg",
-        "moviedb_id": 6403806
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bSkdjAAFN4uwXCn3h5ujiwn95Lc.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:8",
         "title": "Snowy Sports Day",
+        "released": "2018-06-14",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2018-08-06T00:00:08.000Z",
         "overview": "It's Snowy Sports Day, but Bitz and the gang are struggling to keep track of the scores.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/8/w780.jpg",
-        "moviedb_id": 6403807
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d9jlepm1zHKAbPD21e9DhZRxNse.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:9",
         "title": "Snowy Sneezy Goat Gala",
+        "released": "2018-08-13",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2018-08-13T00:00:00.000Z",
         "overview": "It's the Snowy Goat Gala, but all Little Bo Purl's goats have caught colds.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/9/w780.jpg",
-        "moviedb_id": 6403809
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xZZt0Xa64zghVwWxcqknN3guiQL.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:10",
         "title": "Bevel Genie's Home Sweet Home",
+        "released": "2018-08-14",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2018-08-14T00:00:00.000Z",
         "overview": "Bitz, Bob and Purl's treasure hunt turns into a search for Bevel Genie's lost lamp.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/10/w780.jpg",
-        "moviedb_id": 6403810
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qEtnMAAs0hEqtbXzEsCsgNtvGTG.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:11",
         "title": "Castle Bake Off",
+        "released": "2018-08-15",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2018-08-15T00:00:00.000Z",
         "overview": "The pizza bake off is heading for disaster with the kitchen door locked and no key!",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/11/w780.jpg",
-        "moviedb_id": 6403811
+        "thumbnail": "https://image.tmdb.org/t/p/w500/neOsneHGVQk4OKc8poxIeaaz9b9.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:12",
         "title": "Amazing Owl Club",
+        "released": "2018-08-16",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2018-08-16T00:00:00.000Z",
         "overview": "Everyone needs to figure out how to make Amazing Owl Club badges with flapping wings!",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/12/w780.jpg",
-        "moviedb_id": 6403812
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bfLJqDIZppNv89EncmTJXYoZYHJ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:13",
         "title": "Woolly Wonder Girl",
+        "released": "2018-08-17",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2018-08-17T00:00:00.000Z",
         "overview": "Police Chief Bevel needs some superhero help to stop two very rowdy rascals in Craft City.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/13/w780.jpg",
-        "moviedb_id": 6403813
+        "thumbnail": "https://image.tmdb.org/t/p/w500/em7nwuZWPHB2bsioORqaNJrFMte.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:14",
         "title": "A Birthday Surprise",
+        "released": "2018-08-20",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2018-08-20T00:00:00.000Z",
         "overview": "It's Purl's birthday, so Bitz and Bob make her a present out of her favourite things.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/14/w780.jpg",
-        "moviedb_id": 6403814
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m9uD7hD310ULDJYqVcrFRG3sp50.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:15",
         "title": "A-Maze-ing Adventure",
+        "released": "2018-08-21",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2018-08-21T00:00:00.000Z",
         "overview": "When the puppy that Bob is looking after gets lost in Bitz's maze, they need to rescue it.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/15/w780.jpg",
-        "moviedb_id": 6403815
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hgXkaQmWuKKpUkm7TlYmGz7VJex.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:16",
         "title": "The Frog Log Bridge",
+        "released": "2018-08-22",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2018-08-22T00:00:00.000Z",
         "overview": "It's froggy dude migration day, so Bevel is guiding them to water, with Bitz's help.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/16/w780.jpg",
-        "moviedb_id": 6403816
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d9gfPGACK8peKiSCn0Uo2hAZg4J.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:17",
         "title": "Up, Up and Away",
+        "released": "2018-08-23",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2018-08-23T00:00:00.000Z",
         "overview": "It's the day of the big kite-flying festival, but why won't Bitz and Bob's kites fly?",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/17/w780.jpg",
-        "moviedb_id": 6403817
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x5chaPgmFMSofTSQRKjOLLEaP7h.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:18",
         "title": "Mayor Bevel's Mega Wheel",
+        "released": "2018-08-24",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2018-08-24T00:00:00.000Z",
         "overview": "Bitz needs to complete Mayor Bevel's brand new Mega Wheel without any instructions.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/18/w780.jpg",
-        "moviedb_id": 6403818
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nQ5EWEpsoXerXAC8riAZP88GDzZ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:19",
         "title": "The Every Place Chase Race",
+        "released": "2018-08-27",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2018-08-27T00:00:00.000Z",
         "overview": "Bitz and Bob are joined by Roly the dinosaur in a race to win the trophiest trophy ever!",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/19/w780.jpg",
-        "moviedb_id": 6403819
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aapsD1vHKtPMm1NOYTTNnw7LFys.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:20",
         "title": "Bitz and Bob's Toy Shop",
+        "released": "2018-08-28",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2018-08-28T00:00:00.000Z",
         "overview": "When Bob's robo-helmet goes missing, Bitz needs to work out how to make him a new one.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/20/w780.jpg",
-        "moviedb_id": 6403821
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rIi3ens5b7XCAa0xv3EZxjTq97k.jpg",
+        "runtime": 11
       },
       {
         "id": "tt6664596:2:21",
         "title": "Gripping Yarn",
+        "released": "2018-08-29",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2018-08-29T00:00:00.000Z",
         "overview": "Robo Wolf has locked Ra-Purl-Zel in the tower, so Bitz must engineer a way to rescue her.",
-        "thumbnail": "https://episodes.metahub.space/tt6664596/2/21/w780.jpg",
-        "moviedb_id": 6403827
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4D5FDmnG49OQdUHSm5LKToID5dq.jpg",
+        "runtime": 11
       }
     ]
   }

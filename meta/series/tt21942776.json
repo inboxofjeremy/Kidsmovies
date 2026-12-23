@@ -17,83 +17,165 @@
     "imdb": "tt21942776",
     "tmdb_id": "213359",
     "tvdb_id": "426547",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-11-10",
+        "episode_count": 7,
+        "poster_path": "/gmvaWodMFeFx4eIeb6AH6dTcWO1.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4029469,
+        "name": "Test Subject 13",
+        "overview": "Jacob is desperate to make the school track team and his height is holding him back. Can a medical research lab help him grow faster?",
+        "air_date": "2022-11-10",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 26,
+        "still_path": "/AiLZNX4y5q6w8QmhhcUlCdC3bXI.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 4031920,
+        "name": "Copycat",
+        "overview": "Aspiring dancer Jesse can't balance his priorities, so a friend builds his robotic duplicate. But things take a turn when Jesse loses control of his double.",
+        "air_date": "2022-11-10",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 29,
+        "still_path": "/8F8vrrgRStucidtx4DCkzA3P6Zj.jpg",
+        "vote_average": 6.5
+      },
+      {
+        "id": 4031921,
+        "name": "Picture Perfect",
+        "overview": "After her parents' divorce, Emily uses a memory therapy device to relive happier times—until an error threatens to erase the past forever.",
+        "air_date": "2022-11-10",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 29,
+        "still_path": "/j3E8J9eVIEwJMzgjQGj3I3j5xXb.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 4031922,
+        "name": "Entangled",
+        "overview": "Carefree student Seth and his strict principal mistakenly swap bodies when a school presentation goes wrong.",
+        "air_date": "2022-11-10",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 28,
+        "still_path": "/2m8Dcyc2tyrBPn514XvO0lx89J7.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4031923,
+        "name": "Permanent Detention",
+        "overview": "When time seemingly freezes, a mismatched group of students get trapped in detention and must work together to find a way out.",
+        "air_date": "2022-11-10",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/gW6r5yOEinMCmgRLFaafrx91poc.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 4031924,
+        "name": "Parental Controls",
+        "overview": "Siblings Jack and Cassady buy a new remote for their media room and discover it can control their overbearing parents—for better and worse.",
+        "air_date": "2022-11-10",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/yPx3CvWuBE0l5m8SYqpI7S093Qh.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4031925,
+        "name": "No Place Like Home",
+        "overview": "In a self-sustaining home on Mars, Cricket and her family prepare to host visitors, but a storm jeopardizes their plans and safety.",
+        "air_date": "2022-11-10",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 33,
+        "still_path": "/z9j5Smm1tj2Re8Oi5vsCxeOge0f.jpg",
+        "vote_average": 3
+      }
+    ],
     "videos": [
       {
         "id": "tt21942776:1:1",
         "title": "Test Subject 13",
+        "released": "2022-11-10",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-11-10T00:00:00.000Z",
         "overview": "Jacob is desperate to make the school track team and his height is holding him back. Can a medical research lab help him grow faster?",
-        "thumbnail": "https://episodes.metahub.space/tt21942776/1/1/w780.jpg",
-        "moviedb_id": 4029469
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AiLZNX4y5q6w8QmhhcUlCdC3bXI.jpg",
+        "runtime": 26
       },
       {
         "id": "tt21942776:1:2",
         "title": "Copycat",
+        "released": "2022-11-10",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-11-10T00:00:01.000Z",
         "overview": "Aspiring dancer Jesse can't balance his priorities, so a friend builds his robotic duplicate. But things take a turn when Jesse loses control of his double.",
-        "thumbnail": "https://episodes.metahub.space/tt21942776/1/2/w780.jpg",
-        "moviedb_id": 4031920
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8F8vrrgRStucidtx4DCkzA3P6Zj.jpg",
+        "runtime": 29
       },
       {
         "id": "tt21942776:1:3",
         "title": "Picture Perfect",
+        "released": "2022-11-10",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-11-10T00:00:02.000Z",
         "overview": "After her parents' divorce, Emily uses a memory therapy device to relive happier times—until an error threatens to erase the past forever.",
-        "thumbnail": "https://episodes.metahub.space/tt21942776/1/3/w780.jpg",
-        "moviedb_id": 4031921
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j3E8J9eVIEwJMzgjQGj3I3j5xXb.jpg",
+        "runtime": 29
       },
       {
         "id": "tt21942776:1:4",
         "title": "Entangled",
+        "released": "2022-11-10",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-11-10T00:00:03.000Z",
         "overview": "Carefree student Seth and his strict principal mistakenly swap bodies when a school presentation goes wrong.",
-        "thumbnail": "https://episodes.metahub.space/tt21942776/1/4/w780.jpg",
-        "moviedb_id": 4031922
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2m8Dcyc2tyrBPn514XvO0lx89J7.jpg",
+        "runtime": 28
       },
       {
         "id": "tt21942776:1:5",
         "title": "Permanent Detention",
+        "released": "2022-11-10",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-11-10T00:00:04.000Z",
         "overview": "When time seemingly freezes, a mismatched group of students get trapped in detention and must work together to find a way out.",
-        "thumbnail": "https://episodes.metahub.space/tt21942776/1/5/w780.jpg",
-        "moviedb_id": 4031923
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gW6r5yOEinMCmgRLFaafrx91poc.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942776:1:6",
         "title": "Parental Controls",
+        "released": "2022-11-10",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-11-10T00:00:05.000Z",
         "overview": "Siblings Jack and Cassady buy a new remote for their media room and discover it can control their overbearing parents—for better and worse.",
-        "thumbnail": "https://episodes.metahub.space/tt21942776/1/6/w780.jpg",
-        "moviedb_id": 4031924
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yPx3CvWuBE0l5m8SYqpI7S093Qh.jpg",
+        "runtime": 23
       },
       {
         "id": "tt21942776:1:7",
         "title": "No Place Like Home",
+        "released": "2022-11-10",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-11-10T00:00:06.000Z",
         "overview": "In a self-sustaining home on Mars, Cricket and her family prepare to host visitors, but a storm jeopardizes their plans and safety.",
-        "thumbnail": "https://episodes.metahub.space/tt21942776/1/7/w780.jpg",
-        "moviedb_id": 4031925
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z9j5Smm1tj2Re8Oi5vsCxeOge0f.jpg",
+        "runtime": 33
       }
     ]
   }

@@ -17,666 +17,1156 @@
     "imdb": "tt14322058",
     "tmdb_id": "202121",
     "tvdb_id": "421145",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-05-02",
+        "episode_count": 20,
+        "poster_path": "/iQsrc7hrYEuWsUxB221Eb70YNK7.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2023-09-25",
+        "episode_count": 20,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2024-11-23",
+        "episode_count": 20,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3725045,
+        "name": "Happy Birthday, Taylor!",
+        "overview": "On her 14th birthday, Taylor Young receives a mysterious chest from an uncle who went missing five years ago.",
+        "air_date": "2022-05-02",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725088,
+        "name": "Bermuda Queen",
+        "overview": "",
+        "air_date": "2022-05-03",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725090,
+        "name": "Something in the Water",
+        "overview": "",
+        "air_date": "2022-05-04",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725091,
+        "name": "Who's That Girl",
+        "overview": "",
+        "air_date": "2022-05-05",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725092,
+        "name": "Distress Call",
+        "overview": "",
+        "air_date": "2022-05-06",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725094,
+        "name": "A Tale of Two Taylors",
+        "overview": "",
+        "air_date": "2022-05-09",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725095,
+        "name": "The Shadow",
+        "overview": "",
+        "air_date": "2022-05-10",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725097,
+        "name": "Hurricane Jonah",
+        "overview": "",
+        "air_date": "2022-05-11",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725098,
+        "name": "Text Message in a Bottle",
+        "overview": "",
+        "air_date": "2022-05-12",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725100,
+        "name": "Sea Shell",
+        "overview": "",
+        "air_date": "2022-05-13",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725102,
+        "name": "Treasure Map",
+        "overview": "",
+        "air_date": "2022-05-16",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725104,
+        "name": "Taylor's Dream",
+        "overview": "",
+        "air_date": "2022-05-17",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725106,
+        "name": "A Date with Atlantis",
+        "overview": "",
+        "air_date": "2022-05-18",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725108,
+        "name": "Mystery of the Forgotten Mystery",
+        "overview": "",
+        "air_date": "2022-05-19",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3725109,
+        "name": "A Young Mystery",
+        "overview": "",
+        "air_date": "2022-05-20",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3873789,
+        "name": "Day of the Octopus",
+        "overview": "",
+        "air_date": "2022-05-23",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3873790,
+        "name": "Pong Plant",
+        "overview": "Taylor and her friends discover a rare plant with a powerful pong and mysterious powers that attract the interest of a billionaire.",
+        "air_date": "2022-05-24",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3873791,
+        "name": "Brain Swap",
+        "overview": "",
+        "air_date": "2022-05-25",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3873792,
+        "name": "Lights in the Sky",
+        "overview": "",
+        "air_date": "2022-05-26",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3873793,
+        "name": "The Mystery of Raquel",
+        "overview": "",
+        "air_date": "2022-05-27",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915203,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2023-09-25",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915204,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2023-09-25",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915205,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2023-09-26",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915206,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2023-09-27",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915207,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2023-09-28",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915208,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2023-10-02",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915209,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2023-10-03",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915210,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2023-10-04",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915211,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "2023-10-05",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915212,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": "2023-10-09",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915213,
+        "name": "Episode 11",
+        "overview": "",
+        "air_date": "2023-10-10",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915214,
+        "name": "Episode 12",
+        "overview": "",
+        "air_date": "2023-10-11",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915215,
+        "name": "Episode 13",
+        "overview": "",
+        "air_date": "2023-10-12",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915216,
+        "name": "Episode 14",
+        "overview": "",
+        "air_date": "2023-10-16",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915217,
+        "name": "Episode 15",
+        "overview": "",
+        "air_date": "2023-10-17",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915218,
+        "name": "Episode 16",
+        "overview": "",
+        "air_date": "2023-10-18",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915219,
+        "name": "Episode 17",
+        "overview": "",
+        "air_date": "2023-10-19",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915220,
+        "name": "Episode 18",
+        "overview": "",
+        "air_date": "2023-10-23",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915221,
+        "name": "Episode 19",
+        "overview": "",
+        "air_date": "2023-10-24",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4915222,
+        "name": "Episode 20",
+        "overview": "",
+        "air_date": "2023-10-25",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 5788485,
+        "name": "Welcome Back Taylor",
+        "overview": "On the day of a coconut festival, Taylor returns from a trip only to find the entire festival's missing. The friends work together to figure out what's happened, and try to return everyone safely.",
+        "air_date": "2024-11-23",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5788486,
+        "name": "An Echo Must Return",
+        "overview": "The friends receive a message and discover echo caves where they're haunted by their voices. Inside is a unique water formation that will help them communicate with another dimension.",
+        "air_date": "2024-11-23",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5788487,
+        "name": "The Hidden Crypt",
+        "overview": "The teens find Uncle Charlie's cassette tape about seeking a crystal in a Hidden Crypt - but the tape gets damaged before they hear the end. The group find the crypt, with its many challenging traps.",
+        "air_date": "2024-11-24",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5788488,
+        "name": "Solstice Stone",
+        "overview": "The gang search for a witch's amulet that can lift the veil between worlds. But they don't expect the witch to follow them home and trap them in Lila's house. Lila worries they'll miss the Solstice.",
+        "air_date": "2024-11-24",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5788489,
+        "name": "The Portrait",
+        "overview": "Overwhelmed, Lila wishes for a simple life in front of a painting - only to get stuck inside it. The others find a strange boy in her place, whom they must convince to return to the painting.",
+        "air_date": "2024-11-30",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5788492,
+        "name": "Opposites Attract",
+        "overview": "On Rock Island Challenge day, Meesha's competitive cousin visits and signs up to race against her. Even worse, Meesha and Ellis get stuck together.",
+        "air_date": "2024-11-30",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388241,
+        "name": "Artificial Taylor",
+        "overview": "Lila is very sad on her own birthday, prompting Ellis to reveal his all-new AI creation to cheer her up.",
+        "air_date": "2024-12-01",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388242,
+        "name": "Sleepwalker",
+        "overview": "Lila wakes up on the edge of a cliff; worried about her extreme sleepwalking, Meesha follows Lila's latest sleeping expedition.",
+        "air_date": "2024-12-07",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388243,
+        "name": "Lila's Listeners",
+        "overview": "Lila's keen to impress in her interview for Institute Teen Ambassador, then develops mind control powers and keeps accidentally causing chaos.",
+        "air_date": "2024-12-08",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388244,
+        "name": "The Truth Below",
+        "overview": "When the crew visits a contamination zone and finds a substance, they think it has incredible power and want to test its capacity to unlock a doorway to the other side.",
+        "air_date": "2024-12-14",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388245,
+        "name": "Ellis vs. Ellis",
+        "overview": "When Ellis wakes up with split personalities, his friends must wrangle his different sides to break into the Institute and retrieve something important he left behind.",
+        "air_date": "2024-12-15",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388246,
+        "name": "It's Electric",
+        "overview": "Nori's excited to take April Shon on a possible date but might have to cancel when he becomes electric -- those aren't the kind of sparks he wants between them.",
+        "air_date": "2024-12-21",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388247,
+        "name": "Who's Who",
+        "overview": "When a mysterious woman arrives from the mainland asking to speak with Taylor, the crew must use their instincts to protect each other and the Bermuda Queen.",
+        "air_date": "2024-12-22",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388248,
+        "name": "Tiny Troubles",
+        "overview": "The day of Meesha's students' karate competition, Nori tries an experiment and accidentally shrinks her; everyone rallies to get Meesha back to normal.",
+        "air_date": "2024-12-28",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388249,
+        "name": "Crystallized",
+        "overview": "The crew finds an ally crystallized in her home, but when they realize it's contagious, they're forced to cross the island for an ingredient to cure it.",
+        "air_date": "2024-12-29",
+        "season_number": 3,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388250,
+        "name": "Reflections",
+        "overview": "Nori feels guilty about lying to Silas about the island's mysteries; Silas returns from a shipwreck dive and gets trapped inside a mirror.",
+        "air_date": "2025-01-04",
+        "season_number": 3,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388251,
+        "name": "To Catch a Ghost",
+        "overview": "At the mine, workers see a ghostly hand coming out of the rock; the crew investigates, piecing together sightings from around the island to find a pattern.",
+        "air_date": "2025-01-05",
+        "season_number": 3,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388252,
+        "name": "The Weeping Tree",
+        "overview": "Emily and Sunny ingest a sap that makes them act like their seven-year-old selves; Ellis tries to protect Emily from embarrassing herself at work.",
+        "air_date": "2025-01-11",
+        "season_number": 3,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388253,
+        "name": "Homecoming",
+        "overview": "With the island's growing environmental instability, the teens need to open a portal to restore balance.",
+        "air_date": "2025-01-12",
+        "season_number": 3,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6388254,
+        "name": "That Sinking Feeling",
+        "overview": "As the island speeds towards environmental collapse, the teens need to fix things fast by executing the plan to end all plans -- an elaborate heist.",
+        "air_date": "2025-01-18",
+        "season_number": 3,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt14322058:1:1",
         "title": "Happy Birthday, Taylor!",
+        "released": "2022-05-02",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-05-02T00:00:00.000Z",
-        "overview": "On her 14th birthday, Taylor Young receives a mysterious chest from an uncle who went missing five years ago.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/1/w780.jpg",
-        "moviedb_id": 3725045
+        "overview": "On her 14th birthday, Taylor Young receives a mysterious chest from an uncle who went missing five years ago."
       },
       {
         "id": "tt14322058:1:2",
         "title": "Bermuda Queen",
+        "released": "2022-05-03",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "2022-05-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/2/w780.jpg",
-        "moviedb_id": 3725088
+        "episode": 2
       },
       {
         "id": "tt14322058:1:3",
         "title": "Something in the Water",
+        "released": "2022-05-04",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "2022-05-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/3/w780.jpg",
-        "moviedb_id": 3725090
+        "episode": 3
       },
       {
         "id": "tt14322058:1:4",
         "title": "Who's That Girl",
+        "released": "2022-05-05",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "2022-05-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/4/w780.jpg",
-        "moviedb_id": 3725091
+        "episode": 4
       },
       {
         "id": "tt14322058:1:5",
         "title": "Distress Call",
+        "released": "2022-05-06",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "2022-05-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/5/w780.jpg",
-        "moviedb_id": 3725092
+        "episode": 5
       },
       {
         "id": "tt14322058:1:6",
         "title": "A Tale of Two Taylors",
+        "released": "2022-05-09",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "2022-05-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/6/w780.jpg",
-        "moviedb_id": 3725094
+        "episode": 6
       },
       {
         "id": "tt14322058:1:7",
         "title": "The Shadow",
+        "released": "2022-05-10",
         "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "2022-05-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/7/w780.jpg",
-        "moviedb_id": 3725095
+        "episode": 7
       },
       {
         "id": "tt14322058:1:8",
         "title": "Hurricane Jonah",
+        "released": "2022-05-11",
         "season": 1,
-        "episode": 8,
-        "number": 8,
-        "released": "2022-05-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/8/w780.jpg",
-        "moviedb_id": 3725097
+        "episode": 8
       },
       {
         "id": "tt14322058:1:9",
         "title": "Text Message in a Bottle",
+        "released": "2022-05-12",
         "season": 1,
-        "episode": 9,
-        "number": 9,
-        "released": "2022-05-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/9/w780.jpg",
-        "moviedb_id": 3725098
+        "episode": 9
       },
       {
         "id": "tt14322058:1:10",
         "title": "Sea Shell",
+        "released": "2022-05-13",
         "season": 1,
-        "episode": 10,
-        "number": 10,
-        "released": "2022-05-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/10/w780.jpg",
-        "moviedb_id": 3725100
+        "episode": 10
       },
       {
         "id": "tt14322058:1:11",
         "title": "Treasure Map",
+        "released": "2022-05-16",
         "season": 1,
-        "episode": 11,
-        "number": 11,
-        "released": "2022-05-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/11/w780.jpg",
-        "moviedb_id": 3725102
+        "episode": 11
       },
       {
         "id": "tt14322058:1:12",
         "title": "Taylor's Dream",
+        "released": "2022-05-17",
         "season": 1,
-        "episode": 12,
-        "number": 12,
-        "released": "2022-05-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/12/w780.jpg",
-        "moviedb_id": 3725104
+        "episode": 12
       },
       {
         "id": "tt14322058:1:13",
         "title": "A Date with Atlantis",
+        "released": "2022-05-18",
         "season": 1,
-        "episode": 13,
-        "number": 13,
-        "released": "2022-05-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/13/w780.jpg",
-        "moviedb_id": 3725106
+        "episode": 13
       },
       {
         "id": "tt14322058:1:14",
         "title": "Mystery of the Forgotten Mystery",
+        "released": "2022-05-19",
         "season": 1,
-        "episode": 14,
-        "number": 14,
-        "released": "2022-05-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/14/w780.jpg",
-        "moviedb_id": 3725108
+        "episode": 14
       },
       {
         "id": "tt14322058:1:15",
         "title": "A Young Mystery",
+        "released": "2022-05-20",
         "season": 1,
-        "episode": 15,
-        "number": 15,
-        "released": "2022-05-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/15/w780.jpg",
-        "moviedb_id": 3725109
+        "episode": 15
       },
       {
         "id": "tt14322058:1:16",
         "title": "Day of the Octopus",
+        "released": "2022-05-23",
         "season": 1,
-        "episode": 16,
-        "number": 16,
-        "released": "2022-05-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/16/w780.jpg",
-        "moviedb_id": 3873789
+        "episode": 16
       },
       {
         "id": "tt14322058:1:17",
         "title": "Pong Plant",
+        "released": "2022-05-24",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2022-05-24T00:00:00.000Z",
-        "overview": "Taylor and her friends discover a rare plant with a powerful pong and mysterious powers that attract the interest of a billionaire.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/17/w780.jpg",
-        "moviedb_id": 3873790
+        "overview": "Taylor and her friends discover a rare plant with a powerful pong and mysterious powers that attract the interest of a billionaire."
       },
       {
         "id": "tt14322058:1:18",
         "title": "Brain Swap",
+        "released": "2022-05-25",
         "season": 1,
-        "episode": 18,
-        "number": 18,
-        "released": "2022-05-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/18/w780.jpg",
-        "moviedb_id": 3873791
+        "episode": 18
       },
       {
         "id": "tt14322058:1:19",
         "title": "Lights in the Sky",
+        "released": "2022-05-26",
         "season": 1,
-        "episode": 19,
-        "number": 19,
-        "released": "2022-05-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/19/w780.jpg",
-        "moviedb_id": 3873792
+        "episode": 19
       },
       {
         "id": "tt14322058:1:20",
         "title": "The Mystery of Raquel",
+        "released": "2022-05-27",
         "season": 1,
-        "episode": 20,
-        "number": 20,
-        "released": "2022-05-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/1/20/w780.jpg",
-        "moviedb_id": 3873793
+        "episode": 20
       },
       {
         "id": "tt14322058:2:1",
         "title": "Episode 1",
+        "released": "2023-09-25",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-09-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/1/w780.jpg",
-        "moviedb_id": 4915203
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:2",
         "title": "Episode 2",
+        "released": "2023-09-25",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-09-25T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/2/w780.jpg",
-        "moviedb_id": 4915204
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:3",
         "title": "Episode 3",
+        "released": "2023-09-26",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-09-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/3/w780.jpg",
-        "moviedb_id": 4915205
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:4",
         "title": "Episode 4",
+        "released": "2023-09-27",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-09-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/4/w780.jpg",
-        "moviedb_id": 4915206
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:5",
         "title": "Episode 5",
+        "released": "2023-09-28",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-09-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/5/w780.jpg",
-        "moviedb_id": 4915207
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:6",
         "title": "Episode 6",
+        "released": "2023-10-02",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-10-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/6/w780.jpg",
-        "moviedb_id": 4915208
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:7",
         "title": "Episode 7",
+        "released": "2023-10-03",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-10-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/7/w780.jpg",
-        "moviedb_id": 4915209
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:8",
         "title": "Episode 8",
+        "released": "2023-10-04",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-10-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/8/w780.jpg",
-        "moviedb_id": 4915210
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:9",
         "title": "Episode 9",
+        "released": "2023-10-05",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2023-10-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/9/w780.jpg",
-        "moviedb_id": 4915211
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:10",
         "title": "Episode 10",
+        "released": "2023-10-09",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2023-10-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/10/w780.jpg",
-        "moviedb_id": 4915212
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:11",
         "title": "Episode 11",
+        "released": "2023-10-10",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2023-10-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/11/w780.jpg",
-        "moviedb_id": 4915213
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:12",
         "title": "Episode 12",
+        "released": "2023-10-11",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2023-10-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/12/w780.jpg",
-        "moviedb_id": 4915214
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:13",
         "title": "Episode 13",
+        "released": "2023-10-12",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2023-10-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/13/w780.jpg",
-        "moviedb_id": 4915215
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:14",
         "title": "Episode 14",
+        "released": "2023-10-16",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2023-10-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/14/w780.jpg",
-        "moviedb_id": 4915216
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:15",
         "title": "Episode 15",
+        "released": "2023-10-17",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2023-10-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/15/w780.jpg",
-        "moviedb_id": 4915217
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:16",
         "title": "Episode 16",
+        "released": "2023-10-18",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2023-10-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/16/w780.jpg",
-        "moviedb_id": 4915218
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:17",
         "title": "Episode 17",
+        "released": "2023-10-19",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2023-10-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/17/w780.jpg",
-        "moviedb_id": 4915219
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:18",
         "title": "Episode 18",
+        "released": "2023-10-23",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2023-10-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/18/w780.jpg",
-        "moviedb_id": 4915220
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:19",
         "title": "Episode 19",
+        "released": "2023-10-24",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2023-10-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/19/w780.jpg",
-        "moviedb_id": 4915221
+        "runtime": 23
       },
       {
         "id": "tt14322058:2:20",
         "title": "Episode 20",
+        "released": "2023-10-25",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2023-10-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/2/20/w780.jpg",
-        "moviedb_id": 4915222
+        "runtime": 23
       },
       {
         "id": "tt14322058:3:1",
         "title": "Welcome Back Taylor",
+        "released": "2024-11-23",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2024-11-23T00:00:00.000Z",
-        "overview": "On the day of a coconut festival, Taylor returns from a trip only to find the entire festival's missing. The friends work together to figure out what's happened, and try to return everyone safely.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/1/w780.jpg",
-        "moviedb_id": 5788485
+        "overview": "On the day of a coconut festival, Taylor returns from a trip only to find the entire festival's missing. The friends work together to figure out what's happened, and try to return everyone safely."
       },
       {
         "id": "tt14322058:3:2",
         "title": "An Echo Must Return",
+        "released": "2024-11-23",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2024-11-23T00:00:01.000Z",
-        "overview": "The friends receive a message and discover echo caves where they're haunted by their voices. Inside is a unique water formation that will help them communicate with another dimension.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/2/w780.jpg",
-        "moviedb_id": 5788486
+        "overview": "The friends receive a message and discover echo caves where they're haunted by their voices. Inside is a unique water formation that will help them communicate with another dimension."
       },
       {
         "id": "tt14322058:3:3",
         "title": "The Hidden Crypt",
+        "released": "2024-11-24",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2024-11-24T00:00:00.000Z",
-        "overview": "The teens find Uncle Charlie's cassette tape about seeking a crystal in a Hidden Crypt - but the tape gets damaged before they hear the end. The group find the crypt, with its many challenging traps.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/3/w780.jpg",
-        "moviedb_id": 5788487
+        "overview": "The teens find Uncle Charlie's cassette tape about seeking a crystal in a Hidden Crypt - but the tape gets damaged before they hear the end. The group find the crypt, with its many challenging traps."
       },
       {
         "id": "tt14322058:3:4",
         "title": "Solstice Stone",
+        "released": "2024-11-24",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2024-11-24T00:00:01.000Z",
-        "overview": "The gang search for a witch's amulet that can lift the veil between worlds. But they don't expect the witch to follow them home and trap them in Lila's house. Lila worries they'll miss the Solstice.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/4/w780.jpg",
-        "moviedb_id": 5788488
+        "overview": "The gang search for a witch's amulet that can lift the veil between worlds. But they don't expect the witch to follow them home and trap them in Lila's house. Lila worries they'll miss the Solstice."
       },
       {
         "id": "tt14322058:3:5",
         "title": "The Portrait",
+        "released": "2024-11-30",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2024-11-30T00:00:00.000Z",
-        "overview": "Overwhelmed, Lila wishes for a simple life in front of a painting - only to get stuck inside it. The others find a strange boy in her place, whom they must convince to return to the painting.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/5/w780.jpg",
-        "moviedb_id": 5788489
+        "overview": "Overwhelmed, Lila wishes for a simple life in front of a painting - only to get stuck inside it. The others find a strange boy in her place, whom they must convince to return to the painting."
       },
       {
         "id": "tt14322058:3:6",
         "title": "Opposites Attract",
+        "released": "2024-11-30",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2024-11-30T00:00:01.000Z",
-        "overview": "On Rock Island Challenge day, Meesha's competitive cousin visits and signs up to race against her. Even worse, Meesha and Ellis get stuck together.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/6/w780.jpg",
-        "moviedb_id": 5788492
+        "overview": "On Rock Island Challenge day, Meesha's competitive cousin visits and signs up to race against her. Even worse, Meesha and Ellis get stuck together."
       },
       {
         "id": "tt14322058:3:7",
         "title": "Artificial Taylor",
+        "released": "2024-12-01",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2024-12-01T00:00:00.000Z",
-        "overview": "Lila is very sad on her own birthday, prompting Ellis to reveal his all-new AI creation to cheer her up.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/7/w780.jpg",
-        "moviedb_id": 6388241
+        "overview": "Lila is very sad on her own birthday, prompting Ellis to reveal his all-new AI creation to cheer her up."
       },
       {
         "id": "tt14322058:3:8",
         "title": "Sleepwalker",
+        "released": "2024-12-07",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2024-12-07T00:00:00.000Z",
-        "overview": "Lila wakes up on the edge of a cliff; worried about her extreme sleepwalking, Meesha follows Lila's latest sleeping expedition.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/8/w780.jpg",
-        "moviedb_id": 6388242
+        "overview": "Lila wakes up on the edge of a cliff; worried about her extreme sleepwalking, Meesha follows Lila's latest sleeping expedition."
       },
       {
         "id": "tt14322058:3:9",
         "title": "Lila's Listeners",
+        "released": "2024-12-08",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2024-12-08T00:00:00.000Z",
-        "overview": "Lila's keen to impress in her interview for Institute Teen Ambassador, then develops mind control powers and keeps accidentally causing chaos.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/9/w780.jpg",
-        "moviedb_id": 6388243
+        "overview": "Lila's keen to impress in her interview for Institute Teen Ambassador, then develops mind control powers and keeps accidentally causing chaos."
       },
       {
         "id": "tt14322058:3:10",
         "title": "The Truth Below",
+        "released": "2024-12-14",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2024-12-14T00:00:00.000Z",
-        "overview": "When the crew visits a contamination zone and finds a substance, they think it has incredible power and want to test its capacity to unlock a doorway to the other side.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/10/w780.jpg",
-        "moviedb_id": 6388244
+        "overview": "When the crew visits a contamination zone and finds a substance, they think it has incredible power and want to test its capacity to unlock a doorway to the other side."
       },
       {
         "id": "tt14322058:3:11",
         "title": "Ellis vs. Ellis",
+        "released": "2024-12-15",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2024-12-15T00:00:00.000Z",
-        "overview": "When Ellis wakes up with split personalities, his friends must wrangle his different sides to break into the Institute and retrieve something important he left behind.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/11/w780.jpg",
-        "moviedb_id": 6388245
+        "overview": "When Ellis wakes up with split personalities, his friends must wrangle his different sides to break into the Institute and retrieve something important he left behind."
       },
       {
         "id": "tt14322058:3:12",
         "title": "It's Electric",
+        "released": "2024-12-21",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2024-12-21T00:00:00.000Z",
-        "overview": "Nori's excited to take April Shon on a possible date but might have to cancel when he becomes electric -- those aren't the kind of sparks he wants between them.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/12/w780.jpg",
-        "moviedb_id": 6388246
+        "overview": "Nori's excited to take April Shon on a possible date but might have to cancel when he becomes electric -- those aren't the kind of sparks he wants between them."
       },
       {
         "id": "tt14322058:3:13",
         "title": "Who's Who",
+        "released": "2024-12-22",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2024-12-22T00:00:00.000Z",
-        "overview": "When a mysterious woman arrives from the mainland asking to speak with Taylor, the crew must use their instincts to protect each other and the Bermuda Queen.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/13/w780.jpg",
-        "moviedb_id": 6388247
+        "overview": "When a mysterious woman arrives from the mainland asking to speak with Taylor, the crew must use their instincts to protect each other and the Bermuda Queen."
       },
       {
         "id": "tt14322058:3:14",
         "title": "Tiny Troubles",
+        "released": "2024-12-28",
         "season": 3,
         "episode": 14,
-        "number": 14,
-        "released": "2024-12-28T00:00:00.000Z",
-        "overview": "The day of Meesha's students' karate competition, Nori tries an experiment and accidentally shrinks her; everyone rallies to get Meesha back to normal.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/14/w780.jpg",
-        "moviedb_id": 6388248
+        "overview": "The day of Meesha's students' karate competition, Nori tries an experiment and accidentally shrinks her; everyone rallies to get Meesha back to normal."
       },
       {
         "id": "tt14322058:3:15",
         "title": "Crystallized",
+        "released": "2024-12-29",
         "season": 3,
         "episode": 15,
-        "number": 15,
-        "released": "2024-12-29T00:00:00.000Z",
-        "overview": "The crew finds an ally crystallized in her home, but when they realize it's contagious, they're forced to cross the island for an ingredient to cure it.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/15/w780.jpg",
-        "moviedb_id": 6388249
+        "overview": "The crew finds an ally crystallized in her home, but when they realize it's contagious, they're forced to cross the island for an ingredient to cure it."
       },
       {
         "id": "tt14322058:3:16",
         "title": "Reflections",
+        "released": "2025-01-04",
         "season": 3,
         "episode": 16,
-        "number": 16,
-        "released": "2025-01-04T00:00:00.000Z",
-        "overview": "Nori feels guilty about lying to Silas about the island's mysteries; Silas returns from a shipwreck dive and gets trapped inside a mirror.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/16/w780.jpg",
-        "moviedb_id": 6388250
+        "overview": "Nori feels guilty about lying to Silas about the island's mysteries; Silas returns from a shipwreck dive and gets trapped inside a mirror."
       },
       {
         "id": "tt14322058:3:17",
         "title": "To Catch a Ghost",
+        "released": "2025-01-05",
         "season": 3,
         "episode": 17,
-        "number": 17,
-        "released": "2025-01-05T00:00:00.000Z",
-        "overview": "At the mine, workers see a ghostly hand coming out of the rock; the crew investigates, piecing together sightings from around the island to find a pattern.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/17/w780.jpg",
-        "moviedb_id": 6388251
+        "overview": "At the mine, workers see a ghostly hand coming out of the rock; the crew investigates, piecing together sightings from around the island to find a pattern."
       },
       {
         "id": "tt14322058:3:18",
         "title": "The Weeping Tree",
+        "released": "2025-01-11",
         "season": 3,
         "episode": 18,
-        "number": 18,
-        "released": "2025-01-11T00:00:00.000Z",
-        "overview": "Emily and Sunny ingest a sap that makes them act like their seven-year-old selves; Ellis tries to protect Emily from embarrassing herself at work.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/18/w780.jpg",
-        "moviedb_id": 6388252
+        "overview": "Emily and Sunny ingest a sap that makes them act like their seven-year-old selves; Ellis tries to protect Emily from embarrassing herself at work."
       },
       {
         "id": "tt14322058:3:19",
         "title": "Homecoming",
+        "released": "2025-01-12",
         "season": 3,
         "episode": 19,
-        "number": 19,
-        "released": "2025-01-12T00:00:00.000Z",
-        "overview": "With the island's growing environmental instability, the teens need to open a portal to restore balance.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/19/w780.jpg",
-        "moviedb_id": 6388253
+        "overview": "With the island's growing environmental instability, the teens need to open a portal to restore balance."
       },
       {
         "id": "tt14322058:3:20",
         "title": "That Sinking Feeling",
+        "released": "2025-01-18",
         "season": 3,
         "episode": 20,
-        "number": 20,
-        "released": "2025-01-18T00:00:00.000Z",
-        "overview": "As the island speeds towards environmental collapse, the teens need to fix things fast by executing the plan to end all plans -- an elaborate heist.",
-        "thumbnail": "https://episodes.metahub.space/tt14322058/3/20/w780.jpg",
-        "moviedb_id": 6388254
+        "overview": "As the island speeds towards environmental collapse, the teens need to fix things fast by executing the plan to end all plans -- an elaborate heist."
       }
     ]
   }

@@ -17,292 +17,546 @@
     "imdb": "tt11427284",
     "tmdb_id": "305861",
     "tvdb_id": "72755",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1965-10-02",
+        "episode_count": 20,
+        "poster_path": "/zJMRqOBT0mVsUWMmeLR4DHxb4qg.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1966-09-10",
+        "episode_count": 6,
+        "poster_path": "/zzNaKpTjq7DoBfU7gEvIJCsAku0.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 6695547,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "1965-10-02",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/q8GtvJTPXannv5lGTjJ1fBPJ9pa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712631,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "1965-10-09",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/kbDymwvY1YgWvSqVWrspPblvxx6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712634,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "1965-10-16",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": "/epXmn77fKiJ6HvgxcBfXTaL8W3K.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712636,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "1965-10-23",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": "/sU5qpq55sBwbGqyPNndIbT8x7hd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712638,
+        "name": "Goldilocks and the Four Bears",
+        "overview": "The Bear family decides to take a walk to let their breakfast cool. Meanwhile, a passing movie star named Goldy Looks gets a flat tire and finds the Bear's house while looking for help. She ends up eating their food and sleeping in their beds and she runs off when the Bears get home with an idea for a movie.",
+        "air_date": "1965-10-30",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": "/swpbPdzROuskdqgP9dojahkwHFW.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 7712639,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "1965-11-06",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/po3RM3UsgmISWz0QzBbcW9cKSsu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712642,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "1965-11-13",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": "/8rKJaW62QgF8F6C1d9Im3q1YTfF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712644,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "1965-11-20",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": "/qLyAqFoJbSdlzmb1ps2YCMKjLWd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712658,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "1965-11-27",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": "/xAYxQrOYGmZ5kV7BZTuOf8UqX6X.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712662,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": "1965-12-04",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 7,
+        "still_path": "/tnSN7OIpXfINojdj6A3WURcujPJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712664,
+        "name": "Episode 11",
+        "overview": "",
+        "air_date": "1965-12-11",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 7,
+        "still_path": "/dHMVaD9waP047AZl42ceuwAfaJu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712665,
+        "name": "Episode 12",
+        "overview": "",
+        "air_date": "1965-12-18",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 7,
+        "still_path": "/pxDbWjWNO5usPS2ahR3xah6BPsa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712667,
+        "name": "Episode 13",
+        "overview": "",
+        "air_date": "1965-12-25",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 7,
+        "still_path": "/qcAGU5EEFE89U08rpo6VFxAwlrQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712670,
+        "name": "Episode 14",
+        "overview": "",
+        "air_date": "1966-01-01",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 7,
+        "still_path": "/flwz0vJ7lzfrspBBgic0f90lSJx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712676,
+        "name": "Episode 15",
+        "overview": "",
+        "air_date": "1966-01-08",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7712678,
+        "name": "Episode 16",
+        "overview": "",
+        "air_date": "1966-01-15",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 7,
+        "still_path": "/3vDpETKhXdTJjYZ4hpLOVoMImgH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712679,
+        "name": "Episode 17",
+        "overview": "",
+        "air_date": "1966-01-22",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 7,
+        "still_path": "/znUrJ7QTd7ADo4WxulodcP5YKOu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712683,
+        "name": "Episode 18",
+        "overview": "",
+        "air_date": "1966-01-29",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 7,
+        "still_path": "/pvUF5lIDp7aczIxqDPmuzTAOwDJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712685,
+        "name": "Episode 19",
+        "overview": "",
+        "air_date": "1966-02-05",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 7,
+        "still_path": "/f1A8ZjLpI28judkG6gSgWt91seJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712687,
+        "name": "Episode 20",
+        "overview": "",
+        "air_date": "1966-02-12",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 7,
+        "still_path": "/gEKjZjBXZo4YAY3knYiIAQ8dqQa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712701,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "1966-09-10",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/ju5eyLOs6l8yXi8pjydL7YoaA4r.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712703,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "1966-09-17",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/pgTvCQ5zlpzYTaF7wC9uneBFc7R.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712706,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "1966-09-24",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": "/oDnhij0JbqSKMO3BZWtYmn715iX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712709,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "1966-10-01",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": "/r1u2tErXet5bw4KjMnJzykNhOOD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712712,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "1966-10-08",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": "/gnh8H0TrYf5IlSxZCg35vugSNcN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7712714,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "1966-10-15",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/bOlHS6IT3WUgT6mA5xJ4eYSWQRY.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt11427284:1:1",
         "title": "Episode 1",
+        "released": "1965-10-02",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1965-10-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/1/w780.jpg",
-        "moviedb_id": 6695547
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q8GtvJTPXannv5lGTjJ1fBPJ9pa.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:2",
         "title": "Episode 2",
+        "released": "1965-10-09",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1965-10-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/2/w780.jpg",
-        "moviedb_id": 7712631
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kbDymwvY1YgWvSqVWrspPblvxx6.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:3",
         "title": "Episode 3",
+        "released": "1965-10-16",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1965-10-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/3/w780.jpg",
-        "moviedb_id": 7712634
+        "thumbnail": "https://image.tmdb.org/t/p/w500/epXmn77fKiJ6HvgxcBfXTaL8W3K.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:4",
         "title": "Episode 4",
+        "released": "1965-10-23",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1965-10-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/4/w780.jpg",
-        "moviedb_id": 7712636
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sU5qpq55sBwbGqyPNndIbT8x7hd.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:5",
         "title": "Goldilocks and the Four Bears",
+        "released": "1965-10-30",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1965-10-30T00:00:00.000Z",
         "overview": "The Bear family decides to take a walk to let their breakfast cool. Meanwhile, a passing movie star named Goldy Looks gets a flat tire and finds the Bear's house while looking for help. She ends up eating their food and sleeping in their beds and she runs off when the Bears get home with an idea for a movie.",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/5/w780.jpg",
-        "moviedb_id": 7712638
+        "thumbnail": "https://image.tmdb.org/t/p/w500/swpbPdzROuskdqgP9dojahkwHFW.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:6",
         "title": "Episode 6",
+        "released": "1965-11-06",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1965-11-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/6/w780.jpg",
-        "moviedb_id": 7712639
+        "thumbnail": "https://image.tmdb.org/t/p/w500/po3RM3UsgmISWz0QzBbcW9cKSsu.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:7",
         "title": "Episode 7",
+        "released": "1965-11-13",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1965-11-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/7/w780.jpg",
-        "moviedb_id": 7712642
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8rKJaW62QgF8F6C1d9Im3q1YTfF.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:8",
         "title": "Episode 8",
+        "released": "1965-11-20",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1965-11-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/8/w780.jpg",
-        "moviedb_id": 7712644
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qLyAqFoJbSdlzmb1ps2YCMKjLWd.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:9",
         "title": "Episode 9",
+        "released": "1965-11-27",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1965-11-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/9/w780.jpg",
-        "moviedb_id": 7712658
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xAYxQrOYGmZ5kV7BZTuOf8UqX6X.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:10",
         "title": "Episode 10",
+        "released": "1965-12-04",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1965-12-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/10/w780.jpg",
-        "moviedb_id": 7712662
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tnSN7OIpXfINojdj6A3WURcujPJ.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:11",
         "title": "Episode 11",
+        "released": "1965-12-11",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1965-12-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/11/w780.jpg",
-        "moviedb_id": 7712664
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dHMVaD9waP047AZl42ceuwAfaJu.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:12",
         "title": "Episode 12",
+        "released": "1965-12-18",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1965-12-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/12/w780.jpg",
-        "moviedb_id": 7712665
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pxDbWjWNO5usPS2ahR3xah6BPsa.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:13",
         "title": "Episode 13",
+        "released": "1965-12-25",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1965-12-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/13/w780.jpg",
-        "moviedb_id": 7712667
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qcAGU5EEFE89U08rpo6VFxAwlrQ.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:14",
         "title": "Episode 14",
+        "released": "1966-01-01",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1966-01-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/14/w780.jpg",
-        "moviedb_id": 7712670
+        "thumbnail": "https://image.tmdb.org/t/p/w500/flwz0vJ7lzfrspBBgic0f90lSJx.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:15",
         "title": "Episode 15",
+        "released": "1966-01-08",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1966-01-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/15/w780.jpg",
-        "moviedb_id": 7712676
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:16",
         "title": "Episode 16",
+        "released": "1966-01-15",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1966-01-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/16/w780.jpg",
-        "moviedb_id": 7712678
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3vDpETKhXdTJjYZ4hpLOVoMImgH.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:17",
         "title": "Episode 17",
+        "released": "1966-01-22",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1966-01-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/17/w780.jpg",
-        "moviedb_id": 7712679
+        "thumbnail": "https://image.tmdb.org/t/p/w500/znUrJ7QTd7ADo4WxulodcP5YKOu.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:18",
         "title": "Episode 18",
+        "released": "1966-01-29",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "1966-01-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/18/w780.jpg",
-        "moviedb_id": 7712683
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pvUF5lIDp7aczIxqDPmuzTAOwDJ.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:19",
         "title": "Episode 19",
+        "released": "1966-02-05",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "1966-02-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/19/w780.jpg",
-        "moviedb_id": 7712685
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f1A8ZjLpI28judkG6gSgWt91seJ.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:1:20",
         "title": "Episode 20",
+        "released": "1966-02-12",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "1966-02-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/1/20/w780.jpg",
-        "moviedb_id": 7712687
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gEKjZjBXZo4YAY3knYiIAQ8dqQa.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:2:1",
         "title": "Episode 1",
+        "released": "1966-09-10",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1966-09-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/2/1/w780.jpg",
-        "moviedb_id": 7712701
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ju5eyLOs6l8yXi8pjydL7YoaA4r.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:2:2",
         "title": "Episode 2",
+        "released": "1966-09-17",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1966-09-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/2/2/w780.jpg",
-        "moviedb_id": 7712703
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pgTvCQ5zlpzYTaF7wC9uneBFc7R.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:2:3",
         "title": "Episode 3",
+        "released": "1966-09-24",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1966-09-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/2/3/w780.jpg",
-        "moviedb_id": 7712706
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oDnhij0JbqSKMO3BZWtYmn715iX.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:2:4",
         "title": "Episode 4",
+        "released": "1966-10-01",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1966-10-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/2/4/w780.jpg",
-        "moviedb_id": 7712709
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r1u2tErXet5bw4KjMnJzykNhOOD.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:2:5",
         "title": "Episode 5",
+        "released": "1966-10-08",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1966-10-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/2/5/w780.jpg",
-        "moviedb_id": 7712712
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gnh8H0TrYf5IlSxZCg35vugSNcN.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11427284:2:6",
         "title": "Episode 6",
+        "released": "1966-10-15",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1966-10-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11427284/2/6/w780.jpg",
-        "moviedb_id": 7712714
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bOlHS6IT3WUgT6mA5xJ4eYSWQRY.jpg",
+        "runtime": 7
       }
     ]
   }

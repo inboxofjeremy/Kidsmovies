@@ -18,655 +18,1289 @@
     "imdb": "tt11860336",
     "tmdb_id": "110317",
     "tvdb_id": "387341",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-09-22",
+        "episode_count": 10,
+        "poster_path": "/yo7pgAZF9DciIQprmrLLIuJiT7V.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2021-02-02",
+        "episode_count": 8,
+        "poster_path": "/wQHcMKeiNVvxfthfaya3JqS8v6B.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2021-04-13",
+        "episode_count": 8,
+        "poster_path": "/eZ6MCD9cErSMhFzdt6IRrcS3nXi.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2021-07-27",
+        "episode_count": 8,
+        "poster_path": "/aKABUkmbWqq2NVc1BV3AC4rWoaK.jpg"
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2021-10-12",
+        "episode_count": 8,
+        "poster_path": "/yo7pgAZF9DciIQprmrLLIuJiT7V.jpg"
+      },
+      {
+        "season_number": 6,
+        "name": "Season 6",
+        "overview": "",
+        "air_date": "2022-03-29",
+        "episode_count": 8,
+        "poster_path": "/AmFCLXUPkRiHZ4cbFOHiZ0fadgI.jpg"
+      },
+      {
+        "season_number": 7,
+        "name": "Season 7",
+        "overview": "",
+        "air_date": "2022-08-29",
+        "episode_count": 9,
+        "poster_path": "/5UCGONrXmzyrT2TiCfHkiDbjh73.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2434015,
+        "name": "Great Nate Chase",
+        "overview": "Farmer Faye is hauling the Popstar Piggies to their performance at the town fair. But she’ll need Freight Nate’s help to handle Corkscrew Curve safely!",
+        "air_date": "2020-09-22",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": "/sl2wr8s12iRdVwxJ1AxAHDZ1LXM.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2435318,
+        "name": "Super Nate",
+        "overview": "“Super Train” comics are everyone’s favorite, and only Nate can make sure the latest issue doesn’t arrive late for today's story time at School Station!",
+        "air_date": "2020-09-22",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 15,
+        "still_path": "/sPU0na4AGyzz6fzCbUcTbHYnUqt.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2435319,
+        "name": "Bat Cave Tunnel",
+        "overview": "Peoplemover Penny could use a friend or two to help overcome her fear of bats so she can get the kids to camp in time for s’mores at sunset!",
+        "air_date": "2020-09-22",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 14,
+        "still_path": "/9lo2bJWj0WEmzkCQyifsMiw1vfF.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2435320,
+        "name": "Liza Live",
+        "overview": "Will engineer Liza's sparkly drum set arrive safely for her spectacular concert at Central Square Station? Mechanic Milo is there to make it happen!",
+        "air_date": "2020-09-22",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 14,
+        "still_path": "/xCsGNVh0aApZCznoXGS2paLl8KK.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2435321,
+        "name": "How the Ball Bounces",
+        "overview": "Flicker delivers a batch of beach balls for his very first mission and learns that, even if he makes a mistake, he always has friends to help him out.",
+        "air_date": "2020-09-22",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 15,
+        "still_path": "/uOtPVcw98ot14RR8dBl4kjTWXS6.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2435322,
+        "name": "Toppling Tower",
+        "overview": "Build-it Brock is in charge of Central Square's new tower. All the trains have different design ideas, but pleasing them might be too much to handle!",
+        "air_date": "2020-09-22",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 14,
+        "still_path": "/njlKELir9MgTFlUcbsUaeNcQvTp.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2435323,
+        "name": "Pop Stars",
+        "overview": "Faye is packed full of Clay and May’s fluffy farm-fresh popcorn for movie night. She’ll just need to get away from the pesky geese who want some too!",
+        "air_date": "2020-09-22",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 14,
+        "still_path": "/zMMk4kI1ZrLAtilpiwICcVzH2W8.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2435324,
+        "name": "Donutty Day",
+        "overview": "Glazed, jelly, chocolate twist. Everyone has a favorite donut, but Tracksville just needs a giant one delivered to place atop its brand new donut shop.",
+        "air_date": "2020-09-22",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 15,
+        "still_path": "/mbRhDjcMplxD2MLhyZpwm6y9l1g.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2435325,
+        "name": "Let It Ride",
+        "overview": "Trackmaster Nico is scared of roller coasters. But he might actually learn to like them after helping haul pieces of track for Milo’s new thrill ride.",
+        "air_date": "2020-09-22",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 14,
+        "still_path": "/ue9RX36fTHKrmtFp0HTGSTKuk3T.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2435326,
+        "name": "Nate's Fright Night",
+        "overview": "A haunted Ghost Train comes for candy every Halloween, and Nate gets quite the fright when he thinks Flicker's first-class costume is the real deal!",
+        "air_date": "2020-09-22",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 14,
+        "still_path": "/lvLNAwTXHDHuv10zkO9xwQ4etX2.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2702407,
+        "name": "Chug-a-Love Day",
+        "overview": "Mandy Mail wants to deliver the Chug-a-Love Day cards to everyone in town all by herself. But she'll learn things are easier with help from a friend.",
+        "air_date": "2021-02-02",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": "/al1XP4TYGTVW3N0whhBLdAMeNBj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2702408,
+        "name": "Oink-a-Palooza",
+        "overview": "Will Tracksville's hottest music act, the Popstar Piggies, get to their show on time to reveal their latest dance track? Farmer Faye can save the day!",
+        "air_date": "2021-02-02",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 15,
+        "still_path": "/h7ZOTMsEHvZXJPHm4jhbb5XztCy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2702410,
+        "name": "The Treasure of King Toot",
+        "overview": "Build-It Brock and Nico find a secret map and follow the clues deep into Majestic Mountain to hunt for the golden train car of the legendary King Toot!",
+        "air_date": "2021-02-02",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 14,
+        "still_path": "/mVOoXtW26aMuvhW8qbaCGzlQs8m.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2702411,
+        "name": "Octopus Express",
+        "overview": "Farmer Faye must get to Beach Station on the double to bring a lost baby octopus back to his parents before all the water spills out from his tank!",
+        "air_date": "2021-02-02",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 14,
+        "still_path": "/87ZbyOnUfqdGj1bvj5QvlKeLbmQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2702415,
+        "name": "Get That Goat",
+        "overview": "Get ready for confetti — it's Goaty McGoat's birthday! But the town's favorite goat goes missing before his party, and Farmer Faye is out to find him.",
+        "air_date": "2021-02-02",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 14,
+        "still_path": "/5AvG6HDHfAejZvne6tHHsSC2HAM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2702418,
+        "name": "Milosaurus",
+        "overview": "Museum Station's latest addition is Nico's new dinosaur exhibit, and Mechanic Milo needs to pick up a giant T-rex bone before the grand opening.",
+        "air_date": "2021-02-02",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 14,
+        "still_path": "/1jqhlZxfgpwYD5c9EmqWhnyZY2E.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2702419,
+        "name": "Brock's Beam Scheme",
+        "overview": "Build-It Brock must use his skills to fix a fiasco when a bridge breaks while Peoplemover Penny is shuttling kids to a school show-and-tell day.",
+        "air_date": "2021-02-02",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 14,
+        "still_path": "/r3pnw5jxLq5qyV7KnMDY5Ttfy6v.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2702420,
+        "name": "Balloon Hullabaloo",
+        "overview": "Flicker finally gets a mega mission for himself. But will the jumbo-sized balloons he needs to deliver be too big of a task for the tiny train?",
+        "air_date": "2021-02-02",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 14,
+        "still_path": "/y488ivbxjjxwHQzKbpncCwZKDjU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2875712,
+        "name": "Rocket & Roll",
+        "overview": "Milo has two big repairs to fix in just one day! Will getting a rocket booster make him finish his tasks faster or just spark more trouble?",
+        "air_date": "2021-04-13",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": "/1cT1rZe84fCBaQtoX3ZEMaPqjZ3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2875713,
+        "name": "Freight Nate's Achoo-choo",
+        "overview": "Clay and May need more salt and pepper for their yummy chili, but Nate will have to stop sneezing to make the delivery in time for the town picnic.",
+        "air_date": "2021-04-13",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 15,
+        "still_path": "/6TU4vD2KUNWecwHpGVLYhsZIDnL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2875714,
+        "name": "Knight Time",
+        "overview": "Nate and Nico chase after Museum Station’s newly polished suit of armor after some cheese-hungry critters use it to try to catch their next snack.",
+        "air_date": "2021-04-13",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 14,
+        "still_path": "/9UCNSL7De14YyTBHYD3u9ikqOjS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2875716,
+        "name": "Offline Zipline",
+        "overview": "Flicker is finally big enough to ride Camp Itchiknee’s zipline! But when he gets stuck in midair, Milo must make his way over to rescue him.",
+        "air_date": "2021-04-13",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 14,
+        "still_path": "/1qWtMmVdxJR9j1AYTxOhG0ms8lL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2875717,
+        "name": "Delivery Dilemma",
+        "overview": "Pogo sticks at the farm? Animal feed at school recess? With their deliveries swapped, Red and Faye try their best to fix the mix-up fast!",
+        "air_date": "2021-04-13",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 15,
+        "still_path": "/aB32gzwburlJXEhe52wZgVRZsh9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2875718,
+        "name": "Sticky Situation",
+        "overview": "Nate and Nico try their best to avoid making a mess on the tracks while they deliver barrels of gooey maple syrup to the town’s pancake party.",
+        "air_date": "2021-04-13",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 14,
+        "still_path": "/hFRKVLUg125sWZRLIvwDLahOJ1K.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2875719,
+        "name": "Nate's Crushing It",
+        "overview": "With the help of Nate’s crusher car, Penny must haul a big block of ice to the beach so that everyone can beat the heat with some snow cones!",
+        "air_date": "2021-04-13",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 14,
+        "still_path": "/arJjk0CL9Er1Aq1HeYni4zIWTyn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2875720,
+        "name": "Mystery of the Missing Wood",
+        "overview": "Something has been chomping off pieces of wood from the train tracks all around town! Milo and Nico will have to play detective to catch the culprit.",
+        "air_date": "2021-04-13",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 14,
+        "still_path": "/8LlvVgf8IEeR2NhiII603OuABhd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3094718,
+        "name": "Knight Knight Dragon",
+        "overview": "Nate and Nico keep a dragon delivery from flying away while heading to Camp Itchiknee.",
+        "air_date": "2021-07-27",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/AfloIQNgVaYs2U64Z02S1cmRe66.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3094719,
+        "name": "Bubble Trouble",
+        "overview": "Milo's bubble machine blows some trouble toward the beach.",
+        "air_date": "2021-07-27",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": "/5UhHBYlOWcucQth8iNopPySzoiX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3094720,
+        "name": "The Piggies Rock the House",
+        "overview": "Red makes sure a bounce house doesn't burst while the Popstar Piggies are on board.",
+        "air_date": "2021-07-27",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": "/xivnHP394Y7sJaIyCuPLeP8FltG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3094721,
+        "name": "Big Bart's Wild Ride",
+        "overview": "Nate tries to tame a jumpy bull on a noisy journey to the farm.",
+        "air_date": "2021-07-27",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": "/wBmc6AiO8Ae9WcwDV4OqsnMMdLF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3094722,
+        "name": "Volcano Kablamo",
+        "overview": "Can Nate get a giant volcano to the science fair before it explodes?",
+        "air_date": "2021-07-27",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3094723,
+        "name": "Brock's Rock-in Penguins",
+        "overview": "Brock digs up a strange, glowing rock — and playful penguins hop on for a ride!",
+        "air_date": "2021-07-27",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3094724,
+        "name": "Clank!",
+        "overview": "Nico's massive magnet gets Milo stuck to a metal bridge.",
+        "air_date": "2021-07-27",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": "/oZBzBKRtpnF8yNnW3HWLlwti93Q.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3094725,
+        "name": "Milo Reaches for the Stars",
+        "overview": "Milo must deliver a big telescope so that everyone can see a rare comet light up the night.",
+        "air_date": "2021-07-27",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3274480,
+        "name": "Sheriff Red",
+        "overview": "Red helps Mandy after she tries to deliver the Great Golden Stagecoach all by herself.",
+        "air_date": "2021-10-12",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/nfqHH9UdNz0L91qwky558bCkZOD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3278685,
+        "name": "Pizza Day",
+        "overview": "Flicker's in a hurry to pass out pizzas before they get cold.",
+        "air_date": "2021-10-19",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": "/whoLsRocEIlpHzKywbG5YubD8bZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3278686,
+        "name": "The Domino Effect",
+        "overview": "Milo and Nico pick up giant dominoes to make a super long line of them to tip over!",
+        "air_date": "2021-10-26",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": "/p0bQJwgkB1fOnF0lt4EMPAGLBun.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3278687,
+        "name": "Quack Express",
+        "overview": "Faye lassos an oversized rubber ducky for Tiny the whale.",
+        "air_date": "2021-11-02",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": "/nUSXVd1vxvTg7vzsgl3k9G9yN0l.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3310914,
+        "name": "A Mighty Windmill",
+        "overview": "Nate hauls a huge windmill to power the lights at Farm Station’s sleepover.",
+        "air_date": "2021-10-12",
+        "season_number": 5,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": "/a8jZ92L0NEkxcjpnm1xHWAWDkPg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3310915,
+        "name": "Robot on the Run",
+        "overview": "The entire Mighty Express fleet tries to catch up to a runaway toy robot.",
+        "air_date": "2021-10-12",
+        "season_number": 5,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3310916,
+        "name": "Dog house Delivery",
+        "overview": "Flicker is in charge of picking up Diesel's new deluxe dog house.",
+        "air_date": "2021-10-12",
+        "season_number": 5,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": "/NmoQthalqPPLvMLRa3KsxTgYW2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3310918,
+        "name": "Monkey Wrench",
+        "overview": "Faye must find a mischievous monkey and deliver it back home to the jungle.",
+        "air_date": "2021-10-12",
+        "season_number": 5,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3529193,
+        "name": "Mighty Milo",
+        "overview": "",
+        "air_date": "2022-03-29",
+        "season_number": 6,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/h3GryBBZughjguFChc089B8gPA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3626945,
+        "name": "Sing Out Proud",
+        "overview": "",
+        "air_date": "2022-03-29",
+        "season_number": 6,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": "/c0pTUoZNaVlc5DHVVdr0I90EvkQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3626946,
+        "name": "Piñata Express",
+        "overview": "",
+        "air_date": "2022-03-29",
+        "season_number": 6,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": "/h2o9pdF1rKmHCc9u0OcnwH2KQyN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3626947,
+        "name": "Tomato Sauce Trouble",
+        "overview": "",
+        "air_date": "2022-03-29",
+        "season_number": 6,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": "/gt6XW2cigcnh9PFqBAgDiMhIpB1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3920221,
+        "name": "Bear-y Special Picnic",
+        "overview": "",
+        "air_date": "2022-03-29",
+        "season_number": 6,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": "/rjLKVWsS5qQ3CyL9y590Zit3NoG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3920222,
+        "name": "Gimme a Lift",
+        "overview": "",
+        "air_date": "2022-03-29",
+        "season_number": 6,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3920223,
+        "name": "Can Do!",
+        "overview": "",
+        "air_date": "2022-03-29",
+        "season_number": 6,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": "/ie7bCkyWdBPDsREM1iuh5xy6GOt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3920224,
+        "name": "Skunked",
+        "overview": "",
+        "air_date": "2022-03-29",
+        "season_number": 6,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3921137,
+        "name": "Mighty Express: Pirate Trains Ahoy!",
+        "overview": "While delivering a pirate ship to Museum Station, the Mighty Express finds a treasure map that leads to a legendary train pirate's secret cave.",
+        "air_date": "2022-08-29",
+        "season_number": 7,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": "/hVfhGfdJpAEnauyZMRYWOf7W41B.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3921138,
+        "name": "Nate's Castle Hassle",
+        "overview": "Nate's on the way to the medieval festival, but Stella and Ricky have other plans.",
+        "air_date": "2022-08-29",
+        "season_number": 7,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": "/nI10rRjeDiFFwi7YLEIEVIEn0Aa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3921139,
+        "name": "Tub Time",
+        "overview": "Faye must deliver a big enough tub for Bart the bull's bath.",
+        "air_date": "2022-08-29",
+        "season_number": 7,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": "/3KLtBNKfOOWqQ99D3qmtNQ4CEib.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3921140,
+        "name": "The Great Hubcap Heist",
+        "overview": "Mandy's determined to get Flicker new hubcaps to thank him for being a pal.",
+        "air_date": "2022-08-29",
+        "season_number": 7,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": "/y58gKg9ap9BBex9qvguOFptCi4h.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3921141,
+        "name": "Pied Piper Brock",
+        "overview": "All of the farm animals follow Brock while he hauls Dusty's new alphorn.",
+        "air_date": "2022-08-29",
+        "season_number": 7,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": "/jmgjvUY5oAqSo8shKSXqK3tFzkx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3921142,
+        "name": "Red's Green Thumb",
+        "overview": "Red needs to be extra safe and careful while delivering fast-growing seeds for the farm.",
+        "air_date": "2022-08-29",
+        "season_number": 7,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": "/ol3U23YNS7pPvqcQDovQ9QLG9sb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3923941,
+        "name": "Painting Pandemonium",
+        "overview": "Clay and May's messy barn needs a fresh coat of paint.",
+        "air_date": "2022-08-29",
+        "season_number": 7,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3923942,
+        "name": "Short Tracks (1)",
+        "overview": "Nate shows Max his favorite place in Tracksville. Penny has fun with the kids at summer camp. Red heads to School Station for a safety inspection.",
+        "air_date": "2022-08-29",
+        "season_number": 7,
+        "episode_number": 8,
+        "runtime": 44,
+        "still_path": "/vi7rdBNDZG7roZ71Lbu7DiqZVtx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3923943,
+        "name": "Short Tracks (2)",
+        "overview": "Mandy tries to hide from Diesel the dog. Flicker's excited to see his first meteor shower. The trains show off all the cool tricks they can do.",
+        "air_date": "2022-08-29",
+        "season_number": 7,
+        "episode_number": 9,
+        "runtime": 44,
+        "still_path": "/jAJjCGv53DqRgUwJVUmfZ9YwEiq.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt11860336:1:1",
         "title": "Great Nate Chase",
+        "released": "2020-09-22",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-09-22T00:00:00.000Z",
         "overview": "Farmer Faye is hauling the Popstar Piggies to their performance at the town fair. But she’ll need Freight Nate’s help to handle Corkscrew Curve safely!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/1/1/w780.jpg",
-        "moviedb_id": 2434015
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sl2wr8s12iRdVwxJ1AxAHDZ1LXM.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:1:2",
         "title": "Super Nate",
+        "released": "2020-09-22",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-09-22T00:00:01.000Z",
         "overview": "“Super Train” comics are everyone’s favorite, and only Nate can make sure the latest issue doesn’t arrive late for today's story time at School Station!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/1/2/w780.jpg",
-        "moviedb_id": 2435318
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sPU0na4AGyzz6fzCbUcTbHYnUqt.jpg",
+        "runtime": 15
       },
       {
         "id": "tt11860336:1:3",
         "title": "Bat Cave Tunnel",
+        "released": "2020-09-22",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-09-22T00:00:02.000Z",
         "overview": "Peoplemover Penny could use a friend or two to help overcome her fear of bats so she can get the kids to camp in time for s’mores at sunset!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/1/3/w780.jpg",
-        "moviedb_id": 2435319
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9lo2bJWj0WEmzkCQyifsMiw1vfF.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:1:4",
         "title": "Liza Live",
+        "released": "2020-09-22",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-09-22T00:00:03.000Z",
         "overview": "Will engineer Liza's sparkly drum set arrive safely for her spectacular concert at Central Square Station? Mechanic Milo is there to make it happen!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/1/4/w780.jpg",
-        "moviedb_id": 2435320
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xCsGNVh0aApZCznoXGS2paLl8KK.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:1:5",
         "title": "How the Ball Bounces",
+        "released": "2020-09-22",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-09-22T00:00:04.000Z",
         "overview": "Flicker delivers a batch of beach balls for his very first mission and learns that, even if he makes a mistake, he always has friends to help him out.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/1/5/w780.jpg",
-        "moviedb_id": 2435321
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uOtPVcw98ot14RR8dBl4kjTWXS6.jpg",
+        "runtime": 15
       },
       {
         "id": "tt11860336:1:6",
         "title": "Toppling Tower",
+        "released": "2020-09-22",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-09-22T00:00:05.000Z",
         "overview": "Build-it Brock is in charge of Central Square's new tower. All the trains have different design ideas, but pleasing them might be too much to handle!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/1/6/w780.jpg",
-        "moviedb_id": 2435322
+        "thumbnail": "https://image.tmdb.org/t/p/w500/njlKELir9MgTFlUcbsUaeNcQvTp.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:1:7",
         "title": "Pop Stars",
+        "released": "2020-09-22",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-09-22T00:00:06.000Z",
         "overview": "Faye is packed full of Clay and May’s fluffy farm-fresh popcorn for movie night. She’ll just need to get away from the pesky geese who want some too!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/1/7/w780.jpg",
-        "moviedb_id": 2435323
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zMMk4kI1ZrLAtilpiwICcVzH2W8.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:1:8",
         "title": "Donutty Day",
+        "released": "2020-09-22",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-09-22T00:00:07.000Z",
         "overview": "Glazed, jelly, chocolate twist. Everyone has a favorite donut, but Tracksville just needs a giant one delivered to place atop its brand new donut shop.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/1/8/w780.jpg",
-        "moviedb_id": 2435324
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mbRhDjcMplxD2MLhyZpwm6y9l1g.jpg",
+        "runtime": 15
       },
       {
         "id": "tt11860336:1:9",
         "title": "Let It Ride",
+        "released": "2020-09-22",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2020-09-22T00:00:08.000Z",
         "overview": "Trackmaster Nico is scared of roller coasters. But he might actually learn to like them after helping haul pieces of track for Milo’s new thrill ride.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/1/9/w780.jpg",
-        "moviedb_id": 2435325
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ue9RX36fTHKrmtFp0HTGSTKuk3T.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:1:10",
         "title": "Nate's Fright Night",
+        "released": "2020-09-22",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2020-09-22T00:00:09.000Z",
         "overview": "A haunted Ghost Train comes for candy every Halloween, and Nate gets quite the fright when he thinks Flicker's first-class costume is the real deal!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/1/10/w780.jpg",
-        "moviedb_id": 2435326
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lvLNAwTXHDHuv10zkO9xwQ4etX2.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:2:1",
         "title": "Chug-a-Love Day",
+        "released": "2021-02-02",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2021-02-02T00:00:00.000Z",
         "overview": "Mandy Mail wants to deliver the Chug-a-Love Day cards to everyone in town all by herself. But she'll learn things are easier with help from a friend.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/2/1/w780.jpg",
-        "moviedb_id": 2702407
+        "thumbnail": "https://image.tmdb.org/t/p/w500/al1XP4TYGTVW3N0whhBLdAMeNBj.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:2:2",
         "title": "Oink-a-Palooza",
+        "released": "2021-02-02",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2021-02-02T00:00:01.000Z",
         "overview": "Will Tracksville's hottest music act, the Popstar Piggies, get to their show on time to reveal their latest dance track? Farmer Faye can save the day!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/2/2/w780.jpg",
-        "moviedb_id": 2702408
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h7ZOTMsEHvZXJPHm4jhbb5XztCy.jpg",
+        "runtime": 15
       },
       {
         "id": "tt11860336:2:3",
         "title": "The Treasure of King Toot",
+        "released": "2021-02-02",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2021-02-02T00:00:02.000Z",
         "overview": "Build-It Brock and Nico find a secret map and follow the clues deep into Majestic Mountain to hunt for the golden train car of the legendary King Toot!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/2/3/w780.jpg",
-        "moviedb_id": 2702410
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mVOoXtW26aMuvhW8qbaCGzlQs8m.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:2:4",
         "title": "Octopus Express",
+        "released": "2021-02-02",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2021-02-02T00:00:03.000Z",
         "overview": "Farmer Faye must get to Beach Station on the double to bring a lost baby octopus back to his parents before all the water spills out from his tank!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/2/4/w780.jpg",
-        "moviedb_id": 2702411
+        "thumbnail": "https://image.tmdb.org/t/p/w500/87ZbyOnUfqdGj1bvj5QvlKeLbmQ.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:2:5",
         "title": "Get That Goat",
+        "released": "2021-02-02",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2021-02-02T00:00:04.000Z",
         "overview": "Get ready for confetti — it's Goaty McGoat's birthday! But the town's favorite goat goes missing before his party, and Farmer Faye is out to find him.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/2/5/w780.jpg",
-        "moviedb_id": 2702415
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5AvG6HDHfAejZvne6tHHsSC2HAM.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:2:6",
         "title": "Milosaurus",
+        "released": "2021-02-02",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2021-02-02T00:00:05.000Z",
         "overview": "Museum Station's latest addition is Nico's new dinosaur exhibit, and Mechanic Milo needs to pick up a giant T-rex bone before the grand opening.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/2/6/w780.jpg",
-        "moviedb_id": 2702418
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1jqhlZxfgpwYD5c9EmqWhnyZY2E.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:2:7",
         "title": "Brock's Beam Scheme",
+        "released": "2021-02-02",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2021-02-02T00:00:06.000Z",
         "overview": "Build-It Brock must use his skills to fix a fiasco when a bridge breaks while Peoplemover Penny is shuttling kids to a school show-and-tell day.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/2/7/w780.jpg",
-        "moviedb_id": 2702419
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r3pnw5jxLq5qyV7KnMDY5Ttfy6v.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:2:8",
         "title": "Balloon Hullabaloo",
+        "released": "2021-02-02",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2021-02-02T00:00:07.000Z",
         "overview": "Flicker finally gets a mega mission for himself. But will the jumbo-sized balloons he needs to deliver be too big of a task for the tiny train?",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/2/8/w780.jpg",
-        "moviedb_id": 2702420
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y488ivbxjjxwHQzKbpncCwZKDjU.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:3:1",
         "title": "Rocket & Roll",
+        "released": "2021-04-13",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2021-04-13T00:00:00.000Z",
         "overview": "Milo has two big repairs to fix in just one day! Will getting a rocket booster make him finish his tasks faster or just spark more trouble?",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/3/1/w780.jpg",
-        "moviedb_id": 2875712
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1cT1rZe84fCBaQtoX3ZEMaPqjZ3.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:3:2",
         "title": "Freight Nate's Achoo-choo",
+        "released": "2021-04-13",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2021-04-13T00:00:01.000Z",
         "overview": "Clay and May need more salt and pepper for their yummy chili, but Nate will have to stop sneezing to make the delivery in time for the town picnic.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/3/2/w780.jpg",
-        "moviedb_id": 2875713
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6TU4vD2KUNWecwHpGVLYhsZIDnL.jpg",
+        "runtime": 15
       },
       {
         "id": "tt11860336:3:3",
         "title": "Knight Time",
+        "released": "2021-04-13",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2021-04-13T00:00:02.000Z",
         "overview": "Nate and Nico chase after Museum Station’s newly polished suit of armor after some cheese-hungry critters use it to try to catch their next snack.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/3/3/w780.jpg",
-        "moviedb_id": 2875714
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9UCNSL7De14YyTBHYD3u9ikqOjS.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:3:4",
         "title": "Offline Zipline",
+        "released": "2021-04-13",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2021-04-13T00:00:03.000Z",
         "overview": "Flicker is finally big enough to ride Camp Itchiknee’s zipline! But when he gets stuck in midair, Milo must make his way over to rescue him.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/3/4/w780.jpg",
-        "moviedb_id": 2875716
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1qWtMmVdxJR9j1AYTxOhG0ms8lL.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:3:5",
         "title": "Delivery Dilemma",
+        "released": "2021-04-13",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2021-04-13T00:00:04.000Z",
         "overview": "Pogo sticks at the farm? Animal feed at school recess? With their deliveries swapped, Red and Faye try their best to fix the mix-up fast!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/3/5/w780.jpg",
-        "moviedb_id": 2875717
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aB32gzwburlJXEhe52wZgVRZsh9.jpg",
+        "runtime": 15
       },
       {
         "id": "tt11860336:3:6",
         "title": "Sticky Situation",
+        "released": "2021-04-13",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2021-04-13T00:00:05.000Z",
         "overview": "Nate and Nico try their best to avoid making a mess on the tracks while they deliver barrels of gooey maple syrup to the town’s pancake party.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/3/6/w780.jpg",
-        "moviedb_id": 2875718
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hFRKVLUg125sWZRLIvwDLahOJ1K.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:3:7",
         "title": "Nate's Crushing It",
+        "released": "2021-04-13",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2021-04-13T00:00:06.000Z",
         "overview": "With the help of Nate’s crusher car, Penny must haul a big block of ice to the beach so that everyone can beat the heat with some snow cones!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/3/7/w780.jpg",
-        "moviedb_id": 2875719
+        "thumbnail": "https://image.tmdb.org/t/p/w500/arJjk0CL9Er1Aq1HeYni4zIWTyn.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:3:8",
         "title": "Mystery of the Missing Wood",
+        "released": "2021-04-13",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2021-04-13T00:00:07.000Z",
         "overview": "Something has been chomping off pieces of wood from the train tracks all around town! Milo and Nico will have to play detective to catch the culprit.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/3/8/w780.jpg",
-        "moviedb_id": 2875720
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8LlvVgf8IEeR2NhiII603OuABhd.jpg",
+        "runtime": 14
       },
       {
         "id": "tt11860336:4:1",
         "title": "Knight Knight Dragon",
+        "released": "2021-07-27",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2021-07-27T00:00:00.000Z",
         "overview": "Nate and Nico keep a dragon delivery from flying away while heading to Camp Itchiknee.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/4/1/w780.jpg",
-        "moviedb_id": 3094718
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AfloIQNgVaYs2U64Z02S1cmRe66.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:4:2",
         "title": "Bubble Trouble",
+        "released": "2021-07-27",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2021-07-27T00:00:01.000Z",
         "overview": "Milo's bubble machine blows some trouble toward the beach.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/4/2/w780.jpg",
-        "moviedb_id": 3094719
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5UhHBYlOWcucQth8iNopPySzoiX.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:4:3",
         "title": "The Piggies Rock the House",
+        "released": "2021-07-27",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2021-07-27T00:00:02.000Z",
         "overview": "Red makes sure a bounce house doesn't burst while the Popstar Piggies are on board.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/4/3/w780.jpg",
-        "moviedb_id": 3094720
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xivnHP394Y7sJaIyCuPLeP8FltG.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:4:4",
         "title": "Big Bart's Wild Ride",
+        "released": "2021-07-27",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2021-07-27T00:00:03.000Z",
         "overview": "Nate tries to tame a jumpy bull on a noisy journey to the farm.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/4/4/w780.jpg",
-        "moviedb_id": 3094721
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wBmc6AiO8Ae9WcwDV4OqsnMMdLF.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:4:5",
         "title": "Volcano Kablamo",
+        "released": "2021-07-27",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2021-07-27T00:00:04.000Z",
         "overview": "Can Nate get a giant volcano to the science fair before it explodes?",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/4/5/w780.jpg",
-        "moviedb_id": 3094722
+        "runtime": 13
       },
       {
         "id": "tt11860336:4:6",
         "title": "Brock's Rock-in Penguins",
+        "released": "2021-07-27",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2021-07-27T00:00:05.000Z",
         "overview": "Brock digs up a strange, glowing rock — and playful penguins hop on for a ride!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/4/6/w780.jpg",
-        "moviedb_id": 3094723
+        "runtime": 13
       },
       {
         "id": "tt11860336:4:7",
         "title": "Clank!",
+        "released": "2021-07-27",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2021-07-27T00:00:06.000Z",
         "overview": "Nico's massive magnet gets Milo stuck to a metal bridge.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/4/7/w780.jpg",
-        "moviedb_id": 3094724
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oZBzBKRtpnF8yNnW3HWLlwti93Q.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:4:8",
         "title": "Milo Reaches for the Stars",
+        "released": "2021-07-27",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2021-07-27T00:00:07.000Z",
         "overview": "Milo must deliver a big telescope so that everyone can see a rare comet light up the night.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/4/8/w780.jpg",
-        "moviedb_id": 3094725
+        "runtime": 13
       },
       {
         "id": "tt11860336:5:1",
         "title": "Sheriff Red",
+        "released": "2021-10-12",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2021-10-12T00:00:00.000Z",
         "overview": "Red helps Mandy after she tries to deliver the Great Golden Stagecoach all by herself.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/5/1/w780.jpg",
-        "moviedb_id": 3274480
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nfqHH9UdNz0L91qwky558bCkZOD.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:5:2",
         "title": "Pizza Day",
+        "released": "2021-10-19",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "2021-10-19T00:00:00.000Z",
         "overview": "Flicker's in a hurry to pass out pizzas before they get cold.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/5/2/w780.jpg",
-        "moviedb_id": 3278685
+        "thumbnail": "https://image.tmdb.org/t/p/w500/whoLsRocEIlpHzKywbG5YubD8bZ.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:5:3",
         "title": "The Domino Effect",
+        "released": "2021-10-26",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "2021-10-26T00:00:00.000Z",
         "overview": "Milo and Nico pick up giant dominoes to make a super long line of them to tip over!",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/5/3/w780.jpg",
-        "moviedb_id": 3278686
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p0bQJwgkB1fOnF0lt4EMPAGLBun.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:5:4",
         "title": "Quack Express",
+        "released": "2021-11-02",
         "season": 5,
         "episode": 4,
-        "number": 4,
-        "released": "2021-11-02T00:00:00.000Z",
         "overview": "Faye lassos an oversized rubber ducky for Tiny the whale.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/5/4/w780.jpg",
-        "moviedb_id": 3278687
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nUSXVd1vxvTg7vzsgl3k9G9yN0l.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:5:5",
         "title": "A Mighty Windmill",
+        "released": "2021-10-12",
         "season": 5,
         "episode": 5,
-        "number": 5,
-        "released": "2021-11-02T00:00:01.000Z",
         "overview": "Nate hauls a huge windmill to power the lights at Farm Station’s sleepover.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/5/5/w780.jpg",
-        "moviedb_id": 3310914
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a8jZ92L0NEkxcjpnm1xHWAWDkPg.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:5:6",
         "title": "Robot on the Run",
+        "released": "2021-10-12",
         "season": 5,
         "episode": 6,
-        "number": 6,
-        "released": "2021-11-02T00:00:02.000Z",
         "overview": "The entire Mighty Express fleet tries to catch up to a runaway toy robot.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/5/6/w780.jpg",
-        "moviedb_id": 3310915
+        "runtime": 13
       },
       {
         "id": "tt11860336:5:7",
         "title": "Dog house Delivery",
+        "released": "2021-10-12",
         "season": 5,
         "episode": 7,
-        "number": 7,
-        "released": "2021-11-02T00:00:03.000Z",
         "overview": "Flicker is in charge of picking up Diesel's new deluxe dog house.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/5/7/w780.jpg",
-        "moviedb_id": 3310916
+        "thumbnail": "https://image.tmdb.org/t/p/w500/NmoQthalqPPLvMLRa3KsxTgYW2.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:5:8",
         "title": "Monkey Wrench",
+        "released": "2021-10-12",
         "season": 5,
         "episode": 8,
-        "number": 8,
-        "released": "2021-11-02T00:00:04.000Z",
         "overview": "Faye must find a mischievous monkey and deliver it back home to the jungle.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/5/8/w780.jpg",
-        "moviedb_id": 3310918
+        "runtime": 13
       },
       {
         "id": "tt11860336:6:1",
         "title": "Mighty Milo",
+        "released": "2022-03-29",
         "season": 6,
         "episode": 1,
-        "number": 1,
-        "released": "2022-03-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/6/1/w780.jpg",
-        "moviedb_id": 3529193
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h3GryBBZughjguFChc089B8gPA.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:6:2",
         "title": "Sing Out Proud",
+        "released": "2022-03-29",
         "season": 6,
         "episode": 2,
-        "number": 2,
-        "released": "2022-03-29T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/6/2/w780.jpg",
-        "moviedb_id": 3626945
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c0pTUoZNaVlc5DHVVdr0I90EvkQ.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:6:3",
         "title": "Piñata Express",
+        "released": "2022-03-29",
         "season": 6,
         "episode": 3,
-        "number": 3,
-        "released": "2022-03-29T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/6/3/w780.jpg",
-        "moviedb_id": 3626946
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h2o9pdF1rKmHCc9u0OcnwH2KQyN.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:6:4",
         "title": "Tomato Sauce Trouble",
+        "released": "2022-03-29",
         "season": 6,
         "episode": 4,
-        "number": 4,
-        "released": "2022-03-29T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/6/4/w780.jpg",
-        "moviedb_id": 3626947
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gt6XW2cigcnh9PFqBAgDiMhIpB1.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:6:5",
         "title": "Bear-y Special Picnic",
+        "released": "2022-03-29",
         "season": 6,
         "episode": 5,
-        "number": 5,
-        "released": "2022-03-29T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/6/5/w780.jpg",
-        "moviedb_id": 3920221
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rjLKVWsS5qQ3CyL9y590Zit3NoG.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:6:6",
         "title": "Gimme a Lift",
+        "released": "2022-03-29",
         "season": 6,
         "episode": 6,
-        "number": 6,
-        "released": "2022-03-29T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/6/6/w780.jpg",
-        "moviedb_id": 3920222
+        "runtime": 13
       },
       {
         "id": "tt11860336:6:7",
         "title": "Can Do!",
+        "released": "2022-03-29",
         "season": 6,
         "episode": 7,
-        "number": 7,
-        "released": "2022-03-29T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/6/7/w780.jpg",
-        "moviedb_id": 3920223
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ie7bCkyWdBPDsREM1iuh5xy6GOt.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:6:8",
         "title": "Skunked",
+        "released": "2022-03-29",
         "season": 6,
         "episode": 8,
-        "number": 8,
-        "released": "2022-03-29T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/6/8/w780.jpg",
-        "moviedb_id": 3920224
+        "runtime": 13
       },
       {
         "id": "tt11860336:7:1",
         "title": "Mighty Express: Pirate Trains Ahoy!",
+        "released": "2022-08-29",
         "season": 7,
         "episode": 1,
-        "number": 1,
-        "released": "2022-08-29T00:00:00.000Z",
         "overview": "While delivering a pirate ship to Museum Station, the Mighty Express finds a treasure map that leads to a legendary train pirate's secret cave.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/7/1/w780.jpg",
-        "moviedb_id": 3921137
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hVfhGfdJpAEnauyZMRYWOf7W41B.jpg",
+        "runtime": 25
       },
       {
         "id": "tt11860336:7:2",
         "title": "Nate's Castle Hassle",
+        "released": "2022-08-29",
         "season": 7,
         "episode": 2,
-        "number": 2,
-        "released": "2022-08-29T00:00:01.000Z",
         "overview": "Nate's on the way to the medieval festival, but Stella and Ricky have other plans.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/7/2/w780.jpg",
-        "moviedb_id": 3921138
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nI10rRjeDiFFwi7YLEIEVIEn0Aa.jpg",
+        "runtime": 12
       },
       {
         "id": "tt11860336:7:3",
         "title": "Tub Time",
+        "released": "2022-08-29",
         "season": 7,
         "episode": 3,
-        "number": 3,
-        "released": "2022-08-29T00:00:02.000Z",
         "overview": "Faye must deliver a big enough tub for Bart the bull's bath.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/7/3/w780.jpg",
-        "moviedb_id": 3921139
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3KLtBNKfOOWqQ99D3qmtNQ4CEib.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:7:4",
         "title": "The Great Hubcap Heist",
+        "released": "2022-08-29",
         "season": 7,
         "episode": 4,
-        "number": 4,
-        "released": "2022-08-29T00:00:03.000Z",
         "overview": "Mandy's determined to get Flicker new hubcaps to thank him for being a pal.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/7/4/w780.jpg",
-        "moviedb_id": 3921140
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y58gKg9ap9BBex9qvguOFptCi4h.jpg",
+        "runtime": 13
       },
       {
         "id": "tt11860336:7:5",
         "title": "Pied Piper Brock",
+        "released": "2022-08-29",
         "season": 7,
         "episode": 5,
-        "number": 5,
-        "released": "2022-08-29T00:00:04.000Z",
         "overview": "All of the farm animals follow Brock while he hauls Dusty's new alphorn.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/7/5/w780.jpg",
-        "moviedb_id": 3921141
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jmgjvUY5oAqSo8shKSXqK3tFzkx.jpg",
+        "runtime": 12
       },
       {
         "id": "tt11860336:7:6",
         "title": "Red's Green Thumb",
+        "released": "2022-08-29",
         "season": 7,
         "episode": 6,
-        "number": 6,
-        "released": "2022-08-29T00:00:05.000Z",
         "overview": "Red needs to be extra safe and careful while delivering fast-growing seeds for the farm.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/7/6/w780.jpg",
-        "moviedb_id": 3921142
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ol3U23YNS7pPvqcQDovQ9QLG9sb.jpg",
+        "runtime": 12
       },
       {
         "id": "tt11860336:7:7",
         "title": "Painting Pandemonium",
+        "released": "2022-08-29",
         "season": 7,
         "episode": 7,
-        "number": 7,
-        "released": "2022-08-29T00:00:06.000Z",
         "overview": "Clay and May's messy barn needs a fresh coat of paint.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/7/7/w780.jpg",
-        "moviedb_id": 3923941
+        "runtime": 13
       },
       {
         "id": "tt11860336:7:8",
         "title": "Short Tracks (1)",
+        "released": "2022-08-29",
         "season": 7,
         "episode": 8,
-        "number": 8,
-        "released": "2022-08-29T00:00:07.000Z",
         "overview": "Nate shows Max his favorite place in Tracksville. Penny has fun with the kids at summer camp. Red heads to School Station for a safety inspection.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/7/8/w780.jpg",
-        "moviedb_id": 3923942
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vi7rdBNDZG7roZ71Lbu7DiqZVtx.jpg",
+        "runtime": 44
       },
       {
         "id": "tt11860336:7:9",
         "title": "Short Tracks (2)",
+        "released": "2022-08-29",
         "season": 7,
         "episode": 9,
-        "number": 9,
-        "released": "2022-08-29T00:00:08.000Z",
         "overview": "Mandy tries to hide from Diesel the dog. Flicker's excited to see his first meteor shower. The trains show off all the cool tricks they can do.",
-        "thumbnail": "https://episodes.metahub.space/tt11860336/7/9/w780.jpg",
-        "moviedb_id": 3923943
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jAJjCGv53DqRgUwJVUmfZ9YwEiq.jpg",
+        "runtime": 44
       }
     ]
   }

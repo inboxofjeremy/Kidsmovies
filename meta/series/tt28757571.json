@@ -15,468 +15,874 @@
     "imdb": "tt28757571",
     "tmdb_id": "229023",
     "tvdb_id": "438598",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2023-08-18",
+        "episode_count": 25,
+        "poster_path": "/cLLZj7wqhh4FaZVANR6ERStS9uZ.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2024-08-20",
+        "episode_count": 17,
+        "poster_path": "/1KT5aBrA1DiXC2FwOZgKUBpWTOy.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4534982,
+        "name": "Meet Winnie the Pooh",
+        "overview": "Meet Winnie the Pooh. He loves hunny and making new friends.",
+        "air_date": "2023-08-18",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 2,
+        "still_path": "/5xoCQbsnNdyNwDXYbTBNbidoyKr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4534988,
+        "name": "Meet Tigger",
+        "overview": "Meet Tigger, the new bouncin' buddy. He's got lots of bounces in him and needs help getting them out.",
+        "air_date": "2023-08-18",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 2,
+        "still_path": "/bvxzo6Ba5ale3HLhLsZf28Ye9ht.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4534990,
+        "name": "Meet Piglet",
+        "overview": "Piglet conquers his fear of being afraid.",
+        "air_date": "2023-08-19",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 2,
+        "still_path": "/2yyb64ND6Ilnkw11yfmZXDDqjYS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4534993,
+        "name": "Treehouse Tour",
+        "overview": "Winnie the Pooh gives a Treehouse tour to show the many places to play and spots to explore.",
+        "air_date": "2023-09-27",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 2,
+        "still_path": "/gdxCsn4AiCxxvLVuYFnmoW4RaBR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535000,
+        "name": "Cleaning Up With Pooh Bear",
+        "overview": "Pooh Bear needs to do some cleaning up at home and must put his things where they belong so he can play with them another day.",
+        "air_date": "2023-10-11",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 2,
+        "still_path": "/8XlV3hACMrVIJMNFMZEoPpGJc0f.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535001,
+        "name": "Rainy Day Puppet Show",
+        "overview": "Tigger and Piglet put on a puppet show on a rainy day.",
+        "air_date": "2023-10-25",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 2,
+        "still_path": "/sQCWST3nUKvlalyfxGqdYBaw2eQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535002,
+        "name": "Tigger Wants to Play All Day",
+        "overview": "Tigger wants to bounce and play, but must find different ways to play as his tail is sore.",
+        "air_date": "2023-11-08",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 2,
+        "still_path": "/eaTWJx7unlkxJbuSjDqA6WQQnrx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535003,
+        "name": "Pooh Bear's Morning Routine",
+        "overview": "Pooh Bear shares his morning routine - exercise, brushing his teeth, breakfast, and clean up so he's ready to play.",
+        "air_date": "2023-11-22",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 2,
+        "still_path": "/yFcZ2JpzuWvMhn5n6OmR3bQ2EG6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535004,
+        "name": "Piglet's Missing Scarf",
+        "overview": "Piglet can't find his favorite scarf and must search through all his fun things.",
+        "air_date": "2023-12-20",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 2,
+        "still_path": "/gaX1WqRo2F8q4OaVerQYZ1TTev7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535005,
+        "name": "Meet Eeyore",
+        "overview": "Eeyore shares all the fun things he likes to do in the Hundred Acre Wood.",
+        "air_date": "2023-12-06",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 2,
+        "still_path": "/16emn41U40xfqoLBMYUQKwabYN7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535006,
+        "name": "Rainy Day Rainbow Painting",
+        "overview": "Join Eeyore for some painting on a rainy day.",
+        "air_date": "2024-01-03",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 2,
+        "still_path": "/zoBoV4Pk7ILuOMrH5jZJp9XX288.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535007,
+        "name": "Pooh Bear Plays Hide-and-Seek",
+        "overview": "Pooh Bear lost his hunny pot. It must be hiding. Do you like to play Hide-and-Seek? So does Pooh Bear! Get ready to play and find a sweet surprise!",
+        "air_date": "2024-01-17",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 2,
+        "still_path": "/xiW51DvVnCbCuL6FvyIJyqQC5V2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535008,
+        "name": "Help Piglet Go Back to Sleep",
+        "overview": "Oh dear! Piglet heard a loud noise at night and now he can't go back to sleep. Join Piglet as you share all the fun things you like to do and help him fall back asleep.",
+        "air_date": "2024-01-31",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 2,
+        "still_path": "/65Hz2xF6MbWIstOGkdmEFc9dqEJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535009,
+        "name": "Balloon Bouquet",
+        "overview": "Pooh Bear and the Hundred Acre friends are making surprise birthday balloons for a very special friend, and they need your help collecting the birthday balloons from each friend.",
+        "air_date": "2024-02-14",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 2,
+        "still_path": "/rk2MYlKoNJovXqTM5M5MlwiTAMD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535010,
+        "name": "Birthday Surprise",
+        "overview": "Surprise! It's a birthday party just for you. Celebrate with Winnie the Pooh, Tigger, Piglet, Eeyore, and Kanga in the Hundred Acre Wood.",
+        "air_date": "2024-02-28",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 2,
+        "still_path": "/cTCFFfVHxQOzJjbpOZxAZuHUIrg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535012,
+        "name": "Meet Kanga",
+        "overview": "Meet Kanga, the craft-loving friend in the Hundred Acre Wood! Kanga loves sharing crafts with you, especially painting and playing with stickers.",
+        "air_date": "2024-03-06",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 2,
+        "still_path": "/rmW7PBmfv7Gi7N9qGLAwdMhvhVO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535013,
+        "name": "Pooh Bear's Boo Boo",
+        "overview": "Oh, bother! Pooh Bear fell and has a boo-boo, or a 'Pooh-boo.' Help Kanga as you fix Pooh Bear's boo-boo so he can feel all better.",
+        "air_date": "2024-03-13",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 2,
+        "still_path": "/yN50LECdh0KvxnQsYoeIuWTF2UL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535015,
+        "name": "Eeyore's Morning Affirmations",
+        "overview": "Eeyore is so excited to share his happy thoughts with you. They help him feel happy when he is feeling blue.",
+        "air_date": "2024-03-20",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 2,
+        "still_path": "/ewhqFPKU1nw3NdLZlq0TWZ4mC7n.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535016,
+        "name": "Piglet Talks About Feelings",
+        "overview": "Piglet accidentally broke the picnic basket and, crushed all the food and is very upset. Join Kanga and help Piglet share his feelings.",
+        "air_date": "2024-03-27",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 2,
+        "still_path": "/pQwLzN5mTDN0bm8XfPxwD2x5IK6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535018,
+        "name": "Pooh Bear Has the Hiccups",
+        "overview": "Hiccup! Winnie the Pooh has the hiccups. Have you ever had the hiccups? Join Pooh Bear as he shares with you some tricks to help the hiccups go away!",
+        "air_date": "2024-04-03",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 2,
+        "still_path": "/6Q7sWuOCECPsvhVgiyWHdYQWF54.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535019,
+        "name": "Tigger's Leaf Collection",
+        "overview": "Hoo hoo! Tigger is so excited to share his unbe-LEAF-able leaf collection. Join Tigger and bounce around the Hundred Ace Wood as he shares where all his leaves can be found!",
+        "air_date": "2024-04-10",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 2,
+        "still_path": "/xpEGxj45OwUQzgBNVpzbFe7r7br.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535020,
+        "name": "Pooh Bear's Poem for Nature",
+        "overview": "Pooh Bear loves nature so much he wrote a poem about it. Join Pooh Bear for a stroll about the Hundred Acre Wood as he shares his nature poem with you!",
+        "air_date": "2024-04-17",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 2,
+        "still_path": "/cRkPj9JIenr9m8Cen4twlnnPVR3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535021,
+        "name": "Cloud Shapes and Bug Names",
+        "overview": "Join Eeyore and Pooh Bear as you find cloud shapes in the sky and give names to some fun insects together.\n\nPrivacy Policy",
+        "air_date": "2024-04-24",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 2,
+        "still_path": "/aE4ab4Qr5CJm2bdyNLZaooAt1TL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535022,
+        "name": "Eeyore and Tigger Meditate",
+        "overview": "Eeyore and Tigger invite you to meditate with them. Join along for some relaxing deep breathes as Eeyore tries to stay awake and Tigger tries to stay still!",
+        "air_date": "2024-05-01",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 2,
+        "still_path": "/nHpkfyI5kK6eA5i4W4kJ2s6Hup4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4535024,
+        "name": "Fixing Tigger's Torn Drawing",
+        "overview": "Ah oh! Tigger accidently ripped his brand-new drawing in half and it's up to you and Kanga to help fix it as good as new.",
+        "air_date": "2024-05-08",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 2,
+        "still_path": "/53Tk2Xvxnk4GAWvWhlR6biQJNWs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5791031,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2024-08-20",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976182,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2024-08-21",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976183,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2024-08-28",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976184,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2024-09-11",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976185,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2024-09-25",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976187,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2024-10-09",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976188,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2024-10-23",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976189,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2024-11-06",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976190,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "2024-11-20",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976191,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": "2024-12-04",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976192,
+        "name": "Episode 11",
+        "overview": "",
+        "air_date": "2024-12-18",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976193,
+        "name": "Episode 12",
+        "overview": "",
+        "air_date": "2025-01-18",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976194,
+        "name": "Episode 13",
+        "overview": "",
+        "air_date": "2025-02-05",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976195,
+        "name": "Episode 14",
+        "overview": "",
+        "air_date": "2025-03-12",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976196,
+        "name": "Episode 15",
+        "overview": "",
+        "air_date": "2025-03-26",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976197,
+        "name": "Episode 16",
+        "overview": "",
+        "air_date": "2025-04-09",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5976198,
+        "name": "Episode 17",
+        "overview": "",
+        "air_date": "2025-04-23",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt28757571:1:1",
         "title": "Meet Winnie the Pooh",
+        "released": "2023-08-18",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-08-18T00:00:00.000Z",
         "overview": "Meet Winnie the Pooh. He loves hunny and making new friends.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/1/w780.jpg",
-        "moviedb_id": 4534982
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5xoCQbsnNdyNwDXYbTBNbidoyKr.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:2",
         "title": "Meet Tigger",
+        "released": "2023-08-18",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2023-08-18T00:00:01.000Z",
         "overview": "Meet Tigger, the new bouncin' buddy. He's got lots of bounces in him and needs help getting them out.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/2/w780.jpg",
-        "moviedb_id": 4534988
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bvxzo6Ba5ale3HLhLsZf28Ye9ht.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:3",
         "title": "Meet Piglet",
+        "released": "2023-08-19",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2023-08-19T00:00:00.000Z",
         "overview": "Piglet conquers his fear of being afraid.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/3/w780.jpg",
-        "moviedb_id": 4534990
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2yyb64ND6Ilnkw11yfmZXDDqjYS.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:4",
         "title": "Treehouse Tour",
+        "released": "2023-09-27",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2023-09-27T00:00:00.000Z",
         "overview": "Winnie the Pooh gives a Treehouse tour to show the many places to play and spots to explore.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/4/w780.jpg",
-        "moviedb_id": 4534993
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gdxCsn4AiCxxvLVuYFnmoW4RaBR.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:5",
         "title": "Cleaning Up With Pooh Bear",
+        "released": "2023-10-11",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2023-10-11T00:00:00.000Z",
         "overview": "Pooh Bear needs to do some cleaning up at home and must put his things where they belong so he can play with them another day.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/5/w780.jpg",
-        "moviedb_id": 4535000
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8XlV3hACMrVIJMNFMZEoPpGJc0f.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:6",
         "title": "Rainy Day Puppet Show",
+        "released": "2023-10-25",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2023-10-25T00:00:00.000Z",
         "overview": "Tigger and Piglet put on a puppet show on a rainy day.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/6/w780.jpg",
-        "moviedb_id": 4535001
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sQCWST3nUKvlalyfxGqdYBaw2eQ.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:7",
         "title": "Tigger Wants to Play All Day",
+        "released": "2023-11-08",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2023-11-08T00:00:00.000Z",
         "overview": "Tigger wants to bounce and play, but must find different ways to play as his tail is sore.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/7/w780.jpg",
-        "moviedb_id": 4535002
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eaTWJx7unlkxJbuSjDqA6WQQnrx.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:8",
         "title": "Pooh Bear's Morning Routine",
+        "released": "2023-11-22",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2023-11-22T00:00:00.000Z",
         "overview": "Pooh Bear shares his morning routine - exercise, brushing his teeth, breakfast, and clean up so he's ready to play.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/8/w780.jpg",
-        "moviedb_id": 4535003
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yFcZ2JpzuWvMhn5n6OmR3bQ2EG6.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:9",
         "title": "Piglet's Missing Scarf",
+        "released": "2023-12-20",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2023-12-20T00:00:00.000Z",
         "overview": "Piglet can't find his favorite scarf and must search through all his fun things.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/9/w780.jpg",
-        "moviedb_id": 4535004
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gaX1WqRo2F8q4OaVerQYZ1TTev7.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:10",
         "title": "Meet Eeyore",
+        "released": "2023-12-06",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2023-12-20T00:00:01.000Z",
         "overview": "Eeyore shares all the fun things he likes to do in the Hundred Acre Wood.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/10/w780.jpg",
-        "moviedb_id": 4535005
+        "thumbnail": "https://image.tmdb.org/t/p/w500/16emn41U40xfqoLBMYUQKwabYN7.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:11",
         "title": "Rainy Day Rainbow Painting",
+        "released": "2024-01-03",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2024-01-03T00:00:00.000Z",
         "overview": "Join Eeyore for some painting on a rainy day.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/11/w780.jpg",
-        "moviedb_id": 4535006
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zoBoV4Pk7ILuOMrH5jZJp9XX288.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:12",
         "title": "Pooh Bear Plays Hide-and-Seek",
+        "released": "2024-01-17",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2024-01-17T00:00:00.000Z",
         "overview": "Pooh Bear lost his hunny pot. It must be hiding. Do you like to play Hide-and-Seek? So does Pooh Bear! Get ready to play and find a sweet surprise!",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/12/w780.jpg",
-        "moviedb_id": 4535007
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xiW51DvVnCbCuL6FvyIJyqQC5V2.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:13",
         "title": "Help Piglet Go Back to Sleep",
+        "released": "2024-01-31",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2024-01-31T00:00:00.000Z",
         "overview": "Oh dear! Piglet heard a loud noise at night and now he can't go back to sleep. Join Piglet as you share all the fun things you like to do and help him fall back asleep.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/13/w780.jpg",
-        "moviedb_id": 4535008
+        "thumbnail": "https://image.tmdb.org/t/p/w500/65Hz2xF6MbWIstOGkdmEFc9dqEJ.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:14",
         "title": "Balloon Bouquet",
+        "released": "2024-02-14",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2024-02-14T00:00:00.000Z",
         "overview": "Pooh Bear and the Hundred Acre friends are making surprise birthday balloons for a very special friend, and they need your help collecting the birthday balloons from each friend.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/14/w780.jpg",
-        "moviedb_id": 4535009
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rk2MYlKoNJovXqTM5M5MlwiTAMD.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:15",
         "title": "Birthday Surprise",
+        "released": "2024-02-28",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2024-02-28T00:00:00.000Z",
         "overview": "Surprise! It's a birthday party just for you. Celebrate with Winnie the Pooh, Tigger, Piglet, Eeyore, and Kanga in the Hundred Acre Wood.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/15/w780.jpg",
-        "moviedb_id": 4535010
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cTCFFfVHxQOzJjbpOZxAZuHUIrg.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:16",
         "title": "Meet Kanga",
+        "released": "2024-03-06",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2024-03-06T00:00:00.000Z",
         "overview": "Meet Kanga, the craft-loving friend in the Hundred Acre Wood! Kanga loves sharing crafts with you, especially painting and playing with stickers.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/16/w780.jpg",
-        "moviedb_id": 4535012
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rmW7PBmfv7Gi7N9qGLAwdMhvhVO.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:17",
         "title": "Pooh Bear's Boo Boo",
+        "released": "2024-03-13",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2024-03-13T00:00:00.000Z",
         "overview": "Oh, bother! Pooh Bear fell and has a boo-boo, or a 'Pooh-boo.' Help Kanga as you fix Pooh Bear's boo-boo so he can feel all better.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/17/w780.jpg",
-        "moviedb_id": 4535013
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yN50LECdh0KvxnQsYoeIuWTF2UL.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:18",
         "title": "Eeyore's Morning Affirmations",
+        "released": "2024-03-20",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2024-03-20T00:00:00.000Z",
         "overview": "Eeyore is so excited to share his happy thoughts with you. They help him feel happy when he is feeling blue.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/18/w780.jpg",
-        "moviedb_id": 4535015
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ewhqFPKU1nw3NdLZlq0TWZ4mC7n.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:19",
         "title": "Piglet Talks About Feelings",
+        "released": "2024-03-27",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2024-03-27T00:00:00.000Z",
         "overview": "Piglet accidentally broke the picnic basket and, crushed all the food and is very upset. Join Kanga and help Piglet share his feelings.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/19/w780.jpg",
-        "moviedb_id": 4535016
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pQwLzN5mTDN0bm8XfPxwD2x5IK6.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:20",
         "title": "Pooh Bear Has the Hiccups",
+        "released": "2024-04-03",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2024-04-03T00:00:00.000Z",
         "overview": "Hiccup! Winnie the Pooh has the hiccups. Have you ever had the hiccups? Join Pooh Bear as he shares with you some tricks to help the hiccups go away!",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/20/w780.jpg",
-        "moviedb_id": 4535018
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6Q7sWuOCECPsvhVgiyWHdYQWF54.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:21",
         "title": "Tigger's Leaf Collection",
+        "released": "2024-04-10",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2024-04-10T00:00:00.000Z",
         "overview": "Hoo hoo! Tigger is so excited to share his unbe-LEAF-able leaf collection. Join Tigger and bounce around the Hundred Ace Wood as he shares where all his leaves can be found!",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/21/w780.jpg",
-        "moviedb_id": 4535019
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xpEGxj45OwUQzgBNVpzbFe7r7br.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:22",
         "title": "Pooh Bear's Poem for Nature",
+        "released": "2024-04-17",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2024-04-17T00:00:00.000Z",
         "overview": "Pooh Bear loves nature so much he wrote a poem about it. Join Pooh Bear for a stroll about the Hundred Acre Wood as he shares his nature poem with you!",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/22/w780.jpg",
-        "moviedb_id": 4535020
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cRkPj9JIenr9m8Cen4twlnnPVR3.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:23",
         "title": "Cloud Shapes and Bug Names",
+        "released": "2024-04-24",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2024-04-24T00:00:00.000Z",
         "overview": "Join Eeyore and Pooh Bear as you find cloud shapes in the sky and give names to some fun insects together.\n\nPrivacy Policy",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/23/w780.jpg",
-        "moviedb_id": 4535021
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aE4ab4Qr5CJm2bdyNLZaooAt1TL.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:24",
         "title": "Eeyore and Tigger Meditate",
+        "released": "2024-05-01",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2024-05-01T00:00:00.000Z",
         "overview": "Eeyore and Tigger invite you to meditate with them. Join along for some relaxing deep breathes as Eeyore tries to stay awake and Tigger tries to stay still!",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/24/w780.jpg",
-        "moviedb_id": 4535022
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nHpkfyI5kK6eA5i4W4kJ2s6Hup4.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:1:25",
         "title": "Fixing Tigger's Torn Drawing",
+        "released": "2024-05-08",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2024-05-08T00:00:00.000Z",
         "overview": "Ah oh! Tigger accidently ripped his brand-new drawing in half and it's up to you and Kanga to help fix it as good as new.",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/1/25/w780.jpg",
-        "moviedb_id": 4535024
+        "thumbnail": "https://image.tmdb.org/t/p/w500/53Tk2Xvxnk4GAWvWhlR6biQJNWs.jpg",
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:1",
         "title": "Episode 1",
+        "released": "2024-08-20",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-08-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/1/w780.jpg",
-        "moviedb_id": 5791031
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:2",
         "title": "Episode 2",
+        "released": "2024-08-21",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2024-08-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/2/w780.jpg",
-        "moviedb_id": 5976182
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:3",
         "title": "Episode 3",
+        "released": "2024-08-28",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2024-08-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/3/w780.jpg",
-        "moviedb_id": 5976183
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:4",
         "title": "Episode 4",
+        "released": "2024-09-11",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2024-09-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/4/w780.jpg",
-        "moviedb_id": 5976184
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:5",
         "title": "Episode 5",
+        "released": "2024-09-25",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2024-09-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/5/w780.jpg",
-        "moviedb_id": 5976185
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:6",
         "title": "Episode 6",
+        "released": "2024-10-09",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2024-10-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/6/w780.jpg",
-        "moviedb_id": 5976187
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:7",
         "title": "Episode 7",
+        "released": "2024-10-23",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2024-10-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/7/w780.jpg",
-        "moviedb_id": 5976188
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:8",
         "title": "Episode 8",
+        "released": "2024-11-06",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2024-11-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/8/w780.jpg",
-        "moviedb_id": 5976189
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:9",
         "title": "Episode 9",
+        "released": "2024-11-20",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2024-11-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/9/w780.jpg",
-        "moviedb_id": 5976190
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:10",
         "title": "Episode 10",
+        "released": "2024-12-04",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2024-12-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/10/w780.jpg",
-        "moviedb_id": 5976191
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:11",
         "title": "Episode 11",
+        "released": "2024-12-18",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2024-12-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/11/w780.jpg",
-        "moviedb_id": 5976192
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:12",
         "title": "Episode 12",
+        "released": "2025-01-18",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2025-01-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/12/w780.jpg",
-        "moviedb_id": 5976193
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:13",
         "title": "Episode 13",
+        "released": "2025-02-05",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2025-02-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/13/w780.jpg",
-        "moviedb_id": 5976194
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:14",
         "title": "Episode 14",
+        "released": "2025-03-12",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2025-03-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/14/w780.jpg",
-        "moviedb_id": 5976195
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:15",
         "title": "Episode 15",
+        "released": "2025-03-26",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2025-03-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/15/w780.jpg",
-        "moviedb_id": 5976196
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:16",
         "title": "Episode 16",
+        "released": "2025-04-09",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2025-04-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/16/w780.jpg",
-        "moviedb_id": 5976197
+        "runtime": 2
       },
       {
         "id": "tt28757571:2:17",
         "title": "Episode 17",
+        "released": "2025-04-23",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2025-04-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt28757571/2/17/w780.jpg",
-        "moviedb_id": 5976198
+        "runtime": 2
       }
     ]
   }

@@ -15,567 +15,1077 @@
     "imdb": "tt10218956",
     "tmdb_id": "104179",
     "tvdb_id": "374168",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2015-01-01",
+        "episode_count": 15,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
+        "air_date": "2016-01-01",
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-03-17",
+        "episode_count": 16,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
+        "air_date": "2019-03-02",
+        "episode_count": 10,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2290179,
+        "name": "Frozen: Anna & Elsa -  A New Reindeer Friend",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-01-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 5,
+        "still_path": "/txVliMsd7EOpp6vbcCwLwRj9H3W.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290180,
+        "name": "Lion King: Bug Stew",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-01-08",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 5,
+        "still_path": "/1FE5AjgcIO9fO0I1ci46I9L6pfI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290181,
+        "name": "Tangled: A Dazzling Day",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-01-15",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 5,
+        "still_path": "/2uXFgLzI8t68xTVhniSWT5AFMBV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290182,
+        "name": "101 Dalmatians: Thunderbolt Patch",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-01-22",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 5,
+        "still_path": "/9cBgbFJ3ieOXn8pla2kUptcYsJg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290183,
+        "name": "Disney Bunnies: A Day With Papa",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-01-29",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 5,
+        "still_path": "/yoBQXK41dd7ZD3UFfTsxCTdKm4h.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290184,
+        "name": "Cars: Mater's Junkyard Jamboree",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-02-05",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 5,
+        "still_path": "/8NJSH14sRGue2ow7G1krOciiWQn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290185,
+        "name": "Winnie The Pooh: Party in the Wood",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-02-12",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 5,
+        "still_path": "/suGre22OLoreFOZtfKROa2kDiwb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290186,
+        "name": "Frozen: Olaf's Summer Day",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-02-19",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 5,
+        "still_path": "/sTm1P5VSGACz6szIAo7jfrXcVzs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290187,
+        "name": "Doc Mcstuffins: Leilani's Luau",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-02-26",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 5,
+        "still_path": "/sTm1P5VSGACz6szIAo7jfrXcVzs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290188,
+        "name": "Minnie Mouse: Wishing on a Bow",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-03-05",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 5,
+        "still_path": "/zB6kKAbDiYVD1NSgWkYIGx9C1i9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290189,
+        "name": "Disney Fairies: Tink'n About Animals",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-03-12",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 5,
+        "still_path": "/lnMh9p03xcIm2VXxCYmkQI6O1ze.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290190,
+        "name": "Ratatouille",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-03-19",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 5,
+        "still_path": "/mKTyc1kJVliujM8YW1vzOitf2E1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290191,
+        "name": "Sofia the First: The Amulet and the Anthem",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-03-26",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 5,
+        "still_path": "/4bd4u8b7uwi63FKuA9miD1yudQo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290192,
+        "name": "The Jungle Book",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-04-02",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 5,
+        "still_path": "/6rMNsj2C5IiavEZ1kBe4eLOOTNH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2290193,
+        "name": "Brave: A Friend for Merida",
+        "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
+        "air_date": "2015-04-09",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 5,
+        "still_path": "/p6tSgBX3F547jIq8MZbFrovE3g.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2293241,
+        "name": "Snow White and the Great Jewel Hunt",
+        "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
+        "air_date": "2016-01-01",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293242,
+        "name": "Pooh's Secret Garden",
+        "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
+        "air_date": "2016-01-08",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293243,
+        "name": "Jasmine's Royal Wedding",
+        "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
+        "air_date": "2016-01-15",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293244,
+        "name": "Mickey's Birthday",
+        "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
+        "air_date": "2016-01-22",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293245,
+        "name": "Frozen: Babysitting the Troll Tots",
+        "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
+        "air_date": "2016-01-29",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293246,
+        "name": "Cars: Neon Racers",
+        "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
+        "air_date": "2016-02-05",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293247,
+        "name": "The Blue Umbrella",
+        "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
+        "air_date": "2016-02-12",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293249,
+        "name": "Sleeping Beauty",
+        "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
+        "air_date": "2016-02-19",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293251,
+        "name": "M is for Monster",
+        "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
+        "air_date": "2016-02-26",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293252,
+        "name": "Wreck-it-Ralph",
+        "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
+        "air_date": "2016-03-04",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293257,
+        "name": "Sleeping Beauty: Aurora and the Helpful Dragon",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-03-17",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293259,
+        "name": "The Little Mermaid: Quest for the Purple Pearl",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-03-24",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293260,
+        "name": "Beauty and the Beast",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-03-31",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293262,
+        "name": "Finding Nemo: The Ghost Light Fish",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-04-07",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293263,
+        "name": "The Good Dinosaur",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-04-14",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2293408,
+        "name": "Up: Watch Dug",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-04-21",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294776,
+        "name": "La Luna",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-04-28",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294777,
+        "name": "The Incredibles: Super Annoying",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-06-09",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294778,
+        "name": "Disney Fairies: Tinkerbell - Secret of the Wings: New Friend",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-06-10",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294779,
+        "name": "Frozen: Anna and Elsa Childhood Times",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-06-11",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294780,
+        "name": "Winnie the Pooh: Out of Bounce",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-06-12",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294781,
+        "name": "Finding Dory",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-08-04",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294782,
+        "name": "Cinderella and the Lost Mice",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-08-11",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294783,
+        "name": "Bolt: Lights, Camera, Action",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-08-18",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294784,
+        "name": "Cars: Racing Rivals",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-08-25",
+        "season_number": 3,
+        "episode_number": 15,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294785,
+        "name": "Huey, Dewey and Louie: Rainy Day",
+        "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
+        "air_date": "2017-09-01",
+        "season_number": 3,
+        "episode_number": 16,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294786,
+        "name": "Vampirina: The Surprise Party",
+        "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
+        "air_date": "2019-03-02",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294787,
+        "name": "Mickey Mouse: Mickey, Minnie and the Gingerbread House",
+        "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
+        "air_date": "2019-03-03",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294788,
+        "name": "Winnie the Pooh: Piglet the Brave",
+        "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
+        "air_date": "2019-03-09",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294789,
+        "name": "Incredibles 2: Babysitting Mode",
+        "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
+        "air_date": "2019-03-10",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294790,
+        "name": "Cars: Mater the Greater",
+        "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
+        "air_date": "2019-03-16",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294791,
+        "name": "Aladdin: Runaway Rajah",
+        "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
+        "air_date": "2019-03-17",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294792,
+        "name": "Toy Story: A Spooky Adventure",
+        "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
+        "air_date": "2019-03-23",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294793,
+        "name": "Dumbo: Happy to Help",
+        "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
+        "air_date": "2019-03-24",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294794,
+        "name": "The Lion King: Simba's Big Secret",
+        "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
+        "air_date": "2019-03-30",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2294795,
+        "name": "The Little Mermaid: Where's Flounder",
+        "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
+        "air_date": "2019-03-31",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10218956:1:1",
         "title": "Frozen: Anna & Elsa -  A New Reindeer Friend",
+        "released": "2015-01-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2015-01-01T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/1/w780.jpg",
-        "moviedb_id": 2290179
+        "thumbnail": "https://image.tmdb.org/t/p/w500/txVliMsd7EOpp6vbcCwLwRj9H3W.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:2",
         "title": "Lion King: Bug Stew",
+        "released": "2015-01-08",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2015-01-08T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/2/w780.jpg",
-        "moviedb_id": 2290180
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1FE5AjgcIO9fO0I1ci46I9L6pfI.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:3",
         "title": "Tangled: A Dazzling Day",
+        "released": "2015-01-15",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2015-01-15T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/3/w780.jpg",
-        "moviedb_id": 2290181
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2uXFgLzI8t68xTVhniSWT5AFMBV.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:4",
         "title": "101 Dalmatians: Thunderbolt Patch",
+        "released": "2015-01-22",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2015-01-22T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/4/w780.jpg",
-        "moviedb_id": 2290182
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9cBgbFJ3ieOXn8pla2kUptcYsJg.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:5",
         "title": "Disney Bunnies: A Day With Papa",
+        "released": "2015-01-29",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2015-01-29T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/5/w780.jpg",
-        "moviedb_id": 2290183
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yoBQXK41dd7ZD3UFfTsxCTdKm4h.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:6",
         "title": "Cars: Mater's Junkyard Jamboree",
+        "released": "2015-02-05",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2015-02-05T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/6/w780.jpg",
-        "moviedb_id": 2290184
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8NJSH14sRGue2ow7G1krOciiWQn.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:7",
         "title": "Winnie The Pooh: Party in the Wood",
+        "released": "2015-02-12",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2015-02-12T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/7/w780.jpg",
-        "moviedb_id": 2290185
+        "thumbnail": "https://image.tmdb.org/t/p/w500/suGre22OLoreFOZtfKROa2kDiwb.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:8",
         "title": "Frozen: Olaf's Summer Day",
+        "released": "2015-02-19",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2015-02-19T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/8/w780.jpg",
-        "moviedb_id": 2290186
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sTm1P5VSGACz6szIAo7jfrXcVzs.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:9",
         "title": "Doc Mcstuffins: Leilani's Luau",
+        "released": "2015-02-26",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2015-02-26T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/9/w780.jpg",
-        "moviedb_id": 2290187
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sTm1P5VSGACz6szIAo7jfrXcVzs.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:10",
         "title": "Minnie Mouse: Wishing on a Bow",
+        "released": "2015-03-05",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2015-03-05T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/10/w780.jpg",
-        "moviedb_id": 2290188
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zB6kKAbDiYVD1NSgWkYIGx9C1i9.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:11",
         "title": "Disney Fairies: Tink'n About Animals",
+        "released": "2015-03-12",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2015-03-12T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/11/w780.jpg",
-        "moviedb_id": 2290189
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lnMh9p03xcIm2VXxCYmkQI6O1ze.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:12",
         "title": "Ratatouille",
+        "released": "2015-03-19",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2015-03-19T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/12/w780.jpg",
-        "moviedb_id": 2290190
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mKTyc1kJVliujM8YW1vzOitf2E1.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:13",
         "title": "Sofia the First: The Amulet and the Anthem",
+        "released": "2015-03-26",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2015-03-26T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/13/w780.jpg",
-        "moviedb_id": 2290191
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4bd4u8b7uwi63FKuA9miD1yudQo.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:14",
         "title": "The Jungle Book",
+        "released": "2015-04-02",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2015-04-02T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/14/w780.jpg",
-        "moviedb_id": 2290192
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6rMNsj2C5IiavEZ1kBe4eLOOTNH.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:1:15",
         "title": "Brave: A Friend for Merida",
+        "released": "2015-04-09",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2015-04-09T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical as she reads classic Disney Stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/1/15/w780.jpg",
-        "moviedb_id": 2290193
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p6tSgBX3F547jIq8MZbFrovE3g.jpg",
+        "runtime": 5
       },
       {
         "id": "tt10218956:2:1",
         "title": "Snow White and the Great Jewel Hunt",
+        "released": "2016-01-01",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2016-01-01T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/2/1/w780.jpg",
-        "moviedb_id": 2293241
+        "runtime": 5
       },
       {
         "id": "tt10218956:2:2",
         "title": "Pooh's Secret Garden",
+        "released": "2016-01-08",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2016-01-08T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/2/2/w780.jpg",
-        "moviedb_id": 2293242
+        "runtime": 5
       },
       {
         "id": "tt10218956:2:3",
         "title": "Jasmine's Royal Wedding",
+        "released": "2016-01-15",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2016-01-15T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/2/3/w780.jpg",
-        "moviedb_id": 2293243
+        "runtime": 5
       },
       {
         "id": "tt10218956:2:4",
         "title": "Mickey's Birthday",
+        "released": "2016-01-22",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2016-01-22T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/2/4/w780.jpg",
-        "moviedb_id": 2293244
+        "runtime": 5
       },
       {
         "id": "tt10218956:2:5",
         "title": "Frozen: Babysitting the Troll Tots",
+        "released": "2016-01-29",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2016-01-29T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/2/5/w780.jpg",
-        "moviedb_id": 2293245
+        "runtime": 5
       },
       {
         "id": "tt10218956:2:6",
         "title": "Cars: Neon Racers",
+        "released": "2016-02-05",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2016-02-05T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/2/6/w780.jpg",
-        "moviedb_id": 2293246
+        "runtime": 5
       },
       {
         "id": "tt10218956:2:7",
         "title": "The Blue Umbrella",
+        "released": "2016-02-12",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2016-02-12T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/2/7/w780.jpg",
-        "moviedb_id": 2293247
+        "runtime": 5
       },
       {
         "id": "tt10218956:2:8",
         "title": "Sleeping Beauty",
+        "released": "2016-02-19",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2016-02-19T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/2/8/w780.jpg",
-        "moviedb_id": 2293249
+        "runtime": 5
       },
       {
         "id": "tt10218956:2:9",
         "title": "M is for Monster",
+        "released": "2016-02-26",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2016-02-26T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/2/9/w780.jpg",
-        "moviedb_id": 2293251
+        "runtime": 5
       },
       {
         "id": "tt10218956:2:10",
         "title": "Wreck-it-Ralph",
+        "released": "2016-03-04",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2016-03-04T00:00:00.000Z",
         "overview": "Join Kate Mulvany for a magical storytelling experience as she reads classic Disney stories.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/2/10/w780.jpg",
-        "moviedb_id": 2293252
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:1",
         "title": "Sleeping Beauty: Aurora and the Helpful Dragon",
+        "released": "2017-03-17",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2017-03-17T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/1/w780.jpg",
-        "moviedb_id": 2293257
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:2",
         "title": "The Little Mermaid: Quest for the Purple Pearl",
+        "released": "2017-03-24",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2017-03-24T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/2/w780.jpg",
-        "moviedb_id": 2293259
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:3",
         "title": "Beauty and the Beast",
+        "released": "2017-03-31",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2017-03-31T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/3/w780.jpg",
-        "moviedb_id": 2293260
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:4",
         "title": "Finding Nemo: The Ghost Light Fish",
+        "released": "2017-04-07",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2017-04-07T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/4/w780.jpg",
-        "moviedb_id": 2293262
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:5",
         "title": "The Good Dinosaur",
+        "released": "2017-04-14",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2017-04-14T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/5/w780.jpg",
-        "moviedb_id": 2293263
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:6",
         "title": "Up: Watch Dug",
+        "released": "2017-04-21",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2017-04-21T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/6/w780.jpg",
-        "moviedb_id": 2293408
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:7",
         "title": "La Luna",
+        "released": "2017-04-28",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2017-04-28T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/7/w780.jpg",
-        "moviedb_id": 2294776
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:8",
         "title": "The Incredibles: Super Annoying",
+        "released": "2017-06-09",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2017-06-09T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/8/w780.jpg",
-        "moviedb_id": 2294777
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:9",
         "title": "Disney Fairies: Tinkerbell - Secret of the Wings: New Friend",
+        "released": "2017-06-10",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2017-06-10T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/9/w780.jpg",
-        "moviedb_id": 2294778
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:10",
         "title": "Frozen: Anna and Elsa Childhood Times",
+        "released": "2017-06-11",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2017-06-11T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/10/w780.jpg",
-        "moviedb_id": 2294779
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:11",
         "title": "Winnie the Pooh: Out of Bounce",
+        "released": "2017-06-12",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2017-06-12T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/11/w780.jpg",
-        "moviedb_id": 2294780
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:12",
         "title": "Finding Dory",
+        "released": "2017-08-04",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2017-08-04T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/12/w780.jpg",
-        "moviedb_id": 2294781
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:13",
         "title": "Cinderella and the Lost Mice",
+        "released": "2017-08-11",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2017-08-11T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/13/w780.jpg",
-        "moviedb_id": 2294782
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:14",
         "title": "Bolt: Lights, Camera, Action",
+        "released": "2017-08-18",
         "season": 3,
         "episode": 14,
-        "number": 14,
-        "released": "2017-08-18T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/14/w780.jpg",
-        "moviedb_id": 2294783
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:15",
         "title": "Cars: Racing Rivals",
+        "released": "2017-08-25",
         "season": 3,
         "episode": 15,
-        "number": 15,
-        "released": "2017-08-25T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/15/w780.jpg",
-        "moviedb_id": 2294784
+        "runtime": 5
       },
       {
         "id": "tt10218956:3:16",
         "title": "Huey, Dewey and Louie: Rainy Day",
+        "released": "2017-09-01",
         "season": 3,
         "episode": 16,
-        "number": 16,
-        "released": "2017-09-01T00:00:00.000Z",
         "overview": "Join the Umbilical Brothers for a laugh out loud storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/3/16/w780.jpg",
-        "moviedb_id": 2294785
+        "runtime": 5
       },
       {
         "id": "tt10218956:4:1",
         "title": "Vampirina: The Surprise Party",
+        "released": "2019-03-02",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2019-03-02T00:00:00.000Z",
         "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/4/1/w780.jpg",
-        "moviedb_id": 2294786
+        "runtime": 5
       },
       {
         "id": "tt10218956:4:2",
         "title": "Mickey Mouse: Mickey, Minnie and the Gingerbread House",
+        "released": "2019-03-03",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2019-03-03T00:00:00.000Z",
         "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/4/2/w780.jpg",
-        "moviedb_id": 2294787
+        "runtime": 5
       },
       {
         "id": "tt10218956:4:3",
         "title": "Winnie the Pooh: Piglet the Brave",
+        "released": "2019-03-09",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2019-03-09T00:00:00.000Z",
         "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/4/3/w780.jpg",
-        "moviedb_id": 2294788
+        "runtime": 5
       },
       {
         "id": "tt10218956:4:4",
         "title": "Incredibles 2: Babysitting Mode",
+        "released": "2019-03-10",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2019-03-10T00:00:00.000Z",
         "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/4/4/w780.jpg",
-        "moviedb_id": 2294789
+        "runtime": 5
       },
       {
         "id": "tt10218956:4:5",
         "title": "Cars: Mater the Greater",
+        "released": "2019-03-16",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2019-03-16T00:00:00.000Z",
         "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/4/5/w780.jpg",
-        "moviedb_id": 2294790
+        "runtime": 5
       },
       {
         "id": "tt10218956:4:6",
         "title": "Aladdin: Runaway Rajah",
+        "released": "2019-03-17",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2019-03-17T00:00:00.000Z",
         "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/4/6/w780.jpg",
-        "moviedb_id": 2294791
+        "runtime": 5
       },
       {
         "id": "tt10218956:4:7",
         "title": "Toy Story: A Spooky Adventure",
+        "released": "2019-03-23",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2019-03-23T00:00:00.000Z",
         "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/4/7/w780.jpg",
-        "moviedb_id": 2294792
+        "runtime": 5
       },
       {
         "id": "tt10218956:4:8",
         "title": "Dumbo: Happy to Help",
+        "released": "2019-03-24",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2019-03-24T00:00:00.000Z",
         "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/4/8/w780.jpg",
-        "moviedb_id": 2294793
+        "runtime": 5
       },
       {
         "id": "tt10218956:4:9",
         "title": "The Lion King: Simba's Big Secret",
+        "released": "2019-03-30",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "2019-03-30T00:00:00.000Z",
         "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/4/9/w780.jpg",
-        "moviedb_id": 2294794
+        "runtime": 5
       },
       {
         "id": "tt10218956:4:10",
         "title": "The Little Mermaid: Where's Flounder",
+        "released": "2019-03-31",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "2019-03-31T00:00:00.000Z",
         "overview": "Join Disney Junior's littlest story tellers for a magical storytelling experience.",
-        "thumbnail": "https://episodes.metahub.space/tt10218956/4/10/w780.jpg",
-        "moviedb_id": 2294795
+        "runtime": 5
       }
     ]
   }

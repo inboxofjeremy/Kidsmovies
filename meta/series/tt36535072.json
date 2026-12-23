@@ -17,171 +17,341 @@
     "imdb": "tt36535072",
     "tmdb_id": "84587",
     "tvdb_id": "421538",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2018-11-26",
+        "episode_count": 7,
+        "poster_path": "/eYq4hzGs7lGx69FRFXE64wCjTHv.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2019-10-03",
+        "episode_count": 8,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1631690,
+        "name": "Living the Scream",
+        "overview": "The Ghoul Girls and the Scream Girls rock out!",
+        "air_date": "2018-11-26",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 4,
+        "still_path": "/kK6xKnPV64wm3YyETFdloFmbk5D.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461941,
+        "name": "The Mummy Rap",
+        "overview": "The Ghoul Girls join in a Mummy wRAP!",
+        "air_date": "2018-11-27",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 4,
+        "still_path": "/zjCMe2U5VXCn9PzlsLPPgdFZ8EH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461942,
+        "name": "Everybody Scream, Everybody Howl",
+        "overview": "The Ghoul Girls host a dance party in Transylvania!",
+        "air_date": "2018-11-28",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 4,
+        "still_path": "/89gCCHpnfNwgoSWFEMpVymyyQRa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461943,
+        "name": "Inner Ghoul",
+        "overview": "The Ghoul Girls help a shy Mummy.",
+        "air_date": "2018-11-29",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 4,
+        "still_path": "/udkGUE8yszSKPL3w8KY60ergC0l.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461944,
+        "name": "Ghoul Glam",
+        "overview": "Vee, Poppy and Bridget have a sleepover.",
+        "air_date": "2018-11-30",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 4,
+        "still_path": "/6aBISaVdH9EHZjBwczNpbEkMjJU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461945,
+        "name": "Transylvanian Girls",
+        "overview": "The Ghoul Girls invite monsters to a party!",
+        "air_date": "2018-12-03",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 4,
+        "still_path": "/s4szj6RoCExOTuTEkj2oyVfwJRw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461946,
+        "name": "Boogieman Boogie",
+        "overview": "Learn to do the Boogieman Boogie!",
+        "air_date": "2018-12-04",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 4,
+        "still_path": "/aaPSu1WJ9Z36PhI9iVFjYwbB8wU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461947,
+        "name": "School's Out Ghouls Out",
+        "overview": "The Ghoul Girls sing about summer fun!",
+        "air_date": "2019-10-03",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 4,
+        "still_path": "/8biflW2lnOsopnHGUB2Llj1kgCy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461948,
+        "name": "Be Legendary",
+        "overview": "The Ghoul Girls sing about legendary female monsters.",
+        "air_date": "2019-10-04",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 4,
+        "still_path": "/b8e96WjqGjiDGDAhyUicJh7mB1D.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461949,
+        "name": "The Ghost Life",
+        "overview": "DJ Demi joins the girls in a ghostly song.",
+        "air_date": "2019-10-07",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 4,
+        "still_path": "/9zlA4HX0C1cKlslB4Zz853tFtUS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461950,
+        "name": "Oops! Got Scared Again",
+        "overview": "A song about things that sometimes scares the girls.",
+        "air_date": "2019-10-08",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 4,
+        "still_path": "/x4wNgu3ulxdX5HUYuqbPHPUwUXc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461951,
+        "name": "Party in the Crypt",
+        "overview": "King Pepi invites everybody to join the dance party!",
+        "air_date": "2019-10-09",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 4,
+        "still_path": "/78duD7hl0PTx9d1jBDvMiKevyM5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461953,
+        "name": "We Are the Ghoul Girls",
+        "overview": "Get to know the Ghoul Girls in this fun new song!",
+        "air_date": "2019-10-10",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 4,
+        "still_path": "/AlDQC45ezPr5sRITAiSVLnMBvja.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461954,
+        "name": "Zombie Bop",
+        "overview": "The Ghoul Girls teach everyone how to do a new dance!",
+        "air_date": "2019-10-11",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 4,
+        "still_path": "/to1WzZQx1ndlTJJtLWmcquKJY3e.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2461955,
+        "name": "The Creepy Beat",
+        "overview": "The Ghoul Girls jam out using fun, spooky sounds!",
+        "air_date": "2019-10-14",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 4,
+        "still_path": "/n29Y3Vt4nm6R9V3qINocyklNos0.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt36535072:1:1",
         "title": "Living the Scream",
+        "released": "2018-11-26",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2018-11-26T00:00:00.000Z",
         "overview": "The Ghoul Girls and the Scream Girls rock out!",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/1/1/w780.jpg",
-        "moviedb_id": 1631690
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kK6xKnPV64wm3YyETFdloFmbk5D.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:1:2",
         "title": "The Mummy Rap",
+        "released": "2018-11-27",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2018-11-27T00:00:00.000Z",
         "overview": "The Ghoul Girls join in a Mummy wRAP!",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/1/2/w780.jpg",
-        "moviedb_id": 2461941
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zjCMe2U5VXCn9PzlsLPPgdFZ8EH.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:1:3",
         "title": "Everybody Scream, Everybody Howl",
+        "released": "2018-11-28",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2018-11-28T00:00:00.000Z",
         "overview": "The Ghoul Girls host a dance party in Transylvania!",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/1/3/w780.jpg",
-        "moviedb_id": 2461942
+        "thumbnail": "https://image.tmdb.org/t/p/w500/89gCCHpnfNwgoSWFEMpVymyyQRa.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:1:4",
         "title": "Inner Ghoul",
+        "released": "2018-11-29",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2018-11-29T00:00:00.000Z",
         "overview": "The Ghoul Girls help a shy Mummy.",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/1/4/w780.jpg",
-        "moviedb_id": 2461943
+        "thumbnail": "https://image.tmdb.org/t/p/w500/udkGUE8yszSKPL3w8KY60ergC0l.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:1:5",
         "title": "Ghoul Glam",
+        "released": "2018-11-30",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2018-11-30T00:00:00.000Z",
         "overview": "Vee, Poppy and Bridget have a sleepover.",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/1/5/w780.jpg",
-        "moviedb_id": 2461944
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6aBISaVdH9EHZjBwczNpbEkMjJU.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:1:6",
         "title": "Transylvanian Girls",
+        "released": "2018-12-03",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2018-12-03T00:00:00.000Z",
         "overview": "The Ghoul Girls invite monsters to a party!",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/1/6/w780.jpg",
-        "moviedb_id": 2461945
+        "thumbnail": "https://image.tmdb.org/t/p/w500/s4szj6RoCExOTuTEkj2oyVfwJRw.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:1:7",
         "title": "Boogieman Boogie",
+        "released": "2018-12-04",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2018-12-04T00:00:00.000Z",
         "overview": "Learn to do the Boogieman Boogie!",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/1/7/w780.jpg",
-        "moviedb_id": 2461946
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aaPSu1WJ9Z36PhI9iVFjYwbB8wU.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:2:1",
         "title": "School's Out Ghouls Out",
+        "released": "2019-10-03",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2019-10-03T00:00:00.000Z",
         "overview": "The Ghoul Girls sing about summer fun!",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/2/1/w780.jpg",
-        "moviedb_id": 2461947
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8biflW2lnOsopnHGUB2Llj1kgCy.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:2:2",
         "title": "Be Legendary",
+        "released": "2019-10-04",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2019-10-04T00:00:00.000Z",
         "overview": "The Ghoul Girls sing about legendary female monsters.",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/2/2/w780.jpg",
-        "moviedb_id": 2461948
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b8e96WjqGjiDGDAhyUicJh7mB1D.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:2:3",
         "title": "The Ghost Life",
+        "released": "2019-10-07",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2019-10-07T00:00:00.000Z",
         "overview": "DJ Demi joins the girls in a ghostly song.",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/2/3/w780.jpg",
-        "moviedb_id": 2461949
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9zlA4HX0C1cKlslB4Zz853tFtUS.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:2:4",
         "title": "Oops! Got Scared Again",
+        "released": "2019-10-08",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2019-10-08T00:00:00.000Z",
         "overview": "A song about things that sometimes scares the girls.",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/2/4/w780.jpg",
-        "moviedb_id": 2461950
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x4wNgu3ulxdX5HUYuqbPHPUwUXc.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:2:5",
         "title": "Party in the Crypt",
+        "released": "2019-10-09",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2019-10-09T00:00:00.000Z",
         "overview": "King Pepi invites everybody to join the dance party!",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/2/5/w780.jpg",
-        "moviedb_id": 2461951
+        "thumbnail": "https://image.tmdb.org/t/p/w500/78duD7hl0PTx9d1jBDvMiKevyM5.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:2:6",
         "title": "We Are the Ghoul Girls",
+        "released": "2019-10-10",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2019-10-10T00:00:00.000Z",
         "overview": "Get to know the Ghoul Girls in this fun new song!",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/2/6/w780.jpg",
-        "moviedb_id": 2461953
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AlDQC45ezPr5sRITAiSVLnMBvja.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:2:7",
         "title": "Zombie Bop",
+        "released": "2019-10-11",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2019-10-11T00:00:00.000Z",
         "overview": "The Ghoul Girls teach everyone how to do a new dance!",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/2/7/w780.jpg",
-        "moviedb_id": 2461954
+        "thumbnail": "https://image.tmdb.org/t/p/w500/to1WzZQx1ndlTJJtLWmcquKJY3e.jpg",
+        "runtime": 4
       },
       {
         "id": "tt36535072:2:8",
         "title": "The Creepy Beat",
+        "released": "2019-10-14",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2019-10-14T00:00:00.000Z",
         "overview": "The Ghoul Girls jam out using fun, spooky sounds!",
-        "thumbnail": "https://episodes.metahub.space/tt36535072/2/8/w780.jpg",
-        "moviedb_id": 2461955
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n29Y3Vt4nm6R9V3qINocyklNos0.jpg",
+        "runtime": 4
       }
     ]
   }

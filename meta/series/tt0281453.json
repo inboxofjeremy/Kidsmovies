@@ -16,171 +16,291 @@
     "imdb": "tt0281453",
     "tmdb_id": "9370",
     "tvdb_id": "74478",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1986-04-23",
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1987-03-11",
+        "episode_count": 5,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 406676,
+        "name": "Hungry for the Game",
+        "overview": "",
+        "air_date": "1986-04-23",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406677,
+        "name": "Foul Play",
+        "overview": "",
+        "air_date": "1986-04-30",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406678,
+        "name": "The Siege of St. James's",
+        "overview": "",
+        "air_date": "1986-05-07",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406679,
+        "name": "The Promised Land",
+        "overview": "",
+        "air_date": "1986-05-14",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406680,
+        "name": "Final Demand",
+        "overview": "",
+        "air_date": "1986-05-21",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406681,
+        "name": "6",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406682,
+        "name": "7",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406683,
+        "name": "8",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406684,
+        "name": "9",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406685,
+        "name": "10",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406686,
+        "name": "The Glipton Romeos",
+        "overview": "",
+        "air_date": "1987-03-11",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406687,
+        "name": "A Question of Sports",
+        "overview": "",
+        "air_date": "1987-03-10",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406688,
+        "name": "The Italian Take-Away",
+        "overview": "",
+        "air_date": "1987-03-25",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406689,
+        "name": "Home and Away",
+        "overview": "",
+        "air_date": "1987-04-01",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 406690,
+        "name": "A Perfect Match",
+        "overview": "",
+        "air_date": "1987-04-08",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0281453:1:1",
         "title": "Hungry for the Game",
+        "released": "1986-04-23",
         "season": 1,
-        "episode": 1,
-        "number": 1,
-        "released": "1986-04-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/1/1/w780.jpg",
-        "moviedb_id": 406676
+        "episode": 1
       },
       {
         "id": "tt0281453:1:2",
         "title": "Foul Play",
+        "released": "1986-04-30",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "1986-04-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/1/2/w780.jpg",
-        "moviedb_id": 406677
+        "episode": 2
       },
       {
         "id": "tt0281453:1:3",
         "title": "The Siege of St. James's",
+        "released": "1986-05-07",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "1986-05-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/1/3/w780.jpg",
-        "moviedb_id": 406678
+        "episode": 3
       },
       {
         "id": "tt0281453:1:4",
         "title": "The Promised Land",
+        "released": "1986-05-14",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "1986-05-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/1/4/w780.jpg",
-        "moviedb_id": 406679
+        "episode": 4
       },
       {
         "id": "tt0281453:1:5",
         "title": "Final Demand",
+        "released": "1986-05-21",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "1986-05-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/1/5/w780.jpg",
-        "moviedb_id": 406680
+        "episode": 5
       },
       {
         "id": "tt0281453:1:6",
         "title": "6",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "1986-05-21T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/1/6/w780.jpg",
-        "moviedb_id": 406681
+        "episode": 6
       },
       {
         "id": "tt0281453:1:7",
         "title": "7",
         "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "1986-05-21T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/1/7/w780.jpg",
-        "moviedb_id": 406682
+        "episode": 7
       },
       {
         "id": "tt0281453:1:8",
         "title": "8",
         "season": 1,
-        "episode": 8,
-        "number": 8,
-        "released": "1986-05-21T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/1/8/w780.jpg",
-        "moviedb_id": 406683
+        "episode": 8
       },
       {
         "id": "tt0281453:1:9",
         "title": "9",
         "season": 1,
-        "episode": 9,
-        "number": 9,
-        "released": "1986-05-21T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/1/9/w780.jpg",
-        "moviedb_id": 406684
+        "episode": 9
       },
       {
         "id": "tt0281453:1:10",
         "title": "10",
         "season": 1,
-        "episode": 10,
-        "number": 10,
-        "released": "1986-05-21T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/1/10/w780.jpg",
-        "moviedb_id": 406685
+        "episode": 10
       },
       {
         "id": "tt0281453:2:1",
         "title": "The Glipton Romeos",
+        "released": "1987-03-11",
         "season": 2,
-        "episode": 1,
-        "number": 1,
-        "released": "1987-03-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/2/1/w780.jpg",
-        "moviedb_id": 406686
+        "episode": 1
       },
       {
         "id": "tt0281453:2:2",
         "title": "A Question of Sports",
+        "released": "1987-03-10",
         "season": 2,
-        "episode": 2,
-        "number": 2,
-        "released": "1987-03-11T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/2/2/w780.jpg",
-        "moviedb_id": 406687
+        "episode": 2
       },
       {
         "id": "tt0281453:2:3",
         "title": "The Italian Take-Away",
+        "released": "1987-03-25",
         "season": 2,
-        "episode": 3,
-        "number": 3,
-        "released": "1987-03-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/2/3/w780.jpg",
-        "moviedb_id": 406688
+        "episode": 3
       },
       {
         "id": "tt0281453:2:4",
         "title": "Home and Away",
+        "released": "1987-04-01",
         "season": 2,
-        "episode": 4,
-        "number": 4,
-        "released": "1987-04-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/2/4/w780.jpg",
-        "moviedb_id": 406689
+        "episode": 4
       },
       {
         "id": "tt0281453:2:5",
         "title": "A Perfect Match",
+        "released": "1987-04-08",
         "season": 2,
-        "episode": 5,
-        "number": 5,
-        "released": "1987-04-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281453/2/5/w780.jpg",
-        "moviedb_id": 406690
+        "episode": 5
       }
     ]
   }

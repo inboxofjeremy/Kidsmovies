@@ -19,62 +19,60 @@
     "imdb": "tt41538904",
     "tmdb_id": "318918",
     "tvdb_id": "476514",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Miniseries",
+        "overview": "",
+        "air_date": "2026-09-29",
+        "episode_count": 2,
+        "poster_path": "/lNEzS2CbwpIwMmhhlj3Utw8MhY7.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 7122311,
+        "name": "Tall Tales from the East Blue",
+        "overview": "Straw Hats, assemble! Sharpshooter Usopp shares how Monkey D. Luffy, Nami, Zoro and the crew banded together while clashing with enemies in the East Blue.",
+        "air_date": "2026-09-29",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 33,
+        "still_path": "/uDGAMgr6uyMZF4RJ7cElAbyctSU.jpg",
+        "vote_average": 6.4
+      },
+      {
+        "id": 7122312,
+        "name": "Grand Line, Grand Time",
+        "overview": "Next stop: The Grand Line! While island-hopping through treacherous waters, the Straw Hats meet a new wave of allies — and enemies — at every turn.",
+        "air_date": "2026-09-29",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 34,
+        "still_path": "/gZf1NOgF4TeNPCGAOjvFEx0SESS.jpg",
+        "vote_average": 7.7
+      }
+    ],
     "videos": [
       {
-        "name": "Cast Unboxing",
-        "season": 0,
-        "number": 1,
-        "firstAired": "2026-09-29T11:00:00.000Z",
-        "tvdb_id": 12081114,
-        "rating": "0",
-        "overview": "Lera Abova, Callum Kerr, Julia Rehwald, David Dastmalchian, and Charithra Chandran see their LEGO ONE PIECE sets and minifigures for the first time.",
-        "thumbnail": "https://episodes.metahub.space/tt41538904/0/1/w780.jpg",
-        "id": "tt41538904:0:1",
-        "released": "2026-09-29T11:00:00.000Z",
-        "episode": 1,
-        "description": "Lera Abova, Callum Kerr, Julia Rehwald, David Dastmalchian, and Charithra Chandran see their LEGO ONE PIECE sets and minifigures for the first time."
-      },
-      {
-        "name": "Behind the Voices",
-        "season": 0,
-        "number": 2,
-        "firstAired": "2026-09-29T11:00:00.000Z",
-        "tvdb_id": 12081115,
-        "rating": "0",
-        "overview": "This short featurette takes us inside the recording booth with the original cast, showing how they brought their live-action energy into the animated LEGO special.",
-        "thumbnail": "https://episodes.metahub.space/tt41538904/0/2/w780.jpg",
-        "id": "tt41538904:0:2",
-        "released": "2026-09-29T11:00:00.000Z",
-        "episode": 2,
-        "description": "This short featurette takes us inside the recording booth with the original cast, showing how they brought their live-action energy into the animated LEGO special."
-      },
-      {
-        "name": "Tall Tales from the East Blue",
-        "season": 1,
-        "number": 1,
-        "firstAired": "2026-09-29T11:00:00.000Z",
-        "tvdb_id": 11724304,
-        "rating": "0",
-        "overview": "Straw Hats, assemble! Sharpshooter Usopp shares how Monkey D. Luffy, Nami, Zoro and the crew banded together while clashing with enemies in the East Blue.",
-        "thumbnail": "https://episodes.metahub.space/tt41538904/1/1/w780.jpg",
         "id": "tt41538904:1:1",
-        "released": "2026-09-29T11:00:00.000Z",
+        "title": "Tall Tales from the East Blue",
+        "released": "2026-09-29",
+        "season": 1,
         "episode": 1,
-        "description": "Straw Hats, assemble! Sharpshooter Usopp shares how Monkey D. Luffy, Nami, Zoro and the crew banded together while clashing with enemies in the East Blue."
+        "overview": "Straw Hats, assemble! Sharpshooter Usopp shares how Monkey D. Luffy, Nami, Zoro and the crew banded together while clashing with enemies in the East Blue.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uDGAMgr6uyMZF4RJ7cElAbyctSU.jpg",
+        "runtime": 33
       },
       {
-        "name": "Grand Line, Grand Time",
-        "season": 1,
-        "number": 2,
-        "firstAired": "2026-09-29T11:00:00.000Z",
-        "tvdb_id": 11724305,
-        "rating": "0",
-        "overview": "Next stop: The Grand Line! While island-hopping through treacherous waters, the Straw Hats meet a new wave of allies — and enemies — at every turn.",
-        "thumbnail": "https://episodes.metahub.space/tt41538904/1/2/w780.jpg",
         "id": "tt41538904:1:2",
-        "released": "2026-09-29T11:00:00.000Z",
+        "title": "Grand Line, Grand Time",
+        "released": "2026-09-29",
+        "season": 1,
         "episode": 2,
-        "description": "Next stop: The Grand Line! While island-hopping through treacherous waters, the Straw Hats meet a new wave of allies — and enemies — at every turn."
+        "overview": "Next stop: The Grand Line! While island-hopping through treacherous waters, the Straw Hats meet a new wave of allies — and enemies — at every turn.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gZf1NOgF4TeNPCGAOjvFEx0SESS.jpg",
+        "runtime": 34
       }
     ]
   }

@@ -22,34 +22,58 @@
     "imdb": "tt0205214",
     "tmdb_id": "56299",
     "tvdb_id": "212131",
-    "videos": [
+    "seasons": [
       {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1999-11-07",
+        "episode_count": 2,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1237956,
         "name": "Part 1",
-        "season": 1,
-        "number": 1,
-        "firstAired": "1999-11-06T23:00:00.000Z",
-        "tvdb_id": 4098307,
-        "rating": "",
-        "overview": "American businessman Jack Woods rents a cottage on the enchanted Emerald Isle which is occupied by a family of leprechauns. Leprechaun Seamus Muldoon's son and son's friends crash the fairies' costume ball and Muldoon's son falls in love with fairy Princess Jessica. Their love re-ignites a feud between the leprechauns and the fairies, which escalates into a war. The Grand Banshee warns of terrible consequences and Jack Woods is chosen to make peace. Woods interrupts his own romance with an Irish beauty to help, and becomes involved in a strange and wonderful magical adventure. ",
-        "thumbnail": "https://episodes.metahub.space/tt0205214/1/1/w780.jpg",
-        "id": "tt0205214:1:1",
-        "released": "1999-11-06T23:00:00.000Z",
-        "episode": 1,
-        "description": "American businessman Jack Woods rents a cottage on the enchanted Emerald Isle which is occupied by a family of leprechauns. Leprechaun Seamus Muldoon's son and son's friends crash the fairies' costume ball and Muldoon's son falls in love with fairy Princess Jessica. Their love re-ignites a feud between the leprechauns and the fairies, which escalates into a war. The Grand Banshee warns of terrible consequences and Jack Woods is chosen to make peace. Woods interrupts his own romance with an Irish beauty to help, and becomes involved in a strange and wonderful magical adventure. "
+        "overview": "",
+        "air_date": "1999-11-07",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 85,
+        "still_path": "/5rbcQg5xUH7p3vzYG8k6ZFCkwbN.jpg",
+        "vote_average": 0
       },
       {
+        "id": 1237957,
         "name": "Part 2",
+        "overview": "",
+        "air_date": "1999-11-08",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 85,
+        "still_path": "/t5BtuQWPjBsvd25MIwCLY9CRj80.jpg",
+        "vote_average": 0
+      }
+    ],
+    "videos": [
+      {
+        "id": "tt0205214:1:1",
+        "title": "Part 1",
+        "released": "1999-11-07",
         "season": 1,
-        "number": 2,
-        "firstAired": "1999-11-06T23:00:00.000Z",
-        "tvdb_id": 4098308,
-        "rating": "",
-        "overview": "American businessman Jack Woods rents a cottage on the enchanted Emerald Isle which is occupied by a family of leprechauns. Leprechaun Seamus Muldoon's son and son's friends crash the fairies' costume ball and Muldoon's son falls in love with fairy Princess Jessica. Their love re-ignites a feud between the leprechauns and the fairies, which escalates into a war. The Grand Banshee warns of terrible consequences and Jack Woods is chosen to make peace. Woods interrupts his own romance with an Irish beauty to help, and becomes involved in a strange and wonderful magical adventure. ",
-        "thumbnail": "https://episodes.metahub.space/tt0205214/1/2/w780.jpg",
+        "episode": 1,
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5rbcQg5xUH7p3vzYG8k6ZFCkwbN.jpg",
+        "runtime": 85
+      },
+      {
         "id": "tt0205214:1:2",
-        "released": "1999-11-06T23:00:00.000Z",
+        "title": "Part 2",
+        "released": "1999-11-08",
+        "season": 1,
         "episode": 2,
-        "description": "American businessman Jack Woods rents a cottage on the enchanted Emerald Isle which is occupied by a family of leprechauns. Leprechaun Seamus Muldoon's son and son's friends crash the fairies' costume ball and Muldoon's son falls in love with fairy Princess Jessica. Their love re-ignites a feud between the leprechauns and the fairies, which escalates into a war. The Grand Banshee warns of terrible consequences and Jack Woods is chosen to make peace. Woods interrupts his own romance with an Irish beauty to help, and becomes involved in a strange and wonderful magical adventure. "
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t5BtuQWPjBsvd25MIwCLY9CRj80.jpg",
+        "runtime": 85
       }
     ]
   }

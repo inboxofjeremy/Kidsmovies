@@ -14,62 +14,102 @@
     "imdb": "tt11165358",
     "tmdb_id": "94810",
     "tvdb_id": "458354",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Miniseries",
+        "overview": "",
+        "air_date": "2020-06-25",
+        "episode_count": 4,
+        "poster_path": "/9Q2ndDYqfNPleI1p5LDmqeD4WCs.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1961665,
+        "name": "BMO",
+        "overview": "BMO travels to a far corner of the galaxy to save its people from a deadly threat.",
+        "air_date": "2020-06-25",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 45,
+        "still_path": "/c8RAEwqkdLzpUQyYs8Dj1h6UB20.jpg",
+        "vote_average": 8.4
+      },
+      {
+        "id": 1961673,
+        "name": "Obsidian",
+        "overview": "Marceline and Princess Bubblegum journey to the imposing, beautiful Glass Kingdom, and deep into their tumultuous past, to prevent an earthshaking catastrophe.",
+        "air_date": "2020-11-19",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 45,
+        "still_path": "/elnSRTs1Gv2PETSPZWr5t61LOso.jpg",
+        "vote_average": 7.962
+      },
+      {
+        "id": 1961677,
+        "name": "Together Again",
+        "overview": "Brings Finn and Jake together again, to rediscover their brotherly bond and embark on the most important adventure of their lives.",
+        "air_date": "2021-05-20",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 46,
+        "still_path": "/qS04jRYfYrffoXgM0t6olmZMEJh.jpg",
+        "vote_average": 9.1
+      },
+      {
+        "id": 1961675,
+        "name": "Wizard City",
+        "overview": "Follows Peppermint Butler, starting over at the beginning, as just another inexperienced Wizard School student. When mysterious events at the campus cast suspicion on Pep, and his checkered past, can he master the mystic arts in time?",
+        "air_date": "2021-09-02",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 50,
+        "still_path": "/wcuczVn8OOkxz2D61gRolYr3WTw.jpg",
+        "vote_average": 8.2
+      }
+    ],
     "videos": [
       {
-        "name": "BMO",
-        "season": 1,
-        "number": 1,
-        "firstAired": "2020-06-25T08:00:00.000Z",
-        "tvdb_id": 10878847,
-        "rating": "0",
-        "overview": "A deadly space emergency in the farthest reaches of the galaxy finds Sheriff BMO and Deputy Y5 rushing against the clock to save the day.",
-        "thumbnail": "https://episodes.metahub.space/tt11165358/1/1/w780.jpg",
         "id": "tt11165358:1:1",
-        "released": "2020-06-25T08:00:00.000Z",
+        "title": "BMO",
+        "released": "2020-06-25",
+        "season": 1,
         "episode": 1,
-        "description": "A deadly space emergency in the farthest reaches of the galaxy finds Sheriff BMO and Deputy Y5 rushing against the clock to save the day."
+        "overview": "BMO travels to a far corner of the galaxy to save its people from a deadly threat.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c8RAEwqkdLzpUQyYs8Dj1h6UB20.jpg",
+        "runtime": 45
       },
       {
-        "name": "Obsidian",
-        "season": 1,
-        "number": 2,
-        "firstAired": "2020-11-19T08:00:00.000Z",
-        "tvdb_id": 10878848,
-        "rating": "0",
-        "overview": "Marceline and Princess Bubblegum must face off against demons from their past in order to defeat a reawakened enemy in the Glass Kingdom.",
-        "thumbnail": "https://episodes.metahub.space/tt11165358/1/2/w780.jpg",
         "id": "tt11165358:1:2",
-        "released": "2020-11-19T08:00:00.000Z",
+        "title": "Obsidian",
+        "released": "2020-11-19",
+        "season": 1,
         "episode": 2,
-        "description": "Marceline and Princess Bubblegum must face off against demons from their past in order to defeat a reawakened enemy in the Glass Kingdom."
+        "overview": "Marceline and Princess Bubblegum journey to the imposing, beautiful Glass Kingdom, and deep into their tumultuous past, to prevent an earthshaking catastrophe.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/elnSRTs1Gv2PETSPZWr5t61LOso.jpg",
+        "runtime": 45
       },
       {
-        "name": "Together Again",
-        "season": 1,
-        "number": 3,
-        "firstAired": "2021-05-20T08:00:00.000Z",
-        "tvdb_id": 10878849,
-        "rating": "0",
-        "overview": "Finn and Jake are together again, rediscovering their brotherly bond and embarking on a new adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt11165358/1/3/w780.jpg",
         "id": "tt11165358:1:3",
-        "released": "2021-05-20T08:00:00.000Z",
+        "title": "Together Again",
+        "released": "2021-05-20",
+        "season": 1,
         "episode": 3,
-        "description": "Finn and Jake are together again, rediscovering their brotherly bond and embarking on a new adventure."
+        "overview": "Brings Finn and Jake together again, to rediscover their brotherly bond and embark on the most important adventure of their lives.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qS04jRYfYrffoXgM0t6olmZMEJh.jpg",
+        "runtime": 46
       },
       {
-        "name": "Wizard City",
-        "season": 1,
-        "number": 4,
-        "firstAired": "2021-09-02T08:00:00.000Z",
-        "tvdb_id": 10878850,
-        "rating": "0",
-        "overview": "Peppermint Butler starts over as just another inexperienced student at a wizard school filled with dangerous secrets.",
-        "thumbnail": "https://episodes.metahub.space/tt11165358/1/4/w780.jpg",
         "id": "tt11165358:1:4",
-        "released": "2021-09-02T08:00:00.000Z",
+        "title": "Wizard City",
+        "released": "2021-09-02",
+        "season": 1,
         "episode": 4,
-        "description": "Peppermint Butler starts over as just another inexperienced student at a wizard school filled with dangerous secrets."
+        "overview": "Follows Peppermint Butler, starting over at the beginning, as just another inexperienced Wizard School student. When mysterious events at the campus cast suspicion on Pep, and his checkered past, can he master the mystic arts in time?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wcuczVn8OOkxz2D61gRolYr3WTw.jpg",
+        "runtime": 50
       }
     ]
   }

@@ -18,226 +18,446 @@
     "imdb": "tt18214248",
     "tmdb_id": "157433",
     "tvdb_id": "416373",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Yi, Jin and Peng discover a magical world, and along with their yeti friend Everest, they lend a helping hand to the city's mythical creatures.",
+        "air_date": "2022-10-05",
+        "episode_count": 10,
+        "poster_path": "/rk3eYIsdGge9A8DlrqMYI7IKJ6m.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Yi, Jin and Peng’s world is forever changed when the public finds out about the existence of magical creatures. With the help of Everest, the friends form a ‘Creature Brigade’ in order to help the mystical beings find a safe haven while protecting them from prying eyes. It’s not always going to be easy for humans and creatures to peacefully coexist, especially when Yi is being watched by a mysterious force.",
+        "air_date": "2023-03-29",
+        "episode_count": 10,
+        "poster_path": "/2SoFCXEOtGa5HsG9PcJSdpkMKbe.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3499986,
+        "name": "Everest Returns",
+        "overview": "Yi struggles to recreate her violin magic without Everest. As her mom and NaiNai prepare for the grand opening of their family dumpling shop, Yi, Jin, and Peng discover that Yi’s violin has attracted a magical bird-like creature.",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/6nbWxjFYUtgcHTONJxOdifREupk.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3940102,
+        "name": "Welcome Home, Everest!",
+        "overview": "While Yi and the crew try to pinpoint how Yi’s magic works, they notice that Everest isn’t looking too hot. In fact, he’s too hot. The crew tries everything to cool him down, even begging their old foe, Burnish, for help.",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/jSflAscdYKCjJgKtNxvk1vHNJjL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3940103,
+        "name": "Sewer Koi and the Museum Heist",
+        "overview": "An earth-shaking rumble signals the arrival of a new creature, but Yi and Jin butt heads, each convinced they’re the better team leader. The crew eventually discovers that the massive Sewer Koi is behind the earthquakes.",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/ltqf9fDRdSg9Cc6D3LPDXlupuiC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3940104,
+        "name": "Peng vs. Peng",
+        "overview": "With the sudden closing of a local candy shop, NaiNai is busy trying to recreate its famous candied fruit. But after a late-night sugar binge in NaiNai’s stash, Peng starts acting strangely. It turns out that he’s possessed by magical creatures!",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/jRHjPptIAFiMNUwV7INzGtmxqWl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3940105,
+        "name": "Jin's New Look",
+        "overview": "On the brink of his highly-anticipated White Coat Ceremony at school, Jin proudly dons his new white doctor’s coat around town, unwittingly drawing the attention of a creature named Morty.",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/9vJ8azPod6xLWrVL5W3ahJa8Lr0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3940106,
+        "name": "A Cabbage Kinda Day",
+        "overview": "Already stretched thin between responsibilities, Yi discovers one of Morty’s babies still in her building. She attempts to juggle her various responsibilities, but it’s too much and she accidentally “loses” Mini-Morty.",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/5upkU8zdmBlbg22ElEq6eo4Vtq6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3940107,
+        "name": "Yeti Superstitious",
+        "overview": "Right before basketball tryouts, Peng learns from NaiNai that it is his “big bad” year on the zodiac calendar – which means bad luck.",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/ldChuh8KerkNqLhDgcgPn2dmaSb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3940108,
+        "name": "Toad-al Recall",
+        "overview": "A wish-granting toad drops into Yi and the crew’s life just as the dumpling shop is being reviewed by a food magazine writer.",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": "/rJ6qMgWAVgdNh0ye3I8airKXPfq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3940109,
+        "name": "Chinese Nian Year (1)",
+        "overview": "It’s Chinese New Year! With Yi and Jin tied up in their respective CNY festival performances, Peng and a semi-disguised Everest hit the festive streets, eating and enjoying everything in sight.",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": "/1mxxEfhfHbRkd7c9S7ouB16fO1S.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3940110,
+        "name": "Chinese Nian Year (2)",
+        "overview": "Yi realizes that Peng and Everest were taken by Nian, the legendary dragon-like creature associated with Chinese New Year – and he’s also taken their other creature friends!",
+        "air_date": "2022-10-05",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": "/8BgyL708WvrheSMHsm8RENP5pid.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4240508,
+        "name": "Wu You Gonna Call?",
+        "overview": "After the reveal of magical creatures’ existence and Yi’s magic ability in at the end of Season 1, the city’s citizens are unsure how to feel about this new revelation. A popular vlogger sets out to capture viral-worthy footage of creatures and magic.",
+        "air_date": "2023-03-29",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/t7TnLlBxW9xJllAPBXZs9xxNXwz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4240540,
+        "name": "The Ditch Sitch",
+        "overview": "The crew gets their first ping on their new creature-helping app! A dried up jellyfish-type creature has been discovered at a construction site, and the anti-creature contractor wants it GONE.",
+        "air_date": "2023-03-29",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/dd3FJK36aNZByYr9WjGI95rInIy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4240541,
+        "name": "Tales from the Fox’s Tails",
+        "overview": "When a mysterious creature keeps stealing people’s prized possessions, the crew discovers the Nine-Tailed Fox, a trickster rooted in Chinese lore.",
+        "air_date": "2023-03-29",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/7omgvqnEGS6yEs9x1MzpqHk0N6Q.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4240542,
+        "name": "Yi’s LiLi-est Fan",
+        "overview": "While Everest is going through some typical teenager growing pains, a welcome distraction comes in the form of LiLi, an adorable nine-year-old who’s positively obsessed with Yi, Everest, and the crew’s pursuits.",
+        "air_date": "2023-03-29",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/24EYgBdRYfhA1iOREVxUGHNnFpw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4240543,
+        "name": "Qilin-mania",
+        "overview": "Superstar-level mania sets in when the renowned and prosperity-brining creature Qilin appears in front of Yi’s building.",
+        "air_date": "2023-03-29",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/eY4KWaXhgkIT7wShFaZhYgeVxIb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4240544,
+        "name": "Shack Attack",
+        "overview": "The crew tracks down the source of the havoc-wreaking robot “Qilin” and winds up trapped by Mr. Lung, the Minticon-using candymaker who disappeared in Season 1.",
+        "air_date": "2023-03-29",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/51VZmYiZSkZMXrU7NonXIrI9KTx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4240545,
+        "name": "We Meat Again",
+        "overview": "After their intense battle against Mr. Lung, the Creature Brigade disbands, leaving Yi and Everest as the remaining creature helpers.",
+        "air_date": "2023-03-29",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/pelgJap85OGSi9Tek3phuikS5gq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4240546,
+        "name": "A Hair-ifying Night",
+        "overview": "Our crew heads out of the city to reconnect with nature at a once-popular campsite, now deserted and in ruins owing to the urban legend of Yeren: a huge, hairy man who escaped from clown school as the tale goes.",
+        "air_date": "2023-03-29",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": "/vavilMwgp0exfPpgzGitGc04y0Z.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4240547,
+        "name": "Please Hold for the Next Representative",
+        "overview": "Yi and the crew are overrun with pings from humans who are frustrated by creatures they now live alongside. Just when they think they’ve solved one issue, another springs up – and then that original one pops up again too!",
+        "air_date": "2023-03-29",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": "/jqtQGKcrbV1zzkvBPfSyLkHA8tv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4240548,
+        "name": "Please Hold While We Connect You",
+        "overview": "In the wake of the previous episode, the magical creatures have all vanished and the world at large has gone gray. Desperate to fix things, the crew travels to the Magical Realm to confront the omniscient Great Watcher, who was a tempting offer for Yi.",
+        "air_date": "2023-03-29",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": "/rCUSGyR2zdMWzEio82rt0kxouiE.jpg",
+        "vote_average": 10
+      }
+    ],
     "videos": [
       {
         "id": "tt18214248:1:1",
         "title": "Everest Returns",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-05T00:00:00.000Z",
         "overview": "Yi struggles to recreate her violin magic without Everest. As her mom and NaiNai prepare for the grand opening of their family dumpling shop, Yi, Jin, and Peng discover that Yi’s violin has attracted a magical bird-like creature.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/1/1/w780.jpg",
-        "moviedb_id": 3499986
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6nbWxjFYUtgcHTONJxOdifREupk.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:1:2",
         "title": "Welcome Home, Everest!",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-05T00:00:01.000Z",
         "overview": "While Yi and the crew try to pinpoint how Yi’s magic works, they notice that Everest isn’t looking too hot. In fact, he’s too hot. The crew tries everything to cool him down, even begging their old foe, Burnish, for help.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/1/2/w780.jpg",
-        "moviedb_id": 3940102
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jSflAscdYKCjJgKtNxvk1vHNJjL.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:1:3",
         "title": "Sewer Koi and the Museum Heist",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-05T00:00:02.000Z",
         "overview": "An earth-shaking rumble signals the arrival of a new creature, but Yi and Jin butt heads, each convinced they’re the better team leader. The crew eventually discovers that the massive Sewer Koi is behind the earthquakes.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/1/3/w780.jpg",
-        "moviedb_id": 3940103
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ltqf9fDRdSg9Cc6D3LPDXlupuiC.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:1:4",
         "title": "Peng vs. Peng",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-10-05T00:00:03.000Z",
         "overview": "With the sudden closing of a local candy shop, NaiNai is busy trying to recreate its famous candied fruit. But after a late-night sugar binge in NaiNai’s stash, Peng starts acting strangely. It turns out that he’s possessed by magical creatures!",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/1/4/w780.jpg",
-        "moviedb_id": 3940104
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jRHjPptIAFiMNUwV7INzGtmxqWl.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:1:5",
         "title": "Jin's New Look",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-10-05T00:00:04.000Z",
         "overview": "On the brink of his highly-anticipated White Coat Ceremony at school, Jin proudly dons his new white doctor’s coat around town, unwittingly drawing the attention of a creature named Morty.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/1/5/w780.jpg",
-        "moviedb_id": 3940105
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9vJ8azPod6xLWrVL5W3ahJa8Lr0.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:1:6",
         "title": "A Cabbage Kinda Day",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-10-05T00:00:05.000Z",
         "overview": "Already stretched thin between responsibilities, Yi discovers one of Morty’s babies still in her building. She attempts to juggle her various responsibilities, but it’s too much and she accidentally “loses” Mini-Morty.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/1/6/w780.jpg",
-        "moviedb_id": 3940106
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5upkU8zdmBlbg22ElEq6eo4Vtq6.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:1:7",
         "title": "Yeti Superstitious",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-10-05T00:00:06.000Z",
         "overview": "Right before basketball tryouts, Peng learns from NaiNai that it is his “big bad” year on the zodiac calendar – which means bad luck.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/1/7/w780.jpg",
-        "moviedb_id": 3940107
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ldChuh8KerkNqLhDgcgPn2dmaSb.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:1:8",
         "title": "Toad-al Recall",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-10-05T00:00:07.000Z",
         "overview": "A wish-granting toad drops into Yi and the crew’s life just as the dumpling shop is being reviewed by a food magazine writer.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/1/8/w780.jpg",
-        "moviedb_id": 3940108
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rJ6qMgWAVgdNh0ye3I8airKXPfq.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:1:9",
         "title": "Chinese Nian Year (1)",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-10-05T00:00:08.000Z",
         "overview": "It’s Chinese New Year! With Yi and Jin tied up in their respective CNY festival performances, Peng and a semi-disguised Everest hit the festive streets, eating and enjoying everything in sight.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/1/9/w780.jpg",
-        "moviedb_id": 3940109
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1mxxEfhfHbRkd7c9S7ouB16fO1S.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:1:10",
         "title": "Chinese Nian Year (2)",
+        "released": "2022-10-05",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-10-05T00:00:09.000Z",
         "overview": "Yi realizes that Peng and Everest were taken by Nian, the legendary dragon-like creature associated with Chinese New Year – and he’s also taken their other creature friends!",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/1/10/w780.jpg",
-        "moviedb_id": 3940110
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8BgyL708WvrheSMHsm8RENP5pid.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:2:1",
         "title": "Wu You Gonna Call?",
+        "released": "2023-03-29",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-03-29T00:00:00.000Z",
         "overview": "After the reveal of magical creatures’ existence and Yi’s magic ability in at the end of Season 1, the city’s citizens are unsure how to feel about this new revelation. A popular vlogger sets out to capture viral-worthy footage of creatures and magic.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/2/1/w780.jpg",
-        "moviedb_id": 4240508
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t7TnLlBxW9xJllAPBXZs9xxNXwz.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:2:2",
         "title": "The Ditch Sitch",
+        "released": "2023-03-29",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-03-29T00:00:01.000Z",
         "overview": "The crew gets their first ping on their new creature-helping app! A dried up jellyfish-type creature has been discovered at a construction site, and the anti-creature contractor wants it GONE.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/2/2/w780.jpg",
-        "moviedb_id": 4240540
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dd3FJK36aNZByYr9WjGI95rInIy.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:2:3",
         "title": "Tales from the Fox’s Tails",
+        "released": "2023-03-29",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-03-29T00:00:02.000Z",
         "overview": "When a mysterious creature keeps stealing people’s prized possessions, the crew discovers the Nine-Tailed Fox, a trickster rooted in Chinese lore.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/2/3/w780.jpg",
-        "moviedb_id": 4240541
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7omgvqnEGS6yEs9x1MzpqHk0N6Q.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:2:4",
         "title": "Yi’s LiLi-est Fan",
+        "released": "2023-03-29",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-03-29T00:00:03.000Z",
         "overview": "While Everest is going through some typical teenager growing pains, a welcome distraction comes in the form of LiLi, an adorable nine-year-old who’s positively obsessed with Yi, Everest, and the crew’s pursuits.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/2/4/w780.jpg",
-        "moviedb_id": 4240542
+        "thumbnail": "https://image.tmdb.org/t/p/w500/24EYgBdRYfhA1iOREVxUGHNnFpw.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:2:5",
         "title": "Qilin-mania",
+        "released": "2023-03-29",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-03-29T00:00:04.000Z",
         "overview": "Superstar-level mania sets in when the renowned and prosperity-brining creature Qilin appears in front of Yi’s building.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/2/5/w780.jpg",
-        "moviedb_id": 4240543
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eY4KWaXhgkIT7wShFaZhYgeVxIb.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:2:6",
         "title": "Shack Attack",
+        "released": "2023-03-29",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-03-29T00:00:05.000Z",
         "overview": "The crew tracks down the source of the havoc-wreaking robot “Qilin” and winds up trapped by Mr. Lung, the Minticon-using candymaker who disappeared in Season 1.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/2/6/w780.jpg",
-        "moviedb_id": 4240544
+        "thumbnail": "https://image.tmdb.org/t/p/w500/51VZmYiZSkZMXrU7NonXIrI9KTx.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:2:7",
         "title": "We Meat Again",
+        "released": "2023-03-29",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-03-29T00:00:06.000Z",
         "overview": "After their intense battle against Mr. Lung, the Creature Brigade disbands, leaving Yi and Everest as the remaining creature helpers.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/2/7/w780.jpg",
-        "moviedb_id": 4240545
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pelgJap85OGSi9Tek3phuikS5gq.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:2:8",
         "title": "A Hair-ifying Night",
+        "released": "2023-03-29",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-03-29T00:00:07.000Z",
         "overview": "Our crew heads out of the city to reconnect with nature at a once-popular campsite, now deserted and in ruins owing to the urban legend of Yeren: a huge, hairy man who escaped from clown school as the tale goes.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/2/8/w780.jpg",
-        "moviedb_id": 4240546
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vavilMwgp0exfPpgzGitGc04y0Z.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:2:9",
         "title": "Please Hold for the Next Representative",
+        "released": "2023-03-29",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2023-03-29T00:00:08.000Z",
         "overview": "Yi and the crew are overrun with pings from humans who are frustrated by creatures they now live alongside. Just when they think they’ve solved one issue, another springs up – and then that original one pops up again too!",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/2/9/w780.jpg",
-        "moviedb_id": 4240547
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jqtQGKcrbV1zzkvBPfSyLkHA8tv.jpg",
+        "runtime": 24
       },
       {
         "id": "tt18214248:2:10",
         "title": "Please Hold While We Connect You",
+        "released": "2023-03-29",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2023-03-29T00:00:09.000Z",
         "overview": "In the wake of the previous episode, the magical creatures have all vanished and the world at large has gone gray. Desperate to fix things, the crew travels to the Magical Realm to confront the omniscient Great Watcher, who was a tempting offer for Yi.",
-        "thumbnail": "https://episodes.metahub.space/tt18214248/2/10/w780.jpg",
-        "moviedb_id": 4240548
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rCUSGyR2zdMWzEio82rt0kxouiE.jpg",
+        "runtime": 24
       }
     ]
   }

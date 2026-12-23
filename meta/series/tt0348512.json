@@ -18,578 +18,1103 @@
     "imdb": "tt0348512",
     "tmdb_id": "6278",
     "tvdb_id": "72234",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1999-10-10",
+        "episode_count": 26,
+        "poster_path": "/sdVZsBFen8WOXhkucaPmlgQ8gY.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2000-03-06",
+        "episode_count": 26,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 373312,
+        "name": "Full Metal Grizz",
+        "overview": "Lazlo leaves the babies in the care of their nasty new next-door neighbor, retired Marine Leslie Grisbaum.",
+        "air_date": "1999-10-10",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/dJxXwGnHjkGEn5s6WKvlhtwfmxa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373311,
+        "name": "Attack of the Cownibals",
+        "overview": "Alien cows have come to Earth to feast on the planet's own cows, causing a global milk shortage. It's up to the babies to put a stop to their plans.",
+        "air_date": "1999-10-10",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/6NMAvalFkPQSRBjIrOCPBCGp1bU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373308,
+        "name": "Molar Attack",
+        "overview": "A teething Meg goes on a destructive rampage through the city, looking for something to soothe her painful, aching gums.",
+        "air_date": "1999-10-13",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/8zYWKrCrqqg9IF2GJLO243lCzKB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373309,
+        "name": "The Boy in the Drastic Bubble",
+        "overview": "A trouble-making sprite named Milo pops out of the bathtub with plans to take over the orphanage.",
+        "air_date": "1999-10-13",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/bkB0iKTF3OotLBlQoK5z1kvgHOP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373314,
+        "name": "Chicken Pox Outbreak",
+        "overview": "Derrick escapes the orphanage in order to avoid his immunization shot, and ends up infecting the city with a mega strain of chicken pox.",
+        "air_date": "1999-10-20",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/apZmIBEYHG3QIItzH9y6lezHUki.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373310,
+        "name": "Don't Let the Bed Bugs Bite",
+        "overview": "A restless Meg rips off her mattress tag, releasing a swarm of mutant bed bugs all over the city. Once the babies get the idea that the bugs have swallowed Lazlo, they fly into bug-squishing action!",
+        "air_date": "1999-10-20",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/fIctZFUG5qJJ5hu9wR24Wk0mixo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373313,
+        "name": "Adoption D-Day",
+        "overview": "Meg gets adopted by a husband and wife… who just so happen to be aliens from the planet Myanus, a balloon community that lives off farts.",
+        "air_date": "1999-10-27",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/kiXjHBHmoHtrWMpedk8B4ey6d0a.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373315,
+        "name": "Crustacean Frustration",
+        "overview": "Out at a local seafood restaurant, Derrick gets an allergic reaction to shellfish, causing him to morph into different sea creatures every time he burps.",
+        "air_date": "1999-10-27",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/hW4UzXq1DCq1f33WUfumpXC2v8j.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373316,
+        "name": "The In Breed",
+        "overview": "A visit to the world’s largest ball of string takes an unexpected turn when the babies get taken by a family of hillbillies.",
+        "air_date": "1999-11-03",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/ism7DOPe57qwE9L0t5sBPkw95jt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373317,
+        "name": "Destructive Nature",
+        "overview": "A camp-out in the forest turns into a tree-shaking search when Meg loses her teddy bear Stitchy.",
+        "air_date": "1999-12-15",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/2yh6wxIAzmOxiK7yZocwqawcNDa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373320,
+        "name": "The Island of Dr. Thoreau",
+        "overview": "While stranded on an island filled with hideous, mutated creatures, Lazlo gets kidnapped by a mad scientist. It's the Mega Babies to the rescue!",
+        "air_date": "1999-11-10",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/kpsuCZvbn0XOdUM9wrZf3ibgAKO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373318,
+        "name": "Journey to the Center of the Sewer",
+        "overview": "The babies fighting over their Sloppy Meal prize at Barfburger ends with Buck accidentally flushing Meg and Derrick down the toilet. There, they find the restaurant's CEO bent on world domination.",
+        "air_date": "1999-12-08",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/oveeb2JRCj5XucPQA26biTge7bR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373319,
+        "name": "Inner Ear Inferno",
+        "overview": "When Derrick gets a nasty ear infection, Lazlo shrinks Meg and Buck down to find the cause and give it a good cleaning.",
+        "air_date": "1999-11-12",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/ZjHUvsSpMkMxYD2Cuqyz3Uh979.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373321,
+        "name": "Lost Freeway",
+        "overview": "On their way to claim a prize at Druckey's Diner, Lazlo and the babies get lost on a mysterious freeway, where the freakiest and creepiest reside.",
+        "air_date": "1999-11-17",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/xJnBFpxCP6q9zWuOcfh2bA08LNQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373322,
+        "name": "Dr. Franken-Buck",
+        "overview": "Lazlo creates a formula for cookies that supercharge the brain. When Buck ends up eating one of her cookies, he becomes a genius and eventually takes over the world.",
+        "air_date": "1999-12-15",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/ydDg1xHSj68qJJfsENG1LBPzg0s.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373323,
+        "name": "Intergalactic Battle of the Babies",
+        "overview": "The trio faces off against alien babies in an intergalactic game show.",
+        "air_date": "1999-11-24",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/p9bnn0qfscTq32jNyCetnw87LvV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221578,
+        "name": "The Evil Eye",
+        "overview": "A trip to the swimming pool turns hectic when a sentient pinkeye virus named Wink joins in and creates a mutant army intent on conquering the city.",
+        "air_date": "2000-03-19",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/l2vWtumxkDpUAUrnqoGu7SAw2xE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221586,
+        "name": "A Mega Christmas",
+        "overview": "Santa Claus is kidnapped by an evil alien planning to take over and put an end to Christmas. And the Perfect Angels Orphanage is his first stop.",
+        "air_date": "1999-12-20",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/mCP2EvJuGLTFAXJK3Meuwl8Vmr8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221592,
+        "name": "Alien Withdrawal",
+        "overview": "The babies face off against a trio of aliens robbing the bank for three of the rarest coins in the world.",
+        "air_date": "1999-12-26",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/k4BPldVDE5zIaBJkePt4p74BSbi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221609,
+        "name": "Nursery Slimes",
+        "overview": "The babies get dropped off at a fancy daycare, where their disgusting antics drive the teacher off the wall!",
+        "air_date": "1999-12-01",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/n8UQcAbMpj8hlkIb8jBxl55Uv7M.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221611,
+        "name": "Ice Ice Baby",
+        "overview": "",
+        "air_date": "1999-11-17",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/t115f1X7VVIiI71y2LDIXVTIs4Y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221612,
+        "name": "Nightmare of the Sleepwalker",
+        "overview": "Buck wreaks havoc all over the city with his sleepwalking. When he ends up stumbling into a wrestling arena, it's up to Meg and Derrick to save him.",
+        "air_date": "1999-11-03",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/nEnUbh0gYhFnCuDHzRkNF1T1w1y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221617,
+        "name": "The Flight of the Killer Zombees",
+        "overview": "Derrick unknowingly destroys the planet of a race of alien bees, leading to an all-out invasion that the babies must put an end to.",
+        "air_date": "1999-12-26",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": "/nkUg124kGkZxrbQq1VpIbn9YXZT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221621,
+        "name": "If a Wood Chuck Upchucks",
+        "overview": "The babies cause onslaughts of havoc at Follywood, their favorite amusement park.",
+        "air_date": "1999-12-01",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": "/ex7nYmWjJo2xSI9U2nvcKGVQQUn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221623,
+        "name": "Berried Alive",
+        "overview": "",
+        "air_date": "1999-11-10",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": "/dJIHZSSnroVB4X9mJsGEzRjZM14.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221624,
+        "name": "Inspection Insurrection",
+        "overview": "When Nurse Lazlo gets hit in the head, she starts acting as if she's one of the babies… just as the state inspector comes by for a visit!",
+        "air_date": "1999-12-08",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 11,
+        "still_path": "/3foLQVwCLFjr64Z9LTPSxMSyiPd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373324,
+        "name": "Exterminator Bob",
+        "overview": "",
+        "air_date": "2000-03-06",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/dCJ5Jn8TQOoWl5zfCNLprCkrATx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373325,
+        "name": "Vampire Girls",
+        "overview": "Meg gets hypnotized by a group of teenage vampires into helping them build a dome around Your City to block the sunlight.",
+        "air_date": "1999-12-20",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/8bQAAOBf5gn2WJh4ivx8GNXzgRt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373331,
+        "name": "Portrait of a Madman",
+        "overview": "",
+        "air_date": "2000-03-06",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/1PsDSXhyr3mGStqHmwJBDuFSz0d.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373327,
+        "name": "The Potty's Over",
+        "overview": "Just as Lazlo starts potty-training the babies, a diabolical diaper manufacturer brings every toilet in town to life and forces the world into wearing diapers.",
+        "air_date": "2000-03-08",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/agLtPWQErnafm89wThHlB6IePjU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373332,
+        "name": "Beach from Beyond",
+        "overview": "After battling so many monsters and aliens, the babies take a stressed-out Lazlo to the beach to relax. The trio drives everyone else visiting mad with their antics, but Lazlo's paranoia and concern for their safety drives her to the brink of insanity!",
+        "air_date": "2000-03-15",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/3Z3tDlBFL7T9RUEu7q1i6Xcif2N.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373326,
+        "name": "Toxic Hobby",
+        "overview": "One rainy day, the babies decide to do some finger painting. Unfortunately, their “paint” turns out to be a toxic substance that ends up bringing their drawings to life and going on a rampage through the city.",
+        "air_date": "2000-03-08",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/hTDHXoESnmG2SmM9Kg1iHtUJJ2P.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373329,
+        "name": "Killer Dillers from Outer Space",
+        "overview": "An alien race of dill pickles comes to Earth to turn the population into pickles as revenge for eating their species. Meanwhile, they seek to eliminate their biggest threat, Buck.",
+        "air_date": "2000-03-25",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/3wy6fCy1BXCNrpeBEuOXdrcRpuP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373330,
+        "name": "It's My Party and I'll Puke if I Want To",
+        "overview": "",
+        "air_date": "2000-03-15",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/uDcw1W4HdksBfAmgNdHSIFKZEaN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373328,
+        "name": "Re-Usable Terror",
+        "overview": "While visiting the local dump, our heroes meet a recycling-obsessed man who builds a mechanical army that threatens to recycle the whole city.",
+        "air_date": "2000-03-19",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/2geMQZwPaWJzaydf1TezlRH7NTM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 373333,
+        "name": "Poop Doggy Dogg",
+        "overview": "Lazlo creates a robot dog named Bullet for the babies to play with. It’s not long, however, before he goes out of control and terrorizes Your City.",
+        "air_date": "2000-04-09",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/wyUSqyKOUvFiUPGCsKL5X7jmzuE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221635,
+        "name": "Hot Rod Babies",
+        "overview": "The babies go to a monster truck show and face off against a trio of AI-powered monster trucks set to destroy the city.",
+        "air_date": "2000-04-12",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/8X4p9Y1LRmimjFm9PRWYoleMHxm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221643,
+        "name": "Gross'ery Shopping",
+        "overview": "Hankering for a midnight snack, Lazlo and the babies visit an abandoned grocery store, where they end up fighting a mad scientist and his mutated food beasts.",
+        "air_date": "2000-03-26",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/c2Vv5oT78cxquO7vPCOnqnnCWuM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221651,
+        "name": "The Creature from the Blackhead Lagoon",
+        "overview": "",
+        "air_date": "2000-04-01",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/y5dhzgOp4Zn151tRIiuAvesv6qb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221657,
+        "name": "Balemtime's Day",
+        "overview": "",
+        "air_date": "2000-03-25",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/ftgV2dCePSOAmK3aSPCJGVITSwb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221660,
+        "name": "Bucky at the Bat",
+        "overview": "",
+        "air_date": "2000-04-16",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/stRhA151wegVljBSce8msMq1dKj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221661,
+        "name": "A Boy Named Su",
+        "overview": "",
+        "air_date": "2000-04-08",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/8MSg3PgvAhI5WgPsQxs4pd544UY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221662,
+        "name": "Deep Booger",
+        "overview": "When a giant booger starts hurdling towards the Earth, Grizz convinces the government to send the babies into space to stop it!",
+        "air_date": "2000-04-02",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/7fY8nPgs7ZBTNXByA8I5w5xXwHQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221663,
+        "name": "Shopping Mall Madness",
+        "overview": "",
+        "air_date": "2000-04-01",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5221664,
+        "name": "Little Beauty Shop of Horrors",
+        "overview": "",
+        "air_date": "2000-03-26",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/k9qpT7KA34dlVX4SoSDUo1iZhVj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221665,
+        "name": "Chewing the Fat",
+        "overview": "",
+        "air_date": "2000-04-22",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/s6hn3YxneJx7t9mBHC1ncSj4Yi8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221671,
+        "name": "Let It Rip",
+        "overview": "When Meg's massive farts cause a hole in the ozone layer, a family of aliens accidentally drops to Earth! Now the babies and Lazlo have to keep them company while finding a way to get them back home.",
+        "air_date": "2000-04-22",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/dcDwe83aLlK305QVXZcfihisiTr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221672,
+        "name": "Toys of the Future",
+        "overview": "The babies head to a struggling toy factory to test their products.",
+        "air_date": "2000-04-09",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/lXhblGyBBvkSblLFz62nL6ZgUSP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221673,
+        "name": "Summer of Sandman",
+        "overview": "",
+        "air_date": "2000-04-15",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": "/o2SNnLRyaz5YYXJLAjUpz6udeXD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221674,
+        "name": "Curse of the Doo Doo Doll",
+        "overview": "A space gypsy is sent to Earth tasked to capture the babies to use them as an attraction to a galaxy zoo. To do this, he creates a voodoo doll of Lazlo and lets the babies inadvertently do the rest.",
+        "air_date": "2000-04-08",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": "/rIwz0hzvkD8qt0xrABsCu615vT2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221675,
+        "name": "Golf for It",
+        "overview": "",
+        "air_date": "2000-04-16",
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": "/A3k95J5uLTEI5SfW6uO4fLSg3VS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5221676,
+        "name": "Snow Long Suckers",
+        "overview": "A trip to the snowy mountains takes a chilling turn when the babies meet a crew of snowboarding punks who are actually aliens planning to freeze the Earth and rocket it away from the sun.",
+        "air_date": "2000-04-15",
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 11,
+        "still_path": "/mMBn9YsWNFfRLfutn0Aw4VuQbW4.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0348512:1:1",
         "title": "Full Metal Grizz",
+        "released": "1999-10-10",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1999-10-10T00:00:00.000Z",
         "overview": "Lazlo leaves the babies in the care of their nasty new next-door neighbor, retired Marine Leslie Grisbaum.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/1/w780.jpg",
-        "moviedb_id": 373312
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dJxXwGnHjkGEn5s6WKvlhtwfmxa.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:2",
         "title": "Attack of the Cownibals",
+        "released": "1999-10-10",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1999-10-10T00:00:01.000Z",
         "overview": "Alien cows have come to Earth to feast on the planet's own cows, causing a global milk shortage. It's up to the babies to put a stop to their plans.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/2/w780.jpg",
-        "moviedb_id": 373311
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6NMAvalFkPQSRBjIrOCPBCGp1bU.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:3",
         "title": "Molar Attack",
+        "released": "1999-10-13",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1999-10-13T00:00:00.000Z",
         "overview": "A teething Meg goes on a destructive rampage through the city, looking for something to soothe her painful, aching gums.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/3/w780.jpg",
-        "moviedb_id": 373308
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8zYWKrCrqqg9IF2GJLO243lCzKB.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:4",
         "title": "The Boy in the Drastic Bubble",
+        "released": "1999-10-13",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1999-10-13T00:00:01.000Z",
         "overview": "A trouble-making sprite named Milo pops out of the bathtub with plans to take over the orphanage.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/4/w780.jpg",
-        "moviedb_id": 373309
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bkB0iKTF3OotLBlQoK5z1kvgHOP.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:5",
         "title": "Chicken Pox Outbreak",
+        "released": "1999-10-20",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1999-10-20T00:00:00.000Z",
         "overview": "Derrick escapes the orphanage in order to avoid his immunization shot, and ends up infecting the city with a mega strain of chicken pox.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/5/w780.jpg",
-        "moviedb_id": 373314
+        "thumbnail": "https://image.tmdb.org/t/p/w500/apZmIBEYHG3QIItzH9y6lezHUki.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:6",
         "title": "Don't Let the Bed Bugs Bite",
+        "released": "1999-10-20",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1999-10-20T00:00:01.000Z",
         "overview": "A restless Meg rips off her mattress tag, releasing a swarm of mutant bed bugs all over the city. Once the babies get the idea that the bugs have swallowed Lazlo, they fly into bug-squishing action!",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/6/w780.jpg",
-        "moviedb_id": 373310
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fIctZFUG5qJJ5hu9wR24Wk0mixo.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:7",
         "title": "Adoption D-Day",
+        "released": "1999-10-27",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1999-10-27T00:00:00.000Z",
         "overview": "Meg gets adopted by a husband and wife… who just so happen to be aliens from the planet Myanus, a balloon community that lives off farts.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/7/w780.jpg",
-        "moviedb_id": 373313
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kiXjHBHmoHtrWMpedk8B4ey6d0a.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:8",
         "title": "Crustacean Frustration",
+        "released": "1999-10-27",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1999-10-27T00:00:01.000Z",
         "overview": "Out at a local seafood restaurant, Derrick gets an allergic reaction to shellfish, causing him to morph into different sea creatures every time he burps.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/8/w780.jpg",
-        "moviedb_id": 373315
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hW4UzXq1DCq1f33WUfumpXC2v8j.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:9",
         "title": "The In Breed",
+        "released": "1999-11-03",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1999-11-03T00:00:00.000Z",
         "overview": "A visit to the world’s largest ball of string takes an unexpected turn when the babies get taken by a family of hillbillies.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/9/w780.jpg",
-        "moviedb_id": 373316
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ism7DOPe57qwE9L0t5sBPkw95jt.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:10",
         "title": "Destructive Nature",
+        "released": "1999-12-15",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1999-12-15T00:00:00.000Z",
         "overview": "A camp-out in the forest turns into a tree-shaking search when Meg loses her teddy bear Stitchy.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/10/w780.jpg",
-        "moviedb_id": 373317
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2yh6wxIAzmOxiK7yZocwqawcNDa.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:11",
         "title": "The Island of Dr. Thoreau",
+        "released": "1999-11-10",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1999-12-15T00:00:01.000Z",
         "overview": "While stranded on an island filled with hideous, mutated creatures, Lazlo gets kidnapped by a mad scientist. It's the Mega Babies to the rescue!",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/11/w780.jpg",
-        "moviedb_id": 373320
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kpsuCZvbn0XOdUM9wrZf3ibgAKO.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:12",
         "title": "Journey to the Center of the Sewer",
+        "released": "1999-12-08",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1999-12-15T00:00:02.000Z",
         "overview": "The babies fighting over their Sloppy Meal prize at Barfburger ends with Buck accidentally flushing Meg and Derrick down the toilet. There, they find the restaurant's CEO bent on world domination.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/12/w780.jpg",
-        "moviedb_id": 373318
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oveeb2JRCj5XucPQA26biTge7bR.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:13",
         "title": "Inner Ear Inferno",
+        "released": "1999-11-12",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1999-12-15T00:00:03.000Z",
         "overview": "When Derrick gets a nasty ear infection, Lazlo shrinks Meg and Buck down to find the cause and give it a good cleaning.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/13/w780.jpg",
-        "moviedb_id": 373319
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ZjHUvsSpMkMxYD2Cuqyz3Uh979.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:14",
         "title": "Lost Freeway",
+        "released": "1999-11-17",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1999-12-15T00:00:04.000Z",
         "overview": "On their way to claim a prize at Druckey's Diner, Lazlo and the babies get lost on a mysterious freeway, where the freakiest and creepiest reside.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/14/w780.jpg",
-        "moviedb_id": 373321
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xJnBFpxCP6q9zWuOcfh2bA08LNQ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:15",
         "title": "Dr. Franken-Buck",
+        "released": "1999-12-15",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1999-12-15T00:00:05.000Z",
         "overview": "Lazlo creates a formula for cookies that supercharge the brain. When Buck ends up eating one of her cookies, he becomes a genius and eventually takes over the world.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/15/w780.jpg",
-        "moviedb_id": 373322
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ydDg1xHSj68qJJfsENG1LBPzg0s.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:16",
         "title": "Intergalactic Battle of the Babies",
+        "released": "1999-11-24",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1999-12-15T00:00:06.000Z",
         "overview": "The trio faces off against alien babies in an intergalactic game show.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/16/w780.jpg",
-        "moviedb_id": 373323
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p9bnn0qfscTq32jNyCetnw87LvV.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:17",
         "title": "The Evil Eye",
+        "released": "2000-03-19",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2000-03-19T00:00:00.000Z",
         "overview": "A trip to the swimming pool turns hectic when a sentient pinkeye virus named Wink joins in and creates a mutant army intent on conquering the city.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/17/w780.jpg",
-        "moviedb_id": 5221578
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l2vWtumxkDpUAUrnqoGu7SAw2xE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:18",
         "title": "A Mega Christmas",
+        "released": "1999-12-20",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2000-03-19T00:00:01.000Z",
         "overview": "Santa Claus is kidnapped by an evil alien planning to take over and put an end to Christmas. And the Perfect Angels Orphanage is his first stop.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/18/w780.jpg",
-        "moviedb_id": 5221586
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mCP2EvJuGLTFAXJK3Meuwl8Vmr8.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:19",
         "title": "Alien Withdrawal",
+        "released": "1999-12-26",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2000-03-19T00:00:02.000Z",
         "overview": "The babies face off against a trio of aliens robbing the bank for three of the rarest coins in the world.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/19/w780.jpg",
-        "moviedb_id": 5221592
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k4BPldVDE5zIaBJkePt4p74BSbi.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:20",
         "title": "Nursery Slimes",
+        "released": "1999-12-01",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2000-03-19T00:00:03.000Z",
         "overview": "The babies get dropped off at a fancy daycare, where their disgusting antics drive the teacher off the wall!",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/20/w780.jpg",
-        "moviedb_id": 5221609
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n8UQcAbMpj8hlkIb8jBxl55Uv7M.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:21",
         "title": "Ice Ice Baby",
+        "released": "1999-11-17",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2000-03-19T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/21/w780.jpg",
-        "moviedb_id": 5221611
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t115f1X7VVIiI71y2LDIXVTIs4Y.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:22",
         "title": "Nightmare of the Sleepwalker",
+        "released": "1999-11-03",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2000-03-19T00:00:05.000Z",
         "overview": "Buck wreaks havoc all over the city with his sleepwalking. When he ends up stumbling into a wrestling arena, it's up to Meg and Derrick to save him.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/22/w780.jpg",
-        "moviedb_id": 5221612
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nEnUbh0gYhFnCuDHzRkNF1T1w1y.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:23",
         "title": "The Flight of the Killer Zombees",
+        "released": "1999-12-26",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2000-03-19T00:00:06.000Z",
         "overview": "Derrick unknowingly destroys the planet of a race of alien bees, leading to an all-out invasion that the babies must put an end to.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/23/w780.jpg",
-        "moviedb_id": 5221617
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nkUg124kGkZxrbQq1VpIbn9YXZT.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:24",
         "title": "If a Wood Chuck Upchucks",
+        "released": "1999-12-01",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2000-03-19T00:00:07.000Z",
         "overview": "The babies cause onslaughts of havoc at Follywood, their favorite amusement park.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/24/w780.jpg",
-        "moviedb_id": 5221621
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ex7nYmWjJo2xSI9U2nvcKGVQQUn.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:25",
         "title": "Berried Alive",
+        "released": "1999-11-10",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2000-03-19T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/25/w780.jpg",
-        "moviedb_id": 5221623
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dJIHZSSnroVB4X9mJsGEzRjZM14.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:1:26",
         "title": "Inspection Insurrection",
+        "released": "1999-12-08",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2000-03-19T00:00:09.000Z",
         "overview": "When Nurse Lazlo gets hit in the head, she starts acting as if she's one of the babies… just as the state inspector comes by for a visit!",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/1/26/w780.jpg",
-        "moviedb_id": 5221624
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3foLQVwCLFjr64Z9LTPSxMSyiPd.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:1",
         "title": "Exterminator Bob",
+        "released": "2000-03-06",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2000-03-19T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/1/w780.jpg",
-        "moviedb_id": 373324
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dCJ5Jn8TQOoWl5zfCNLprCkrATx.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:2",
         "title": "Vampire Girls",
+        "released": "1999-12-20",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2000-03-19T00:00:11.000Z",
         "overview": "Meg gets hypnotized by a group of teenage vampires into helping them build a dome around Your City to block the sunlight.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/2/w780.jpg",
-        "moviedb_id": 373325
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8bQAAOBf5gn2WJh4ivx8GNXzgRt.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:3",
         "title": "Portrait of a Madman",
+        "released": "2000-03-06",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2000-03-19T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/3/w780.jpg",
-        "moviedb_id": 373331
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1PsDSXhyr3mGStqHmwJBDuFSz0d.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:4",
         "title": "The Potty's Over",
+        "released": "2000-03-08",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2000-03-19T00:00:13.000Z",
         "overview": "Just as Lazlo starts potty-training the babies, a diabolical diaper manufacturer brings every toilet in town to life and forces the world into wearing diapers.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/4/w780.jpg",
-        "moviedb_id": 373327
+        "thumbnail": "https://image.tmdb.org/t/p/w500/agLtPWQErnafm89wThHlB6IePjU.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:5",
         "title": "Beach from Beyond",
+        "released": "2000-03-15",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2000-03-19T00:00:14.000Z",
         "overview": "After battling so many monsters and aliens, the babies take a stressed-out Lazlo to the beach to relax. The trio drives everyone else visiting mad with their antics, but Lazlo's paranoia and concern for their safety drives her to the brink of insanity!",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/5/w780.jpg",
-        "moviedb_id": 373332
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3Z3tDlBFL7T9RUEu7q1i6Xcif2N.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:6",
         "title": "Toxic Hobby",
+        "released": "2000-03-08",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2000-03-19T00:00:15.000Z",
         "overview": "One rainy day, the babies decide to do some finger painting. Unfortunately, their “paint” turns out to be a toxic substance that ends up bringing their drawings to life and going on a rampage through the city.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/6/w780.jpg",
-        "moviedb_id": 373326
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hTDHXoESnmG2SmM9Kg1iHtUJJ2P.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:7",
         "title": "Killer Dillers from Outer Space",
+        "released": "2000-03-25",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2000-03-25T00:00:00.000Z",
         "overview": "An alien race of dill pickles comes to Earth to turn the population into pickles as revenge for eating their species. Meanwhile, they seek to eliminate their biggest threat, Buck.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/7/w780.jpg",
-        "moviedb_id": 373329
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3wy6fCy1BXCNrpeBEuOXdrcRpuP.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:8",
         "title": "It's My Party and I'll Puke if I Want To",
+        "released": "2000-03-15",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2000-03-25T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/8/w780.jpg",
-        "moviedb_id": 373330
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uDcw1W4HdksBfAmgNdHSIFKZEaN.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:9",
         "title": "Re-Usable Terror",
+        "released": "2000-03-19",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2000-03-25T00:00:02.000Z",
         "overview": "While visiting the local dump, our heroes meet a recycling-obsessed man who builds a mechanical army that threatens to recycle the whole city.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/9/w780.jpg",
-        "moviedb_id": 373328
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2geMQZwPaWJzaydf1TezlRH7NTM.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:10",
         "title": "Poop Doggy Dogg",
+        "released": "2000-04-09",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2000-04-09T00:00:00.000Z",
         "overview": "Lazlo creates a robot dog named Bullet for the babies to play with. It’s not long, however, before he goes out of control and terrorizes Your City.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/10/w780.jpg",
-        "moviedb_id": 373333
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wyUSqyKOUvFiUPGCsKL5X7jmzuE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:11",
         "title": "Hot Rod Babies",
+        "released": "2000-04-12",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2000-04-12T00:00:00.000Z",
         "overview": "The babies go to a monster truck show and face off against a trio of AI-powered monster trucks set to destroy the city.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/11/w780.jpg",
-        "moviedb_id": 5221635
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8X4p9Y1LRmimjFm9PRWYoleMHxm.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:12",
         "title": "Gross'ery Shopping",
+        "released": "2000-03-26",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2000-04-12T00:00:01.000Z",
         "overview": "Hankering for a midnight snack, Lazlo and the babies visit an abandoned grocery store, where they end up fighting a mad scientist and his mutated food beasts.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/12/w780.jpg",
-        "moviedb_id": 5221643
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c2Vv5oT78cxquO7vPCOnqnnCWuM.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:13",
         "title": "The Creature from the Blackhead Lagoon",
+        "released": "2000-04-01",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2000-04-12T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/13/w780.jpg",
-        "moviedb_id": 5221651
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y5dhzgOp4Zn151tRIiuAvesv6qb.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:14",
         "title": "Balemtime's Day",
+        "released": "2000-03-25",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2000-04-12T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/14/w780.jpg",
-        "moviedb_id": 5221657
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ftgV2dCePSOAmK3aSPCJGVITSwb.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:15",
         "title": "Bucky at the Bat",
+        "released": "2000-04-16",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2000-04-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/15/w780.jpg",
-        "moviedb_id": 5221660
+        "thumbnail": "https://image.tmdb.org/t/p/w500/stRhA151wegVljBSce8msMq1dKj.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:16",
         "title": "A Boy Named Su",
+        "released": "2000-04-08",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2000-04-16T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/16/w780.jpg",
-        "moviedb_id": 5221661
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8MSg3PgvAhI5WgPsQxs4pd544UY.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:17",
         "title": "Deep Booger",
+        "released": "2000-04-02",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2000-04-16T00:00:02.000Z",
         "overview": "When a giant booger starts hurdling towards the Earth, Grizz convinces the government to send the babies into space to stop it!",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/17/w780.jpg",
-        "moviedb_id": 5221662
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7fY8nPgs7ZBTNXByA8I5w5xXwHQ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:18",
         "title": "Shopping Mall Madness",
+        "released": "2000-04-01",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2000-04-16T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/18/w780.jpg",
-        "moviedb_id": 5221663
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:19",
         "title": "Little Beauty Shop of Horrors",
+        "released": "2000-03-26",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2000-04-16T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/19/w780.jpg",
-        "moviedb_id": 5221664
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k9qpT7KA34dlVX4SoSDUo1iZhVj.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:20",
         "title": "Chewing the Fat",
+        "released": "2000-04-22",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2000-04-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/20/w780.jpg",
-        "moviedb_id": 5221665
+        "thumbnail": "https://image.tmdb.org/t/p/w500/s6hn3YxneJx7t9mBHC1ncSj4Yi8.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:21",
         "title": "Let It Rip",
+        "released": "2000-04-22",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2000-04-22T00:00:01.000Z",
         "overview": "When Meg's massive farts cause a hole in the ozone layer, a family of aliens accidentally drops to Earth! Now the babies and Lazlo have to keep them company while finding a way to get them back home.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/21/w780.jpg",
-        "moviedb_id": 5221671
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dcDwe83aLlK305QVXZcfihisiTr.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:22",
         "title": "Toys of the Future",
+        "released": "2000-04-09",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2000-04-22T00:00:02.000Z",
         "overview": "The babies head to a struggling toy factory to test their products.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/22/w780.jpg",
-        "moviedb_id": 5221672
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lXhblGyBBvkSblLFz62nL6ZgUSP.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:23",
         "title": "Summer of Sandman",
+        "released": "2000-04-15",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2000-04-22T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/23/w780.jpg",
-        "moviedb_id": 5221673
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o2SNnLRyaz5YYXJLAjUpz6udeXD.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:24",
         "title": "Curse of the Doo Doo Doll",
+        "released": "2000-04-08",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2000-04-22T00:00:04.000Z",
         "overview": "A space gypsy is sent to Earth tasked to capture the babies to use them as an attraction to a galaxy zoo. To do this, he creates a voodoo doll of Lazlo and lets the babies inadvertently do the rest.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/24/w780.jpg",
-        "moviedb_id": 5221674
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rIwz0hzvkD8qt0xrABsCu615vT2.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:25",
         "title": "Golf for It",
+        "released": "2000-04-16",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2000-04-22T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/25/w780.jpg",
-        "moviedb_id": 5221675
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A3k95J5uLTEI5SfW6uO4fLSg3VS.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0348512:2:26",
         "title": "Snow Long Suckers",
+        "released": "2000-04-15",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2000-04-22T00:00:06.000Z",
         "overview": "A trip to the snowy mountains takes a chilling turn when the babies meet a crew of snowboarding punks who are actually aliens planning to freeze the Earth and rocket it away from the sun.",
-        "thumbnail": "https://episodes.metahub.space/tt0348512/2/26/w780.jpg",
-        "moviedb_id": 5221676
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mMBn9YsWNFfRLfutn0Aw4VuQbW4.jpg",
+        "runtime": 11
       }
     ]
   }

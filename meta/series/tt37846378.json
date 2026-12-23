@@ -15,116 +15,218 @@
     "imdb": "tt37846378",
     "tmdb_id": "320101",
     "tvdb_id": "476820",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Series 1",
+        "overview": "",
+        "air_date": "2026-04-20",
+        "episode_count": 10,
+        "poster_path": "/3zzjfe2WAEJfK13WeLQu1HKzAFw.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 7165041,
+        "name": "One-Man-Band",
+        "overview": "When PC Plum’s one-man band falls apart, he learns that even Great-Granny needed help.",
+        "air_date": "2026-04-20",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7165045,
+        "name": "Storytime",
+        "overview": "When the Story Bus is delayed, Dr Ollie saves the day by inventing a new story.",
+        "air_date": "2026-04-21",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7165049,
+        "name": "Plant Panic",
+        "overview": "Penny Pocket looks after the harbour master’s beloved pet plant, Colin.",
+        "air_date": "2026-04-22",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7165055,
+        "name": "Solar Scramble",
+        "overview": "When Ava’s solar gadgets malfunction, PC Plum inadvertently suggests a solution.",
+        "air_date": "2026-04-23",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7165058,
+        "name": "Volcano Mix-Up",
+        "overview": "PC Plum jumps to conclusions when he hears about a volcanic eruption in Balamory.",
+        "air_date": "2026-04-24",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7170735,
+        "name": "Mending Magic",
+        "overview": "Ava’s Good-As-New machine tries to fix everything - even things that aren't broken.",
+        "air_date": "2026-04-27",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7170736,
+        "name": "Balamorysaurus",
+        "overview": "Mysterious footprints have Penny wondering if there’s a real dinosaur in Balamory.",
+        "air_date": "2026-04-28",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7170737,
+        "name": "Box Bot",
+        "overview": "PC Plum accidentally doubles all his recycling with Ava's new doubling machine.",
+        "air_date": "2026-04-29",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7170738,
+        "name": "Mystery Wizard",
+        "overview": "Dr Ollie forgets who's playing the wizard in his play and tries to jog his memory.",
+        "air_date": "2026-04-30",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7170739,
+        "name": "Holiday Help",
+        "overview": "Ava offers to repair Miss Hoolie's bike, but a bigger challenge quickly arises.",
+        "air_date": "2026-05-01",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt37846378:1:1",
         "title": "One-Man-Band",
+        "released": "2026-04-20",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2026-04-20T00:00:00.000Z",
         "overview": "When PC Plum’s one-man band falls apart, he learns that even Great-Granny needed help.",
-        "thumbnail": "https://episodes.metahub.space/tt37846378/1/1/w780.jpg",
-        "moviedb_id": 7165041
+        "runtime": 14
       },
       {
         "id": "tt37846378:1:2",
         "title": "Storytime",
+        "released": "2026-04-21",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2026-04-21T00:00:00.000Z",
         "overview": "When the Story Bus is delayed, Dr Ollie saves the day by inventing a new story.",
-        "thumbnail": "https://episodes.metahub.space/tt37846378/1/2/w780.jpg",
-        "moviedb_id": 7165045
+        "runtime": 14
       },
       {
         "id": "tt37846378:1:3",
         "title": "Plant Panic",
+        "released": "2026-04-22",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2026-04-22T00:00:00.000Z",
         "overview": "Penny Pocket looks after the harbour master’s beloved pet plant, Colin.",
-        "thumbnail": "https://episodes.metahub.space/tt37846378/1/3/w780.jpg",
-        "moviedb_id": 7165049
+        "runtime": 14
       },
       {
         "id": "tt37846378:1:4",
         "title": "Solar Scramble",
+        "released": "2026-04-23",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2026-04-23T00:00:00.000Z",
         "overview": "When Ava’s solar gadgets malfunction, PC Plum inadvertently suggests a solution.",
-        "thumbnail": "https://episodes.metahub.space/tt37846378/1/4/w780.jpg",
-        "moviedb_id": 7165055
+        "runtime": 14
       },
       {
         "id": "tt37846378:1:5",
         "title": "Volcano Mix-Up",
+        "released": "2026-04-24",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2026-04-24T00:00:00.000Z",
         "overview": "PC Plum jumps to conclusions when he hears about a volcanic eruption in Balamory.",
-        "thumbnail": "https://episodes.metahub.space/tt37846378/1/5/w780.jpg",
-        "moviedb_id": 7165058
+        "runtime": 14
       },
       {
         "id": "tt37846378:1:6",
         "title": "Mending Magic",
+        "released": "2026-04-27",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2026-04-27T00:00:00.000Z",
         "overview": "Ava’s Good-As-New machine tries to fix everything - even things that aren't broken.",
-        "thumbnail": "https://episodes.metahub.space/tt37846378/1/6/w780.jpg",
-        "moviedb_id": 7170735
+        "runtime": 14
       },
       {
         "id": "tt37846378:1:7",
         "title": "Balamorysaurus",
+        "released": "2026-04-28",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2026-04-28T00:00:00.000Z",
         "overview": "Mysterious footprints have Penny wondering if there’s a real dinosaur in Balamory.",
-        "thumbnail": "https://episodes.metahub.space/tt37846378/1/7/w780.jpg",
-        "moviedb_id": 7170736
+        "runtime": 14
       },
       {
         "id": "tt37846378:1:8",
         "title": "Box Bot",
+        "released": "2026-04-29",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2026-04-29T00:00:00.000Z",
         "overview": "PC Plum accidentally doubles all his recycling with Ava's new doubling machine.",
-        "thumbnail": "https://episodes.metahub.space/tt37846378/1/8/w780.jpg",
-        "moviedb_id": 7170737
+        "runtime": 14
       },
       {
         "id": "tt37846378:1:9",
         "title": "Mystery Wizard",
+        "released": "2026-04-30",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2026-04-30T00:00:00.000Z",
         "overview": "Dr Ollie forgets who's playing the wizard in his play and tries to jog his memory.",
-        "thumbnail": "https://episodes.metahub.space/tt37846378/1/9/w780.jpg",
-        "moviedb_id": 7170738
+        "runtime": 14
       },
       {
         "id": "tt37846378:1:10",
         "title": "Holiday Help",
+        "released": "2026-05-01",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2026-05-01T00:00:00.000Z",
         "overview": "Ava offers to repair Miss Hoolie's bike, but a bigger challenge quickly arises.",
-        "thumbnail": "https://episodes.metahub.space/tt37846378/1/10/w780.jpg",
-        "moviedb_id": 7170739
+        "runtime": 14
       }
     ]
   }

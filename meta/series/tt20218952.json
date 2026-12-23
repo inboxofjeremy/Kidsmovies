@@ -15,160 +15,320 @@
     "imdb": "tt20218952",
     "tmdb_id": "201710",
     "tvdb_id": "420014",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-06-10",
+        "episode_count": 7,
+        "poster_path": "/tCPIqfjuf7Obf4IoWKlg2uE3yCn.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Season two returns to the farm where Jill and Jacky continue to nurture Quackety Duck Duck, Al Alpaca and Pickle Pony, and watch the mysterious golden egg finally hatch, revealing two enchanted baby dragons that the sisters learn to care for and adore.",
+        "air_date": "2023-06-16",
+        "episode_count": 7,
+        "poster_path": "/nd05n4FDxU4tPU4HNAd7GPbbuSa.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3714277,
+        "name": "Begins",
+        "overview": "Jill decides to start her own farm in the family barn. But she discovers it's already occupied—by a bossy duckling.",
+        "air_date": "2022-06-10",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 27,
+        "still_path": "/zSBy0gIWhdfDyTRb3G9lPMoIEcs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3774581,
+        "name": "Sisters",
+        "overview": "Jill and Jacky's new baby brother arrives. The sisters can't cuddle him yet, so Jacky looks after a precious egg while Jill tends to Barbara the sheep.",
+        "air_date": "2022-06-10",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/euG8AFg6bPauzQxf0PRdX9Xk1ig.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3774626,
+        "name": "Babies",
+        "overview": "Jacky wants to name her new baby brother, but none of her suggestions work for the family, so she needs big sister Jill's help.",
+        "air_date": "2022-06-10",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 26,
+        "still_path": "/w1iWOx4h8eu3R1uq7EjRM6nQG95.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3774582,
+        "name": "Egg",
+        "overview": "The golden egg's gone missing, so Jill, Al, and Pickle search for it. But even with Tucker Pup's sniffing skills, they're always one step behind.",
+        "air_date": "2022-06-10",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 26,
+        "still_path": "/svwHOFK2eymaqODOMyCDmMoUYuI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3774583,
+        "name": "Rainy Day",
+        "overview": "As heavy rain pours down, Jill has to rescue her lost sheep and stop her goats from creating a ruckus around the farm.",
+        "air_date": "2022-06-10",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/7WgPgyZzddinRTlpwrQaPuXoVRS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3774584,
+        "name": "Photo",
+        "overview": "Jill wants her animals in the new family photo. But getting them to look at the camera—and making sure Jacky stays clean—is hard.",
+        "air_date": "2022-06-10",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 21,
+        "still_path": "/sHUYaXnr5TOfoPomM8VR7TZHS9U.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3774585,
+        "name": "Hiccups",
+        "overview": "Jill accidentally drops the golden egg, and it starts to hiccup. When she can't help it stop, Jill wonders if she can be a good farmer.",
+        "air_date": "2022-06-10",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 26,
+        "still_path": "/qHsNqYKWs2pKs5DXp1ES2veVfD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4452504,
+        "name": "Family",
+        "overview": "Jamma's moving onto the farm and Jill and Jacky want to help—but the golden egg has decided it's hatching day.",
+        "air_date": "2023-06-16",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 21,
+        "still_path": "/yCOUECU1LKVStGDj3LQmfdynE6a.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4524617,
+        "name": "Darling",
+        "overview": "Jill's excited about the arrival of Darling, a senior donkey. When she tries to help settle him in, Darling seems like he'd rather not be there.",
+        "air_date": "2023-06-16",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/immViLOiiDb09brOcg3XXb5TsPh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4524618,
+        "name": "Dragon Babies",
+        "overview": "Al and Pickle need a break, so Jill babysits the dragons for them. But she quickly discovers it's more work than she thought.",
+        "air_date": "2023-06-16",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/mkx8B0TmCjTXJAZjqbsqBHEai96.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4524619,
+        "name": "Bedtime",
+        "overview": "Jill is sick in bed, so Jacky takes over barn bedtime duties and finds out the animals would much rather keep playing.",
+        "air_date": "2023-06-16",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": "/5UwEGPk4Xso3CwcquNWexfdFBS5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4524620,
+        "name": "Barn",
+        "overview": "Darling the donkey gets locked inside the barn with the dragon babies and needs to keep them happy until Jill can get them out.",
+        "air_date": "2023-06-16",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 21,
+        "still_path": "/3nKD24zSsGkJJY9OEgbi2Yd8NaA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4524621,
+        "name": "Tucker",
+        "overview": "Jacky volunteers to care for Tucker the pup, who has an injured paw, while a stressed Jill takes a calming stroll with Darling.",
+        "air_date": "2023-06-16",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/adpf8IU83NpbvZ4xSMcDkZBAy8b.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4524622,
+        "name": "Party",
+        "overview": "It's Harvest Day, which means games, music, and lots of freshly picked sister sweetcorn for the family—and the community—to enjoy.",
+        "air_date": "2023-06-16",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": "/43dkgN8tQyNMZnuKLp41I6VOFAR.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt20218952:1:1",
         "title": "Begins",
+        "released": "2022-06-10",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-06-10T00:00:00.000Z",
         "overview": "Jill decides to start her own farm in the family barn. But she discovers it's already occupied—by a bossy duckling.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/1/1/w780.jpg",
-        "moviedb_id": 3714277
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zSBy0gIWhdfDyTRb3G9lPMoIEcs.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20218952:1:2",
         "title": "Sisters",
+        "released": "2022-06-10",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-06-10T00:00:01.000Z",
         "overview": "Jill and Jacky's new baby brother arrives. The sisters can't cuddle him yet, so Jacky looks after a precious egg while Jill tends to Barbara the sheep.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/1/2/w780.jpg",
-        "moviedb_id": 3774581
+        "thumbnail": "https://image.tmdb.org/t/p/w500/euG8AFg6bPauzQxf0PRdX9Xk1ig.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20218952:1:3",
         "title": "Babies",
+        "released": "2022-06-10",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-06-10T00:00:02.000Z",
         "overview": "Jacky wants to name her new baby brother, but none of her suggestions work for the family, so she needs big sister Jill's help.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/1/3/w780.jpg",
-        "moviedb_id": 3774626
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w1iWOx4h8eu3R1uq7EjRM6nQG95.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20218952:1:4",
         "title": "Egg",
+        "released": "2022-06-10",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-06-10T00:00:03.000Z",
         "overview": "The golden egg's gone missing, so Jill, Al, and Pickle search for it. But even with Tucker Pup's sniffing skills, they're always one step behind.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/1/4/w780.jpg",
-        "moviedb_id": 3774582
+        "thumbnail": "https://image.tmdb.org/t/p/w500/svwHOFK2eymaqODOMyCDmMoUYuI.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20218952:1:5",
         "title": "Rainy Day",
+        "released": "2022-06-10",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-06-10T00:00:04.000Z",
         "overview": "As heavy rain pours down, Jill has to rescue her lost sheep and stop her goats from creating a ruckus around the farm.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/1/5/w780.jpg",
-        "moviedb_id": 3774583
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7WgPgyZzddinRTlpwrQaPuXoVRS.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20218952:1:6",
         "title": "Photo",
+        "released": "2022-06-10",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-06-10T00:00:05.000Z",
         "overview": "Jill wants her animals in the new family photo. But getting them to look at the camera—and making sure Jacky stays clean—is hard.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/1/6/w780.jpg",
-        "moviedb_id": 3774584
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sHUYaXnr5TOfoPomM8VR7TZHS9U.jpg",
+        "runtime": 21
       },
       {
         "id": "tt20218952:1:7",
         "title": "Hiccups",
+        "released": "2022-06-10",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-06-10T00:00:06.000Z",
         "overview": "Jill accidentally drops the golden egg, and it starts to hiccup. When she can't help it stop, Jill wonders if she can be a good farmer.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/1/7/w780.jpg",
-        "moviedb_id": 3774585
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qHsNqYKWs2pKs5DXp1ES2veVfD.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20218952:2:1",
         "title": "Family",
+        "released": "2023-06-16",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-06-16T00:00:00.000Z",
         "overview": "Jamma's moving onto the farm and Jill and Jacky want to help—but the golden egg has decided it's hatching day.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/2/1/w780.jpg",
-        "moviedb_id": 4452504
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yCOUECU1LKVStGDj3LQmfdynE6a.jpg",
+        "runtime": 21
       },
       {
         "id": "tt20218952:2:2",
         "title": "Darling",
+        "released": "2023-06-16",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-06-16T00:00:01.000Z",
         "overview": "Jill's excited about the arrival of Darling, a senior donkey. When she tries to help settle him in, Darling seems like he'd rather not be there.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/2/2/w780.jpg",
-        "moviedb_id": 4524617
+        "thumbnail": "https://image.tmdb.org/t/p/w500/immViLOiiDb09brOcg3XXb5TsPh.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20218952:2:3",
         "title": "Dragon Babies",
+        "released": "2023-06-16",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-06-16T00:00:02.000Z",
         "overview": "Al and Pickle need a break, so Jill babysits the dragons for them. But she quickly discovers it's more work than she thought.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/2/3/w780.jpg",
-        "moviedb_id": 4524618
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mkx8B0TmCjTXJAZjqbsqBHEai96.jpg",
+        "runtime": 24
       },
       {
         "id": "tt20218952:2:4",
         "title": "Bedtime",
+        "released": "2023-06-16",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-06-16T00:00:03.000Z",
         "overview": "Jill is sick in bed, so Jacky takes over barn bedtime duties and finds out the animals would much rather keep playing.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/2/4/w780.jpg",
-        "moviedb_id": 4524619
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5UwEGPk4Xso3CwcquNWexfdFBS5.jpg",
+        "runtime": 22
       },
       {
         "id": "tt20218952:2:5",
         "title": "Barn",
+        "released": "2023-06-16",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-06-16T00:00:04.000Z",
         "overview": "Darling the donkey gets locked inside the barn with the dragon babies and needs to keep them happy until Jill can get them out.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/2/5/w780.jpg",
-        "moviedb_id": 4524620
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3nKD24zSsGkJJY9OEgbi2Yd8NaA.jpg",
+        "runtime": 21
       },
       {
         "id": "tt20218952:2:6",
         "title": "Tucker",
+        "released": "2023-06-16",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-06-16T00:00:05.000Z",
         "overview": "Jacky volunteers to care for Tucker the pup, who has an injured paw, while a stressed Jill takes a calming stroll with Darling.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/2/6/w780.jpg",
-        "moviedb_id": 4524621
+        "thumbnail": "https://image.tmdb.org/t/p/w500/adpf8IU83NpbvZ4xSMcDkZBAy8b.jpg",
+        "runtime": 24
       },
       {
         "id": "tt20218952:2:7",
         "title": "Party",
+        "released": "2023-06-16",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-06-16T00:00:06.000Z",
         "overview": "It's Harvest Day, which means games, music, and lots of freshly picked sister sweetcorn for the family—and the community—to enjoy.",
-        "thumbnail": "https://episodes.metahub.space/tt20218952/2/7/w780.jpg",
-        "moviedb_id": 4524622
+        "thumbnail": "https://image.tmdb.org/t/p/w500/43dkgN8tQyNMZnuKLp41I6VOFAR.jpg",
+        "runtime": 22
       }
     ]
   }

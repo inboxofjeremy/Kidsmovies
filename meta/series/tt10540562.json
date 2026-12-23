@@ -19,94 +19,186 @@
     "imdb": "tt10540562",
     "tmdb_id": "97441",
     "tvdb_id": "374360",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-01-13",
+        "episode_count": 8,
+        "poster_path": "/oM3TaNKBnq8O8cDcuhrDUtY6pDk.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2041508,
+        "name": "Second Step: Homeroom",
+        "overview": "On his first day of middle school, Noah's anxiety is so intense that he can't make it through the door. Enter Dude, a lovable emotional support dog.",
+        "air_date": "2020-01-13",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 29,
+        "still_path": "/gdEPNGHzHh3ZV4W5spp3PnA8u1e.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 2047764,
+        "name": "Getting to Know You",
+        "overview": "Amara and Simon help a panicked Noah prepare for a class presentation. Meanwhile, Karen encourages Marvin to start sculpting again.",
+        "air_date": "2020-01-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 26,
+        "still_path": "/jYSnPEeWyzedEzg3XH5O0KyFlZs.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 2047765,
+        "name": "Game On",
+        "overview": "Noah's nervous about having friends over to play video games. With Marvin and Karen focused on supporting Noah, Embry sneaks out of the house.",
+        "air_date": "2020-01-13",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": "/4oc5BWkq6Td42a0gcLgT3phgIKu.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 2047766,
+        "name": "Lord of the Bus",
+        "overview": "Noah confronts a new challenge: riding the bus to school. When bullies pick on Simon, Amara encourages Noah to stand up to them.",
+        "air_date": "2020-01-13",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/58UbeOMFyscxTJL0aUWTHuNuhv7.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 2047767,
+        "name": "Middle School Musical",
+        "overview": "Amara wonders why she didn't get the lead in the school musical. And the pressure's on when Valerie starts following Noah on social media.",
+        "air_date": "2020-01-13",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 27,
+        "still_path": "/cYPwCSrG0o8jF6x5pRydcR0cJ2q.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 2047768,
+        "name": "Buried Treasure",
+        "overview": "A gallery owner is coming to see Marvin's new sculpture -- but Dude breaks it! While Embry stalls, Dude and Noah dig for the missing piece.",
+        "air_date": "2020-01-13",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/pzosnRCvfhUdCzZ3BfTMwcak9GB.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 2047769,
+        "name": "House Party of Horrors",
+        "overview": "Noah stresses about finding a costume for Valerie's Halloween party. Simon decides to tell Amara he likes her -- but Amara has a crush on someone else.",
+        "air_date": "2020-01-13",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/5jhHfQsaP3wlZa5F8BBa0jE2UGA.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 2047770,
+        "name": "I'll Be Right Here",
+        "overview": "The day after the party, Amara and Simon refuse to talk to Noah. To make amends, Noah steps up and faces one of his biggest fears.",
+        "air_date": "2020-01-13",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 25,
+        "still_path": "/lHTLk05EMAw4tgG3mBDTTQQ8vTq.jpg",
+        "vote_average": 9
+      }
+    ],
     "videos": [
       {
         "id": "tt10540562:1:1",
         "title": "Second Step: Homeroom",
+        "released": "2020-01-13",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-01-13T00:00:00.000Z",
         "overview": "On his first day of middle school, Noah's anxiety is so intense that he can't make it through the door. Enter Dude, a lovable emotional support dog.",
-        "thumbnail": "https://episodes.metahub.space/tt10540562/1/1/w780.jpg",
-        "moviedb_id": 2041508
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gdEPNGHzHh3ZV4W5spp3PnA8u1e.jpg",
+        "runtime": 29
       },
       {
         "id": "tt10540562:1:2",
         "title": "Getting to Know You",
+        "released": "2020-01-13",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-01-13T00:00:01.000Z",
         "overview": "Amara and Simon help a panicked Noah prepare for a class presentation. Meanwhile, Karen encourages Marvin to start sculpting again.",
-        "thumbnail": "https://episodes.metahub.space/tt10540562/1/2/w780.jpg",
-        "moviedb_id": 2047764
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jYSnPEeWyzedEzg3XH5O0KyFlZs.jpg",
+        "runtime": 26
       },
       {
         "id": "tt10540562:1:3",
         "title": "Game On",
+        "released": "2020-01-13",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-01-13T00:00:02.000Z",
         "overview": "Noah's nervous about having friends over to play video games. With Marvin and Karen focused on supporting Noah, Embry sneaks out of the house.",
-        "thumbnail": "https://episodes.metahub.space/tt10540562/1/3/w780.jpg",
-        "moviedb_id": 2047765
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4oc5BWkq6Td42a0gcLgT3phgIKu.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10540562:1:4",
         "title": "Lord of the Bus",
+        "released": "2020-01-13",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-01-13T00:00:03.000Z",
         "overview": "Noah confronts a new challenge: riding the bus to school. When bullies pick on Simon, Amara encourages Noah to stand up to them.",
-        "thumbnail": "https://episodes.metahub.space/tt10540562/1/4/w780.jpg",
-        "moviedb_id": 2047766
+        "thumbnail": "https://image.tmdb.org/t/p/w500/58UbeOMFyscxTJL0aUWTHuNuhv7.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10540562:1:5",
         "title": "Middle School Musical",
+        "released": "2020-01-13",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-01-13T00:00:04.000Z",
         "overview": "Amara wonders why she didn't get the lead in the school musical. And the pressure's on when Valerie starts following Noah on social media.",
-        "thumbnail": "https://episodes.metahub.space/tt10540562/1/5/w780.jpg",
-        "moviedb_id": 2047767
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cYPwCSrG0o8jF6x5pRydcR0cJ2q.jpg",
+        "runtime": 27
       },
       {
         "id": "tt10540562:1:6",
         "title": "Buried Treasure",
+        "released": "2020-01-13",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-01-13T00:00:05.000Z",
         "overview": "A gallery owner is coming to see Marvin's new sculpture -- but Dude breaks it! While Embry stalls, Dude and Noah dig for the missing piece.",
-        "thumbnail": "https://episodes.metahub.space/tt10540562/1/6/w780.jpg",
-        "moviedb_id": 2047768
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pzosnRCvfhUdCzZ3BfTMwcak9GB.jpg",
+        "runtime": 24
       },
       {
         "id": "tt10540562:1:7",
         "title": "House Party of Horrors",
+        "released": "2020-01-13",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-01-13T00:00:06.000Z",
         "overview": "Noah stresses about finding a costume for Valerie's Halloween party. Simon decides to tell Amara he likes her -- but Amara has a crush on someone else.",
-        "thumbnail": "https://episodes.metahub.space/tt10540562/1/7/w780.jpg",
-        "moviedb_id": 2047769
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5jhHfQsaP3wlZa5F8BBa0jE2UGA.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10540562:1:8",
         "title": "I'll Be Right Here",
+        "released": "2020-01-13",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-01-13T00:00:07.000Z",
         "overview": "The day after the party, Amara and Simon refuse to talk to Noah. To make amends, Noah steps up and faces one of his biggest fears.",
-        "thumbnail": "https://episodes.metahub.space/tt10540562/1/8/w780.jpg",
-        "moviedb_id": 2047770
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lHTLk05EMAw4tgG3mBDTTQQ8vTq.jpg",
+        "runtime": 25
       }
     ]
   }

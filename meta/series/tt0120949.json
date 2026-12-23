@@ -19,347 +19,654 @@
     "imdb": "tt0120949",
     "tmdb_id": "10500",
     "tvdb_id": "70394",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1992-09-26",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1993-09-18",
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "1994-09-17",
+        "episode_count": 8,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 429592,
+        "name": "The Big Squeak",
+        "overview": "Eliot Shag is having a tough time thinking up a new idea for an Ace Hart Adventure - until a squeaky toy named Mr. Mokey sparks his imagination.  Unfortunately, the plot lands Ace nose-to-nose with the infamous gang of Bugsy the Dogfather and his mongrel mafia!",
+        "air_date": "1992-09-26",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429593,
+        "name": "Taming of the Screw",
+        "overview": "A loose screw in Eliot's animation desk causes him great aggravation, but it also becomes the inspiration for another adventure with Ace Hart.",
+        "air_date": "1992-10-03",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429594,
+        "name": "Meat, the Butcher",
+        "overview": "Eliot is ordered by his boss to draw a story with violence in it. Unfortunately, this goes against Elliot's belief that violence is unnecessary.",
+        "air_date": "1992-10-10",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429595,
+        "name": "Disobedience School",
+        "overview": "Eliot is trying to help his friend Artie cope with starting a new school year at a brand new school.",
+        "air_date": "1992-10-17",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429596,
+        "name": "The Dog Pound",
+        "overview": "Eliot is accused of having chewed Bruno's favorite slipper, and he's placed under dog house arrest in his very own home.",
+        "air_date": "1992-10-31",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429597,
+        "name": "Radio Daze",
+        "overview": "Eliot Shag's inspiration for his next Ace Hart Adventure comes from his television repair man who's nostalgic for the good ole days of radio.",
+        "air_date": "1992-11-14",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429598,
+        "name": "The Bloodhound",
+        "overview": "Eliot's suspicions and fears about Colleen's new friend result in a madcap adventure that has Dog City howling in fear.",
+        "air_date": "1992-11-21",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429599,
+        "name": "Adventures in Puppysitting",
+        "overview": "Coleen Barker, Eliot's neighbor, asks Eliot to puppysit her nephew Pomeroy.",
+        "air_date": "1992-11-28",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429600,
+        "name": "Ya Gotta Have Hart",
+        "overview": "Eliot Shag's boss at the network wants a more up-to-date, funky Ace Hart show. Buno delights in the news, hoping that Eliot will be evicted from his apartment.",
+        "air_date": "1992-12-19",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429601,
+        "name": "In Your Dreams",
+        "overview": "Eliot falls asleep at his animation table after a long hard day dreaming a new Ace Hart Adventure.",
+        "air_date": "1993-01-09",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429602,
+        "name": "Rocketship K-9",
+        "overview": "Bruno is convinced that aliens are invading Dog City. Eliot decides to take this as a cue for his next Ace Hart Adventure.",
+        "air_date": "1993-01-16",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429591,
+        "name": "Cats 'n' Dogs",
+        "overview": "Cats are moving into Eliot's apartment building, and Bruno will not allow it. This gives Eliot inspiration for his latest Ace Hart Adventure.",
+        "air_date": "1993-01-23",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429603,
+        "name": "Is It Arf?",
+        "overview": "Artie has decided he has a new detective hero--someone who uses a cool detecting kit to solve his mysteries.",
+        "air_date": "1993-01-30",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429604,
+        "name": "Boss Bruiser",
+        "overview": "Arch bad dog Bugsy Ville is sentenced to the Dog Pound after naming his dumb dumb nephew Bruiser as the gang's new Dogfather.  But even with Ace and Roise hot on his tail, Bruiser somehow pulls off a series of brilliant crimes that prove every dog does have his day!",
+        "air_date": "1993-09-18",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429605,
+        "name": "Springer Fever",
+        "overview": "After meeting Artie's mother, Eliot catches Spring Fever. He creates an array of embarrassing romantic moments for Ace and Rosie while they attempt to rescue the mayor's secretary from the Vile gang.",
+        "air_date": "1993-09-25",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429606,
+        "name": "Much Ado About Mad Dog",
+        "overview": "Dog City's annual shipment of flea powder has been pilfered and Hijacked And Ace Hart the local flatpaw along with the lovely Chief of detectives Rosie O'Gravy are itching to sniff out the culprits! Ace finds himself barking up the wrong tree, untill though a poetry spouting bow wow named Mad Dog that lends Ace and the flatpaws a paw!",
+        "air_date": "1993-10-02",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429607,
+        "name": "Of Mutts & Mayors",
+        "overview": "Rosie and Ace become blues-singing hoboes when the newly-elected Mayor Vile strips them of their dog licenses.",
+        "air_date": "1993-10-09",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429608,
+        "name": "Who Watches the Watch Dog?",
+        "overview": "Eliot swaps superhero stories with Artie and decides it's time to introduce a superhero to Dog City. However, when the \"Watch Dog\" quickly rises to star status, Ace gets jealous.",
+        "air_date": "1993-10-16",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429609,
+        "name": "The Great Dane Curse",
+        "overview": "When Ace learns Eliot plans to invite Artie's mom on a date, Ace announces: romance is for saps. Eliot disagrees and sets up a classic film noir to prove his point.",
+        "air_date": "1993-10-23",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429610,
+        "name": "Out of the Mouths of Pups",
+        "overview": "Artie's enthusiasm plus some fun letters, inspire Eliot to do a story with all the favorite characters, featuring Eddie as kidnap victim. The Vile Gang get more chatter and advice from Eddie than they can stand.",
+        "air_date": "1993-10-30",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429611,
+        "name": "Farewell, My Rosie",
+        "overview": "When Rosie is missing, Ace is hired to find her. With clever sleuthing and a series of interviews, he discovers things about Rosie he never imagined.",
+        "air_date": "1993-11-06",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429613,
+        "name": "Old Dog, New Tricks",
+        "overview": "Eliot Shag is overjoyed when his former art teacher Scratch McCollie drops by for a vist, Until the old pooch starts giving out unwanted advice.  But when Scratch's aging cartoon detective Sam Spayed teams up with Ace Hart it turns into a dog gone great adventure!",
+        "air_date": "1993-11-13",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429612,
+        "name": "Sick as a Dog",
+        "overview": "Eliot is ill but must meet a story deadline. Much to Ace's annoyance, Eliot's creative neighbors all pitch in to help, injecting their own styles to story and animation as they take turns.",
+        "air_date": "1993-11-20",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429614,
+        "name": "The New Litter",
+        "overview": "Ace Hart adventures in Jurassic Bark complete with the Bugsy Vile gang, while Eliot helps Artie grapple with the trials and tribulations of creativity. We also meet new characters for this season such as Yves'n Steven-Yves, a cat burglar whose attempts at stealing the guarded prized possession are always foiled by Steven, the happy go lucky guard dog. We get an introduction to Dot, Rosie's niece in the adventures of \"Rosie and Dot.\" Finally we meet Mr. Moogie, Artie's animated squeaky toy.",
+        "air_date": "1994-09-17",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429615,
+        "name": "Doggy See, Doggy Do",
+        "overview": "Eliot shows Artie that learning can be fun after Terri voices her concern over Artie's poor math grade. Meanwhile, Ace Hart tries to solve a case involving Bernie, the big pink star of the wildly popular kiddy show and discovers it's the Vile gang. We also meet Bugsy vile in \"His Master's Choice Theater\" as he reads to us a twisted version of Aesop's fable. We also learn about proper puppy behavior in \"Good Doggie, Bad Doggie, \" where Ace Hart & Mad Dog demonstrate the fine points of puppy etiquette. And finally Mr. Moogie learns about math by diving into a blackboard and tackling multiplication.",
+        "air_date": "1994-09-24",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429616,
+        "name": "Comedy of Horrors",
+        "overview": "Eliot salutes the horror genre in this chiller thriller, but strange things start happening in his own building as Artie, Bruno and Eliot begin to think that Bruiser has gone mad in a case of mistaken identity. Meanwhile Ace Hart and Eddie have stumbled onto a plot by Rottweiler to take over the world with his Sci - Fido monster and Rosie as it's bride! Mr. Moggie takes us on an adventure under the bed as he confronts and triumphs over \"The Thing under the bed.\" Our Dog City cast also puts a slant on their version of the well-known Edgar Allan Poe-em, \"The Tell Tale Heart, Liver and Egg.\"",
+        "air_date": "1994-10-01",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429617,
+        "name": "Howl the Conquering Hero",
+        "overview": "Eliot helps Artie to understand that a hero doesn't have to be a superhero. Sometimes heroes are just ordinary dogs doing ordinary things, like his mom, Terri. Ace and Bugsy battle it out for the \"Hero of the Year \" award. Mr. Moogie saves the day by shrinking himself small enough to go into the stomach of the Presidog to fight a patch of bad grass. We also meet with the Woof Pack as they go rocketing off to the supermarket in search of biscuits.",
+        "air_date": "1994-10-08",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429618,
+        "name": "Reduce, Re-use, Retrieve",
+        "overview": "Artie has every doggie in the building recycling, but not before he makes life miserable, especially for Eliot!Meanwhile, Ace Hart uncovers another plot by the Baron Bon Rottweiler to take over the world when all the trees in Dog City are tree napped. \"Rosie and Dot\" go camping beside the Bugsy Vile gang and Mad Dog pays homage to Argbor Day by reciting a poem, and another installment of Yves and Steven finds cat burglar's attempts to steal the prize possession, foiled by Steven.",
+        "air_date": "1994-11-05",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429619,
+        "name": "Future Schlock",
+        "overview": "Eliot and Artie help each other overcome their fear of the future. While Ace and Eddie chase Rottweilers most recently commissioned world domination device -- a doggie door time portal machine. Yves la Chance's ancestor carries on the family name as the greatest cat burglar in the cosmos - but Stevens great great grandson hasn't changed a bit. He still dresses in the same uniform and still foils Yves attempts at every comic turn. Rosie and Dot take a trip to a futuristic amusement park where Rosie demonstrates to Dot, with the help of the Vile gang, how crime will be cleaned up in the future.",
+        "air_date": "1994-11-12",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429620,
+        "name": "No Pain, No Brain",
+        "overview": "Eliot kicks off a crash exercise course with Artie as his trainer so he can run with Terri in the Dog City marathon and learns that you can't get in shape overnight. Ace Hart gets his fair share of exercise at the Fido Olympics, as he tries to solve the mysterious disappearance of the athletes and ends up competing against Bugsy Vile! Mr. Moggie takes his turn at exercise in the time-honored tale of \"The Tortoise and the Hare.\" And we are introduced to the Woof Pack superheroes - lead by the Watch Dog, and followed by Pectoral Pooch, Plastic Lassie, Wonder Whelp and Hear Boy!",
+        "air_date": "1994-11-19",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 429621,
+        "name": "The Dog Days of Summer Vacation",
+        "overview": "It's the summer and everyone is excited, about to disperse on their vacations. Eliot however is stuck behind doing a show so he sends Ace and Rosie on a vacation, accompanied by Eddie and Dot.",
+        "air_date": "1994-11-26",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0120949:1:1",
         "title": "The Big Squeak",
+        "released": "1992-09-26",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1992-09-26T00:00:00.000Z",
         "overview": "Eliot Shag is having a tough time thinking up a new idea for an Ace Hart Adventure - until a squeaky toy named Mr. Mokey sparks his imagination.  Unfortunately, the plot lands Ace nose-to-nose with the infamous gang of Bugsy the Dogfather and his mongrel mafia!",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/1/w780.jpg",
-        "moviedb_id": 429592
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:2",
         "title": "Taming of the Screw",
+        "released": "1992-10-03",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1992-10-03T00:00:00.000Z",
         "overview": "A loose screw in Eliot's animation desk causes him great aggravation, but it also becomes the inspiration for another adventure with Ace Hart.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/2/w780.jpg",
-        "moviedb_id": 429593
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:3",
         "title": "Meat, the Butcher",
+        "released": "1992-10-10",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1992-10-10T00:00:00.000Z",
         "overview": "Eliot is ordered by his boss to draw a story with violence in it. Unfortunately, this goes against Elliot's belief that violence is unnecessary.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/3/w780.jpg",
-        "moviedb_id": 429594
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:4",
         "title": "Disobedience School",
+        "released": "1992-10-17",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1992-10-17T00:00:00.000Z",
         "overview": "Eliot is trying to help his friend Artie cope with starting a new school year at a brand new school.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/4/w780.jpg",
-        "moviedb_id": 429595
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:5",
         "title": "The Dog Pound",
+        "released": "1992-10-31",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1992-10-31T00:00:00.000Z",
         "overview": "Eliot is accused of having chewed Bruno's favorite slipper, and he's placed under dog house arrest in his very own home.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/5/w780.jpg",
-        "moviedb_id": 429596
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:6",
         "title": "Radio Daze",
+        "released": "1992-11-14",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1992-11-14T00:00:00.000Z",
         "overview": "Eliot Shag's inspiration for his next Ace Hart Adventure comes from his television repair man who's nostalgic for the good ole days of radio.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/6/w780.jpg",
-        "moviedb_id": 429597
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:7",
         "title": "The Bloodhound",
+        "released": "1992-11-21",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1992-11-21T00:00:00.000Z",
         "overview": "Eliot's suspicions and fears about Colleen's new friend result in a madcap adventure that has Dog City howling in fear.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/7/w780.jpg",
-        "moviedb_id": 429598
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:8",
         "title": "Adventures in Puppysitting",
+        "released": "1992-11-28",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1992-11-28T00:00:00.000Z",
         "overview": "Coleen Barker, Eliot's neighbor, asks Eliot to puppysit her nephew Pomeroy.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/8/w780.jpg",
-        "moviedb_id": 429599
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:9",
         "title": "Ya Gotta Have Hart",
+        "released": "1992-12-19",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1992-12-19T00:00:00.000Z",
         "overview": "Eliot Shag's boss at the network wants a more up-to-date, funky Ace Hart show. Buno delights in the news, hoping that Eliot will be evicted from his apartment.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/9/w780.jpg",
-        "moviedb_id": 429600
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:10",
         "title": "In Your Dreams",
+        "released": "1993-01-09",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1993-01-09T00:00:00.000Z",
         "overview": "Eliot falls asleep at his animation table after a long hard day dreaming a new Ace Hart Adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/10/w780.jpg",
-        "moviedb_id": 429601
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:11",
         "title": "Rocketship K-9",
+        "released": "1993-01-16",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1993-01-16T00:00:00.000Z",
         "overview": "Bruno is convinced that aliens are invading Dog City. Eliot decides to take this as a cue for his next Ace Hart Adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/11/w780.jpg",
-        "moviedb_id": 429602
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:12",
         "title": "Cats 'n' Dogs",
+        "released": "1993-01-23",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1993-01-23T00:00:00.000Z",
         "overview": "Cats are moving into Eliot's apartment building, and Bruno will not allow it. This gives Eliot inspiration for his latest Ace Hart Adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/12/w780.jpg",
-        "moviedb_id": 429591
+        "runtime": 30
       },
       {
         "id": "tt0120949:1:13",
         "title": "Is It Arf?",
+        "released": "1993-01-30",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1993-01-30T00:00:00.000Z",
         "overview": "Artie has decided he has a new detective hero--someone who uses a cool detecting kit to solve his mysteries.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/1/13/w780.jpg",
-        "moviedb_id": 429603
+        "runtime": 30
       },
       {
         "id": "tt0120949:2:1",
         "title": "Boss Bruiser",
+        "released": "1993-09-18",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1993-09-18T00:00:00.000Z",
         "overview": "Arch bad dog Bugsy Ville is sentenced to the Dog Pound after naming his dumb dumb nephew Bruiser as the gang's new Dogfather.  But even with Ace and Roise hot on his tail, Bruiser somehow pulls off a series of brilliant crimes that prove every dog does have his day!",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/2/1/w780.jpg",
-        "moviedb_id": 429604
+        "runtime": 30
       },
       {
         "id": "tt0120949:2:2",
         "title": "Springer Fever",
+        "released": "1993-09-25",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1993-09-25T00:00:00.000Z",
         "overview": "After meeting Artie's mother, Eliot catches Spring Fever. He creates an array of embarrassing romantic moments for Ace and Rosie while they attempt to rescue the mayor's secretary from the Vile gang.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/2/2/w780.jpg",
-        "moviedb_id": 429605
+        "runtime": 30
       },
       {
         "id": "tt0120949:2:3",
         "title": "Much Ado About Mad Dog",
+        "released": "1993-10-02",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1993-10-02T00:00:00.000Z",
         "overview": "Dog City's annual shipment of flea powder has been pilfered and Hijacked And Ace Hart the local flatpaw along with the lovely Chief of detectives Rosie O'Gravy are itching to sniff out the culprits! Ace finds himself barking up the wrong tree, untill though a poetry spouting bow wow named Mad Dog that lends Ace and the flatpaws a paw!",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/2/3/w780.jpg",
-        "moviedb_id": 429606
+        "runtime": 30
       },
       {
         "id": "tt0120949:2:4",
         "title": "Of Mutts & Mayors",
+        "released": "1993-10-09",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1993-10-09T00:00:00.000Z",
         "overview": "Rosie and Ace become blues-singing hoboes when the newly-elected Mayor Vile strips them of their dog licenses.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/2/4/w780.jpg",
-        "moviedb_id": 429607
+        "runtime": 30
       },
       {
         "id": "tt0120949:2:5",
         "title": "Who Watches the Watch Dog?",
+        "released": "1993-10-16",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1993-10-16T00:00:00.000Z",
         "overview": "Eliot swaps superhero stories with Artie and decides it's time to introduce a superhero to Dog City. However, when the \"Watch Dog\" quickly rises to star status, Ace gets jealous.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/2/5/w780.jpg",
-        "moviedb_id": 429608
+        "runtime": 30
       },
       {
         "id": "tt0120949:2:6",
         "title": "The Great Dane Curse",
+        "released": "1993-10-23",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1993-10-23T00:00:00.000Z",
         "overview": "When Ace learns Eliot plans to invite Artie's mom on a date, Ace announces: romance is for saps. Eliot disagrees and sets up a classic film noir to prove his point.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/2/6/w780.jpg",
-        "moviedb_id": 429609
+        "runtime": 30
       },
       {
         "id": "tt0120949:2:7",
         "title": "Out of the Mouths of Pups",
+        "released": "1993-10-30",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1993-10-30T00:00:00.000Z",
         "overview": "Artie's enthusiasm plus some fun letters, inspire Eliot to do a story with all the favorite characters, featuring Eddie as kidnap victim. The Vile Gang get more chatter and advice from Eddie than they can stand.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/2/7/w780.jpg",
-        "moviedb_id": 429610
+        "runtime": 30
       },
       {
         "id": "tt0120949:2:8",
         "title": "Farewell, My Rosie",
+        "released": "1993-11-06",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1993-11-06T00:00:00.000Z",
         "overview": "When Rosie is missing, Ace is hired to find her. With clever sleuthing and a series of interviews, he discovers things about Rosie he never imagined.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/2/8/w780.jpg",
-        "moviedb_id": 429611
+        "runtime": 30
       },
       {
         "id": "tt0120949:2:9",
         "title": "Old Dog, New Tricks",
+        "released": "1993-11-13",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1993-11-13T00:00:00.000Z",
         "overview": "Eliot Shag is overjoyed when his former art teacher Scratch McCollie drops by for a vist, Until the old pooch starts giving out unwanted advice.  But when Scratch's aging cartoon detective Sam Spayed teams up with Ace Hart it turns into a dog gone great adventure!",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/2/9/w780.jpg",
-        "moviedb_id": 429613
+        "runtime": 30
       },
       {
         "id": "tt0120949:2:10",
         "title": "Sick as a Dog",
+        "released": "1993-11-20",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1993-11-20T00:00:00.000Z",
         "overview": "Eliot is ill but must meet a story deadline. Much to Ace's annoyance, Eliot's creative neighbors all pitch in to help, injecting their own styles to story and animation as they take turns.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/2/10/w780.jpg",
-        "moviedb_id": 429612
+        "runtime": 30
       },
       {
         "id": "tt0120949:3:1",
         "title": "The New Litter",
+        "released": "1994-09-17",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "1994-09-17T00:00:00.000Z",
         "overview": "Ace Hart adventures in Jurassic Bark complete with the Bugsy Vile gang, while Eliot helps Artie grapple with the trials and tribulations of creativity. We also meet new characters for this season such as Yves'n Steven-Yves, a cat burglar whose attempts at stealing the guarded prized possession are always foiled by Steven, the happy go lucky guard dog. We get an introduction to Dot, Rosie's niece in the adventures of \"Rosie and Dot.\" Finally we meet Mr. Moogie, Artie's animated squeaky toy.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/3/1/w780.jpg",
-        "moviedb_id": 429614
+        "runtime": 30
       },
       {
         "id": "tt0120949:3:2",
         "title": "Doggy See, Doggy Do",
+        "released": "1994-09-24",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "1994-09-24T00:00:00.000Z",
         "overview": "Eliot shows Artie that learning can be fun after Terri voices her concern over Artie's poor math grade. Meanwhile, Ace Hart tries to solve a case involving Bernie, the big pink star of the wildly popular kiddy show and discovers it's the Vile gang. We also meet Bugsy vile in \"His Master's Choice Theater\" as he reads to us a twisted version of Aesop's fable. We also learn about proper puppy behavior in \"Good Doggie, Bad Doggie, \" where Ace Hart & Mad Dog demonstrate the fine points of puppy etiquette. And finally Mr. Moogie learns about math by diving into a blackboard and tackling multiplication.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/3/2/w780.jpg",
-        "moviedb_id": 429615
+        "runtime": 30
       },
       {
         "id": "tt0120949:3:3",
         "title": "Comedy of Horrors",
+        "released": "1994-10-01",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "1994-10-01T00:00:00.000Z",
         "overview": "Eliot salutes the horror genre in this chiller thriller, but strange things start happening in his own building as Artie, Bruno and Eliot begin to think that Bruiser has gone mad in a case of mistaken identity. Meanwhile Ace Hart and Eddie have stumbled onto a plot by Rottweiler to take over the world with his Sci - Fido monster and Rosie as it's bride! Mr. Moggie takes us on an adventure under the bed as he confronts and triumphs over \"The Thing under the bed.\" Our Dog City cast also puts a slant on their version of the well-known Edgar Allan Poe-em, \"The Tell Tale Heart, Liver and Egg.\"",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/3/3/w780.jpg",
-        "moviedb_id": 429616
+        "runtime": 30
       },
       {
         "id": "tt0120949:3:4",
         "title": "Howl the Conquering Hero",
+        "released": "1994-10-08",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "1994-10-08T00:00:00.000Z",
         "overview": "Eliot helps Artie to understand that a hero doesn't have to be a superhero. Sometimes heroes are just ordinary dogs doing ordinary things, like his mom, Terri. Ace and Bugsy battle it out for the \"Hero of the Year \" award. Mr. Moogie saves the day by shrinking himself small enough to go into the stomach of the Presidog to fight a patch of bad grass. We also meet with the Woof Pack as they go rocketing off to the supermarket in search of biscuits.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/3/4/w780.jpg",
-        "moviedb_id": 429617
+        "runtime": 30
       },
       {
         "id": "tt0120949:3:5",
         "title": "Reduce, Re-use, Retrieve",
+        "released": "1994-11-05",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "1994-11-05T00:00:00.000Z",
         "overview": "Artie has every doggie in the building recycling, but not before he makes life miserable, especially for Eliot!Meanwhile, Ace Hart uncovers another plot by the Baron Bon Rottweiler to take over the world when all the trees in Dog City are tree napped. \"Rosie and Dot\" go camping beside the Bugsy Vile gang and Mad Dog pays homage to Argbor Day by reciting a poem, and another installment of Yves and Steven finds cat burglar's attempts to steal the prize possession, foiled by Steven.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/3/5/w780.jpg",
-        "moviedb_id": 429618
+        "runtime": 30
       },
       {
         "id": "tt0120949:3:6",
         "title": "Future Schlock",
+        "released": "1994-11-12",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "1994-11-12T00:00:00.000Z",
         "overview": "Eliot and Artie help each other overcome their fear of the future. While Ace and Eddie chase Rottweilers most recently commissioned world domination device -- a doggie door time portal machine. Yves la Chance's ancestor carries on the family name as the greatest cat burglar in the cosmos - but Stevens great great grandson hasn't changed a bit. He still dresses in the same uniform and still foils Yves attempts at every comic turn. Rosie and Dot take a trip to a futuristic amusement park where Rosie demonstrates to Dot, with the help of the Vile gang, how crime will be cleaned up in the future.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/3/6/w780.jpg",
-        "moviedb_id": 429619
+        "runtime": 30
       },
       {
         "id": "tt0120949:3:7",
         "title": "No Pain, No Brain",
+        "released": "1994-11-19",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "1994-11-19T00:00:00.000Z",
         "overview": "Eliot kicks off a crash exercise course with Artie as his trainer so he can run with Terri in the Dog City marathon and learns that you can't get in shape overnight. Ace Hart gets his fair share of exercise at the Fido Olympics, as he tries to solve the mysterious disappearance of the athletes and ends up competing against Bugsy Vile! Mr. Moggie takes his turn at exercise in the time-honored tale of \"The Tortoise and the Hare.\" And we are introduced to the Woof Pack superheroes - lead by the Watch Dog, and followed by Pectoral Pooch, Plastic Lassie, Wonder Whelp and Hear Boy!",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/3/7/w780.jpg",
-        "moviedb_id": 429620
+        "runtime": 30
       },
       {
         "id": "tt0120949:3:8",
         "title": "The Dog Days of Summer Vacation",
+        "released": "1994-11-26",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "1994-11-26T00:00:00.000Z",
         "overview": "It's the summer and everyone is excited, about to disperse on their vacations. Eliot however is stuck behind doing a show so he sends Ace and Rosie on a vacation, accompanied by Eddie and Dot.",
-        "thumbnail": "https://episodes.metahub.space/tt0120949/3/8/w780.jpg",
-        "moviedb_id": 429621
+        "runtime": 30
       }
     ]
   }

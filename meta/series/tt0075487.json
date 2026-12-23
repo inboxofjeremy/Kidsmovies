@@ -20,864 +20,1084 @@
     "imdb": "tt0075487",
     "tmdb_id": "1282",
     "tvdb_id": "299628",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2007-04-30",
+        "episode_count": 7,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2007-09-10",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2008-02-20",
+        "episode_count": 14,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2008-10-06",
+        "episode_count": 11,
+        "poster_path": null
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2009-04-06",
+        "episode_count": 11,
+        "poster_path": null
+      },
+      {
+        "season_number": 6,
+        "name": "Season 6",
+        "overview": "",
+        "air_date": "2009-12-14",
+        "episode_count": 1,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 59618,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2007-04-30",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59619,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2007-05-07",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59620,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2007-05-14",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59621,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2007-05-21",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59622,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2007-05-28",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59623,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2007-06-04",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59624,
+        "name": "Series 2, Episode 1",
+        "overview": "",
+        "air_date": "2007-09-03",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59625,
+        "name": "Series 2, Episode 1",
+        "overview": "",
+        "air_date": "2007-09-10",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59626,
+        "name": "Series 2, Episode 2",
+        "overview": "",
+        "air_date": "2007-09-17",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59627,
+        "name": "Series 2, Episode 3",
+        "overview": "",
+        "air_date": "2007-09-24",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59628,
+        "name": "Series 2, Episode 4",
+        "overview": "",
+        "air_date": "2007-10-01",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59629,
+        "name": "Series 2, Episode 5",
+        "overview": "",
+        "air_date": "2007-10-08",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59630,
+        "name": "Series 2, Episode 6",
+        "overview": "",
+        "air_date": "2007-10-15",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59631,
+        "name": "Series 2, Episode 7",
+        "overview": "",
+        "air_date": "2007-10-22",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59632,
+        "name": "Series 2, Episode 8",
+        "overview": "",
+        "air_date": "2007-10-29",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59633,
+        "name": "Series 2, Episode 9",
+        "overview": "",
+        "air_date": "2007-11-05",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59634,
+        "name": "Series 2, Episode 10",
+        "overview": "",
+        "air_date": "2007-11-12",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59635,
+        "name": "Series 2, Episode 11",
+        "overview": "",
+        "air_date": "2007-11-19",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59636,
+        "name": "Series 2, Episode 12",
+        "overview": "",
+        "air_date": "2007-11-26",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59637,
+        "name": "Series 2, Episode 13",
+        "overview": "",
+        "air_date": "2007-12-03",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59638,
+        "name": "Series 3, Episode 1",
+        "overview": "",
+        "air_date": "2008-02-20",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59639,
+        "name": "Series 3, Episode 2",
+        "overview": "",
+        "air_date": "2008-02-25",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59640,
+        "name": "Series 3, Episode 3",
+        "overview": "",
+        "air_date": "2008-03-03",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59641,
+        "name": "Series 3, Episode 4",
+        "overview": "",
+        "air_date": "2008-03-10",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59642,
+        "name": "Series 3, Episode 5",
+        "overview": "",
+        "air_date": "2008-03-17",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59643,
+        "name": "Series 3, Episode 6",
+        "overview": "",
+        "air_date": "2008-03-25",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59644,
+        "name": "Series 3, Episode 7",
+        "overview": "",
+        "air_date": "2008-03-31",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59645,
+        "name": "Series 3, Episode 8",
+        "overview": "",
+        "air_date": "2008-04-07",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59646,
+        "name": "Series 3, Episode 9",
+        "overview": "",
+        "air_date": "2008-04-14",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59647,
+        "name": "Series 3, Episode 10",
+        "overview": "",
+        "air_date": "2008-04-21",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59648,
+        "name": "Series 3, Episode 11",
+        "overview": "",
+        "air_date": "2008-04-28",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59649,
+        "name": "Series 3, Episode 12",
+        "overview": "",
+        "air_date": "2008-05-05",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59650,
+        "name": "Series 3, Episode 13",
+        "overview": "",
+        "air_date": "2008-05-12",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59651,
+        "name": "Series 3, Episode 14",
+        "overview": "",
+        "air_date": "2008-05-19",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59652,
+        "name": "Series 4, Episode 1",
+        "overview": "",
+        "air_date": "2008-10-06",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59653,
+        "name": "Series 4, Episode 2",
+        "overview": "",
+        "air_date": "2008-10-13",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59654,
+        "name": "Series 4, Episode 3",
+        "overview": "",
+        "air_date": "2008-10-20",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59655,
+        "name": "Series 4, Episode 4",
+        "overview": "",
+        "air_date": "2008-10-27",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59656,
+        "name": "Series 4, Episode 5",
+        "overview": "",
+        "air_date": "2008-11-03",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59657,
+        "name": "Series 4, Episode 6",
+        "overview": "",
+        "air_date": "2008-11-10",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59658,
+        "name": "Series 4, Episode 7",
+        "overview": "",
+        "air_date": "2008-11-17",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59659,
+        "name": "Series 4, Episode 8",
+        "overview": "",
+        "air_date": "2008-11-24",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59660,
+        "name": "Series 4, Episode 9",
+        "overview": "",
+        "air_date": "2008-12-01",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59661,
+        "name": "Series 4, Episode 10",
+        "overview": "",
+        "air_date": "2008-12-08",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59662,
+        "name": "Series 4, Episode 11",
+        "overview": "",
+        "air_date": "2008-12-15",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59663,
+        "name": "Series 5, Episode 1",
+        "overview": "",
+        "air_date": "2009-04-06",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59664,
+        "name": "Series 5, Episode 2",
+        "overview": "",
+        "air_date": "2009-04-13",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59665,
+        "name": "Series 5, Episode 3",
+        "overview": "",
+        "air_date": "2009-04-20",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59666,
+        "name": "Series 5, Episode 4",
+        "overview": "",
+        "air_date": "2009-04-27",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59667,
+        "name": "Series 5, Episode 5",
+        "overview": "",
+        "air_date": "2009-05-04",
+        "season_number": 5,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59668,
+        "name": "Series 5, Episode 6",
+        "overview": "",
+        "air_date": "2009-05-11",
+        "season_number": 5,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59669,
+        "name": "Series 5, Episode 7",
+        "overview": "",
+        "air_date": "2009-05-18",
+        "season_number": 5,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59670,
+        "name": "Series 5, Episode 8",
+        "overview": "",
+        "air_date": "2009-05-25",
+        "season_number": 5,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59671,
+        "name": "Series 5, Episode 9",
+        "overview": "",
+        "air_date": "2009-06-01",
+        "season_number": 5,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59672,
+        "name": "The Contenders",
+        "overview": "",
+        "air_date": "2009-12-02",
+        "season_number": 5,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59673,
+        "name": "Phil's Three Peaks Challenge",
+        "overview": "",
+        "air_date": "2010-05-04",
+        "season_number": 5,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 59674,
+        "name": "Series 6, Episode 1",
+        "overview": "",
+        "air_date": "2009-12-14",
+        "season_number": 6,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0075487:1:1",
-        "title": "The Missing Mansion Mystery",
+        "title": "Episode 1",
+        "released": "2007-04-30",
         "season": 1,
-        "episode": 1,
-        "number": 1,
-        "released": "1977-09-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/1/w780.jpg",
-        "moviedb_id": 1106211
+        "episode": 1
       },
       {
         "id": "tt0075487:1:2",
-        "title": "Buzzard, You're a Turkey",
+        "title": "Episode 2",
+        "released": "2007-05-07",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "1977-09-10T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/2/w780.jpg",
-        "moviedb_id": 6784442
+        "episode": 2
       },
       {
         "id": "tt0075487:1:3",
-        "title": "The Blue Kangaroo",
+        "title": "Episode 3",
+        "released": "2007-05-14",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "1977-09-10T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/3/w780.jpg",
-        "moviedb_id": 6784455
+        "episode": 3
       },
       {
         "id": "tt0075487:1:4",
-        "title": "Big Duke and Li'l Lil",
+        "title": "Episode 4",
+        "released": "2007-05-21",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "1977-09-10T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/4/w780.jpg",
-        "moviedb_id": 6784467
+        "episode": 4
       },
       {
         "id": "tt0075487:1:5",
-        "title": "Guess What's Coming to Dinner",
+        "title": "Episode 5",
+        "released": "2007-05-28",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "1977-09-10T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/5/w780.jpg",
-        "moviedb_id": 6784479
+        "episode": 5
       },
       {
         "id": "tt0075487:1:6",
-        "title": "The Sneaky Sheik",
+        "title": "Episode 6",
+        "released": "2007-06-04",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "1977-09-10T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/6/w780.jpg",
-        "moviedb_id": 6784492
+        "episode": 6
       },
       {
         "id": "tt0075487:1:7",
-        "title": "The Doomsday Mine",
+        "title": "Series 2, Episode 1",
+        "released": "2007-09-03",
         "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "1977-09-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/7/w780.jpg",
-        "moviedb_id": 3614640
-      },
-      {
-        "id": "tt0075487:1:8",
-        "title": "Hard Headed Hard Hat",
-        "season": 1,
-        "episode": 8,
-        "number": 8,
-        "released": "1977-09-17T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/8/w780.jpg",
-        "moviedb_id": 6784443
-      },
-      {
-        "id": "tt0075487:1:9",
-        "title": "The First King on Mars",
-        "season": 1,
-        "episode": 9,
-        "number": 9,
-        "released": "1977-09-17T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/9/w780.jpg",
-        "moviedb_id": 6784456
-      },
-      {
-        "id": "tt0075487:1:10",
-        "title": "Trouble at Ghostarado",
-        "season": 1,
-        "episode": 10,
-        "number": 10,
-        "released": "1977-09-17T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/10/w780.jpg",
-        "moviedb_id": 6784468
-      },
-      {
-        "id": "tt0075487:1:11",
-        "title": "The Ghostly Ghoul Is a Ghastly Guest",
-        "season": 1,
-        "episode": 11,
-        "number": 11,
-        "released": "1977-09-17T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/11/w780.jpg",
-        "moviedb_id": 6784480
-      },
-      {
-        "id": "tt0075487:1:12",
-        "title": "Baron Von Rippemoff",
-        "season": 1,
-        "episode": 12,
-        "number": 12,
-        "released": "1977-09-17T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/12/w780.jpg",
-        "moviedb_id": 6784493
-      },
-      {
-        "id": "tt0075487:1:13",
-        "title": "Follow That Mountain",
-        "season": 1,
-        "episode": 13,
-        "number": 13,
-        "released": "1977-09-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/13/w780.jpg",
-        "moviedb_id": 3614641
-      },
-      {
-        "id": "tt0075487:1:14",
-        "title": "Hearts and Flowers, Buzzards and Snakes",
-        "season": 1,
-        "episode": 14,
-        "number": 14,
-        "released": "1977-09-24T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/14/w780.jpg",
-        "moviedb_id": 6784444
-      },
-      {
-        "id": "tt0075487:1:15",
-        "title": "The Riverbed 5000",
-        "season": 1,
-        "episode": 15,
-        "number": 15,
-        "released": "1977-09-24T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/15/w780.jpg",
-        "moviedb_id": 6784457
-      },
-      {
-        "id": "tt0075487:1:16",
-        "title": "The Not So Great Train Robbery",
-        "season": 1,
-        "episode": 16,
-        "number": 16,
-        "released": "1977-09-24T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/16/w780.jpg",
-        "moviedb_id": 6784505
-      },
-      {
-        "id": "tt0075487:1:17",
-        "title": "There's No Pest Like a Singing Guest",
-        "season": 1,
-        "episode": 17,
-        "number": 17,
-        "released": "1977-09-24T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/17/w780.jpg",
-        "moviedb_id": 6784481
-      },
-      {
-        "id": "tt0075487:1:18",
-        "title": "The Moanin' Lisa",
-        "season": 1,
-        "episode": 18,
-        "number": 18,
-        "released": "1977-09-24T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/18/w780.jpg",
-        "moviedb_id": 6784494
-      },
-      {
-        "id": "tt0075487:1:19",
-        "title": "Valley of No Return",
-        "season": 1,
-        "episode": 19,
-        "number": 19,
-        "released": "1977-10-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/19/w780.jpg",
-        "moviedb_id": 3614642
-      },
-      {
-        "id": "tt0075487:1:20",
-        "title": "The Egg & Aye Aye Aye",
-        "season": 1,
-        "episode": 20,
-        "number": 20,
-        "released": "1977-10-01T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/20/w780.jpg",
-        "moviedb_id": 6784445
-      },
-      {
-        "id": "tt0075487:1:21",
-        "title": "Surf's Up",
-        "season": 1,
-        "episode": 21,
-        "number": 21,
-        "released": "1977-10-01T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/21/w780.jpg",
-        "moviedb_id": 6784458
-      },
-      {
-        "id": "tt0075487:1:22",
-        "title": "The Alabama Brahma Bull",
-        "season": 1,
-        "episode": 22,
-        "number": 22,
-        "released": "1977-10-01T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/22/w780.jpg",
-        "moviedb_id": 6784469
-      },
-      {
-        "id": "tt0075487:1:23",
-        "title": "Shake the Lion-Hearted",
-        "season": 1,
-        "episode": 23,
-        "number": 23,
-        "released": "1977-10-01T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/23/w780.jpg",
-        "moviedb_id": 6784482
-      },
-      {
-        "id": "tt0075487:1:24",
-        "title": "Pain in the Brain",
-        "season": 1,
-        "episode": 24,
-        "number": 24,
-        "released": "1977-10-01T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/24/w780.jpg",
-        "moviedb_id": 6784495
-      },
-      {
-        "id": "tt0075487:1:25",
-        "title": "The Fright Farm",
-        "season": 1,
-        "episode": 25,
-        "number": 25,
-        "released": "1977-10-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/25/w780.jpg",
-        "moviedb_id": 3614643
-      },
-      {
-        "id": "tt0075487:1:26",
-        "title": "Testing 1-2-3",
-        "season": 1,
-        "episode": 26,
-        "number": 26,
-        "released": "1977-10-08T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/26/w780.jpg",
-        "moviedb_id": 6784446
-      },
-      {
-        "id": "tt0075487:1:27",
-        "title": "The King and His Jokers",
-        "season": 1,
-        "episode": 27,
-        "number": 27,
-        "released": "1977-10-08T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/27/w780.jpg",
-        "moviedb_id": 6784459
-      },
-      {
-        "id": "tt0075487:1:28",
-        "title": "The Crunch Bunch Crashout",
-        "season": 1,
-        "episode": 28,
-        "number": 28,
-        "released": "1977-10-08T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/28/w780.jpg",
-        "moviedb_id": 6784470
-      },
-      {
-        "id": "tt0075487:1:29",
-        "title": "The Real Cool Ghoul",
-        "season": 1,
-        "episode": 29,
-        "number": 29,
-        "released": "1977-10-08T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/29/w780.jpg",
-        "moviedb_id": 6784483
-      },
-      {
-        "id": "tt0075487:1:30",
-        "title": "The Great Hospital Hassle",
-        "season": 1,
-        "episode": 30,
-        "number": 30,
-        "released": "1977-10-08T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/30/w780.jpg",
-        "moviedb_id": 6784496
-      },
-      {
-        "id": "tt0075487:1:31",
-        "title": "Drackenstein's Revenge",
-        "season": 1,
-        "episode": 31,
-        "number": 31,
-        "released": "1977-10-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/31/w780.jpg",
-        "moviedb_id": 3614644
-      },
-      {
-        "id": "tt0075487:1:32",
-        "title": "Ho, Ho, Ho, It's the Buzzard's Birthday",
-        "season": 1,
-        "episode": 32,
-        "number": 32,
-        "released": "1977-10-15T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/32/w780.jpg",
-        "moviedb_id": 6784447
-      },
-      {
-        "id": "tt0075487:1:33",
-        "title": "Hot Gold Fever",
-        "season": 1,
-        "episode": 33,
-        "number": 33,
-        "released": "1977-10-15T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/33/w780.jpg",
-        "moviedb_id": 6784460
-      },
-      {
-        "id": "tt0075487:1:34",
-        "title": "One of Our Rivers Is Missing",
-        "season": 1,
-        "episode": 34,
-        "number": 34,
-        "released": "1977-10-15T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/34/w780.jpg",
-        "moviedb_id": 6784471
-      },
-      {
-        "id": "tt0075487:1:35",
-        "title": "Spooking Is Hazardous to Your Health",
-        "season": 1,
-        "episode": 35,
-        "number": 35,
-        "released": "1977-10-15T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/35/w780.jpg",
-        "moviedb_id": 6784484
-      },
-      {
-        "id": "tt0075487:1:36",
-        "title": "Latin Losers",
-        "season": 1,
-        "episode": 36,
-        "number": 36,
-        "released": "1977-10-15T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/36/w780.jpg",
-        "moviedb_id": 6784497
-      },
-      {
-        "id": "tt0075487:1:37",
-        "title": "Water, Water...Nowhere",
-        "season": 1,
-        "episode": 37,
-        "number": 37,
-        "released": "1977-10-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/37/w780.jpg",
-        "moviedb_id": 3614645
-      },
-      {
-        "id": "tt0075487:1:38",
-        "title": "Wheelin' and Reelin'",
-        "season": 1,
-        "episode": 38,
-        "number": 38,
-        "released": "1977-10-22T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/38/w780.jpg",
-        "moviedb_id": 6784448
-      },
-      {
-        "id": "tt0075487:1:39",
-        "title": "The Carnival Caper",
-        "season": 1,
-        "episode": 39,
-        "number": 39,
-        "released": "1977-10-22T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/39/w780.jpg",
-        "moviedb_id": 6784461
-      },
-      {
-        "id": "tt0075487:1:40",
-        "title": "The Sneakiest Rustler in the West",
-        "season": 1,
-        "episode": 40,
-        "number": 40,
-        "released": "1977-10-22T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/40/w780.jpg",
-        "moviedb_id": 6784472
-      },
-      {
-        "id": "tt0075487:1:41",
-        "title": "Spooking the Spooks",
-        "season": 1,
-        "episode": 41,
-        "number": 41,
-        "released": "1977-10-22T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/41/w780.jpg",
-        "moviedb_id": 6784485
-      },
-      {
-        "id": "tt0075487:1:42",
-        "title": "Dr. Doom's Gloom",
-        "season": 1,
-        "episode": 42,
-        "number": 42,
-        "released": "1977-10-22T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/42/w780.jpg",
-        "moviedb_id": 6784498
-      },
-      {
-        "id": "tt0075487:1:43",
-        "title": "The Wild, Wild Wilderness",
-        "season": 1,
-        "episode": 43,
-        "number": 43,
-        "released": "1977-10-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/43/w780.jpg",
-        "moviedb_id": 3614646
-      },
-      {
-        "id": "tt0075487:1:44",
-        "title": "Buzzard, Clean Up Your Act",
-        "season": 1,
-        "episode": 44,
-        "number": 44,
-        "released": "1977-10-29T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/44/w780.jpg",
-        "moviedb_id": 6784449
-      },
-      {
-        "id": "tt0075487:1:45",
-        "title": "The Unhappy Heavy Hippo",
-        "season": 1,
-        "episode": 45,
-        "number": 45,
-        "released": "1977-10-29T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/45/w780.jpg",
-        "moviedb_id": 6784462
-      },
-      {
-        "id": "tt0075487:1:46",
-        "title": "Bad Medicine",
-        "season": 1,
-        "episode": 46,
-        "number": 46,
-        "released": "1977-10-29T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/46/w780.jpg",
-        "moviedb_id": 6784473
-      },
-      {
-        "id": "tt0075487:1:47",
-        "title": "From Scream to Screen",
-        "season": 1,
-        "episode": 47,
-        "number": 47,
-        "released": "1977-10-29T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/47/w780.jpg",
-        "moviedb_id": 6784486
-      },
-      {
-        "id": "tt0075487:1:48",
-        "title": "Chicken Flickin' Capon Caper",
-        "season": 1,
-        "episode": 48,
-        "number": 48,
-        "released": "1977-10-29T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/48/w780.jpg",
-        "moviedb_id": 6784499
-      },
-      {
-        "id": "tt0075487:1:49",
-        "title": "Island of Terror",
-        "season": 1,
-        "episode": 49,
-        "number": 49,
-        "released": "1977-11-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/49/w780.jpg",
-        "moviedb_id": 3614647
-      },
-      {
-        "id": "tt0075487:1:50",
-        "title": "Backyard Buzzards",
-        "season": 1,
-        "episode": 50,
-        "number": 50,
-        "released": "1977-11-05T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/50/w780.jpg",
-        "moviedb_id": 6784450
-      },
-      {
-        "id": "tt0075487:1:51",
-        "title": "The King for Prez",
-        "season": 1,
-        "episode": 51,
-        "number": 51,
-        "released": "1977-11-05T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/51/w780.jpg",
-        "moviedb_id": 6784463
-      },
-      {
-        "id": "tt0075487:1:52",
-        "title": "Busting Boomerino",
-        "season": 1,
-        "episode": 52,
-        "number": 52,
-        "released": "1977-11-05T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/52/w780.jpg",
-        "moviedb_id": 6784474
-      },
-      {
-        "id": "tt0075487:1:53",
-        "title": "Gloom and Doom-De-Doom",
-        "season": 1,
-        "episode": 53,
-        "number": 53,
-        "released": "1977-11-05T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/53/w780.jpg",
-        "moviedb_id": 6784487
-      },
-      {
-        "id": "tt0075487:1:54",
-        "title": "Undercover Around the World",
-        "season": 1,
-        "episode": 54,
-        "number": 54,
-        "released": "1977-11-05T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/54/w780.jpg",
-        "moviedb_id": 6784500
-      },
-      {
-        "id": "tt0075487:1:55",
-        "title": "Go North, Young Bears",
-        "season": 1,
-        "episode": 55,
-        "number": 55,
-        "released": "1977-11-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/55/w780.jpg",
-        "moviedb_id": 3614648
-      },
-      {
-        "id": "tt0075487:1:56",
-        "title": "Spy in the Sky",
-        "season": 1,
-        "episode": 56,
-        "number": 56,
-        "released": "1977-11-12T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/56/w780.jpg",
-        "moviedb_id": 6784451
-      },
-      {
-        "id": "tt0075487:1:57",
-        "title": "Snowbound Safari",
-        "season": 1,
-        "episode": 57,
-        "number": 57,
-        "released": "1977-11-12T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/57/w780.jpg",
-        "moviedb_id": 6784464
-      },
-      {
-        "id": "tt0075487:1:58",
-        "title": "Roger the Dodger",
-        "season": 1,
-        "episode": 58,
-        "number": 58,
-        "released": "1977-11-12T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/58/w780.jpg",
-        "moviedb_id": 6784475
-      },
-      {
-        "id": "tt0075487:1:59",
-        "title": "Polt R Geist",
-        "season": 1,
-        "episode": 59,
-        "number": 59,
-        "released": "1977-11-12T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/59/w780.jpg",
-        "moviedb_id": 6784488
-      },
-      {
-        "id": "tt0075487:1:60",
-        "title": "Irate Pirates",
-        "season": 1,
-        "episode": 60,
-        "number": 60,
-        "released": "1977-11-12T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/60/w780.jpg",
-        "moviedb_id": 6784501
-      },
-      {
-        "id": "tt0075487:1:61",
-        "title": "The Invasion of the Blobs",
-        "season": 1,
-        "episode": 61,
-        "number": 61,
-        "released": "1977-11-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/61/w780.jpg",
-        "moviedb_id": 3614649
-      },
-      {
-        "id": "tt0075487:1:62",
-        "title": "First Class Buzzard",
-        "season": 1,
-        "episode": 62,
-        "number": 62,
-        "released": "1977-11-19T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/62/w780.jpg",
-        "moviedb_id": 6784452
-      },
-      {
-        "id": "tt0075487:1:63",
-        "title": "Great Billionaire Chase Case",
-        "season": 1,
-        "episode": 63,
-        "number": 63,
-        "released": "1977-11-19T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/63/w780.jpg",
-        "moviedb_id": 6784465
-      },
-      {
-        "id": "tt0075487:1:64",
-        "title": "Riverboat Sam, the Gambling Man",
-        "season": 1,
-        "episode": 64,
-        "number": 64,
-        "released": "1977-11-19T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/64/w780.jpg",
-        "moviedb_id": 6784476
-      },
-      {
-        "id": "tt0075487:1:65",
-        "title": "Too Many Kooks",
-        "season": 1,
-        "episode": 65,
-        "number": 65,
-        "released": "1977-11-19T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/65/w780.jpg",
-        "moviedb_id": 6784489
-      },
-      {
-        "id": "tt0075487:1:66",
-        "title": "Perilous Pigskin",
-        "season": 1,
-        "episode": 66,
-        "number": 66,
-        "released": "1977-11-19T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/66/w780.jpg",
-        "moviedb_id": 6784502
-      },
-      {
-        "id": "tt0075487:1:67",
-        "title": "The Disaster from the Skies",
-        "season": 1,
-        "episode": 67,
-        "number": 67,
-        "released": "1977-11-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/67/w780.jpg",
-        "moviedb_id": 3614650
-      },
-      {
-        "id": "tt0075487:1:68",
-        "title": "Freezin' and Sneezin",
-        "season": 1,
-        "episode": 68,
-        "number": 68,
-        "released": "1977-11-26T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/68/w780.jpg",
-        "moviedb_id": 6784453
-      },
-      {
-        "id": "tt0075487:1:69",
-        "title": "Boat Fever",
-        "season": 1,
-        "episode": 69,
-        "number": 69,
-        "released": "1977-11-26T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/69/w780.jpg",
-        "moviedb_id": 6784466
-      },
-      {
-        "id": "tt0075487:1:70",
-        "title": "The Invisible Kid",
-        "season": 1,
-        "episode": 70,
-        "number": 70,
-        "released": "1977-11-26T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/70/w780.jpg",
-        "moviedb_id": 6784477
-      },
-      {
-        "id": "tt0075487:1:71",
-        "title": "A Scary Face from Outer Space",
-        "season": 1,
-        "episode": 71,
-        "number": 71,
-        "released": "1977-11-26T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/71/w780.jpg",
-        "moviedb_id": 6784490
-      },
-      {
-        "id": "tt0075487:1:72",
-        "title": "Swami Whammy",
-        "season": 1,
-        "episode": 72,
-        "number": 72,
-        "released": "1977-11-26T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/72/w780.jpg",
-        "moviedb_id": 6784503
-      },
-      {
-        "id": "tt0075487:1:73",
-        "title": "The Disappearing Satellites",
-        "season": 1,
-        "episode": 73,
-        "number": 73,
-        "released": "1977-12-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/73/w780.jpg",
-        "moviedb_id": 3614651
-      },
-      {
-        "id": "tt0075487:1:74",
-        "title": "Cousin Snakey Is a Groove",
-        "season": 1,
-        "episode": 74,
-        "number": 74,
-        "released": "1977-12-03T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/74/w780.jpg",
-        "moviedb_id": 6784454
-      },
-      {
-        "id": "tt0075487:1:75",
-        "title": "Go for It, King",
-        "season": 1,
-        "episode": 75,
-        "number": 75,
-        "released": "1977-12-03T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/75/w780.jpg",
-        "moviedb_id": 6784513
-      },
-      {
-        "id": "tt0075487:1:76",
-        "title": "Calamity John",
-        "season": 1,
-        "episode": 76,
-        "number": 76,
-        "released": "1977-12-03T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/76/w780.jpg",
-        "moviedb_id": 6784478
-      },
-      {
-        "id": "tt0075487:1:77",
-        "title": "Health Spa Spooks",
-        "season": 1,
-        "episode": 77,
-        "number": 77,
-        "released": "1977-12-03T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/77/w780.jpg",
-        "moviedb_id": 6784491
-      },
-      {
-        "id": "tt0075487:1:78",
-        "title": "The Disappearing Duchess",
-        "season": 1,
-        "episode": 78,
-        "number": 78,
-        "released": "1977-12-03T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0075487/1/78/w780.jpg",
-        "moviedb_id": 6784504
+        "episode": 7
+      },
+      {
+        "id": "tt0075487:2:1",
+        "title": "Series 2, Episode 1",
+        "released": "2007-09-10",
+        "season": 2,
+        "episode": 1
+      },
+      {
+        "id": "tt0075487:2:2",
+        "title": "Series 2, Episode 2",
+        "released": "2007-09-17",
+        "season": 2,
+        "episode": 2
+      },
+      {
+        "id": "tt0075487:2:3",
+        "title": "Series 2, Episode 3",
+        "released": "2007-09-24",
+        "season": 2,
+        "episode": 3
+      },
+      {
+        "id": "tt0075487:2:4",
+        "title": "Series 2, Episode 4",
+        "released": "2007-10-01",
+        "season": 2,
+        "episode": 4
+      },
+      {
+        "id": "tt0075487:2:5",
+        "title": "Series 2, Episode 5",
+        "released": "2007-10-08",
+        "season": 2,
+        "episode": 5
+      },
+      {
+        "id": "tt0075487:2:6",
+        "title": "Series 2, Episode 6",
+        "released": "2007-10-15",
+        "season": 2,
+        "episode": 6
+      },
+      {
+        "id": "tt0075487:2:7",
+        "title": "Series 2, Episode 7",
+        "released": "2007-10-22",
+        "season": 2,
+        "episode": 7
+      },
+      {
+        "id": "tt0075487:2:8",
+        "title": "Series 2, Episode 8",
+        "released": "2007-10-29",
+        "season": 2,
+        "episode": 8
+      },
+      {
+        "id": "tt0075487:2:9",
+        "title": "Series 2, Episode 9",
+        "released": "2007-11-05",
+        "season": 2,
+        "episode": 9
+      },
+      {
+        "id": "tt0075487:2:10",
+        "title": "Series 2, Episode 10",
+        "released": "2007-11-12",
+        "season": 2,
+        "episode": 10
+      },
+      {
+        "id": "tt0075487:2:11",
+        "title": "Series 2, Episode 11",
+        "released": "2007-11-19",
+        "season": 2,
+        "episode": 11
+      },
+      {
+        "id": "tt0075487:2:12",
+        "title": "Series 2, Episode 12",
+        "released": "2007-11-26",
+        "season": 2,
+        "episode": 12
+      },
+      {
+        "id": "tt0075487:2:13",
+        "title": "Series 2, Episode 13",
+        "released": "2007-12-03",
+        "season": 2,
+        "episode": 13
+      },
+      {
+        "id": "tt0075487:3:1",
+        "title": "Series 3, Episode 1",
+        "released": "2008-02-20",
+        "season": 3,
+        "episode": 1
+      },
+      {
+        "id": "tt0075487:3:2",
+        "title": "Series 3, Episode 2",
+        "released": "2008-02-25",
+        "season": 3,
+        "episode": 2
+      },
+      {
+        "id": "tt0075487:3:3",
+        "title": "Series 3, Episode 3",
+        "released": "2008-03-03",
+        "season": 3,
+        "episode": 3
+      },
+      {
+        "id": "tt0075487:3:4",
+        "title": "Series 3, Episode 4",
+        "released": "2008-03-10",
+        "season": 3,
+        "episode": 4
+      },
+      {
+        "id": "tt0075487:3:5",
+        "title": "Series 3, Episode 5",
+        "released": "2008-03-17",
+        "season": 3,
+        "episode": 5
+      },
+      {
+        "id": "tt0075487:3:6",
+        "title": "Series 3, Episode 6",
+        "released": "2008-03-25",
+        "season": 3,
+        "episode": 6
+      },
+      {
+        "id": "tt0075487:3:7",
+        "title": "Series 3, Episode 7",
+        "released": "2008-03-31",
+        "season": 3,
+        "episode": 7
+      },
+      {
+        "id": "tt0075487:3:8",
+        "title": "Series 3, Episode 8",
+        "released": "2008-04-07",
+        "season": 3,
+        "episode": 8
+      },
+      {
+        "id": "tt0075487:3:9",
+        "title": "Series 3, Episode 9",
+        "released": "2008-04-14",
+        "season": 3,
+        "episode": 9
+      },
+      {
+        "id": "tt0075487:3:10",
+        "title": "Series 3, Episode 10",
+        "released": "2008-04-21",
+        "season": 3,
+        "episode": 10
+      },
+      {
+        "id": "tt0075487:3:11",
+        "title": "Series 3, Episode 11",
+        "released": "2008-04-28",
+        "season": 3,
+        "episode": 11
+      },
+      {
+        "id": "tt0075487:3:12",
+        "title": "Series 3, Episode 12",
+        "released": "2008-05-05",
+        "season": 3,
+        "episode": 12
+      },
+      {
+        "id": "tt0075487:3:13",
+        "title": "Series 3, Episode 13",
+        "released": "2008-05-12",
+        "season": 3,
+        "episode": 13
+      },
+      {
+        "id": "tt0075487:3:14",
+        "title": "Series 3, Episode 14",
+        "released": "2008-05-19",
+        "season": 3,
+        "episode": 14
+      },
+      {
+        "id": "tt0075487:4:1",
+        "title": "Series 4, Episode 1",
+        "released": "2008-10-06",
+        "season": 4,
+        "episode": 1
+      },
+      {
+        "id": "tt0075487:4:2",
+        "title": "Series 4, Episode 2",
+        "released": "2008-10-13",
+        "season": 4,
+        "episode": 2
+      },
+      {
+        "id": "tt0075487:4:3",
+        "title": "Series 4, Episode 3",
+        "released": "2008-10-20",
+        "season": 4,
+        "episode": 3
+      },
+      {
+        "id": "tt0075487:4:4",
+        "title": "Series 4, Episode 4",
+        "released": "2008-10-27",
+        "season": 4,
+        "episode": 4
+      },
+      {
+        "id": "tt0075487:4:5",
+        "title": "Series 4, Episode 5",
+        "released": "2008-11-03",
+        "season": 4,
+        "episode": 5
+      },
+      {
+        "id": "tt0075487:4:6",
+        "title": "Series 4, Episode 6",
+        "released": "2008-11-10",
+        "season": 4,
+        "episode": 6
+      },
+      {
+        "id": "tt0075487:4:7",
+        "title": "Series 4, Episode 7",
+        "released": "2008-11-17",
+        "season": 4,
+        "episode": 7
+      },
+      {
+        "id": "tt0075487:4:8",
+        "title": "Series 4, Episode 8",
+        "released": "2008-11-24",
+        "season": 4,
+        "episode": 8
+      },
+      {
+        "id": "tt0075487:4:9",
+        "title": "Series 4, Episode 9",
+        "released": "2008-12-01",
+        "season": 4,
+        "episode": 9
+      },
+      {
+        "id": "tt0075487:4:10",
+        "title": "Series 4, Episode 10",
+        "released": "2008-12-08",
+        "season": 4,
+        "episode": 10
+      },
+      {
+        "id": "tt0075487:4:11",
+        "title": "Series 4, Episode 11",
+        "released": "2008-12-15",
+        "season": 4,
+        "episode": 11
+      },
+      {
+        "id": "tt0075487:5:1",
+        "title": "Series 5, Episode 1",
+        "released": "2009-04-06",
+        "season": 5,
+        "episode": 1
+      },
+      {
+        "id": "tt0075487:5:2",
+        "title": "Series 5, Episode 2",
+        "released": "2009-04-13",
+        "season": 5,
+        "episode": 2
+      },
+      {
+        "id": "tt0075487:5:3",
+        "title": "Series 5, Episode 3",
+        "released": "2009-04-20",
+        "season": 5,
+        "episode": 3
+      },
+      {
+        "id": "tt0075487:5:4",
+        "title": "Series 5, Episode 4",
+        "released": "2009-04-27",
+        "season": 5,
+        "episode": 4
+      },
+      {
+        "id": "tt0075487:5:5",
+        "title": "Series 5, Episode 5",
+        "released": "2009-05-04",
+        "season": 5,
+        "episode": 5
+      },
+      {
+        "id": "tt0075487:5:6",
+        "title": "Series 5, Episode 6",
+        "released": "2009-05-11",
+        "season": 5,
+        "episode": 6
+      },
+      {
+        "id": "tt0075487:5:7",
+        "title": "Series 5, Episode 7",
+        "released": "2009-05-18",
+        "season": 5,
+        "episode": 7
+      },
+      {
+        "id": "tt0075487:5:8",
+        "title": "Series 5, Episode 8",
+        "released": "2009-05-25",
+        "season": 5,
+        "episode": 8
+      },
+      {
+        "id": "tt0075487:5:9",
+        "title": "Series 5, Episode 9",
+        "released": "2009-06-01",
+        "season": 5,
+        "episode": 9
+      },
+      {
+        "id": "tt0075487:5:12",
+        "title": "The Contenders",
+        "released": "2009-12-02",
+        "season": 5,
+        "episode": 12
+      },
+      {
+        "id": "tt0075487:5:16",
+        "title": "Phil's Three Peaks Challenge",
+        "released": "2010-05-04",
+        "season": 5,
+        "episode": 16
+      },
+      {
+        "id": "tt0075487:6:1",
+        "title": "Series 6, Episode 1",
+        "released": "2009-12-14",
+        "season": 6,
+        "episode": 1
       }
     ]
   }

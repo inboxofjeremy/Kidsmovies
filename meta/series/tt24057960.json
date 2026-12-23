@@ -16,6 +16,78 @@
     "imdb_id": "tt24057960",
     "imdb": "tt24057960",
     "tmdb_id": "224273",
-    "tvdb_id": "433017"
+    "tvdb_id": "433017",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-06-10",
+        "episode_count": 3,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4357507,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2022-06-10",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 47,
+        "still_path": "/lpftVoyfFCLxvCJ8Oxsf9TwUwYg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4357530,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2022-06-17",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 31,
+        "still_path": "/KzaMlnnQ866nMKgliTjR7qmbU8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4357532,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2022-06-24",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
+    "videos": [
+      {
+        "id": "tt24057960:1:1",
+        "title": "Episode 1",
+        "released": "2022-06-10",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lpftVoyfFCLxvCJ8Oxsf9TwUwYg.jpg",
+        "runtime": 47
+      },
+      {
+        "id": "tt24057960:1:2",
+        "title": "Episode 2",
+        "released": "2022-06-17",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://image.tmdb.org/t/p/w500/KzaMlnnQ866nMKgliTjR7qmbU8.jpg",
+        "runtime": 31
+      },
+      {
+        "id": "tt24057960:1:3",
+        "title": "Episode 3",
+        "released": "2022-06-24",
+        "season": 1,
+        "episode": 3
+      }
+    ]
   }
 }

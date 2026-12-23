@@ -18,90 +18,138 @@
     "imdb": "tt0144730",
     "tmdb_id": "13931",
     "tvdb_id": "81206",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1993-11-14",
+        "episode_count": 6,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 509719,
+        "name": "Episode 1",
+        "overview": "The Clock family - Pod, Homily and Arrietty - make a new home for themselves with their relatives Uncle Hendreary, Aunt Lupy and Eggletina.",
+        "air_date": "1993-11-14",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 509720,
+        "name": "Episode 2",
+        "overview": "Pod tells the Hendrearys that he and his family are leaving. Eggletina shows them a way out through the scullery drain, but as they make their way, a roaring wall of water rushes towards them.",
+        "air_date": "1993-11-21",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 509721,
+        "name": "Episode 3",
+        "overview": "The Borrowers make camp in Spiller's kettle.",
+        "air_date": "1993-11-28",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 509722,
+        "name": "Episode 4",
+        "overview": "Ditchly and Ilrick's pranks have got the better of them and Pod reminds them what being a Borrower means.",
+        "air_date": "1993-12-05",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 509723,
+        "name": "Episode 5",
+        "overview": "Miss Menzies and George are delighted to find they both know about the Borrowers.",
+        "air_date": "1993-12-12",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 509724,
+        "name": "Episode 6",
+        "overview": "Imprisoned in an attic the Borrowers must escape. They have five days before the Platters are to put them on public display. Arrietty persuades Pod and Homily to build a balloon.",
+        "air_date": "1993-12-19",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
-        "name": "Episode 1",
-        "season": 1,
-        "number": 1,
-        "firstAired": "1993-11-13T23:00:00.000Z",
-        "tvdb_id": 349402,
-        "rating": "",
-        "overview": "The Clocks seem to have made a comfortable new home for themselves, but are soon in danger once again.",
-        "thumbnail": "https://episodes.metahub.space/tt0144730/1/1/w780.jpg",
         "id": "tt0144730:1:1",
-        "released": "1993-11-13T23:00:00.000Z",
+        "title": "Episode 1",
+        "released": "1993-11-14",
+        "season": 1,
         "episode": 1,
-        "description": "The Clocks seem to have made a comfortable new home for themselves, but are soon in danger once again."
+        "overview": "The Clock family - Pod, Homily and Arrietty - make a new home for themselves with their relatives Uncle Hendreary, Aunt Lupy and Eggletina.",
+        "runtime": 30
       },
       {
-        "name": "Episode 2",
-        "season": 1,
-        "number": 2,
-        "firstAired": "1993-11-20T23:00:00.000Z",
-        "tvdb_id": 349403,
-        "rating": "",
-        "overview": "Pod decides to leave, and Eggletina helps him lead his family to safety through the scullery drain.",
-        "thumbnail": "https://episodes.metahub.space/tt0144730/1/2/w780.jpg",
         "id": "tt0144730:1:2",
-        "released": "1993-11-20T23:00:00.000Z",
+        "title": "Episode 2",
+        "released": "1993-11-21",
+        "season": 1,
         "episode": 2,
-        "description": "Pod decides to leave, and Eggletina helps him lead his family to safety through the scullery drain."
+        "overview": "Pod tells the Hendrearys that he and his family are leaving. Eggletina shows them a way out through the scullery drain, but as they make their way, a roaring wall of water rushes towards them.",
+        "runtime": 30
       },
       {
-        "name": "Episode 3",
-        "season": 1,
-        "number": 3,
-        "firstAired": "1993-11-27T23:00:00.000Z",
-        "tvdb_id": 349404,
-        "rating": "",
-        "overview": "Spiller provides shelter for the family, and helps Arietty search for a boat they can continue their journey in.",
-        "thumbnail": "https://episodes.metahub.space/tt0144730/1/3/w780.jpg",
         "id": "tt0144730:1:3",
-        "released": "1993-11-27T23:00:00.000Z",
+        "title": "Episode 3",
+        "released": "1993-11-28",
+        "season": 1,
         "episode": 3,
-        "description": "Spiller provides shelter for the family, and helps Arietty search for a boat they can continue their journey in."
+        "overview": "The Borrowers make camp in Spiller's kettle.",
+        "runtime": 30
       },
       {
-        "name": "Episode 4",
-        "season": 1,
-        "number": 4,
-        "firstAired": "1993-12-04T23:00:00.000Z",
-        "tvdb_id": 349405,
-        "rating": "",
-        "overview": "Spiller leads the Clock family to a new home, but Pod has misgivings.",
-        "thumbnail": "https://episodes.metahub.space/tt0144730/1/4/w780.jpg",
         "id": "tt0144730:1:4",
-        "released": "1993-12-04T23:00:00.000Z",
+        "title": "Episode 4",
+        "released": "1993-12-05",
+        "season": 1,
         "episode": 4,
-        "description": "Spiller leads the Clock family to a new home, but Pod has misgivings."
+        "overview": "Ditchly and Ilrick's pranks have got the better of them and Pod reminds them what being a Borrower means.",
+        "runtime": 30
       },
       {
-        "name": "Episode 5",
-        "season": 1,
-        "number": 5,
-        "firstAired": "1993-12-11T23:00:00.000Z",
-        "tvdb_id": 349406,
-        "rating": "",
-        "overview": "George and Miss Menzies realise that they both share a secret.",
-        "thumbnail": "https://episodes.metahub.space/tt0144730/1/5/w780.jpg",
         "id": "tt0144730:1:5",
-        "released": "1993-12-11T23:00:00.000Z",
+        "title": "Episode 5",
+        "released": "1993-12-12",
+        "season": 1,
         "episode": 5,
-        "description": "George and Miss Menzies realise that they both share a secret."
+        "overview": "Miss Menzies and George are delighted to find they both know about the Borrowers.",
+        "runtime": 30
       },
       {
-        "name": "Episode 6",
-        "season": 1,
-        "number": 6,
-        "firstAired": "1993-12-18T23:00:00.000Z",
-        "tvdb_id": 349407,
-        "rating": "",
-        "overview": "The family must find a way to escape from imprisonment in an attic. Final episode of the classic children's series, starring Ian Holm and Penelope Wilton.",
-        "thumbnail": "https://episodes.metahub.space/tt0144730/1/6/w780.jpg",
         "id": "tt0144730:1:6",
-        "released": "1993-12-18T23:00:00.000Z",
+        "title": "Episode 6",
+        "released": "1993-12-19",
+        "season": 1,
         "episode": 6,
-        "description": "The family must find a way to escape from imprisonment in an attic. Final episode of the classic children's series, starring Ian Holm and Penelope Wilton."
+        "overview": "Imprisoned in an attic the Borrowers must escape. They have five days before the Platters are to put them on public display. Arrietty persuades Pod and Homily to build a balloon.",
+        "runtime": 30
       }
     ]
   }

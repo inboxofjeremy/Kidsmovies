@@ -17,138 +17,266 @@
     "imdb": "tt5831646",
     "tmdb_id": "67316",
     "tvdb_id": "314265",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "Prelude to Transformers: Combiner Wars",
+        "air_date": "2016-06-28",
+        "episode_count": 4,
+        "poster_path": "/bl9P629o0Zi3ocYY4H9tj9BE0DS.jpg"
+      },
+      {
+        "season_number": 1,
+        "name": "Miniseries",
+        "overview": "",
+        "air_date": "2016-08-02",
+        "episode_count": 8,
+        "poster_path": "/jtOjaH2SdttJgzJcacoswyuASUT.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 7919021,
+        "name": "Optimus Prime",
+        "overview": "The coming of the Combiner Wars, as told by the former leader of the Autobots, Optimus Prime.",
+        "air_date": "2016-06-28",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7919023,
+        "name": "Victorion",
+        "overview": "Believing that she was created for a higher purpose, Victorion makes a promise to save the Transformers galaxy.",
+        "air_date": "2016-07-05",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7919026,
+        "name": "Starscream",
+        "overview": "No longer a villainous Decepticon, the powerful Starscream reflects on being part of a new unified leadership that rules Cybertron.",
+        "air_date": "2016-07-12",
+        "season_number": 0,
+        "episode_number": 3,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7919027,
+        "name": "Windblade",
+        "overview": "Windblade decides that the only way to end the Combiner Wars is to take matters into her own vengeful hands.",
+        "air_date": "2016-07-19",
+        "season_number": 0,
+        "episode_number": 4,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1211628,
+        "name": "The Fall",
+        "overview": "Battling Combiners have landed on planet Caminus.",
+        "air_date": "2016-08-02",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 6,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1287174,
+        "name": "The Council",
+        "overview": "News of the fight on Caminus has reached Cybertron, which is currently led by a Council composed of Rodimus Prime, Starscream, and the Mistress of Flame. The three of them have very different ideas of how to deal with this new threat.",
+        "air_date": "2016-08-09",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 6,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1287175,
+        "name": "The Duel",
+        "overview": "The Combiner's ongoing destruction and Windblade's mischief has awoken the concern of the former leader of the Autobots, Optimus Prime.",
+        "air_date": "2016-08-16",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 6,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1287176,
+        "name": "Unforgotten",
+        "overview": "Optimus Prime and Windblade have teamed-up to try and destroy the Enigma of Combination. But to do that, they're going to need the biggest gun they can find.",
+        "air_date": "2016-08-23",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 6,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1287177,
+        "name": "Homecoming",
+        "overview": "The unlikely trio of Optimus Prime, Megatron, and Windblade make their way to the Council in order to destroy the Enigma of Combination. But a suspicious Rodimus Prime, Starscream, and Mistress of Flame stand firmly in their path.",
+        "air_date": "2016-08-30",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 6,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1287178,
+        "name": "A War of Giants",
+        "overview": "Devastator is not about to let the Enigma of Combination fall into the hands of Autobots or Decepticons. But, there's another Combiner who's not about to let him control it either.",
+        "air_date": "2016-09-06",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1287179,
+        "name": "Darkest Hour",
+        "overview": "Starscream has revealed his plan and ultimate form. Can even the might of the Council and our heroes defeat the most powerful Combiner in the universe?",
+        "air_date": "2016-09-13",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 6,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1287180,
+        "name": "Destruction's Dawn",
+        "overview": "Are our heroes truly lost? Is there nothing they can do to stop the horrible monster that Starscream has become?",
+        "air_date": "2016-09-20",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt5831646:0:1",
         "title": "Optimus Prime",
+        "released": "2016-06-28",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2016-06-28T00:00:00.000Z",
         "overview": "The coming of the Combiner Wars, as told by the former leader of the Autobots, Optimus Prime.",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/0/1/w780.jpg",
-        "moviedb_id": 7919021
+        "runtime": 3
       },
       {
         "id": "tt5831646:0:2",
         "title": "Victorion",
+        "released": "2016-07-05",
         "season": 0,
         "episode": 2,
-        "number": 2,
-        "released": "2016-07-05T00:00:00.000Z",
         "overview": "Believing that she was created for a higher purpose, Victorion makes a promise to save the Transformers galaxy.",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/0/2/w780.jpg",
-        "moviedb_id": 7919023
+        "runtime": 3
       },
       {
         "id": "tt5831646:0:3",
         "title": "Starscream",
+        "released": "2016-07-12",
         "season": 0,
         "episode": 3,
-        "number": 3,
-        "released": "2016-07-12T00:00:00.000Z",
         "overview": "No longer a villainous Decepticon, the powerful Starscream reflects on being part of a new unified leadership that rules Cybertron.",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/0/3/w780.jpg",
-        "moviedb_id": 7919026
+        "runtime": 3
       },
       {
         "id": "tt5831646:0:4",
         "title": "Windblade",
+        "released": "2016-07-19",
         "season": 0,
         "episode": 4,
-        "number": 4,
-        "released": "2016-07-19T00:00:00.000Z",
         "overview": "Windblade decides that the only way to end the Combiner Wars is to take matters into her own vengeful hands.",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/0/4/w780.jpg",
-        "moviedb_id": 7919027
+        "runtime": 3
       },
       {
         "id": "tt5831646:1:1",
         "title": "The Fall",
+        "released": "2016-08-02",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2016-08-02T00:00:00.000Z",
         "overview": "Battling Combiners have landed on planet Caminus.",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/1/1/w780.jpg",
-        "moviedb_id": 1211628
+        "runtime": 6
       },
       {
         "id": "tt5831646:1:2",
         "title": "The Council",
+        "released": "2016-08-09",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2016-08-09T00:00:00.000Z",
         "overview": "News of the fight on Caminus has reached Cybertron, which is currently led by a Council composed of Rodimus Prime, Starscream, and the Mistress of Flame. The three of them have very different ideas of how to deal with this new threat.",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/1/2/w780.jpg",
-        "moviedb_id": 1287174
+        "runtime": 6
       },
       {
         "id": "tt5831646:1:3",
         "title": "The Duel",
+        "released": "2016-08-16",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2016-08-16T00:00:00.000Z",
         "overview": "The Combiner's ongoing destruction and Windblade's mischief has awoken the concern of the former leader of the Autobots, Optimus Prime.",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/1/3/w780.jpg",
-        "moviedb_id": 1287175
+        "runtime": 6
       },
       {
         "id": "tt5831646:1:4",
         "title": "Unforgotten",
+        "released": "2016-08-23",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2016-08-23T00:00:00.000Z",
         "overview": "Optimus Prime and Windblade have teamed-up to try and destroy the Enigma of Combination. But to do that, they're going to need the biggest gun they can find.",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/1/4/w780.jpg",
-        "moviedb_id": 1287176
+        "runtime": 6
       },
       {
         "id": "tt5831646:1:5",
         "title": "Homecoming",
+        "released": "2016-08-30",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2016-08-30T00:00:00.000Z",
         "overview": "The unlikely trio of Optimus Prime, Megatron, and Windblade make their way to the Council in order to destroy the Enigma of Combination. But a suspicious Rodimus Prime, Starscream, and Mistress of Flame stand firmly in their path.",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/1/5/w780.jpg",
-        "moviedb_id": 1287177
+        "runtime": 6
       },
       {
         "id": "tt5831646:1:6",
         "title": "A War of Giants",
+        "released": "2016-09-06",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2016-09-06T00:00:00.000Z",
         "overview": "Devastator is not about to let the Enigma of Combination fall into the hands of Autobots or Decepticons. But, there's another Combiner who's not about to let him control it either.",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/1/6/w780.jpg",
-        "moviedb_id": 1287178
+        "runtime": 7
       },
       {
         "id": "tt5831646:1:7",
         "title": "Darkest Hour",
+        "released": "2016-09-13",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2016-09-13T00:00:00.000Z",
         "overview": "Starscream has revealed his plan and ultimate form. Can even the might of the Council and our heroes defeat the most powerful Combiner in the universe?",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/1/7/w780.jpg",
-        "moviedb_id": 1287179
+        "runtime": 6
       },
       {
         "id": "tt5831646:1:8",
         "title": "Destruction's Dawn",
+        "released": "2016-09-20",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2016-09-20T00:00:00.000Z",
         "overview": "Are our heroes truly lost? Is there nothing they can do to stop the horrible monster that Starscream has become?",
-        "thumbnail": "https://episodes.metahub.space/tt5831646/1/8/w780.jpg",
-        "moviedb_id": 1287180
+        "runtime": 7
       }
     ]
   }

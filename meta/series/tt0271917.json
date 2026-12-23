@@ -18,2338 +18,3836 @@
     "imdb": "tt0271917",
     "tmdb_id": "6059",
     "tvdb_id": "181191",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1963-01-01",
+        "episode_count": 128,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 44,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 40,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 369661,
+        "name": "Hercules Comes to Earth",
+        "overview": "In the first episode of this series we see how Hercules came to earth. Since he wins a sporting competition against his friend Theseus, Zeus rewards Hercules by granting his wish to go to earth and fight evil and injustice. Since Hercules would lose his powers on earth, Zeus gives Hercules a \"magic ring\" which grants him godly strength while on earth.",
+        "air_date": "1963-01-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369662,
+        "name": "Hercules vs. the Hydra",
+        "overview": "The dreaded three headed Hydra terrorizes the Lernaean forest. The blacksmith forges a sword that only Hercules can lift to battle the monster. But will it be enough to defeat it?",
+        "air_date": "1963-01-01",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369663,
+        "name": "Hercules And The Stolen Ring",
+        "overview": "A bully named Antaeus finds Hercules' magic ring and wreaks havoc with it. Can Hercules get it back to save the village?",
+        "air_date": "1963-01-01",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369664,
+        "name": "Hercules and the Magic Arrows",
+        "overview": "Mertus breaks into the palace and steals the magic silver arrows. Hercules must stop him before they can be used to free the Erymanthian Boar.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369665,
+        "name": "Daedalus Kidnaps Helena",
+        "overview": "After Daedalus kidnaps Helena, Hercules is called upon to rescue her from peril in Daedalus' cave. Daedalus blackmails Hercules into finding a cave creature in return for Helena's life.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369666,
+        "name": "Theft Of The Magic Seal",
+        "overview": "Daedalus commands the Minotaur steal the royal seal from King Dorian of Cayldon. Hercules and Newton must navigate a dangerous maze in order to get it back.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369667,
+        "name": "Double Trouble",
+        "overview": "Daedalus has discovered the pod of transformation and uses it to transform himself into Hercules. The only way to break the spell is to find the soil the pod grew in. With Daedalus as strong as Hercules, Newton has difficulty deciding who is who.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369668,
+        "name": "Hercules Rescues Timon",
+        "overview": "Timon discovers Daedalus has stolen the statue of Hercules. Daedalus tries to cover up his crime by way of the Lost Forest, but will he succeed?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369669,
+        "name": "The Chair Of Forgetfulness",
+        "overview": "Daedalus summons Hercules to a rendezvous and tricks him into sitting in the Chair of Forgetfulness. Hercules loses his memory. Helena and Newton help turn the tables against Daedalus.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369670,
+        "name": "The Strength Potion",
+        "overview": "Daedalus creates a potion to give him super strength as long as his feet touch the Lernean soil. Can Hercules outwit the mighty wizard?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369672,
+        "name": "Hercules Vs. The Hideous Bird Beast",
+        "overview": "Daedalus kidnaps Helena. He holds her hostage with her life in his hands and won't let her go unless Hercules fights the Bird-Beast. Can he beat the beast and save Helena's life?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369671,
+        "name": "Pegasus Kidnapped",
+        "overview": "When Wilhelmine kidnaps Pegasus, Zeus summons Hercules to retrieve the steed. Using her magic, she turns him wild. Hercules must tame the mythical horse, capture Wilhelmine and return to Mount Olympus.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369673,
+        "name": "The Invisible Potion",
+        "overview": "Daedalus has created an invisibility potion to steal from and terrorize the people of Calydon. Hercules and Newton must catch Daedalus in his invisible form. Will they be able to find him?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369674,
+        "name": "Medusa's Scepter",
+        "overview": "Daedalus uses the Sceptre of Medusa to turn Helena into stone and returns her to his island. Hercules must outwit the evil wizard and destroy the sceptre to save Helena.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369675,
+        "name": "Search For The Golden Apples",
+        "overview": "Wilhelmine and her bird Elvira terrorize and cause destruction in the valley. Disguised as an old woman, she sends Hercules on a dangerous quest to the Garden of Hesperides to locate the valuable golden apples.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369676,
+        "name": "The Thieving Bird Hoard",
+        "overview": "The evil wizard Daedalus gains control of a flock of large Stymphalian birds to loot the countryside of treasures-including King Dorian's crown. Hercules is summoned to battle the bird hoard.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369677,
+        "name": "Daedalus Becomes A Giant",
+        "overview": "Daedalus seeks out fruit from the Valley of the Giants and eats it to grow huge. Hercules goes to stop Daedalus but loses his magic ring and ends up captured.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369678,
+        "name": "The Stolen Treasure",
+        "overview": "Daedalus steals King Dorian's treasure house.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369679,
+        "name": "The Cure",
+        "overview": "When King Dorian becomes sick, Hercules is sent to retrieve the nectar of the Lotus fruit to save him. Can Hercules get back in time to save him, even with Daedalus slowing him down?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369680,
+        "name": "The Thunderbolt Disc",
+        "overview": "Daedalus steals the Thunderbolt Disc from Zeus' arsenal. He returns to Earth and uses it for destruction and sets off a volcano. Can Hercules save the day and return the disc to Mount Olympus?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369681,
+        "name": "Sun Diamond Of Helios",
+        "overview": "Wilhelmine, possessing the \"Sun Diamond of Helios\", is able to capture the sun and then use it to destroy things with her eyes. Hercules is sent to earth to battle  Wilhelmine and save a strategic lighthouse.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369682,
+        "name": "Hercules Lends A Hand",
+        "overview": "After Hercules builds a reservoir for the settlers, Daedalus poisons the reservoir with mud from the Stygian Swamp.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369683,
+        "name": "The Defiant Mask Of Vulcan",
+        "overview": "Mertus creates a powerful mask so he can rule the kingdom. Neither the palace guards or even Hercules can overpower The Mask of Vulcan. Hercules, Newton and Toot must use all their cunning to stop this foe.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369685,
+        "name": "The Golden Goblet",
+        "overview": "Helena discovers the lost Royal Goblet amongst some ruins. The Mask captures her and tries to force her to divulge it's location. Can Hercules remove his mask to make him vulnerable?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369684,
+        "name": "The Lexas Lagoon",
+        "overview": "Daedalus crafts a potion to paralyze Hercules' arms. Only fresh water from the Lexas Lagoon can cure him. Can Newton and Tewt help Hercules?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369686,
+        "name": "Guarding of the Olympic Torch",
+        "overview": "King Zeus sends Hercules to guard the Olympic torch from the evil Daedalus.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369687,
+        "name": "Helena Cries Wolf",
+        "overview": "Helena tricks Hercules into rescuing her, just so that she can be close to him. Her plan backfires when she gets in real trouble and learns a valuable lesson.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369688,
+        "name": "Hercules Saves The Villagers",
+        "overview": "Zeus sends Hercules to Earth with magic seeds to help the villagers who are suffering from famine. Unfortunately, Daedalus wants them for himself. Can Hercules deliver the seeds and save the villagers?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369689,
+        "name": "Hercules And The Magic Arrows",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369690,
+        "name": "Hercules Battles The Krudes Beast",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369691,
+        "name": "The Cave Of Death",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369693,
+        "name": "Medusa's Sceptre",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369692,
+        "name": "The Bewitch Birds",
+        "overview": "Hercules is sent to retrieve a harvest to feed Calydon, which is suffering from a famine. Daedalus sends a group of Birdmen is to steal it. Can Hercules stop them?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369694,
+        "name": "The Enchanted Pool",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369695,
+        "name": "The Endless Chasm",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369697,
+        "name": "Hercules Protects Helena And Newton",
+        "overview": "When Newton tells Helena he can help her get to King Dorian's birthday party on time, he takes a dangerous shortcut, where Daedalus has set up some traps for them. Hercules stays close behind the scenes and secretly provides protection for his friends.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369696,
+        "name": "Hercules Helps King Neptune",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369698,
+        "name": "The Return Of The Mask",
+        "overview": "The Mask steals the royal scepter of King Dorian. Hercules must defeat the Mask with the help of Newton's kite.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369699,
+        "name": "Hercules Saves Helena",
+        "overview": "Daedalus uses the powers of the four winds to kidnap Helena. Can Hercules save her, or is the power of the winds too much for him?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369700,
+        "name": "The Magnetic Stone",
+        "overview": "King Dorian is kidnapped by Daedalus who forces Hercules to retrieve the Magnetic Stone in order to trade for the King's freedom.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 40,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369701,
+        "name": "The Magic Rod",
+        "overview": "Daedalus obtains the Rod of Pelerapod, which has the ability to make any object weightless. He uses it on Hercules to send him tumbling through the air. How will Hercules ever get his feet back on the ground?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 41,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369702,
+        "name": "The Minotaur",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 42,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369703,
+        "name": "Hercules And The Eternal Sleep",
+        "overview": "Wilhelmine tricks Helena into giving Hercules the Elixir of Morphine. It puts Hercules into the Eternal Sleep and under Wilhelmine's control. Can Newton & Helena save him?",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 43,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369704,
+        "name": "The Clutching Clay Pool",
+        "overview": "Daedelus lays a trap for Hercules to get his feet caught in large blocks of clay. The only thing that can break up the clay is a magic hammer possessed by Daedalus.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 44,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369705,
+        "name": "The Sea Witch",
+        "overview": "Wilamene is on a rampage and Helena summons Hercules to help. Hercules needs to get the magic shell to stop her.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 45,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369706,
+        "name": "The Sea Beast",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 46,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369707,
+        "name": "Hercules Outwits the Magician",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 47,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369708,
+        "name": "Helena's Beauty",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 48,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291124,
+        "name": "Episode 49",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 49,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291125,
+        "name": "Episode 50",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 50,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291126,
+        "name": "Episode 51",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 51,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291127,
+        "name": "Episode 52",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 52,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291128,
+        "name": "Episode 53",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 53,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291129,
+        "name": "Episode 54",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 54,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291130,
+        "name": "Episode 55",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 55,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291131,
+        "name": "Episode 56",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 56,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291132,
+        "name": "Episode 57",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 57,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291133,
+        "name": "Episode 58",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 58,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291134,
+        "name": "Episode 59",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 59,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291135,
+        "name": "Episode 60",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 60,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291136,
+        "name": "Episode 61",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 61,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291137,
+        "name": "Episode 62",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 62,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291138,
+        "name": "Episode 63",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 63,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291139,
+        "name": "Episode 64",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 64,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291140,
+        "name": "Episode 65",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 65,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291141,
+        "name": "Episode 66",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 66,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291142,
+        "name": "Episode 67",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 67,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291143,
+        "name": "Episode 68",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 68,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291144,
+        "name": "Episode 69",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 69,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291145,
+        "name": "Episode 70",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 70,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291146,
+        "name": "Episode 71",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 71,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291147,
+        "name": "Episode 72",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 72,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291148,
+        "name": "Episode 73",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 73,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291149,
+        "name": "Episode 74",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 74,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291150,
+        "name": "Episode 75",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 75,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291151,
+        "name": "Episode 76",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 76,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291152,
+        "name": "Episode 77",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 77,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291153,
+        "name": "Episode 78",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 78,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291154,
+        "name": "Episode 79",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 79,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291155,
+        "name": "Episode 80",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 80,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291156,
+        "name": "Episode 81",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 81,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291157,
+        "name": "Episode 82",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 82,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291158,
+        "name": "Episode 83",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 83,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291159,
+        "name": "Episode 84",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 84,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291160,
+        "name": "Episode 85",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 85,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291161,
+        "name": "Episode 86",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 86,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291162,
+        "name": "Episode 87",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 87,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291163,
+        "name": "Episode 88",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 88,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291164,
+        "name": "Episode 89",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 89,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291165,
+        "name": "Episode 90",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 90,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291166,
+        "name": "Episode 91",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 91,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291167,
+        "name": "Episode 92",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 92,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291168,
+        "name": "Episode 93",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 93,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291169,
+        "name": "Episode 94",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 94,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291170,
+        "name": "Episode 95",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 95,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291171,
+        "name": "Episode 96",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 96,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291172,
+        "name": "Episode 97",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 97,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291173,
+        "name": "Episode 98",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 98,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291174,
+        "name": "Episode 99",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 99,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291175,
+        "name": "Episode 100",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 100,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291176,
+        "name": "Episode 101",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 101,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291177,
+        "name": "Episode 102",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 102,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291178,
+        "name": "Episode 103",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 103,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291179,
+        "name": "Episode 104",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 104,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291180,
+        "name": "Episode 105",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 105,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291181,
+        "name": "Episode 106",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 106,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291182,
+        "name": "Episode 107",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 107,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291183,
+        "name": "Episode 108",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 108,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291184,
+        "name": "Episode 109",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 109,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291185,
+        "name": "Episode 110",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 110,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291186,
+        "name": "Episode 111",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 111,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291187,
+        "name": "Episode 112",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 112,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291188,
+        "name": "Episode 113",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 113,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291189,
+        "name": "Episode 114",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 114,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291190,
+        "name": "Episode 115",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 115,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291191,
+        "name": "Episode 116",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 116,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291192,
+        "name": "Episode 117",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 117,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291193,
+        "name": "Episode 118",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 118,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291194,
+        "name": "Episode 119",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 119,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291195,
+        "name": "Episode 120",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 120,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291196,
+        "name": "Episode 121",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 121,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291197,
+        "name": "Episode 122",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 122,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291198,
+        "name": "Episode 123",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 123,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291199,
+        "name": "Episode 124",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 124,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291200,
+        "name": "Episode 125",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 125,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291201,
+        "name": "Episode 126",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 126,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291202,
+        "name": "Episode 127",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 127,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4291203,
+        "name": "Episode 128",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 128,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369709,
+        "name": "Princess Rhea",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369710,
+        "name": "The Valley Of Whirlwinds",
+        "overview": "Newton \"borrows\" the Thunderbolt Disc without permission, and Hercules must race The Mask through the Valley of Whirlwinds to get to them first.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369711,
+        "name": "The Wild Boar",
+        "overview": "Daedalus creates a magic tuning fork to use sound waves to break the chain restraining the Erymanthian Boar. Can Hercules head him off before it's too late?",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369712,
+        "name": "The Magic Belt Of Hercules",
+        "overview": "Hercules gives his young Olympian students belts that match his own. Daedalus kidnaps Timon to get his hands on a belt for himself and using it, lures Hercules into a trap.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369713,
+        "name": "The Errand Of Mercy",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369714,
+        "name": "The Nemean Lion",
+        "overview": "The Nemean Lion attacks Calydon. Dodonis summons Hercules to help but when the Mask intervenes he must rise to challenge of these formidable foes.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369715,
+        "name": "The Magician",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369716,
+        "name": "Dorian's Wreath",
+        "overview": "Daedalus steals King Dorian's wreath, which is necessary to open the festival of the harvest. He needs to create a new wreath, but in order to do so, he must pick the ivy himself atop Mount Ilium.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369717,
+        "name": "The Unicorn",
+        "overview": "Daedalus unleashes the the Crossorian Unicorn upon the kingdom of Calydon, to distract everyone while he attempts to coerce King Dorian into turning over his monarchy.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369718,
+        "name": "Wilhelmene",
+        "overview": "While collecting gems for a tiara for Helena, Hercules and Newton are attacked by Wilhelmine.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369719,
+        "name": "The Witch And The Magic Ring",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369720,
+        "name": "Diomedes' Evil Plot",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369721,
+        "name": "Hercules' Unwanted Powers",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369722,
+        "name": "The Enchanted Wolf",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369723,
+        "name": "Hercules And His Two Rivals",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369724,
+        "name": "Hercules Saves The King",
+        "overview": "King Dorian takes a break from his work incognito but is captured by Daedalus. Can Hercules rescue him from Claw Island?",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369725,
+        "name": "The Thracian Army",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369726,
+        "name": "The Gems Of Venus",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369727,
+        "name": "The Golden Torch",
+        "overview": "Zeus summons Hercules to retrieve his golden Olympic torch. Daedalus has stolen it and replaced Hercules' weapons with cheap copies. Will he defeat the evil wizard and return the torch to his father?",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369728,
+        "name": "Hercules vs. Teron: The Evil Spirit",
+        "overview": "Zeus gives Hercules Pandora's box which contains Teron, the evil spirit of destruction, to be cast into the everlasting whirlpool.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369729,
+        "name": "Hercules Saves The Kingdom",
+        "overview": "On the day of his coronation, Prince Dorian is run out of Calydon by Daedalus who seeks the throne for himself. Hercules descends from Mount Olympus to help.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369730,
+        "name": "Kidnapped By Wilamene",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369731,
+        "name": "The Chameleon Creature",
+        "overview": "Daedalus steals the gold from the King Dorian's treasure house. He summons the Chameleon Creature to keep Hercules busy while he attempts to flee.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369732,
+        "name": "Earthquake Valley",
+        "overview": "The Mask promises to protect a village from a whirlwind, only to trick them into putting on masks they cannot remove without a key has cast  into Earthquake Valley. Can Hercules retrieve the key?",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369733,
+        "name": "Newton The Centaur",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369734,
+        "name": "Helena Kidnapped - Hercules To The Rescue",
+        "overview": "Hercules must save Helena from Wilhelmine, who has imprisoned her in the Vanishing Valley, and will only let Hercules into the valley in exchange for his magic ring.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369735,
+        "name": "Hercules And His Friends",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 27,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369736,
+        "name": "The Magic Sword",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 28,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369737,
+        "name": "Timon's Grandfather And Hercules",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 29,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369738,
+        "name": "Hercules Loses His Memory",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 30,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369739,
+        "name": "The Hall Of Justice",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 31,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369740,
+        "name": "The Cave Of Callisto",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 32,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369741,
+        "name": "The Powerless Hercules",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 33,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369742,
+        "name": "Omar,The Sultan's Champion",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 34,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369743,
+        "name": "Sandals Of Electra",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 35,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369744,
+        "name": "The Sea Witch",
+        "overview": "Wilhelmine is on the rampage capturing pretty girls and turning them into creatures of the sea. When she captures Helena, only Hercules can restore her by opening a magic seashell.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 36,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369745,
+        "name": "The Giant",
+        "overview": "Hercules is tasked to help the son of a giant, who has left the Valley Of The Giants and teamed up with Daedalus. Can Hercules reason with Tatanus to return home?",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 37,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369746,
+        "name": "Helena's Beauty",
+        "overview": "Helena is crowned Queen of the Harvest as the most beautiful girl in the city. A jealous Wilhelmine uses her magic to make Helena ugly. Hercules turns the tables to find the cure.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 38,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369747,
+        "name": "The Island Of The Miros Monster",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 39,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369748,
+        "name": "Hercules And The Fireball",
+        "overview": "Daedalus and the Mask team up to try to take over Calydon. Daedalus hurls giant fireballs towards the city. Can Hercules stop them?",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 40,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369749,
+        "name": "Hercules Outwits The Magician",
+        "overview": "Daedalus lures Hercules into the Wastelands. Can the The Sideous Bird Beast help our hero?",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 41,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369750,
+        "name": "The Evil Weapon",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 42,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369751,
+        "name": "The Giant Ruby",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 43,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369752,
+        "name": "The Owl Man",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 44,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369753,
+        "name": "The Chameleon Man",
+        "overview": "Exiled from Olympus, Odus becomes a Chameleon Man and teams up with Wilhelmine to try to capture Helena. Will Hercules be able to stop them?",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369754,
+        "name": "Hercules Foils The Mask Of Vulcan",
+        "overview": "The Mask uses the Vine of Virgo to steal various treasures around the Kingdom of Calydon. Hercules enlists the help of the Sideous Bird-Beast to defeat him.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369755,
+        "name": "The Exploding Diamond",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369756,
+        "name": "Hercules And The Sea Witch",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369757,
+        "name": "The Magic Lamp",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369758,
+        "name": "The Owl-Man Of Panssus",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369759,
+        "name": "The Eruption Of Mount Sirus",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369760,
+        "name": "The Deadly Gift",
+        "overview": "Timon brings Zeus a gift that isn't all it appears to be. Can Hercules stop Daedalus and return Zeus' arsenal to Mount Olympus?",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369761,
+        "name": "The Thesian Thunderhorn",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369762,
+        "name": "The Dreaded Beast Of Charon",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369763,
+        "name": "Hercules, Newton, And The Evil Magician",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369764,
+        "name": "The Fiery Abyss",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369765,
+        "name": "The Giant Dragonfly",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369766,
+        "name": "Tewt's Magic Wand Trouble",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369767,
+        "name": "The Wings Of Mercury",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 15,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369768,
+        "name": "The Sea Beast",
+        "overview": "Wilhelmene unleashes the Creature of Neptune. Hercules must use the Trident of Neptune to drive it back.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 16,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369769,
+        "name": "Prometheus In Dire Danger",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 17,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369771,
+        "name": "The Crafty Chameleon",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 18,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369770,
+        "name": "Kingdom Under The Glass Dome",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 19,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369772,
+        "name": "The Fantus Beast",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 20,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369773,
+        "name": "The Lyssidian Locusts",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 21,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369774,
+        "name": "Hercules Saves Calydon",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 22,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369775,
+        "name": "Helena's Jinx",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 23,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369776,
+        "name": "The Sinister Statue",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 24,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369777,
+        "name": "Friend Or Foe Of Centaur",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 25,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369778,
+        "name": "The Young Olympians",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 26,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369779,
+        "name": "The Feast Of Calydon",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 27,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369780,
+        "name": "The Lava Flow",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 28,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369781,
+        "name": "The Dreaded Draught",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 29,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369782,
+        "name": "Underwater Battle",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 30,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369783,
+        "name": "The Sidian Illusion Stone",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 31,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369784,
+        "name": "Timon To the Aid Of Hercules",
+        "overview": "Timon is tasked with watching Hercules' sword and shield, but fails when Daedalus tricks him. Can he help Hercules defeat their foe?",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 32,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369785,
+        "name": "The Fiery Pits of Pyros",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 33,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369786,
+        "name": "The Clovis Creature",
+        "overview": "Daedalus steals all the cattle from a village, and uses the Clovis Creature to defend himself from Hercules. Each time the creature is struck, it divides into two.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 34,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369787,
+        "name": "The Valley Of Storms",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 35,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369788,
+        "name": "The Centaur On Mischief Day",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 36,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369789,
+        "name": "The Throne Of Calydon",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 37,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369791,
+        "name": "Battle Of the Magic Rings",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 38,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369790,
+        "name": "Diomedes And His Warriors",
+        "overview": "Daedalus tricks King Dorian into believing he wants peace. He offers a gift... two giant wooden stags secretly filled with General Diomedes' army.",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 39,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 369792,
+        "name": "King For A Day",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 40,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0271917:1:1",
         "title": "Hercules Comes to Earth",
+        "released": "1963-01-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1963-01-01T00:00:00.000Z",
         "overview": "In the first episode of this series we see how Hercules came to earth. Since he wins a sporting competition against his friend Theseus, Zeus rewards Hercules by granting his wish to go to earth and fight evil and injustice. Since Hercules would lose his powers on earth, Zeus gives Hercules a \"magic ring\" which grants him godly strength while on earth.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/1/w780.jpg",
-        "moviedb_id": 369661
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:2",
         "title": "Hercules vs. the Hydra",
+        "released": "1963-01-01",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1963-01-01T00:00:01.000Z",
         "overview": "The dreaded three headed Hydra terrorizes the Lernaean forest. The blacksmith forges a sword that only Hercules can lift to battle the monster. But will it be enough to defeat it?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/2/w780.jpg",
-        "moviedb_id": 369662
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:3",
         "title": "Hercules And The Stolen Ring",
+        "released": "1963-01-01",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1963-01-01T00:00:02.000Z",
         "overview": "A bully named Antaeus finds Hercules' magic ring and wreaks havoc with it. Can Hercules get it back to save the village?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/3/w780.jpg",
-        "moviedb_id": 369663
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:4",
         "title": "Hercules and the Magic Arrows",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1970-01-01T00:00:00.000Z",
         "overview": "Mertus breaks into the palace and steals the magic silver arrows. Hercules must stop him before they can be used to free the Erymanthian Boar.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/4/w780.jpg",
-        "moviedb_id": 369664
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:5",
         "title": "Daedalus Kidnaps Helena",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1970-01-01T00:00:01.000Z",
         "overview": "After Daedalus kidnaps Helena, Hercules is called upon to rescue her from peril in Daedalus' cave. Daedalus blackmails Hercules into finding a cave creature in return for Helena's life.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/5/w780.jpg",
-        "moviedb_id": 369665
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:6",
         "title": "Theft Of The Magic Seal",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1970-01-01T00:00:02.000Z",
         "overview": "Daedalus commands the Minotaur steal the royal seal from King Dorian of Cayldon. Hercules and Newton must navigate a dangerous maze in order to get it back.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/6/w780.jpg",
-        "moviedb_id": 369666
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:7",
         "title": "Double Trouble",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1970-01-01T00:00:03.000Z",
         "overview": "Daedalus has discovered the pod of transformation and uses it to transform himself into Hercules. The only way to break the spell is to find the soil the pod grew in. With Daedalus as strong as Hercules, Newton has difficulty deciding who is who.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/7/w780.jpg",
-        "moviedb_id": 369667
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:8",
         "title": "Hercules Rescues Timon",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1970-01-01T00:00:04.000Z",
         "overview": "Timon discovers Daedalus has stolen the statue of Hercules. Daedalus tries to cover up his crime by way of the Lost Forest, but will he succeed?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/8/w780.jpg",
-        "moviedb_id": 369668
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:9",
         "title": "The Chair Of Forgetfulness",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1970-01-01T00:00:05.000Z",
         "overview": "Daedalus summons Hercules to a rendezvous and tricks him into sitting in the Chair of Forgetfulness. Hercules loses his memory. Helena and Newton help turn the tables against Daedalus.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/9/w780.jpg",
-        "moviedb_id": 369669
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:10",
         "title": "The Strength Potion",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1970-01-01T00:00:06.000Z",
         "overview": "Daedalus creates a potion to give him super strength as long as his feet touch the Lernean soil. Can Hercules outwit the mighty wizard?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/10/w780.jpg",
-        "moviedb_id": 369670
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:11",
         "title": "Hercules Vs. The Hideous Bird Beast",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1970-01-01T00:00:07.000Z",
         "overview": "Daedalus kidnaps Helena. He holds her hostage with her life in his hands and won't let her go unless Hercules fights the Bird-Beast. Can he beat the beast and save Helena's life?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/11/w780.jpg",
-        "moviedb_id": 369672
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:12",
         "title": "Pegasus Kidnapped",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1970-01-01T00:00:08.000Z",
         "overview": "When Wilhelmine kidnaps Pegasus, Zeus summons Hercules to retrieve the steed. Using her magic, she turns him wild. Hercules must tame the mythical horse, capture Wilhelmine and return to Mount Olympus.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/12/w780.jpg",
-        "moviedb_id": 369671
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:13",
         "title": "The Invisible Potion",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1970-01-01T00:00:09.000Z",
         "overview": "Daedalus has created an invisibility potion to steal from and terrorize the people of Calydon. Hercules and Newton must catch Daedalus in his invisible form. Will they be able to find him?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/13/w780.jpg",
-        "moviedb_id": 369673
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:14",
         "title": "Medusa's Scepter",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1970-01-01T00:00:10.000Z",
         "overview": "Daedalus uses the Sceptre of Medusa to turn Helena into stone and returns her to his island. Hercules must outwit the evil wizard and destroy the sceptre to save Helena.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/14/w780.jpg",
-        "moviedb_id": 369674
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:15",
         "title": "Search For The Golden Apples",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1970-01-01T00:00:11.000Z",
         "overview": "Wilhelmine and her bird Elvira terrorize and cause destruction in the valley. Disguised as an old woman, she sends Hercules on a dangerous quest to the Garden of Hesperides to locate the valuable golden apples.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/15/w780.jpg",
-        "moviedb_id": 369675
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:16",
         "title": "The Thieving Bird Hoard",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1970-01-01T00:00:12.000Z",
         "overview": "The evil wizard Daedalus gains control of a flock of large Stymphalian birds to loot the countryside of treasures-including King Dorian's crown. Hercules is summoned to battle the bird hoard.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/16/w780.jpg",
-        "moviedb_id": 369676
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:17",
         "title": "Daedalus Becomes A Giant",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1970-01-01T00:00:13.000Z",
         "overview": "Daedalus seeks out fruit from the Valley of the Giants and eats it to grow huge. Hercules goes to stop Daedalus but loses his magic ring and ends up captured.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/17/w780.jpg",
-        "moviedb_id": 369677
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:18",
         "title": "The Stolen Treasure",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "1970-01-01T00:00:14.000Z",
         "overview": "Daedalus steals King Dorian's treasure house.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/18/w780.jpg",
-        "moviedb_id": 369678
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:19",
         "title": "The Cure",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "1970-01-01T00:00:15.000Z",
         "overview": "When King Dorian becomes sick, Hercules is sent to retrieve the nectar of the Lotus fruit to save him. Can Hercules get back in time to save him, even with Daedalus slowing him down?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/19/w780.jpg",
-        "moviedb_id": 369679
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:20",
         "title": "The Thunderbolt Disc",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "1970-01-01T00:00:16.000Z",
         "overview": "Daedalus steals the Thunderbolt Disc from Zeus' arsenal. He returns to Earth and uses it for destruction and sets off a volcano. Can Hercules save the day and return the disc to Mount Olympus?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/20/w780.jpg",
-        "moviedb_id": 369680
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:21",
         "title": "Sun Diamond Of Helios",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "1970-01-01T00:00:17.000Z",
         "overview": "Wilhelmine, possessing the \"Sun Diamond of Helios\", is able to capture the sun and then use it to destroy things with her eyes. Hercules is sent to earth to battle  Wilhelmine and save a strategic lighthouse.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/21/w780.jpg",
-        "moviedb_id": 369681
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:22",
         "title": "Hercules Lends A Hand",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "1970-01-01T00:00:18.000Z",
         "overview": "After Hercules builds a reservoir for the settlers, Daedalus poisons the reservoir with mud from the Stygian Swamp.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/22/w780.jpg",
-        "moviedb_id": 369682
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:23",
         "title": "The Defiant Mask Of Vulcan",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "1970-01-01T00:00:19.000Z",
         "overview": "Mertus creates a powerful mask so he can rule the kingdom. Neither the palace guards or even Hercules can overpower The Mask of Vulcan. Hercules, Newton and Toot must use all their cunning to stop this foe.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/23/w780.jpg",
-        "moviedb_id": 369683
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:24",
         "title": "The Golden Goblet",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "1970-01-01T00:00:20.000Z",
         "overview": "Helena discovers the lost Royal Goblet amongst some ruins. The Mask captures her and tries to force her to divulge it's location. Can Hercules remove his mask to make him vulnerable?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/24/w780.jpg",
-        "moviedb_id": 369685
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:25",
         "title": "The Lexas Lagoon",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "1970-01-01T00:00:21.000Z",
         "overview": "Daedalus crafts a potion to paralyze Hercules' arms. Only fresh water from the Lexas Lagoon can cure him. Can Newton and Tewt help Hercules?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/25/w780.jpg",
-        "moviedb_id": 369684
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:26",
         "title": "Guarding of the Olympic Torch",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "1970-01-01T00:00:22.000Z",
         "overview": "King Zeus sends Hercules to guard the Olympic torch from the evil Daedalus.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/26/w780.jpg",
-        "moviedb_id": 369686
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:27",
         "title": "Helena Cries Wolf",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "1970-01-01T00:00:23.000Z",
         "overview": "Helena tricks Hercules into rescuing her, just so that she can be close to him. Her plan backfires when she gets in real trouble and learns a valuable lesson.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/27/w780.jpg",
-        "moviedb_id": 369687
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:28",
         "title": "Hercules Saves The Villagers",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "1970-01-01T00:00:24.000Z",
         "overview": "Zeus sends Hercules to Earth with magic seeds to help the villagers who are suffering from famine. Unfortunately, Daedalus wants them for himself. Can Hercules deliver the seeds and save the villagers?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/28/w780.jpg",
-        "moviedb_id": 369688
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:29",
         "title": "Hercules And The Magic Arrows",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "1970-01-01T00:00:25.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/29/w780.jpg",
-        "moviedb_id": 369689
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:30",
         "title": "Hercules Battles The Krudes Beast",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "1970-01-01T00:00:26.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/30/w780.jpg",
-        "moviedb_id": 369690
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:31",
         "title": "The Cave Of Death",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "1970-01-01T00:00:27.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/31/w780.jpg",
-        "moviedb_id": 369691
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:32",
         "title": "Medusa's Sceptre",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "1970-01-01T00:00:28.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/32/w780.jpg",
-        "moviedb_id": 369693
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:33",
         "title": "The Bewitch Birds",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "1970-01-01T00:00:29.000Z",
         "overview": "Hercules is sent to retrieve a harvest to feed Calydon, which is suffering from a famine. Daedalus sends a group of Birdmen is to steal it. Can Hercules stop them?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/33/w780.jpg",
-        "moviedb_id": 369692
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:34",
         "title": "The Enchanted Pool",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "1970-01-01T00:00:30.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/34/w780.jpg",
-        "moviedb_id": 369694
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:35",
         "title": "The Endless Chasm",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "1970-01-01T00:00:31.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/35/w780.jpg",
-        "moviedb_id": 369695
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:36",
         "title": "Hercules Protects Helena And Newton",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "1970-01-01T00:00:32.000Z",
         "overview": "When Newton tells Helena he can help her get to King Dorian's birthday party on time, he takes a dangerous shortcut, where Daedalus has set up some traps for them. Hercules stays close behind the scenes and secretly provides protection for his friends.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/36/w780.jpg",
-        "moviedb_id": 369697
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:37",
         "title": "Hercules Helps King Neptune",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "1970-01-01T00:00:33.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/37/w780.jpg",
-        "moviedb_id": 369696
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:38",
         "title": "The Return Of The Mask",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "1970-01-01T00:00:34.000Z",
         "overview": "The Mask steals the royal scepter of King Dorian. Hercules must defeat the Mask with the help of Newton's kite.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/38/w780.jpg",
-        "moviedb_id": 369698
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:39",
         "title": "Hercules Saves Helena",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "1970-01-01T00:00:35.000Z",
         "overview": "Daedalus uses the powers of the four winds to kidnap Helena. Can Hercules save her, or is the power of the winds too much for him?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/39/w780.jpg",
-        "moviedb_id": 369699
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:40",
         "title": "The Magnetic Stone",
         "season": 1,
         "episode": 40,
-        "number": 40,
-        "released": "1970-01-01T00:00:36.000Z",
         "overview": "King Dorian is kidnapped by Daedalus who forces Hercules to retrieve the Magnetic Stone in order to trade for the King's freedom.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/40/w780.jpg",
-        "moviedb_id": 369700
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:41",
         "title": "The Magic Rod",
         "season": 1,
         "episode": 41,
-        "number": 41,
-        "released": "1970-01-01T00:00:37.000Z",
         "overview": "Daedalus obtains the Rod of Pelerapod, which has the ability to make any object weightless. He uses it on Hercules to send him tumbling through the air. How will Hercules ever get his feet back on the ground?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/41/w780.jpg",
-        "moviedb_id": 369701
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:42",
         "title": "The Minotaur",
         "season": 1,
         "episode": 42,
-        "number": 42,
-        "released": "1970-01-01T00:00:38.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/42/w780.jpg",
-        "moviedb_id": 369702
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:43",
         "title": "Hercules And The Eternal Sleep",
         "season": 1,
         "episode": 43,
-        "number": 43,
-        "released": "1970-01-01T00:00:39.000Z",
         "overview": "Wilhelmine tricks Helena into giving Hercules the Elixir of Morphine. It puts Hercules into the Eternal Sleep and under Wilhelmine's control. Can Newton & Helena save him?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/43/w780.jpg",
-        "moviedb_id": 369703
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:44",
         "title": "The Clutching Clay Pool",
         "season": 1,
         "episode": 44,
-        "number": 44,
-        "released": "1970-01-01T00:00:40.000Z",
         "overview": "Daedelus lays a trap for Hercules to get his feet caught in large blocks of clay. The only thing that can break up the clay is a magic hammer possessed by Daedalus.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/44/w780.jpg",
-        "moviedb_id": 369704
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:45",
         "title": "The Sea Witch",
         "season": 1,
         "episode": 45,
-        "number": 45,
-        "released": "1970-01-01T00:00:41.000Z",
         "overview": "Wilamene is on a rampage and Helena summons Hercules to help. Hercules needs to get the magic shell to stop her.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/45/w780.jpg",
-        "moviedb_id": 369705
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:46",
         "title": "The Sea Beast",
         "season": 1,
         "episode": 46,
-        "number": 46,
-        "released": "1970-01-01T00:00:42.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/46/w780.jpg",
-        "moviedb_id": 369706
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:47",
         "title": "Hercules Outwits the Magician",
         "season": 1,
         "episode": 47,
-        "number": 47,
-        "released": "1970-01-01T00:00:43.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/47/w780.jpg",
-        "moviedb_id": 369707
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:48",
         "title": "Helena's Beauty",
         "season": 1,
         "episode": 48,
-        "number": 48,
-        "released": "1970-01-01T00:00:44.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/48/w780.jpg",
-        "moviedb_id": 369708
+        "runtime": 30
       },
       {
         "id": "tt0271917:1:49",
         "title": "Episode 49",
         "season": 1,
-        "episode": 49,
-        "number": 49,
-        "released": "1970-01-01T00:00:45.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/49/w780.jpg",
-        "moviedb_id": 4291124
+        "episode": 49
       },
       {
         "id": "tt0271917:1:50",
         "title": "Episode 50",
         "season": 1,
-        "episode": 50,
-        "number": 50,
-        "released": "1970-01-01T00:00:46.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/50/w780.jpg",
-        "moviedb_id": 4291125
+        "episode": 50
       },
       {
         "id": "tt0271917:1:51",
         "title": "Episode 51",
         "season": 1,
-        "episode": 51,
-        "number": 51,
-        "released": "1970-01-01T00:00:47.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/51/w780.jpg",
-        "moviedb_id": 4291126
+        "episode": 51
       },
       {
         "id": "tt0271917:1:52",
         "title": "Episode 52",
         "season": 1,
-        "episode": 52,
-        "number": 52,
-        "released": "1970-01-01T00:00:48.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/52/w780.jpg",
-        "moviedb_id": 4291127
+        "episode": 52
       },
       {
         "id": "tt0271917:1:53",
         "title": "Episode 53",
         "season": 1,
-        "episode": 53,
-        "number": 53,
-        "released": "1970-01-01T00:00:49.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/53/w780.jpg",
-        "moviedb_id": 4291128
+        "episode": 53
       },
       {
         "id": "tt0271917:1:54",
         "title": "Episode 54",
         "season": 1,
-        "episode": 54,
-        "number": 54,
-        "released": "1970-01-01T00:00:50.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/54/w780.jpg",
-        "moviedb_id": 4291129
+        "episode": 54
       },
       {
         "id": "tt0271917:1:55",
         "title": "Episode 55",
         "season": 1,
-        "episode": 55,
-        "number": 55,
-        "released": "1970-01-01T00:00:51.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/55/w780.jpg",
-        "moviedb_id": 4291130
+        "episode": 55
       },
       {
         "id": "tt0271917:1:56",
         "title": "Episode 56",
         "season": 1,
-        "episode": 56,
-        "number": 56,
-        "released": "1970-01-01T00:00:52.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/56/w780.jpg",
-        "moviedb_id": 4291131
+        "episode": 56
       },
       {
         "id": "tt0271917:1:57",
         "title": "Episode 57",
         "season": 1,
-        "episode": 57,
-        "number": 57,
-        "released": "1970-01-01T00:00:53.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/57/w780.jpg",
-        "moviedb_id": 4291132
+        "episode": 57
       },
       {
         "id": "tt0271917:1:58",
         "title": "Episode 58",
         "season": 1,
-        "episode": 58,
-        "number": 58,
-        "released": "1970-01-01T00:00:54.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/58/w780.jpg",
-        "moviedb_id": 4291133
+        "episode": 58
       },
       {
         "id": "tt0271917:1:59",
         "title": "Episode 59",
         "season": 1,
-        "episode": 59,
-        "number": 59,
-        "released": "1970-01-01T00:00:55.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/59/w780.jpg",
-        "moviedb_id": 4291134
+        "episode": 59
       },
       {
         "id": "tt0271917:1:60",
         "title": "Episode 60",
         "season": 1,
-        "episode": 60,
-        "number": 60,
-        "released": "1970-01-01T00:00:56.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/60/w780.jpg",
-        "moviedb_id": 4291135
+        "episode": 60
       },
       {
         "id": "tt0271917:1:61",
         "title": "Episode 61",
         "season": 1,
-        "episode": 61,
-        "number": 61,
-        "released": "1970-01-01T00:00:57.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/61/w780.jpg",
-        "moviedb_id": 4291136
+        "episode": 61
       },
       {
         "id": "tt0271917:1:62",
         "title": "Episode 62",
         "season": 1,
-        "episode": 62,
-        "number": 62,
-        "released": "1970-01-01T00:00:58.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/62/w780.jpg",
-        "moviedb_id": 4291137
+        "episode": 62
       },
       {
         "id": "tt0271917:1:63",
         "title": "Episode 63",
         "season": 1,
-        "episode": 63,
-        "number": 63,
-        "released": "1970-01-01T00:00:59.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/63/w780.jpg",
-        "moviedb_id": 4291138
+        "episode": 63
       },
       {
         "id": "tt0271917:1:64",
         "title": "Episode 64",
         "season": 1,
-        "episode": 64,
-        "number": 64,
-        "released": "1970-01-01T00:01:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/64/w780.jpg",
-        "moviedb_id": 4291139
+        "episode": 64
       },
       {
         "id": "tt0271917:1:65",
         "title": "Episode 65",
         "season": 1,
-        "episode": 65,
-        "number": 65,
-        "released": "1970-01-01T00:01:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/65/w780.jpg",
-        "moviedb_id": 4291140
+        "episode": 65
       },
       {
         "id": "tt0271917:1:66",
         "title": "Episode 66",
         "season": 1,
-        "episode": 66,
-        "number": 66,
-        "released": "1970-01-01T00:01:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/66/w780.jpg",
-        "moviedb_id": 4291141
+        "episode": 66
       },
       {
         "id": "tt0271917:1:67",
         "title": "Episode 67",
         "season": 1,
-        "episode": 67,
-        "number": 67,
-        "released": "1970-01-01T00:01:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/67/w780.jpg",
-        "moviedb_id": 4291142
+        "episode": 67
       },
       {
         "id": "tt0271917:1:68",
         "title": "Episode 68",
         "season": 1,
-        "episode": 68,
-        "number": 68,
-        "released": "1970-01-01T00:01:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/68/w780.jpg",
-        "moviedb_id": 4291143
+        "episode": 68
       },
       {
         "id": "tt0271917:1:69",
         "title": "Episode 69",
         "season": 1,
-        "episode": 69,
-        "number": 69,
-        "released": "1970-01-01T00:01:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/69/w780.jpg",
-        "moviedb_id": 4291144
+        "episode": 69
       },
       {
         "id": "tt0271917:1:70",
         "title": "Episode 70",
         "season": 1,
-        "episode": 70,
-        "number": 70,
-        "released": "1970-01-01T00:01:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/70/w780.jpg",
-        "moviedb_id": 4291145
+        "episode": 70
       },
       {
         "id": "tt0271917:1:71",
         "title": "Episode 71",
         "season": 1,
-        "episode": 71,
-        "number": 71,
-        "released": "1970-01-01T00:01:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/71/w780.jpg",
-        "moviedb_id": 4291146
+        "episode": 71
       },
       {
         "id": "tt0271917:1:72",
         "title": "Episode 72",
         "season": 1,
-        "episode": 72,
-        "number": 72,
-        "released": "1970-01-01T00:01:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/72/w780.jpg",
-        "moviedb_id": 4291147
+        "episode": 72
       },
       {
         "id": "tt0271917:1:73",
         "title": "Episode 73",
         "season": 1,
-        "episode": 73,
-        "number": 73,
-        "released": "1970-01-01T00:01:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/73/w780.jpg",
-        "moviedb_id": 4291148
+        "episode": 73
       },
       {
         "id": "tt0271917:1:74",
         "title": "Episode 74",
         "season": 1,
-        "episode": 74,
-        "number": 74,
-        "released": "1970-01-01T00:01:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/74/w780.jpg",
-        "moviedb_id": 4291149
+        "episode": 74
       },
       {
         "id": "tt0271917:1:75",
         "title": "Episode 75",
         "season": 1,
-        "episode": 75,
-        "number": 75,
-        "released": "1970-01-01T00:01:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/75/w780.jpg",
-        "moviedb_id": 4291150
+        "episode": 75
       },
       {
         "id": "tt0271917:1:76",
         "title": "Episode 76",
         "season": 1,
-        "episode": 76,
-        "number": 76,
-        "released": "1970-01-01T00:01:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/76/w780.jpg",
-        "moviedb_id": 4291151
+        "episode": 76
       },
       {
         "id": "tt0271917:1:77",
         "title": "Episode 77",
         "season": 1,
-        "episode": 77,
-        "number": 77,
-        "released": "1970-01-01T00:01:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/77/w780.jpg",
-        "moviedb_id": 4291152
+        "episode": 77
       },
       {
         "id": "tt0271917:1:78",
         "title": "Episode 78",
         "season": 1,
-        "episode": 78,
-        "number": 78,
-        "released": "1970-01-01T00:01:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/78/w780.jpg",
-        "moviedb_id": 4291153
+        "episode": 78
       },
       {
         "id": "tt0271917:1:79",
         "title": "Episode 79",
         "season": 1,
-        "episode": 79,
-        "number": 79,
-        "released": "1970-01-01T00:01:15.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/79/w780.jpg",
-        "moviedb_id": 4291154
+        "episode": 79
       },
       {
         "id": "tt0271917:1:80",
         "title": "Episode 80",
         "season": 1,
-        "episode": 80,
-        "number": 80,
-        "released": "1970-01-01T00:01:16.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/80/w780.jpg",
-        "moviedb_id": 4291155
+        "episode": 80
       },
       {
         "id": "tt0271917:1:81",
         "title": "Episode 81",
         "season": 1,
-        "episode": 81,
-        "number": 81,
-        "released": "1970-01-01T00:01:17.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/81/w780.jpg",
-        "moviedb_id": 4291156
+        "episode": 81
       },
       {
         "id": "tt0271917:1:82",
         "title": "Episode 82",
         "season": 1,
-        "episode": 82,
-        "number": 82,
-        "released": "1970-01-01T00:01:18.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/82/w780.jpg",
-        "moviedb_id": 4291157
+        "episode": 82
       },
       {
         "id": "tt0271917:1:83",
         "title": "Episode 83",
         "season": 1,
-        "episode": 83,
-        "number": 83,
-        "released": "1970-01-01T00:01:19.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/83/w780.jpg",
-        "moviedb_id": 4291158
+        "episode": 83
       },
       {
         "id": "tt0271917:1:84",
         "title": "Episode 84",
         "season": 1,
-        "episode": 84,
-        "number": 84,
-        "released": "1970-01-01T00:01:20.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/84/w780.jpg",
-        "moviedb_id": 4291159
+        "episode": 84
       },
       {
         "id": "tt0271917:1:85",
         "title": "Episode 85",
         "season": 1,
-        "episode": 85,
-        "number": 85,
-        "released": "1970-01-01T00:01:21.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/85/w780.jpg",
-        "moviedb_id": 4291160
+        "episode": 85
       },
       {
         "id": "tt0271917:1:86",
         "title": "Episode 86",
         "season": 1,
-        "episode": 86,
-        "number": 86,
-        "released": "1970-01-01T00:01:22.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/86/w780.jpg",
-        "moviedb_id": 4291161
+        "episode": 86
       },
       {
         "id": "tt0271917:1:87",
         "title": "Episode 87",
         "season": 1,
-        "episode": 87,
-        "number": 87,
-        "released": "1970-01-01T00:01:23.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/87/w780.jpg",
-        "moviedb_id": 4291162
+        "episode": 87
       },
       {
         "id": "tt0271917:1:88",
         "title": "Episode 88",
         "season": 1,
-        "episode": 88,
-        "number": 88,
-        "released": "1970-01-01T00:01:24.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/88/w780.jpg",
-        "moviedb_id": 4291163
+        "episode": 88
       },
       {
         "id": "tt0271917:1:89",
         "title": "Episode 89",
         "season": 1,
-        "episode": 89,
-        "number": 89,
-        "released": "1970-01-01T00:01:25.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/89/w780.jpg",
-        "moviedb_id": 4291164
+        "episode": 89
       },
       {
         "id": "tt0271917:1:90",
         "title": "Episode 90",
         "season": 1,
-        "episode": 90,
-        "number": 90,
-        "released": "1970-01-01T00:01:26.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/90/w780.jpg",
-        "moviedb_id": 4291165
+        "episode": 90
       },
       {
         "id": "tt0271917:1:91",
         "title": "Episode 91",
         "season": 1,
-        "episode": 91,
-        "number": 91,
-        "released": "1970-01-01T00:01:27.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/91/w780.jpg",
-        "moviedb_id": 4291166
+        "episode": 91
       },
       {
         "id": "tt0271917:1:92",
         "title": "Episode 92",
         "season": 1,
-        "episode": 92,
-        "number": 92,
-        "released": "1970-01-01T00:01:28.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/92/w780.jpg",
-        "moviedb_id": 4291167
+        "episode": 92
       },
       {
         "id": "tt0271917:1:93",
         "title": "Episode 93",
         "season": 1,
-        "episode": 93,
-        "number": 93,
-        "released": "1970-01-01T00:01:29.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/93/w780.jpg",
-        "moviedb_id": 4291168
+        "episode": 93
       },
       {
         "id": "tt0271917:1:94",
         "title": "Episode 94",
         "season": 1,
-        "episode": 94,
-        "number": 94,
-        "released": "1970-01-01T00:01:30.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/94/w780.jpg",
-        "moviedb_id": 4291169
+        "episode": 94
       },
       {
         "id": "tt0271917:1:95",
         "title": "Episode 95",
         "season": 1,
-        "episode": 95,
-        "number": 95,
-        "released": "1970-01-01T00:01:31.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/95/w780.jpg",
-        "moviedb_id": 4291170
+        "episode": 95
       },
       {
         "id": "tt0271917:1:96",
         "title": "Episode 96",
         "season": 1,
-        "episode": 96,
-        "number": 96,
-        "released": "1970-01-01T00:01:32.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/96/w780.jpg",
-        "moviedb_id": 4291171
+        "episode": 96
       },
       {
         "id": "tt0271917:1:97",
         "title": "Episode 97",
         "season": 1,
-        "episode": 97,
-        "number": 97,
-        "released": "1970-01-01T00:01:33.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/97/w780.jpg",
-        "moviedb_id": 4291172
+        "episode": 97
       },
       {
         "id": "tt0271917:1:98",
         "title": "Episode 98",
         "season": 1,
-        "episode": 98,
-        "number": 98,
-        "released": "1970-01-01T00:01:34.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/98/w780.jpg",
-        "moviedb_id": 4291173
+        "episode": 98
       },
       {
         "id": "tt0271917:1:99",
         "title": "Episode 99",
         "season": 1,
-        "episode": 99,
-        "number": 99,
-        "released": "1970-01-01T00:01:35.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/99/w780.jpg",
-        "moviedb_id": 4291174
+        "episode": 99
       },
       {
         "id": "tt0271917:1:100",
         "title": "Episode 100",
         "season": 1,
-        "episode": 100,
-        "number": 100,
-        "released": "1970-01-01T00:01:36.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/100/w780.jpg",
-        "moviedb_id": 4291175
+        "episode": 100
       },
       {
         "id": "tt0271917:1:101",
         "title": "Episode 101",
         "season": 1,
-        "episode": 101,
-        "number": 101,
-        "released": "1970-01-01T00:01:37.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/101/w780.jpg",
-        "moviedb_id": 4291176
+        "episode": 101
       },
       {
         "id": "tt0271917:1:102",
         "title": "Episode 102",
         "season": 1,
-        "episode": 102,
-        "number": 102,
-        "released": "1970-01-01T00:01:38.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/102/w780.jpg",
-        "moviedb_id": 4291177
+        "episode": 102
       },
       {
         "id": "tt0271917:1:103",
         "title": "Episode 103",
         "season": 1,
-        "episode": 103,
-        "number": 103,
-        "released": "1970-01-01T00:01:39.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/103/w780.jpg",
-        "moviedb_id": 4291178
+        "episode": 103
       },
       {
         "id": "tt0271917:1:104",
         "title": "Episode 104",
         "season": 1,
-        "episode": 104,
-        "number": 104,
-        "released": "1970-01-01T00:01:40.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/104/w780.jpg",
-        "moviedb_id": 4291179
+        "episode": 104
       },
       {
         "id": "tt0271917:1:105",
         "title": "Episode 105",
         "season": 1,
-        "episode": 105,
-        "number": 105,
-        "released": "1970-01-01T00:01:41.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/105/w780.jpg",
-        "moviedb_id": 4291180
+        "episode": 105
       },
       {
         "id": "tt0271917:1:106",
         "title": "Episode 106",
         "season": 1,
-        "episode": 106,
-        "number": 106,
-        "released": "1970-01-01T00:01:42.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/106/w780.jpg",
-        "moviedb_id": 4291181
+        "episode": 106
       },
       {
         "id": "tt0271917:1:107",
         "title": "Episode 107",
         "season": 1,
-        "episode": 107,
-        "number": 107,
-        "released": "1970-01-01T00:01:43.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/107/w780.jpg",
-        "moviedb_id": 4291182
+        "episode": 107
       },
       {
         "id": "tt0271917:1:108",
         "title": "Episode 108",
         "season": 1,
-        "episode": 108,
-        "number": 108,
-        "released": "1970-01-01T00:01:44.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/108/w780.jpg",
-        "moviedb_id": 4291183
+        "episode": 108
       },
       {
         "id": "tt0271917:1:109",
         "title": "Episode 109",
         "season": 1,
-        "episode": 109,
-        "number": 109,
-        "released": "1970-01-01T00:01:45.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/109/w780.jpg",
-        "moviedb_id": 4291184
+        "episode": 109
       },
       {
         "id": "tt0271917:1:110",
         "title": "Episode 110",
         "season": 1,
-        "episode": 110,
-        "number": 110,
-        "released": "1970-01-01T00:01:46.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/110/w780.jpg",
-        "moviedb_id": 4291185
+        "episode": 110
       },
       {
         "id": "tt0271917:1:111",
         "title": "Episode 111",
         "season": 1,
-        "episode": 111,
-        "number": 111,
-        "released": "1970-01-01T00:01:47.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/111/w780.jpg",
-        "moviedb_id": 4291186
+        "episode": 111
       },
       {
         "id": "tt0271917:1:112",
         "title": "Episode 112",
         "season": 1,
-        "episode": 112,
-        "number": 112,
-        "released": "1970-01-01T00:01:48.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/112/w780.jpg",
-        "moviedb_id": 4291187
+        "episode": 112
       },
       {
         "id": "tt0271917:1:113",
         "title": "Episode 113",
         "season": 1,
-        "episode": 113,
-        "number": 113,
-        "released": "1970-01-01T00:01:49.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/113/w780.jpg",
-        "moviedb_id": 4291188
+        "episode": 113
       },
       {
         "id": "tt0271917:1:114",
         "title": "Episode 114",
         "season": 1,
-        "episode": 114,
-        "number": 114,
-        "released": "1970-01-01T00:01:50.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/114/w780.jpg",
-        "moviedb_id": 4291189
+        "episode": 114
       },
       {
         "id": "tt0271917:1:115",
         "title": "Episode 115",
         "season": 1,
-        "episode": 115,
-        "number": 115,
-        "released": "1970-01-01T00:01:51.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/115/w780.jpg",
-        "moviedb_id": 4291190
+        "episode": 115
       },
       {
         "id": "tt0271917:1:116",
         "title": "Episode 116",
         "season": 1,
-        "episode": 116,
-        "number": 116,
-        "released": "1970-01-01T00:01:52.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/116/w780.jpg",
-        "moviedb_id": 4291191
+        "episode": 116
       },
       {
         "id": "tt0271917:1:117",
         "title": "Episode 117",
         "season": 1,
-        "episode": 117,
-        "number": 117,
-        "released": "1970-01-01T00:01:53.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/117/w780.jpg",
-        "moviedb_id": 4291192
+        "episode": 117
       },
       {
         "id": "tt0271917:1:118",
         "title": "Episode 118",
         "season": 1,
-        "episode": 118,
-        "number": 118,
-        "released": "1970-01-01T00:01:54.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/118/w780.jpg",
-        "moviedb_id": 4291193
+        "episode": 118
       },
       {
         "id": "tt0271917:1:119",
         "title": "Episode 119",
         "season": 1,
-        "episode": 119,
-        "number": 119,
-        "released": "1970-01-01T00:01:55.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/119/w780.jpg",
-        "moviedb_id": 4291194
+        "episode": 119
       },
       {
         "id": "tt0271917:1:120",
         "title": "Episode 120",
         "season": 1,
-        "episode": 120,
-        "number": 120,
-        "released": "1970-01-01T00:01:56.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/120/w780.jpg",
-        "moviedb_id": 4291195
+        "episode": 120
       },
       {
         "id": "tt0271917:1:121",
         "title": "Episode 121",
         "season": 1,
-        "episode": 121,
-        "number": 121,
-        "released": "1970-01-01T00:01:57.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/121/w780.jpg",
-        "moviedb_id": 4291196
+        "episode": 121
       },
       {
         "id": "tt0271917:1:122",
         "title": "Episode 122",
         "season": 1,
-        "episode": 122,
-        "number": 122,
-        "released": "1970-01-01T00:01:58.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/122/w780.jpg",
-        "moviedb_id": 4291197
+        "episode": 122
       },
       {
         "id": "tt0271917:1:123",
         "title": "Episode 123",
         "season": 1,
-        "episode": 123,
-        "number": 123,
-        "released": "1970-01-01T00:01:59.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/123/w780.jpg",
-        "moviedb_id": 4291198
+        "episode": 123
       },
       {
         "id": "tt0271917:1:124",
         "title": "Episode 124",
         "season": 1,
-        "episode": 124,
-        "number": 124,
-        "released": "1970-01-01T00:02:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/124/w780.jpg",
-        "moviedb_id": 4291199
+        "episode": 124
       },
       {
         "id": "tt0271917:1:125",
         "title": "Episode 125",
         "season": 1,
-        "episode": 125,
-        "number": 125,
-        "released": "1970-01-01T00:02:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/125/w780.jpg",
-        "moviedb_id": 4291200
+        "episode": 125
       },
       {
         "id": "tt0271917:1:126",
         "title": "Episode 126",
         "season": 1,
-        "episode": 126,
-        "number": 126,
-        "released": "1970-01-01T00:02:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/126/w780.jpg",
-        "moviedb_id": 4291201
+        "episode": 126
       },
       {
         "id": "tt0271917:1:127",
         "title": "Episode 127",
         "season": 1,
-        "episode": 127,
-        "number": 127,
-        "released": "1970-01-01T00:02:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/127/w780.jpg",
-        "moviedb_id": 4291202
+        "episode": 127
       },
       {
         "id": "tt0271917:1:128",
         "title": "Episode 128",
         "season": 1,
-        "episode": 128,
-        "number": 128,
-        "released": "1970-01-01T00:02:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/1/128/w780.jpg",
-        "moviedb_id": 4291203
+        "episode": 128
       },
       {
         "id": "tt0271917:2:1",
         "title": "Princess Rhea",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1970-01-01T00:02:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/1/w780.jpg",
-        "moviedb_id": 369709
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:2",
         "title": "The Valley Of Whirlwinds",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1970-01-01T00:02:06.000Z",
         "overview": "Newton \"borrows\" the Thunderbolt Disc without permission, and Hercules must race The Mask through the Valley of Whirlwinds to get to them first.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/2/w780.jpg",
-        "moviedb_id": 369710
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:3",
         "title": "The Wild Boar",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1970-01-01T00:02:07.000Z",
         "overview": "Daedalus creates a magic tuning fork to use sound waves to break the chain restraining the Erymanthian Boar. Can Hercules head him off before it's too late?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/3/w780.jpg",
-        "moviedb_id": 369711
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:4",
         "title": "The Magic Belt Of Hercules",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1970-01-01T00:02:08.000Z",
         "overview": "Hercules gives his young Olympian students belts that match his own. Daedalus kidnaps Timon to get his hands on a belt for himself and using it, lures Hercules into a trap.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/4/w780.jpg",
-        "moviedb_id": 369712
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:5",
         "title": "The Errand Of Mercy",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1970-01-01T00:02:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/5/w780.jpg",
-        "moviedb_id": 369713
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:6",
         "title": "The Nemean Lion",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1970-01-01T00:02:10.000Z",
         "overview": "The Nemean Lion attacks Calydon. Dodonis summons Hercules to help but when the Mask intervenes he must rise to challenge of these formidable foes.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/6/w780.jpg",
-        "moviedb_id": 369714
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:7",
         "title": "The Magician",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1970-01-01T00:02:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/7/w780.jpg",
-        "moviedb_id": 369715
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:8",
         "title": "Dorian's Wreath",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1970-01-01T00:02:12.000Z",
         "overview": "Daedalus steals King Dorian's wreath, which is necessary to open the festival of the harvest. He needs to create a new wreath, but in order to do so, he must pick the ivy himself atop Mount Ilium.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/8/w780.jpg",
-        "moviedb_id": 369716
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:9",
         "title": "The Unicorn",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1970-01-01T00:02:13.000Z",
         "overview": "Daedalus unleashes the the Crossorian Unicorn upon the kingdom of Calydon, to distract everyone while he attempts to coerce King Dorian into turning over his monarchy.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/9/w780.jpg",
-        "moviedb_id": 369717
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:10",
         "title": "Wilhelmene",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1970-01-01T00:02:14.000Z",
         "overview": "While collecting gems for a tiara for Helena, Hercules and Newton are attacked by Wilhelmine.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/10/w780.jpg",
-        "moviedb_id": 369718
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:11",
         "title": "The Witch And The Magic Ring",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "1970-01-01T00:02:15.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/11/w780.jpg",
-        "moviedb_id": 369719
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:12",
         "title": "Diomedes' Evil Plot",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "1970-01-01T00:02:16.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/12/w780.jpg",
-        "moviedb_id": 369720
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:13",
         "title": "Hercules' Unwanted Powers",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "1970-01-01T00:02:17.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/13/w780.jpg",
-        "moviedb_id": 369721
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:14",
         "title": "The Enchanted Wolf",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "1970-01-01T00:02:18.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/14/w780.jpg",
-        "moviedb_id": 369722
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:15",
         "title": "Hercules And His Two Rivals",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "1970-01-01T00:02:19.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/15/w780.jpg",
-        "moviedb_id": 369723
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:16",
         "title": "Hercules Saves The King",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "1970-01-01T00:02:20.000Z",
         "overview": "King Dorian takes a break from his work incognito but is captured by Daedalus. Can Hercules rescue him from Claw Island?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/16/w780.jpg",
-        "moviedb_id": 369724
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:17",
         "title": "The Thracian Army",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "1970-01-01T00:02:21.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/17/w780.jpg",
-        "moviedb_id": 369725
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:18",
         "title": "The Gems Of Venus",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "1970-01-01T00:02:22.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/18/w780.jpg",
-        "moviedb_id": 369726
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:19",
         "title": "The Golden Torch",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "1970-01-01T00:02:23.000Z",
         "overview": "Zeus summons Hercules to retrieve his golden Olympic torch. Daedalus has stolen it and replaced Hercules' weapons with cheap copies. Will he defeat the evil wizard and return the torch to his father?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/19/w780.jpg",
-        "moviedb_id": 369727
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:20",
         "title": "Hercules vs. Teron: The Evil Spirit",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "1970-01-01T00:02:24.000Z",
         "overview": "Zeus gives Hercules Pandora's box which contains Teron, the evil spirit of destruction, to be cast into the everlasting whirlpool.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/20/w780.jpg",
-        "moviedb_id": 369728
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:21",
         "title": "Hercules Saves The Kingdom",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "1970-01-01T00:02:25.000Z",
         "overview": "On the day of his coronation, Prince Dorian is run out of Calydon by Daedalus who seeks the throne for himself. Hercules descends from Mount Olympus to help.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/21/w780.jpg",
-        "moviedb_id": 369729
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:22",
         "title": "Kidnapped By Wilamene",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "1970-01-01T00:02:26.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/22/w780.jpg",
-        "moviedb_id": 369730
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:23",
         "title": "The Chameleon Creature",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "1970-01-01T00:02:27.000Z",
         "overview": "Daedalus steals the gold from the King Dorian's treasure house. He summons the Chameleon Creature to keep Hercules busy while he attempts to flee.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/23/w780.jpg",
-        "moviedb_id": 369731
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:24",
         "title": "Earthquake Valley",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "1970-01-01T00:02:28.000Z",
         "overview": "The Mask promises to protect a village from a whirlwind, only to trick them into putting on masks they cannot remove without a key has cast  into Earthquake Valley. Can Hercules retrieve the key?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/24/w780.jpg",
-        "moviedb_id": 369732
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:25",
         "title": "Newton The Centaur",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "1970-01-01T00:02:29.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/25/w780.jpg",
-        "moviedb_id": 369733
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:26",
         "title": "Helena Kidnapped - Hercules To The Rescue",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "1970-01-01T00:02:30.000Z",
         "overview": "Hercules must save Helena from Wilhelmine, who has imprisoned her in the Vanishing Valley, and will only let Hercules into the valley in exchange for his magic ring.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/26/w780.jpg",
-        "moviedb_id": 369734
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:27",
         "title": "Hercules And His Friends",
         "season": 2,
         "episode": 27,
-        "number": 27,
-        "released": "1970-01-01T00:02:31.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/27/w780.jpg",
-        "moviedb_id": 369735
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:28",
         "title": "The Magic Sword",
         "season": 2,
         "episode": 28,
-        "number": 28,
-        "released": "1970-01-01T00:02:32.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/28/w780.jpg",
-        "moviedb_id": 369736
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:29",
         "title": "Timon's Grandfather And Hercules",
         "season": 2,
         "episode": 29,
-        "number": 29,
-        "released": "1970-01-01T00:02:33.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/29/w780.jpg",
-        "moviedb_id": 369737
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:30",
         "title": "Hercules Loses His Memory",
         "season": 2,
         "episode": 30,
-        "number": 30,
-        "released": "1970-01-01T00:02:34.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/30/w780.jpg",
-        "moviedb_id": 369738
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:31",
         "title": "The Hall Of Justice",
         "season": 2,
         "episode": 31,
-        "number": 31,
-        "released": "1970-01-01T00:02:35.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/31/w780.jpg",
-        "moviedb_id": 369739
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:32",
         "title": "The Cave Of Callisto",
         "season": 2,
         "episode": 32,
-        "number": 32,
-        "released": "1970-01-01T00:02:36.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/32/w780.jpg",
-        "moviedb_id": 369740
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:33",
         "title": "The Powerless Hercules",
         "season": 2,
         "episode": 33,
-        "number": 33,
-        "released": "1970-01-01T00:02:37.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/33/w780.jpg",
-        "moviedb_id": 369741
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:34",
         "title": "Omar,The Sultan's Champion",
         "season": 2,
         "episode": 34,
-        "number": 34,
-        "released": "1970-01-01T00:02:38.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/34/w780.jpg",
-        "moviedb_id": 369742
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:35",
         "title": "Sandals Of Electra",
         "season": 2,
         "episode": 35,
-        "number": 35,
-        "released": "1970-01-01T00:02:39.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/35/w780.jpg",
-        "moviedb_id": 369743
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:36",
         "title": "The Sea Witch",
         "season": 2,
         "episode": 36,
-        "number": 36,
-        "released": "1970-01-01T00:02:40.000Z",
         "overview": "Wilhelmine is on the rampage capturing pretty girls and turning them into creatures of the sea. When she captures Helena, only Hercules can restore her by opening a magic seashell.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/36/w780.jpg",
-        "moviedb_id": 369744
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:37",
         "title": "The Giant",
         "season": 2,
         "episode": 37,
-        "number": 37,
-        "released": "1970-01-01T00:02:41.000Z",
         "overview": "Hercules is tasked to help the son of a giant, who has left the Valley Of The Giants and teamed up with Daedalus. Can Hercules reason with Tatanus to return home?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/37/w780.jpg",
-        "moviedb_id": 369745
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:38",
         "title": "Helena's Beauty",
         "season": 2,
         "episode": 38,
-        "number": 38,
-        "released": "1970-01-01T00:02:42.000Z",
         "overview": "Helena is crowned Queen of the Harvest as the most beautiful girl in the city. A jealous Wilhelmine uses her magic to make Helena ugly. Hercules turns the tables to find the cure.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/38/w780.jpg",
-        "moviedb_id": 369746
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:39",
         "title": "The Island Of The Miros Monster",
         "season": 2,
         "episode": 39,
-        "number": 39,
-        "released": "1970-01-01T00:02:43.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/39/w780.jpg",
-        "moviedb_id": 369747
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:40",
         "title": "Hercules And The Fireball",
         "season": 2,
         "episode": 40,
-        "number": 40,
-        "released": "1970-01-01T00:02:44.000Z",
         "overview": "Daedalus and the Mask team up to try to take over Calydon. Daedalus hurls giant fireballs towards the city. Can Hercules stop them?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/40/w780.jpg",
-        "moviedb_id": 369748
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:41",
         "title": "Hercules Outwits The Magician",
         "season": 2,
         "episode": 41,
-        "number": 41,
-        "released": "1970-01-01T00:02:45.000Z",
         "overview": "Daedalus lures Hercules into the Wastelands. Can the The Sideous Bird Beast help our hero?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/41/w780.jpg",
-        "moviedb_id": 369749
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:42",
         "title": "The Evil Weapon",
         "season": 2,
         "episode": 42,
-        "number": 42,
-        "released": "1970-01-01T00:02:46.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/42/w780.jpg",
-        "moviedb_id": 369750
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:43",
         "title": "The Giant Ruby",
         "season": 2,
         "episode": 43,
-        "number": 43,
-        "released": "1970-01-01T00:02:47.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/43/w780.jpg",
-        "moviedb_id": 369751
+        "runtime": 30
       },
       {
         "id": "tt0271917:2:44",
         "title": "The Owl Man",
         "season": 2,
         "episode": 44,
-        "number": 44,
-        "released": "1970-01-01T00:02:48.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/2/44/w780.jpg",
-        "moviedb_id": 369752
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:1",
         "title": "The Chameleon Man",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "1970-01-01T00:02:49.000Z",
         "overview": "Exiled from Olympus, Odus becomes a Chameleon Man and teams up with Wilhelmine to try to capture Helena. Will Hercules be able to stop them?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/1/w780.jpg",
-        "moviedb_id": 369753
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:2",
         "title": "Hercules Foils The Mask Of Vulcan",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "1970-01-01T00:02:50.000Z",
         "overview": "The Mask uses the Vine of Virgo to steal various treasures around the Kingdom of Calydon. Hercules enlists the help of the Sideous Bird-Beast to defeat him.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/2/w780.jpg",
-        "moviedb_id": 369754
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:3",
         "title": "The Exploding Diamond",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "1970-01-01T00:02:51.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/3/w780.jpg",
-        "moviedb_id": 369755
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:4",
         "title": "Hercules And The Sea Witch",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "1970-01-01T00:02:52.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/4/w780.jpg",
-        "moviedb_id": 369756
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:5",
         "title": "The Magic Lamp",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "1970-01-01T00:02:53.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/5/w780.jpg",
-        "moviedb_id": 369757
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:6",
         "title": "The Owl-Man Of Panssus",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "1970-01-01T00:02:54.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/6/w780.jpg",
-        "moviedb_id": 369758
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:7",
         "title": "The Eruption Of Mount Sirus",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "1970-01-01T00:02:55.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/7/w780.jpg",
-        "moviedb_id": 369759
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:8",
         "title": "The Deadly Gift",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "1970-01-01T00:02:56.000Z",
         "overview": "Timon brings Zeus a gift that isn't all it appears to be. Can Hercules stop Daedalus and return Zeus' arsenal to Mount Olympus?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/8/w780.jpg",
-        "moviedb_id": 369760
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:9",
         "title": "The Thesian Thunderhorn",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "1970-01-01T00:02:57.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/9/w780.jpg",
-        "moviedb_id": 369761
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:10",
         "title": "The Dreaded Beast Of Charon",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "1970-01-01T00:02:58.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/10/w780.jpg",
-        "moviedb_id": 369762
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:11",
         "title": "Hercules, Newton, And The Evil Magician",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "1970-01-01T00:02:59.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/11/w780.jpg",
-        "moviedb_id": 369763
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:12",
         "title": "The Fiery Abyss",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "1970-01-01T00:03:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/12/w780.jpg",
-        "moviedb_id": 369764
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:13",
         "title": "The Giant Dragonfly",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "1970-01-01T00:03:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/13/w780.jpg",
-        "moviedb_id": 369765
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:14",
         "title": "Tewt's Magic Wand Trouble",
         "season": 3,
         "episode": 14,
-        "number": 14,
-        "released": "1970-01-01T00:03:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/14/w780.jpg",
-        "moviedb_id": 369766
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:15",
         "title": "The Wings Of Mercury",
         "season": 3,
         "episode": 15,
-        "number": 15,
-        "released": "1970-01-01T00:03:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/15/w780.jpg",
-        "moviedb_id": 369767
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:16",
         "title": "The Sea Beast",
         "season": 3,
         "episode": 16,
-        "number": 16,
-        "released": "1970-01-01T00:03:04.000Z",
         "overview": "Wilhelmene unleashes the Creature of Neptune. Hercules must use the Trident of Neptune to drive it back.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/16/w780.jpg",
-        "moviedb_id": 369768
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:17",
         "title": "Prometheus In Dire Danger",
         "season": 3,
         "episode": 17,
-        "number": 17,
-        "released": "1970-01-01T00:03:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/17/w780.jpg",
-        "moviedb_id": 369769
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:18",
         "title": "The Crafty Chameleon",
         "season": 3,
         "episode": 18,
-        "number": 18,
-        "released": "1970-01-01T00:03:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/18/w780.jpg",
-        "moviedb_id": 369771
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:19",
         "title": "Kingdom Under The Glass Dome",
         "season": 3,
         "episode": 19,
-        "number": 19,
-        "released": "1970-01-01T00:03:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/19/w780.jpg",
-        "moviedb_id": 369770
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:20",
         "title": "The Fantus Beast",
         "season": 3,
         "episode": 20,
-        "number": 20,
-        "released": "1970-01-01T00:03:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/20/w780.jpg",
-        "moviedb_id": 369772
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:21",
         "title": "The Lyssidian Locusts",
         "season": 3,
         "episode": 21,
-        "number": 21,
-        "released": "1970-01-01T00:03:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/21/w780.jpg",
-        "moviedb_id": 369773
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:22",
         "title": "Hercules Saves Calydon",
         "season": 3,
         "episode": 22,
-        "number": 22,
-        "released": "1970-01-01T00:03:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/22/w780.jpg",
-        "moviedb_id": 369774
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:23",
         "title": "Helena's Jinx",
         "season": 3,
         "episode": 23,
-        "number": 23,
-        "released": "1970-01-01T00:03:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/23/w780.jpg",
-        "moviedb_id": 369775
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:24",
         "title": "The Sinister Statue",
         "season": 3,
         "episode": 24,
-        "number": 24,
-        "released": "1970-01-01T00:03:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/24/w780.jpg",
-        "moviedb_id": 369776
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:25",
         "title": "Friend Or Foe Of Centaur",
         "season": 3,
         "episode": 25,
-        "number": 25,
-        "released": "1970-01-01T00:03:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/25/w780.jpg",
-        "moviedb_id": 369777
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:26",
         "title": "The Young Olympians",
         "season": 3,
         "episode": 26,
-        "number": 26,
-        "released": "1970-01-01T00:03:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/26/w780.jpg",
-        "moviedb_id": 369778
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:27",
         "title": "The Feast Of Calydon",
         "season": 3,
         "episode": 27,
-        "number": 27,
-        "released": "1970-01-01T00:03:15.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/27/w780.jpg",
-        "moviedb_id": 369779
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:28",
         "title": "The Lava Flow",
         "season": 3,
         "episode": 28,
-        "number": 28,
-        "released": "1970-01-01T00:03:16.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/28/w780.jpg",
-        "moviedb_id": 369780
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:29",
         "title": "The Dreaded Draught",
         "season": 3,
         "episode": 29,
-        "number": 29,
-        "released": "1970-01-01T00:03:17.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/29/w780.jpg",
-        "moviedb_id": 369781
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:30",
         "title": "Underwater Battle",
         "season": 3,
         "episode": 30,
-        "number": 30,
-        "released": "1970-01-01T00:03:18.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/30/w780.jpg",
-        "moviedb_id": 369782
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:31",
         "title": "The Sidian Illusion Stone",
         "season": 3,
         "episode": 31,
-        "number": 31,
-        "released": "1970-01-01T00:03:19.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/31/w780.jpg",
-        "moviedb_id": 369783
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:32",
         "title": "Timon To the Aid Of Hercules",
         "season": 3,
         "episode": 32,
-        "number": 32,
-        "released": "1970-01-01T00:03:20.000Z",
         "overview": "Timon is tasked with watching Hercules' sword and shield, but fails when Daedalus tricks him. Can he help Hercules defeat their foe?",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/32/w780.jpg",
-        "moviedb_id": 369784
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:33",
         "title": "The Fiery Pits of Pyros",
         "season": 3,
         "episode": 33,
-        "number": 33,
-        "released": "1970-01-01T00:03:21.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/33/w780.jpg",
-        "moviedb_id": 369785
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:34",
         "title": "The Clovis Creature",
         "season": 3,
         "episode": 34,
-        "number": 34,
-        "released": "1970-01-01T00:03:22.000Z",
         "overview": "Daedalus steals all the cattle from a village, and uses the Clovis Creature to defend himself from Hercules. Each time the creature is struck, it divides into two.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/34/w780.jpg",
-        "moviedb_id": 369786
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:35",
         "title": "The Valley Of Storms",
         "season": 3,
         "episode": 35,
-        "number": 35,
-        "released": "1970-01-01T00:03:23.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/35/w780.jpg",
-        "moviedb_id": 369787
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:36",
         "title": "The Centaur On Mischief Day",
         "season": 3,
         "episode": 36,
-        "number": 36,
-        "released": "1970-01-01T00:03:24.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/36/w780.jpg",
-        "moviedb_id": 369788
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:37",
         "title": "The Throne Of Calydon",
         "season": 3,
         "episode": 37,
-        "number": 37,
-        "released": "1970-01-01T00:03:25.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/37/w780.jpg",
-        "moviedb_id": 369789
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:38",
         "title": "Battle Of the Magic Rings",
         "season": 3,
         "episode": 38,
-        "number": 38,
-        "released": "1970-01-01T00:03:26.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/38/w780.jpg",
-        "moviedb_id": 369791
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:39",
         "title": "Diomedes And His Warriors",
         "season": 3,
         "episode": 39,
-        "number": 39,
-        "released": "1970-01-01T00:03:27.000Z",
         "overview": "Daedalus tricks King Dorian into believing he wants peace. He offers a gift... two giant wooden stags secretly filled with General Diomedes' army.",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/39/w780.jpg",
-        "moviedb_id": 369790
+        "runtime": 30
       },
       {
         "id": "tt0271917:3:40",
         "title": "King For A Day",
         "season": 3,
         "episode": 40,
-        "number": 40,
-        "released": "1970-01-01T00:03:28.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0271917/3/40/w780.jpg",
-        "moviedb_id": 369792
+        "runtime": 30
       }
     ]
   }

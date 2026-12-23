@@ -17,292 +17,541 @@
     "imdb": "tt0198047",
     "tmdb_id": "10313",
     "tvdb_id": "70395",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1990-09-16",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1991-09-15",
+        "episode_count": 13,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 422921,
+        "name": "Pity the Poor Pirate",
+        "overview": "Don runs into the pirate captain Jack Boutique and incessantly chases him due to mistaking Jack for a damsel in distress.",
+        "air_date": "1990-09-16",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 21,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422922,
+        "name": "Not a Ghost of a Chance",
+        "overview": "Don and Sancho enter a ghost town where the smuggler Dusty tries effortlessly to drive Don away so he can get his gold stash.",
+        "air_date": "1990-09-23",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 21,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422923,
+        "name": "The Horse Who Would Be King",
+        "overview": "Don Coyote is granted a magnificent steed after winning the Royal Tournament.",
+        "air_date": "1990-09-30",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422924,
+        "name": "Veni Vidi Viking",
+        "overview": "Jacques Boutique disguises himself as a maiden in distress in order to capture a ship.",
+        "air_date": "1990-10-07",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422925,
+        "name": "Don Coyote Meets Robin Hood",
+        "overview": "While holidaying in England Don Coyote meets Robin Hood and does his duty as a knight by arresting him as a robber.",
+        "air_date": "1990-10-14",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422926,
+        "name": "Rosinante by a Nose",
+        "overview": "Don Coyote and Sancho rescue Rosinate from a horse-eating tyrannosaurus.",
+        "air_date": "1990-10-21",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 21,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422927,
+        "name": "The Reluctant Brides",
+        "overview": "Don Coyote angers a troupe of actors when he keeps disrupting rehearsals to \"save\" the fair maiden actress.",
+        "air_date": "1990-10-28",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 21,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422928,
+        "name": "Surely You Joust",
+        "overview": "After finding out that Robin Hood and his band of merry Men steal, Don Coyote turns them over to the Sheriff of Nottingham.",
+        "air_date": "1990-11-04",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 21,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422929,
+        "name": "Double Don",
+        "overview": "A thief intending to steal the royal treasury poses as Don in order to get the real Don framed.",
+        "air_date": "1990-11-11",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422930,
+        "name": "Don Coyote and the Flying Gargoyle",
+        "overview": "Don Coyote and Sancho rescue Lenore from the clutches of Dr. Sinistra but Count Fangula decides to take Lenore as his love interest.",
+        "air_date": "1990-11-18",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 21,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422931,
+        "name": "Don Coyote and the Masked Avenger",
+        "overview": "Ichmed and his barbarian soldiers set out to capture the King's throne by using Vincente, the genius inventor.",
+        "air_date": "1990-11-25",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422932,
+        "name": "Shrink, Shrank, Shrunk",
+        "overview": "Don Coyote and Sancho Panda seek shelter in an ominous castle owned by an evil wizard.",
+        "air_date": "1990-12-02",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 21,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422933,
+        "name": "Who's Got the Genie?",
+        "overview": "Don Coyote finds a bottle with a genie who can grant endless wishes inside but naively gives it away.",
+        "air_date": "1990-12-09",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 21,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422934,
+        "name": "Sancho's Island",
+        "overview": "Sancho gets his own private island.",
+        "air_date": "1991-09-15",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 21,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422935,
+        "name": "Vincente the Inventor",
+        "overview": "Vincente, an inventor hoping to become royal inventor, has problems preventing Don from using some of his gadgets.",
+        "air_date": "1991-09-22",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422936,
+        "name": "Sir Sancho the Nearly Knight",
+        "overview": "When Sancho decides he wants to be a knight, Don Coyote decides to personally teach him the finer points.",
+        "air_date": "1991-09-29",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422937,
+        "name": "Don't Monkey with the Baby",
+        "overview": "Don Coyote and Sancho are bestowed with he duty of looking after Prince Carlos, the baby son of the King of Spain.",
+        "air_date": "1991-10-06",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422938,
+        "name": "Don Coyote & the Contessa",
+        "overview": "The Contessa elopes with her boyfriend to escape her father, but gets kidnapped by a bandit named El Diablo.",
+        "air_date": "1991-10-13",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422939,
+        "name": "Don Coyote & the Deep Sea",
+        "overview": "Don Coyote and temporary sidekick, Geraldo, prevent pirates from doing away with Sancho.",
+        "air_date": "1991-10-20",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422940,
+        "name": "A Knight in Arabia",
+        "overview": "",
+        "air_date": "1991-10-27",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 21,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422941,
+        "name": "Goodbye Rosinante",
+        "overview": "",
+        "air_date": "1991-11-03",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422942,
+        "name": "Don Coyote's Fire-Breathing Friend",
+        "overview": "Don Coyote befriends Harmony the dragon.",
+        "air_date": "1991-11-10",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422943,
+        "name": "The Haunted Inheritance",
+        "overview": "While attempting to eliminate Don Coyote, Humberto and Desiree meet up with El Gordo, the ghost that guards the Buckingham Chalice.",
+        "air_date": "1991-11-17",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422944,
+        "name": "Don Coyote & the Feudin' Families",
+        "overview": "",
+        "air_date": "1991-11-24",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422945,
+        "name": "Don Coyote & the Christmas Bell",
+        "overview": "",
+        "air_date": "1991-12-01",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 422946,
+        "name": "Don Coyote & the Secret Weapon",
+        "overview": "",
+        "air_date": "1991-12-08",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0198047:1:1",
         "title": "Pity the Poor Pirate",
+        "released": "1990-09-16",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1990-09-16T00:00:00.000Z",
         "overview": "Don runs into the pirate captain Jack Boutique and incessantly chases him due to mistaking Jack for a damsel in distress.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/1/w780.jpg",
-        "moviedb_id": 422921
+        "runtime": 21
       },
       {
         "id": "tt0198047:1:2",
         "title": "Not a Ghost of a Chance",
+        "released": "1990-09-23",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1990-09-23T00:00:00.000Z",
         "overview": "Don and Sancho enter a ghost town where the smuggler Dusty tries effortlessly to drive Don away so he can get his gold stash.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/2/w780.jpg",
-        "moviedb_id": 422922
+        "runtime": 21
       },
       {
         "id": "tt0198047:1:3",
         "title": "The Horse Who Would Be King",
+        "released": "1990-09-30",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1990-09-30T00:00:00.000Z",
         "overview": "Don Coyote is granted a magnificent steed after winning the Royal Tournament.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/3/w780.jpg",
-        "moviedb_id": 422923
+        "runtime": 22
       },
       {
         "id": "tt0198047:1:4",
         "title": "Veni Vidi Viking",
+        "released": "1990-10-07",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1990-10-07T00:00:00.000Z",
         "overview": "Jacques Boutique disguises himself as a maiden in distress in order to capture a ship.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/4/w780.jpg",
-        "moviedb_id": 422924
+        "runtime": 22
       },
       {
         "id": "tt0198047:1:5",
         "title": "Don Coyote Meets Robin Hood",
+        "released": "1990-10-14",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1990-10-14T00:00:00.000Z",
         "overview": "While holidaying in England Don Coyote meets Robin Hood and does his duty as a knight by arresting him as a robber.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/5/w780.jpg",
-        "moviedb_id": 422925
+        "runtime": 22
       },
       {
         "id": "tt0198047:1:6",
         "title": "Rosinante by a Nose",
+        "released": "1990-10-21",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1990-10-21T00:00:00.000Z",
         "overview": "Don Coyote and Sancho rescue Rosinate from a horse-eating tyrannosaurus.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/6/w780.jpg",
-        "moviedb_id": 422926
+        "runtime": 21
       },
       {
         "id": "tt0198047:1:7",
         "title": "The Reluctant Brides",
+        "released": "1990-10-28",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1990-10-28T00:00:00.000Z",
         "overview": "Don Coyote angers a troupe of actors when he keeps disrupting rehearsals to \"save\" the fair maiden actress.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/7/w780.jpg",
-        "moviedb_id": 422927
+        "runtime": 21
       },
       {
         "id": "tt0198047:1:8",
         "title": "Surely You Joust",
+        "released": "1990-11-04",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1990-11-04T00:00:00.000Z",
         "overview": "After finding out that Robin Hood and his band of merry Men steal, Don Coyote turns them over to the Sheriff of Nottingham.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/8/w780.jpg",
-        "moviedb_id": 422928
+        "runtime": 21
       },
       {
         "id": "tt0198047:1:9",
         "title": "Double Don",
+        "released": "1990-11-11",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1990-11-11T00:00:00.000Z",
         "overview": "A thief intending to steal the royal treasury poses as Don in order to get the real Don framed.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/9/w780.jpg",
-        "moviedb_id": 422929
+        "runtime": 22
       },
       {
         "id": "tt0198047:1:10",
         "title": "Don Coyote and the Flying Gargoyle",
+        "released": "1990-11-18",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1990-11-18T00:00:00.000Z",
         "overview": "Don Coyote and Sancho rescue Lenore from the clutches of Dr. Sinistra but Count Fangula decides to take Lenore as his love interest.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/10/w780.jpg",
-        "moviedb_id": 422930
+        "runtime": 21
       },
       {
         "id": "tt0198047:1:11",
         "title": "Don Coyote and the Masked Avenger",
+        "released": "1990-11-25",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1990-11-25T00:00:00.000Z",
         "overview": "Ichmed and his barbarian soldiers set out to capture the King's throne by using Vincente, the genius inventor.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/11/w780.jpg",
-        "moviedb_id": 422931
+        "runtime": 22
       },
       {
         "id": "tt0198047:1:12",
         "title": "Shrink, Shrank, Shrunk",
+        "released": "1990-12-02",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1990-12-02T00:00:00.000Z",
         "overview": "Don Coyote and Sancho Panda seek shelter in an ominous castle owned by an evil wizard.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/12/w780.jpg",
-        "moviedb_id": 422932
+        "runtime": 21
       },
       {
         "id": "tt0198047:1:13",
         "title": "Who's Got the Genie?",
+        "released": "1990-12-09",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1990-12-09T00:00:00.000Z",
         "overview": "Don Coyote finds a bottle with a genie who can grant endless wishes inside but naively gives it away.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/1/13/w780.jpg",
-        "moviedb_id": 422933
+        "runtime": 21
       },
       {
         "id": "tt0198047:2:1",
         "title": "Sancho's Island",
+        "released": "1991-09-15",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1991-09-15T00:00:00.000Z",
         "overview": "Sancho gets his own private island.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/1/w780.jpg",
-        "moviedb_id": 422934
+        "runtime": 21
       },
       {
         "id": "tt0198047:2:2",
         "title": "Vincente the Inventor",
+        "released": "1991-09-22",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1991-09-22T00:00:00.000Z",
         "overview": "Vincente, an inventor hoping to become royal inventor, has problems preventing Don from using some of his gadgets.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/2/w780.jpg",
-        "moviedb_id": 422935
+        "runtime": 22
       },
       {
         "id": "tt0198047:2:3",
         "title": "Sir Sancho the Nearly Knight",
+        "released": "1991-09-29",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1991-09-29T00:00:00.000Z",
         "overview": "When Sancho decides he wants to be a knight, Don Coyote decides to personally teach him the finer points.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/3/w780.jpg",
-        "moviedb_id": 422936
+        "runtime": 22
       },
       {
         "id": "tt0198047:2:4",
         "title": "Don't Monkey with the Baby",
+        "released": "1991-10-06",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1991-10-06T00:00:00.000Z",
         "overview": "Don Coyote and Sancho are bestowed with he duty of looking after Prince Carlos, the baby son of the King of Spain.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/4/w780.jpg",
-        "moviedb_id": 422937
+        "runtime": 22
       },
       {
         "id": "tt0198047:2:5",
         "title": "Don Coyote & the Contessa",
+        "released": "1991-10-13",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1991-10-13T00:00:00.000Z",
         "overview": "The Contessa elopes with her boyfriend to escape her father, but gets kidnapped by a bandit named El Diablo.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/5/w780.jpg",
-        "moviedb_id": 422938
+        "runtime": 22
       },
       {
         "id": "tt0198047:2:6",
         "title": "Don Coyote & the Deep Sea",
+        "released": "1991-10-20",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1991-10-20T00:00:00.000Z",
         "overview": "Don Coyote and temporary sidekick, Geraldo, prevent pirates from doing away with Sancho.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/6/w780.jpg",
-        "moviedb_id": 422939
+        "runtime": 22
       },
       {
         "id": "tt0198047:2:7",
         "title": "A Knight in Arabia",
+        "released": "1991-10-27",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1991-10-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/7/w780.jpg",
-        "moviedb_id": 422940
+        "runtime": 21
       },
       {
         "id": "tt0198047:2:8",
         "title": "Goodbye Rosinante",
+        "released": "1991-11-03",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1991-11-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/8/w780.jpg",
-        "moviedb_id": 422941
+        "runtime": 22
       },
       {
         "id": "tt0198047:2:9",
         "title": "Don Coyote's Fire-Breathing Friend",
+        "released": "1991-11-10",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1991-11-10T00:00:00.000Z",
         "overview": "Don Coyote befriends Harmony the dragon.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/9/w780.jpg",
-        "moviedb_id": 422942
+        "runtime": 22
       },
       {
         "id": "tt0198047:2:10",
         "title": "The Haunted Inheritance",
+        "released": "1991-11-17",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1991-11-17T00:00:00.000Z",
         "overview": "While attempting to eliminate Don Coyote, Humberto and Desiree meet up with El Gordo, the ghost that guards the Buckingham Chalice.",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/10/w780.jpg",
-        "moviedb_id": 422943
+        "runtime": 22
       },
       {
         "id": "tt0198047:2:11",
         "title": "Don Coyote & the Feudin' Families",
+        "released": "1991-11-24",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "1991-11-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/11/w780.jpg",
-        "moviedb_id": 422944
+        "runtime": 22
       },
       {
         "id": "tt0198047:2:12",
         "title": "Don Coyote & the Christmas Bell",
+        "released": "1991-12-01",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "1991-12-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/12/w780.jpg",
-        "moviedb_id": 422945
+        "runtime": 22
       },
       {
         "id": "tt0198047:2:13",
         "title": "Don Coyote & the Secret Weapon",
+        "released": "1991-12-08",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "1991-12-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0198047/2/13/w780.jpg",
-        "moviedb_id": 422946
+        "runtime": 22
       }
     ]
   }

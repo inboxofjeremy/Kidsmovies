@@ -14,160 +14,320 @@
     "imdb": "tt35295199",
     "tmdb_id": "281338",
     "tvdb_id": "457854",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Series 1",
+        "overview": "",
+        "air_date": "2025-01-07",
+        "episode_count": 6,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Dr Karl visits eight new factories to find out how some of Australia's best-known products are made. With an access all areas pass to see how everyday items like books, guitars and chips are made, he'll discover the secrets of modern manufacturing.",
+        "air_date": "2026-01-06",
+        "episode_count": 8,
+        "poster_path": "/hv2H20kMRpyh1bOxzxvjN0mZwIs.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5882914,
+        "name": "Toilet Paper",
+        "overview": "The battle for bog roll during the Covid 19 years showed us just how much we Aussies value the stuff. In this episode Dr Karl lifts the lid to discover how recycled toilet paper is made at the Encore toilet paper factory.",
+        "air_date": "2025-01-07",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 29,
+        "still_path": "/FMWA76fIzWpl0VoJIytSQvu6Jc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5882933,
+        "name": "Chocolate",
+        "overview": "At the Haigh's chocolate factory, Dr Karl gets the full Willy Wonka experience of how this sweet treat is made. Following it from bean to bar he discovers that the future of chocolate is in jeopardy.",
+        "air_date": "2025-01-14",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": "/fVNv8YjCwp2G5tnJL4K19ARwECZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5882934,
+        "name": "Ginger Beer",
+        "overview": "Dr Karl takes a peek inside the Bundaberg Ginger Beer Master Brewery. From the ginger farm to the packing line, he examines how this iconic soft drink - made from a spice and then fermented - is produced.",
+        "air_date": "2025-01-21",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 27,
+        "still_path": "/ulBdzzRJzjmTmW7cfsxwJYwswMG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5882935,
+        "name": "Cricket Balls",
+        "overview": "Dr Karl visits the Kookaburra Sport cricket ball factory in Melbourne and learns how this global symbol of Australian sport is crafted from humble beginnings.",
+        "air_date": "2025-01-28",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 29,
+        "still_path": "/3VHveFa8hOClgiziPWryk9VI4CK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5883390,
+        "name": "Lollies",
+        "overview": "We know we shouldn't, but most of us can't resist the temptation of a lolly. At the Allen's factory, Dr Karl steps onto the factory floor to see how Snakes Alive are made - spoiler alert, the most popular flavour is red.",
+        "air_date": "2025-02-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 27,
+        "still_path": "/kK97u8wLFr9SEOrV2p0CBH94SIw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5883392,
+        "name": "Cheese",
+        "overview": "In this peep behind Bega's factory doors, Dr Karl learns how cheese is made... and it would appear that he knows more about String Theory, than he does string cheese.",
+        "air_date": "2025-02-11",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 26,
+        "still_path": "/sMjCl1B5DSmkKzWYF5IwrSVKEzS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6818767,
+        "name": "Chips",
+        "overview": "Dr Karl crunches into the crispy, salty, science packed world of chips, proving there's more to one of the nation's favourite treats than meets the mouth.",
+        "air_date": "2026-01-06",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 29,
+        "still_path": "/yDamsi2lKy7axJNko61dKfmyeRM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6818768,
+        "name": "Aussie Rules Football",
+        "overview": "Dr Karl unravels how leather, laces, and over a century of craft produce the sacred ball at the centrepiece of the nation's favourite game, Aussie Rules Football.",
+        "air_date": "2026-01-06",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": "/eDzs3QQlMzQ8L0hWRuZqMYwYbeB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6818769,
+        "name": "Pies",
+        "overview": "Guided by a pie-tastic team in Perth, Dr Karl embarks on a culinary odyssey to uncover how Australia's iconic meat pies are made.",
+        "air_date": "2026-01-13",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": "/fFUctjm9GXONvptKHmlyTais1qd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6818770,
+        "name": "Guitars",
+        "overview": "Dr Karl slides behind the doors of a guitar factory to see how Australia's favourite instrument is made.",
+        "air_date": "2026-01-20",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": "/DezBckWPwi4Ot3TNCqyDpNgzTB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6818771,
+        "name": "Bread",
+        "overview": "It's an early rise for Dr Karl as he starts the day at the Goodman Fielder bakery in Burleigh Heads where they bake 100,000 loaves of bread every day.",
+        "air_date": "2026-01-27",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 28,
+        "still_path": "/qKaGd7qqco2q0s9YnhxUn49GAhd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6818772,
+        "name": "Boots",
+        "overview": "Dr Karl visits eight new factories to find out how some of Australia's best-known products are made. With an access all areas pass to see how everyday items like books, guitars and chips are made, he'll discover the secrets of modern manufacturing.",
+        "air_date": "2026-02-03",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": "/5ZvicWUSLjdrKmU4JtQjazfyDtE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6818773,
+        "name": "Ice Cream",
+        "overview": "Dr Karl visits eight new factories to find out how some of Australia's best-known products are made. With an access all areas pass to see how everyday items like books, guitars and chips are made, he'll discover the secrets of modern manufacturing.",
+        "air_date": "2026-02-10",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 29,
+        "still_path": "/yDclk7IJiqkEge04Wwc8gyTxYAS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6818774,
+        "name": "Books",
+        "overview": "Dr Karl visits eight new factories to find out how some of Australia's best-known products are made. With an access all areas pass to see how everyday items like books, guitars and chips are made, he'll discover the secrets of modern manufacturing.",
+        "air_date": "2026-02-17",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 29,
+        "still_path": "/6chbKxToS6nrBGDEJWR2m1ikKjz.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt35295199:1:1",
         "title": "Toilet Paper",
+        "released": "2025-01-07",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2025-01-07T00:00:00.000Z",
         "overview": "The battle for bog roll during the Covid 19 years showed us just how much we Aussies value the stuff. In this episode Dr Karl lifts the lid to discover how recycled toilet paper is made at the Encore toilet paper factory.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/1/1/w780.jpg",
-        "moviedb_id": 5882914
+        "thumbnail": "https://image.tmdb.org/t/p/w500/FMWA76fIzWpl0VoJIytSQvu6Jc.jpg",
+        "runtime": 29
       },
       {
         "id": "tt35295199:1:2",
         "title": "Chocolate",
+        "released": "2025-01-14",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2025-01-14T00:00:00.000Z",
         "overview": "At the Haigh's chocolate factory, Dr Karl gets the full Willy Wonka experience of how this sweet treat is made. Following it from bean to bar he discovers that the future of chocolate is in jeopardy.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/1/2/w780.jpg",
-        "moviedb_id": 5882933
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fVNv8YjCwp2G5tnJL4K19ARwECZ.jpg",
+        "runtime": 30
       },
       {
         "id": "tt35295199:1:3",
         "title": "Ginger Beer",
+        "released": "2025-01-21",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2025-01-21T00:00:00.000Z",
         "overview": "Dr Karl takes a peek inside the Bundaberg Ginger Beer Master Brewery. From the ginger farm to the packing line, he examines how this iconic soft drink - made from a spice and then fermented - is produced.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/1/3/w780.jpg",
-        "moviedb_id": 5882934
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ulBdzzRJzjmTmW7cfsxwJYwswMG.jpg",
+        "runtime": 27
       },
       {
         "id": "tt35295199:1:4",
         "title": "Cricket Balls",
+        "released": "2025-01-28",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2025-01-28T00:00:00.000Z",
         "overview": "Dr Karl visits the Kookaburra Sport cricket ball factory in Melbourne and learns how this global symbol of Australian sport is crafted from humble beginnings.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/1/4/w780.jpg",
-        "moviedb_id": 5882935
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3VHveFa8hOClgiziPWryk9VI4CK.jpg",
+        "runtime": 29
       },
       {
         "id": "tt35295199:1:5",
         "title": "Lollies",
+        "released": "2025-02-04",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2025-02-04T00:00:00.000Z",
         "overview": "We know we shouldn't, but most of us can't resist the temptation of a lolly. At the Allen's factory, Dr Karl steps onto the factory floor to see how Snakes Alive are made - spoiler alert, the most popular flavour is red.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/1/5/w780.jpg",
-        "moviedb_id": 5883390
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kK97u8wLFr9SEOrV2p0CBH94SIw.jpg",
+        "runtime": 27
       },
       {
         "id": "tt35295199:1:6",
         "title": "Cheese",
+        "released": "2025-02-11",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2025-02-11T00:00:00.000Z",
         "overview": "In this peep behind Bega's factory doors, Dr Karl learns how cheese is made... and it would appear that he knows more about String Theory, than he does string cheese.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/1/6/w780.jpg",
-        "moviedb_id": 5883392
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sMjCl1B5DSmkKzWYF5IwrSVKEzS.jpg",
+        "runtime": 26
       },
       {
         "id": "tt35295199:2:1",
         "title": "Chips",
+        "released": "2026-01-06",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2026-01-06T00:00:00.000Z",
         "overview": "Dr Karl crunches into the crispy, salty, science packed world of chips, proving there's more to one of the nation's favourite treats than meets the mouth.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/2/1/w780.jpg",
-        "moviedb_id": 6818767
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yDamsi2lKy7axJNko61dKfmyeRM.jpg",
+        "runtime": 29
       },
       {
         "id": "tt35295199:2:2",
         "title": "Aussie Rules Football",
+        "released": "2026-01-06",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2026-01-06T00:00:01.000Z",
         "overview": "Dr Karl unravels how leather, laces, and over a century of craft produce the sacred ball at the centrepiece of the nation's favourite game, Aussie Rules Football.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/2/2/w780.jpg",
-        "moviedb_id": 6818768
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eDzs3QQlMzQ8L0hWRuZqMYwYbeB.jpg",
+        "runtime": 30
       },
       {
         "id": "tt35295199:2:3",
         "title": "Pies",
+        "released": "2026-01-13",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2026-01-13T00:00:00.000Z",
         "overview": "Guided by a pie-tastic team in Perth, Dr Karl embarks on a culinary odyssey to uncover how Australia's iconic meat pies are made.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/2/3/w780.jpg",
-        "moviedb_id": 6818769
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fFUctjm9GXONvptKHmlyTais1qd.jpg",
+        "runtime": 30
       },
       {
         "id": "tt35295199:2:4",
         "title": "Guitars",
+        "released": "2026-01-20",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2026-01-20T00:00:00.000Z",
         "overview": "Dr Karl slides behind the doors of a guitar factory to see how Australia's favourite instrument is made.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/2/4/w780.jpg",
-        "moviedb_id": 6818770
+        "thumbnail": "https://image.tmdb.org/t/p/w500/DezBckWPwi4Ot3TNCqyDpNgzTB.jpg",
+        "runtime": 30
       },
       {
         "id": "tt35295199:2:5",
         "title": "Bread",
+        "released": "2026-01-27",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2026-01-27T00:00:00.000Z",
         "overview": "It's an early rise for Dr Karl as he starts the day at the Goodman Fielder bakery in Burleigh Heads where they bake 100,000 loaves of bread every day.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/2/5/w780.jpg",
-        "moviedb_id": 6818771
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qKaGd7qqco2q0s9YnhxUn49GAhd.jpg",
+        "runtime": 28
       },
       {
         "id": "tt35295199:2:6",
         "title": "Boots",
+        "released": "2026-02-03",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2026-02-03T00:00:00.000Z",
         "overview": "Dr Karl visits eight new factories to find out how some of Australia's best-known products are made. With an access all areas pass to see how everyday items like books, guitars and chips are made, he'll discover the secrets of modern manufacturing.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/2/6/w780.jpg",
-        "moviedb_id": 6818772
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5ZvicWUSLjdrKmU4JtQjazfyDtE.jpg",
+        "runtime": 30
       },
       {
         "id": "tt35295199:2:7",
         "title": "Ice Cream",
+        "released": "2026-02-10",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2026-02-10T00:00:00.000Z",
         "overview": "Dr Karl visits eight new factories to find out how some of Australia's best-known products are made. With an access all areas pass to see how everyday items like books, guitars and chips are made, he'll discover the secrets of modern manufacturing.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/2/7/w780.jpg",
-        "moviedb_id": 6818773
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yDclk7IJiqkEge04Wwc8gyTxYAS.jpg",
+        "runtime": 29
       },
       {
         "id": "tt35295199:2:8",
         "title": "Books",
+        "released": "2026-02-17",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2026-02-17T00:00:00.000Z",
         "overview": "Dr Karl visits eight new factories to find out how some of Australia's best-known products are made. With an access all areas pass to see how everyday items like books, guitars and chips are made, he'll discover the secrets of modern manufacturing.",
-        "thumbnail": "https://episodes.metahub.space/tt35295199/2/8/w780.jpg",
-        "moviedb_id": 6818774
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6chbKxToS6nrBGDEJWR2m1ikKjz.jpg",
+        "runtime": 29
       }
     ]
   }

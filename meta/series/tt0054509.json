@@ -16,17 +16,37 @@
     "imdb": "tt0054509",
     "tmdb_id": "13363",
     "tvdb_id": "344608",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1961-10-08",
+        "episode_count": 1,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2007052,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "1961-10-08",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0054509:1:1",
         "title": "Episode 1",
+        "released": "1961-10-08",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1961-10-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0054509/1/1/w780.jpg",
-        "moviedb_id": 2007052
+        "runtime": 30
       }
     ]
   }

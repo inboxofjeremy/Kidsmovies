@@ -17,237 +17,454 @@
     "imdb": "tt0081877",
     "tmdb_id": "12155",
     "tvdb_id": "70447",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Series 1",
+        "overview": "",
+        "air_date": "1981-05-13",
+        "episode_count": 7,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Series 2",
+        "overview": "",
+        "air_date": "1981-08-03",
+        "episode_count": 7,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Series 3",
+        "overview": "",
+        "air_date": "1982-07-28",
+        "episode_count": 7,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 473380,
+        "name": "Rothgo",
+        "overview": "Phil, Helen and Terry enter a cavern where they meet Rothgo, a wizard who needs help against the witch Belor, who has stolen a magical object called the Nidas. The children then enter the labyrinth of time and are hurled into the past.",
+        "air_date": "1981-05-13",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473379,
+        "name": "The Circle",
+        "overview": "The children arrive in neolithic Britain where they find Rothgo as a Druid Priest. Phil battles an evil dictator.",
+        "air_date": "1981-05-20",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473383,
+        "name": "Robin",
+        "overview": "The trio arrive in the caves beneath Nottingham where they battle the Sheriff of Nottingham and find Rothgo as a medieval magician.",
+        "air_date": "1981-05-27",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473384,
+        "name": "Masrur",
+        "overview": "The children find themselves in the caves beneath the palace of the Grand Vizar in the far east. Rothgo helps the children rescue the Vizar before Belor discovers their plans.",
+        "air_date": "1981-06-03",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473382,
+        "name": "Conflict",
+        "overview": "During the English Civil War, the children find Rothgo as a playwright while Belor is disguised as a housekeeper.",
+        "air_date": "1981-06-10",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473385,
+        "name": "Revolution",
+        "overview": "Arriving beneath Paris during the French Revolution, Rothgo is under the spell of Belor who seeks to prevent him from helping the children.",
+        "air_date": "1981-06-17",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473381,
+        "name": "Minotaur",
+        "overview": "After briefly returning home, the children are sent by Rothgo to the original Labyrinth on the island of Crete. There, the children must fight both a Minotaur and Belor.",
+        "air_date": "1981-06-24",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473376,
+        "name": "The Calling",
+        "overview": "Belor lives and she's out to destroy the Nidus. Once again, Rothgo needs the children's help to defeat Belor. This time, they go to Asgard.",
+        "air_date": "1981-08-03",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473378,
+        "name": "Treason",
+        "overview": "The Nidus has broken into five pieces, and the children must find them before Belor can. Their first stop gets them and Rothgo involved in the plot to assassinate King James I.",
+        "air_date": "1981-08-10",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473377,
+        "name": "Alamo",
+        "overview": "Having secured one part of the Nidus, the children find themselves in America. Rothgo, as a medicine man, has lost his memory and the children are taken in the besieged fort of Davy Crockett and Colonel Bowie where Belor is at work.",
+        "air_date": "1981-08-17",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473375,
+        "name": "Cave of Diamonds",
+        "overview": "With two parts of the Nidus already found, the children arrive in ancient India with all its mysticism and magic. Belor appears as the multi-armed goddess Khumbakarna to foil Rothgo as Prince Sagara, who is due to be married.",
+        "air_date": "1981-08-24",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473374,
+        "name": "Shadrach",
+        "overview": "Deep in the sewers of Victorian London, the children encounter an unusual sleuth, T.J. Shadrach, the victim of a spell by Belor to change his face to that of Rothgo as the detective tries to foil a theft of the crown jewels.",
+        "air_date": "1981-09-07",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473373,
+        "name": "Siege",
+        "overview": "Transported to the Great Siege of Malta in 1565, the children encounter Rothgo in another extraordinary disguise, that of Sir Hugo, an old knight who, with La Valette, tries to keep the Turks at bay.",
+        "air_date": "1981-09-14",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473372,
+        "name": "Succession",
+        "overview": "The children look for Rothgo in ancient Egypt at the time of Tutankhamun's burial, and seek a final desperate solution to Belor's evil powers. The children are accused of being grave robbers though and taken before Princess Mertaten.",
+        "air_date": "1981-09-21",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473369,
+        "name": "Lazlo",
+        "overview": "Belor returns again and Phil is lured into Delta Time – an alternative history where fiction exists – by the unreliable magician Lazlo. Lazlo and Phil are soon dying of a disease, and the only hope rests in finding the scarabs.",
+        "air_date": "1982-07-28",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473367,
+        "name": "Dr Jekyll and Mrs Hyde",
+        "overview": "Lazlo, as the incompetent chemist Dr Jekyll, plans to transform himself into the infamous Mr Hyde. Meanwhile, Belor—as Mrs Hyde—takes control of Victorian London's criminal underworld.",
+        "air_date": "1982-08-04",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473365,
+        "name": "Eye of the Sun",
+        "overview": "Phil flies through time to find Lazlo as a seedy priest at the time of the Incas. They encounter Belor in the guise of an evil native princess in league with the Spanish Conquistadors.",
+        "air_date": "1982-08-11",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473370,
+        "name": "London's Burning",
+        "overview": "Lazlo, as Thomas Farriner, has a mob on his heels when his baker's shop begins the Great Fire of London. Belor appears as a countess with magical powers known to the Lord Mayor himself.",
+        "air_date": "1982-08-18",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473366,
+        "name": "The Phantom of the Opera",
+        "overview": "Phil and Lazlo, now a ratcatcher, search the catacombs beneath the Paris Opera. Belor poses as a young girl abducted by the fabled Phantom of the Opera and finds the scarab hidden in an unlikely place.",
+        "air_date": "1982-08-25",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473368,
+        "name": "Xanadu",
+        "overview": "Phil arrives at the court of Kubla Khan in ancient China. Lazlo, as Marco Polo, struggles to regain the scarab, but is denied possession by a rebellion led by Khan's son, Aybars, with some aid from Belor.",
+        "air_date": "1982-09-01",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 473371,
+        "name": "Excalibur",
+        "overview": "Phil arrives in ancient Britain to find Lazlo in the guise of Merlin, the only one who knows the secret of Excalibur in the days when King Arthur's power is waning in the face of Belor's evil as Morgan Le Fay.",
+        "air_date": "1982-09-08",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0081877:1:1",
         "title": "Rothgo",
+        "released": "1981-05-13",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1981-05-13T00:00:00.000Z",
         "overview": "Phil, Helen and Terry enter a cavern where they meet Rothgo, a wizard who needs help against the witch Belor, who has stolen a magical object called the Nidas. The children then enter the labyrinth of time and are hurled into the past.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/1/1/w780.jpg",
-        "moviedb_id": 473380
+        "runtime": 30
       },
       {
         "id": "tt0081877:1:2",
         "title": "The Circle",
+        "released": "1981-05-20",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1981-05-20T00:00:00.000Z",
         "overview": "The children arrive in neolithic Britain where they find Rothgo as a Druid Priest. Phil battles an evil dictator.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/1/2/w780.jpg",
-        "moviedb_id": 473379
+        "runtime": 30
       },
       {
         "id": "tt0081877:1:3",
         "title": "Robin",
+        "released": "1981-05-27",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1981-05-27T00:00:00.000Z",
         "overview": "The trio arrive in the caves beneath Nottingham where they battle the Sheriff of Nottingham and find Rothgo as a medieval magician.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/1/3/w780.jpg",
-        "moviedb_id": 473383
+        "runtime": 30
       },
       {
         "id": "tt0081877:1:4",
         "title": "Masrur",
+        "released": "1981-06-03",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1981-06-03T00:00:00.000Z",
         "overview": "The children find themselves in the caves beneath the palace of the Grand Vizar in the far east. Rothgo helps the children rescue the Vizar before Belor discovers their plans.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/1/4/w780.jpg",
-        "moviedb_id": 473384
+        "runtime": 30
       },
       {
         "id": "tt0081877:1:5",
         "title": "Conflict",
+        "released": "1981-06-10",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1981-06-10T00:00:00.000Z",
         "overview": "During the English Civil War, the children find Rothgo as a playwright while Belor is disguised as a housekeeper.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/1/5/w780.jpg",
-        "moviedb_id": 473382
+        "runtime": 30
       },
       {
         "id": "tt0081877:1:6",
         "title": "Revolution",
+        "released": "1981-06-17",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1981-06-17T00:00:00.000Z",
         "overview": "Arriving beneath Paris during the French Revolution, Rothgo is under the spell of Belor who seeks to prevent him from helping the children.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/1/6/w780.jpg",
-        "moviedb_id": 473385
+        "runtime": 30
       },
       {
         "id": "tt0081877:1:7",
         "title": "Minotaur",
+        "released": "1981-06-24",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1981-06-24T00:00:00.000Z",
         "overview": "After briefly returning home, the children are sent by Rothgo to the original Labyrinth on the island of Crete. There, the children must fight both a Minotaur and Belor.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/1/7/w780.jpg",
-        "moviedb_id": 473381
+        "runtime": 30
       },
       {
         "id": "tt0081877:2:1",
         "title": "The Calling",
+        "released": "1981-08-03",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1981-08-03T00:00:00.000Z",
         "overview": "Belor lives and she's out to destroy the Nidus. Once again, Rothgo needs the children's help to defeat Belor. This time, they go to Asgard.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/2/1/w780.jpg",
-        "moviedb_id": 473376
+        "runtime": 30
       },
       {
         "id": "tt0081877:2:2",
         "title": "Treason",
+        "released": "1981-08-10",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1981-08-10T00:00:00.000Z",
         "overview": "The Nidus has broken into five pieces, and the children must find them before Belor can. Their first stop gets them and Rothgo involved in the plot to assassinate King James I.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/2/2/w780.jpg",
-        "moviedb_id": 473378
+        "runtime": 30
       },
       {
         "id": "tt0081877:2:3",
         "title": "Alamo",
+        "released": "1981-08-17",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1981-08-17T00:00:00.000Z",
         "overview": "Having secured one part of the Nidus, the children find themselves in America. Rothgo, as a medicine man, has lost his memory and the children are taken in the besieged fort of Davy Crockett and Colonel Bowie where Belor is at work.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/2/3/w780.jpg",
-        "moviedb_id": 473377
+        "runtime": 30
       },
       {
         "id": "tt0081877:2:4",
         "title": "Cave of Diamonds",
+        "released": "1981-08-24",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1981-08-24T00:00:00.000Z",
         "overview": "With two parts of the Nidus already found, the children arrive in ancient India with all its mysticism and magic. Belor appears as the multi-armed goddess Khumbakarna to foil Rothgo as Prince Sagara, who is due to be married.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/2/4/w780.jpg",
-        "moviedb_id": 473375
+        "runtime": 30
       },
       {
         "id": "tt0081877:2:5",
         "title": "Shadrach",
+        "released": "1981-09-07",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1981-09-07T00:00:00.000Z",
         "overview": "Deep in the sewers of Victorian London, the children encounter an unusual sleuth, T.J. Shadrach, the victim of a spell by Belor to change his face to that of Rothgo as the detective tries to foil a theft of the crown jewels.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/2/5/w780.jpg",
-        "moviedb_id": 473374
+        "runtime": 30
       },
       {
         "id": "tt0081877:2:6",
         "title": "Siege",
+        "released": "1981-09-14",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1981-09-14T00:00:00.000Z",
         "overview": "Transported to the Great Siege of Malta in 1565, the children encounter Rothgo in another extraordinary disguise, that of Sir Hugo, an old knight who, with La Valette, tries to keep the Turks at bay.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/2/6/w780.jpg",
-        "moviedb_id": 473373
+        "runtime": 30
       },
       {
         "id": "tt0081877:2:7",
         "title": "Succession",
+        "released": "1981-09-21",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1981-09-21T00:00:00.000Z",
         "overview": "The children look for Rothgo in ancient Egypt at the time of Tutankhamun's burial, and seek a final desperate solution to Belor's evil powers. The children are accused of being grave robbers though and taken before Princess Mertaten.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/2/7/w780.jpg",
-        "moviedb_id": 473372
+        "runtime": 30
       },
       {
         "id": "tt0081877:3:1",
         "title": "Lazlo",
+        "released": "1982-07-28",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "1982-07-28T00:00:00.000Z",
         "overview": "Belor returns again and Phil is lured into Delta Time – an alternative history where fiction exists – by the unreliable magician Lazlo. Lazlo and Phil are soon dying of a disease, and the only hope rests in finding the scarabs.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/3/1/w780.jpg",
-        "moviedb_id": 473369
+        "runtime": 30
       },
       {
         "id": "tt0081877:3:2",
         "title": "Dr Jekyll and Mrs Hyde",
+        "released": "1982-08-04",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "1982-08-04T00:00:00.000Z",
         "overview": "Lazlo, as the incompetent chemist Dr Jekyll, plans to transform himself into the infamous Mr Hyde. Meanwhile, Belor—as Mrs Hyde—takes control of Victorian London's criminal underworld.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/3/2/w780.jpg",
-        "moviedb_id": 473367
+        "runtime": 30
       },
       {
         "id": "tt0081877:3:3",
         "title": "Eye of the Sun",
+        "released": "1982-08-11",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "1982-08-11T00:00:00.000Z",
         "overview": "Phil flies through time to find Lazlo as a seedy priest at the time of the Incas. They encounter Belor in the guise of an evil native princess in league with the Spanish Conquistadors.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/3/3/w780.jpg",
-        "moviedb_id": 473365
+        "runtime": 30
       },
       {
         "id": "tt0081877:3:4",
         "title": "London's Burning",
+        "released": "1982-08-18",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "1982-08-18T00:00:00.000Z",
         "overview": "Lazlo, as Thomas Farriner, has a mob on his heels when his baker's shop begins the Great Fire of London. Belor appears as a countess with magical powers known to the Lord Mayor himself.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/3/4/w780.jpg",
-        "moviedb_id": 473370
+        "runtime": 30
       },
       {
         "id": "tt0081877:3:5",
         "title": "The Phantom of the Opera",
+        "released": "1982-08-25",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "1982-08-25T00:00:00.000Z",
         "overview": "Phil and Lazlo, now a ratcatcher, search the catacombs beneath the Paris Opera. Belor poses as a young girl abducted by the fabled Phantom of the Opera and finds the scarab hidden in an unlikely place.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/3/5/w780.jpg",
-        "moviedb_id": 473366
+        "runtime": 30
       },
       {
         "id": "tt0081877:3:6",
         "title": "Xanadu",
+        "released": "1982-09-01",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "1982-09-01T00:00:00.000Z",
         "overview": "Phil arrives at the court of Kubla Khan in ancient China. Lazlo, as Marco Polo, struggles to regain the scarab, but is denied possession by a rebellion led by Khan's son, Aybars, with some aid from Belor.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/3/6/w780.jpg",
-        "moviedb_id": 473368
+        "runtime": 30
       },
       {
         "id": "tt0081877:3:7",
         "title": "Excalibur",
+        "released": "1982-09-08",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "1982-09-08T00:00:00.000Z",
         "overview": "Phil arrives in ancient Britain to find Lazlo in the guise of Merlin, the only one who knows the secret of Excalibur in the days when King Arthur's power is waning in the face of Belor's evil as Morgan Le Fay.",
-        "thumbnail": "https://episodes.metahub.space/tt0081877/3/7/w780.jpg",
-        "moviedb_id": 473371
+        "runtime": 30
       }
     ]
   }

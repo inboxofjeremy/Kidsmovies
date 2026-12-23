@@ -15,162 +15,485 @@
     "imdb": "tt0281477",
     "tmdb_id": "13429",
     "tvdb_id": "81469",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1981-02-10",
+        "episode_count": 8,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1981-11-19",
+        "episode_count": 5,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 8152610,
+        "name": "Pigeon Street Theme",
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152612,
+        "name": "Bob's Pigeons",
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152614,
+        "name": "Reg The Sweeper (a.k.a. \"Dancing\")",
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 3,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152616,
+        "name": "Hugo's Theme",
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 4,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152617,
+        "name": "Jupiter and Baskerville (a.k.a. \"High and Low\")",
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 5,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152619,
+        "name": "Long Distance Clara",
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 6,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152620,
+        "name": "Macadoo's Song",
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 7,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152622,
+        "name": "Molly and Polly",
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 8,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152623,
+        "name": "Snake Escape",
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 9,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152636,
+        "name": "Glass Onion Music Video",
+        "overview": "The music video for Glass Onion's song \"Don't Be Afraid\", which features a host of old children's TV cartoon characters, including some from Pigeon Street. Included as part of the bonus content on the official Pigeon Street DVD.",
+        "air_date": "2014-08-25",
+        "season_number": 0,
+        "episode_number": 10,
+        "runtime": 6,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498480,
+        "name": "All In A Day’s Work",
+        "overview": "William the Window Cleaner has a busy day when the lift of Skyrise Court breaks down, but Reg, Clara, Hugo, Mr Jupiter and everybody else in Pigeon Street lend a helping hand.",
+        "air_date": "1981-02-10",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498481,
+        "name": "A Light in the Sky",
+        "overview": "Gerald spotted a weird light in the sky, and nobody could work out what it was. Mr Jupiter lived at the top of a block of flats, and everyone went up there to look at the light. As the light would appear to one side of the building, everyone would rush that way, but then it disappeared and then came back on the other side everyone dashed that way.",
+        "air_date": "1981-02-17",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498482,
+        "name": "Pigeon at Sea",
+        "overview": "Reg and Gerald finds a pigeon that must be rescued from drowning after trying to swim with the ducks. They take it to Macadoo, who suggests that Mr. Baskerville might be able to talk sense to it. Mr Baskerville succeeds partly - the pigeon no longer thinks it is a duck, it decides to be a seagull instead. Bob, however, gets Clara to take the pigeon to the ocean. After attempting to catch fish in the rough sea, the bird is finally content to be a pigeon.",
+        "air_date": "1981-02-24",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498472,
+        "name": "Can I Have My Ball Back?",
+        "overview": "Gerald gets a football for his birthday. Reg, Mr Jupiter, Mr Baskerville and Watson join him for a game on the green, but a long kick by Gerald leads to trouble.",
+        "air_date": "1981-03-03",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498471,
+        "name": "Noisy Neighbours",
+        "overview": "The noise Daisy makes gets on the nerves of her neighbour Rose. Rose's noise annoys Daisy too, but then they find out how to use the thin wall between them.",
+        "air_date": "1981-03-10",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498473,
+        "name": "Pigeon Post",
+        "overview": "Bob has trained his pigeons to fly back to him no matter how far they go. Clara, the lorry driver, finds that they are the only way of sending a very important message.",
+        "air_date": "1981-03-17",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498474,
+        "name": "A Cold Day",
+        "overview": "Everybody in Pigeon Street has a cold, until Hugo the cook stumbles upon a cure.",
+        "air_date": "1981-03-24",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498475,
+        "name": "Somewhere to Eat",
+        "overview": "When it's lunchtime in Pigeon Street most people make do with sandwiches. Hugo and Betty plan how everybody could meet up and eat lunch together, but it's not as easy as looks.",
+        "air_date": "1981-03-31",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498476,
+        "name": "Down with the Car Park",
+        "overview": "Jim, Gerald and the twins discover that Mr Clark of the council has plans to build a garage on their playground. The only answer is to protest, but it proves very expensive.",
+        "air_date": "1981-11-19",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498483,
+        "name": "The Flood",
+        "overview": "Pigeon Street gets entirely flooded. All the characters have to take refuge in Skyrise Court and Watson gets very scared of the water continualy rising.",
+        "air_date": "1981-11-26",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498477,
+        "name": "Time for a Hobby",
+        "overview": "Everybody in Pigeon Street seems to be taking up a hobby, but when Gerald decides to play the saxophone, he has to find somewhere to practise where there's nobody to disturb.",
+        "air_date": "1981-12-03",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498478,
+        "name": "Springtime for Hugo",
+        "overview": "Hugo has to lose weight and Dr Glossop advises him to go jogging with him. But jogging is not the right sort of exercise for Hugo. What is? Clara comes up with the answer.",
+        "air_date": "1981-12-10",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498479,
+        "name": "Getting Away",
+        "overview": "Everybody in Pigeon Street is going on holiday. Mr Macadoo wants to go too, and Gerald and Mr Baskerville look after his pet shop while he's away.",
+        "air_date": "1981-12-17",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 15,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
-        "name": "All in a Day's Work",
-        "season": 1,
-        "number": 1,
-        "firstAired": "1981-02-10T00:00:00.000Z",
-        "rating": "0",
+        "id": "tt0281477:0:1",
+        "title": "Pigeon Street Theme",
+        "season": 0,
+        "episode": 1,
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "runtime": 2
+      },
+      {
+        "id": "tt0281477:0:2",
+        "title": "Bob's Pigeons",
+        "season": 0,
+        "episode": 2,
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "runtime": 1
+      },
+      {
+        "id": "tt0281477:0:3",
+        "title": "Reg The Sweeper (a.k.a. \"Dancing\")",
+        "season": 0,
+        "episode": 3,
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "runtime": 1
+      },
+      {
+        "id": "tt0281477:0:4",
+        "title": "Hugo's Theme",
+        "season": 0,
+        "episode": 4,
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "runtime": 1
+      },
+      {
+        "id": "tt0281477:0:5",
+        "title": "Jupiter and Baskerville (a.k.a. \"High and Low\")",
+        "season": 0,
+        "episode": 5,
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "runtime": 1
+      },
+      {
+        "id": "tt0281477:0:6",
+        "title": "Long Distance Clara",
+        "season": 0,
+        "episode": 6,
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "runtime": 2
+      },
+      {
+        "id": "tt0281477:0:7",
+        "title": "Macadoo's Song",
+        "season": 0,
+        "episode": 7,
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "runtime": 2
+      },
+      {
+        "id": "tt0281477:0:8",
+        "title": "Molly and Polly",
+        "season": 0,
+        "episode": 8,
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "runtime": 1
+      },
+      {
+        "id": "tt0281477:0:9",
+        "title": "Snake Escape",
+        "season": 0,
+        "episode": 9,
+        "overview": "Included as part of the bonus content on the official Pigeon Street DVD.",
+        "runtime": 1
+      },
+      {
+        "id": "tt0281477:0:10",
+        "title": "Glass Onion Music Video",
+        "released": "2014-08-25",
+        "season": 0,
+        "episode": 10,
+        "overview": "The music video for Glass Onion's song \"Don't Be Afraid\", which features a host of old children's TV cartoon characters, including some from Pigeon Street. Included as part of the bonus content on the official Pigeon Street DVD.",
+        "runtime": 6
+      },
+      {
         "id": "tt0281477:1:1",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/1/1/w780.jpg",
-        "released": "1981-02-10T00:00:00.000Z",
-        "episode": 1
+        "title": "All In A Day’s Work",
+        "released": "1981-02-10",
+        "season": 1,
+        "episode": 1,
+        "overview": "William the Window Cleaner has a busy day when the lift of Skyrise Court breaks down, but Reg, Clara, Hugo, Mr Jupiter and everybody else in Pigeon Street lend a helping hand.",
+        "runtime": 15
       },
       {
-        "name": "A Light in the Sky",
-        "season": 1,
-        "number": 2,
-        "firstAired": "1981-02-17T00:00:00.000Z",
-        "rating": "0",
         "id": "tt0281477:1:2",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/1/2/w780.jpg",
-        "released": "1981-02-17T00:00:00.000Z",
-        "episode": 2
+        "title": "A Light in the Sky",
+        "released": "1981-02-17",
+        "season": 1,
+        "episode": 2,
+        "overview": "Gerald spotted a weird light in the sky, and nobody could work out what it was. Mr Jupiter lived at the top of a block of flats, and everyone went up there to look at the light. As the light would appear to one side of the building, everyone would rush that way, but then it disappeared and then came back on the other side everyone dashed that way.",
+        "runtime": 15
       },
       {
-        "name": "Pigeon at Sea",
-        "season": 1,
-        "number": 3,
-        "firstAired": "1981-02-24T00:00:00.000Z",
-        "rating": "0",
         "id": "tt0281477:1:3",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/1/3/w780.jpg",
-        "released": "1981-02-24T00:00:00.000Z",
-        "episode": 3
+        "title": "Pigeon at Sea",
+        "released": "1981-02-24",
+        "season": 1,
+        "episode": 3,
+        "overview": "Reg and Gerald finds a pigeon that must be rescued from drowning after trying to swim with the ducks. They take it to Macadoo, who suggests that Mr. Baskerville might be able to talk sense to it. Mr Baskerville succeeds partly - the pigeon no longer thinks it is a duck, it decides to be a seagull instead. Bob, however, gets Clara to take the pigeon to the ocean. After attempting to catch fish in the rough sea, the bird is finally content to be a pigeon.",
+        "runtime": 15
       },
       {
-        "name": "Can I Have My Ball Back?",
-        "season": 1,
-        "number": 4,
-        "firstAired": "1981-03-03T00:00:00.000Z",
-        "rating": "0",
         "id": "tt0281477:1:4",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/1/4/w780.jpg",
-        "released": "1981-03-03T00:00:00.000Z",
-        "episode": 4
+        "title": "Can I Have My Ball Back?",
+        "released": "1981-03-03",
+        "season": 1,
+        "episode": 4,
+        "overview": "Gerald gets a football for his birthday. Reg, Mr Jupiter, Mr Baskerville and Watson join him for a game on the green, but a long kick by Gerald leads to trouble.",
+        "runtime": 15
       },
       {
-        "name": "Noisy Neighbours",
-        "season": 1,
-        "number": 5,
-        "firstAired": "1981-03-10T00:00:00.000Z",
-        "rating": "0",
         "id": "tt0281477:1:5",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/1/5/w780.jpg",
-        "released": "1981-03-10T00:00:00.000Z",
-        "episode": 5
+        "title": "Noisy Neighbours",
+        "released": "1981-03-10",
+        "season": 1,
+        "episode": 5,
+        "overview": "The noise Daisy makes gets on the nerves of her neighbour Rose. Rose's noise annoys Daisy too, but then they find out how to use the thin wall between them.",
+        "runtime": 15
       },
       {
-        "name": "Pigeon Post",
-        "season": 1,
-        "number": 6,
-        "firstAired": "1981-03-17T00:00:00.000Z",
-        "rating": "0",
         "id": "tt0281477:1:6",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/1/6/w780.jpg",
-        "released": "1981-03-17T00:00:00.000Z",
-        "episode": 6
+        "title": "Pigeon Post",
+        "released": "1981-03-17",
+        "season": 1,
+        "episode": 6,
+        "overview": "Bob has trained his pigeons to fly back to him no matter how far they go. Clara, the lorry driver, finds that they are the only way of sending a very important message.",
+        "runtime": 15
       },
       {
-        "name": "A Cold Day",
-        "season": 1,
-        "number": 7,
-        "firstAired": "1981-03-24T00:00:00.000Z",
-        "rating": "0",
         "id": "tt0281477:1:7",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/1/7/w780.jpg",
-        "released": "1981-03-24T00:00:00.000Z",
-        "episode": 7
-      },
-      {
-        "name": "Somewhere to Eat",
+        "title": "A Cold Day",
+        "released": "1981-03-24",
         "season": 1,
-        "number": 8,
-        "firstAired": "1981-03-31T00:00:00.000Z",
-        "rating": "0",
+        "episode": 7,
+        "overview": "Everybody in Pigeon Street has a cold, until Hugo the cook stumbles upon a cure.",
+        "runtime": 15
+      },
+      {
         "id": "tt0281477:1:8",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/1/8/w780.jpg",
-        "released": "1981-03-31T00:00:00.000Z",
-        "episode": 8
+        "title": "Somewhere to Eat",
+        "released": "1981-03-31",
+        "season": 1,
+        "episode": 8,
+        "overview": "When it's lunchtime in Pigeon Street most people make do with sandwiches. Hugo and Betty plan how everybody could meet up and eat lunch together, but it's not as easy as looks.",
+        "runtime": 15
       },
       {
-        "name": "Down with the Car Park",
-        "season": 2,
-        "number": 1,
-        "firstAired": "1981-11-19T00:00:00.000Z",
-        "rating": "0",
         "id": "tt0281477:2:1",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/2/1/w780.jpg",
-        "released": "1981-11-19T00:00:00.000Z",
-        "episode": 1
+        "title": "Down with the Car Park",
+        "released": "1981-11-19",
+        "season": 2,
+        "episode": 1,
+        "overview": "Jim, Gerald and the twins discover that Mr Clark of the council has plans to build a garage on their playground. The only answer is to protest, but it proves very expensive.",
+        "runtime": 15
       },
       {
-        "name": "The Flood",
-        "season": 2,
-        "number": 2,
-        "firstAired": "1981-11-26T00:00:00.000Z",
-        "rating": "0",
         "id": "tt0281477:2:2",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/2/2/w780.jpg",
-        "released": "1981-11-26T00:00:00.000Z",
-        "episode": 2
+        "title": "The Flood",
+        "released": "1981-11-26",
+        "season": 2,
+        "episode": 2,
+        "overview": "Pigeon Street gets entirely flooded. All the characters have to take refuge in Skyrise Court and Watson gets very scared of the water continualy rising.",
+        "runtime": 15
       },
       {
-        "name": "Hobbies",
-        "season": 2,
-        "number": 3,
-        "firstAired": "1981-12-03T00:00:00.000Z",
-        "rating": "0",
         "id": "tt0281477:2:3",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/2/3/w780.jpg",
-        "released": "1981-12-03T00:00:00.000Z",
-        "episode": 3
+        "title": "Time for a Hobby",
+        "released": "1981-12-03",
+        "season": 2,
+        "episode": 3,
+        "overview": "Everybody in Pigeon Street seems to be taking up a hobby, but when Gerald decides to play the saxophone, he has to find somewhere to practise where there's nobody to disturb.",
+        "runtime": 15
       },
       {
-        "name": "Springtime for Hugo",
-        "season": 2,
-        "number": 4,
-        "firstAired": "1981-12-10T00:00:00.000Z",
-        "rating": "0",
         "id": "tt0281477:2:4",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/2/4/w780.jpg",
-        "released": "1981-12-10T00:00:00.000Z",
-        "episode": 4
+        "title": "Springtime for Hugo",
+        "released": "1981-12-10",
+        "season": 2,
+        "episode": 4,
+        "overview": "Hugo has to lose weight and Dr Glossop advises him to go jogging with him. But jogging is not the right sort of exercise for Hugo. What is? Clara comes up with the answer.",
+        "runtime": 15
       },
       {
-        "name": "Getting Away",
-        "season": 2,
-        "number": 5,
-        "firstAired": "1981-12-17T00:00:00.000Z",
-        "rating": "0",
         "id": "tt0281477:2:5",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0281477/2/5/w780.jpg",
-        "released": "1981-12-17T00:00:00.000Z",
-        "episode": 5
+        "title": "Getting Away",
+        "released": "1981-12-17",
+        "season": 2,
+        "episode": 5,
+        "overview": "Everybody in Pigeon Street is going on holiday. Mr Macadoo wants to go too, and Gerald and Mr Baskerville look after his pet shop while he's away.",
+        "runtime": 15
       }
     ]
   }

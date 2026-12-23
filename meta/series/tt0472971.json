@@ -18,50 +18,98 @@
     "imdb": "tt0472971",
     "tmdb_id": "1607",
     "tvdb_id": "267084",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1999-12-20",
+        "episode_count": 4,
+        "poster_path": "/1KLl7fz9EY2P7wfUf0NiWZqUUbl.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1189739,
+        "name": "LacMac Napping",
+        "overview": "",
+        "air_date": "1999-12-20",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": "/ppiqVHpeQWbhXDZPZR7zaHvBJxJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1189740,
+        "name": "No Parking",
+        "overview": "",
+        "air_date": "1999-12-27",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/621OAQTjffxWSU9EjNNhAm0JMtd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1189741,
+        "name": "High Anxiety",
+        "overview": "",
+        "air_date": "2000-01-03",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": "/6SqqzuWeENSR48O4DozlCHgWno.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1189742,
+        "name": "Big Date",
+        "overview": "",
+        "air_date": "2000-01-10",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": "/r8Z55z9wwlioxsABzL2ibMZSvPh.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0472971:1:1",
         "title": "LacMac Napping",
+        "released": "1999-12-20",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1999-12-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0472971/1/1/w780.jpg",
-        "moviedb_id": 1189739
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ppiqVHpeQWbhXDZPZR7zaHvBJxJ.jpg",
+        "runtime": 12
       },
       {
         "id": "tt0472971:1:2",
         "title": "No Parking",
+        "released": "1999-12-27",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1999-12-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0472971/1/2/w780.jpg",
-        "moviedb_id": 1189740
+        "thumbnail": "https://image.tmdb.org/t/p/w500/621OAQTjffxWSU9EjNNhAm0JMtd.jpg",
+        "runtime": 11
       },
       {
         "id": "tt0472971:1:3",
         "title": "High Anxiety",
+        "released": "2000-01-03",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2000-01-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0472971/1/3/w780.jpg",
-        "moviedb_id": 1189741
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6SqqzuWeENSR48O4DozlCHgWno.jpg",
+        "runtime": 12
       },
       {
         "id": "tt0472971:1:4",
         "title": "Big Date",
+        "released": "2000-01-10",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2000-01-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0472971/1/4/w780.jpg",
-        "moviedb_id": 1189742
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r8Z55z9wwlioxsABzL2ibMZSvPh.jpg",
+        "runtime": 12
       }
     ]
   }

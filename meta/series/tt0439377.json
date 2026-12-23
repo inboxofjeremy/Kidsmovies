@@ -16,479 +16,851 @@
     "imdb": "tt0439377",
     "tmdb_id": "11850",
     "tvdb_id": "286804",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1999-02-01",
+        "episode_count": 25,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2000-01-03",
+        "episode_count": 18,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3103808,
+        "name": "Loud, Soft, Shake",
+        "overview": "",
+        "air_date": "1999-02-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/mv1uZ0IgWXiTGLjwve7LSGB5hgX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3103809,
+        "name": "Light, Dark, Bubble",
+        "overview": "Topics include \"Light, \"Dark\" and \"Bubble.\"",
+        "air_date": "1999-02-08",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103810,
+        "name": "Near, Far, Swing",
+        "overview": "",
+        "air_date": "1999-02-15",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103811,
+        "name": "Slippery, Sticky, Mirror",
+        "overview": "Topics include \"Slippery, \"Sticky\" and \"Mirror.\"",
+        "air_date": "1999-02-22",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103812,
+        "name": "Above, Below, Cover",
+        "overview": "",
+        "air_date": "1999-03-01",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103813,
+        "name": "Front, Back, Side",
+        "overview": "",
+        "air_date": "1999-03-08",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103814,
+        "name": "Swing, Cover, Shake",
+        "overview": "Topics include \"Swing, \"Cover\" and \"Shake.\"",
+        "air_date": "1999-03-15",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103815,
+        "name": "Rough, Smooth, Picture",
+        "overview": "Topics include \"Rough,\" \"Smooth\" and \"Picture.\"",
+        "air_date": "1999-03-22",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103816,
+        "name": "Open, Close, Ring",
+        "overview": "",
+        "air_date": "1999-03-29",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103817,
+        "name": "Bubble, Picture, Mirror",
+        "overview": "",
+        "air_date": "1999-04-05",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103818,
+        "name": "Thick, Thin, Twist",
+        "overview": "",
+        "air_date": "1999-04-12",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103819,
+        "name": "First, Last, Step",
+        "overview": "",
+        "air_date": "1999-04-19",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103820,
+        "name": "Ring, Twist, Step",
+        "overview": "",
+        "air_date": "1999-04-26",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103821,
+        "name": "Empty, Full, Pop",
+        "overview": "",
+        "air_date": "1999-05-03",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103822,
+        "name": "Same, Different, Beat",
+        "overview": "",
+        "air_date": "1999-05-10",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103823,
+        "name": "Fast, Slow, Spin",
+        "overview": "",
+        "air_date": "1999-05-17",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103824,
+        "name": "Long, Short, Roll",
+        "overview": "",
+        "air_date": "1999-05-24",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103825,
+        "name": "Character Show – Bob the Ball",
+        "overview": "\"The Bob Show.\"",
+        "air_date": "1999-05-31",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103826,
+        "name": "Roll, Spin, Pop",
+        "overview": "",
+        "air_date": "1999-06-07",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103827,
+        "name": "Warm, Cool, Heart",
+        "overview": "",
+        "air_date": "1999-06-14",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103828,
+        "name": "Character Show – Plush",
+        "overview": "",
+        "air_date": "1999-06-21",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103829,
+        "name": "Still, Move, Train",
+        "overview": "",
+        "air_date": "1999-06-28",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103830,
+        "name": "Spring, Fall, Turn",
+        "overview": "",
+        "air_date": "1999-07-05",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103831,
+        "name": "High, Low, Stretch",
+        "overview": "Topics include \"High,\" \"Low\" and \"Stretch.\"",
+        "air_date": "1999-07-12",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103832,
+        "name": "Side, Stretch, Turn",
+        "overview": "",
+        "air_date": "1999-07-19",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103833,
+        "name": "Top, Bottom, Jump",
+        "overview": "",
+        "air_date": "2000-01-03",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103834,
+        "name": "Over, Under, Balance",
+        "overview": "",
+        "air_date": "2000-01-10",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103835,
+        "name": "Drop, Lift, Flat",
+        "overview": "",
+        "air_date": "2000-01-17",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103836,
+        "name": "Tight, Loose, Squeeze",
+        "overview": "Topics include \"Tight,\" \"Loose\" and \"Squeeze.\"",
+        "air_date": "2000-01-24",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103837,
+        "name": "Hit, Miss, Bump",
+        "overview": "",
+        "air_date": "2000-01-31",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103838,
+        "name": "Work, Play, Skip",
+        "overview": "",
+        "air_date": "2000-02-07",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103839,
+        "name": "Hard, Easy, Change",
+        "overview": "",
+        "air_date": "2000-02-14",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103840,
+        "name": "New, Old, Dance",
+        "overview": "",
+        "air_date": "2000-02-21",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103841,
+        "name": "Lead, Follow, Act",
+        "overview": "",
+        "air_date": "2000-02-28",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103842,
+        "name": "Win, Lose, Tie",
+        "overview": "",
+        "air_date": "2000-03-06",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103843,
+        "name": "Push, Pull, Rock",
+        "overview": "",
+        "air_date": "2000-03-13",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103844,
+        "name": "A Little Curious About Life",
+        "overview": "",
+        "air_date": "2000-03-20",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103845,
+        "name": "Jump, Flat, Squeeze",
+        "overview": "",
+        "air_date": "2000-03-27",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103846,
+        "name": "Hard, Work, Bump",
+        "overview": "",
+        "air_date": "2000-04-03",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103847,
+        "name": "Character Show – Mop",
+        "overview": "",
+        "air_date": "2000-04-10",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103848,
+        "name": "Balance, Skip, Rock",
+        "overview": "",
+        "air_date": "2000-04-17",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103849,
+        "name": "Push, Over, Top",
+        "overview": "",
+        "air_date": "2000-04-24",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3103850,
+        "name": "Drop, Loose, Change",
+        "overview": "",
+        "air_date": "2000-05-01",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0439377:1:1",
         "title": "Loud, Soft, Shake",
+        "released": "1999-02-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1999-02-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/1/w780.jpg",
-        "moviedb_id": 3103808
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mv1uZ0IgWXiTGLjwve7LSGB5hgX.jpg",
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:2",
         "title": "Light, Dark, Bubble",
+        "released": "1999-02-08",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1999-02-08T00:00:00.000Z",
         "overview": "Topics include \"Light, \"Dark\" and \"Bubble.\"",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/2/w780.jpg",
-        "moviedb_id": 3103809
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:3",
         "title": "Near, Far, Swing",
+        "released": "1999-02-15",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1999-02-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/3/w780.jpg",
-        "moviedb_id": 3103810
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:4",
         "title": "Slippery, Sticky, Mirror",
+        "released": "1999-02-22",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1999-02-22T00:00:00.000Z",
         "overview": "Topics include \"Slippery, \"Sticky\" and \"Mirror.\"",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/4/w780.jpg",
-        "moviedb_id": 3103811
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:5",
         "title": "Above, Below, Cover",
+        "released": "1999-03-01",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1999-03-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/5/w780.jpg",
-        "moviedb_id": 3103812
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:6",
         "title": "Front, Back, Side",
+        "released": "1999-03-08",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1999-03-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/6/w780.jpg",
-        "moviedb_id": 3103813
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:7",
         "title": "Swing, Cover, Shake",
+        "released": "1999-03-15",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1999-03-15T00:00:00.000Z",
         "overview": "Topics include \"Swing, \"Cover\" and \"Shake.\"",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/7/w780.jpg",
-        "moviedb_id": 3103814
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:8",
         "title": "Rough, Smooth, Picture",
+        "released": "1999-03-22",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1999-03-22T00:00:00.000Z",
         "overview": "Topics include \"Rough,\" \"Smooth\" and \"Picture.\"",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/8/w780.jpg",
-        "moviedb_id": 3103815
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:9",
         "title": "Open, Close, Ring",
+        "released": "1999-03-29",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1999-03-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/9/w780.jpg",
-        "moviedb_id": 3103816
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:10",
         "title": "Bubble, Picture, Mirror",
+        "released": "1999-04-05",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1999-04-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/10/w780.jpg",
-        "moviedb_id": 3103817
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:11",
         "title": "Thick, Thin, Twist",
+        "released": "1999-04-12",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1999-04-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/11/w780.jpg",
-        "moviedb_id": 3103818
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:12",
         "title": "First, Last, Step",
+        "released": "1999-04-19",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1999-04-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/12/w780.jpg",
-        "moviedb_id": 3103819
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:13",
         "title": "Ring, Twist, Step",
+        "released": "1999-04-26",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1999-04-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/13/w780.jpg",
-        "moviedb_id": 3103820
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:14",
         "title": "Empty, Full, Pop",
+        "released": "1999-05-03",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1999-05-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/14/w780.jpg",
-        "moviedb_id": 3103821
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:15",
         "title": "Same, Different, Beat",
+        "released": "1999-05-10",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1999-05-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/15/w780.jpg",
-        "moviedb_id": 3103822
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:16",
         "title": "Fast, Slow, Spin",
+        "released": "1999-05-17",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1999-05-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/16/w780.jpg",
-        "moviedb_id": 3103823
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:17",
         "title": "Long, Short, Roll",
+        "released": "1999-05-24",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1999-05-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/17/w780.jpg",
-        "moviedb_id": 3103824
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:18",
         "title": "Character Show – Bob the Ball",
+        "released": "1999-05-31",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "1999-05-31T00:00:00.000Z",
         "overview": "\"The Bob Show.\"",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/18/w780.jpg",
-        "moviedb_id": 3103825
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:19",
         "title": "Roll, Spin, Pop",
+        "released": "1999-06-07",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "1999-06-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/19/w780.jpg",
-        "moviedb_id": 3103826
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:20",
         "title": "Warm, Cool, Heart",
+        "released": "1999-06-14",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "1999-06-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/20/w780.jpg",
-        "moviedb_id": 3103827
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:21",
         "title": "Character Show – Plush",
+        "released": "1999-06-21",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "1999-06-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/21/w780.jpg",
-        "moviedb_id": 3103828
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:22",
         "title": "Still, Move, Train",
+        "released": "1999-06-28",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "1999-06-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/22/w780.jpg",
-        "moviedb_id": 3103829
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:23",
         "title": "Spring, Fall, Turn",
+        "released": "1999-07-05",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "1999-07-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/23/w780.jpg",
-        "moviedb_id": 3103830
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:24",
         "title": "High, Low, Stretch",
+        "released": "1999-07-12",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "1999-07-12T00:00:00.000Z",
         "overview": "Topics include \"High,\" \"Low\" and \"Stretch.\"",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/24/w780.jpg",
-        "moviedb_id": 3103831
+        "runtime": 23
       },
       {
         "id": "tt0439377:1:25",
         "title": "Side, Stretch, Turn",
+        "released": "1999-07-19",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "1999-07-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/1/25/w780.jpg",
-        "moviedb_id": 3103832
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:1",
         "title": "Top, Bottom, Jump",
+        "released": "2000-01-03",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2000-01-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/1/w780.jpg",
-        "moviedb_id": 3103833
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:2",
         "title": "Over, Under, Balance",
+        "released": "2000-01-10",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2000-01-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/2/w780.jpg",
-        "moviedb_id": 3103834
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:3",
         "title": "Drop, Lift, Flat",
+        "released": "2000-01-17",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2000-01-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/3/w780.jpg",
-        "moviedb_id": 3103835
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:4",
         "title": "Tight, Loose, Squeeze",
+        "released": "2000-01-24",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2000-01-24T00:00:00.000Z",
         "overview": "Topics include \"Tight,\" \"Loose\" and \"Squeeze.\"",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/4/w780.jpg",
-        "moviedb_id": 3103836
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:5",
         "title": "Hit, Miss, Bump",
+        "released": "2000-01-31",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2000-01-31T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/5/w780.jpg",
-        "moviedb_id": 3103837
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:6",
         "title": "Work, Play, Skip",
+        "released": "2000-02-07",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2000-02-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/6/w780.jpg",
-        "moviedb_id": 3103838
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:7",
         "title": "Hard, Easy, Change",
+        "released": "2000-02-14",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2000-02-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/7/w780.jpg",
-        "moviedb_id": 3103839
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:8",
         "title": "New, Old, Dance",
+        "released": "2000-02-21",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2000-02-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/8/w780.jpg",
-        "moviedb_id": 3103840
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:9",
         "title": "Lead, Follow, Act",
+        "released": "2000-02-28",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2000-02-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/9/w780.jpg",
-        "moviedb_id": 3103841
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:10",
         "title": "Win, Lose, Tie",
+        "released": "2000-03-06",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2000-03-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/10/w780.jpg",
-        "moviedb_id": 3103842
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:11",
         "title": "Push, Pull, Rock",
+        "released": "2000-03-13",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2000-03-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/11/w780.jpg",
-        "moviedb_id": 3103843
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:12",
         "title": "A Little Curious About Life",
+        "released": "2000-03-20",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2000-03-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/12/w780.jpg",
-        "moviedb_id": 3103844
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:13",
         "title": "Jump, Flat, Squeeze",
+        "released": "2000-03-27",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2000-03-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/13/w780.jpg",
-        "moviedb_id": 3103845
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:14",
         "title": "Hard, Work, Bump",
+        "released": "2000-04-03",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2000-04-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/14/w780.jpg",
-        "moviedb_id": 3103846
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:15",
         "title": "Character Show – Mop",
+        "released": "2000-04-10",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2000-04-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/15/w780.jpg",
-        "moviedb_id": 3103847
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:16",
         "title": "Balance, Skip, Rock",
+        "released": "2000-04-17",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2000-04-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/16/w780.jpg",
-        "moviedb_id": 3103848
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:17",
         "title": "Push, Over, Top",
+        "released": "2000-04-24",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2000-04-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/17/w780.jpg",
-        "moviedb_id": 3103849
+        "runtime": 23
       },
       {
         "id": "tt0439377:2:18",
         "title": "Drop, Loose, Change",
+        "released": "2000-05-01",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2000-05-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0439377/2/18/w780.jpg",
-        "moviedb_id": 3103850
+        "runtime": 23
       }
     ]
   }

@@ -15,446 +15,829 @@
     "imdb": "tt10558660",
     "tmdb_id": "221230",
     "tvdb_id": "392893",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-09-09",
+        "episode_count": 16,
+        "poster_path": "/wGo6sGN47Is1EiCQ5hljrEahtUd.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2023-11-20",
+        "episode_count": 12,
+        "poster_path": "/jSLQocPG6IxeiXxOk8pX8M03iGF.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2024-10-21",
+        "episode_count": 12,
+        "poster_path": "/4nGex4DJ1jHs65RXnTlBaR6dNnP.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4260865,
+        "name": "Pancakes",
+        "overview": "Tiny Chef loses his confidence when he breaks his lucky spatula whilst making pancakes.",
+        "air_date": "2022-09-09",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6338102,
+        "name": "S'Mores",
+        "overview": "Tiny Chef prepares something new for a camping trip and, with the help of his friends, overcomes his fear of the dark.",
+        "air_date": "2022-09-09",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4302200,
+        "name": "Pizza",
+        "overview": "Tiny Chef makes pizza and learns that friendship is more important than toppings.",
+        "air_date": "2022-09-16",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6338103,
+        "name": "Bread",
+        "overview": "Tiny Chef is forced to think fast when he attempts to make bread and sees his dough rising too much.",
+        "air_date": "2022-09-16",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4302201,
+        "name": "Popcorn",
+        "overview": "Tiny Chef hosts movie night for friends and turns his tree stump into a popcorn machine to pop enough for everyone.",
+        "air_date": "2022-09-23",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6338104,
+        "name": "Banana Toast",
+        "overview": "Tiny Chef makes banana toast, but after squishing his perfect banana, has to create a new dish.",
+        "air_date": "2022-09-23",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4302203,
+        "name": "Freeze Pops",
+        "overview": "Tiny Chef makes ice pops but can't wait for them to freeze. In the process, he learns that patience is an important part of cooking.",
+        "air_date": "2022-09-30",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 6
+      },
+      {
+        "id": 6338105,
+        "name": "Lemonade",
+        "overview": "Tiny Chef makes pink lemonade and must convince Ruby that trying new things is fun.",
+        "air_date": "2022-09-30",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4302205,
+        "name": "Cranberry Cookies",
+        "overview": "Tiny Chef bakes cookies in order to welcome a ladybug who moves into the neighbourhood.",
+        "air_date": "2022-10-07",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6338106,
+        "name": "Snap Pea Stir-Fry",
+        "overview": "Tiny Chef makes snap pea stir-fry and learns that his friends are excellent kitchen helpers.",
+        "air_date": "2022-10-07",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4302206,
+        "name": "Apple Pie Crumble",
+        "overview": "Tiny Chef bakes apple pie for the contest, and after an accident, he must think fast to come up with a new entry.",
+        "air_date": "2022-10-14",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6338107,
+        "name": "Guacamole",
+        "overview": "Tiny Chef makes guacamole and learns to share when his friends want to help using a new kitchen tool.",
+        "air_date": "2022-10-14",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4302207,
+        "name": "Ants on a Log",
+        "overview": "Tiny Chef makes ants-on-a-log for a picnic and must solve the mystery of why the food is disappearing.",
+        "air_date": "2022-10-21",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6338108,
+        "name": "Quesadillas",
+        "overview": "Neither Tiny Chef nor his friends can get a jar of salsa open so that they can prepare quesadillas.",
+        "air_date": "2022-10-21",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4302208,
+        "name": "Mac and Cheese",
+        "overview": "Tiny Chef makes mac and cheese, but a leaky roof creates chaos in his tree stump kitchen",
+        "air_date": "2022-10-28",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6338101,
+        "name": "Potato Stew",
+        "overview": "Tiny Chef cooks pirate potato stew and uses a treasure map to find the special ingredient.",
+        "air_date": "2022-10-28",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4891933,
+        "name": "Fwendsgiving/Home Movie Night",
+        "overview": "\"Fwendsgiving\": On a snowy Friendsgiving, Tiny Chef worries he’ll celebrate alone after hearing all flights are canceled and learning the Stump Band is delayed.\n\n\"Home Movie Night\": Tiny Chef hosts a home movie night with friends, reliving favorite memories. He insists on saving the Golden Clip for last, despite everyone’s impatience.",
+        "air_date": "2023-11-20",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6338111,
+        "name": "Tiny Chef's Marvelous Mish Mesh Special",
+        "overview": "Tiny Chef and Olly celebrate Christmas, Hanukkah, and Kwanzaa in their festive Mish Mesh Special. When Santa’s call doesn’t come through, Olly helps cheer Chef up.",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5141908,
+        "name": "Donuts/Rainbow Salad",
+        "overview": "\"Donuts\": For Olly’s birthday, Tiny Chef secretly makes donuts, trying to stay quiet with help from Henry, Ruby, and friends.\n\n\"Rainbow Salad\": Tiny Chef and Olly babysit Jessica the Ladybug’s many kids and make a colorful rainbow salad until playful chaos breaks out.",
+        "air_date": "2024-04-08",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6338113,
+        "name": "Turon/Matzo Ball Soup",
+        "overview": "\"Matzo Ball Soup\": When Henry catches the “sneezles,” Tiny Chef and Olly make matzo ball soup. Soon Ruby and even Chef himself get sick, leaving Olly to finish alone.\n\n\"Turon\": Tiny Chef and Olly become fruit detectives to identify a giant mystery fruit and discover how to use it in a recipe.",
+        "air_date": "2024-04-10",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6340311,
+        "name": "Peanut Butter & Jelly/Potato Jackets",
+        "overview": "\"Peanut Butter & Jelly\": Tiny Chef races to make PB&J sandwiches before the Stump Band’s snack break ends, while Ruby and Henry keep them distracted.\n\n\"Potato Jackets\": It’s Potato Day, and Henry must pick his favorite potato dish. Tiny Chef experiments with recipes to jog his memory.",
+        "air_date": "2024-04-15",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6340312,
+        "name": "Granola Bars/Nachos",
+        "overview": "\"Granola Bars\": Tiny Chef and Olly compete in a granola bar cook-off with Morton judging. The secret ingredient: pecans.\n\n\"Nachos\": Bonzo wins a chance to cook with Tiny Chef after guessing “beans.” His bean obsession makes nacho-making hilariously messy.",
+        "air_date": "2024-04-18",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6340313,
+        "name": "Fruit Chews/Opera Cake",
+        "overview": "\"Fruit Chews\": During the annual Snail Race, Tiny Chef rushes to make fruit chews for Henry’s energy boost before the race ends.\n\n\"Opera Cake\": Ruby dreams of singing opera, while Tiny Chef bakes an opera cake amid noisy distractions from Olly’s stage construction.",
+        "air_date": "2024-04-22",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6340314,
+        "name": "Ice Cream/Pasta & Sauce",
+        "overview": "\"Ice Cream\": When they run out of vanilla ice cream, Tiny Chef uses a tricky old machine called Old Cranky to churn more.\n\n\"Pasta & Sauce\": Tiny Chef and Olly spin the “Wheel of Sauces” and must recreate Chef Bambino’s super-secret tomato sauce with a surprising twist ingredient.",
+        "air_date": "2024-04-24",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6340315,
+        "name": "Chips & Dip/Bee's Knees Tea",
+        "overview": "\"Chips & Dip\": Tiny Chef faces his fear of chopping onions while making onion dip to go with his Potato Chip of the Month.\n\n\"Bee’s Knees Tea\": Tiny Chef and Olly host a tea party for the queen bee, making bee’s knees tea until the hot weather causes trouble.",
+        "air_date": "2024-06-10",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6340316,
+        "name": "Dino Cake/Dumplings",
+        "overview": "\"Dino Cake\": Olly’s Dinosaur Club visits the stump, and Tiny Chef gets carried away making an elaborate dino cake inspired by her model, Sally.\n\n\"Dumplings\": After years of practice, Tiny Chef shows off his dumpling skills until Olly masters them too, shaking his confidence.",
+        "air_date": "2024-06-13",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6340317,
+        "name": "Avocado Sushi/Poi",
+        "overview": "\"Avocado Sushi\": Tiny Chef becomes obsessed with ripening the perfect avocado for sushi, delaying the rest of the meal.\n\n\"Poi\": Inspired by Auli’i Cravalho, Tiny Chef tries making poi but misses part of the instructions, leading to messy (and funny) results.",
+        "air_date": "2024-06-18",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6340318,
+        "name": "Ruby Tart/Smoothies",
+        "overview": "\"Ruby Stew\": For Ruby Day, Tiny Chef and Olly make ruby tarts but a few mishaps lead them to improvise with mango instead.\n\n\"Smoothies\": After chore day, Tiny Chef and Olly make smoothies outside but locked doors and no blender force them to get creative.",
+        "air_date": "2024-06-19",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5759108,
+        "name": "Tiny Chef's Spooky Stump Spectacular",
+        "overview": "",
+        "air_date": "2024-10-21",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5759109,
+        "name": "Fwendsgiving Feast/Blueberry Crumble",
+        "overview": "\"Fwendsgiving\": Chef tries to make a special dish for each friend coming to Fwendsgiving, but doing it all on time is a challenge.\n\n\"Blueberry Crumble\": In order for Olly to pick the first blueberry of the season, Chef and crew go to The Other Side of the Fence.",
+        "air_date": "2024-11-11",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/dY0Gjd5yLbKv2dAHGkw41LRZS8N.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5759110,
+        "name": "Blueberry Crumble",
+        "overview": "",
+        "air_date": "2024-11-11",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6192460,
+        "name": "Nopales Taco/Sloppy Joes",
+        "overview": "Accepting a knightly quest, Sir Chef sets out to turn a prickly pear cactus into Nopales. In addition, when Chef is gifted a brand new apron, he vows to keep it clean. But keeping clean isn't easy when sloppy joes are the dish of the day.",
+        "air_date": "2025-01-06",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6192461,
+        "name": "Noodle Bowls/Spicy Cauliflower Bites",
+        "overview": "Chef wants to host dinner and a show but struggles when he can't seem to get any of his magic tricks right. In addition, Chef aims to make an EXTREME snack for Henry's EXTREME cousin, but he accidentally makes his spicy cauliflower bites too spicy!",
+        "air_date": "2025-01-13",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6192465,
+        "name": "Celery & Hummus/Lettuce Wraps",
+        "overview": "Chef, Olly, Ruby and Henry compete in the annual Celeryjack Games. But Chef, who's used to winning, faces stiff competition this year. In addition, when Chef and Olly's lettuce goes missing, they become veggie detectives to try and solve the case.",
+        "air_date": "2025-01-20",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6192477,
+        "name": "Chili & Cornbread/Layer Cake",
+        "overview": "Chef entrusts Olly with his super-special cornbread pan. But things go terribly wrong when she dents it. In addition, Chef and Olly set out to make a cake that breaks the record for most layers ever, but quickly realize how hard it is.",
+        "air_date": "2025-01-27",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6192487,
+        "name": "Bean Cake/Elote",
+        "overview": "Chef and Olly promise Bonzo they'll make him a lookalike bean cake to celebrate Bean Day, but their lookalike practice cakes get in the way. In addition, Chef and Olly are planning a corn roast, but Ruby gets stuck at the top of a tall corn stalk.",
+        "air_date": "2025-02-03",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6192495,
+        "name": "Banana Bread/Starfruit Parfait",
+        "overview": "",
+        "air_date": "2025-03-03",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6192497,
+        "name": "Veggie Burgers and Secret Sauce/Ratatouille",
+        "overview": "",
+        "air_date": "2025-03-04",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6192498,
+        "name": "Cinnamon Buns/Souffle",
+        "overview": "",
+        "air_date": "2025-03-05",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6192499,
+        "name": "Baked Apples/Vegetable Stew",
+        "overview": "",
+        "air_date": "2025-03-06",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10558660:1:1",
         "title": "Pancakes",
+        "released": "2022-09-09",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-09-09T00:00:00.000Z",
         "overview": "Tiny Chef loses his confidence when he breaks his lucky spatula whilst making pancakes.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/1/w780.jpg",
-        "moviedb_id": 4260865
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:2",
         "title": "S'Mores",
+        "released": "2022-09-09",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-09-09T00:00:01.000Z",
         "overview": "Tiny Chef prepares something new for a camping trip and, with the help of his friends, overcomes his fear of the dark.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/2/w780.jpg",
-        "moviedb_id": 6338102
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:3",
         "title": "Pizza",
+        "released": "2022-09-16",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-09-16T00:00:00.000Z",
         "overview": "Tiny Chef makes pizza and learns that friendship is more important than toppings.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/3/w780.jpg",
-        "moviedb_id": 4302200
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:4",
         "title": "Bread",
+        "released": "2022-09-16",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-09-16T00:00:01.000Z",
         "overview": "Tiny Chef is forced to think fast when he attempts to make bread and sees his dough rising too much.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/4/w780.jpg",
-        "moviedb_id": 6338103
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:5",
         "title": "Popcorn",
+        "released": "2022-09-23",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-09-23T00:00:00.000Z",
         "overview": "Tiny Chef hosts movie night for friends and turns his tree stump into a popcorn machine to pop enough for everyone.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/5/w780.jpg",
-        "moviedb_id": 4302201
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:6",
         "title": "Banana Toast",
+        "released": "2022-09-23",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-09-23T00:00:01.000Z",
         "overview": "Tiny Chef makes banana toast, but after squishing his perfect banana, has to create a new dish.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/6/w780.jpg",
-        "moviedb_id": 6338104
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:7",
         "title": "Freeze Pops",
+        "released": "2022-09-30",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-09-30T00:00:00.000Z",
         "overview": "Tiny Chef makes ice pops but can't wait for them to freeze. In the process, he learns that patience is an important part of cooking.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/7/w780.jpg",
-        "moviedb_id": 4302203
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:8",
         "title": "Lemonade",
+        "released": "2022-09-30",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-09-30T00:00:01.000Z",
         "overview": "Tiny Chef makes pink lemonade and must convince Ruby that trying new things is fun.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/8/w780.jpg",
-        "moviedb_id": 6338105
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:9",
         "title": "Cranberry Cookies",
+        "released": "2022-10-07",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-10-07T00:00:00.000Z",
         "overview": "Tiny Chef bakes cookies in order to welcome a ladybug who moves into the neighbourhood.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/9/w780.jpg",
-        "moviedb_id": 4302205
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:10",
         "title": "Snap Pea Stir-Fry",
+        "released": "2022-10-07",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-10-07T00:00:01.000Z",
         "overview": "Tiny Chef makes snap pea stir-fry and learns that his friends are excellent kitchen helpers.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/10/w780.jpg",
-        "moviedb_id": 6338106
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:11",
         "title": "Apple Pie Crumble",
+        "released": "2022-10-14",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2022-10-14T00:00:00.000Z",
         "overview": "Tiny Chef bakes apple pie for the contest, and after an accident, he must think fast to come up with a new entry.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/11/w780.jpg",
-        "moviedb_id": 4302206
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:12",
         "title": "Guacamole",
+        "released": "2022-10-14",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2022-10-14T00:00:01.000Z",
         "overview": "Tiny Chef makes guacamole and learns to share when his friends want to help using a new kitchen tool.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/12/w780.jpg",
-        "moviedb_id": 6338107
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:13",
         "title": "Ants on a Log",
+        "released": "2022-10-21",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2022-10-21T00:00:00.000Z",
         "overview": "Tiny Chef makes ants-on-a-log for a picnic and must solve the mystery of why the food is disappearing.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/13/w780.jpg",
-        "moviedb_id": 4302207
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:14",
         "title": "Quesadillas",
+        "released": "2022-10-21",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2022-10-21T00:00:01.000Z",
         "overview": "Neither Tiny Chef nor his friends can get a jar of salsa open so that they can prepare quesadillas.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/14/w780.jpg",
-        "moviedb_id": 6338108
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:15",
         "title": "Mac and Cheese",
+        "released": "2022-10-28",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2022-10-28T00:00:00.000Z",
         "overview": "Tiny Chef makes mac and cheese, but a leaky roof creates chaos in his tree stump kitchen",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/15/w780.jpg",
-        "moviedb_id": 4302208
+        "runtime": 11
       },
       {
         "id": "tt10558660:1:16",
         "title": "Potato Stew",
+        "released": "2022-10-28",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2022-10-28T00:00:01.000Z",
         "overview": "Tiny Chef cooks pirate potato stew and uses a treasure map to find the special ingredient.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/1/16/w780.jpg",
-        "moviedb_id": 6338101
+        "runtime": 11
       },
       {
         "id": "tt10558660:2:1",
         "title": "Fwendsgiving/Home Movie Night",
+        "released": "2023-11-20",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-11-20T00:00:00.000Z",
         "overview": "\"Fwendsgiving\": On a snowy Friendsgiving, Tiny Chef worries he’ll celebrate alone after hearing all flights are canceled and learning the Stump Band is delayed.\n\n\"Home Movie Night\": Tiny Chef hosts a home movie night with friends, reliving favorite memories. He insists on saving the Golden Clip for last, despite everyone’s impatience.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/1/w780.jpg",
-        "moviedb_id": 4891933
+        "runtime": 22
       },
       {
         "id": "tt10558660:2:2",
         "title": "Tiny Chef's Marvelous Mish Mesh Special",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-12-04T00:00:00.000Z",
         "overview": "Tiny Chef and Olly celebrate Christmas, Hanukkah, and Kwanzaa in their festive Mish Mesh Special. When Santa’s call doesn’t come through, Olly helps cheer Chef up.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/2/w780.jpg",
-        "moviedb_id": 6338111
+        "runtime": 22
       },
       {
         "id": "tt10558660:2:3",
         "title": "Donuts/Rainbow Salad",
+        "released": "2024-04-08",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2024-04-08T00:00:00.000Z",
         "overview": "\"Donuts\": For Olly’s birthday, Tiny Chef secretly makes donuts, trying to stay quiet with help from Henry, Ruby, and friends.\n\n\"Rainbow Salad\": Tiny Chef and Olly babysit Jessica the Ladybug’s many kids and make a colorful rainbow salad until playful chaos breaks out.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/3/w780.jpg",
-        "moviedb_id": 5141908
+        "runtime": 22
       },
       {
         "id": "tt10558660:2:4",
         "title": "Turon/Matzo Ball Soup",
+        "released": "2024-04-10",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2024-04-10T00:00:00.000Z",
         "overview": "\"Matzo Ball Soup\": When Henry catches the “sneezles,” Tiny Chef and Olly make matzo ball soup. Soon Ruby and even Chef himself get sick, leaving Olly to finish alone.\n\n\"Turon\": Tiny Chef and Olly become fruit detectives to identify a giant mystery fruit and discover how to use it in a recipe.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/4/w780.jpg",
-        "moviedb_id": 6338113
+        "runtime": 22
       },
       {
         "id": "tt10558660:2:5",
         "title": "Peanut Butter & Jelly/Potato Jackets",
+        "released": "2024-04-15",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2024-04-15T00:00:00.000Z",
         "overview": "\"Peanut Butter & Jelly\": Tiny Chef races to make PB&J sandwiches before the Stump Band’s snack break ends, while Ruby and Henry keep them distracted.\n\n\"Potato Jackets\": It’s Potato Day, and Henry must pick his favorite potato dish. Tiny Chef experiments with recipes to jog his memory.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/5/w780.jpg",
-        "moviedb_id": 6340311
+        "runtime": 22
       },
       {
         "id": "tt10558660:2:6",
         "title": "Granola Bars/Nachos",
+        "released": "2024-04-18",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2024-04-18T00:00:00.000Z",
         "overview": "\"Granola Bars\": Tiny Chef and Olly compete in a granola bar cook-off with Morton judging. The secret ingredient: pecans.\n\n\"Nachos\": Bonzo wins a chance to cook with Tiny Chef after guessing “beans.” His bean obsession makes nacho-making hilariously messy.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/6/w780.jpg",
-        "moviedb_id": 6340312
+        "runtime": 22
       },
       {
         "id": "tt10558660:2:7",
         "title": "Fruit Chews/Opera Cake",
+        "released": "2024-04-22",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2024-04-22T00:00:00.000Z",
         "overview": "\"Fruit Chews\": During the annual Snail Race, Tiny Chef rushes to make fruit chews for Henry’s energy boost before the race ends.\n\n\"Opera Cake\": Ruby dreams of singing opera, while Tiny Chef bakes an opera cake amid noisy distractions from Olly’s stage construction.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/7/w780.jpg",
-        "moviedb_id": 6340313
+        "runtime": 22
       },
       {
         "id": "tt10558660:2:8",
         "title": "Ice Cream/Pasta & Sauce",
+        "released": "2024-04-24",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2024-04-24T00:00:00.000Z",
         "overview": "\"Ice Cream\": When they run out of vanilla ice cream, Tiny Chef uses a tricky old machine called Old Cranky to churn more.\n\n\"Pasta & Sauce\": Tiny Chef and Olly spin the “Wheel of Sauces” and must recreate Chef Bambino’s super-secret tomato sauce with a surprising twist ingredient.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/8/w780.jpg",
-        "moviedb_id": 6340314
+        "runtime": 22
       },
       {
         "id": "tt10558660:2:9",
         "title": "Chips & Dip/Bee's Knees Tea",
+        "released": "2024-06-10",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2024-06-10T00:00:00.000Z",
         "overview": "\"Chips & Dip\": Tiny Chef faces his fear of chopping onions while making onion dip to go with his Potato Chip of the Month.\n\n\"Bee’s Knees Tea\": Tiny Chef and Olly host a tea party for the queen bee, making bee’s knees tea until the hot weather causes trouble.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/9/w780.jpg",
-        "moviedb_id": 6340315
+        "runtime": 22
       },
       {
         "id": "tt10558660:2:10",
         "title": "Dino Cake/Dumplings",
+        "released": "2024-06-13",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2024-06-13T00:00:00.000Z",
         "overview": "\"Dino Cake\": Olly’s Dinosaur Club visits the stump, and Tiny Chef gets carried away making an elaborate dino cake inspired by her model, Sally.\n\n\"Dumplings\": After years of practice, Tiny Chef shows off his dumpling skills until Olly masters them too, shaking his confidence.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/10/w780.jpg",
-        "moviedb_id": 6340316
+        "runtime": 22
       },
       {
         "id": "tt10558660:2:11",
         "title": "Avocado Sushi/Poi",
+        "released": "2024-06-18",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2024-06-18T00:00:00.000Z",
         "overview": "\"Avocado Sushi\": Tiny Chef becomes obsessed with ripening the perfect avocado for sushi, delaying the rest of the meal.\n\n\"Poi\": Inspired by Auli’i Cravalho, Tiny Chef tries making poi but misses part of the instructions, leading to messy (and funny) results.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/11/w780.jpg",
-        "moviedb_id": 6340317
+        "runtime": 22
       },
       {
         "id": "tt10558660:2:12",
         "title": "Ruby Tart/Smoothies",
+        "released": "2024-06-19",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2024-06-19T00:00:00.000Z",
         "overview": "\"Ruby Stew\": For Ruby Day, Tiny Chef and Olly make ruby tarts but a few mishaps lead them to improvise with mango instead.\n\n\"Smoothies\": After chore day, Tiny Chef and Olly make smoothies outside but locked doors and no blender force them to get creative.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/2/12/w780.jpg",
-        "moviedb_id": 6340318
+        "runtime": 22
       },
       {
         "id": "tt10558660:3:1",
         "title": "Tiny Chef's Spooky Stump Spectacular",
+        "released": "2024-10-21",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2024-10-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/1/w780.jpg",
-        "moviedb_id": 5759108
+        "runtime": 23
       },
       {
         "id": "tt10558660:3:2",
         "title": "Fwendsgiving Feast/Blueberry Crumble",
+        "released": "2024-11-11",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2024-11-11T00:00:00.000Z",
         "overview": "\"Fwendsgiving\": Chef tries to make a special dish for each friend coming to Fwendsgiving, but doing it all on time is a challenge.\n\n\"Blueberry Crumble\": In order for Olly to pick the first blueberry of the season, Chef and crew go to The Other Side of the Fence.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/2/w780.jpg",
-        "moviedb_id": 5759109
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dY0Gjd5yLbKv2dAHGkw41LRZS8N.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10558660:3:3",
         "title": "Blueberry Crumble",
+        "released": "2024-11-11",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2024-11-11T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/3/w780.jpg",
-        "moviedb_id": 5759110
+        "runtime": 11
       },
       {
         "id": "tt10558660:3:4",
         "title": "Nopales Taco/Sloppy Joes",
+        "released": "2025-01-06",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2025-01-06T00:00:00.000Z",
         "overview": "Accepting a knightly quest, Sir Chef sets out to turn a prickly pear cactus into Nopales. In addition, when Chef is gifted a brand new apron, he vows to keep it clean. But keeping clean isn't easy when sloppy joes are the dish of the day.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/4/w780.jpg",
-        "moviedb_id": 6192460
+        "runtime": 22
       },
       {
         "id": "tt10558660:3:5",
         "title": "Noodle Bowls/Spicy Cauliflower Bites",
+        "released": "2025-01-13",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2025-01-13T00:00:00.000Z",
         "overview": "Chef wants to host dinner and a show but struggles when he can't seem to get any of his magic tricks right. In addition, Chef aims to make an EXTREME snack for Henry's EXTREME cousin, but he accidentally makes his spicy cauliflower bites too spicy!",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/5/w780.jpg",
-        "moviedb_id": 6192461
+        "runtime": 22
       },
       {
         "id": "tt10558660:3:6",
         "title": "Celery & Hummus/Lettuce Wraps",
+        "released": "2025-01-20",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2025-01-20T00:00:00.000Z",
         "overview": "Chef, Olly, Ruby and Henry compete in the annual Celeryjack Games. But Chef, who's used to winning, faces stiff competition this year. In addition, when Chef and Olly's lettuce goes missing, they become veggie detectives to try and solve the case.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/6/w780.jpg",
-        "moviedb_id": 6192465
+        "runtime": 22
       },
       {
         "id": "tt10558660:3:7",
         "title": "Chili & Cornbread/Layer Cake",
+        "released": "2025-01-27",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2025-01-27T00:00:00.000Z",
         "overview": "Chef entrusts Olly with his super-special cornbread pan. But things go terribly wrong when she dents it. In addition, Chef and Olly set out to make a cake that breaks the record for most layers ever, but quickly realize how hard it is.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/7/w780.jpg",
-        "moviedb_id": 6192477
+        "runtime": 22
       },
       {
         "id": "tt10558660:3:8",
         "title": "Bean Cake/Elote",
+        "released": "2025-02-03",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2025-02-03T00:00:00.000Z",
         "overview": "Chef and Olly promise Bonzo they'll make him a lookalike bean cake to celebrate Bean Day, but their lookalike practice cakes get in the way. In addition, Chef and Olly are planning a corn roast, but Ruby gets stuck at the top of a tall corn stalk.",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/8/w780.jpg",
-        "moviedb_id": 6192487
+        "runtime": 22
       },
       {
         "id": "tt10558660:3:9",
         "title": "Banana Bread/Starfruit Parfait",
+        "released": "2025-03-03",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2025-03-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/9/w780.jpg",
-        "moviedb_id": 6192495
+        "runtime": 22
       },
       {
         "id": "tt10558660:3:10",
         "title": "Veggie Burgers and Secret Sauce/Ratatouille",
+        "released": "2025-03-04",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2025-03-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/10/w780.jpg",
-        "moviedb_id": 6192497
+        "runtime": 22
       },
       {
         "id": "tt10558660:3:11",
         "title": "Cinnamon Buns/Souffle",
+        "released": "2025-03-05",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2025-03-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/11/w780.jpg",
-        "moviedb_id": 6192498
+        "runtime": 22
       },
       {
         "id": "tt10558660:3:12",
         "title": "Baked Apples/Vegetable Stew",
+        "released": "2025-03-06",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2025-03-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10558660/3/12/w780.jpg",
-        "moviedb_id": 6192499
+        "runtime": 22
       }
     ]
   }

@@ -14,325 +14,533 @@
     "imdb": "tt10368512",
     "tmdb_id": "121762",
     "tvdb_id": "405056",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2019-09-07",
+        "episode_count": 8,
+        "poster_path": "/xTUr8OIgw1EdxSGqA3kYemeVOYy.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 13,
+        "poster_path": "/iEhSani0tGDHftR5Nt6pLtikwnu.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 8,
+        "poster_path": "/sRjOHlpmYojIxuH2HdTC6nRBYtU.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2825522,
+        "name": "Fresh Start, New Sparks",
+        "overview": "Bored of playing with the same old robots and hungry for new adventures, a brave fifth grader named Ethan leads his friends to the home of the town's mysterious monster.",
+        "air_date": "2019-09-07",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2825560,
+        "name": "Towtruck Tangle",
+        "overview": "",
+        "air_date": "2019-09-12",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2825562,
+        "name": "Slugbot Gridlock",
+        "overview": "",
+        "air_date": "2019-09-12",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2825565,
+        "name": "Limo's Limit",
+        "overview": "",
+        "air_date": "2019-09-14",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2825569,
+        "name": "Driver's Divided",
+        "overview": "",
+        "air_date": "2019-09-17",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065086,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065087,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065088,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065089,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065090,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065091,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065092,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065094,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065095,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065096,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065097,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065098,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065099,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065100,
+        "name": "Episode 11",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065102,
+        "name": "Episode 12",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065103,
+        "name": "Episode 13",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065112,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065113,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065114,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065115,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065117,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065118,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065119,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3065121,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10368512:1:1",
         "title": "Fresh Start, New Sparks",
+        "released": "2019-09-07",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-09-07T00:00:00.000Z",
-        "overview": "Bored of playing with the same old robots and hungry for new adventures, a brave fifth grader named Ethan leads his friends to the home of the town's mysterious monster.",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/1/1/w780.jpg",
-        "moviedb_id": 2825522
+        "overview": "Bored of playing with the same old robots and hungry for new adventures, a brave fifth grader named Ethan leads his friends to the home of the town's mysterious monster."
       },
       {
         "id": "tt10368512:1:2",
         "title": "Towtruck Tangle",
+        "released": "2019-09-12",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "2019-09-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/1/2/w780.jpg",
-        "moviedb_id": 2825560
+        "episode": 2
       },
       {
         "id": "tt10368512:1:3",
         "title": "Slugbot Gridlock",
+        "released": "2019-09-12",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "2019-09-12T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/1/3/w780.jpg",
-        "moviedb_id": 2825562
+        "episode": 3
       },
       {
         "id": "tt10368512:1:4",
         "title": "Limo's Limit",
+        "released": "2019-09-14",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "2019-09-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/1/4/w780.jpg",
-        "moviedb_id": 2825565
+        "episode": 4
       },
       {
         "id": "tt10368512:1:5",
         "title": "Driver's Divided",
+        "released": "2019-09-17",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "2019-09-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/1/5/w780.jpg",
-        "moviedb_id": 2825569
+        "episode": 5
       },
       {
         "id": "tt10368512:1:6",
         "title": "Episode 6",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "2019-09-17T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/1/6/w780.jpg",
-        "moviedb_id": 3065086
+        "episode": 6
       },
       {
         "id": "tt10368512:1:7",
         "title": "Episode 7",
         "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "2019-09-17T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/1/7/w780.jpg",
-        "moviedb_id": 3065087
+        "episode": 7
       },
       {
         "id": "tt10368512:1:8",
         "title": "Episode 8",
         "season": 1,
-        "episode": 8,
-        "number": 8,
-        "released": "2019-09-17T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/1/8/w780.jpg",
-        "moviedb_id": 3065088
+        "episode": 8
       },
       {
         "id": "tt10368512:2:1",
         "title": "Episode 1",
         "season": 2,
-        "episode": 1,
-        "number": 1,
-        "released": "2019-09-17T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/1/w780.jpg",
-        "moviedb_id": 3065089
+        "episode": 1
       },
       {
         "id": "tt10368512:2:2",
         "title": "Episode 2",
         "season": 2,
-        "episode": 2,
-        "number": 2,
-        "released": "2019-09-17T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/2/w780.jpg",
-        "moviedb_id": 3065090
+        "episode": 2
       },
       {
         "id": "tt10368512:2:3",
         "title": "Episode 3",
         "season": 2,
-        "episode": 3,
-        "number": 3,
-        "released": "2019-09-17T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/3/w780.jpg",
-        "moviedb_id": 3065091
+        "episode": 3
       },
       {
         "id": "tt10368512:2:4",
         "title": "Episode 4",
         "season": 2,
-        "episode": 4,
-        "number": 4,
-        "released": "2019-09-17T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/4/w780.jpg",
-        "moviedb_id": 3065092
+        "episode": 4
       },
       {
         "id": "tt10368512:2:5",
         "title": "Episode 5",
         "season": 2,
-        "episode": 5,
-        "number": 5,
-        "released": "2019-09-17T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/5/w780.jpg",
-        "moviedb_id": 3065094
+        "episode": 5
       },
       {
         "id": "tt10368512:2:6",
         "title": "Episode 6",
         "season": 2,
-        "episode": 6,
-        "number": 6,
-        "released": "2019-09-17T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/6/w780.jpg",
-        "moviedb_id": 3065095
+        "episode": 6
       },
       {
         "id": "tt10368512:2:7",
         "title": "Episode 7",
         "season": 2,
-        "episode": 7,
-        "number": 7,
-        "released": "2019-09-17T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/7/w780.jpg",
-        "moviedb_id": 3065096
+        "episode": 7
       },
       {
         "id": "tt10368512:2:8",
         "title": "Episode 8",
         "season": 2,
-        "episode": 8,
-        "number": 8,
-        "released": "2019-09-17T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/8/w780.jpg",
-        "moviedb_id": 3065097
+        "episode": 8
       },
       {
         "id": "tt10368512:2:9",
         "title": "Episode 9",
         "season": 2,
-        "episode": 9,
-        "number": 9,
-        "released": "2019-09-17T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/9/w780.jpg",
-        "moviedb_id": 3065098
+        "episode": 9
       },
       {
         "id": "tt10368512:2:10",
         "title": "Episode 10",
         "season": 2,
-        "episode": 10,
-        "number": 10,
-        "released": "2019-09-17T00:00:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/10/w780.jpg",
-        "moviedb_id": 3065099
+        "episode": 10
       },
       {
         "id": "tt10368512:2:11",
         "title": "Episode 11",
         "season": 2,
-        "episode": 11,
-        "number": 11,
-        "released": "2019-09-17T00:00:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/11/w780.jpg",
-        "moviedb_id": 3065100
+        "episode": 11
       },
       {
         "id": "tt10368512:2:12",
         "title": "Episode 12",
         "season": 2,
-        "episode": 12,
-        "number": 12,
-        "released": "2019-09-17T00:00:15.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/12/w780.jpg",
-        "moviedb_id": 3065102
+        "episode": 12
       },
       {
         "id": "tt10368512:2:13",
         "title": "Episode 13",
         "season": 2,
-        "episode": 13,
-        "number": 13,
-        "released": "2019-09-17T00:00:16.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/2/13/w780.jpg",
-        "moviedb_id": 3065103
+        "episode": 13
       },
       {
         "id": "tt10368512:3:1",
         "title": "Episode 1",
         "season": 3,
-        "episode": 1,
-        "number": 1,
-        "released": "2019-09-17T00:00:17.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/3/1/w780.jpg",
-        "moviedb_id": 3065112
+        "episode": 1
       },
       {
         "id": "tt10368512:3:2",
         "title": "Episode 2",
         "season": 3,
-        "episode": 2,
-        "number": 2,
-        "released": "2019-09-17T00:00:18.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/3/2/w780.jpg",
-        "moviedb_id": 3065113
+        "episode": 2
       },
       {
         "id": "tt10368512:3:3",
         "title": "Episode 3",
         "season": 3,
-        "episode": 3,
-        "number": 3,
-        "released": "2019-09-17T00:00:19.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/3/3/w780.jpg",
-        "moviedb_id": 3065114
+        "episode": 3
       },
       {
         "id": "tt10368512:3:4",
         "title": "Episode 4",
         "season": 3,
-        "episode": 4,
-        "number": 4,
-        "released": "2019-09-17T00:00:20.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/3/4/w780.jpg",
-        "moviedb_id": 3065115
+        "episode": 4
       },
       {
         "id": "tt10368512:3:5",
         "title": "Episode 5",
         "season": 3,
-        "episode": 5,
-        "number": 5,
-        "released": "2019-09-17T00:00:21.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/3/5/w780.jpg",
-        "moviedb_id": 3065117
+        "episode": 5
       },
       {
         "id": "tt10368512:3:6",
         "title": "Episode 6",
         "season": 3,
-        "episode": 6,
-        "number": 6,
-        "released": "2019-09-17T00:00:22.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/3/6/w780.jpg",
-        "moviedb_id": 3065118
+        "episode": 6
       },
       {
         "id": "tt10368512:3:7",
         "title": "Episode 7",
         "season": 3,
-        "episode": 7,
-        "number": 7,
-        "released": "2019-09-17T00:00:23.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/3/7/w780.jpg",
-        "moviedb_id": 3065119
+        "episode": 7
       },
       {
         "id": "tt10368512:3:8",
         "title": "Episode 8",
         "season": 3,
-        "episode": 8,
-        "number": 8,
-        "released": "2019-09-17T00:00:24.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10368512/3/8/w780.jpg",
-        "moviedb_id": 3065121
+        "episode": 8
       }
     ]
   }

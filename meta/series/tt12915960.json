@@ -18,1854 +18,3585 @@
     "imdb": "tt12915960",
     "tmdb_id": "126824",
     "tvdb_id": "386806",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2021-10-15",
+        "episode_count": 2,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2021-07-09",
+        "episode_count": 50,
+        "poster_path": "/44zbV1t35gxgcSN7sTlkUY85GC9.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2023-07-26",
+        "episode_count": 26,
+        "poster_path": "/wg7Va5doK46keYZxcAJzoF6AkK5.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2024-07-29",
+        "episode_count": 23,
+        "poster_path": "/hFIPqT3qAnATLNXaVZdpuW4J9XN.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2025-03-21",
+        "episode_count": 25,
+        "poster_path": "/tHLuqgTum67hdUvXKhhuMPkkSxk.jpg"
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2026-07-17",
+        "episode_count": 27,
+        "poster_path": "/lsP1e88ojJlF27YtMbII8VvuQyS.jpg"
+      },
+      {
+        "season_number": 6,
+        "name": "Season 6",
+        "overview": "",
+        "air_date": "2026-10-30",
+        "episode_count": 15,
+        "poster_path": "/3LPIlNTyiuTfUYk70lmwFKDPkmE.jpg"
+      },
+      {
+        "season_number": 7,
+        "name": "Season 7",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 0,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 7258213,
+        "name": "Ghost",
+        "overview": "In this short, Dr. Plankenstein and SpongeMonster encounter a ghost.",
+        "air_date": "2021-10-15",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7258214,
+        "name": "Pumpkin Carving",
+        "overview": "In this short, Dr. Plankenstein's dimwitted minions celebrate Halloween with pumpkin carving.",
+        "air_date": "2021-10-15",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3000687,
+        "name": "Late for Breakfast",
+        "overview": "Patrick presents a show about food after missing out on a hearty breakfast.",
+        "air_date": "2021-07-09",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/uIrAG7khqXpcQ4Ggfg14Wvbl07I.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3036082,
+        "name": "Bummer Jobs",
+        "overview": "Patrick and SpongeBob experience the wonders of the workforce.",
+        "air_date": "2021-07-09",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/9lsK3iw98PSqJKuk2X4nqCFKf6A.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3071917,
+        "name": "Pat-a-thon",
+        "overview": "Patrick hosts a telethon to raise money for snails that can't dance.",
+        "air_date": "2021-07-16",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/tnkWipMbAb7Ylj1ojxqvV8YZPjB.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3071916,
+        "name": "Lost in Couch",
+        "overview": "Patrick loses the remote in the cushions, so he journeys into the couch to track it down.",
+        "air_date": "2021-07-16",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/xo6pftgTdUkxFWznOeLMAxq7FV0.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3071919,
+        "name": "Stair Wars",
+        "overview": "Patrick and GrandPat try to pass each other on the stairs, leading to a ludicrous conflict.",
+        "air_date": "2021-07-23",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/u5SjcELuYs3TCuEa6Qzx45NFmo5.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3071922,
+        "name": "Enemies à la Mode",
+        "overview": "Members of the Star family confront their absurd rivalries.",
+        "air_date": "2021-07-23",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/zGjFpz4UdbZnLnT9vVFk2qvmEFg.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3154867,
+        "name": "The Haunting of Star House",
+        "overview": "Patrick hires cheap ghosts to haunt his house, but he ends up getting just what he paid for.",
+        "air_date": "2021-07-30",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/pzemCxb7chE2c1b7sYwpMZDow7L.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3154868,
+        "name": "Squidina's Little Helper",
+        "overview": "Squidina hires an assistant who's a little too good at his job.",
+        "air_date": "2021-08-06",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/hkmoXAjHO5VBQnD6OVLouuusqzX.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3154869,
+        "name": "I Smell a Pat",
+        "overview": "The Patrick Star Show is interrupted by a most peculiar stench.",
+        "air_date": "2021-08-13",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/kVqY6OKh3dC7B1JntDUcpDgI54I.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3494933,
+        "name": "Terror at 20,000 Leagues",
+        "overview": "The Patrick Show presents a Halloween TV special.",
+        "air_date": "2021-10-22",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": "/3uw3MkkPZ8tn8SEn7QCenur8XyF.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657701,
+        "name": "Gas Station Vacation",
+        "overview": "The Star Family heads to their favorite resort.",
+        "air_date": "2021-10-29",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/zYeyT778dotiNa3DnIQsz9sRBvC.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657702,
+        "name": "Bunny the Barbarian",
+        "overview": "Bunny goes on a mid-day adventure to a forgotten age.",
+        "air_date": "2021-11-05",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/dyY2RbS4Hrwlz9l271ftvVoEWVH.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657703,
+        "name": "The Yard Sale",
+        "overview": "GrandPat prevents his precious memories from being sold at a family yard sale.",
+        "air_date": "2021-11-19",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 22,
+        "still_path": "/u1Em6WchHWMj8yeVZx1v3sdvh2l.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657704,
+        "name": "Just in Time for Christmas",
+        "overview": "Patrick travels through time to find last minute Christmas gifts for his family.",
+        "air_date": "2021-12-03",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/7aOcP6koJgonH8fnW4tbgoHkYWs.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657705,
+        "name": "Who's a Big Boy?",
+        "overview": "Patrick hits an unnatural growth spurt in his late adolescence.",
+        "air_date": "2022-03-04",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/pJAQujKcTmVzwabrwWhhqDYq3Gg.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657706,
+        "name": "Klopnodian Heritage Festival",
+        "overview": "The Star Family learns the cultural traditions of the old country.",
+        "air_date": "2022-03-11",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/bEniBrih4n3RcoR11wOPlktTHE0.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657707,
+        "name": "To Dad and Back",
+        "overview": "Patrick ventures inside Cecil to learn how the body works.",
+        "air_date": "2022-03-18",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/8ZDdhNG2F4wcz0XmI7THvsTpOft.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657708,
+        "name": "Survivoring",
+        "overview": "Cecil takes his kids camping, but Squidina wants the drama of reality TV.",
+        "air_date": "2022-03-25",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/4wPaYj8u0AbiJhboD4mZJ9YU3HK.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657709,
+        "name": "X Marks the Pot",
+        "overview": "A classic villain returns to his former lair, only to find the Star Family inhabiting it.",
+        "air_date": "2022-04-01",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/16OSatDUXWc8NObVTGZUt7aCIJG.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657710,
+        "name": "Patrick's Alley",
+        "overview": "The Patrick Show rebrands for a younger audience.",
+        "air_date": "2022-04-08",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/3Z6XZlTOLGYWS8u6qVAE1AjA69.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657711,
+        "name": "Pearl Wants to Be a Star",
+        "overview": "Pearl stars in a guest appearance on The Patrick Show.",
+        "air_date": "2022-04-15",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/dwKxElEV7sMpkP9PyzFqN9kbEsG.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657713,
+        "name": "Nitwit Neighborhood News",
+        "overview": "Patrick and Squidina report the news around Bikini Bottom.",
+        "air_date": "2022-07-22",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/cqpNl3BZ29OTYb8l58uiSrZS8b2.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657714,
+        "name": "Mid-Season Finale",
+        "overview": "The Patrick Show presents the epic conclusion to the first half of its first season.",
+        "air_date": "2022-07-22",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": "/y7PjxGy7YPRqhJpfwbh2JIybyBq.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3657715,
+        "name": "Shrinking Stars",
+        "overview": "The Star family finds themselves getting smaller and smaller.",
+        "air_date": "2023-01-13",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": "/pb8q1McsQ1QyD5M6iVBjlqi8JZV.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3816714,
+        "name": "Uncredible Journey",
+        "overview": "Tinkle, Ouchie, and Pinkeye must venture back home together after being taken away by mistake.",
+        "air_date": "2023-02-10",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": "/6vqOfshJNTIkJEhtUJ5tP0wladz.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 3816716,
+        "name": "Host-a-Palooza",
+        "overview": "Patrick gets injured, so his family members take turns hosting the show.",
+        "air_date": "2023-02-17",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 11,
+        "still_path": "/3gF5vpN5bNGOztOBjDd3g76mmhv.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 3657717,
+        "name": "Backpay Payback",
+        "overview": "Granny Tentacles helps Squidward collect his paper delivery money from Cecil.",
+        "air_date": "2023-02-24",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 11,
+        "still_path": "/m8uLvGnbf8C7hGVyjEC3JI7LJvM.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 3657718,
+        "name": "House Hunting",
+        "overview": "The Star family house runs away from home.",
+        "air_date": "2023-03-03",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 11,
+        "still_path": "/zdpureY5qrjvxtFoiyOvbk3wdzT.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 3657712,
+        "name": "Super Sitters",
+        "overview": "Patrick and SpongeBob go back in time to watch Mermaid Man and Barnacle Boy when they were new.",
+        "air_date": "2023-04-10",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 11,
+        "still_path": "/cwP4pxcHukn11Zf5nLSdmL9WDzO.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 3657716,
+        "name": "FitzPatrick",
+        "overview": "Patrick's evil twin cousin shows up to ruin Patrick's reputation.",
+        "air_date": "2023-04-11",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 11,
+        "still_path": "/kVusBLtMR6SJipLI07epxPOWiZc.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 4089173,
+        "name": "The Drooling Fool",
+        "overview": "Patrick's uncontrollable drooling gets out of hand and mouth.",
+        "air_date": "2023-04-12",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 11,
+        "still_path": "/oWlnELGGdEfBba4AuS6hgR34qfr.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4089179,
+        "name": "Patrick’s Got a Zoo Loose",
+        "overview": "A shape-shifting alien runs loose in the Star home.",
+        "air_date": "2023-04-13",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 11,
+        "still_path": "/hGuDr6VXDI3wJTneGwoqop9XjpU.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4089182,
+        "name": "The Patterfly Effect",
+        "overview": "Patrick messes with the space-time continuum.",
+        "air_date": "2023-04-17",
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 11,
+        "still_path": "/48X2xZRFrA659rFVHwrdoTxthi4.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 4089183,
+        "name": "A Space Affair to Remember",
+        "overview": "While Cecil and Bunny celebrate their anniversary in outer space, Patrick and Squidina throw a house party.",
+        "air_date": "2023-04-18",
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 11,
+        "still_path": "/mvHsJetH8tFWf1HM6uSHBqywF4m.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4089187,
+        "name": "Home ECCH!",
+        "overview": "Squidina hosts a television show to pass a home economics class.",
+        "air_date": "2023-04-19",
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 11,
+        "still_path": "/e8jtZNHscBkqw6NMWzlTHGdmqVz.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 4089188,
+        "name": "Fun & Done!",
+        "overview": "Patrick and SpongeBob try to unlock a dull child's imagination.",
+        "air_date": "2023-04-20",
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 11,
+        "still_path": "/6na9v4qEZCX4JWVdPtLhzAK2J5S.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117514,
+        "name": "The Lil' Patscals",
+        "overview": "Patrick learns about GrandPat's childhood.",
+        "air_date": "2023-04-24",
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 11,
+        "still_path": "/5ilkZRHItdxUg8NIga4JH8WMyol.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117515,
+        "name": "The Prehistoric Patrick Star Show",
+        "overview": "In a pre-historic era, Cave Pat hosts a show with his family.",
+        "air_date": "2023-04-25",
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 11,
+        "still_path": "/5Iw9AHUqtvdKuVOLogtZzphq8nC.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117529,
+        "name": "The Patrick Show Sells Out",
+        "overview": "The Patrick Show! gets competing sponsors.",
+        "air_date": "2023-04-26",
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 11,
+        "still_path": "/nKf3SvtEWa5xvfzE1ObBVzIV1M8.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117531,
+        "name": "Neptune’s Ball",
+        "overview": "The Star family visits King Neptune's palace.",
+        "air_date": "2023-04-27",
+        "season_number": 1,
+        "episode_number": 40,
+        "runtime": 11,
+        "still_path": "/qJH4iOzijZthFOXBWJoGOIxGNZq.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117532,
+        "name": "Dad’s Stache Stash",
+        "overview": "Cecil shows Patrick his mustache collection.",
+        "air_date": "2023-05-01",
+        "season_number": 1,
+        "episode_number": 41,
+        "runtime": 11,
+        "still_path": "/6dwxffAXxYFHmnLot0LtMpQmUse.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117534,
+        "name": "A Root Galoot",
+        "overview": "The Star family brings a mandrake root into their home.",
+        "air_date": "2023-05-02",
+        "season_number": 1,
+        "episode_number": 42,
+        "runtime": 11,
+        "still_path": "/2G9NisdWijExAU94EkIoeAL2gYo.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117535,
+        "name": "The Starry Awards",
+        "overview": "Patrick hosts an award ceremony.",
+        "air_date": "2023-05-03",
+        "season_number": 1,
+        "episode_number": 43,
+        "runtime": 11,
+        "still_path": "/og76ordze8k68M4WVKJkDsmSJap.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117536,
+        "name": "Blorpsgiving",
+        "overview": "Captain Doug Quasar meets Pat-Tron's robot family.",
+        "air_date": "2023-05-04",
+        "season_number": 1,
+        "episode_number": 44,
+        "runtime": 11,
+        "still_path": "/m7GzzPBvOgccq0vB94OBTl8f1kk.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117537,
+        "name": "Stuntin’",
+        "overview": "Patrick gets a stunt double.",
+        "air_date": "2023-07-03",
+        "season_number": 1,
+        "episode_number": 45,
+        "runtime": 11,
+        "still_path": "/vwUkg8AO9FsDv5HzkwUT7XOLSy8.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117538,
+        "name": "Olly Olly Organ Free",
+        "overview": "In a notion of protest, Patrick's organs leave his body.",
+        "air_date": "2023-07-04",
+        "season_number": 1,
+        "episode_number": 46,
+        "runtime": 11,
+        "still_path": "/Trlp5Alypvn73IWSoSUq6zcHez.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117539,
+        "name": "Which Witch is Which?",
+        "overview": "Bunny's mother makes a visit from the old country.",
+        "air_date": "2023-07-05",
+        "season_number": 1,
+        "episode_number": 47,
+        "runtime": 11,
+        "still_path": "/5P0HoAMbwTdlAlgraYUw9uzn0LY.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4117540,
+        "name": "Get Off My Lawnie",
+        "overview": "Granny Tentacles gets her own spin-off show.",
+        "air_date": "2023-07-06",
+        "season_number": 1,
+        "episode_number": 48,
+        "runtime": 11,
+        "still_path": "/2jncPdwKEAbzdxueGFtdUA48a3C.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 4117541,
+        "name": "Bubble Bass Reviews",
+        "overview": "Bubble Bass reviews and critiques The Patrick Show.",
+        "air_date": "2023-07-24",
+        "season_number": 1,
+        "episode_number": 49,
+        "runtime": 11,
+        "still_path": "/7eQMuBqDcGk2ZlAt16QRi0thFlb.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 4117542,
+        "name": "Patrick’s Prison Pals",
+        "overview": "Bunny brings Patrick to prison for \"Bring Your Kid to Work Day.\"",
+        "air_date": "2023-07-25",
+        "season_number": 1,
+        "episode_number": 50,
+        "runtime": 11,
+        "still_path": "/hXQSamTYrYvns0Z7OquN7K83OUR.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4416166,
+        "name": "The Patrick Show Cashes In",
+        "overview": "The Patrick Show sells merchandise in order to fund its second season.",
+        "air_date": "2023-07-26",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/aAGs85CIuUtms4mffAWo6EEIA37.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4416167,
+        "name": "The Star Games",
+        "overview": "Patrick hosts a series of game shows.",
+        "air_date": "2023-07-27",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/sbc3cUHITwGramqcFZY4eSHpSrY.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 4416168,
+        "name": "Super Stars",
+        "overview": "The Star Family is a team of superheroes.",
+        "air_date": "2023-11-06",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/mkgTAJkMmop9N9biCp3LDfQnuTL.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4416169,
+        "name": "Now You Museum, Now You Don't",
+        "overview": "Cecil works as a security guard at Lady Upturn’s art museum.",
+        "air_date": "2023-11-07",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/m4eTg1IG3PZAhB2KRuxVttyi5om.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4416170,
+        "name": "10 and 1 Toliets",
+        "overview": "The Stars’ pet toilet Tinkle has puppies.",
+        "air_date": "2023-11-08",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/xBUlAVJKXHFvDpjbY5Mjp9R4N2k.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4416171,
+        "name": "Family Plotz",
+        "overview": "The Star family spends a day playing at the cemetery.",
+        "air_date": "2023-11-09",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/t4iMTBIQRNh8tAE10uyYhFsi2C4.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4794927,
+        "name": "The Wrath of Shmandor",
+        "overview": "The tiny futuristic city of Shmandor exacts revenge on Patrick.",
+        "air_date": "2023-11-13",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/hgleNvLwibUsrXGViJcCssECt4p.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4794928,
+        "name": "There Goes the Neighborhood",
+        "overview": "Patrick and Squidina go on location to interview their neighbors.",
+        "air_date": "2023-11-14",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/b6NwlzScccNY00xRmzqwofb6rLn.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4794929,
+        "name": "Movie Stars",
+        "overview": "Patrick and SpongeBob work at the movie theater.",
+        "air_date": "2023-11-15",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/lznHQzSzIVZFMPiA6u0gN82EbH7.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4794930,
+        "name": "Dr. Smart Science",
+        "overview": "With Sandy's guidance, Patrick hosts a science show.",
+        "air_date": "2023-11-16",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/a0CYZL9jbYXdGu9yJ3VeO7w9KlT.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4979419,
+        "name": "The Commode Episode",
+        "overview": "Patrick gets stuck in the bathroom.",
+        "air_date": "2024-02-13",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/mQ6adROdR9rTomnuVAvZh4tbxvd.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 4979420,
+        "name": "Tying the Klop-Knot",
+        "overview": "Bunny and Cecil need to get married again.",
+        "air_date": "2024-02-15",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/5ee7vIBFxyWwyNa0zK9iHqW9g9G.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4979421,
+        "name": "Chum Bucket List",
+        "overview": "SpongeBob helps Patrick fulfill his bucket list.",
+        "air_date": "2024-02-21",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/ncdc2MSRMC9jDkhHdVLxJzN9ZYG.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 4979422,
+        "name": "Big Baby Patrick",
+        "overview": "Patrick has a nostalgic meltdown.",
+        "air_date": "2024-02-22",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/6OnLJMupRwasggiENdFKQSMVHVr.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5126958,
+        "name": "Is There a Director in the House?",
+        "overview": "While Squidina is away at camp, Patrick needs a new director.",
+        "air_date": "2024-02-27",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/sAcCYfY8TLZwax9HFwoeWg4KRdI.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5126960,
+        "name": "Star Cruise",
+        "overview": "The Star family is abducted by aliens.",
+        "air_date": "2024-02-28",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/g7Mfl0rfMlicYrtbKXjYXPxoQts.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5136709,
+        "name": "Best Served Cold",
+        "overview": "The enemies of the Star family team up to exact revenge.",
+        "air_date": "2024-02-29",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/36BAWOmqbcCFgZXB37DOVc7Shgx.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5136710,
+        "name": "Tattoo Hullabaloo",
+        "overview": "Bunny loses a tattoo.",
+        "air_date": "2024-05-20",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/gs9B895Jnc05sw520hTSzqs4m1.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 5319941,
+        "name": "Too Many Patricks",
+        "overview": "Patrick hires more Patricks to perform at birthday parties.",
+        "air_date": "2024-05-20",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/cvm6ltN2dBZgiRS8K7ZHooypXPF.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5319943,
+        "name": "Much Tofu About Nothing",
+        "overview": "Pat-Thos shares a Hamdonian tale of love and pork products.",
+        "air_date": "2024-05-21",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/1ZRXWjAWfS3MDiOCSjPMa4jY5cB.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5319945,
+        "name": "Face/Off-Model",
+        "overview": "Patrick wakes up off-model.",
+        "air_date": "2024-05-22",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/iYWP9icycMNniZULJSlbjz5sUqC.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5319946,
+        "name": "5 Star Restaurant",
+        "overview": "The Star family works at the Krusty Krab.",
+        "air_date": "2024-05-23",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/dxLif2SwfDqKfVxNp7abV87cMW5.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 5456431,
+        "name": "At Home, on the Lam",
+        "overview": "Bunny tries to punish Patrick for chocolate-favored crimes.",
+        "air_date": "2024-07-22",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": "/uIVkvr0KIxAC0vrbnpjXOT0dbfy.jpg",
+        "vote_average": 7.5
+      },
+      {
+        "id": 5456432,
+        "name": "Pick Patrick's Path",
+        "overview": "The Lawnies vote for what Patrick does next in a special \"Choose Your Own Adventure\" episode of The Patrick Show.",
+        "air_date": "2024-07-23",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": "/nvPrNRUTu5lEjqhrs8WlgWBkMU4.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 5456433,
+        "name": "Time to Eat",
+        "overview": "Patrick hosts a time-travelling food show.",
+        "air_date": "2024-07-24",
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": "/mBNmuGqjq8ysUzu4nK87gjt4Ic6.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5456435,
+        "name": "Cleanin' House",
+        "overview": "While Bunny's in Klopnod, the Star home becomes a mess.",
+        "air_date": "2024-07-25",
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 11,
+        "still_path": "/ffBuTImLki7WEIlb33IbLKu7z6A.jpg",
+        "vote_average": 7.5
+      },
+      {
+        "id": 5493861,
+        "name": "The Fun Bucket",
+        "overview": "The Star family parties at the Chum Bucket.",
+        "air_date": "2024-07-29",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/6tuw36wERI0HN6Ov4TmFP0TDgKc.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5493862,
+        "name": "The Patrick Show After Dark",
+        "overview": "Patrick hosts his show after dark, exploring what Bikini Bottom is like at night.",
+        "air_date": "2024-07-30",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/9ocAjBm0X25kMt2HnmB6PxSvDb5.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5493863,
+        "name": "Chopping Spree",
+        "overview": "Pat the Hapless goes on a barbaric quest to the shopping mall.",
+        "air_date": "2024-07-31",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/lwftDQxAbIKtGmlByQlzsR24RAz.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5493869,
+        "name": "All Bot Myself",
+        "overview": "Pat-Tron works for the Star family.",
+        "air_date": "2024-08-01",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/8TKLwX4wZokaSWGnhgLETxxtiBL.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5493872,
+        "name": "Star-Robics",
+        "overview": "In this fitness variety show, Patrick learns how to exercise.",
+        "air_date": "2024-08-05",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/wI1CsdBmeWgTndtXh1PStDOL9Ug.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5493873,
+        "name": "Who's the Dummy Now?",
+        "overview": "A family of dummies move into the Star home.",
+        "air_date": "2024-08-06",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/dnygZbVr0Z0opffp69TMxiyY8oJ.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5493876,
+        "name": "Patrick Show Land",
+        "overview": "The Stars run a Patrick Show theme park in their home.",
+        "air_date": "2024-08-07",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/gTxkZvwbrnEVRrD0BCLMhisxvEu.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5493877,
+        "name": "Legend of the Lost Bathroom",
+        "overview": "Patrick and Squidina embark on a quest to find the lost bathroom.",
+        "air_date": "2024-08-08",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/y0iN75lkl5M9PK1jQBjPf1r1IW4.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5493880,
+        "name": "Driven to Drive",
+        "overview": "Patrick learns to drive.",
+        "air_date": "2024-08-19",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/pcdkOe6a1QCCEv6zXVMGLwpMeIa.jpg",
+        "vote_average": 7.5
+      },
+      {
+        "id": 5493881,
+        "name": "A Patty in Time",
+        "overview": "Patrick time-travels in a race for the Krusty Krab's newest menu item.",
+        "air_date": "2024-08-20",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/hhvCQjn4GiJxR3IvWfYyMDqq43l.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5493882,
+        "name": "Pat-per Route",
+        "overview": "Patrick helps Squidward with his newspaper delivery job to compensate for injuring him.",
+        "air_date": "2024-08-21",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/tcGyr8O8ukA7OL6hRmny5ZmJfn7.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5493884,
+        "name": "Day of the Dartfish",
+        "overview": "In the midst of a typical day of scavenging, the Dartfish family discovers a thief in the Star home.",
+        "air_date": "2024-08-22",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/bfGf7nGnITEUGVYYLPjAxIiEUk9.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5633038,
+        "name": "Something Stupid This Way Comes",
+        "overview": "Madame Hagfish shares tales of Pat-Tron, Pat the Hapless, and Pat-gor.",
+        "air_date": "2024-10-14",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 22,
+        "still_path": "/zKi4nWbM9k5l0wIgZhrIUoIaBIf.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5686181,
+        "name": "Thanks But No Thanksgiving",
+        "overview": "Patrick’s family celebrates Thanksgiving with his mother’s side of the family.",
+        "air_date": "2024-11-25",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": 22,
+        "still_path": "/f2qzzqYnhn6xg81qNl1lC8Pwmn3.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 5686182,
+        "name": "Squidina's Holidaze Special",
+        "overview": "Squidina has to direct her school holiday play, but her script was mangled by Patrick.",
+        "air_date": "2024-12-02",
+        "season_number": 3,
+        "episode_number": 15,
+        "runtime": 22,
+        "still_path": "/3mKCEBsx7SKTAL3abyJhZlbxJCn.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5658892,
+        "name": "Patty-Poo",
+        "overview": "Patrick spawns an adorable mini-Patrick who quickly becomes the star of the show, until he outgrows the role.",
+        "air_date": "2024-12-04",
+        "season_number": 3,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/1m3zilPCITGxcLB2qV06CrZHERm.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5658898,
+        "name": "Swaptoberfest",
+        "overview": "The Star family celebrates the Klopnodian holiday Swaptoberfest by swapping identities with each other.",
+        "air_date": "2024-12-06",
+        "season_number": 3,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/64G7uuWIwA2E1HJA5fDNL14PUKY.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5759211,
+        "name": "Patrickle Jokes",
+        "overview": "Patrick and Squidina go undercover to investigate a corrupt novelty product factory.",
+        "air_date": "2024-12-10",
+        "season_number": 3,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/dURp7mAW2ptmpjuZhBH38yloSlz.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5759212,
+        "name": "Pat Roast",
+        "overview": "The Patrick Show presents the \"Roast of Patrick Star.\"",
+        "air_date": "2024-12-12",
+        "season_number": 3,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/slMjwV0OtCBn4UVwS3a105UbX9m.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5759213,
+        "name": "All Out of Idea Bricks",
+        "overview": "Patrick and Squidina follow their last idea to bring into RandomLand.",
+        "air_date": "2024-12-16",
+        "season_number": 3,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/xVyBkPynV13Ax5vty5CPxY8dPSL.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5759214,
+        "name": "A Fool Schooled",
+        "overview": "After discovering that Patrick never finished behavioral training, the family home-schools him.",
+        "air_date": "2024-12-18",
+        "season_number": 3,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/4G41z1lLFHCZdRWRQXysmaI9pfE.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5759215,
+        "name": "Get Ouch",
+        "overview": "After getting rid of Ouchie, Pinkeye takes over the Star house.",
+        "air_date": "2024-12-20",
+        "season_number": 3,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/zlC059VZyiCycljQEgK9g6bQdRL.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5759217,
+        "name": "Day of the Living Dad Jokes",
+        "overview": "Patrick and Squidina must find safety amidst the dad joke apocalypse.",
+        "air_date": "2024-12-24",
+        "season_number": 3,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": "/xHdXXHztpFySCf0Oo94ZfBGIpbW.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5967923,
+        "name": "Sitcom Stars",
+        "overview": "When Cecil's boss visits the house, the Stars get trapped in a sitcom.",
+        "air_date": "2025-03-21",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/zSUzvareWZ2FFg2cfB7VFskRBz3.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5967924,
+        "name": "The Show Must Go Yawn",
+        "overview": "When Squidina is bedridden, Patrick has to run his show without her.",
+        "air_date": "2025-03-21",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/pql0pDBedn7vK5Z9w9sFNw205C0.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5981929,
+        "name": "The Dated Game",
+        "overview": "GrandPat competes for Granny Tentacles' love on a dating game show.",
+        "air_date": "2025-03-28",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/bD1ahfOCtOcRzei2TXHm7wfVlyC.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5981930,
+        "name": "Ice Cream Headache",
+        "overview": "The Ice Cream Man and Ice Cream King team up to capture a mysterious ice cream eating beast.",
+        "air_date": "2025-03-28",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/hDNQ6znYayqCh6i1FGxBI8XjffH.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5981931,
+        "name": "A Tinkle in Time",
+        "overview": "Tinkle stumbles into a time-traveling adventure.",
+        "air_date": "2025-04-11",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/qLE2r1tMNeGYBUh6zvMmjpkGVrq.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5981932,
+        "name": "TV or Not TV",
+        "overview": "Patrick and Squidina aren't allowed to watch TV when they spend time with their parents for a day.",
+        "air_date": "2025-04-11",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/wxAvVLoazJY1m6xE6NxNCCoLKXg.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5981933,
+        "name": "Two Pests in a Teapot",
+        "overview": "When Granny Tentacles goes out for a spa day, Patrick and Squidina take care of her house.",
+        "air_date": "2025-04-18",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/lKuI99WS9cK20K4Y8h3PhVU6099.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5981934,
+        "name": "Partial Recall",
+        "overview": "After Plankton forgets who he is, the Dartfish family adopts him.",
+        "air_date": "2025-04-18",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/ll73T8d63f25ott5jwlpU8AJpM2.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 5981935,
+        "name": "The Haunting of Flim-Flam House",
+        "overview": "Patrick and Squidina help the Flim-Flam brothers hunt the ghost that haunts their house.",
+        "air_date": "2025-04-25",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/fvEKxo4968MdmjDJ4lUxyVXd4AS.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5981936,
+        "name": "Rube Tube",
+        "overview": "On her day off from the Patrick Show, Squidina helps Rube produce his TV show.",
+        "air_date": "2025-04-25",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/1YBs5Qa9yy0cIFdK6Qa4F5AtZH0.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 6238148,
+        "name": "Sea Haw",
+        "overview": "Patrick hosts a countrified variety show.",
+        "air_date": "2025-09-12",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/AlesjrhNPMg9VkgBhzJHK3VWJEJ.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6238149,
+        "name": "Li'l Past-Cals",
+        "overview": "The Kelpbed Kids travel to the future to get their kicking can back.",
+        "air_date": "2025-09-12",
+        "season_number": 4,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/rZzTrw2CpHvXw01dTV9IUnNc6xE.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6273780,
+        "name": "Zoo U",
+        "overview": "The Star family goes on a college tour for Patrick… at the zoo.",
+        "air_date": "2025-09-19",
+        "season_number": 4,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/4eDx7PwMhxOBBuy4Kre86S4FKgS.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6273781,
+        "name": "A Remembrance of Grand-Past",
+        "overview": "GrandPat shares his life stories to spoil every movie at the theater.",
+        "air_date": "2025-09-19",
+        "season_number": 4,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/4IClCxJB1WhnBlYrlZ1aCxUuNba.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6444406,
+        "name": "Pat-Tathlon",
+        "overview": "The Patricks compete in a series of games for control of the TV remote.",
+        "air_date": "2025-09-26",
+        "season_number": 4,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/bmGitunbtxWxarkMyPKHr37g4aL.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6444407,
+        "name": "Upturn's Downturn",
+        "overview": "After driving over Patrick, a court order forces Lady Upturn to live with the Star family.",
+        "air_date": "2025-09-26",
+        "season_number": 4,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/pF0hbsVeb3i2EjgM1pgMgAbCABN.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6531330,
+        "name": "Terror on Tape",
+        "overview": "The Stars watch a series of haunted video tapes.",
+        "air_date": "2025-10-03",
+        "season_number": 4,
+        "episode_number": 17,
+        "runtime": 22,
+        "still_path": "/jxX0z4O3MEYmHGVLttEaK73Uyu4.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6531333,
+        "name": "Visiting Vikings",
+        "overview": "For Leif Erikson Day, Patrick and SpongeBob time-travel back to Viking times.",
+        "air_date": "2025-10-10",
+        "season_number": 4,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/dj7ovFB2cf9ItY9DWb68zaTllaV.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6531335,
+        "name": "It's Too Late... With Plankton",
+        "overview": "When the Stars go to the mountains, Squidina hires Plankton to entertain the Lawnies.",
+        "air_date": "2025-10-10",
+        "season_number": 4,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/jAbs3z5GiqEn1x7N3Ig9aXOuGyV.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 6444409,
+        "name": "In a Space Pickle",
+        "overview": "Quasar uses Patrick to communicate with the dumbest aliens in the universe.",
+        "air_date": "2025-10-17",
+        "season_number": 4,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/sGcZWuLvbTtTmlDDNWt6c9eF7O0.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 6444411,
+        "name": "Stare Wars",
+        "overview": "Patrick and GrandPat have a staring contest to compete for the last lick of a baking spoon.",
+        "air_date": "2025-10-17",
+        "season_number": 4,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/ggcdpQ4IIB7OVWIWsAUq4aXUDtw.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6444412,
+        "name": "Safety Worst",
+        "overview": "After yet another Star house disaster, the fire marshal forces Patrick to watch a safety training video.",
+        "air_date": "2025-10-24",
+        "season_number": 4,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/sN4vaftqrsRLhnst4n5p9Q7tXZB.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6444413,
+        "name": "De-Pat-ment Store",
+        "overview": "Patrick fails his way up the corporate ladder at Upturn's mall.",
+        "air_date": "2025-10-24",
+        "season_number": 4,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": "/33dTANkFGGtIDIjnFei3xx8msOs.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6531345,
+        "name": "Doctor Patrick",
+        "overview": "After accidentally putting on doctor's clothes, Patrick believes he's a medical professional.",
+        "air_date": "2026-07-10",
+        "season_number": 4,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": "/34EeJT2OcO9TrftpgDmEOGeJ4A4.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 6531344,
+        "name": "Slumber Party Stars",
+        "overview": "After Pearl can no longer have a sleepover with Squidina, the Stars throw Squidina a slumber party on their own.",
+        "air_date": "2026-07-10",
+        "season_number": 4,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": "/9Kj6nB4vGMxlTPaXKH650ylO9oS.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 6631224,
+        "name": "Retreat!",
+        "overview": "Patrick is mistaken for a corporate retreat leader.",
+        "air_date": "2026-07-17",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/cn0HmPxGB5T0jBNr05aLzqW8iyq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6631226,
+        "name": "Sidekick Search",
+        "overview": "Patrick and Squidina hold auditions for a Patrick Show sidekick.",
+        "air_date": "2026-07-17",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/yWjfZHpxGeHxFxBkzp5uPGdX0ke.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 6631228,
+        "name": "Mass Gramp-nosis",
+        "overview": "Patrick accidentally hypnotizes Bikini Bottom into becoming GrandPats.",
+        "air_date": "2026-07-24",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/7ZmHnUalKJ8Zx6VIWCI23MaABFr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6631229,
+        "name": "Cart of Darkness",
+        "overview": "Squidina leads Patrick on a grocery shopping mission.",
+        "air_date": "2026-07-24",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/yndMgG2j49oNCQqYrzYcyN1aM39.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6691133,
+        "name": "Braggin' Slayer",
+        "overview": "In Hamdonia, Prince Shmeat and Tofu Todd embark on a quest to defeat the Maw.",
+        "air_date": "2026-07-31",
+        "season_number": 5,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/h4T9F5TOFrOnsZJ6FxCmu2HQvEx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6691139,
+        "name": "Scaredy Pat",
+        "overview": "After learning what stage fright is, Patrick fears his own audience.",
+        "air_date": "2026-07-31",
+        "season_number": 5,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/dbx5ueVh10PbcWsPwRPZHuDptFp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7107685,
+        "name": "Make Yourself Pat Home",
+        "overview": "Patrick overstays his welcome at the SquarePants home.",
+        "air_date": "2026-08-07",
+        "season_number": 5,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/qlqeqNI4i9UQTxyYIT1KZw0dP0J.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7107693,
+        "name": "Accidentally in Love",
+        "overview": "GrandPat injures himself for Nurse Helga's attention.",
+        "air_date": "2026-08-07",
+        "season_number": 5,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/dCzQc1mr5oWE9eWyvIcHFGUsNPS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7107706,
+        "name": "Neighborhood Wash",
+        "overview": "The Star's neighbor Gladys works as a neighborhood vigilante.",
+        "air_date": "2026-08-21",
+        "season_number": 5,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/1e89N4RCruzz20dFeYdwcSLvfG2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7107714,
+        "name": "A Fridge Too Far",
+        "overview": "Patrick, GrandPat, and Cecil want Bunny to honor their accomplishments on the fridge.",
+        "air_date": "2026-08-21",
+        "season_number": 5,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/i7eZnANxFgyU9qrg4IPhpVaUavM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7107719,
+        "name": "The Barbarian Next Door",
+        "overview": "Pat the Hapless is banished to another dimension.",
+        "air_date": "2026-08-28",
+        "season_number": 5,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/66nnWWjwIeudXVKsNpZHbqOspWL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7107724,
+        "name": "Runaway Patrick",
+        "overview": "Patrick leaves his old life behind and ends up accidentally adopting a new family.",
+        "air_date": "2026-08-28",
+        "season_number": 5,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/ccmHVhQZNTMJKi4huFggKAe87Vr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7107735,
+        "name": "Dad Election",
+        "overview": "After Patrick learns about \"Dad Privileges,\" Patrick and Cecil compete in the Dad Election.",
+        "air_date": "2026-09-11",
+        "season_number": 5,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/5D7zw8xXLA7aGaXfcm0qilxqZQJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7107740,
+        "name": "Supermarket Stars",
+        "overview": "The Star family takes over the grocery store.",
+        "air_date": "2026-09-11",
+        "season_number": 5,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/fgLXYzpx1MtxtRe9Tw8K55y1Mzt.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 7107745,
+        "name": "Witless for the Prosecution",
+        "overview": "SpongeBob represents Patrick in Kid Court.",
+        "air_date": "2026-09-18",
+        "season_number": 5,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/eYAftLZGveD8X8BmLQi7GpPKlFV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7107752,
+        "name": "Time for the News",
+        "overview": "Perch travels through time to cover historical events.",
+        "air_date": "2026-09-18",
+        "season_number": 5,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/cvpva9mFllSUXFgFINcGbKEslSM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7215473,
+        "name": "Gone Bootin'",
+        "overview": "Cecil and his friends go on a fishing trip at the lake.",
+        "air_date": "2026-09-25",
+        "season_number": 5,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/AqFHwWqAbEq7iYIYbM1a7sOoANF.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 7215474,
+        "name": "Roller Bunny",
+        "overview": "In a post-apocalyptic future, Bunny competes in a Roller Derby match to save the world.",
+        "air_date": "2026-09-25",
+        "season_number": 5,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/cTznob1TSgHGP8AzuKm23BXVV8Y.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 7215475,
+        "name": "Squ-AD-ina",
+        "overview": "Squidina and SpongeBob shoot advertisements to fund the Patrick Show.",
+        "air_date": "2026-10-02",
+        "season_number": 5,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/yRE32jZnBkIf6ZZr3uyixV95KiZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7215476,
+        "name": "Don't Friend the Reaper",
+        "overview": "GrandPat takes over Death's job for a day.",
+        "air_date": "2026-10-02",
+        "season_number": 5,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/oRLtpfH8t98GcrZYxhAErA59uym.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7215477,
+        "name": "Pat Alone... At Home",
+        "overview": "When Patrick is left home alone, he protects the house from burglars.",
+        "air_date": "2026-10-09",
+        "season_number": 5,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/ykHC9LQfXJlNVm3UYjjUASqbFFx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7215478,
+        "name": "Seagull Scout Adventures",
+        "overview": "Squidward and SpongeBob need Patrick to earn one Seagull Scout badge.",
+        "air_date": "2026-10-09",
+        "season_number": 5,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/nI8DGULSfrn0nbLMLO1CHWkRyxF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7874115,
+        "name": "Scary Tales",
+        "overview": "Hans reads the Stars' haunted fairy tales.",
+        "air_date": "2026-10-12",
+        "season_number": 5,
+        "episode_number": 23,
+        "runtime": 22,
+        "still_path": "/6zbI20s5Z6pZiMkkDnS8nQVvXZI.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 7107756,
+        "name": "The Squid and the Square",
+        "overview": "After capturing the Lawnies' attention, SpongeBob and Squidward become a hit new live act.",
+        "air_date": "2026-10-16",
+        "season_number": 5,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": "/zR83JVmDaHVWzfdIDHfoioJAt8D.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7107760,
+        "name": "The Over-Under",
+        "overview": "After Cecil stumbles into a pile of underwear, he becomes an underwear salesman.",
+        "air_date": "2026-10-16",
+        "season_number": 5,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": "/8486yq7n9qkTRn2LtPoSzreV8CY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7215481,
+        "name": "Toilet Training",
+        "overview": "After biting Squidward, Tinkle is sent to obedience training.",
+        "air_date": "2026-10-23",
+        "season_number": 5,
+        "episode_number": 26,
+        "runtime": 11,
+        "still_path": "/cdZR97b2iwqQymClfrFcappZOxM.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 7215480,
+        "name": "The Patrick Show Reunion",
+        "overview": "In the not-so-distant future, the Star family creates a reunion episode.",
+        "air_date": "2026-10-23",
+        "season_number": 5,
+        "episode_number": 27,
+        "runtime": 11,
+        "still_path": "/z8DJVWOaIUFDb63WARVzXWslz9u.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 7438096,
+        "name": "Squidina and the Brain",
+        "overview": "When Patrick leaves his brain at home, Squidina needs to work with it to find his body.",
+        "air_date": "2026-10-30",
+        "season_number": 6,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/vdqcYzPC3rfN3zFveS37hgfwMIz.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 7702268,
+        "name": "Day of the Snail",
+        "overview": "When SpongeBob goes on a trip with his parents for a day, he asks Squidina to pet sit Gary.",
+        "air_date": "2026-10-30",
+        "season_number": 6,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/59MObrf5mEgG8nWS0xjGOR6q1Fr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7702271,
+        "name": "Vide OH-NO!",
+        "overview": "After realizing they taped over Cecil's home videos, Patrick and Squidina time travel to retape their family's most important memories.",
+        "air_date": "2026-11-06",
+        "season_number": 6,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/6v2IqUKLScOjMqcvnQIKPXILKm7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7702273,
+        "name": "The Cool Uncle",
+        "overview": "Cecil's brother Ricky takes Patrick out for a day to show him how to be \"cool\".",
+        "air_date": "2026-11-06",
+        "season_number": 6,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/2q2tbWD6KAm8787pAfnLHVbBoxM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7702277,
+        "name": "Drive-In Me Crazy",
+        "overview": "The Stars go to the drive-in movie theater.",
+        "air_date": "2026-11-13",
+        "season_number": 6,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/7zrqGCIxbo9WR26lbfeNdQ2jJhk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7702278,
+        "name": "A Stone Age Star is Born",
+        "overview": "Patrick and Cave Pat switch places.",
+        "air_date": "2026-11-13",
+        "season_number": 6,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/ajGPCqWGXkUlTfoCTokvDn178Ao.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7702279,
+        "name": "Game Over, Patrick",
+        "overview": "Patrick, GrandPat, and Squidina get trapped inside a video game.",
+        "air_date": "2026-11-20",
+        "season_number": 6,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/29YojVlRRZR5nqBjoWuF6oqPAva.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7702280,
+        "name": "This Old Coffee Pot",
+        "overview": "After Cecil breaks his mustache, Patrick is left in charge of renovating the Star home.",
+        "air_date": "2026-11-20",
+        "season_number": 6,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/9HmR4yoo1nBI279khBcDW3xqKlD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7974453,
+        "name": "Snowbound! A Star Family Christmas",
+        "overview": "Patrick and his family share Christmas stories while snowed in at home.",
+        "air_date": "2026-11-27",
+        "season_number": 6,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": "/hfZMcfgaoTG64TgPd9jTwaqul6z.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7702881,
+        "name": "Litter Jitters",
+        "overview": "The Stars are forced to clean up a highway.",
+        "air_date": null,
+        "season_number": 6,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/nnY0TJJ6OPugjrrjrcPgHNATJq7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7702886,
+        "name": "GrandPat: The Documentary",
+        "overview": "Squidina films a documentary about GrandPat.",
+        "air_date": null,
+        "season_number": 6,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/Asm7iUYXCeMpF6YRCSZioMXM5qI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7702281,
+        "name": "When Life Gives You Lemons",
+        "overview": "Patrick, GrandPat, and Cecil steal Granny Tentacles' lemons to start a lemonade business and face sour consequences.",
+        "air_date": null,
+        "season_number": 6,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": "/rTes9sbmctDlGTpa8rOH0QN0HYd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7974452,
+        "name": "The Sound of Patrick",
+        "overview": "In a behind-the-scenes documentary, the story of the Star family's rise and fall as a musical sensation is revealed.",
+        "air_date": null,
+        "season_number": 6,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7974454,
+        "name": "World's Greatest Mug",
+        "overview": "Patrick and Squidina must replace Bunny's broken mug to turn her back into the world's greatest mom.",
+        "air_date": null,
+        "season_number": 6,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7974455,
+        "name": "Squid Sitters",
+        "overview": "While Bunny and Cecil take GrandPat to the doctor, Patrick and SpongeBob babysit Squidina.",
+        "air_date": null,
+        "season_number": 6,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt12915960:0:1",
         "title": "Ghost",
+        "released": "2021-10-15",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2021-10-15T00:00:00.000Z",
-        "overview": "In this short, Dr. Plankenstein and SpongeMonster encounter a ghost.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/0/1/w780.jpg",
-        "moviedb_id": 7258213
+        "overview": "In this short, Dr. Plankenstein and SpongeMonster encounter a ghost."
       },
       {
         "id": "tt12915960:0:2",
         "title": "Pumpkin Carving",
+        "released": "2021-10-15",
         "season": 0,
         "episode": 2,
-        "number": 2,
-        "released": "2021-10-15T00:00:01.000Z",
-        "overview": "In this short, Dr. Plankenstein's dimwitted minions celebrate Halloween with pumpkin carving.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/0/2/w780.jpg",
-        "moviedb_id": 7258214
+        "overview": "In this short, Dr. Plankenstein's dimwitted minions celebrate Halloween with pumpkin carving."
       },
       {
         "id": "tt12915960:1:1",
         "title": "Late for Breakfast",
+        "released": "2021-07-09",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-07-09T00:00:00.000Z",
         "overview": "Patrick presents a show about food after missing out on a hearty breakfast.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/1/w780.jpg",
-        "moviedb_id": 3000687
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uIrAG7khqXpcQ4Ggfg14Wvbl07I.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:2",
         "title": "Bummer Jobs",
+        "released": "2021-07-09",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-07-09T00:00:01.000Z",
         "overview": "Patrick and SpongeBob experience the wonders of the workforce.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/2/w780.jpg",
-        "moviedb_id": 3036082
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9lsK3iw98PSqJKuk2X4nqCFKf6A.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:3",
         "title": "Pat-a-thon",
+        "released": "2021-07-16",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2021-07-16T00:00:00.000Z",
         "overview": "Patrick hosts a telethon to raise money for snails that can't dance.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/3/w780.jpg",
-        "moviedb_id": 3071917
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tnkWipMbAb7Ylj1ojxqvV8YZPjB.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:4",
         "title": "Lost in Couch",
+        "released": "2021-07-16",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2021-07-16T00:00:01.000Z",
         "overview": "Patrick loses the remote in the cushions, so he journeys into the couch to track it down.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/4/w780.jpg",
-        "moviedb_id": 3071916
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xo6pftgTdUkxFWznOeLMAxq7FV0.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:5",
         "title": "Stair Wars",
+        "released": "2021-07-23",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2021-07-23T00:00:00.000Z",
         "overview": "Patrick and GrandPat try to pass each other on the stairs, leading to a ludicrous conflict.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/5/w780.jpg",
-        "moviedb_id": 3071919
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u5SjcELuYs3TCuEa6Qzx45NFmo5.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:6",
         "title": "Enemies à la Mode",
+        "released": "2021-07-23",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2021-07-23T00:00:01.000Z",
         "overview": "Members of the Star family confront their absurd rivalries.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/6/w780.jpg",
-        "moviedb_id": 3071922
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zGjFpz4UdbZnLnT9vVFk2qvmEFg.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:7",
         "title": "The Haunting of Star House",
+        "released": "2021-07-30",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2021-07-30T00:00:00.000Z",
         "overview": "Patrick hires cheap ghosts to haunt his house, but he ends up getting just what he paid for.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/7/w780.jpg",
-        "moviedb_id": 3154867
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pzemCxb7chE2c1b7sYwpMZDow7L.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:8",
         "title": "Squidina's Little Helper",
+        "released": "2021-08-06",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2021-08-06T00:00:00.000Z",
         "overview": "Squidina hires an assistant who's a little too good at his job.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/8/w780.jpg",
-        "moviedb_id": 3154868
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hkmoXAjHO5VBQnD6OVLouuusqzX.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:9",
         "title": "I Smell a Pat",
+        "released": "2021-08-13",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2021-08-13T00:00:00.000Z",
         "overview": "The Patrick Star Show is interrupted by a most peculiar stench.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/9/w780.jpg",
-        "moviedb_id": 3154869
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kVqY6OKh3dC7B1JntDUcpDgI54I.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:10",
         "title": "Terror at 20,000 Leagues",
+        "released": "2021-10-22",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2021-10-22T00:00:00.000Z",
         "overview": "The Patrick Show presents a Halloween TV special.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/10/w780.jpg",
-        "moviedb_id": 3494933
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3uw3MkkPZ8tn8SEn7QCenur8XyF.jpg",
+        "runtime": 22
       },
       {
         "id": "tt12915960:1:11",
         "title": "Gas Station Vacation",
+        "released": "2021-10-29",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2021-10-29T00:00:00.000Z",
         "overview": "The Star Family heads to their favorite resort.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/11/w780.jpg",
-        "moviedb_id": 3657701
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zYeyT778dotiNa3DnIQsz9sRBvC.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:12",
         "title": "Bunny the Barbarian",
+        "released": "2021-11-05",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2021-11-05T00:00:00.000Z",
         "overview": "Bunny goes on a mid-day adventure to a forgotten age.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/12/w780.jpg",
-        "moviedb_id": 3657702
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dyY2RbS4Hrwlz9l271ftvVoEWVH.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:13",
         "title": "The Yard Sale",
+        "released": "2021-11-19",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2021-11-19T00:00:00.000Z",
         "overview": "GrandPat prevents his precious memories from being sold at a family yard sale.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/13/w780.jpg",
-        "moviedb_id": 3657703
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u1Em6WchHWMj8yeVZx1v3sdvh2l.jpg",
+        "runtime": 22
       },
       {
         "id": "tt12915960:1:14",
         "title": "Just in Time for Christmas",
+        "released": "2021-12-03",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2021-12-03T00:00:00.000Z",
         "overview": "Patrick travels through time to find last minute Christmas gifts for his family.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/14/w780.jpg",
-        "moviedb_id": 3657704
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7aOcP6koJgonH8fnW4tbgoHkYWs.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:15",
         "title": "Who's a Big Boy?",
+        "released": "2022-03-04",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2022-03-04T00:00:00.000Z",
         "overview": "Patrick hits an unnatural growth spurt in his late adolescence.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/15/w780.jpg",
-        "moviedb_id": 3657705
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pJAQujKcTmVzwabrwWhhqDYq3Gg.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:16",
         "title": "Klopnodian Heritage Festival",
+        "released": "2022-03-11",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2022-03-11T00:00:00.000Z",
         "overview": "The Star Family learns the cultural traditions of the old country.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/16/w780.jpg",
-        "moviedb_id": 3657706
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bEniBrih4n3RcoR11wOPlktTHE0.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:17",
         "title": "To Dad and Back",
+        "released": "2022-03-18",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2022-03-18T00:00:00.000Z",
         "overview": "Patrick ventures inside Cecil to learn how the body works.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/17/w780.jpg",
-        "moviedb_id": 3657707
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8ZDdhNG2F4wcz0XmI7THvsTpOft.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:18",
         "title": "Survivoring",
+        "released": "2022-03-25",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2022-03-25T00:00:00.000Z",
         "overview": "Cecil takes his kids camping, but Squidina wants the drama of reality TV.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/18/w780.jpg",
-        "moviedb_id": 3657708
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4wPaYj8u0AbiJhboD4mZJ9YU3HK.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:19",
         "title": "X Marks the Pot",
+        "released": "2022-04-01",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2022-04-01T00:00:00.000Z",
         "overview": "A classic villain returns to his former lair, only to find the Star Family inhabiting it.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/19/w780.jpg",
-        "moviedb_id": 3657709
+        "thumbnail": "https://image.tmdb.org/t/p/w500/16OSatDUXWc8NObVTGZUt7aCIJG.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:20",
         "title": "Patrick's Alley",
+        "released": "2022-04-08",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2022-04-08T00:00:00.000Z",
         "overview": "The Patrick Show rebrands for a younger audience.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/20/w780.jpg",
-        "moviedb_id": 3657710
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3Z6XZlTOLGYWS8u6qVAE1AjA69.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:21",
         "title": "Pearl Wants to Be a Star",
+        "released": "2022-04-15",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2022-04-15T00:00:00.000Z",
         "overview": "Pearl stars in a guest appearance on The Patrick Show.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/21/w780.jpg",
-        "moviedb_id": 3657711
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dwKxElEV7sMpkP9PyzFqN9kbEsG.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:22",
         "title": "Nitwit Neighborhood News",
+        "released": "2022-07-22",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2022-07-22T00:00:00.000Z",
         "overview": "Patrick and Squidina report the news around Bikini Bottom.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/22/w780.jpg",
-        "moviedb_id": 3657713
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cqpNl3BZ29OTYb8l58uiSrZS8b2.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:23",
         "title": "Mid-Season Finale",
+        "released": "2022-07-22",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2022-07-22T00:00:01.000Z",
         "overview": "The Patrick Show presents the epic conclusion to the first half of its first season.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/23/w780.jpg",
-        "moviedb_id": 3657714
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y7PjxGy7YPRqhJpfwbh2JIybyBq.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:24",
         "title": "Shrinking Stars",
+        "released": "2023-01-13",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2023-01-13T00:00:00.000Z",
         "overview": "The Star family finds themselves getting smaller and smaller.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/24/w780.jpg",
-        "moviedb_id": 3657715
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pb8q1McsQ1QyD5M6iVBjlqi8JZV.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:25",
         "title": "Uncredible Journey",
+        "released": "2023-02-10",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2023-02-10T00:00:00.000Z",
         "overview": "Tinkle, Ouchie, and Pinkeye must venture back home together after being taken away by mistake.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/25/w780.jpg",
-        "moviedb_id": 3816714
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6vqOfshJNTIkJEhtUJ5tP0wladz.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:26",
         "title": "Host-a-Palooza",
+        "released": "2023-02-17",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2023-02-17T00:00:00.000Z",
         "overview": "Patrick gets injured, so his family members take turns hosting the show.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/26/w780.jpg",
-        "moviedb_id": 3816716
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3gF5vpN5bNGOztOBjDd3g76mmhv.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:27",
         "title": "Backpay Payback",
+        "released": "2023-02-24",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2023-02-24T00:00:00.000Z",
         "overview": "Granny Tentacles helps Squidward collect his paper delivery money from Cecil.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/27/w780.jpg",
-        "moviedb_id": 3657717
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m8uLvGnbf8C7hGVyjEC3JI7LJvM.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:28",
         "title": "House Hunting",
+        "released": "2023-03-03",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2023-03-03T00:00:00.000Z",
         "overview": "The Star family house runs away from home.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/28/w780.jpg",
-        "moviedb_id": 3657718
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zdpureY5qrjvxtFoiyOvbk3wdzT.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:29",
         "title": "Super Sitters",
+        "released": "2023-04-10",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "2023-04-10T00:00:00.000Z",
         "overview": "Patrick and SpongeBob go back in time to watch Mermaid Man and Barnacle Boy when they were new.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/29/w780.jpg",
-        "moviedb_id": 3657712
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cwP4pxcHukn11Zf5nLSdmL9WDzO.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:30",
         "title": "FitzPatrick",
+        "released": "2023-04-11",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "2023-04-11T00:00:00.000Z",
         "overview": "Patrick's evil twin cousin shows up to ruin Patrick's reputation.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/30/w780.jpg",
-        "moviedb_id": 3657716
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kVusBLtMR6SJipLI07epxPOWiZc.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:31",
         "title": "The Drooling Fool",
+        "released": "2023-04-12",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "2023-04-12T00:00:00.000Z",
         "overview": "Patrick's uncontrollable drooling gets out of hand and mouth.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/31/w780.jpg",
-        "moviedb_id": 4089173
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oWlnELGGdEfBba4AuS6hgR34qfr.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:32",
         "title": "Patrick’s Got a Zoo Loose",
+        "released": "2023-04-13",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "2023-04-13T00:00:00.000Z",
         "overview": "A shape-shifting alien runs loose in the Star home.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/32/w780.jpg",
-        "moviedb_id": 4089179
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hGuDr6VXDI3wJTneGwoqop9XjpU.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:33",
         "title": "The Patterfly Effect",
+        "released": "2023-04-17",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "2023-04-17T00:00:00.000Z",
         "overview": "Patrick messes with the space-time continuum.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/33/w780.jpg",
-        "moviedb_id": 4089182
+        "thumbnail": "https://image.tmdb.org/t/p/w500/48X2xZRFrA659rFVHwrdoTxthi4.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:34",
         "title": "A Space Affair to Remember",
+        "released": "2023-04-18",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "2023-04-18T00:00:00.000Z",
         "overview": "While Cecil and Bunny celebrate their anniversary in outer space, Patrick and Squidina throw a house party.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/34/w780.jpg",
-        "moviedb_id": 4089183
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mvHsJetH8tFWf1HM6uSHBqywF4m.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:35",
         "title": "Home ECCH!",
+        "released": "2023-04-19",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "2023-04-19T00:00:00.000Z",
         "overview": "Squidina hosts a television show to pass a home economics class.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/35/w780.jpg",
-        "moviedb_id": 4089187
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e8jtZNHscBkqw6NMWzlTHGdmqVz.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:36",
         "title": "Fun & Done!",
+        "released": "2023-04-20",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "2023-04-20T00:00:00.000Z",
         "overview": "Patrick and SpongeBob try to unlock a dull child's imagination.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/36/w780.jpg",
-        "moviedb_id": 4089188
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6na9v4qEZCX4JWVdPtLhzAK2J5S.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:37",
         "title": "The Lil' Patscals",
+        "released": "2023-04-24",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "2023-04-24T00:00:00.000Z",
         "overview": "Patrick learns about GrandPat's childhood.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/37/w780.jpg",
-        "moviedb_id": 4117514
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5ilkZRHItdxUg8NIga4JH8WMyol.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:38",
         "title": "The Prehistoric Patrick Star Show",
+        "released": "2023-04-25",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "2023-04-25T00:00:00.000Z",
         "overview": "In a pre-historic era, Cave Pat hosts a show with his family.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/38/w780.jpg",
-        "moviedb_id": 4117515
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Iw9AHUqtvdKuVOLogtZzphq8nC.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:39",
         "title": "The Patrick Show Sells Out",
+        "released": "2023-04-26",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "2023-04-26T00:00:00.000Z",
         "overview": "The Patrick Show! gets competing sponsors.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/39/w780.jpg",
-        "moviedb_id": 4117529
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nKf3SvtEWa5xvfzE1ObBVzIV1M8.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:40",
         "title": "Neptune’s Ball",
+        "released": "2023-04-27",
         "season": 1,
         "episode": 40,
-        "number": 40,
-        "released": "2023-04-27T00:00:00.000Z",
         "overview": "The Star family visits King Neptune's palace.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/40/w780.jpg",
-        "moviedb_id": 4117531
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qJH4iOzijZthFOXBWJoGOIxGNZq.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:41",
         "title": "Dad’s Stache Stash",
+        "released": "2023-05-01",
         "season": 1,
         "episode": 41,
-        "number": 41,
-        "released": "2023-05-01T00:00:00.000Z",
         "overview": "Cecil shows Patrick his mustache collection.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/41/w780.jpg",
-        "moviedb_id": 4117532
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6dwxffAXxYFHmnLot0LtMpQmUse.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:42",
         "title": "A Root Galoot",
+        "released": "2023-05-02",
         "season": 1,
         "episode": 42,
-        "number": 42,
-        "released": "2023-05-02T00:00:00.000Z",
         "overview": "The Star family brings a mandrake root into their home.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/42/w780.jpg",
-        "moviedb_id": 4117534
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2G9NisdWijExAU94EkIoeAL2gYo.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:43",
         "title": "The Starry Awards",
+        "released": "2023-05-03",
         "season": 1,
         "episode": 43,
-        "number": 43,
-        "released": "2023-05-03T00:00:00.000Z",
         "overview": "Patrick hosts an award ceremony.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/43/w780.jpg",
-        "moviedb_id": 4117535
+        "thumbnail": "https://image.tmdb.org/t/p/w500/og76ordze8k68M4WVKJkDsmSJap.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:44",
         "title": "Blorpsgiving",
+        "released": "2023-05-04",
         "season": 1,
         "episode": 44,
-        "number": 44,
-        "released": "2023-05-04T00:00:00.000Z",
         "overview": "Captain Doug Quasar meets Pat-Tron's robot family.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/44/w780.jpg",
-        "moviedb_id": 4117536
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m7GzzPBvOgccq0vB94OBTl8f1kk.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:45",
         "title": "Stuntin’",
+        "released": "2023-07-03",
         "season": 1,
         "episode": 45,
-        "number": 45,
-        "released": "2023-07-03T00:00:00.000Z",
         "overview": "Patrick gets a stunt double.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/45/w780.jpg",
-        "moviedb_id": 4117537
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vwUkg8AO9FsDv5HzkwUT7XOLSy8.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:46",
         "title": "Olly Olly Organ Free",
+        "released": "2023-07-04",
         "season": 1,
         "episode": 46,
-        "number": 46,
-        "released": "2023-07-04T00:00:00.000Z",
         "overview": "In a notion of protest, Patrick's organs leave his body.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/46/w780.jpg",
-        "moviedb_id": 4117538
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Trlp5Alypvn73IWSoSUq6zcHez.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:47",
         "title": "Which Witch is Which?",
+        "released": "2023-07-05",
         "season": 1,
         "episode": 47,
-        "number": 47,
-        "released": "2023-07-05T00:00:00.000Z",
         "overview": "Bunny's mother makes a visit from the old country.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/47/w780.jpg",
-        "moviedb_id": 4117539
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5P0HoAMbwTdlAlgraYUw9uzn0LY.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:48",
         "title": "Get Off My Lawnie",
+        "released": "2023-07-06",
         "season": 1,
         "episode": 48,
-        "number": 48,
-        "released": "2023-07-06T00:00:00.000Z",
         "overview": "Granny Tentacles gets her own spin-off show.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/48/w780.jpg",
-        "moviedb_id": 4117540
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2jncPdwKEAbzdxueGFtdUA48a3C.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:49",
         "title": "Bubble Bass Reviews",
+        "released": "2023-07-24",
         "season": 1,
         "episode": 49,
-        "number": 49,
-        "released": "2023-07-24T00:00:00.000Z",
         "overview": "Bubble Bass reviews and critiques The Patrick Show.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/49/w780.jpg",
-        "moviedb_id": 4117541
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7eQMuBqDcGk2ZlAt16QRi0thFlb.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:1:50",
         "title": "Patrick’s Prison Pals",
+        "released": "2023-07-25",
         "season": 1,
         "episode": 50,
-        "number": 50,
-        "released": "2023-07-25T00:00:00.000Z",
         "overview": "Bunny brings Patrick to prison for \"Bring Your Kid to Work Day.\"",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/1/50/w780.jpg",
-        "moviedb_id": 4117542
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hXQSamTYrYvns0Z7OquN7K83OUR.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:1",
         "title": "The Patrick Show Cashes In",
+        "released": "2023-07-26",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-07-26T00:00:00.000Z",
         "overview": "The Patrick Show sells merchandise in order to fund its second season.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/1/w780.jpg",
-        "moviedb_id": 4416166
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aAGs85CIuUtms4mffAWo6EEIA37.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:2",
         "title": "The Star Games",
+        "released": "2023-07-27",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-07-27T00:00:00.000Z",
         "overview": "Patrick hosts a series of game shows.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/2/w780.jpg",
-        "moviedb_id": 4416167
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sbc3cUHITwGramqcFZY4eSHpSrY.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:3",
         "title": "Super Stars",
+        "released": "2023-11-06",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-11-06T00:00:00.000Z",
         "overview": "The Star Family is a team of superheroes.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/3/w780.jpg",
-        "moviedb_id": 4416168
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mkgTAJkMmop9N9biCp3LDfQnuTL.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:4",
         "title": "Now You Museum, Now You Don't",
+        "released": "2023-11-07",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-11-07T00:00:00.000Z",
         "overview": "Cecil works as a security guard at Lady Upturn’s art museum.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/4/w780.jpg",
-        "moviedb_id": 4416169
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m4eTg1IG3PZAhB2KRuxVttyi5om.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:5",
         "title": "10 and 1 Toliets",
+        "released": "2023-11-08",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-11-08T00:00:00.000Z",
         "overview": "The Stars’ pet toilet Tinkle has puppies.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/5/w780.jpg",
-        "moviedb_id": 4416170
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xBUlAVJKXHFvDpjbY5Mjp9R4N2k.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:6",
         "title": "Family Plotz",
+        "released": "2023-11-09",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-11-09T00:00:00.000Z",
         "overview": "The Star family spends a day playing at the cemetery.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/6/w780.jpg",
-        "moviedb_id": 4416171
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t4iMTBIQRNh8tAE10uyYhFsi2C4.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:7",
         "title": "The Wrath of Shmandor",
+        "released": "2023-11-13",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-11-13T00:00:00.000Z",
         "overview": "The tiny futuristic city of Shmandor exacts revenge on Patrick.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/7/w780.jpg",
-        "moviedb_id": 4794927
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hgleNvLwibUsrXGViJcCssECt4p.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:8",
         "title": "There Goes the Neighborhood",
+        "released": "2023-11-14",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-11-14T00:00:00.000Z",
         "overview": "Patrick and Squidina go on location to interview their neighbors.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/8/w780.jpg",
-        "moviedb_id": 4794928
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b6NwlzScccNY00xRmzqwofb6rLn.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:9",
         "title": "Movie Stars",
+        "released": "2023-11-15",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2023-11-15T00:00:00.000Z",
         "overview": "Patrick and SpongeBob work at the movie theater.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/9/w780.jpg",
-        "moviedb_id": 4794929
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lznHQzSzIVZFMPiA6u0gN82EbH7.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:10",
         "title": "Dr. Smart Science",
+        "released": "2023-11-16",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2023-11-16T00:00:00.000Z",
         "overview": "With Sandy's guidance, Patrick hosts a science show.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/10/w780.jpg",
-        "moviedb_id": 4794930
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a0CYZL9jbYXdGu9yJ3VeO7w9KlT.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:11",
         "title": "The Commode Episode",
+        "released": "2024-02-13",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2024-02-13T00:00:00.000Z",
         "overview": "Patrick gets stuck in the bathroom.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/11/w780.jpg",
-        "moviedb_id": 4979419
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mQ6adROdR9rTomnuVAvZh4tbxvd.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:12",
         "title": "Tying the Klop-Knot",
+        "released": "2024-02-15",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2024-02-15T00:00:00.000Z",
         "overview": "Bunny and Cecil need to get married again.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/12/w780.jpg",
-        "moviedb_id": 4979420
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5ee7vIBFxyWwyNa0zK9iHqW9g9G.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:13",
         "title": "Chum Bucket List",
+        "released": "2024-02-21",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2024-02-21T00:00:00.000Z",
         "overview": "SpongeBob helps Patrick fulfill his bucket list.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/13/w780.jpg",
-        "moviedb_id": 4979421
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ncdc2MSRMC9jDkhHdVLxJzN9ZYG.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:14",
         "title": "Big Baby Patrick",
+        "released": "2024-02-22",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2024-02-22T00:00:00.000Z",
         "overview": "Patrick has a nostalgic meltdown.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/14/w780.jpg",
-        "moviedb_id": 4979422
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6OnLJMupRwasggiENdFKQSMVHVr.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:15",
         "title": "Is There a Director in the House?",
+        "released": "2024-02-27",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2024-02-27T00:00:00.000Z",
         "overview": "While Squidina is away at camp, Patrick needs a new director.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/15/w780.jpg",
-        "moviedb_id": 5126958
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sAcCYfY8TLZwax9HFwoeWg4KRdI.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:16",
         "title": "Star Cruise",
+        "released": "2024-02-28",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2024-02-28T00:00:00.000Z",
         "overview": "The Star family is abducted by aliens.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/16/w780.jpg",
-        "moviedb_id": 5126960
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g7Mfl0rfMlicYrtbKXjYXPxoQts.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:17",
         "title": "Best Served Cold",
+        "released": "2024-02-29",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2024-02-29T00:00:00.000Z",
         "overview": "The enemies of the Star family team up to exact revenge.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/17/w780.jpg",
-        "moviedb_id": 5136709
+        "thumbnail": "https://image.tmdb.org/t/p/w500/36BAWOmqbcCFgZXB37DOVc7Shgx.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:18",
         "title": "Tattoo Hullabaloo",
+        "released": "2024-05-20",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2024-05-20T00:00:00.000Z",
         "overview": "Bunny loses a tattoo.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/18/w780.jpg",
-        "moviedb_id": 5136710
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gs9B895Jnc05sw520hTSzqs4m1.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:19",
         "title": "Too Many Patricks",
+        "released": "2024-05-20",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2024-05-20T00:00:01.000Z",
         "overview": "Patrick hires more Patricks to perform at birthday parties.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/19/w780.jpg",
-        "moviedb_id": 5319941
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cvm6ltN2dBZgiRS8K7ZHooypXPF.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:20",
         "title": "Much Tofu About Nothing",
+        "released": "2024-05-21",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2024-05-21T00:00:00.000Z",
         "overview": "Pat-Thos shares a Hamdonian tale of love and pork products.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/20/w780.jpg",
-        "moviedb_id": 5319943
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1ZRXWjAWfS3MDiOCSjPMa4jY5cB.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:21",
         "title": "Face/Off-Model",
+        "released": "2024-05-22",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2024-05-22T00:00:00.000Z",
         "overview": "Patrick wakes up off-model.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/21/w780.jpg",
-        "moviedb_id": 5319945
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iYWP9icycMNniZULJSlbjz5sUqC.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:22",
         "title": "5 Star Restaurant",
+        "released": "2024-05-23",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2024-05-23T00:00:00.000Z",
         "overview": "The Star family works at the Krusty Krab.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/22/w780.jpg",
-        "moviedb_id": 5319946
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dxLif2SwfDqKfVxNp7abV87cMW5.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:23",
         "title": "At Home, on the Lam",
+        "released": "2024-07-22",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2024-07-22T00:00:00.000Z",
         "overview": "Bunny tries to punish Patrick for chocolate-favored crimes.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/23/w780.jpg",
-        "moviedb_id": 5456431
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uIVkvr0KIxAC0vrbnpjXOT0dbfy.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:24",
         "title": "Pick Patrick's Path",
+        "released": "2024-07-23",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2024-07-23T00:00:00.000Z",
         "overview": "The Lawnies vote for what Patrick does next in a special \"Choose Your Own Adventure\" episode of The Patrick Show.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/24/w780.jpg",
-        "moviedb_id": 5456432
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nvPrNRUTu5lEjqhrs8WlgWBkMU4.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:25",
         "title": "Time to Eat",
+        "released": "2024-07-24",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2024-07-24T00:00:00.000Z",
         "overview": "Patrick hosts a time-travelling food show.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/25/w780.jpg",
-        "moviedb_id": 5456433
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mBNmuGqjq8ysUzu4nK87gjt4Ic6.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:2:26",
         "title": "Cleanin' House",
+        "released": "2024-07-25",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2024-07-25T00:00:00.000Z",
         "overview": "While Bunny's in Klopnod, the Star home becomes a mess.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/2/26/w780.jpg",
-        "moviedb_id": 5456435
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ffBuTImLki7WEIlb33IbLKu7z6A.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:1",
         "title": "The Fun Bucket",
+        "released": "2024-07-29",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2024-07-29T00:00:00.000Z",
         "overview": "The Star family parties at the Chum Bucket.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/1/w780.jpg",
-        "moviedb_id": 5493861
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6tuw36wERI0HN6Ov4TmFP0TDgKc.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:2",
         "title": "The Patrick Show After Dark",
+        "released": "2024-07-30",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2024-07-30T00:00:00.000Z",
         "overview": "Patrick hosts his show after dark, exploring what Bikini Bottom is like at night.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/2/w780.jpg",
-        "moviedb_id": 5493862
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9ocAjBm0X25kMt2HnmB6PxSvDb5.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:3",
         "title": "Chopping Spree",
+        "released": "2024-07-31",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2024-07-31T00:00:00.000Z",
         "overview": "Pat the Hapless goes on a barbaric quest to the shopping mall.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/3/w780.jpg",
-        "moviedb_id": 5493863
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lwftDQxAbIKtGmlByQlzsR24RAz.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:4",
         "title": "All Bot Myself",
+        "released": "2024-08-01",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2024-08-01T00:00:00.000Z",
         "overview": "Pat-Tron works for the Star family.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/4/w780.jpg",
-        "moviedb_id": 5493869
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8TKLwX4wZokaSWGnhgLETxxtiBL.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:5",
         "title": "Star-Robics",
+        "released": "2024-08-05",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2024-08-05T00:00:00.000Z",
         "overview": "In this fitness variety show, Patrick learns how to exercise.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/5/w780.jpg",
-        "moviedb_id": 5493872
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wI1CsdBmeWgTndtXh1PStDOL9Ug.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:6",
         "title": "Who's the Dummy Now?",
+        "released": "2024-08-06",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2024-08-06T00:00:00.000Z",
         "overview": "A family of dummies move into the Star home.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/6/w780.jpg",
-        "moviedb_id": 5493873
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dnygZbVr0Z0opffp69TMxiyY8oJ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:7",
         "title": "Patrick Show Land",
+        "released": "2024-08-07",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2024-08-07T00:00:00.000Z",
         "overview": "The Stars run a Patrick Show theme park in their home.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/7/w780.jpg",
-        "moviedb_id": 5493876
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gTxkZvwbrnEVRrD0BCLMhisxvEu.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:8",
         "title": "Legend of the Lost Bathroom",
+        "released": "2024-08-08",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2024-08-08T00:00:00.000Z",
         "overview": "Patrick and Squidina embark on a quest to find the lost bathroom.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/8/w780.jpg",
-        "moviedb_id": 5493877
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y0iN75lkl5M9PK1jQBjPf1r1IW4.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:9",
         "title": "Driven to Drive",
+        "released": "2024-08-19",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2024-08-19T00:00:00.000Z",
         "overview": "Patrick learns to drive.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/9/w780.jpg",
-        "moviedb_id": 5493880
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pcdkOe6a1QCCEv6zXVMGLwpMeIa.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:10",
         "title": "A Patty in Time",
+        "released": "2024-08-20",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2024-08-20T00:00:00.000Z",
         "overview": "Patrick time-travels in a race for the Krusty Krab's newest menu item.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/10/w780.jpg",
-        "moviedb_id": 5493881
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hhvCQjn4GiJxR3IvWfYyMDqq43l.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:11",
         "title": "Pat-per Route",
+        "released": "2024-08-21",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2024-08-21T00:00:00.000Z",
         "overview": "Patrick helps Squidward with his newspaper delivery job to compensate for injuring him.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/11/w780.jpg",
-        "moviedb_id": 5493882
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tcGyr8O8ukA7OL6hRmny5ZmJfn7.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:12",
         "title": "Day of the Dartfish",
+        "released": "2024-08-22",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2024-08-22T00:00:00.000Z",
         "overview": "In the midst of a typical day of scavenging, the Dartfish family discovers a thief in the Star home.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/12/w780.jpg",
-        "moviedb_id": 5493884
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bfGf7nGnITEUGVYYLPjAxIiEUk9.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:13",
         "title": "Something Stupid This Way Comes",
+        "released": "2024-10-14",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2024-10-14T00:00:00.000Z",
         "overview": "Madame Hagfish shares tales of Pat-Tron, Pat the Hapless, and Pat-gor.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/13/w780.jpg",
-        "moviedb_id": 5633038
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zKi4nWbM9k5l0wIgZhrIUoIaBIf.jpg",
+        "runtime": 22
       },
       {
         "id": "tt12915960:3:14",
         "title": "Thanks But No Thanksgiving",
+        "released": "2024-11-25",
         "season": 3,
         "episode": 14,
-        "number": 14,
-        "released": "2024-11-25T00:00:00.000Z",
         "overview": "Patrick’s family celebrates Thanksgiving with his mother’s side of the family.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/14/w780.jpg",
-        "moviedb_id": 5686181
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f2qzzqYnhn6xg81qNl1lC8Pwmn3.jpg",
+        "runtime": 22
       },
       {
         "id": "tt12915960:3:15",
         "title": "Squidina's Holidaze Special",
+        "released": "2024-12-02",
         "season": 3,
         "episode": 15,
-        "number": 15,
-        "released": "2024-12-02T00:00:00.000Z",
         "overview": "Squidina has to direct her school holiday play, but her script was mangled by Patrick.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/15/w780.jpg",
-        "moviedb_id": 5686182
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3mKCEBsx7SKTAL3abyJhZlbxJCn.jpg",
+        "runtime": 22
       },
       {
         "id": "tt12915960:3:16",
         "title": "Patty-Poo",
+        "released": "2024-12-04",
         "season": 3,
         "episode": 16,
-        "number": 16,
-        "released": "2024-12-04T00:00:00.000Z",
         "overview": "Patrick spawns an adorable mini-Patrick who quickly becomes the star of the show, until he outgrows the role.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/16/w780.jpg",
-        "moviedb_id": 5658892
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1m3zilPCITGxcLB2qV06CrZHERm.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:17",
         "title": "Swaptoberfest",
+        "released": "2024-12-06",
         "season": 3,
         "episode": 17,
-        "number": 17,
-        "released": "2024-12-06T00:00:00.000Z",
         "overview": "The Star family celebrates the Klopnodian holiday Swaptoberfest by swapping identities with each other.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/17/w780.jpg",
-        "moviedb_id": 5658898
+        "thumbnail": "https://image.tmdb.org/t/p/w500/64G7uuWIwA2E1HJA5fDNL14PUKY.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:18",
         "title": "Patrickle Jokes",
+        "released": "2024-12-10",
         "season": 3,
         "episode": 18,
-        "number": 18,
-        "released": "2024-12-10T00:00:00.000Z",
         "overview": "Patrick and Squidina go undercover to investigate a corrupt novelty product factory.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/18/w780.jpg",
-        "moviedb_id": 5759211
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dURp7mAW2ptmpjuZhBH38yloSlz.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:19",
         "title": "Pat Roast",
+        "released": "2024-12-12",
         "season": 3,
         "episode": 19,
-        "number": 19,
-        "released": "2024-12-12T00:00:00.000Z",
         "overview": "The Patrick Show presents the \"Roast of Patrick Star.\"",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/19/w780.jpg",
-        "moviedb_id": 5759212
+        "thumbnail": "https://image.tmdb.org/t/p/w500/slMjwV0OtCBn4UVwS3a105UbX9m.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:20",
         "title": "All Out of Idea Bricks",
+        "released": "2024-12-16",
         "season": 3,
         "episode": 20,
-        "number": 20,
-        "released": "2024-12-16T00:00:00.000Z",
         "overview": "Patrick and Squidina follow their last idea to bring into RandomLand.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/20/w780.jpg",
-        "moviedb_id": 5759213
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xVyBkPynV13Ax5vty5CPxY8dPSL.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:21",
         "title": "A Fool Schooled",
+        "released": "2024-12-18",
         "season": 3,
         "episode": 21,
-        "number": 21,
-        "released": "2024-12-18T00:00:00.000Z",
         "overview": "After discovering that Patrick never finished behavioral training, the family home-schools him.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/21/w780.jpg",
-        "moviedb_id": 5759214
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4G41z1lLFHCZdRWRQXysmaI9pfE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:22",
         "title": "Get Ouch",
+        "released": "2024-12-20",
         "season": 3,
         "episode": 22,
-        "number": 22,
-        "released": "2024-12-20T00:00:00.000Z",
         "overview": "After getting rid of Ouchie, Pinkeye takes over the Star house.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/22/w780.jpg",
-        "moviedb_id": 5759215
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zlC059VZyiCycljQEgK9g6bQdRL.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:3:23",
         "title": "Day of the Living Dad Jokes",
+        "released": "2024-12-24",
         "season": 3,
         "episode": 23,
-        "number": 23,
-        "released": "2024-12-24T00:00:00.000Z",
         "overview": "Patrick and Squidina must find safety amidst the dad joke apocalypse.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/3/23/w780.jpg",
-        "moviedb_id": 5759217
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xHdXXHztpFySCf0Oo94ZfBGIpbW.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:1",
         "title": "Sitcom Stars",
+        "released": "2025-03-21",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2025-03-21T00:00:00.000Z",
         "overview": "When Cecil's boss visits the house, the Stars get trapped in a sitcom.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/1/w780.jpg",
-        "moviedb_id": 5967923
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zSUzvareWZ2FFg2cfB7VFskRBz3.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:2",
         "title": "The Show Must Go Yawn",
+        "released": "2025-03-21",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2025-03-21T00:00:01.000Z",
         "overview": "When Squidina is bedridden, Patrick has to run his show without her.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/2/w780.jpg",
-        "moviedb_id": 5967924
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pql0pDBedn7vK5Z9w9sFNw205C0.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:3",
         "title": "The Dated Game",
+        "released": "2025-03-28",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2025-03-28T00:00:00.000Z",
         "overview": "GrandPat competes for Granny Tentacles' love on a dating game show.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/3/w780.jpg",
-        "moviedb_id": 5981929
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bD1ahfOCtOcRzei2TXHm7wfVlyC.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:4",
         "title": "Ice Cream Headache",
+        "released": "2025-03-28",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2025-03-28T00:00:01.000Z",
         "overview": "The Ice Cream Man and Ice Cream King team up to capture a mysterious ice cream eating beast.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/4/w780.jpg",
-        "moviedb_id": 5981930
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hDNQ6znYayqCh6i1FGxBI8XjffH.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:5",
         "title": "A Tinkle in Time",
+        "released": "2025-04-11",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2025-04-11T00:00:00.000Z",
         "overview": "Tinkle stumbles into a time-traveling adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/5/w780.jpg",
-        "moviedb_id": 5981931
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qLE2r1tMNeGYBUh6zvMmjpkGVrq.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:6",
         "title": "TV or Not TV",
+        "released": "2025-04-11",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2025-04-11T00:00:01.000Z",
         "overview": "Patrick and Squidina aren't allowed to watch TV when they spend time with their parents for a day.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/6/w780.jpg",
-        "moviedb_id": 5981932
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wxAvVLoazJY1m6xE6NxNCCoLKXg.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:7",
         "title": "Two Pests in a Teapot",
+        "released": "2025-04-18",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2025-04-18T00:00:00.000Z",
         "overview": "When Granny Tentacles goes out for a spa day, Patrick and Squidina take care of her house.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/7/w780.jpg",
-        "moviedb_id": 5981933
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lKuI99WS9cK20K4Y8h3PhVU6099.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:8",
         "title": "Partial Recall",
+        "released": "2025-04-18",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2025-04-18T00:00:01.000Z",
         "overview": "After Plankton forgets who he is, the Dartfish family adopts him.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/8/w780.jpg",
-        "moviedb_id": 5981934
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ll73T8d63f25ott5jwlpU8AJpM2.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:9",
         "title": "The Haunting of Flim-Flam House",
+        "released": "2025-04-25",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "2025-04-25T00:00:00.000Z",
         "overview": "Patrick and Squidina help the Flim-Flam brothers hunt the ghost that haunts their house.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/9/w780.jpg",
-        "moviedb_id": 5981935
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fvEKxo4968MdmjDJ4lUxyVXd4AS.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:10",
         "title": "Rube Tube",
+        "released": "2025-04-25",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "2025-04-25T00:00:01.000Z",
         "overview": "On her day off from the Patrick Show, Squidina helps Rube produce his TV show.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/10/w780.jpg",
-        "moviedb_id": 5981936
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1YBs5Qa9yy0cIFdK6Qa4F5AtZH0.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:11",
         "title": "Sea Haw",
+        "released": "2025-09-12",
         "season": 4,
         "episode": 11,
-        "number": 11,
-        "released": "2025-09-12T00:00:00.000Z",
         "overview": "Patrick hosts a countrified variety show.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/11/w780.jpg",
-        "moviedb_id": 6238148
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AlesjrhNPMg9VkgBhzJHK3VWJEJ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:12",
         "title": "Li'l Past-Cals",
+        "released": "2025-09-12",
         "season": 4,
         "episode": 12,
-        "number": 12,
-        "released": "2025-09-12T00:00:01.000Z",
         "overview": "The Kelpbed Kids travel to the future to get their kicking can back.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/12/w780.jpg",
-        "moviedb_id": 6238149
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rZzTrw2CpHvXw01dTV9IUnNc6xE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:13",
         "title": "Zoo U",
+        "released": "2025-09-19",
         "season": 4,
         "episode": 13,
-        "number": 13,
-        "released": "2025-09-19T00:00:00.000Z",
         "overview": "The Star family goes on a college tour for Patrick… at the zoo.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/13/w780.jpg",
-        "moviedb_id": 6273780
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4eDx7PwMhxOBBuy4Kre86S4FKgS.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:14",
         "title": "A Remembrance of Grand-Past",
+        "released": "2025-09-19",
         "season": 4,
         "episode": 14,
-        "number": 14,
-        "released": "2025-09-19T00:00:01.000Z",
         "overview": "GrandPat shares his life stories to spoil every movie at the theater.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/14/w780.jpg",
-        "moviedb_id": 6273781
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4IClCxJB1WhnBlYrlZ1aCxUuNba.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:15",
         "title": "Pat-Tathlon",
+        "released": "2025-09-26",
         "season": 4,
         "episode": 15,
-        "number": 15,
-        "released": "2025-09-26T00:00:00.000Z",
         "overview": "The Patricks compete in a series of games for control of the TV remote.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/15/w780.jpg",
-        "moviedb_id": 6444406
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bmGitunbtxWxarkMyPKHr37g4aL.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:16",
         "title": "Upturn's Downturn",
+        "released": "2025-09-26",
         "season": 4,
         "episode": 16,
-        "number": 16,
-        "released": "2025-09-26T00:00:01.000Z",
         "overview": "After driving over Patrick, a court order forces Lady Upturn to live with the Star family.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/16/w780.jpg",
-        "moviedb_id": 6444407
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pF0hbsVeb3i2EjgM1pgMgAbCABN.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:17",
         "title": "Terror on Tape",
+        "released": "2025-10-03",
         "season": 4,
         "episode": 17,
-        "number": 17,
-        "released": "2025-10-03T00:00:00.000Z",
         "overview": "The Stars watch a series of haunted video tapes.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/17/w780.jpg",
-        "moviedb_id": 6531330
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jxX0z4O3MEYmHGVLttEaK73Uyu4.jpg",
+        "runtime": 22
       },
       {
         "id": "tt12915960:4:18",
         "title": "Visiting Vikings",
+        "released": "2025-10-10",
         "season": 4,
         "episode": 18,
-        "number": 18,
-        "released": "2025-10-10T00:00:00.000Z",
         "overview": "For Leif Erikson Day, Patrick and SpongeBob time-travel back to Viking times.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/18/w780.jpg",
-        "moviedb_id": 6531333
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dj7ovFB2cf9ItY9DWb68zaTllaV.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:19",
         "title": "It's Too Late... With Plankton",
+        "released": "2025-10-10",
         "season": 4,
         "episode": 19,
-        "number": 19,
-        "released": "2025-10-10T00:00:01.000Z",
         "overview": "When the Stars go to the mountains, Squidina hires Plankton to entertain the Lawnies.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/19/w780.jpg",
-        "moviedb_id": 6531335
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jAbs3z5GiqEn1x7N3Ig9aXOuGyV.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:20",
         "title": "In a Space Pickle",
+        "released": "2025-10-17",
         "season": 4,
         "episode": 20,
-        "number": 20,
-        "released": "2025-10-17T00:00:00.000Z",
         "overview": "Quasar uses Patrick to communicate with the dumbest aliens in the universe.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/20/w780.jpg",
-        "moviedb_id": 6444409
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sGcZWuLvbTtTmlDDNWt6c9eF7O0.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:21",
         "title": "Stare Wars",
+        "released": "2025-10-17",
         "season": 4,
         "episode": 21,
-        "number": 21,
-        "released": "2025-10-17T00:00:01.000Z",
         "overview": "Patrick and GrandPat have a staring contest to compete for the last lick of a baking spoon.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/21/w780.jpg",
-        "moviedb_id": 6444411
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ggcdpQ4IIB7OVWIWsAUq4aXUDtw.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:22",
         "title": "Safety Worst",
+        "released": "2025-10-24",
         "season": 4,
         "episode": 22,
-        "number": 22,
-        "released": "2025-10-24T00:00:00.000Z",
         "overview": "After yet another Star house disaster, the fire marshal forces Patrick to watch a safety training video.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/22/w780.jpg",
-        "moviedb_id": 6444412
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sN4vaftqrsRLhnst4n5p9Q7tXZB.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:23",
         "title": "De-Pat-ment Store",
+        "released": "2025-10-24",
         "season": 4,
         "episode": 23,
-        "number": 23,
-        "released": "2025-10-24T00:00:01.000Z",
         "overview": "Patrick fails his way up the corporate ladder at Upturn's mall.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/23/w780.jpg",
-        "moviedb_id": 6444413
+        "thumbnail": "https://image.tmdb.org/t/p/w500/33dTANkFGGtIDIjnFei3xx8msOs.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:24",
         "title": "Doctor Patrick",
+        "released": "2026-07-10",
         "season": 4,
         "episode": 24,
-        "number": 24,
-        "released": "2026-07-10T00:00:00.000Z",
         "overview": "After accidentally putting on doctor's clothes, Patrick believes he's a medical professional.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/24/w780.jpg",
-        "moviedb_id": 6531345
+        "thumbnail": "https://image.tmdb.org/t/p/w500/34EeJT2OcO9TrftpgDmEOGeJ4A4.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:4:25",
         "title": "Slumber Party Stars",
+        "released": "2026-07-10",
         "season": 4,
         "episode": 25,
-        "number": 25,
-        "released": "2026-07-10T00:00:01.000Z",
         "overview": "After Pearl can no longer have a sleepover with Squidina, the Stars throw Squidina a slumber party on their own.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/4/25/w780.jpg",
-        "moviedb_id": 6531344
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9Kj6nB4vGMxlTPaXKH650ylO9oS.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:1",
         "title": "Retreat!",
+        "released": "2026-07-17",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2026-07-17T00:00:00.000Z",
         "overview": "Patrick is mistaken for a corporate retreat leader.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/1/w780.jpg",
-        "moviedb_id": 6631224
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cn0HmPxGB5T0jBNr05aLzqW8iyq.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:2",
         "title": "Sidekick Search",
+        "released": "2026-07-17",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "2026-07-17T00:00:01.000Z",
         "overview": "Patrick and Squidina hold auditions for a Patrick Show sidekick.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/2/w780.jpg",
-        "moviedb_id": 6631226
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yWjfZHpxGeHxFxBkzp5uPGdX0ke.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:3",
         "title": "Mass Gramp-nosis",
+        "released": "2026-07-24",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "2026-07-24T00:00:00.000Z",
         "overview": "Patrick accidentally hypnotizes Bikini Bottom into becoming GrandPats.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/3/w780.jpg",
-        "moviedb_id": 6631228
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7ZmHnUalKJ8Zx6VIWCI23MaABFr.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:4",
         "title": "Cart of Darkness",
+        "released": "2026-07-24",
         "season": 5,
         "episode": 4,
-        "number": 4,
-        "released": "2026-07-24T00:00:01.000Z",
         "overview": "Squidina leads Patrick on a grocery shopping mission.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/4/w780.jpg",
-        "moviedb_id": 6631229
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yndMgG2j49oNCQqYrzYcyN1aM39.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:5",
         "title": "Braggin' Slayer",
+        "released": "2026-07-31",
         "season": 5,
         "episode": 5,
-        "number": 5,
-        "released": "2026-07-31T00:00:00.000Z",
         "overview": "In Hamdonia, Prince Shmeat and Tofu Todd embark on a quest to defeat the Maw.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/5/w780.jpg",
-        "moviedb_id": 6691133
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h4T9F5TOFrOnsZJ6FxCmu2HQvEx.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:6",
         "title": "Scaredy Pat",
+        "released": "2026-07-31",
         "season": 5,
         "episode": 6,
-        "number": 6,
-        "released": "2026-07-31T00:00:01.000Z",
         "overview": "After learning what stage fright is, Patrick fears his own audience.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/6/w780.jpg",
-        "moviedb_id": 6691139
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dbx5ueVh10PbcWsPwRPZHuDptFp.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:7",
         "title": "Make Yourself Pat Home",
+        "released": "2026-08-07",
         "season": 5,
         "episode": 7,
-        "number": 7,
-        "released": "2026-08-07T00:00:00.000Z",
         "overview": "Patrick overstays his welcome at the SquarePants home.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/7/w780.jpg",
-        "moviedb_id": 7107685
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qlqeqNI4i9UQTxyYIT1KZw0dP0J.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:8",
         "title": "Accidentally in Love",
+        "released": "2026-08-07",
         "season": 5,
         "episode": 8,
-        "number": 8,
-        "released": "2026-08-07T00:00:01.000Z",
         "overview": "GrandPat injures himself for Nurse Helga's attention.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/8/w780.jpg",
-        "moviedb_id": 7107693
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dCzQc1mr5oWE9eWyvIcHFGUsNPS.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:9",
         "title": "Neighborhood Wash",
+        "released": "2026-08-21",
         "season": 5,
         "episode": 9,
-        "number": 9,
-        "released": "2026-08-21T00:00:00.000Z",
         "overview": "The Star's neighbor Gladys works as a neighborhood vigilante.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/9/w780.jpg",
-        "moviedb_id": 7107706
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1e89N4RCruzz20dFeYdwcSLvfG2.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:10",
         "title": "A Fridge Too Far",
+        "released": "2026-08-21",
         "season": 5,
         "episode": 10,
-        "number": 10,
-        "released": "2026-08-21T00:00:01.000Z",
         "overview": "Patrick, GrandPat, and Cecil want Bunny to honor their accomplishments on the fridge.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/10/w780.jpg",
-        "moviedb_id": 7107714
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i7eZnANxFgyU9qrg4IPhpVaUavM.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:11",
         "title": "The Barbarian Next Door",
+        "released": "2026-08-28",
         "season": 5,
         "episode": 11,
-        "number": 11,
-        "released": "2026-08-28T00:00:00.000Z",
         "overview": "Pat the Hapless is banished to another dimension.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/11/w780.jpg",
-        "moviedb_id": 7107719
+        "thumbnail": "https://image.tmdb.org/t/p/w500/66nnWWjwIeudXVKsNpZHbqOspWL.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:12",
         "title": "Runaway Patrick",
+        "released": "2026-08-28",
         "season": 5,
         "episode": 12,
-        "number": 12,
-        "released": "2026-08-28T00:00:01.000Z",
         "overview": "Patrick leaves his old life behind and ends up accidentally adopting a new family.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/12/w780.jpg",
-        "moviedb_id": 7107724
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ccmHVhQZNTMJKi4huFggKAe87Vr.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:13",
         "title": "Dad Election",
+        "released": "2026-09-11",
         "season": 5,
         "episode": 13,
-        "number": 13,
-        "released": "2026-09-11T00:00:00.000Z",
         "overview": "After Patrick learns about \"Dad Privileges,\" Patrick and Cecil compete in the Dad Election.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/13/w780.jpg",
-        "moviedb_id": 7107735
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5D7zw8xXLA7aGaXfcm0qilxqZQJ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:14",
         "title": "Supermarket Stars",
+        "released": "2026-09-11",
         "season": 5,
         "episode": 14,
-        "number": 14,
-        "released": "2026-09-11T00:00:01.000Z",
         "overview": "The Star family takes over the grocery store.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/14/w780.jpg",
-        "moviedb_id": 7107740
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fgLXYzpx1MtxtRe9Tw8K55y1Mzt.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:15",
         "title": "Witless for the Prosecution",
+        "released": "2026-09-18",
         "season": 5,
         "episode": 15,
-        "number": 15,
-        "released": "2026-09-18T00:00:00.000Z",
         "overview": "SpongeBob represents Patrick in Kid Court.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/15/w780.jpg",
-        "moviedb_id": 7107745
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eYAftLZGveD8X8BmLQi7GpPKlFV.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:16",
         "title": "Time for the News",
+        "released": "2026-09-18",
         "season": 5,
         "episode": 16,
-        "number": 16,
-        "released": "2026-09-18T00:00:01.000Z",
         "overview": "Perch travels through time to cover historical events.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/16/w780.jpg",
-        "moviedb_id": 7107752
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cvpva9mFllSUXFgFINcGbKEslSM.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:17",
         "title": "Gone Bootin'",
+        "released": "2026-09-25",
         "season": 5,
         "episode": 17,
-        "number": 17,
-        "released": "2026-09-25T00:00:00.000Z",
         "overview": "Cecil and his friends go on a fishing trip at the lake.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/17/w780.jpg",
-        "moviedb_id": 7215473
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AqFHwWqAbEq7iYIYbM1a7sOoANF.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:18",
         "title": "Roller Bunny",
+        "released": "2026-09-25",
         "season": 5,
         "episode": 18,
-        "number": 18,
-        "released": "2026-09-25T00:00:01.000Z",
         "overview": "In a post-apocalyptic future, Bunny competes in a Roller Derby match to save the world.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/18/w780.jpg",
-        "moviedb_id": 7215474
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cTznob1TSgHGP8AzuKm23BXVV8Y.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:19",
         "title": "Squ-AD-ina",
+        "released": "2026-10-02",
         "season": 5,
         "episode": 19,
-        "number": 19,
-        "released": "2026-10-02T00:00:00.000Z",
         "overview": "Squidina and SpongeBob shoot advertisements to fund the Patrick Show.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/19/w780.jpg",
-        "moviedb_id": 7215475
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yRE32jZnBkIf6ZZr3uyixV95KiZ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:20",
         "title": "Don't Friend the Reaper",
+        "released": "2026-10-02",
         "season": 5,
         "episode": 20,
-        "number": 20,
-        "released": "2026-10-02T00:00:01.000Z",
         "overview": "GrandPat takes over Death's job for a day.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/20/w780.jpg",
-        "moviedb_id": 7215476
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oRLtpfH8t98GcrZYxhAErA59uym.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:21",
         "title": "Pat Alone... At Home",
+        "released": "2026-10-09",
         "season": 5,
         "episode": 21,
-        "number": 21,
-        "released": "2026-10-09T00:00:00.000Z",
         "overview": "When Patrick is left home alone, he protects the house from burglars.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/21/w780.jpg",
-        "moviedb_id": 7215477
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ykHC9LQfXJlNVm3UYjjUASqbFFx.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:22",
         "title": "Seagull Scout Adventures",
+        "released": "2026-10-09",
         "season": 5,
         "episode": 22,
-        "number": 22,
-        "released": "2026-10-09T00:00:01.000Z",
         "overview": "Squidward and SpongeBob need Patrick to earn one Seagull Scout badge.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/22/w780.jpg",
-        "moviedb_id": 7215478
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nI8DGULSfrn0nbLMLO1CHWkRyxF.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:23",
         "title": "Scary Tales",
+        "released": "2026-10-12",
         "season": 5,
         "episode": 23,
-        "number": 23,
-        "released": "2026-10-12T00:00:00.000Z",
         "overview": "Hans reads the Stars' haunted fairy tales.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/23/w780.jpg",
-        "moviedb_id": 7874115
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6zbI20s5Z6pZiMkkDnS8nQVvXZI.jpg",
+        "runtime": 22
       },
       {
         "id": "tt12915960:5:24",
         "title": "The Squid and the Square",
+        "released": "2026-10-16",
         "season": 5,
         "episode": 24,
-        "number": 24,
-        "released": "2026-10-16T00:00:00.000Z",
         "overview": "After capturing the Lawnies' attention, SpongeBob and Squidward become a hit new live act.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/24/w780.jpg",
-        "moviedb_id": 7107756
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zR83JVmDaHVWzfdIDHfoioJAt8D.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:25",
         "title": "The Over-Under",
+        "released": "2026-10-16",
         "season": 5,
         "episode": 25,
-        "number": 25,
-        "released": "2026-10-16T00:00:01.000Z",
         "overview": "After Cecil stumbles into a pile of underwear, he becomes an underwear salesman.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/25/w780.jpg",
-        "moviedb_id": 7107760
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8486yq7n9qkTRn2LtPoSzreV8CY.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:26",
         "title": "Toilet Training",
+        "released": "2026-10-23",
         "season": 5,
         "episode": 26,
-        "number": 26,
-        "released": "2026-10-23T00:00:00.000Z",
         "overview": "After biting Squidward, Tinkle is sent to obedience training.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/26/w780.jpg",
-        "moviedb_id": 7215481
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cdZR97b2iwqQymClfrFcappZOxM.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:5:27",
         "title": "The Patrick Show Reunion",
+        "released": "2026-10-23",
         "season": 5,
         "episode": 27,
-        "number": 27,
-        "released": "2026-10-23T00:00:01.000Z",
         "overview": "In the not-so-distant future, the Star family creates a reunion episode.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/5/27/w780.jpg",
-        "moviedb_id": 7215480
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z8DJVWOaIUFDb63WARVzXWslz9u.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:6:1",
         "title": "Squidina and the Brain",
+        "released": "2026-10-30",
         "season": 6,
         "episode": 1,
-        "number": 1,
-        "released": "2026-10-30T00:00:00.000Z",
         "overview": "When Patrick leaves his brain at home, Squidina needs to work with it to find his body.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/1/w780.jpg",
-        "moviedb_id": 7438096
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vdqcYzPC3rfN3zFveS37hgfwMIz.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:6:2",
         "title": "Day of the Snail",
+        "released": "2026-10-30",
         "season": 6,
         "episode": 2,
-        "number": 2,
-        "released": "2026-10-30T00:00:01.000Z",
         "overview": "When SpongeBob goes on a trip with his parents for a day, he asks Squidina to pet sit Gary.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/2/w780.jpg",
-        "moviedb_id": 7702268
+        "thumbnail": "https://image.tmdb.org/t/p/w500/59MObrf5mEgG8nWS0xjGOR6q1Fr.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:6:3",
         "title": "Vide OH-NO!",
+        "released": "2026-11-06",
         "season": 6,
         "episode": 3,
-        "number": 3,
-        "released": "2026-11-06T00:00:00.000Z",
         "overview": "After realizing they taped over Cecil's home videos, Patrick and Squidina time travel to retape their family's most important memories.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/3/w780.jpg",
-        "moviedb_id": 7702271
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6v2IqUKLScOjMqcvnQIKPXILKm7.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:6:4",
         "title": "The Cool Uncle",
+        "released": "2026-11-06",
         "season": 6,
         "episode": 4,
-        "number": 4,
-        "released": "2026-11-06T00:00:01.000Z",
         "overview": "Cecil's brother Ricky takes Patrick out for a day to show him how to be \"cool\".",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/4/w780.jpg",
-        "moviedb_id": 7702273
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2q2tbWD6KAm8787pAfnLHVbBoxM.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:6:5",
         "title": "Drive-In Me Crazy",
+        "released": "2026-11-13",
         "season": 6,
         "episode": 5,
-        "number": 5,
-        "released": "2026-11-13T00:00:00.000Z",
         "overview": "The Stars go to the drive-in movie theater.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/5/w780.jpg",
-        "moviedb_id": 7702277
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7zrqGCIxbo9WR26lbfeNdQ2jJhk.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:6:6",
-        "title": "A Stone-Age Star is Born",
+        "title": "A Stone Age Star is Born",
+        "released": "2026-11-13",
         "season": 6,
         "episode": 6,
-        "number": 6,
-        "released": "2026-11-13T00:00:01.000Z",
         "overview": "Patrick and Cave Pat switch places.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/6/w780.jpg",
-        "moviedb_id": 7702278
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ajGPCqWGXkUlTfoCTokvDn178Ao.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:6:7",
         "title": "Game Over, Patrick",
+        "released": "2026-11-20",
         "season": 6,
         "episode": 7,
-        "number": 7,
-        "released": "2026-11-20T00:00:00.000Z",
         "overview": "Patrick, GrandPat, and Squidina get trapped inside a video game.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/7/w780.jpg",
-        "moviedb_id": 7702279
+        "thumbnail": "https://image.tmdb.org/t/p/w500/29YojVlRRZR5nqBjoWuF6oqPAva.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:6:8",
         "title": "This Old Coffee Pot",
+        "released": "2026-11-20",
         "season": 6,
         "episode": 8,
-        "number": 8,
-        "released": "2026-11-20T00:00:01.000Z",
         "overview": "After Cecil breaks his mustache, Patrick is left in charge of renovating the Star home.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/8/w780.jpg",
-        "moviedb_id": 7702280
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9HmR4yoo1nBI279khBcDW3xqKlD.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:6:9",
         "title": "Snowbound! A Star Family Christmas",
+        "released": "2026-11-27",
         "season": 6,
         "episode": 9,
-        "number": 9,
-        "released": "2026-11-27T00:00:00.000Z",
         "overview": "Patrick and his family share Christmas stories while snowed in at home.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/9/w780.jpg",
-        "moviedb_id": 7974453
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hfZMcfgaoTG64TgPd9jTwaqul6z.jpg",
+        "runtime": 23
       },
       {
         "id": "tt12915960:6:10",
         "title": "Litter Jitters",
         "season": 6,
         "episode": 10,
-        "number": 10,
-        "released": "2026-11-27T00:00:01.000Z",
         "overview": "The Stars are forced to clean up a highway.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/10/w780.jpg",
-        "moviedb_id": 7702881
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nnY0TJJ6OPugjrrjrcPgHNATJq7.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:6:11",
         "title": "GrandPat: The Documentary",
         "season": 6,
         "episode": 11,
-        "number": 11,
-        "released": "2026-11-27T00:00:02.000Z",
         "overview": "Squidina films a documentary about GrandPat.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/11/w780.jpg",
-        "moviedb_id": 7702886
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Asm7iUYXCeMpF6YRCSZioMXM5qI.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12915960:6:12",
         "title": "When Life Gives You Lemons",
         "season": 6,
         "episode": 12,
-        "number": 12,
-        "released": "2026-11-27T00:00:03.000Z",
         "overview": "Patrick, GrandPat, and Cecil steal Granny Tentacles' lemons to start a lemonade business and face sour consequences.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/12/w780.jpg",
-        "moviedb_id": 7702281
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rTes9sbmctDlGTpa8rOH0QN0HYd.jpg"
       },
       {
         "id": "tt12915960:6:13",
         "title": "The Sound of Patrick",
         "season": 6,
         "episode": 13,
-        "number": 13,
-        "released": "2026-11-27T00:00:04.000Z",
-        "overview": "In a behind-the-scenes documentary, the story of the Star family's rise and fall as a musical sensation is revealed.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/13/w780.jpg",
-        "moviedb_id": 7974452
+        "overview": "In a behind-the-scenes documentary, the story of the Star family's rise and fall as a musical sensation is revealed."
       },
       {
         "id": "tt12915960:6:14",
         "title": "World's Greatest Mug",
         "season": 6,
         "episode": 14,
-        "number": 14,
-        "released": "2026-11-27T00:00:05.000Z",
-        "overview": "Patrick and Squidina must replace Bunny's broken mug to turn her back into the world's greatest mom.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/14/w780.jpg",
-        "moviedb_id": 7974454
+        "overview": "Patrick and Squidina must replace Bunny's broken mug to turn her back into the world's greatest mom."
       },
       {
         "id": "tt12915960:6:15",
         "title": "Squid Sitters",
         "season": 6,
         "episode": 15,
-        "number": 15,
-        "released": "2026-11-27T00:00:06.000Z",
-        "overview": "While Bunny and Cecil take GrandPat to the doctor, Patrick and SpongeBob babysit Squidina.",
-        "thumbnail": "https://episodes.metahub.space/tt12915960/6/15/w780.jpg",
-        "moviedb_id": 7974455
+        "overview": "While Bunny and Cecil take GrandPat to the doctor, Patrick and SpongeBob babysit Squidina."
       }
     ]
   }

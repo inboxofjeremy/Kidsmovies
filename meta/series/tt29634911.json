@@ -16,545 +16,1071 @@
     "imdb": "tt29634911",
     "tmdb_id": "236578",
     "tvdb_id": "440143",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2023-10-04",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2024-10-09",
+        "episode_count": 12,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2025-10-15",
+        "episode_count": 12,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2026-05-06",
+        "episode_count": 12,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4794638,
+        "name": "Impossible Dream",
+        "overview": "Young footballers Christina and Andrew dream of making it into Hawx United Academy. The odds are stacked against them - until Jamie Johnson decides to get involved!",
+        "air_date": "2023-10-04",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 28,
+        "still_path": "/5wkv5Zokxe10EQASYFBtbgFWZc0.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4794644,
+        "name": "Welcome to the Jungle",
+        "overview": "Sparks fly as the new players start at the academy. As Christina and Andrew find themselves on different sides for the first time in their lives, will their friendship survive?",
+        "air_date": "2023-10-05",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 28,
+        "still_path": "/xRKbO7BY0Gteph5sABWNLUd0ruw.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4794645,
+        "name": "Stick or Twist?",
+        "overview": "As Hawx United’s first match approaches, Erin’s place at the academy is on the line. Can she overcome her homesickness and prove herself to her new teammates and Coach Byrne?",
+        "air_date": "2023-10-11",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 28,
+        "still_path": "/7caGDAkJoojB6uehI8ii8tpX0H4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4794647,
+        "name": "Little Bit Taller",
+        "overview": "Andrew feels out of his depth in the unforgiving environment of the academy. Can he rise above Alex’s taunts and find a way to turn his fortunes around?",
+        "air_date": "2023-10-12",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 28,
+        "still_path": "/aPgQzTIa2LAuKj9WKbyGLG3WBXo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4822187,
+        "name": "Give Us a Break",
+        "overview": "Coach Byrne continues to treat the Jamie Johnson FC players harshly, and Bobby becomes convinced he is biased against them. Can Christina stop him before he does something he will regret?",
+        "air_date": "2023-10-18",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 28,
+        "still_path": "/Zblf7dbEuxKsvnhfRBzIcvsEu4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4822199,
+        "name": "Where's Your Head At?",
+        "overview": "The whole team are reeling after the injuries to Erin and Alex. Haunted by his horror tackle, Finn struggles to hold it together as the nexrt match looms.",
+        "air_date": "2023-10-19",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 28,
+        "still_path": "/t86z8k9tbcYJtJdIkJIl75vrcUp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4836194,
+        "name": "Lemonade",
+        "overview": "Erin sticks to her injury rehab, but Alex gets increasingly frustrated at not being allowed to play football. A chance encounter makes him decide to take matters into his own hands.",
+        "air_date": "2023-10-25",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 28,
+        "still_path": "/fiodrITVmSjqFK81X5LUwsEtFTC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4836195,
+        "name": "Breaking the Shackles",
+        "overview": "When a figure from Alex’s past reappears and threatens to turn his life upside down, Coach Byrne steps in to help. But his actions have unintended consequences.",
+        "air_date": "2023-10-26",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 28,
+        "still_path": "/5LxaeEYsWvGkzkXgpXUvkdMMMoj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4857934,
+        "name": "The Old Switcheroo",
+        "overview": "Coach Byrne’s controversial new tactics throw the team into disarray, rousing Bobby's suspicions. Is he really trying to improve them, or is there something more sinister going on?",
+        "air_date": "2023-11-01",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 28,
+        "still_path": "/1R2k5CUYBEenYDdblXg0MvTIh1O.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4857936,
+        "name": "Foul Play",
+        "overview": "As the players embrace their new positions, Christina helps Andrew train to be a striker. However, an anonymous message leaves her facing an impossible decision.",
+        "air_date": "2023-11-02",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 28,
+        "still_path": "/6j6wTjVOmYcY3FtERqSwWCJlLMm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4882898,
+        "name": "Underhand Tactics",
+        "overview": "It’s a race against time for the Hawx United players to expose the traitor in their midst before they play their biggest game of the season.",
+        "air_date": "2023-11-08",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 28,
+        "still_path": "/huIts1bmG1j8ZVAYug7onjdY4VB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4895840,
+        "name": "Should I Stay or Should I Go?",
+        "overview": "As tempers flare after the latest revelation, Coach Byrne puts the whole team into detention. Mason contemplates giving up football altogether.",
+        "air_date": "2023-11-09",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 28,
+        "still_path": "/9t2N3U1oC0PoHrOXJoZp3CFe2CP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4895841,
+        "name": "The Cut",
+        "overview": "It’s the last match of the season, and everyone’s future is on the line. Can Hawx United cause an upset against Foxborough? Who will be cut and who will be saved?",
+        "air_date": "2023-11-09",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 28,
+        "still_path": "/eqM9rMct20TYGDqFpFU9caYxadC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668717,
+        "name": "Guilt-Edged Chance",
+        "overview": "Andrew’s guilt about Bobby puts a strain on his friendship with Christina. As new players join Hawx in controversial circumstances, Coach Byrne considers his future.",
+        "air_date": "2024-10-09",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 29,
+        "still_path": "/rThM6neaUBMdBRfizeZla7mUfco.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5668725,
+        "name": "Stage Fright",
+        "overview": "New girl Leah helps Christina with her nerves, but will a talent show derail their friendship? A new welfare officer at Hawx pushes Coach Byrne out of his comfort zone too.",
+        "air_date": "2024-10-10",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 28,
+        "still_path": "/vPQ4v3XlCV7fkpbzfpOkeknmqNT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5686093,
+        "name": "Friendly",
+        "overview": "Erin misses Mason and tries to find a new best friend, while mystery swirls around Max. A ‘friendly’ match against surprise opponents puts the cat amongst the pigeons.",
+        "air_date": "2024-10-16",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 28,
+        "still_path": "/kYo3pxGXffv5fSIUxc8VLJzIw3B.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5686094,
+        "name": "Friend or Foe?",
+        "overview": "Leah’s mum pressures her to treat Christina as a rival, testing their friendship and leading to a spicy football game. Hawx CEO Gordon tries to keep the club’s new sponsors happy.",
+        "air_date": "2024-10-16",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 29,
+        "still_path": "/ih335D6xjS33q6BgOxzpPp51UfW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5699896,
+        "name": "Stepping Up",
+        "overview": "Alex struggles to adjust to 11-a-side football. Coach Byrne and Finn spend a day together trying to have fun, while Simon takes charge of the team, with mixed results.",
+        "air_date": "2024-10-23",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 28,
+        "still_path": "/6Jp5KvkVzcaABoqhKmqw3dAQPOc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5699897,
+        "name": "One In, One Out",
+        "overview": "Skilful trialist Jay unsettles the other Hawx players and challenges Alex’s authority. Coach Byrne makes a difficult decision, and someone’s going to get cut… But who",
+        "air_date": "2024-10-23",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 28,
+        "still_path": "/oW0MlNaEipHC9jCZppXOCpczk19.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5718925,
+        "name": "Ghosted",
+        "overview": "Strange goings-on at Hawx Academy make the players worry the place is haunted. Jay struggles to settle in, while Alex is taunted by Hawx rivals Foxborough.",
+        "air_date": "2024-10-30",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 27,
+        "still_path": "/c6b6uTiurJWJ9ANi7Trkh134e3t.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5718928,
+        "name": "Striker",
+        "overview": "After falling victim to a prank, Alex considers his future at Hawx Academy. As the Wigmo Cup kicks off, the players fight their nerves by inventing lucky superstitions.",
+        "air_date": "2024-10-30",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 28,
+        "still_path": "/uw75bJhw4J4WL6MaFMt5NS9IkYI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5740334,
+        "name": "The Way Things Were",
+        "overview": "The going gets tough at the Wigmo Cup. Andrew tries to help Christina rediscover her form, while Coach Byrne takes Mason off for a father-son activity day.",
+        "air_date": "2024-11-06",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 28,
+        "still_path": "/lcDQ8Kl5EbRgnqNLhFbA9bNWg4p.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5740341,
+        "name": "Fightback",
+        "overview": "Hawx are reeling from Alex’s bombshell as they go into their crucial match against Foxborough. With her future on the line, can Christina finally conquer her demons?",
+        "air_date": "2024-11-06",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 28,
+        "still_path": "/AfYMl7gxm8VvcoYtbHHLEZY4mDc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5760318,
+        "name": "Aftermath",
+        "overview": "The Hawx players try to come to terms with the tragic events of their last game. Leah rallies the team, who must decide whether to continue playing in the Wigmo Cup.",
+        "air_date": "2024-11-13",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 28,
+        "still_path": "/kQwpAU7v5qLsSrUhPwPZYkPrUGU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5760319,
+        "name": "Sleight of Hand",
+        "overview": "It’s the final of the Wigmo Cup and tensions are running high. A surprise visitor boosts the Hawx players, but can they show they have what it takes to beat Foxborough?",
+        "air_date": "2024-11-13",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 29,
+        "still_path": "/8cqeHSMypKHZiqqgWf9e4HOMLFE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628555,
+        "name": "Hawks vs Foxes",
+        "overview": "Christina fights for the right to play football again, while rivals Hawx United and Foxborough start sharing an academy - what could possibly go wrong?",
+        "air_date": "2025-10-15",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 28,
+        "still_path": "/tliITo3IkJV50iUcHDhopWqEVQE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628556,
+        "name": "Total Chaos",
+        "overview": "Charlie and Teri come up with a plan to split up the new Hawxborough U12s team, while Andrew goes in search of redemption.",
+        "air_date": "2025-10-16",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 27,
+        "still_path": "/dtQrAXoi0VtlTuGxqfYUovLpW4m.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628557,
+        "name": "Live and Let spy",
+        "overview": "After a prank goes wrong, Max must prove himself to his family by leading the Hawx U14s to victory against Foxborough - by any means necessary.",
+        "air_date": "2025-10-22",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 28,
+        "still_path": "/cWXTircTQnUUgxk6qbZKTfY229Q.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628558,
+        "name": "Strike Partners",
+        "overview": "With morale at rock bottom, Coach Byrne takes his Hawx players into the wilderness. Back at the Academy, the U12s undergo an unusual detention.",
+        "air_date": "2025-10-23",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 28,
+        "still_path": "/1dWmaraCKvMjyn3hDa1ILp6htG1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628559,
+        "name": "Only Coaches",
+        "overview": "With Mason facing a difficult decision, Byrne takes him off to train with his former coach. Christina feels frustrated at her lack of playing time.",
+        "air_date": "2025-10-29",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 28,
+        "still_path": "/4SW1Mvr2OErKh1uTL1HK5znozJp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628560,
+        "name": "Difference Maker",
+        "overview": "Leah is determined to help when a local side have their pitch taken away from them. Christina starts training with Charlie and the U12s, but things don't go to plan.",
+        "air_date": "2025-10-30",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 28,
+        "still_path": "/fvQPrQwXl2GBMSUbVtWezR5VUvV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628562,
+        "name": "Clean Sheet",
+        "overview": "Mitch faces a challenge as his old team, including a player who once bullied him, come to play a match against Hawx. His confidence grows as his team mates rally round him and the bully gets his comeuppance.",
+        "air_date": "2025-11-05",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 28,
+        "still_path": "/jXDdAUkDpxyvfNlW2uJLROOKLkl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628563,
+        "name": "Game Over",
+        "overview": "Mitch is on a mission to prove that Wigmo are up to no good and enlists Mason to spy for him at a Wigmo corporate event. They succeed in uncovering the truth and calling out the hypocrisy of their sponsors. Siblings Ezra and Teri thrash out their differences with a visit to a games arcade.",
+        "air_date": "2025-11-06",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 28,
+        "still_path": "/1jACRIuc1esv2Xsk2Cv9niyfu42.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628564,
+        "name": "More Than a Footballer",
+        "overview": "Leah wants to get Hawx's duplicitous sponsors Wigmo out of her club, putting her on a collision course with her BFF Christina, whose medical bills are paid by Wigmo. Leah sticks to her guns and is kicked out of the Academy - but helps trigger a public outcry which makes Hawx part ways with Wigmo.",
+        "air_date": "2025-11-12",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 28,
+        "still_path": "/xZfLbtPHsMjaoDryo002bsZoE5J.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628565,
+        "name": "Best of Enemies",
+        "overview": "Without Wigmo, Hawx are in deep financial trouble. Gordon gets Max to take a day off football and help him secure a new deal. Max tries everything to mess up so he can get back to training but ends up tapping into his family's business acumen.",
+        "air_date": "2025-11-13",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 28,
+        "still_path": "/9gEZWxcpyUGEyVeCDaY3ou9vlsV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628566,
+        "name": "Showdown",
+        "overview": "Hawx and Foxborough players are left panicking as the club owners decide that only one team will survive - whoever wins the final match of the season. Mason tries to unite the teams in standing up to this decision, leading paranoid Coach Simon to cut him.",
+        "air_date": "2025-11-19",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 28,
+        "still_path": "/3Is0jZHTBiinxDKdEbFi5L56SIE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6628567,
+        "name": "The Winner Takes It All",
+        "overview": "Players from both teams make a stand and refuse to play in the final match. The club owners back down but both academies' futures are left in limbo. The U12s take a joy-ride through Hawx Academy while the U14s join forces to play a friendly game of football - while an unlikely figure rises to the occasion and saves Hawx Academy from closure.",
+        "air_date": "2025-11-20",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 28,
+        "still_path": "/riVvGqUB3eCgmSRP7zPW5SvCro0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7260681,
+        "name": "Docu-Drama",
+        "overview": "It’s all change at Hawx Academy as former Foxborough player Charlie must prove herself to her teammates, their new coach and an all-access documentary crew.",
+        "air_date": "2026-05-06",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 28,
+        "still_path": "/vY6WJ1d2XRC73IOUsqZWgcMISjT.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 7260688,
+        "name": "The Spotlight",
+        "overview": "The Hawx players compete to be the star of the documentary. A mysterious new player disrupts Rocky’s efforts, while Charlie is challenged to up her game.",
+        "air_date": "2026-05-06",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 28,
+        "still_path": "/zVDUOoj4s0bDkPM7RkbpEfN6D02.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7290686,
+        "name": "Local Hero",
+        "overview": "Hawx fan Jordan dreams of playing in the futsal tournament at the Academy. Meanwhile, Hawx players are pitted against each other, and Charlie faces a difficult decision.",
+        "air_date": "2026-05-13",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 28,
+        "still_path": "/4n7JXa0ubVbdGu554XKTiyCmrRK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7290688,
+        "name": "The Premiere",
+        "overview": "It’s party time at the Academy as Chelsea organises a glitzy premiere for the first episode of the Future Hawx documentary - but will the team’s friendships survive the night?",
+        "air_date": "2026-05-13",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 28,
+        "still_path": "/9TIkDrpi1T4vdIl0xNvRglSu2nV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7318986,
+        "name": "Sabotage",
+        "overview": "Ahead of Hawx’s home match against Foxborough, Madison makes a controversial decision which sends shock waves through the team. How will Charlie and Baz react?",
+        "air_date": "2026-05-20",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 28,
+        "still_path": "/qJtpEHe6FYxCIclys5w29bj8Gs0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7318987,
+        "name": "Enemy Lines",
+        "overview": "Hawx head to their away match at Foxborough with their hopes of qualifying on the line, but then a devastating bombshell threatens to ruin the team’s entire season.",
+        "air_date": "2026-05-20",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 28,
+        "still_path": "/g6crLj3ZHa5NyBAsZJsqP3Q4xxV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7318988,
+        "name": "Homecoming",
+        "overview": "Jordan feels the pressure as the documentary cameras follow him and Jamie Johnson, and Madison takes Chelsea and Charlie on an amazing day out.",
+        "air_date": "2026-05-27",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 28,
+        "still_path": "/cKUJTMHfy8M3dsyEI5QD6EEVEJX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7318989,
+        "name": "Role Models",
+        "overview": "Dillon steps in to help when Rocky goes off the rails, Charlie gets a crash course in defending, and Baz’s frustrations build as the Global Youth Cup opening ceremony approaches.",
+        "air_date": "2026-05-27",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 28,
+        "still_path": "/igtHq2ep2lRBjGuaONKGZxXT2J.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7372737,
+        "name": "The Apology",
+        "overview": "As the team prepare for the opening match of the Global Youth Cup, Baz takes matters into his own hands – with explosive consequences!",
+        "air_date": "2026-06-03",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 28,
+        "still_path": "/aP42XYXDV3F4v9vO5r2UTbPtl3N.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7372738,
+        "name": "Why So Serious?",
+        "overview": "Lucas tries to prove that he is a serious footballer. Meanwhile, Jordan and Baz work on cheering Rocky up - but will it turn into a kitchen nightmare?",
+        "air_date": "2026-06-03",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 28,
+        "still_path": "/9sr6HevN9xrQ0dSRwUnnbcpMTYz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7372739,
+        "name": "One of Our Own",
+        "overview": "The walls are closing in around Jordan as Paula’s suspicions grow. Can he hold it together on the pitch during a tense semi-final?",
+        "air_date": "2026-06-10",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": 28,
+        "still_path": "/yX0M0ZMF31BVY68u1BH0p2r01jI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7372742,
+        "name": "All Together Now",
+        "overview": "It's the final of the Global Youth Football Cup - can Charlie and Baz put their past behind them and lead the team to victory?",
+        "air_date": "2026-06-10",
+        "season_number": 4,
+        "episode_number": 12,
+        "runtime": 28,
+        "still_path": "/f55jj9BveJb37Lrmt3Sc9soR3xm.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt29634911:1:1",
         "title": "Impossible Dream",
+        "released": "2023-10-04",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-10-04T00:00:00.000Z",
         "overview": "Young footballers Christina and Andrew dream of making it into Hawx United Academy. The odds are stacked against them - until Jamie Johnson decides to get involved!",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/1/w780.jpg",
-        "moviedb_id": 4794638
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5wkv5Zokxe10EQASYFBtbgFWZc0.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:2",
         "title": "Welcome to the Jungle",
+        "released": "2023-10-05",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2023-10-05T00:00:00.000Z",
         "overview": "Sparks fly as the new players start at the academy. As Christina and Andrew find themselves on different sides for the first time in their lives, will their friendship survive?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/2/w780.jpg",
-        "moviedb_id": 4794644
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xRKbO7BY0Gteph5sABWNLUd0ruw.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:3",
         "title": "Stick or Twist?",
+        "released": "2023-10-11",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2023-10-11T00:00:00.000Z",
         "overview": "As Hawx United’s first match approaches, Erin’s place at the academy is on the line. Can she overcome her homesickness and prove herself to her new teammates and Coach Byrne?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/3/w780.jpg",
-        "moviedb_id": 4794645
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7caGDAkJoojB6uehI8ii8tpX0H4.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:4",
         "title": "Little Bit Taller",
+        "released": "2023-10-12",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2023-10-12T00:00:00.000Z",
         "overview": "Andrew feels out of his depth in the unforgiving environment of the academy. Can he rise above Alex’s taunts and find a way to turn his fortunes around?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/4/w780.jpg",
-        "moviedb_id": 4794647
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aPgQzTIa2LAuKj9WKbyGLG3WBXo.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:5",
         "title": "Give Us a Break",
+        "released": "2023-10-18",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2023-10-18T00:00:00.000Z",
         "overview": "Coach Byrne continues to treat the Jamie Johnson FC players harshly, and Bobby becomes convinced he is biased against them. Can Christina stop him before he does something he will regret?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/5/w780.jpg",
-        "moviedb_id": 4822187
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Zblf7dbEuxKsvnhfRBzIcvsEu4.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:6",
         "title": "Where's Your Head At?",
+        "released": "2023-10-19",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2023-10-19T00:00:00.000Z",
         "overview": "The whole team are reeling after the injuries to Erin and Alex. Haunted by his horror tackle, Finn struggles to hold it together as the nexrt match looms.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/6/w780.jpg",
-        "moviedb_id": 4822199
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t86z8k9tbcYJtJdIkJIl75vrcUp.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:7",
         "title": "Lemonade",
+        "released": "2023-10-25",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2023-10-25T00:00:00.000Z",
         "overview": "Erin sticks to her injury rehab, but Alex gets increasingly frustrated at not being allowed to play football. A chance encounter makes him decide to take matters into his own hands.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/7/w780.jpg",
-        "moviedb_id": 4836194
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fiodrITVmSjqFK81X5LUwsEtFTC.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:8",
         "title": "Breaking the Shackles",
+        "released": "2023-10-26",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2023-10-26T00:00:00.000Z",
         "overview": "When a figure from Alex’s past reappears and threatens to turn his life upside down, Coach Byrne steps in to help. But his actions have unintended consequences.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/8/w780.jpg",
-        "moviedb_id": 4836195
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5LxaeEYsWvGkzkXgpXUvkdMMMoj.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:9",
         "title": "The Old Switcheroo",
+        "released": "2023-11-01",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2023-11-01T00:00:00.000Z",
         "overview": "Coach Byrne’s controversial new tactics throw the team into disarray, rousing Bobby's suspicions. Is he really trying to improve them, or is there something more sinister going on?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/9/w780.jpg",
-        "moviedb_id": 4857934
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1R2k5CUYBEenYDdblXg0MvTIh1O.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:10",
         "title": "Foul Play",
+        "released": "2023-11-02",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2023-11-02T00:00:00.000Z",
         "overview": "As the players embrace their new positions, Christina helps Andrew train to be a striker. However, an anonymous message leaves her facing an impossible decision.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/10/w780.jpg",
-        "moviedb_id": 4857936
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6j6wTjVOmYcY3FtERqSwWCJlLMm.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:11",
         "title": "Underhand Tactics",
+        "released": "2023-11-08",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2023-11-08T00:00:00.000Z",
         "overview": "It’s a race against time for the Hawx United players to expose the traitor in their midst before they play their biggest game of the season.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/11/w780.jpg",
-        "moviedb_id": 4882898
+        "thumbnail": "https://image.tmdb.org/t/p/w500/huIts1bmG1j8ZVAYug7onjdY4VB.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:12",
         "title": "Should I Stay or Should I Go?",
+        "released": "2023-11-09",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2023-11-09T00:00:00.000Z",
         "overview": "As tempers flare after the latest revelation, Coach Byrne puts the whole team into detention. Mason contemplates giving up football altogether.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/12/w780.jpg",
-        "moviedb_id": 4895840
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9t2N3U1oC0PoHrOXJoZp3CFe2CP.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:1:13",
         "title": "The Cut",
+        "released": "2023-11-09",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2023-11-09T00:00:01.000Z",
         "overview": "It’s the last match of the season, and everyone’s future is on the line. Can Hawx United cause an upset against Foxborough? Who will be cut and who will be saved?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/1/13/w780.jpg",
-        "moviedb_id": 4895841
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eqM9rMct20TYGDqFpFU9caYxadC.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:2:1",
         "title": "Guilt-Edged Chance",
+        "released": "2024-10-09",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-10-09T00:00:00.000Z",
         "overview": "Andrew’s guilt about Bobby puts a strain on his friendship with Christina. As new players join Hawx in controversial circumstances, Coach Byrne considers his future.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/1/w780.jpg",
-        "moviedb_id": 5668717
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rThM6neaUBMdBRfizeZla7mUfco.jpg",
+        "runtime": 29
       },
       {
         "id": "tt29634911:2:2",
         "title": "Stage Fright",
+        "released": "2024-10-10",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2024-10-10T00:00:00.000Z",
         "overview": "New girl Leah helps Christina with her nerves, but will a talent show derail their friendship? A new welfare officer at Hawx pushes Coach Byrne out of his comfort zone too.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/2/w780.jpg",
-        "moviedb_id": 5668725
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vPQ4v3XlCV7fkpbzfpOkeknmqNT.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:2:3",
         "title": "Friendly",
+        "released": "2024-10-16",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2024-10-16T00:00:00.000Z",
         "overview": "Erin misses Mason and tries to find a new best friend, while mystery swirls around Max. A ‘friendly’ match against surprise opponents puts the cat amongst the pigeons.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/3/w780.jpg",
-        "moviedb_id": 5686093
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kYo3pxGXffv5fSIUxc8VLJzIw3B.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:2:4",
         "title": "Friend or Foe?",
+        "released": "2024-10-16",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2024-10-16T00:00:01.000Z",
         "overview": "Leah’s mum pressures her to treat Christina as a rival, testing their friendship and leading to a spicy football game. Hawx CEO Gordon tries to keep the club’s new sponsors happy.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/4/w780.jpg",
-        "moviedb_id": 5686094
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ih335D6xjS33q6BgOxzpPp51UfW.jpg",
+        "runtime": 29
       },
       {
         "id": "tt29634911:2:5",
         "title": "Stepping Up",
+        "released": "2024-10-23",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2024-10-23T00:00:00.000Z",
         "overview": "Alex struggles to adjust to 11-a-side football. Coach Byrne and Finn spend a day together trying to have fun, while Simon takes charge of the team, with mixed results.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/5/w780.jpg",
-        "moviedb_id": 5699896
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6Jp5KvkVzcaABoqhKmqw3dAQPOc.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:2:6",
         "title": "One In, One Out",
+        "released": "2024-10-23",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2024-10-23T00:00:01.000Z",
         "overview": "Skilful trialist Jay unsettles the other Hawx players and challenges Alex’s authority. Coach Byrne makes a difficult decision, and someone’s going to get cut… But who",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/6/w780.jpg",
-        "moviedb_id": 5699897
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oW0MlNaEipHC9jCZppXOCpczk19.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:2:7",
         "title": "Ghosted",
+        "released": "2024-10-30",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2024-10-30T00:00:00.000Z",
         "overview": "Strange goings-on at Hawx Academy make the players worry the place is haunted. Jay struggles to settle in, while Alex is taunted by Hawx rivals Foxborough.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/7/w780.jpg",
-        "moviedb_id": 5718925
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c6b6uTiurJWJ9ANi7Trkh134e3t.jpg",
+        "runtime": 27
       },
       {
         "id": "tt29634911:2:8",
         "title": "Striker",
+        "released": "2024-10-30",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2024-10-30T00:00:01.000Z",
         "overview": "After falling victim to a prank, Alex considers his future at Hawx Academy. As the Wigmo Cup kicks off, the players fight their nerves by inventing lucky superstitions.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/8/w780.jpg",
-        "moviedb_id": 5718928
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uw75bJhw4J4WL6MaFMt5NS9IkYI.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:2:9",
         "title": "The Way Things Were",
+        "released": "2024-11-06",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2024-11-06T00:00:00.000Z",
         "overview": "The going gets tough at the Wigmo Cup. Andrew tries to help Christina rediscover her form, while Coach Byrne takes Mason off for a father-son activity day.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/9/w780.jpg",
-        "moviedb_id": 5740334
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lcDQ8Kl5EbRgnqNLhFbA9bNWg4p.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:2:10",
         "title": "Fightback",
+        "released": "2024-11-06",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2024-11-06T00:00:01.000Z",
         "overview": "Hawx are reeling from Alex’s bombshell as they go into their crucial match against Foxborough. With her future on the line, can Christina finally conquer her demons?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/10/w780.jpg",
-        "moviedb_id": 5740341
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AfYMl7gxm8VvcoYtbHHLEZY4mDc.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:2:11",
         "title": "Aftermath",
+        "released": "2024-11-13",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2024-11-13T00:00:00.000Z",
         "overview": "The Hawx players try to come to terms with the tragic events of their last game. Leah rallies the team, who must decide whether to continue playing in the Wigmo Cup.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/11/w780.jpg",
-        "moviedb_id": 5760318
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kQwpAU7v5qLsSrUhPwPZYkPrUGU.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:2:12",
         "title": "Sleight of Hand",
+        "released": "2024-11-13",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2024-11-13T00:00:01.000Z",
         "overview": "It’s the final of the Wigmo Cup and tensions are running high. A surprise visitor boosts the Hawx players, but can they show they have what it takes to beat Foxborough?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/2/12/w780.jpg",
-        "moviedb_id": 5760319
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8cqeHSMypKHZiqqgWf9e4HOMLFE.jpg",
+        "runtime": 29
       },
       {
         "id": "tt29634911:3:1",
         "title": "Hawks vs Foxes",
+        "released": "2025-10-15",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2025-10-15T00:00:00.000Z",
         "overview": "Christina fights for the right to play football again, while rivals Hawx United and Foxborough start sharing an academy - what could possibly go wrong?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/1/w780.jpg",
-        "moviedb_id": 6628555
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tliITo3IkJV50iUcHDhopWqEVQE.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:3:2",
         "title": "Total Chaos",
+        "released": "2025-10-16",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2025-10-16T00:00:00.000Z",
         "overview": "Charlie and Teri come up with a plan to split up the new Hawxborough U12s team, while Andrew goes in search of redemption.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/2/w780.jpg",
-        "moviedb_id": 6628556
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dtQrAXoi0VtlTuGxqfYUovLpW4m.jpg",
+        "runtime": 27
       },
       {
         "id": "tt29634911:3:3",
         "title": "Live and Let spy",
+        "released": "2025-10-22",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2025-10-22T00:00:00.000Z",
         "overview": "After a prank goes wrong, Max must prove himself to his family by leading the Hawx U14s to victory against Foxborough - by any means necessary.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/3/w780.jpg",
-        "moviedb_id": 6628557
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cWXTircTQnUUgxk6qbZKTfY229Q.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:3:4",
         "title": "Strike Partners",
+        "released": "2025-10-23",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2025-10-23T00:00:00.000Z",
         "overview": "With morale at rock bottom, Coach Byrne takes his Hawx players into the wilderness. Back at the Academy, the U12s undergo an unusual detention.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/4/w780.jpg",
-        "moviedb_id": 6628558
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1dWmaraCKvMjyn3hDa1ILp6htG1.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:3:5",
         "title": "Only Coaches",
+        "released": "2025-10-29",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2025-10-29T00:00:00.000Z",
         "overview": "With Mason facing a difficult decision, Byrne takes him off to train with his former coach. Christina feels frustrated at her lack of playing time.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/5/w780.jpg",
-        "moviedb_id": 6628559
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4SW1Mvr2OErKh1uTL1HK5znozJp.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:3:6",
         "title": "Difference Maker",
+        "released": "2025-10-30",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2025-10-30T00:00:00.000Z",
         "overview": "Leah is determined to help when a local side have their pitch taken away from them. Christina starts training with Charlie and the U12s, but things don't go to plan.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/6/w780.jpg",
-        "moviedb_id": 6628560
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fvQPrQwXl2GBMSUbVtWezR5VUvV.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:3:7",
         "title": "Clean Sheet",
+        "released": "2025-11-05",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2025-11-05T00:00:00.000Z",
         "overview": "Mitch faces a challenge as his old team, including a player who once bullied him, come to play a match against Hawx. His confidence grows as his team mates rally round him and the bully gets his comeuppance.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/7/w780.jpg",
-        "moviedb_id": 6628562
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jXDdAUkDpxyvfNlW2uJLROOKLkl.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:3:8",
         "title": "Game Over",
+        "released": "2025-11-06",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2025-11-06T00:00:00.000Z",
         "overview": "Mitch is on a mission to prove that Wigmo are up to no good and enlists Mason to spy for him at a Wigmo corporate event. They succeed in uncovering the truth and calling out the hypocrisy of their sponsors. Siblings Ezra and Teri thrash out their differences with a visit to a games arcade.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/8/w780.jpg",
-        "moviedb_id": 6628563
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1jACRIuc1esv2Xsk2Cv9niyfu42.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:3:9",
         "title": "More Than a Footballer",
+        "released": "2025-11-12",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2025-11-12T00:00:00.000Z",
         "overview": "Leah wants to get Hawx's duplicitous sponsors Wigmo out of her club, putting her on a collision course with her BFF Christina, whose medical bills are paid by Wigmo. Leah sticks to her guns and is kicked out of the Academy - but helps trigger a public outcry which makes Hawx part ways with Wigmo.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/9/w780.jpg",
-        "moviedb_id": 6628564
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xZfLbtPHsMjaoDryo002bsZoE5J.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:3:10",
         "title": "Best of Enemies",
+        "released": "2025-11-13",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2025-11-13T00:00:00.000Z",
         "overview": "Without Wigmo, Hawx are in deep financial trouble. Gordon gets Max to take a day off football and help him secure a new deal. Max tries everything to mess up so he can get back to training but ends up tapping into his family's business acumen.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/10/w780.jpg",
-        "moviedb_id": 6628565
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9gEZWxcpyUGEyVeCDaY3ou9vlsV.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:3:11",
         "title": "Showdown",
+        "released": "2025-11-19",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2025-11-19T00:00:00.000Z",
         "overview": "Hawx and Foxborough players are left panicking as the club owners decide that only one team will survive - whoever wins the final match of the season. Mason tries to unite the teams in standing up to this decision, leading paranoid Coach Simon to cut him.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/11/w780.jpg",
-        "moviedb_id": 6628566
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3Is0jZHTBiinxDKdEbFi5L56SIE.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:3:12",
         "title": "The Winner Takes It All",
+        "released": "2025-11-20",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2025-11-20T00:00:00.000Z",
         "overview": "Players from both teams make a stand and refuse to play in the final match. The club owners back down but both academies' futures are left in limbo. The U12s take a joy-ride through Hawx Academy while the U14s join forces to play a friendly game of football - while an unlikely figure rises to the occasion and saves Hawx Academy from closure.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/3/12/w780.jpg",
-        "moviedb_id": 6628567
+        "thumbnail": "https://image.tmdb.org/t/p/w500/riVvGqUB3eCgmSRP7zPW5SvCro0.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:1",
         "title": "Docu-Drama",
+        "released": "2026-05-06",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2026-05-06T00:00:00.000Z",
         "overview": "It’s all change at Hawx Academy as former Foxborough player Charlie must prove herself to her teammates, their new coach and an all-access documentary crew.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/1/w780.jpg",
-        "moviedb_id": 7260681
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vY6WJ1d2XRC73IOUsqZWgcMISjT.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:2",
         "title": "The Spotlight",
+        "released": "2026-05-06",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2026-05-06T00:00:01.000Z",
         "overview": "The Hawx players compete to be the star of the documentary. A mysterious new player disrupts Rocky’s efforts, while Charlie is challenged to up her game.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/2/w780.jpg",
-        "moviedb_id": 7260688
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zVDUOoj4s0bDkPM7RkbpEfN6D02.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:3",
         "title": "Local Hero",
+        "released": "2026-05-13",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2026-05-13T00:00:00.000Z",
         "overview": "Hawx fan Jordan dreams of playing in the futsal tournament at the Academy. Meanwhile, Hawx players are pitted against each other, and Charlie faces a difficult decision.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/3/w780.jpg",
-        "moviedb_id": 7290686
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4n7JXa0ubVbdGu554XKTiyCmrRK.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:4",
         "title": "The Premiere",
+        "released": "2026-05-13",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2026-05-13T00:00:01.000Z",
         "overview": "It’s party time at the Academy as Chelsea organises a glitzy premiere for the first episode of the Future Hawx documentary - but will the team’s friendships survive the night?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/4/w780.jpg",
-        "moviedb_id": 7290688
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9TIkDrpi1T4vdIl0xNvRglSu2nV.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:5",
         "title": "Sabotage",
+        "released": "2026-05-20",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2026-05-20T00:00:00.000Z",
         "overview": "Ahead of Hawx’s home match against Foxborough, Madison makes a controversial decision which sends shock waves through the team. How will Charlie and Baz react?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/5/w780.jpg",
-        "moviedb_id": 7318986
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qJtpEHe6FYxCIclys5w29bj8Gs0.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:6",
         "title": "Enemy Lines",
+        "released": "2026-05-20",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2026-05-20T00:00:01.000Z",
         "overview": "Hawx head to their away match at Foxborough with their hopes of qualifying on the line, but then a devastating bombshell threatens to ruin the team’s entire season.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/6/w780.jpg",
-        "moviedb_id": 7318987
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g6crLj3ZHa5NyBAsZJsqP3Q4xxV.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:7",
         "title": "Homecoming",
+        "released": "2026-05-27",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2026-05-27T00:00:00.000Z",
         "overview": "Jordan feels the pressure as the documentary cameras follow him and Jamie Johnson, and Madison takes Chelsea and Charlie on an amazing day out.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/7/w780.jpg",
-        "moviedb_id": 7318988
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cKUJTMHfy8M3dsyEI5QD6EEVEJX.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:8",
         "title": "Role Models",
+        "released": "2026-05-27",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2026-05-27T00:00:01.000Z",
         "overview": "Dillon steps in to help when Rocky goes off the rails, Charlie gets a crash course in defending, and Baz’s frustrations build as the Global Youth Cup opening ceremony approaches.",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/8/w780.jpg",
-        "moviedb_id": 7318989
+        "thumbnail": "https://image.tmdb.org/t/p/w500/igtHq2ep2lRBjGuaONKGZxXT2J.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:9",
         "title": "The Apology",
+        "released": "2026-06-03",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "2026-06-03T00:00:00.000Z",
         "overview": "As the team prepare for the opening match of the Global Youth Cup, Baz takes matters into his own hands – with explosive consequences!",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/9/w780.jpg",
-        "moviedb_id": 7372737
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aP42XYXDV3F4v9vO5r2UTbPtl3N.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:10",
         "title": "Why So Serious?",
+        "released": "2026-06-03",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "2026-06-03T00:00:01.000Z",
         "overview": "Lucas tries to prove that he is a serious footballer. Meanwhile, Jordan and Baz work on cheering Rocky up - but will it turn into a kitchen nightmare?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/10/w780.jpg",
-        "moviedb_id": 7372738
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9sr6HevN9xrQ0dSRwUnnbcpMTYz.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:11",
         "title": "One of Our Own",
+        "released": "2026-06-10",
         "season": 4,
         "episode": 11,
-        "number": 11,
-        "released": "2026-06-10T00:00:00.000Z",
         "overview": "The walls are closing in around Jordan as Paula’s suspicions grow. Can he hold it together on the pitch during a tense semi-final?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/11/w780.jpg",
-        "moviedb_id": 7372739
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yX0M0ZMF31BVY68u1BH0p2r01jI.jpg",
+        "runtime": 28
       },
       {
         "id": "tt29634911:4:12",
         "title": "All Together Now",
+        "released": "2026-06-10",
         "season": 4,
         "episode": 12,
-        "number": 12,
-        "released": "2026-06-10T00:00:01.000Z",
         "overview": "It's the final of the Global Youth Football Cup - can Charlie and Baz put their past behind them and lead the team to victory?",
-        "thumbnail": "https://episodes.metahub.space/tt29634911/4/12/w780.jpg",
-        "moviedb_id": 7372742
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f55jj9BveJb37Lrmt3Sc9soR3xm.jpg",
+        "runtime": 28
       }
     ]
   }

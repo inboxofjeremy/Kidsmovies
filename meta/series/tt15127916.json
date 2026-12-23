@@ -17,28 +17,60 @@
     "imdb": "tt15127916",
     "tmdb_id": "113729",
     "tvdb_id": "395734",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-08-23",
+        "episode_count": 2,
+        "poster_path": "/poJNxIVBwURqgvtbqHp0GYIgd6b.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2528657,
+        "name": "Losing Control",
+        "overview": "The new artificial intelligence running the park goes dangerously off the rails; a thief posing as an intern steals two eggs that contain a new species of dinosaur.",
+        "air_date": "2020-08-23",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": "/wBDJnQIwi5hXcu2XXZLyxTMQJA2.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2528827,
+        "name": "Sibling Rivalry",
+        "overview": "Owen scrambles to shut down O.O.P.S.I. before it can do real damage; Claire and the others hunt the escaped twin dinosaurs.",
+        "air_date": "2020-08-30",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": "/wBDJnQIwi5hXcu2XXZLyxTMQJA2.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt15127916:1:1",
         "title": "Losing Control",
+        "released": "2020-08-23",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-08-23T00:00:00.000Z",
         "overview": "The new artificial intelligence running the park goes dangerously off the rails; a thief posing as an intern steals two eggs that contain a new species of dinosaur.",
-        "thumbnail": "https://episodes.metahub.space/tt15127916/1/1/w780.jpg",
-        "moviedb_id": 2528657
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wBDJnQIwi5hXcu2XXZLyxTMQJA2.jpg",
+        "runtime": 22
       },
       {
         "id": "tt15127916:1:2",
         "title": "Sibling Rivalry",
+        "released": "2020-08-30",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-08-30T00:00:00.000Z",
         "overview": "Owen scrambles to shut down O.O.P.S.I. before it can do real damage; Claire and the others hunt the escaped twin dinosaurs.",
-        "thumbnail": "https://episodes.metahub.space/tt15127916/1/2/w780.jpg",
-        "moviedb_id": 2528827
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wBDJnQIwi5hXcu2XXZLyxTMQJA2.jpg",
+        "runtime": 22
       }
     ]
   }

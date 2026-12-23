@@ -15,270 +15,538 @@
     "imdb": "tt19770764",
     "tmdb_id": "205258",
     "tvdb_id": "419316",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-09-15",
+        "episode_count": 13,
+        "poster_path": "/iMzL1jqMTfG7VQsk3NhBIWHSVxE.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2024-01-25",
+        "episode_count": 6,
+        "poster_path": "/FjP40ycDv3o7uqgIipa2LKOWAD.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2024-11-21",
+        "episode_count": 5,
+        "poster_path": "/is8fd3XJTtajUU1l3EArbJEpbIn.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3816188,
+        "name": "Pizza Please / Pineapple Pat",
+        "overview": "Harvey and Jinja try to help Robin be patient while waiting for a lunchtime treat. Harvey is excited about a new squeaky friend.",
+        "air_date": "2022-09-15",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/CXqZSuyJvn8LscGv6b1pNhBAQ9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3922711,
+        "name": "Twinkle Toes / Cozy Fort",
+        "overview": "After struggling to learn Jinja's dance, Harvey tries to find his own groove. Jinja inspires Harvey and friends to take part in a cozy project.",
+        "air_date": "2022-09-15",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/ie5pvE97C3iVx67LXCwoXRS3gL7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3922713,
+        "name": "Piece of Cake / X Marks the Spot",
+        "overview": "As Harvey and Jinja bake a cake for Remy, a small mistake leads to a big problem. Harvey and Robin help Pirate Jack search for buried treasure.",
+        "air_date": "2022-09-15",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/l1OlsvnOZsAXtHv0KsjtjFKZgvI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3922715,
+        "name": "Harvey's Wild Ride / Fintastic Adventure",
+        "overview": "When Harvey and Jack visit Alan's house, they end up on an adventure through space. Harvey joins Fins on a journey to Sagoville's biggest waterfall.",
+        "air_date": "2022-09-15",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/A09byt9sX861JSq8uU6eyIcw5D4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3922717,
+        "name": "Home with Herb / Follow That Squeak",
+        "overview": "Alan asks Harvey to care for his plant, Herb. Harvey loses his beloved ball and travels around Sagoville to search for it.",
+        "air_date": "2022-09-15",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/rsfjbRUhYkOlOEYhE6GC8nuDpt2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3958409,
+        "name": "Gary's New Horn / Harvey Gets the Scoop",
+        "overview": "Harvey joins Gary on a magical quest to meet the Horn Fairy. Dennis leaves Harvey in charge of the ice cream truck for the day.",
+        "air_date": "2022-09-15",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/lAqYxuggI2FKbPqPYnBpaaQ2Pqg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3958411,
+        "name": "Mysterious Mess Maker / Muddy Harvey",
+        "overview": "Someone is making messes around Sagoville, and Harvey and Jack are ready to find some answers! Harvey needs a bath but would much rather play.",
+        "air_date": "2022-09-15",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/lEpcx7zQ1asbMkyKP16sq8y9l1S.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3958413,
+        "name": "Creative Campout / Boingy Bear",
+        "overview": "Larry the Log helps Harvey and Jack with their camping trip. Harvey, Jinja, and Jack try to cheer up Robin with a visit from her favorite superhero.",
+        "air_date": "2022-09-15",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/aV9nUrkjSP7inF1wkkxtK2yDbpo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3958415,
+        "name": "Abraca-Blooey / The Great Skate",
+        "overview": "Harvey's favorite fetching stick gets swapped with Peanuts' magic wand. Harvey, Jack and Robin try to teach a wobbly Jinja how to roller skate.",
+        "air_date": "2022-09-15",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": "/iNZWutqKqSon6hA9CCS7yyvEWeR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3958417,
+        "name": "Wedding Wednesday / Don't Touch the Ground",
+        "overview": "Harvey and friends add personal touches to Tom and Astrid's weekly wedding. Jinja and Harvey compete in a playful game for a delicious prize.",
+        "air_date": "2022-09-15",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 23,
+        "still_path": "/7B6N18xXDUlbdaFGbHggOleh9PJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4071038,
+        "name": "Happy Thankful Day",
+        "overview": "While preparing for a special Sagoville festival, Harvey and Robin accidentally end up in Loomington—a town without gratitude.",
+        "air_date": "2022-11-17",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": "/ygJ7KeeWN32xX13s9nsr9T7xrJm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4190585,
+        "name": "Treasure It",
+        "overview": "An old lunch box finds new life when Harvey transforms it into a treasure box full of unique items for his friends.",
+        "air_date": "2023-04-13",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 23,
+        "still_path": "/ehXGAll6tlfL5D36iLysJHj2s8k.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4786022,
+        "name": "New Year's Steve",
+        "overview": "When Harvey makes a wish to stay awake until midnight, a firefly swoops in to help—and kickstarts a scavenger hunt for the whole crew.",
+        "air_date": "2023-12-21",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 23,
+        "still_path": "/hrtKEF3TRshvz54Tt3gHlD8JYBm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5068873,
+        "name": "Turkey Tea Party / Jinja's Mystery Package",
+        "overview": "Robin hosts a one-of-a-kind celebration. Harvey leaps into action to save Jinja's surprise from being spoiled.",
+        "air_date": "2024-01-25",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/mNy6IScJSJeX5EhcJLRNvgpUXuK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5100883,
+        "name": "All Aboard / Snow Delivery",
+        "overview": "An underground train sparks excitement across Sagoville. Rosie and friends help Harvey with a gift for Grandpa Jasper.",
+        "air_date": "2024-01-25",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/rwQOlMzC5bwhJjbsO81xSl0uO5K.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5100885,
+        "name": "A New Boo Boo / Harvey Rocks",
+        "overview": "Harvey fills in for everyone's favorite prankster. After adopting a houseful of pet rocks, Harvey realizes they may be more than he can handle.",
+        "air_date": "2024-01-25",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/wlXkmcDvfuRwfjGFJU8XsM7XAzm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5100887,
+        "name": "Frogbot / Hotdogging Around",
+        "overview": "Hugbot puzzles everyone with a change in personality. Harvey and Juggo team up to move a giant hot-dog sign.",
+        "air_date": "2024-01-25",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/jt00UiyKbrGU9vBaraVSz6WWMYD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5100889,
+        "name": "Prize Bowtie / Bread Is Sleeping",
+        "overview": "Jack sets his sights on winning a unique prize at the carnival. While Robin's loaf of bread naps, the friends learn new ways to play quietly.",
+        "air_date": "2024-01-25",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/hyHvEEO0yfd7iKJYDgIYNdB8PSS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5100891,
+        "name": "Harvey's Tattle Tail / Missing Mustache",
+        "overview": "Jinja helps Harvey stop his tail from wagging during hide-and-seek. Alan loses his mustache and leans on a cuddly caterpillar for answers.",
+        "air_date": "2024-01-25",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/sOoBIiUfSTvjvuEHPkudYyF6svV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5735004,
+        "name": "Baby Harvey / Harvey Makes a Splash",
+        "overview": "Robin inspires Harvey to play pretend. Dewey, a darling water droplet, needs help finding a good place to play.",
+        "air_date": "2024-11-21",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/bZePYNTdIH7sIqBtVQRHEhLkVtw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5735005,
+        "name": "A Little Fun / Toothbrush in Space",
+        "overview": "Peanuts offers to shrink Harvey and Jinja for a teeny-tiny party. Larry and Harvey blast off to help Jupiter with a pesky piece of broccoli in his teeth.",
+        "air_date": "2024-11-21",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/z1JNpeALPibr4wR8qTaUzyD455b.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5735006,
+        "name": "Listen to the Shoe / Harvey Comes Undone",
+        "overview": "Jack, Harvey, and Binky make music with an unlikely instrument. Harvey's sweater unravels all over town.",
+        "air_date": "2024-11-21",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/f9envuFTe0vuc6XuZHtiZyMd9vq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5735007,
+        "name": "Looking for Acorns / Rainbow Wishing Star",
+        "overview": "Robin and Harvey build a stunning snow castle—and accidentally bury Nutmeg's acorn stash. Harvey and Gary grant wishes around town.",
+        "air_date": "2024-11-21",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/sXrXSgOs5fbUcRhfGMbxLgS0j07.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5735008,
+        "name": "Helping Hands / Leaf It to Harvey and Jinja",
+        "overview": "Wilson works hard on a cozy knitting project. Harvey and Jinja invite their friends to a special pool party.",
+        "air_date": "2024-11-21",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/dQpwZuAL3GPydxhMzUuhgCe3FZM.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt19770764:1:1",
         "title": "Pizza Please / Pineapple Pat",
+        "released": "2022-09-15",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-09-15T00:00:00.000Z",
         "overview": "Harvey and Jinja try to help Robin be patient while waiting for a lunchtime treat. Harvey is excited about a new squeaky friend.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/1/w780.jpg",
-        "moviedb_id": 3816188
+        "thumbnail": "https://image.tmdb.org/t/p/w500/CXqZSuyJvn8LscGv6b1pNhBAQ9.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:2",
         "title": "Twinkle Toes / Cozy Fort",
+        "released": "2022-09-15",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-09-15T00:00:01.000Z",
         "overview": "After struggling to learn Jinja's dance, Harvey tries to find his own groove. Jinja inspires Harvey and friends to take part in a cozy project.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/2/w780.jpg",
-        "moviedb_id": 3922711
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ie5pvE97C3iVx67LXCwoXRS3gL7.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:3",
         "title": "Piece of Cake / X Marks the Spot",
+        "released": "2022-09-15",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-09-15T00:00:02.000Z",
         "overview": "As Harvey and Jinja bake a cake for Remy, a small mistake leads to a big problem. Harvey and Robin help Pirate Jack search for buried treasure.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/3/w780.jpg",
-        "moviedb_id": 3922713
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l1OlsvnOZsAXtHv0KsjtjFKZgvI.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:4",
         "title": "Harvey's Wild Ride / Fintastic Adventure",
+        "released": "2022-09-15",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-09-15T00:00:03.000Z",
         "overview": "When Harvey and Jack visit Alan's house, they end up on an adventure through space. Harvey joins Fins on a journey to Sagoville's biggest waterfall.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/4/w780.jpg",
-        "moviedb_id": 3922715
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A09byt9sX861JSq8uU6eyIcw5D4.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:5",
         "title": "Home with Herb / Follow That Squeak",
+        "released": "2022-09-15",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-09-15T00:00:04.000Z",
         "overview": "Alan asks Harvey to care for his plant, Herb. Harvey loses his beloved ball and travels around Sagoville to search for it.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/5/w780.jpg",
-        "moviedb_id": 3922717
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rsfjbRUhYkOlOEYhE6GC8nuDpt2.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:6",
         "title": "Gary's New Horn / Harvey Gets the Scoop",
+        "released": "2022-09-15",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-09-15T00:00:05.000Z",
         "overview": "Harvey joins Gary on a magical quest to meet the Horn Fairy. Dennis leaves Harvey in charge of the ice cream truck for the day.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/6/w780.jpg",
-        "moviedb_id": 3958409
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lAqYxuggI2FKbPqPYnBpaaQ2Pqg.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:7",
         "title": "Mysterious Mess Maker / Muddy Harvey",
+        "released": "2022-09-15",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-09-15T00:00:06.000Z",
         "overview": "Someone is making messes around Sagoville, and Harvey and Jack are ready to find some answers! Harvey needs a bath but would much rather play.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/7/w780.jpg",
-        "moviedb_id": 3958411
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lEpcx7zQ1asbMkyKP16sq8y9l1S.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:8",
         "title": "Creative Campout / Boingy Bear",
+        "released": "2022-09-15",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-09-15T00:00:07.000Z",
         "overview": "Larry the Log helps Harvey and Jack with their camping trip. Harvey, Jinja, and Jack try to cheer up Robin with a visit from her favorite superhero.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/8/w780.jpg",
-        "moviedb_id": 3958413
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aV9nUrkjSP7inF1wkkxtK2yDbpo.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:9",
         "title": "Abraca-Blooey / The Great Skate",
+        "released": "2022-09-15",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-09-15T00:00:08.000Z",
         "overview": "Harvey's favorite fetching stick gets swapped with Peanuts' magic wand. Harvey, Jack and Robin try to teach a wobbly Jinja how to roller skate.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/9/w780.jpg",
-        "moviedb_id": 3958415
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iNZWutqKqSon6hA9CCS7yyvEWeR.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:10",
         "title": "Wedding Wednesday / Don't Touch the Ground",
+        "released": "2022-09-15",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-09-15T00:00:09.000Z",
         "overview": "Harvey and friends add personal touches to Tom and Astrid's weekly wedding. Jinja and Harvey compete in a playful game for a delicious prize.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/10/w780.jpg",
-        "moviedb_id": 3958417
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7B6N18xXDUlbdaFGbHggOleh9PJ.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:11",
         "title": "Happy Thankful Day",
+        "released": "2022-11-17",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2022-11-17T00:00:00.000Z",
         "overview": "While preparing for a special Sagoville festival, Harvey and Robin accidentally end up in Loomington—a town without gratitude.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/11/w780.jpg",
-        "moviedb_id": 4071038
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ygJ7KeeWN32xX13s9nsr9T7xrJm.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:12",
         "title": "Treasure It",
+        "released": "2023-04-13",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2023-04-13T00:00:00.000Z",
         "overview": "An old lunch box finds new life when Harvey transforms it into a treasure box full of unique items for his friends.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/12/w780.jpg",
-        "moviedb_id": 4190585
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ehXGAll6tlfL5D36iLysJHj2s8k.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:1:13",
         "title": "New Year's Steve",
+        "released": "2023-12-21",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2023-12-21T00:00:00.000Z",
         "overview": "When Harvey makes a wish to stay awake until midnight, a firefly swoops in to help—and kickstarts a scavenger hunt for the whole crew.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/1/13/w780.jpg",
-        "moviedb_id": 4786022
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hrtKEF3TRshvz54Tt3gHlD8JYBm.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:2:1",
         "title": "Turkey Tea Party / Jinja's Mystery Package",
+        "released": "2024-01-25",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-01-25T00:00:00.000Z",
         "overview": "Robin hosts a one-of-a-kind celebration. Harvey leaps into action to save Jinja's surprise from being spoiled.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/2/1/w780.jpg",
-        "moviedb_id": 5068873
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mNy6IScJSJeX5EhcJLRNvgpUXuK.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:2:2",
         "title": "All Aboard / Snow Delivery",
+        "released": "2024-01-25",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2024-01-25T00:00:01.000Z",
         "overview": "An underground train sparks excitement across Sagoville. Rosie and friends help Harvey with a gift for Grandpa Jasper.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/2/2/w780.jpg",
-        "moviedb_id": 5100883
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rwQOlMzC5bwhJjbsO81xSl0uO5K.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:2:3",
         "title": "A New Boo Boo / Harvey Rocks",
+        "released": "2024-01-25",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2024-01-25T00:00:02.000Z",
         "overview": "Harvey fills in for everyone's favorite prankster. After adopting a houseful of pet rocks, Harvey realizes they may be more than he can handle.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/2/3/w780.jpg",
-        "moviedb_id": 5100885
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wlXkmcDvfuRwfjGFJU8XsM7XAzm.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:2:4",
         "title": "Frogbot / Hotdogging Around",
+        "released": "2024-01-25",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2024-01-25T00:00:03.000Z",
         "overview": "Hugbot puzzles everyone with a change in personality. Harvey and Juggo team up to move a giant hot-dog sign.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/2/4/w780.jpg",
-        "moviedb_id": 5100887
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jt00UiyKbrGU9vBaraVSz6WWMYD.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:2:5",
         "title": "Prize Bowtie / Bread Is Sleeping",
+        "released": "2024-01-25",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2024-01-25T00:00:04.000Z",
         "overview": "Jack sets his sights on winning a unique prize at the carnival. While Robin's loaf of bread naps, the friends learn new ways to play quietly.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/2/5/w780.jpg",
-        "moviedb_id": 5100889
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hyHvEEO0yfd7iKJYDgIYNdB8PSS.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:2:6",
         "title": "Harvey's Tattle Tail / Missing Mustache",
+        "released": "2024-01-25",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2024-01-25T00:00:05.000Z",
         "overview": "Jinja helps Harvey stop his tail from wagging during hide-and-seek. Alan loses his mustache and leans on a cuddly caterpillar for answers.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/2/6/w780.jpg",
-        "moviedb_id": 5100891
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sOoBIiUfSTvjvuEHPkudYyF6svV.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:3:1",
         "title": "Baby Harvey / Harvey Makes a Splash",
+        "released": "2024-11-21",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2024-11-21T00:00:00.000Z",
         "overview": "Robin inspires Harvey to play pretend. Dewey, a darling water droplet, needs help finding a good place to play.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/3/1/w780.jpg",
-        "moviedb_id": 5735004
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bZePYNTdIH7sIqBtVQRHEhLkVtw.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:3:2",
         "title": "A Little Fun / Toothbrush in Space",
+        "released": "2024-11-21",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2024-11-21T00:00:01.000Z",
         "overview": "Peanuts offers to shrink Harvey and Jinja for a teeny-tiny party. Larry and Harvey blast off to help Jupiter with a pesky piece of broccoli in his teeth.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/3/2/w780.jpg",
-        "moviedb_id": 5735005
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z1JNpeALPibr4wR8qTaUzyD455b.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:3:3",
         "title": "Listen to the Shoe / Harvey Comes Undone",
+        "released": "2024-11-21",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2024-11-21T00:00:02.000Z",
         "overview": "Jack, Harvey, and Binky make music with an unlikely instrument. Harvey's sweater unravels all over town.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/3/3/w780.jpg",
-        "moviedb_id": 5735006
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f9envuFTe0vuc6XuZHtiZyMd9vq.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:3:4",
         "title": "Looking for Acorns / Rainbow Wishing Star",
+        "released": "2024-11-21",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2024-11-21T00:00:03.000Z",
         "overview": "Robin and Harvey build a stunning snow castle—and accidentally bury Nutmeg's acorn stash. Harvey and Gary grant wishes around town.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/3/4/w780.jpg",
-        "moviedb_id": 5735007
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sXrXSgOs5fbUcRhfGMbxLgS0j07.jpg",
+        "runtime": 23
       },
       {
         "id": "tt19770764:3:5",
         "title": "Helping Hands / Leaf It to Harvey and Jinja",
+        "released": "2024-11-21",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2024-11-21T00:00:04.000Z",
         "overview": "Wilson works hard on a cozy knitting project. Harvey and Jinja invite their friends to a special pool party.",
-        "thumbnail": "https://episodes.metahub.space/tt19770764/3/5/w780.jpg",
-        "moviedb_id": 5735008
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dQpwZuAL3GPydxhMzUuhgCe3FZM.jpg",
+        "runtime": 23
       }
     ]
   }

@@ -21,457 +21,895 @@
     "imdb": "tt10687184",
     "tmdb_id": "101396",
     "tvdb_id": "379016",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "When colorful villains come out to play, 8-year-old Zoey has the power to transform into StarBeam, a kid-sized superhero. She saves the day, every day!",
+        "air_date": "2020-04-03",
+        "episode_count": 8,
+        "poster_path": "/ijJruqW5r7YtxUfWHbcV49y8NJ8.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2020-09-08",
+        "episode_count": 8,
+        "poster_path": "/c3EIk0Z436FBkPhTgIC95dKEFNi.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2021-03-10",
+        "episode_count": 9,
+        "poster_path": "/9vzyRAXz3MSP1slimTsiGmVdIe.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2021-06-29",
+        "episode_count": 16,
+        "poster_path": "/uhqFJS9vFdtc0ywYDy3HqSl2aM1.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2210018,
+        "name": "Something's Fishy",
+        "overview": "The greedy Captain Fishbeard is on a mission to steal a shiny bell from City Hall. But Zoey knows you shouldn't take things that don't belong to you.",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/2IPjyZJSDONQYQW2tHP1TMrEOgX.jpg",
+        "vote_average": 8.8
+      },
+      {
+        "id": 2212085,
+        "name": "Gotcha Goop",
+        "overview": "There's an uninvited guest at Gramps's surprise birthday party: the sneaky, shape-shifting villain Goop! Can Zoey and her mom team up to get rid of him?",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": "/jJYchJg9Daqgx23BR7H14vfSgY1.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2212086,
+        "name": "Picture Day",
+        "overview": "It's StarBeam to the rescue when Miserable Marla sends a hair-raising static electricity storm to school to ruin class picture day.",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": "/zv2poa1LUSK7Bvljuh4utwG55jP.jpg",
+        "vote_average": 9.4
+      },
+      {
+        "id": 2212088,
+        "name": "Spaced Out",
+        "overview": "StarBeam zooms into space to save a famous astronaut when a meteor shower damages her shuttle and sends it spinning toward the moon.",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": "/wn9oUf5JaeQQMKuxMqq6j3h2GGB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2212089,
+        "name": "Dancing Shoes",
+        "overview": "Henry invents shoes to help Zoey with her dancing until she can master the moves on her own. But when it's time for her recital, they won't come off!",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": "/5IOA8OeTreQTbYsZb3VEHAAqdv2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2212090,
+        "name": "Delores in Distress",
+        "overview": "When Captain Fishbeard steals the Jewel of Fire from Lava Lava Island, the island itself attacks him — and now he needs StarBeam's help!",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": "/wwoTTbbXaFfSI1OkYNHnrVkMZ0k.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2212091,
+        "name": "Critter Sitter",
+        "overview": "It's Zoey's turn to bring Quincy, the class caterpillar, home and keep him safe. But her plans change when he turns into a butterfly!",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": "/6wSgoM8eCX7yZ7lNsSnEZYxijMc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2212092,
+        "name": "Super Sniffles",
+        "overview": "Zoey's mom comes down with a case of the Super Sniffles, throwing her powers all out of whack. Can StarBeam save the day and convince her to rest?",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": "/cAKLjzOrhyodPTH43g1a5B9shfT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2427409,
+        "name": "Friendsnatcher from Outer Space",
+        "overview": "When mischievous Murps try to snatch a mysterious blue meteorite from the museum, StarBeam swoops in and learns why they're so desperate to snag it.",
+        "air_date": "2020-09-08",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2427410,
+        "name": "Superfan",
+        "overview": "Zoey’s classmate Stella is StarBeam’s biggest fan. Will her favorite superhero save her when super-strong Cosmic Crusher suddenly shows up at school?",
+        "air_date": "2020-09-08",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2427411,
+        "name": "Clean Machine",
+        "overview": "Bleep Blop, the vacuuming robot, is great for clean-up time. But StarBeam must stop Henry's new gizmo when a glitch makes it suck up everything in sight!",
+        "air_date": "2020-09-08",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2427412,
+        "name": "Mother's Day Mayhem",
+        "overview": "To make sure all the moms get fresh flowers on Mother’s Day, StarBeam will need to stop Miserable Marla from bringing lots of rain to ruin their plans.",
+        "air_date": "2020-09-08",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2427414,
+        "name": "Whale Tale",
+        "overview": "It's time to shine ... under the sea! StarBeam dives deep down into the ocean to save a worried baby whale whose tail gets all tangled up in a net.",
+        "air_date": "2020-09-08",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2427415,
+        "name": "Fishstick Fiasco",
+        "overview": "When all the town’s fish sticks suddenly disappear, it’s up to StarBeam to teach selfish Captain Fishbeard that it always pays to be polite and share.",
+        "air_date": "2020-09-08",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2427419,
+        "name": "Snacktime for Stewart",
+        "overview": "Snails are too slimy and gooey for Zoey! But can she learn to like them when the aquarium needs StarBeam’s help to search for its lost sea snail?",
+        "air_date": "2020-09-08",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2427426,
+        "name": "Super Playdate",
+        "overview": "Greta and Gunther are at the lighthouse for a playdate. But when shifty Goop slinks into town, StarBeam needs to shield her twin friends from trouble.",
+        "air_date": "2020-09-08",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2790083,
+        "name": "Springing StarBeam",
+        "overview": "When baddies Todd and Goop team up to ruin Somerset’s spring Eggstravaganza, StarBeam is out to stop them with some help — all while hunting for eggs!",
+        "air_date": "2021-03-10",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/7eq0rHWxyggZAiJXFH3vhB7nGyE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2790084,
+        "name": "Tricky Trails",
+        "overview": "A pesky pixie keeps switching up the hiking trail signs during a camping trip! Can StarBeam and Boost put a pause on all of her perilous pranks?",
+        "air_date": "2021-03-10",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": "/oFhLSCHb76vFrXQBKNprbxJEBkc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2790085,
+        "name": "SnowFoot",
+        "overview": "With a roar louder than a lion’s, the Isle of Brrr's legendary beast faces off with StarBeam after she spots him taking a snow bunny back to his cave.",
+        "air_date": "2021-03-10",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": "/bNwk3mLbBGLfEcG6lhwRxK53ryv.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2790086,
+        "name": "Goopy Lunch",
+        "overview": "Goop gets his slippery hands on the mighty Beam Key after sneaking into Zoey’s school. Can StarBeam show up to snatch it back before anyone notices?",
+        "air_date": "2021-03-10",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": "/r5A6TLmBenqs7qeQqulZtDASTvo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2790087,
+        "name": "Fishy Treasure",
+        "overview": "Fishbeard and StarBeam on the same team? They'll have to work together to find a treasure and rescue their pets trapped in a cave on Lava Lava Island.",
+        "air_date": "2021-03-10",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": "/us9AJtJPoL4FrQp8fTVcfZijk9L.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2790088,
+        "name": "Wonder Wheels",
+        "overview": "Tricksy the pixie is back with her pranks to ruin Wheels Day, but Boost has just the thing to help StarBeam put the brakes on all of the trouble.",
+        "air_date": "2021-03-10",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": "/4uOV0qv4ouPVbAxrfHqW9UO02RK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2790089,
+        "name": "You Can Crush This",
+        "overview": "Cosmic Crusher is causing chaos at the carnival games on Loop-de-Loop Island. StarBeam tries to teach him he doesn’t have to destroy and cheat to win.",
+        "air_date": "2021-03-10",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": "/h5Qa0rOF9kRJ17MbgarmKnfpGmA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2790090,
+        "name": "Blue Moon",
+        "overview": "Everyone in Somerset wants to see the lunar eclipse, but Miserable Marla and her gloomy clouds are trying to block the view. Can StarBeam save the day?",
+        "air_date": "2021-03-10",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": "/l1XKRtZaDlSdNAye2OJcHZDxUit.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2790091,
+        "name": "Puppy Panic",
+        "overview": "Zoey volunteers to watch Ms. Winkleman’s precious pup, Rex, while she’s away. But prankster Tricksy plays a switch-a-roo that only StarBeam can save!",
+        "air_date": "2021-03-10",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 13,
+        "still_path": "/dYqEMKNvrGvHIHGGhWzZrbmIRhV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2995676,
+        "name": "Beachy Blunder",
+        "overview": "Tricksy's up to her old pranks and turns Gramps into a snail. Time for StarBeam and Boost to beat the playful pixie at her own game and get Gramps back!",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/3d1pycGuinO6B9k9glJedWzDcwD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049526,
+        "name": "Tag Along",
+        "overview": "Murp is back on Earth and on the run from something mysterious. Can StarBeam, Boost and Kipper find out what their little pal is running away from?",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": "/ztcvFfbTjIux5XV9lmvubKQQtuZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049528,
+        "name": "Clean Up Crush",
+        "overview": "Cosmic Crusher makes a mess of clean-up day even though he thinks he’s helping. Now it's up to StarBeam to convince him not to trash the whole town.",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": "/dLkO6uXQtwSjv7bA0Wc8qJx2Lzz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049529,
+        "name": "Beam BubblyLicious",
+        "overview": "Gramps and Henry try to find a cure for Zoey’s nonstop hiccups since they're getting in her way — especially when it's StarBeam's time to shine!",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": "/nMXFsHvWdgRsvgYT7FsVh67SqoJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049530,
+        "name": "Summersette Spectacular",
+        "overview": "Cue the marching music, it’s time for the annual Summersette Spectacular Parade! But StarBeam will have to keep Tricksy from ruining everyone’s fun.",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": "/x5KN86IPr8wxntjdduoCbtoUYRg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049532,
+        "name": "Freeze!",
+        "overview": "StarBeam swoops in when pesky pirate Fishbeard steals Boost’s new freeze spray to keep everyone frozen in place while he loots the town.",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": "/o3uhHSpe6WCWn1NhpI9yhKhL3hQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049534,
+        "name": "Saving Kipper",
+        "overview": "A rare bird on Lava Lava Island wants Kipper as a forever friend and won’t let him go. Rescuing her feathery pal won’t be easy, but StarBeam can do it!",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": "/wP42xEB8setLD0RgCMjFs8R5ZZV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049535,
+        "name": "Critter Chaos",
+        "overview": "Zoey’s band is playing an adoption concert at the animal shelter, but Tricksy has switched all the instrument sounds. Only StarBeam can save the show!",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": "/3Sevh2K7klbXM309PYv7hJ9oAmb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049536,
+        "name": "Gonzo for Gadgets",
+        "overview": "StarBeam superfan Stella gets a tour of the secret Beam Control headquarters, where Boost keeps all the gadgets that help StarBeam beat the baddies.",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 13,
+        "still_path": "/tQwr1NxcIye75kDXWDu8uAoGpLl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049537,
+        "name": "Meeting Marla",
+        "overview": "If there's lightning, it's probably Miserable Marla! She meets Stella, and the two have some fun with the different kinds of weather Marla brings.",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 13,
+        "still_path": "/vF1OiTCHFopFnXjl3BLrK44dykT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049538,
+        "name": "A Day on the Delores",
+        "overview": "Stella spends a day on board Fishbeard's smelly pirate ship. But she causes more mischief than even he can handle!",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": 13,
+        "still_path": "/o9pKfcUkZErLOnOZWp8TM7RGdnf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049539,
+        "name": "Tricking Like Tricksy",
+        "overview": "The joke's on Tricksy when Stella and Greta end up turning the tables and pulling a prank on the always-annoying pixie.",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 12,
+        "runtime": 13,
+        "still_path": "/jhN83dVnB7v6U2lPjXonK97COM1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049540,
+        "name": "StarBeam Style",
+        "overview": "StarBeam's superhero suit is full of star power, so Stella can't help showing off her StarBeam outfit to all of her fellow fans.",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 13,
+        "runtime": 13,
+        "still_path": "/5eg6YJEIufOsyUH0slaJmlHYygC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049541,
+        "name": "Kipper Cam",
+        "overview": "Ever wonder what it's like to see Summersette from a bird's-eye view? Stella straps a camera to StarBeam's pal Kipper to find out!",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 14,
+        "runtime": 13,
+        "still_path": "/yecIzQJ6HZd4uIAaJVZI7vwtxbs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049542,
+        "name": "Family Pictures",
+        "overview": "StarBeam's super strength, super speed and super bubble beams run in her family. Stella learns more about StarBeam's mom, WonderBeam!",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 15,
+        "runtime": 13,
+        "still_path": "/gE6ID44Dyfju1dJAl8SKNIXT2UZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3049543,
+        "name": "Time to Shine",
+        "overview": "When the world needs saving, it's StarBeam's time to shine. This little hero's all heart — and she's unstoppable! A short-form music video.",
+        "air_date": "2021-06-29",
+        "season_number": 4,
+        "episode_number": 16,
+        "runtime": 13,
+        "still_path": "/9tCkcuWqBD9KHsbVy1oncrYFt1C.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10687184:1:1",
         "title": "Something's Fishy",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-04-03T00:00:00.000Z",
         "overview": "The greedy Captain Fishbeard is on a mission to steal a shiny bell from City Hall. But Zoey knows you shouldn't take things that don't belong to you.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/1/1/w780.jpg",
-        "moviedb_id": 2210018
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2IPjyZJSDONQYQW2tHP1TMrEOgX.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:1:2",
         "title": "Gotcha Goop",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-04-03T00:00:01.000Z",
         "overview": "There's an uninvited guest at Gramps's surprise birthday party: the sneaky, shape-shifting villain Goop! Can Zoey and her mom team up to get rid of him?",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/1/2/w780.jpg",
-        "moviedb_id": 2212085
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jJYchJg9Daqgx23BR7H14vfSgY1.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:1:3",
         "title": "Picture Day",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-04-03T00:00:02.000Z",
         "overview": "It's StarBeam to the rescue when Miserable Marla sends a hair-raising static electricity storm to school to ruin class picture day.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/1/3/w780.jpg",
-        "moviedb_id": 2212086
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zv2poa1LUSK7Bvljuh4utwG55jP.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:1:4",
         "title": "Spaced Out",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-04-03T00:00:03.000Z",
         "overview": "StarBeam zooms into space to save a famous astronaut when a meteor shower damages her shuttle and sends it spinning toward the moon.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/1/4/w780.jpg",
-        "moviedb_id": 2212088
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wn9oUf5JaeQQMKuxMqq6j3h2GGB.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:1:5",
         "title": "Dancing Shoes",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-04-03T00:00:04.000Z",
         "overview": "Henry invents shoes to help Zoey with her dancing until she can master the moves on her own. But when it's time for her recital, they won't come off!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/1/5/w780.jpg",
-        "moviedb_id": 2212089
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5IOA8OeTreQTbYsZb3VEHAAqdv2.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:1:6",
         "title": "Delores in Distress",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-04-03T00:00:05.000Z",
         "overview": "When Captain Fishbeard steals the Jewel of Fire from Lava Lava Island, the island itself attacks him — and now he needs StarBeam's help!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/1/6/w780.jpg",
-        "moviedb_id": 2212090
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wwoTTbbXaFfSI1OkYNHnrVkMZ0k.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:1:7",
         "title": "Critter Sitter",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-04-03T00:00:06.000Z",
         "overview": "It's Zoey's turn to bring Quincy, the class caterpillar, home and keep him safe. But her plans change when he turns into a butterfly!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/1/7/w780.jpg",
-        "moviedb_id": 2212091
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6wSgoM8eCX7yZ7lNsSnEZYxijMc.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:1:8",
         "title": "Super Sniffles",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-04-03T00:00:07.000Z",
         "overview": "Zoey's mom comes down with a case of the Super Sniffles, throwing her powers all out of whack. Can StarBeam save the day and convince her to rest?",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/1/8/w780.jpg",
-        "moviedb_id": 2212092
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cAKLjzOrhyodPTH43g1a5B9shfT.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:2:1",
         "title": "Friendsnatcher from Outer Space",
+        "released": "2020-09-08",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2020-09-08T00:00:00.000Z",
         "overview": "When mischievous Murps try to snatch a mysterious blue meteorite from the museum, StarBeam swoops in and learns why they're so desperate to snag it.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/2/1/w780.jpg",
-        "moviedb_id": 2427409
+        "runtime": 13
       },
       {
         "id": "tt10687184:2:2",
         "title": "Superfan",
+        "released": "2020-09-08",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2020-09-08T00:00:01.000Z",
         "overview": "Zoey’s classmate Stella is StarBeam’s biggest fan. Will her favorite superhero save her when super-strong Cosmic Crusher suddenly shows up at school?",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/2/2/w780.jpg",
-        "moviedb_id": 2427410
+        "runtime": 13
       },
       {
         "id": "tt10687184:2:3",
         "title": "Clean Machine",
+        "released": "2020-09-08",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2020-09-08T00:00:02.000Z",
         "overview": "Bleep Blop, the vacuuming robot, is great for clean-up time. But StarBeam must stop Henry's new gizmo when a glitch makes it suck up everything in sight!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/2/3/w780.jpg",
-        "moviedb_id": 2427411
+        "runtime": 13
       },
       {
         "id": "tt10687184:2:4",
         "title": "Mother's Day Mayhem",
+        "released": "2020-09-08",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2020-09-08T00:00:03.000Z",
         "overview": "To make sure all the moms get fresh flowers on Mother’s Day, StarBeam will need to stop Miserable Marla from bringing lots of rain to ruin their plans.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/2/4/w780.jpg",
-        "moviedb_id": 2427412
+        "runtime": 13
       },
       {
         "id": "tt10687184:2:5",
         "title": "Whale Tale",
+        "released": "2020-09-08",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2020-09-08T00:00:04.000Z",
         "overview": "It's time to shine ... under the sea! StarBeam dives deep down into the ocean to save a worried baby whale whose tail gets all tangled up in a net.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/2/5/w780.jpg",
-        "moviedb_id": 2427414
+        "runtime": 13
       },
       {
         "id": "tt10687184:2:6",
         "title": "Fishstick Fiasco",
+        "released": "2020-09-08",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2020-09-08T00:00:05.000Z",
         "overview": "When all the town’s fish sticks suddenly disappear, it’s up to StarBeam to teach selfish Captain Fishbeard that it always pays to be polite and share.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/2/6/w780.jpg",
-        "moviedb_id": 2427415
+        "runtime": 13
       },
       {
         "id": "tt10687184:2:7",
         "title": "Snacktime for Stewart",
+        "released": "2020-09-08",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2020-09-08T00:00:06.000Z",
         "overview": "Snails are too slimy and gooey for Zoey! But can she learn to like them when the aquarium needs StarBeam’s help to search for its lost sea snail?",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/2/7/w780.jpg",
-        "moviedb_id": 2427419
+        "runtime": 13
       },
       {
         "id": "tt10687184:2:8",
         "title": "Super Playdate",
+        "released": "2020-09-08",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2020-09-08T00:00:07.000Z",
         "overview": "Greta and Gunther are at the lighthouse for a playdate. But when shifty Goop slinks into town, StarBeam needs to shield her twin friends from trouble.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/2/8/w780.jpg",
-        "moviedb_id": 2427426
+        "runtime": 13
       },
       {
         "id": "tt10687184:3:1",
         "title": "Springing StarBeam",
+        "released": "2021-03-10",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2021-03-10T00:00:00.000Z",
         "overview": "When baddies Todd and Goop team up to ruin Somerset’s spring Eggstravaganza, StarBeam is out to stop them with some help — all while hunting for eggs!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/3/1/w780.jpg",
-        "moviedb_id": 2790083
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7eq0rHWxyggZAiJXFH3vhB7nGyE.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:3:2",
         "title": "Tricky Trails",
+        "released": "2021-03-10",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2021-03-10T00:00:01.000Z",
         "overview": "A pesky pixie keeps switching up the hiking trail signs during a camping trip! Can StarBeam and Boost put a pause on all of her perilous pranks?",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/3/2/w780.jpg",
-        "moviedb_id": 2790084
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oFhLSCHb76vFrXQBKNprbxJEBkc.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:3:3",
         "title": "SnowFoot",
+        "released": "2021-03-10",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2021-03-10T00:00:02.000Z",
         "overview": "With a roar louder than a lion’s, the Isle of Brrr's legendary beast faces off with StarBeam after she spots him taking a snow bunny back to his cave.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/3/3/w780.jpg",
-        "moviedb_id": 2790085
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bNwk3mLbBGLfEcG6lhwRxK53ryv.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:3:4",
         "title": "Goopy Lunch",
+        "released": "2021-03-10",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2021-03-10T00:00:03.000Z",
         "overview": "Goop gets his slippery hands on the mighty Beam Key after sneaking into Zoey’s school. Can StarBeam show up to snatch it back before anyone notices?",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/3/4/w780.jpg",
-        "moviedb_id": 2790086
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r5A6TLmBenqs7qeQqulZtDASTvo.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:3:5",
         "title": "Fishy Treasure",
+        "released": "2021-03-10",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2021-03-10T00:00:04.000Z",
         "overview": "Fishbeard and StarBeam on the same team? They'll have to work together to find a treasure and rescue their pets trapped in a cave on Lava Lava Island.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/3/5/w780.jpg",
-        "moviedb_id": 2790087
+        "thumbnail": "https://image.tmdb.org/t/p/w500/us9AJtJPoL4FrQp8fTVcfZijk9L.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:3:6",
         "title": "Wonder Wheels",
+        "released": "2021-03-10",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2021-03-10T00:00:05.000Z",
         "overview": "Tricksy the pixie is back with her pranks to ruin Wheels Day, but Boost has just the thing to help StarBeam put the brakes on all of the trouble.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/3/6/w780.jpg",
-        "moviedb_id": 2790088
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4uOV0qv4ouPVbAxrfHqW9UO02RK.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:3:7",
         "title": "You Can Crush This",
+        "released": "2021-03-10",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2021-03-10T00:00:06.000Z",
         "overview": "Cosmic Crusher is causing chaos at the carnival games on Loop-de-Loop Island. StarBeam tries to teach him he doesn’t have to destroy and cheat to win.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/3/7/w780.jpg",
-        "moviedb_id": 2790089
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h5Qa0rOF9kRJ17MbgarmKnfpGmA.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:3:8",
         "title": "Blue Moon",
+        "released": "2021-03-10",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2021-03-10T00:00:07.000Z",
         "overview": "Everyone in Somerset wants to see the lunar eclipse, but Miserable Marla and her gloomy clouds are trying to block the view. Can StarBeam save the day?",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/3/8/w780.jpg",
-        "moviedb_id": 2790090
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l1XKRtZaDlSdNAye2OJcHZDxUit.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:3:9",
         "title": "Puppy Panic",
+        "released": "2021-03-10",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2021-03-10T00:00:08.000Z",
         "overview": "Zoey volunteers to watch Ms. Winkleman’s precious pup, Rex, while she’s away. But prankster Tricksy plays a switch-a-roo that only StarBeam can save!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/3/9/w780.jpg",
-        "moviedb_id": 2790091
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dYqEMKNvrGvHIHGGhWzZrbmIRhV.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:1",
         "title": "Beachy Blunder",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2021-06-29T00:00:00.000Z",
         "overview": "Tricksy's up to her old pranks and turns Gramps into a snail. Time for StarBeam and Boost to beat the playful pixie at her own game and get Gramps back!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/1/w780.jpg",
-        "moviedb_id": 2995676
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3d1pycGuinO6B9k9glJedWzDcwD.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:2",
         "title": "Tag Along",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2021-06-29T00:00:01.000Z",
         "overview": "Murp is back on Earth and on the run from something mysterious. Can StarBeam, Boost and Kipper find out what their little pal is running away from?",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/2/w780.jpg",
-        "moviedb_id": 3049526
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ztcvFfbTjIux5XV9lmvubKQQtuZ.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:3",
         "title": "Clean Up Crush",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2021-06-29T00:00:02.000Z",
         "overview": "Cosmic Crusher makes a mess of clean-up day even though he thinks he’s helping. Now it's up to StarBeam to convince him not to trash the whole town.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/3/w780.jpg",
-        "moviedb_id": 3049528
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dLkO6uXQtwSjv7bA0Wc8qJx2Lzz.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:4",
         "title": "Beam BubblyLicious",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2021-06-29T00:00:03.000Z",
         "overview": "Gramps and Henry try to find a cure for Zoey’s nonstop hiccups since they're getting in her way — especially when it's StarBeam's time to shine!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/4/w780.jpg",
-        "moviedb_id": 3049529
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nMXFsHvWdgRsvgYT7FsVh67SqoJ.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:5",
         "title": "Summersette Spectacular",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2021-06-29T00:00:04.000Z",
         "overview": "Cue the marching music, it’s time for the annual Summersette Spectacular Parade! But StarBeam will have to keep Tricksy from ruining everyone’s fun.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/5/w780.jpg",
-        "moviedb_id": 3049530
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x5KN86IPr8wxntjdduoCbtoUYRg.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:6",
         "title": "Freeze!",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2021-06-29T00:00:05.000Z",
         "overview": "StarBeam swoops in when pesky pirate Fishbeard steals Boost’s new freeze spray to keep everyone frozen in place while he loots the town.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/6/w780.jpg",
-        "moviedb_id": 3049532
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o3uhHSpe6WCWn1NhpI9yhKhL3hQ.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:7",
         "title": "Saving Kipper",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2021-06-29T00:00:06.000Z",
         "overview": "A rare bird on Lava Lava Island wants Kipper as a forever friend and won’t let him go. Rescuing her feathery pal won’t be easy, but StarBeam can do it!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/7/w780.jpg",
-        "moviedb_id": 3049534
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wP42xEB8setLD0RgCMjFs8R5ZZV.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:8",
         "title": "Critter Chaos",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2021-06-29T00:00:07.000Z",
         "overview": "Zoey’s band is playing an adoption concert at the animal shelter, but Tricksy has switched all the instrument sounds. Only StarBeam can save the show!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/8/w780.jpg",
-        "moviedb_id": 3049535
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3Sevh2K7klbXM309PYv7hJ9oAmb.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:9",
         "title": "Gonzo for Gadgets",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "2021-06-29T00:00:08.000Z",
         "overview": "StarBeam superfan Stella gets a tour of the secret Beam Control headquarters, where Boost keeps all the gadgets that help StarBeam beat the baddies.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/9/w780.jpg",
-        "moviedb_id": 3049536
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tQwr1NxcIye75kDXWDu8uAoGpLl.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:10",
         "title": "Meeting Marla",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "2021-06-29T00:00:09.000Z",
         "overview": "If there's lightning, it's probably Miserable Marla! She meets Stella, and the two have some fun with the different kinds of weather Marla brings.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/10/w780.jpg",
-        "moviedb_id": 3049537
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vF1OiTCHFopFnXjl3BLrK44dykT.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:11",
         "title": "A Day on the Delores",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 11,
-        "number": 11,
-        "released": "2021-06-29T00:00:10.000Z",
         "overview": "Stella spends a day on board Fishbeard's smelly pirate ship. But she causes more mischief than even he can handle!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/11/w780.jpg",
-        "moviedb_id": 3049538
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o9pKfcUkZErLOnOZWp8TM7RGdnf.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:12",
         "title": "Tricking Like Tricksy",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 12,
-        "number": 12,
-        "released": "2021-06-29T00:00:11.000Z",
         "overview": "The joke's on Tricksy when Stella and Greta end up turning the tables and pulling a prank on the always-annoying pixie.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/12/w780.jpg",
-        "moviedb_id": 3049539
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jhN83dVnB7v6U2lPjXonK97COM1.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:13",
         "title": "StarBeam Style",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 13,
-        "number": 13,
-        "released": "2021-06-29T00:00:12.000Z",
         "overview": "StarBeam's superhero suit is full of star power, so Stella can't help showing off her StarBeam outfit to all of her fellow fans.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/13/w780.jpg",
-        "moviedb_id": 3049540
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5eg6YJEIufOsyUH0slaJmlHYygC.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:14",
         "title": "Kipper Cam",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 14,
-        "number": 14,
-        "released": "2021-06-29T00:00:13.000Z",
         "overview": "Ever wonder what it's like to see Summersette from a bird's-eye view? Stella straps a camera to StarBeam's pal Kipper to find out!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/14/w780.jpg",
-        "moviedb_id": 3049541
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yecIzQJ6HZd4uIAaJVZI7vwtxbs.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:15",
         "title": "Family Pictures",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 15,
-        "number": 15,
-        "released": "2021-06-29T00:00:14.000Z",
         "overview": "StarBeam's super strength, super speed and super bubble beams run in her family. Stella learns more about StarBeam's mom, WonderBeam!",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/15/w780.jpg",
-        "moviedb_id": 3049542
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gE6ID44Dyfju1dJAl8SKNIXT2UZ.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687184:4:16",
         "title": "Time to Shine",
+        "released": "2021-06-29",
         "season": 4,
         "episode": 16,
-        "number": 16,
-        "released": "2021-06-29T00:00:15.000Z",
         "overview": "When the world needs saving, it's StarBeam's time to shine. This little hero's all heart — and she's unstoppable! A short-form music video.",
-        "thumbnail": "https://episodes.metahub.space/tt10687184/4/16/w780.jpg",
-        "moviedb_id": 3049543
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9tCkcuWqBD9KHsbVy1oncrYFt1C.jpg",
+        "runtime": 13
       }
     ]
   }

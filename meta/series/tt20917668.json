@@ -17,226 +17,431 @@
     "imdb": "tt20917668",
     "tmdb_id": "231725",
     "tvdb_id": "451945",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "To save her kingdom, a determined young mermaid princess and her friends must join forces with the creatures that scare them the most — humans.",
+        "air_date": "2024-08-22",
+        "episode_count": 10,
+        "poster_path": "/hkJAkKPKopA4S95OKxh1bEr61Rg.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2026-10-19",
+        "episode_count": 10,
+        "poster_path": "/fZKQd1oot6CkEVBBUZMmVHpfhAs.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4613289,
+        "name": "The Pearls of Neptune",
+        "overview": "When the pearls powering Mertropia start to fade, Princess Merlinda must break the rules and swim beyond her mermaid home to save her father's life force.",
+        "air_date": "2024-08-22",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 27,
+        "still_path": "/weKbGiSJq5Zr95YiuLiB4eW2iR9.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5407552,
+        "name": "Pirates' Cove",
+        "overview": "Nerissa and Sasha look for Merlinda on land. But with her communication bracelet broken, the princess will have to trust her new human friends.",
+        "air_date": "2024-08-22",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 26,
+        "still_path": "/2SqUFygFPqefOWWYBDxGECsiC5U.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5407553,
+        "name": "Dark Secrets Beneath the School",
+        "overview": "Celia and Tyler help Merlinda, Nerissa and Sasha adjust to their new school above the surface and try to find answers about their missing map.",
+        "air_date": "2024-08-22",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 26,
+        "still_path": "/2octwuQZvE9h8eyJ7V5QDLK66yL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5407554,
+        "name": "The Guardian of the Pearls",
+        "overview": "A whale rescue leads Merlinda and her friends further on their quest to find more pearls — but danger is waiting below the surface.",
+        "air_date": "2024-08-22",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 26,
+        "still_path": "/jvZxYvPoiJ0Uf39v6BT0eInAZSb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5407555,
+        "name": "The Haunted Ride",
+        "overview": "A day at the amusement park proves relaxing — and perilous — when the gang's greatest threat makes an appearance. Alex sets out on his own mission.",
+        "air_date": "2024-08-22",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 26,
+        "still_path": "/a328f0kS9x4fwHNnZDEuUXP97ms.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5407556,
+        "name": "Danger at Marine Rescue Center",
+        "overview": "While Merlinda, Nerissa and Sasha use their powers to help Tyler and Celia save the rescue center, Barbarossa and Tempesta concoct a plan of their own.",
+        "air_date": "2024-08-22",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 26,
+        "still_path": "/pDlPyDSSdqzNXIrlu4h5didtjuv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5407557,
+        "name": "A Volcanic Adventure",
+        "overview": "The group continues their search for the missing pearls inside a dormant volcano. But Barbarossa is waiting in the shadows to disrupt their plans.",
+        "air_date": "2024-08-22",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 26,
+        "still_path": "/Ew9KNr45rTBLFJDA6ETdC1z9QN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5407558,
+        "name": "Return to Mertropia",
+        "overview": "As Merlinda, Nerissa, Sasha and Alex make their way back to Mertropia, they discover that an unwelcome force has entered through the portal.",
+        "air_date": "2024-08-22",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 26,
+        "still_path": "/jr9q88k1HaLVsMj7N0i231XQ66C.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5407559,
+        "name": "A Test for Merlinda",
+        "overview": "An old foe becomes a friend as Merlinda returns to Pirate Cove to try and save Nerissa, Alex and the pearls. Fred learns the truth about his father.",
+        "air_date": "2024-08-22",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 26,
+        "still_path": "/AfgVhoomFs0ocVNKNBZoUSBLk1v.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5407560,
+        "name": "The Power of the Pearls",
+        "overview": "With a newfound confidence, Merlinda is ready to defeat Barbarossa once and for all. Will she be able to save her friends — and Mertropia?",
+        "air_date": "2024-08-22",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 26,
+        "still_path": "/OSjOqFWUlsFKrnFmZusLRR2sgx.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 8014167,
+        "name": "Coming of Age",
+        "overview": "Merlinda’s coming-of-age celebration is disrupted when an ancient force tests her courage and a dangerous enemy threatens all of Mertropia.",
+        "air_date": "2026-10-19",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 8014190,
+        "name": "A Fish Out of Water",
+        "overview": "Back in Morton Bay, the mermaids help Celia through a surprising change - until an old enemy turns an ordinary school day into a dangerous showdown.",
+        "air_date": "2026-10-19",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8014209,
+        "name": "The Morton Bay Regatta",
+        "overview": "Merlinda and her friends enter the Morton Bay Regatta, racing above and below the waves toward a magical secret with the power to restore Mertropia.",
+        "air_date": "2026-10-19",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8014229,
+        "name": "Waiting Game",
+        "overview": "As the search for Jelly goes on, a new lead brings Merlinda and her friends closer to the Sea Witch, only to land them in a dangerous trap.",
+        "air_date": "2026-10-19",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8014245,
+        "name": "Vault of the Deep",
+        "overview": "The Sea Witch pulls Merlinda into an ancient vault beneath the waves. As her friends race to help, Merlinda searches the darkness for a way out.",
+        "air_date": "2026-10-19",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8097334,
+        "name": "TBD",
+        "overview": "TBD",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8097335,
+        "name": "TBD",
+        "overview": "TBD",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8097336,
+        "name": "TBD",
+        "overview": "TBD",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8097337,
+        "name": "TBD",
+        "overview": "TBD",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8097338,
+        "name": "TBD",
+        "overview": "TBD",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt20917668:1:1",
         "title": "The Pearls of Neptune",
+        "released": "2024-08-22",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2024-08-22T00:00:00.000Z",
         "overview": "When the pearls powering Mertropia start to fade, Princess Merlinda must break the rules and swim beyond her mermaid home to save her father's life force.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/1/1/w780.jpg",
-        "moviedb_id": 4613289
+        "thumbnail": "https://image.tmdb.org/t/p/w500/weKbGiSJq5Zr95YiuLiB4eW2iR9.jpg",
+        "runtime": 27
       },
       {
         "id": "tt20917668:1:2",
         "title": "Pirates' Cove",
+        "released": "2024-08-22",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-08-22T00:00:01.000Z",
         "overview": "Nerissa and Sasha look for Merlinda on land. But with her communication bracelet broken, the princess will have to trust her new human friends.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/1/2/w780.jpg",
-        "moviedb_id": 5407552
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2SqUFygFPqefOWWYBDxGECsiC5U.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20917668:1:3",
         "title": "Dark Secrets Beneath the School",
+        "released": "2024-08-22",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-08-22T00:00:02.000Z",
         "overview": "Celia and Tyler help Merlinda, Nerissa and Sasha adjust to their new school above the surface and try to find answers about their missing map.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/1/3/w780.jpg",
-        "moviedb_id": 5407553
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2octwuQZvE9h8eyJ7V5QDLK66yL.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20917668:1:4",
         "title": "The Guardian of the Pearls",
+        "released": "2024-08-22",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2024-08-22T00:00:03.000Z",
         "overview": "A whale rescue leads Merlinda and her friends further on their quest to find more pearls — but danger is waiting below the surface.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/1/4/w780.jpg",
-        "moviedb_id": 5407554
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jvZxYvPoiJ0Uf39v6BT0eInAZSb.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20917668:1:5",
         "title": "The Haunted Ride",
+        "released": "2024-08-22",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2024-08-22T00:00:04.000Z",
         "overview": "A day at the amusement park proves relaxing — and perilous — when the gang's greatest threat makes an appearance. Alex sets out on his own mission.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/1/5/w780.jpg",
-        "moviedb_id": 5407555
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a328f0kS9x4fwHNnZDEuUXP97ms.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20917668:1:6",
         "title": "Danger at Marine Rescue Center",
+        "released": "2024-08-22",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2024-08-22T00:00:05.000Z",
         "overview": "While Merlinda, Nerissa and Sasha use their powers to help Tyler and Celia save the rescue center, Barbarossa and Tempesta concoct a plan of their own.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/1/6/w780.jpg",
-        "moviedb_id": 5407556
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pDlPyDSSdqzNXIrlu4h5didtjuv.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20917668:1:7",
         "title": "A Volcanic Adventure",
+        "released": "2024-08-22",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2024-08-22T00:00:06.000Z",
         "overview": "The group continues their search for the missing pearls inside a dormant volcano. But Barbarossa is waiting in the shadows to disrupt their plans.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/1/7/w780.jpg",
-        "moviedb_id": 5407557
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Ew9KNr45rTBLFJDA6ETdC1z9QN.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20917668:1:8",
         "title": "Return to Mertropia",
+        "released": "2024-08-22",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2024-08-22T00:00:07.000Z",
         "overview": "As Merlinda, Nerissa, Sasha and Alex make their way back to Mertropia, they discover that an unwelcome force has entered through the portal.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/1/8/w780.jpg",
-        "moviedb_id": 5407558
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jr9q88k1HaLVsMj7N0i231XQ66C.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20917668:1:9",
         "title": "A Test for Merlinda",
+        "released": "2024-08-22",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2024-08-22T00:00:08.000Z",
         "overview": "An old foe becomes a friend as Merlinda returns to Pirate Cove to try and save Nerissa, Alex and the pearls. Fred learns the truth about his father.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/1/9/w780.jpg",
-        "moviedb_id": 5407559
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AfgVhoomFs0ocVNKNBZoUSBLk1v.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20917668:1:10",
         "title": "The Power of the Pearls",
+        "released": "2024-08-22",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2024-08-22T00:00:09.000Z",
         "overview": "With a newfound confidence, Merlinda is ready to defeat Barbarossa once and for all. Will she be able to save her friends — and Mertropia?",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/1/10/w780.jpg",
-        "moviedb_id": 5407560
+        "thumbnail": "https://image.tmdb.org/t/p/w500/OSjOqFWUlsFKrnFmZusLRR2sgx.jpg",
+        "runtime": 26
       },
       {
         "id": "tt20917668:2:1",
         "title": "Coming of Age",
+        "released": "2026-10-19",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2026-10-19T00:00:00.000Z",
         "overview": "Merlinda’s coming-of-age celebration is disrupted when an ancient force tests her courage and a dangerous enemy threatens all of Mertropia.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/2/1/w780.jpg",
-        "moviedb_id": 8014167
+        "runtime": 25
       },
       {
         "id": "tt20917668:2:2",
         "title": "A Fish Out of Water",
+        "released": "2026-10-19",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2026-10-19T00:00:01.000Z",
         "overview": "Back in Morton Bay, the mermaids help Celia through a surprising change - until an old enemy turns an ordinary school day into a dangerous showdown.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/2/2/w780.jpg",
-        "moviedb_id": 8014190
+        "runtime": 24
       },
       {
         "id": "tt20917668:2:3",
         "title": "The Morton Bay Regatta",
+        "released": "2026-10-19",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2026-10-19T00:00:02.000Z",
         "overview": "Merlinda and her friends enter the Morton Bay Regatta, racing above and below the waves toward a magical secret with the power to restore Mertropia.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/2/3/w780.jpg",
-        "moviedb_id": 8014209
+        "runtime": 24
       },
       {
         "id": "tt20917668:2:4",
         "title": "Waiting Game",
+        "released": "2026-10-19",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2026-10-19T00:00:03.000Z",
         "overview": "As the search for Jelly goes on, a new lead brings Merlinda and her friends closer to the Sea Witch, only to land them in a dangerous trap.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/2/4/w780.jpg",
-        "moviedb_id": 8014229
+        "runtime": 25
       },
       {
         "id": "tt20917668:2:5",
         "title": "Vault of the Deep",
+        "released": "2026-10-19",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2026-10-19T00:00:04.000Z",
         "overview": "The Sea Witch pulls Merlinda into an ancient vault beneath the waves. As her friends race to help, Merlinda searches the darkness for a way out.",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/2/5/w780.jpg",
-        "moviedb_id": 8014245
+        "runtime": 25
       },
       {
         "id": "tt20917668:2:6",
         "title": "TBD",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2026-10-19T00:00:05.000Z",
         "overview": "TBD",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/2/6/w780.jpg",
-        "moviedb_id": 8097334
+        "runtime": 25
       },
       {
         "id": "tt20917668:2:7",
         "title": "TBD",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2026-10-19T00:00:06.000Z",
         "overview": "TBD",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/2/7/w780.jpg",
-        "moviedb_id": 8097335
+        "runtime": 25
       },
       {
         "id": "tt20917668:2:8",
         "title": "TBD",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2026-10-19T00:00:07.000Z",
         "overview": "TBD",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/2/8/w780.jpg",
-        "moviedb_id": 8097336
+        "runtime": 25
       },
       {
         "id": "tt20917668:2:9",
         "title": "TBD",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2026-10-19T00:00:08.000Z",
         "overview": "TBD",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/2/9/w780.jpg",
-        "moviedb_id": 8097337
+        "runtime": 25
       },
       {
         "id": "tt20917668:2:10",
         "title": "TBD",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2026-10-19T00:00:09.000Z",
         "overview": "TBD",
-        "thumbnail": "https://episodes.metahub.space/tt20917668/2/10/w780.jpg",
-        "moviedb_id": 8097338
+        "runtime": 25
       }
     ]
   }

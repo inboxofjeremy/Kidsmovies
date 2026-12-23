@@ -15,633 +15,1228 @@
     "imdb": "tt5730112",
     "tmdb_id": "21471",
     "tvdb_id": "72822",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1958-10-02",
+        "episode_count": 22,
+        "poster_path": "/6BFlPORfYDSF1t06eBUSQrPXud1.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1959-09-12",
+        "episode_count": 13,
+        "poster_path": "/jG1KB93usi1SLIRVxe1ZP67VXot.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "1960-09-11",
+        "episode_count": 13,
+        "poster_path": "/7usKntN08O7vPtFEsuOPyHqnH3g.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "1961-08-18",
+        "episode_count": 9,
+        "poster_path": "/gb8j9VRXIiBOv4Iki1wxUrSQVxD.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 595661,
+        "name": "Cousin Tex",
+        "overview": "Pixie and Dixie get a visit from their cousin Tex, who decided to take on Mr. Jinks.",
+        "air_date": "1958-10-02",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/zKEQFUrMmYarUxm6hqJr94Hqr0h.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595662,
+        "name": "Judo Jack",
+        "overview": "Pixie and Dixie bring in a martial arts expert, Judo Jack, to help them take on Mr. Jinx.",
+        "air_date": "1958-10-09",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/f3tURFgjj1Tam4aFTNRGr25keed.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595663,
+        "name": "Kit Kat Kit",
+        "overview": "Jinks makes a robot cat to help him get rid of Pixie and Dixie.",
+        "air_date": "1958-10-16",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": "/4q3QKeyNPKBR1si9a3S9WODls29.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595664,
+        "name": "Jinks' Mice Device",
+        "overview": "Mr. Jinks develops a device that makes Pixie and Dixie invisible.",
+        "air_date": "1958-10-23",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": "/ykVepr1qMP5SMeBcbZ1b9c0uUJe.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595665,
+        "name": "Pistol Packin' Pirate",
+        "overview": "Pixie and Dixie find themselves on board a pirate ship, with Mr. Jinks serving as first mate.",
+        "air_date": "1958-10-30",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": "/53VnyO0PcsdwdPAvJlC3l9ujkIS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595666,
+        "name": "Scaredycat Dog",
+        "overview": "Pixie and Dixie buy a guard dog to protect them from Mr. Jinks, but it turns out that he's afraid of cats!",
+        "air_date": "1958-11-06",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/g5c645yLwZixXzVyWFgQLT6nwpV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595667,
+        "name": "Little Bird-Mouse",
+        "overview": "Despite the protestations of his school teacher, Dixie learns how to flap his ears and fly.",
+        "air_date": "1958-11-13",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": "/levuzbdVtg7pwuARFZqCdytBsp9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595668,
+        "name": "Jiggers... It's Jinks!",
+        "overview": "Pixie and Dixie team up with Mr. Jinks to help him get his cheese-factory night-guard job back after he is replaced by a tougher cat named Bullet.",
+        "air_date": "1958-11-20",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": "/F11xad3XfV4isSlF46dxbJDUJF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595669,
+        "name": "The Ghost with the Most",
+        "overview": "Mr. Jinks thinks he has killed Dixie, so Dixie disguises himself as a ghost to scare him into obedience.",
+        "air_date": "1958-11-27",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": "/gAgfG5SXjEAQQJ2VN6WdLVSUWLS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595670,
+        "name": "The Ace of Space",
+        "overview": "Jinks wants to pretend he's an outer space visitor to scare Pixie and Dixie, until a real alien lands in his backyard.",
+        "air_date": "1958-12-04",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 7,
+        "still_path": "/qpCPJpSrRkpFExvrmmePdY6khST.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595671,
+        "name": "Jinks Junior",
+        "overview": "Jinks tries to teach his young son how to catch mice, but he would rather be friends with them.",
+        "air_date": "1958-12-11",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 7,
+        "still_path": "/8aiSiA7Q1RtSlxQuVBqCxs8mt7C.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595672,
+        "name": "Jinks The Butler",
+        "overview": "Jinks  is a butler for a fancy dinner party, who only has to keep the two mice from invading the dinner.",
+        "air_date": "1958-12-25",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 7,
+        "still_path": "/8lgcIgVZQCBu0xzwJumIWfZcAKS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595673,
+        "name": "Jinks' Flying Carpet",
+        "overview": "Jinks receives a magic carper from a far off relative which makes it easier for him to chase Pixie and Dixie.",
+        "air_date": "1959-01-01",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 7,
+        "still_path": "/zRvpMBmYujUAotYSQjYLt2Vm1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595674,
+        "name": "Puppet Pals",
+        "overview": "Pixie and Dixie create a puppet of Mr. Jinks to confuse a dog who has taken his side.",
+        "air_date": "1959-01-15",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 7,
+        "still_path": "/kAMXDcGuYuy4BhmbqcBZOEquqCU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595675,
+        "name": "Mark of the Mouse",
+        "overview": "Both Pixie and Dixie and Mr. Jinks love the TC show \"Mark of the Mouse\", a Zorro-like mouse hero. So Pixie disguises himself as the Mark in order to get Mr. Jinks.",
+        "air_date": "1959-01-22",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 7,
+        "still_path": "/rM8z6OLdTPz77o9wkXJt1mRCJQQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595676,
+        "name": "Dinky Jinks",
+        "overview": "Jinks heads to the laboratory and creates a potion that makes him the same size as Pixie and Dixie.",
+        "air_date": "1959-02-05",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 7,
+        "still_path": "/nxhJVMcAIexIKh2nC3x1iZyl0rf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595677,
+        "name": "Hypnotize Surprise",
+        "overview": "Dixie learns about hypnosis and uses a twirling watch to make Mr. Jinks think he's a dog, a bird and a mouse.",
+        "air_date": "1959-02-12",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 7,
+        "still_path": "/ziepuYlzhbb1Hs6xxbmnDgFvYxi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595678,
+        "name": "Nice Mice",
+        "overview": "Pixie and Dixie find that they need to be nice to a cat when they find an abandoned kitten in the yard.",
+        "air_date": "1959-02-26",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 7,
+        "still_path": "/mXn7WxEePAIjWhxgg6AFSZE5fxK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595679,
+        "name": "King-Size Surprise",
+        "overview": "Pixie and Dixie help a dog hook his license tag out of the sewer, who then becomes their protector against Mr. Jinks.",
+        "air_date": "1959-03-05",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 7,
+        "still_path": "/rIJLNw7Qa0X4xZuczli8uQ7nGs0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2809294,
+        "name": "Cat-Nap Cat",
+        "overview": "Mr. Jinx only wants to take a short nap but, of course, Pixie and Dixie don't want him to.",
+        "air_date": "1959-03-12",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 7,
+        "still_path": "/mKZhNI7TmcrDjNg0kbyKvB5zuY7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2809297,
+        "name": "Mouse-Nappers",
+        "overview": "Mr. Jinks finds himself in competition with another cat in his quest to catch Pixie and Dixie.",
+        "air_date": "1959-03-19",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 7,
+        "still_path": "/akG1NoNyL20A5f5lnyIQVj09e7E.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2809300,
+        "name": "Boxing Buddy",
+        "overview": "Mr. Jinks discovers a new kind of mouse in the form of a boxing kangaroo.",
+        "air_date": "1959-03-26",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 7,
+        "still_path": "/184f6s19BGySjzb08PbjV6zL4q8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595682,
+        "name": "Sour Puss",
+        "overview": "Jinks seeks revenge on a butler when he loses his job.",
+        "air_date": "1959-09-12",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/6s3VRDbHFXXnR7l6X3WdjShOVUa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595681,
+        "name": "Rapid Robot",
+        "overview": "Jinks makes a robot to go after Pixie and Dixie.",
+        "air_date": "1959-09-19",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/fKQPezyRdUa7PPrPDRwjNJznzAW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595683,
+        "name": "King Size Poodle",
+        "overview": "Pixie and Dixie's life is dull. A lion runs away from the zoo when a door is left open. The police are looking for the lion everywhere. He persuades the boys to hide him. They clip off his hair to make him look like a big poodle. They disguise him without Jinks knowing.",
+        "air_date": "1959-09-26",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": "/rIJLNw7Qa0X4xZuczli8uQ7nGs0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595680,
+        "name": "Hi Fido",
+        "overview": "Dixie uses a ventriloquism book and uses his ventriloquism on a hi-fi set and does a imitation of a dog barking that scares Jinks.",
+        "air_date": "1959-10-03",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": "/mXhX72pOulEOAc2BIqT1doWJI6U.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595686,
+        "name": "Batty Bat",
+        "overview": "Pixie and Dixie's cousin- who's a bat-mouse- comes for a visit. Because he flies, he can out-maneuver Jinks as he gets food for Pixie and Dixie.",
+        "air_date": "1959-10-10",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": "/piNDrnal1Ok3jd5MVtm8QoXxHeE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595684,
+        "name": "Mighty Mite",
+        "overview": "Pixie, Dixie and Jinks meets a short boxing rooster named El Puncho who keeps punching Jinks and throwing him out the house and a dog keeps wanting Jinks to get back at him.",
+        "air_date": "1959-10-17",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/uVh7FexckxE8hHfd7Zii6rrm8Ek.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595685,
+        "name": "Bird Brained Cat",
+        "overview": "Pixie and Dixie try and help Mr. Jinks survive a bout of canaryitis when the neighbors' bird comes to stay while they are away.",
+        "air_date": "1959-10-24",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": "/z0CvP1x4DrdprV6gmKmNO4H3zJo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595687,
+        "name": "Lend-Lease Meece",
+        "overview": "Jinks lends Pixie and Dixie out to Charlie, but a feud erupts. Then a hobo mouse steps in and wins the heart of the new cat who adopts him.",
+        "air_date": "1959-10-31",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": "/y59IjG2ikxMNSwkoSwvYPLRwOx4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595688,
+        "name": "A Good Good Fairy",
+        "overview": "Pixie and Dixie discover they have a fairy who speaks with a whistle and she grants them wishes.",
+        "air_date": "1959-11-07",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": "/gcjjRoBs4N7lRm38EQpadh5RHmG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595689,
+        "name": "Heavens to Jinksy",
+        "overview": "After a hit on the head, Jinks gets knocked out. A mysterious voice tells him to be nice to Pixie and Dixie if he wants to go \"up.\" He agrees, and Jinks finds that being nice is much harder and more painful than he thought.",
+        "air_date": "1959-11-14",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 7,
+        "still_path": "/AcLyfqAi1381c8YT5khKNLY3V4W.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595690,
+        "name": "Goldfish Fever",
+        "overview": "Jinks becomes obsessed with the fish next door and Pixie and Dixie must try to stop him.",
+        "air_date": "1959-11-21",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 7,
+        "still_path": "/w9yOcbZbBTnBMPtGZN40geIsT5z.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595691,
+        "name": "Pushy Cat",
+        "overview": "An old friend of Mr. Jinks comes by and wants to eat Pixie and Dixie, so he tries to knock out Mr. Jinks.",
+        "air_date": "1959-11-28",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 7,
+        "still_path": "/xqMUkOtZYEjcdDVOwOZKHeukTgd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595692,
+        "name": "Puss in Boats",
+        "overview": "Pixie and Dixie packs up and leave the house because of the way Jinks treats them; Jinks follows them onto a ship where a French cat wants to keep Pixie and Dixie for himself and Jinks attempts to rescue and bring them back home.",
+        "air_date": "1959-12-05",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 7,
+        "still_path": "/duCwM1RefFLteXgimu0keEY18vj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595699,
+        "name": "High Jinks",
+        "overview": "Jinks tries to shoot Pixie and Dixie to the moon, but sends them over to a cheese factory. The mice are convinced they are on the moon.",
+        "air_date": "1960-09-11",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/yeRJcBvuqDowCPjMqLHyYcDIWYI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595700,
+        "name": "Price for Mice",
+        "overview": "Jinks is reading the paper and finds an ad that pays for white mice, so he tricks Pixie and Dixie to paint themselves white.",
+        "air_date": "1960-09-18",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 595701,
+        "name": "Plutocrat Cat",
+        "overview": "Fed up with Jinks, Pixie and Dixie move in with the rich cat next door, but they don’t find much happiness.",
+        "air_date": "1960-09-25",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 595702,
+        "name": "Pied Piper Pipe",
+        "overview": "Jinks tries to get his mind off those meeses, so he decides to read the book \"The Pied Piper\", and gets the idea of using the pipe to tame Pixie and Dixie.",
+        "air_date": "1960-10-02",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 595703,
+        "name": "Woo for Two",
+        "overview": "Jinks falls head-over-heels in love with a cute cat next door, but realizes she's in love with another cat.",
+        "air_date": "1960-10-09",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": "/t9rYOxx8GhvLx154i2T2SqO8tGQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 595704,
+        "name": "Party Peeper Jinks",
+        "overview": "It's Jinks' birthday. Pixie and Dixie come to sing him a birthday song. Jinks doesn't like songs. They give him a card. Jinks doesn't like cards. Jinks says that he only likes presents, yes, presents. He wants only his cat friends at his birthday, so he throws Pixie and Dixie out of the house.",
+        "air_date": "1960-10-16",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 595705,
+        "name": "A Wise Quack",
+        "overview": "Yakky tries to win his way into Pixie, Dixie and Jinks's home. With the mice, it's easy... but Mr. Jinks's heart, now that's another story.",
+        "air_date": "1960-10-23",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 595706,
+        "name": "Missile Bound Cat",
+        "overview": "Pixie and Dixie meets their favorite T.V. hero, Space Cat. The space hero swings by their home to teach Mr. Jinks a lesson.",
+        "air_date": "1960-10-30",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 595707,
+        "name": "Kind to Meeces Week",
+        "overview": "Since it's their week to celebrate, all the little mice come out to play. Jinks doesn't want to be kind to Pixie and Dixie. He does not believe in holidays.",
+        "air_date": "1960-11-06",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 595708,
+        "name": "Crew Cat",
+        "overview": "Jinks tricks Pixie and Dixie to board onto a ship so he can get a free trip as the ship's new cat to get rid of mice when one of his friends get fired from the job.",
+        "air_date": "1960-11-13",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 595709,
+        "name": "Jinxed Jinks",
+        "overview": "After getting a insurance policy on Pixie and Dixie, Jinks sees if anything will happen to Pixie and Dixie, but nothing happens for two weeks, so his conscience tells him to pull accidents on them, but they backfire on him.",
+        "air_date": "1960-11-20",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 595710,
+        "name": "Light Headed Cat",
+        "overview": "Mr. Jinks applies for a job as a scientifically minded cat for a pioneering position in a space project, but little does he know he'll have to be gravity resisted for the outer space project.",
+        "air_date": "1960-11-27",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 595711,
+        "name": "Mouse for Rent",
+        "overview": "Jinks gets a wild idea by giving Pixie and Dixie away to other cats so they can keep their homes and chasing them out.",
+        "air_date": "1960-12-04",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 7,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4515188,
+        "name": "Jinks’ Jinx",
+        "overview": "Howard the Cat comes over to visit Jinks and they reminisce how fun it was back in the old days chasing mice, so they go after Pixie and Dixie. Pixie and Dixie make believe by convincing Jinks that Howard is bad luck since he's a black cat and they make accidents happen to Jinks.",
+        "air_date": "1961-08-18",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/fUjcFEsp5X6lpGK7qWHWSl6Ym6m.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4515189,
+        "name": "Fresh Heir",
+        "overview": "Jinks has inherited from Mrs. Smithers an old mansion and moves there, leaving Pixie and Dixie behind. The two mice make the place haunted to scare Jinks into going back home.",
+        "air_date": "1961-08-25",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/izGNxaWwHe5xrCIiiNhHG4BXdSP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4515191,
+        "name": "Strong Mouse",
+        "overview": "When the neighborhood's head cat, Gus and his hench-cats think Jinks has been getting chummy with Pixie and Dixie, he tells Jinks to get more meaner and tougher on them and rough them up; Pixie and Dixie's cousin comes for a visit and poses as Pixie and roughs up on Jinks.",
+        "air_date": "1961-09-01",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": "/gvyiOWfxFRLeBgmmDhSVx5RXHP3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4515193,
+        "name": "Bombay Mouse",
+        "overview": "Tabu, a mouse from Bombay visits Pixie and Dixie to learn the ways of American mice, but he first works a little magic on Jinks.",
+        "air_date": "1961-09-08",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": "/uhxbpkbt8MxEXDg8ykDwTnfsgiB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4515195,
+        "name": "Mouse Trapped",
+        "overview": "Jinks makes a mechanical female mouse to tear apart Pixie and Dixie.",
+        "air_date": "1961-09-15",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": "/3ApDdOaigG9iijPPD0QJwuq0gZO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4515197,
+        "name": "Magician Jinks",
+        "overview": "Jinks makes Pixie and Dixie disappear with the help of a magic book, but when he tries to bring them back, he creates a monster that chases him off.",
+        "air_date": "1961-09-22",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/mqYeUIVQD4LOX8eHyuJy56OycVY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4515198,
+        "name": "Meece Missiles",
+        "overview": "Jinks is fed up when Pixie and Dixie left their mouse hole without his permission, so he gets a idea to send them away. He promises them a fun ride for themselves, but instead he tricks Pixie and Dixie for the ride and he sends them away flying through the city in a basket stringed up to a balloon and they get mistaken for creatures in a flying saucer.",
+        "air_date": "1961-09-29",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": "/tQeKCUUV4IxnCiypgdsgg4gkfad.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4515199,
+        "name": "Homeless Jinks",
+        "overview": "Jinks loses his job and Pixie and Dixie tries to get his job back by sending in tons of mice.",
+        "air_date": "1961-10-06",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": "/nMWQJZFVIpfEirEhEIKMv0PYEuC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4515200,
+        "name": "Home Flea",
+        "overview": "A strong showbiz flea wants to retire and he comes across Pixie and Dixie, and they send him inside of Jinks' fur.",
+        "air_date": "1961-10-13",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": "/uO3GHWyWqpSeojrtmb0IKO92gyc.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt5730112:1:1",
         "title": "Cousin Tex",
+        "released": "1958-10-02",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1958-10-02T00:00:00.000Z",
         "overview": "Pixie and Dixie get a visit from their cousin Tex, who decided to take on Mr. Jinks.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/1/w780.jpg",
-        "moviedb_id": 595661
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zKEQFUrMmYarUxm6hqJr94Hqr0h.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:2",
         "title": "Judo Jack",
+        "released": "1958-10-09",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1958-10-09T00:00:00.000Z",
         "overview": "Pixie and Dixie bring in a martial arts expert, Judo Jack, to help them take on Mr. Jinx.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/2/w780.jpg",
-        "moviedb_id": 595662
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f3tURFgjj1Tam4aFTNRGr25keed.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:3",
         "title": "Kit Kat Kit",
+        "released": "1958-10-16",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1958-10-16T00:00:00.000Z",
         "overview": "Jinks makes a robot cat to help him get rid of Pixie and Dixie.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/3/w780.jpg",
-        "moviedb_id": 595663
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4q3QKeyNPKBR1si9a3S9WODls29.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:4",
         "title": "Jinks' Mice Device",
+        "released": "1958-10-23",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1958-10-23T00:00:00.000Z",
         "overview": "Mr. Jinks develops a device that makes Pixie and Dixie invisible.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/4/w780.jpg",
-        "moviedb_id": 595664
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ykVepr1qMP5SMeBcbZ1b9c0uUJe.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:5",
         "title": "Pistol Packin' Pirate",
+        "released": "1958-10-30",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1958-10-30T00:00:00.000Z",
         "overview": "Pixie and Dixie find themselves on board a pirate ship, with Mr. Jinks serving as first mate.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/5/w780.jpg",
-        "moviedb_id": 595665
+        "thumbnail": "https://image.tmdb.org/t/p/w500/53VnyO0PcsdwdPAvJlC3l9ujkIS.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:6",
         "title": "Scaredycat Dog",
+        "released": "1958-11-06",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1958-11-06T00:00:00.000Z",
         "overview": "Pixie and Dixie buy a guard dog to protect them from Mr. Jinks, but it turns out that he's afraid of cats!",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/6/w780.jpg",
-        "moviedb_id": 595666
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g5c645yLwZixXzVyWFgQLT6nwpV.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:7",
         "title": "Little Bird-Mouse",
+        "released": "1958-11-13",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1958-11-13T00:00:00.000Z",
         "overview": "Despite the protestations of his school teacher, Dixie learns how to flap his ears and fly.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/7/w780.jpg",
-        "moviedb_id": 595667
+        "thumbnail": "https://image.tmdb.org/t/p/w500/levuzbdVtg7pwuARFZqCdytBsp9.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:8",
         "title": "Jiggers... It's Jinks!",
+        "released": "1958-11-20",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1958-11-20T00:00:00.000Z",
         "overview": "Pixie and Dixie team up with Mr. Jinks to help him get his cheese-factory night-guard job back after he is replaced by a tougher cat named Bullet.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/8/w780.jpg",
-        "moviedb_id": 595668
+        "thumbnail": "https://image.tmdb.org/t/p/w500/F11xad3XfV4isSlF46dxbJDUJF.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:9",
         "title": "The Ghost with the Most",
+        "released": "1958-11-27",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1958-11-27T00:00:00.000Z",
         "overview": "Mr. Jinks thinks he has killed Dixie, so Dixie disguises himself as a ghost to scare him into obedience.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/9/w780.jpg",
-        "moviedb_id": 595669
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gAgfG5SXjEAQQJ2VN6WdLVSUWLS.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:10",
         "title": "The Ace of Space",
+        "released": "1958-12-04",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1958-12-04T00:00:00.000Z",
         "overview": "Jinks wants to pretend he's an outer space visitor to scare Pixie and Dixie, until a real alien lands in his backyard.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/10/w780.jpg",
-        "moviedb_id": 595670
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qpCPJpSrRkpFExvrmmePdY6khST.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:11",
         "title": "Jinks Junior",
+        "released": "1958-12-11",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1958-12-11T00:00:00.000Z",
         "overview": "Jinks tries to teach his young son how to catch mice, but he would rather be friends with them.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/11/w780.jpg",
-        "moviedb_id": 595671
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8aiSiA7Q1RtSlxQuVBqCxs8mt7C.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:12",
         "title": "Jinks The Butler",
+        "released": "1958-12-25",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1958-12-25T00:00:00.000Z",
         "overview": "Jinks  is a butler for a fancy dinner party, who only has to keep the two mice from invading the dinner.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/12/w780.jpg",
-        "moviedb_id": 595672
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8lgcIgVZQCBu0xzwJumIWfZcAKS.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:13",
         "title": "Jinks' Flying Carpet",
+        "released": "1959-01-01",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1959-01-01T00:00:00.000Z",
         "overview": "Jinks receives a magic carper from a far off relative which makes it easier for him to chase Pixie and Dixie.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/13/w780.jpg",
-        "moviedb_id": 595673
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zRvpMBmYujUAotYSQjYLt2Vm1.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:14",
         "title": "Puppet Pals",
+        "released": "1959-01-15",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1959-01-15T00:00:00.000Z",
         "overview": "Pixie and Dixie create a puppet of Mr. Jinks to confuse a dog who has taken his side.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/14/w780.jpg",
-        "moviedb_id": 595674
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kAMXDcGuYuy4BhmbqcBZOEquqCU.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:15",
         "title": "Mark of the Mouse",
+        "released": "1959-01-22",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1959-01-22T00:00:00.000Z",
         "overview": "Both Pixie and Dixie and Mr. Jinks love the TC show \"Mark of the Mouse\", a Zorro-like mouse hero. So Pixie disguises himself as the Mark in order to get Mr. Jinks.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/15/w780.jpg",
-        "moviedb_id": 595675
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rM8z6OLdTPz77o9wkXJt1mRCJQQ.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:16",
         "title": "Dinky Jinks",
+        "released": "1959-02-05",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1959-02-05T00:00:00.000Z",
         "overview": "Jinks heads to the laboratory and creates a potion that makes him the same size as Pixie and Dixie.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/16/w780.jpg",
-        "moviedb_id": 595676
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nxhJVMcAIexIKh2nC3x1iZyl0rf.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:17",
         "title": "Hypnotize Surprise",
+        "released": "1959-02-12",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1959-02-12T00:00:00.000Z",
         "overview": "Dixie learns about hypnosis and uses a twirling watch to make Mr. Jinks think he's a dog, a bird and a mouse.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/17/w780.jpg",
-        "moviedb_id": 595677
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ziepuYlzhbb1Hs6xxbmnDgFvYxi.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:18",
         "title": "Nice Mice",
+        "released": "1959-02-26",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "1959-02-26T00:00:00.000Z",
         "overview": "Pixie and Dixie find that they need to be nice to a cat when they find an abandoned kitten in the yard.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/18/w780.jpg",
-        "moviedb_id": 595678
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mXn7WxEePAIjWhxgg6AFSZE5fxK.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:19",
         "title": "King-Size Surprise",
+        "released": "1959-03-05",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "1959-03-05T00:00:00.000Z",
         "overview": "Pixie and Dixie help a dog hook his license tag out of the sewer, who then becomes their protector against Mr. Jinks.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/19/w780.jpg",
-        "moviedb_id": 595679
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rIJLNw7Qa0X4xZuczli8uQ7nGs0.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:20",
         "title": "Cat-Nap Cat",
+        "released": "1959-03-12",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "1959-03-12T00:00:00.000Z",
         "overview": "Mr. Jinx only wants to take a short nap but, of course, Pixie and Dixie don't want him to.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/20/w780.jpg",
-        "moviedb_id": 2809294
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mKZhNI7TmcrDjNg0kbyKvB5zuY7.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:21",
         "title": "Mouse-Nappers",
+        "released": "1959-03-19",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "1959-03-19T00:00:00.000Z",
         "overview": "Mr. Jinks finds himself in competition with another cat in his quest to catch Pixie and Dixie.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/21/w780.jpg",
-        "moviedb_id": 2809297
+        "thumbnail": "https://image.tmdb.org/t/p/w500/akG1NoNyL20A5f5lnyIQVj09e7E.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:1:22",
         "title": "Boxing Buddy",
+        "released": "1959-03-26",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "1959-03-26T00:00:00.000Z",
         "overview": "Mr. Jinks discovers a new kind of mouse in the form of a boxing kangaroo.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/1/22/w780.jpg",
-        "moviedb_id": 2809300
+        "thumbnail": "https://image.tmdb.org/t/p/w500/184f6s19BGySjzb08PbjV6zL4q8.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:1",
         "title": "Sour Puss",
+        "released": "1959-09-12",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1959-09-12T00:00:00.000Z",
         "overview": "Jinks seeks revenge on a butler when he loses his job.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/1/w780.jpg",
-        "moviedb_id": 595682
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6s3VRDbHFXXnR7l6X3WdjShOVUa.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:2",
         "title": "Rapid Robot",
+        "released": "1959-09-19",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1959-09-19T00:00:00.000Z",
         "overview": "Jinks makes a robot to go after Pixie and Dixie.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/2/w780.jpg",
-        "moviedb_id": 595681
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fKQPezyRdUa7PPrPDRwjNJznzAW.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:3",
         "title": "King Size Poodle",
+        "released": "1959-09-26",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1959-09-26T00:00:00.000Z",
         "overview": "Pixie and Dixie's life is dull. A lion runs away from the zoo when a door is left open. The police are looking for the lion everywhere. He persuades the boys to hide him. They clip off his hair to make him look like a big poodle. They disguise him without Jinks knowing.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/3/w780.jpg",
-        "moviedb_id": 595683
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rIJLNw7Qa0X4xZuczli8uQ7nGs0.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:4",
         "title": "Hi Fido",
+        "released": "1959-10-03",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1959-10-03T00:00:00.000Z",
         "overview": "Dixie uses a ventriloquism book and uses his ventriloquism on a hi-fi set and does a imitation of a dog barking that scares Jinks.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/4/w780.jpg",
-        "moviedb_id": 595680
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mXhX72pOulEOAc2BIqT1doWJI6U.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:5",
         "title": "Batty Bat",
+        "released": "1959-10-10",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1959-10-10T00:00:00.000Z",
         "overview": "Pixie and Dixie's cousin- who's a bat-mouse- comes for a visit. Because he flies, he can out-maneuver Jinks as he gets food for Pixie and Dixie.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/5/w780.jpg",
-        "moviedb_id": 595686
+        "thumbnail": "https://image.tmdb.org/t/p/w500/piNDrnal1Ok3jd5MVtm8QoXxHeE.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:6",
         "title": "Mighty Mite",
+        "released": "1959-10-17",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1959-10-17T00:00:00.000Z",
         "overview": "Pixie, Dixie and Jinks meets a short boxing rooster named El Puncho who keeps punching Jinks and throwing him out the house and a dog keeps wanting Jinks to get back at him.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/6/w780.jpg",
-        "moviedb_id": 595684
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uVh7FexckxE8hHfd7Zii6rrm8Ek.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:7",
         "title": "Bird Brained Cat",
+        "released": "1959-10-24",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1959-10-24T00:00:00.000Z",
         "overview": "Pixie and Dixie try and help Mr. Jinks survive a bout of canaryitis when the neighbors' bird comes to stay while they are away.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/7/w780.jpg",
-        "moviedb_id": 595685
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z0CvP1x4DrdprV6gmKmNO4H3zJo.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:8",
         "title": "Lend-Lease Meece",
+        "released": "1959-10-31",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1959-10-31T00:00:00.000Z",
         "overview": "Jinks lends Pixie and Dixie out to Charlie, but a feud erupts. Then a hobo mouse steps in and wins the heart of the new cat who adopts him.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/8/w780.jpg",
-        "moviedb_id": 595687
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y59IjG2ikxMNSwkoSwvYPLRwOx4.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:9",
         "title": "A Good Good Fairy",
+        "released": "1959-11-07",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1959-11-07T00:00:00.000Z",
         "overview": "Pixie and Dixie discover they have a fairy who speaks with a whistle and she grants them wishes.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/9/w780.jpg",
-        "moviedb_id": 595688
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gcjjRoBs4N7lRm38EQpadh5RHmG.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:10",
         "title": "Heavens to Jinksy",
+        "released": "1959-11-14",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1959-11-14T00:00:00.000Z",
         "overview": "After a hit on the head, Jinks gets knocked out. A mysterious voice tells him to be nice to Pixie and Dixie if he wants to go \"up.\" He agrees, and Jinks finds that being nice is much harder and more painful than he thought.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/10/w780.jpg",
-        "moviedb_id": 595689
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AcLyfqAi1381c8YT5khKNLY3V4W.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:11",
         "title": "Goldfish Fever",
+        "released": "1959-11-21",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "1959-11-21T00:00:00.000Z",
         "overview": "Jinks becomes obsessed with the fish next door and Pixie and Dixie must try to stop him.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/11/w780.jpg",
-        "moviedb_id": 595690
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w9yOcbZbBTnBMPtGZN40geIsT5z.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:12",
         "title": "Pushy Cat",
+        "released": "1959-11-28",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "1959-11-28T00:00:00.000Z",
         "overview": "An old friend of Mr. Jinks comes by and wants to eat Pixie and Dixie, so he tries to knock out Mr. Jinks.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/12/w780.jpg",
-        "moviedb_id": 595691
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xqMUkOtZYEjcdDVOwOZKHeukTgd.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:2:13",
         "title": "Puss in Boats",
+        "released": "1959-12-05",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "1959-12-05T00:00:00.000Z",
         "overview": "Pixie and Dixie packs up and leave the house because of the way Jinks treats them; Jinks follows them onto a ship where a French cat wants to keep Pixie and Dixie for himself and Jinks attempts to rescue and bring them back home.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/2/13/w780.jpg",
-        "moviedb_id": 595692
+        "thumbnail": "https://image.tmdb.org/t/p/w500/duCwM1RefFLteXgimu0keEY18vj.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:1",
         "title": "High Jinks",
+        "released": "1960-09-11",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "1960-09-11T00:00:00.000Z",
         "overview": "Jinks tries to shoot Pixie and Dixie to the moon, but sends them over to a cheese factory. The mice are convinced they are on the moon.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/1/w780.jpg",
-        "moviedb_id": 595699
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yeRJcBvuqDowCPjMqLHyYcDIWYI.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:2",
         "title": "Price for Mice",
+        "released": "1960-09-18",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "1960-09-18T00:00:00.000Z",
         "overview": "Jinks is reading the paper and finds an ad that pays for white mice, so he tricks Pixie and Dixie to paint themselves white.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/2/w780.jpg",
-        "moviedb_id": 595700
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:3",
         "title": "Plutocrat Cat",
+        "released": "1960-09-25",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "1960-09-25T00:00:00.000Z",
         "overview": "Fed up with Jinks, Pixie and Dixie move in with the rich cat next door, but they don’t find much happiness.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/3/w780.jpg",
-        "moviedb_id": 595701
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:4",
         "title": "Pied Piper Pipe",
+        "released": "1960-10-02",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "1960-10-02T00:00:00.000Z",
         "overview": "Jinks tries to get his mind off those meeses, so he decides to read the book \"The Pied Piper\", and gets the idea of using the pipe to tame Pixie and Dixie.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/4/w780.jpg",
-        "moviedb_id": 595702
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:5",
         "title": "Woo for Two",
+        "released": "1960-10-09",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "1960-10-09T00:00:00.000Z",
         "overview": "Jinks falls head-over-heels in love with a cute cat next door, but realizes she's in love with another cat.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/5/w780.jpg",
-        "moviedb_id": 595703
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t9rYOxx8GhvLx154i2T2SqO8tGQ.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:6",
         "title": "Party Peeper Jinks",
+        "released": "1960-10-16",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "1960-10-16T00:00:00.000Z",
         "overview": "It's Jinks' birthday. Pixie and Dixie come to sing him a birthday song. Jinks doesn't like songs. They give him a card. Jinks doesn't like cards. Jinks says that he only likes presents, yes, presents. He wants only his cat friends at his birthday, so he throws Pixie and Dixie out of the house.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/6/w780.jpg",
-        "moviedb_id": 595704
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:7",
         "title": "A Wise Quack",
+        "released": "1960-10-23",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "1960-10-23T00:00:00.000Z",
         "overview": "Yakky tries to win his way into Pixie, Dixie and Jinks's home. With the mice, it's easy... but Mr. Jinks's heart, now that's another story.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/7/w780.jpg",
-        "moviedb_id": 595705
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:8",
         "title": "Missile Bound Cat",
+        "released": "1960-10-30",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "1960-10-30T00:00:00.000Z",
         "overview": "Pixie and Dixie meets their favorite T.V. hero, Space Cat. The space hero swings by their home to teach Mr. Jinks a lesson.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/8/w780.jpg",
-        "moviedb_id": 595706
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:9",
         "title": "Kind to Meeces Week",
+        "released": "1960-11-06",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "1960-11-06T00:00:00.000Z",
         "overview": "Since it's their week to celebrate, all the little mice come out to play. Jinks doesn't want to be kind to Pixie and Dixie. He does not believe in holidays.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/9/w780.jpg",
-        "moviedb_id": 595707
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:10",
         "title": "Crew Cat",
+        "released": "1960-11-13",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "1960-11-13T00:00:00.000Z",
         "overview": "Jinks tricks Pixie and Dixie to board onto a ship so he can get a free trip as the ship's new cat to get rid of mice when one of his friends get fired from the job.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/10/w780.jpg",
-        "moviedb_id": 595708
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:11",
         "title": "Jinxed Jinks",
+        "released": "1960-11-20",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "1960-11-20T00:00:00.000Z",
         "overview": "After getting a insurance policy on Pixie and Dixie, Jinks sees if anything will happen to Pixie and Dixie, but nothing happens for two weeks, so his conscience tells him to pull accidents on them, but they backfire on him.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/11/w780.jpg",
-        "moviedb_id": 595709
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:12",
         "title": "Light Headed Cat",
+        "released": "1960-11-27",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "1960-11-27T00:00:00.000Z",
         "overview": "Mr. Jinks applies for a job as a scientifically minded cat for a pioneering position in a space project, but little does he know he'll have to be gravity resisted for the outer space project.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/12/w780.jpg",
-        "moviedb_id": 595710
+        "runtime": 7
       },
       {
         "id": "tt5730112:3:13",
         "title": "Mouse for Rent",
+        "released": "1960-12-04",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "1960-12-04T00:00:00.000Z",
         "overview": "Jinks gets a wild idea by giving Pixie and Dixie away to other cats so they can keep their homes and chasing them out.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/3/13/w780.jpg",
-        "moviedb_id": 595711
+        "runtime": 7
       },
       {
         "id": "tt5730112:4:1",
         "title": "Jinks’ Jinx",
+        "released": "1961-08-18",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "1961-08-18T00:00:00.000Z",
         "overview": "Howard the Cat comes over to visit Jinks and they reminisce how fun it was back in the old days chasing mice, so they go after Pixie and Dixie. Pixie and Dixie make believe by convincing Jinks that Howard is bad luck since he's a black cat and they make accidents happen to Jinks.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/4/1/w780.jpg",
-        "moviedb_id": 4515188
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fUjcFEsp5X6lpGK7qWHWSl6Ym6m.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:4:2",
         "title": "Fresh Heir",
+        "released": "1961-08-25",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "1961-08-25T00:00:00.000Z",
         "overview": "Jinks has inherited from Mrs. Smithers an old mansion and moves there, leaving Pixie and Dixie behind. The two mice make the place haunted to scare Jinks into going back home.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/4/2/w780.jpg",
-        "moviedb_id": 4515189
+        "thumbnail": "https://image.tmdb.org/t/p/w500/izGNxaWwHe5xrCIiiNhHG4BXdSP.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:4:3",
         "title": "Strong Mouse",
+        "released": "1961-09-01",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "1961-09-01T00:00:00.000Z",
         "overview": "When the neighborhood's head cat, Gus and his hench-cats think Jinks has been getting chummy with Pixie and Dixie, he tells Jinks to get more meaner and tougher on them and rough them up; Pixie and Dixie's cousin comes for a visit and poses as Pixie and roughs up on Jinks.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/4/3/w780.jpg",
-        "moviedb_id": 4515191
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gvyiOWfxFRLeBgmmDhSVx5RXHP3.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:4:4",
         "title": "Bombay Mouse",
+        "released": "1961-09-08",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "1961-09-08T00:00:00.000Z",
         "overview": "Tabu, a mouse from Bombay visits Pixie and Dixie to learn the ways of American mice, but he first works a little magic on Jinks.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/4/4/w780.jpg",
-        "moviedb_id": 4515193
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uhxbpkbt8MxEXDg8ykDwTnfsgiB.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:4:5",
         "title": "Mouse Trapped",
+        "released": "1961-09-15",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "1961-09-15T00:00:00.000Z",
         "overview": "Jinks makes a mechanical female mouse to tear apart Pixie and Dixie.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/4/5/w780.jpg",
-        "moviedb_id": 4515195
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3ApDdOaigG9iijPPD0QJwuq0gZO.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:4:6",
         "title": "Magician Jinks",
+        "released": "1961-09-22",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "1961-09-22T00:00:00.000Z",
         "overview": "Jinks makes Pixie and Dixie disappear with the help of a magic book, but when he tries to bring them back, he creates a monster that chases him off.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/4/6/w780.jpg",
-        "moviedb_id": 4515197
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mqYeUIVQD4LOX8eHyuJy56OycVY.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:4:7",
         "title": "Meece Missiles",
+        "released": "1961-09-29",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "1961-09-29T00:00:00.000Z",
         "overview": "Jinks is fed up when Pixie and Dixie left their mouse hole without his permission, so he gets a idea to send them away. He promises them a fun ride for themselves, but instead he tricks Pixie and Dixie for the ride and he sends them away flying through the city in a basket stringed up to a balloon and they get mistaken for creatures in a flying saucer.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/4/7/w780.jpg",
-        "moviedb_id": 4515198
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tQeKCUUV4IxnCiypgdsgg4gkfad.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:4:8",
         "title": "Homeless Jinks",
+        "released": "1961-10-06",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "1961-10-06T00:00:00.000Z",
         "overview": "Jinks loses his job and Pixie and Dixie tries to get his job back by sending in tons of mice.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/4/8/w780.jpg",
-        "moviedb_id": 4515199
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nMWQJZFVIpfEirEhEIKMv0PYEuC.jpg",
+        "runtime": 7
       },
       {
         "id": "tt5730112:4:9",
         "title": "Home Flea",
+        "released": "1961-10-13",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "1961-10-13T00:00:00.000Z",
         "overview": "A strong showbiz flea wants to retire and he comes across Pixie and Dixie, and they send him inside of Jinks' fur.",
-        "thumbnail": "https://episodes.metahub.space/tt5730112/4/9/w780.jpg",
-        "moviedb_id": 4515200
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uO3GHWyWqpSeojrtmb0IKO92gyc.jpg",
+        "runtime": 7
       }
     ]
   }

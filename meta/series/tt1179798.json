@@ -18,864 +18,1613 @@
     "imdb": "tt1179798",
     "tmdb_id": "14845",
     "tvdb_id": "123951",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Comedy series starring Barney Harwood and Nev the Bear",
+        "air_date": "2007-09-03",
+        "episode_count": 26,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2008-12-01",
+        "episode_count": 26,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2009-12-07",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2010-10-06",
+        "episode_count": 13,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 529838,
+        "name": "Homeless and Angry",
+        "overview": "When Nev floods Caretaker Prank's flat, the latter responds very angrily. To make amends, Barney invites him to stay the night, but Mr Prank has only one thing on his mind - revenge. On discovering Barney is a deep sleeper, Prank seizes the opportunity to be rid of Nev once and for all.",
+        "air_date": "2007-09-03",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/1gOnBlpLCcVQ1ZS3U7kZOUFcIk2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 529839,
+        "name": "Hair Today",
+        "overview": "Caretaker Prank's hair problem looks like it is over when he takes delivery of a wig.",
+        "air_date": "2007-09-04",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/aiVPkG3s3o9DIWuitOB8Q0yLGub.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 529841,
+        "name": "Marathon Nev",
+        "overview": "It's the day of the local fun run and Nev is determined not to run. He'd much rather watch TV and eat crisps.",
+        "air_date": "2007-09-05",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/5dp1Ie7oPjidS9hLHtONGtO9xDl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 529840,
+        "name": "Raffle Hassle",
+        "overview": "Barney and Nev organise a raffle to raise some funds after destroying Mr Prank's business.",
+        "air_date": "2007-09-06",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/amiZvROu7EiZj4yyn8EcMvp2V0Q.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 529842,
+        "name": "Portrait",
+        "overview": "A big blue portrait of Nev pops up in Mr Prank's newly-painted hallway.",
+        "air_date": "2007-09-07",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/hriLELozSov1YcxgfkF6rXbe0bK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 529843,
+        "name": "Ice Cream Celebrity Chef",
+        "overview": "Prank is visited by celebrity ice cream chef Gordon Ramshorn for an ice cream tasting.",
+        "air_date": "2007-09-10",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/cU5zL1u5H3d4dqZUFafQR5CVI6X.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 529844,
+        "name": "Bunfight at the Ice Cream Corral",
+        "overview": "Mr Prank challenges Nev to a bunfight at noon after his ice creams are stolen.",
+        "air_date": "2007-09-11",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/rxHYzLw3IQtmox94ZRkN2ExdNgR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 529845,
+        "name": "A Right Pair of Pants",
+        "overview": "Barney's pet tarantula escapes and Mr Prank's twin brother visits.",
+        "air_date": "2007-09-12",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/ldWzfSS9MPaj3VuVinBogfwvot6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 529846,
+        "name": "Treasure Hunt",
+        "overview": "Nev looks for mystery treasure that is buried somewhere in the flat.",
+        "air_date": "2007-09-13",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529847,
+        "name": "Magic Box",
+        "overview": "When a mystery trunk is delivered to Nev and Barney's front door, magic starts occurring.",
+        "air_date": "2007-09-14",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 23,
+        "still_path": "/pP2KpCyUQgHSL9aHSxKyrRpUQJG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 529850,
+        "name": "That Sinking Feeling",
+        "overview": "When the sink in Barney's kitchen explodes, Caretaker Prank is called in to fix it.",
+        "air_date": "2007-09-18",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": "/lwOxD58qg9z7ElOn0A4ZxFvKjsj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 529848,
+        "name": "Genie in the Lamp",
+        "overview": "When Prank hears Barney rehearsing lines for Aladdin, he believes there is a real genie in the block of flats.",
+        "air_date": "2007-09-17",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 23,
+        "still_path": "/g9azf0mvCaXdKSGmeEKuASYBE0j.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 529851,
+        "name": "For Sale",
+        "overview": "Caretaker Prank calls a residents' meeting - the flats are to be sold to raise funds for Barney's uncle Rupert.",
+        "air_date": "2007-09-20",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529849,
+        "name": "Pets Win Prizes",
+        "overview": "The local sports centre is holding an exotic pet contest and Mr Prank is desperate to enter.",
+        "air_date": "2007-09-20",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529852,
+        "name": "Clown Law",
+        "overview": "A spate of burglaries has Mr Prank on alert, making it tricky for Nev to organise a party.",
+        "air_date": "2007-09-21",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529853,
+        "name": "Bin Man Nev",
+        "overview": "Barney and Nev's dirty flat fails to impress Beatrice, so the boys action a spring clean.",
+        "air_date": "2007-09-24",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529855,
+        "name": "Enter Mr Angry Pants Left",
+        "overview": "When Caretaker Prank is the only attendee at Barney's panto auditions, he is awarded the role of Ali Baba's 40th thief.",
+        "air_date": "2007-09-25",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529854,
+        "name": "Unhappy Halloween",
+        "overview": "It's the night before Halloween. While Barney teaches Nev how to trick or treat, Mr Prank and his nephew Bouncer Boy conspire to spook the pair out of their home with a visit from ghostly Headless Henry the Postman.",
+        "air_date": "2007-09-26",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529856,
+        "name": "Valentine",
+        "overview": "When the only card Barney receives on Valentine's Day is from his mum, Nev decides to play cupid. Mr Prank, meanwhile, has hundreds of cards from an unwanted admirer.",
+        "air_date": "2007-09-27",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529857,
+        "name": "Strictly Dumb Dancing",
+        "overview": "When Barney admits he can't dance, Nev sets out to teach him with a little help from Beatrice and the surprisingly agile Mr Prank.",
+        "air_date": "2007-09-28",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529858,
+        "name": "Rumble in the Jumble",
+        "overview": "When Nev is blamed by Mr Prank for smashing up Barney's trike, he organises a jumble sale to raise funds for repairs. Among the jumble, Nev discovers Mr Prank's secret diary and uncovers a series of plots to blacken his name.",
+        "air_date": "2007-10-01",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529859,
+        "name": "Holiday",
+        "overview": "To their disappointment, Barney and Nev's holiday abroad is cancelled when Nev washes the tickets and passports.",
+        "air_date": "2007-10-02",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529860,
+        "name": "Robot Rat Catcher",
+        "overview": "After Postie mistakenly identifies Keith the koala as a rodent, Caretaker Prank takes delivery of the Robot Rat Catcher. To Barney's horror, rather than ridding the flat of pests, the robot is uncontrollable and chooses Nev as its target.",
+        "air_date": "2007-10-03",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529861,
+        "name": "No Joke",
+        "overview": "When Bouncer Boy receives a joke kit for his birthday, he spends the day at Barney's flat trying the tricks on Nev. In an attempt to put an end to Bouncer's pranks, Nev enlists the help of Crazy Keith the koala and embarks on some practical joking of his own.",
+        "air_date": "2007-10-04",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529862,
+        "name": "Blinga Stinga",
+        "overview": "Mr Prank discovers that he can make a fortune by selling an unusually flavoured ice cream.",
+        "air_date": "2007-10-05",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529863,
+        "name": "Mr Ice Cream Head",
+        "overview": "In an attempt to save Mr Prank's ice cream business and her own job, Beatrice ropes the gang into making a TV advert. Barney composes the musical jingle, Beatrice operates the camera and Keith is lined up to edit.\n\nThe team looks certain to succeed, until Nev makes a blundering error...",
+        "air_date": "2007-10-08",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529878,
+        "name": "Gnome Laughing Matter",
+        "overview": "Aunt Barbara's new gnome turns out to be more than just an ornament: it's a spy.",
+        "air_date": "2008-12-01",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529879,
+        "name": "Day of the Terrific",
+        "overview": "Barney buys Nev a plant which he feeds excessively. The plant threatens to eat them!",
+        "air_date": "2008-12-02",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529877,
+        "name": "It's Cow or Never",
+        "overview": "Mr Prank buys a cow to give him the freshest milk for his ice cream.",
+        "air_date": "2008-12-03",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529881,
+        "name": "Hypnotwits",
+        "overview": "Nev uses his hypnotism skills when he is accused of stealing Mr Prank's brand new mobile.",
+        "air_date": "2008-12-04",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529880,
+        "name": "Curse of the Werebear",
+        "overview": "Crazy Keith the koala is cursed to turn into a hairy, scary, shoe-eating monster.",
+        "air_date": "2008-12-05",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529883,
+        "name": "Around the Flat in Eighty Days",
+        "overview": "Barney goes to Egypt and Prank moves in to look after Nev.",
+        "air_date": "2008-12-08",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529882,
+        "name": "Operation Nev",
+        "overview": "Nev accidentally hurts Prank and faces paying the medical bill.",
+        "air_date": "2008-12-09",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529885,
+        "name": "Teething Trouble",
+        "overview": "Neville grows his first tooth and panics when it looks like a scary fang.",
+        "air_date": "2008-12-10",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529884,
+        "name": "Everyone Loves Chops",
+        "overview": "Chops, the dog who lives in Aunt Barbara's handbag, emerges as the world's cutest pooch.",
+        "air_date": "2008-12-11",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529887,
+        "name": "The Perfect Ice-Cream Flavour",
+        "overview": "Mr Prank experiments with unusual ingredients for his new ice-cream flavour.",
+        "air_date": "2008-12-12",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529886,
+        "name": "Shaken And Stirred",
+        "overview": "Aunt Barbara's smoothie party is a disaster thanks to Angry Pants and Nev.",
+        "air_date": "2008-12-15",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529888,
+        "name": "Postman Nev",
+        "overview": "Postie sprains her ankle, so Nev takes over her rounds - wearing the wrong glasses!",
+        "air_date": "2008-12-16",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529889,
+        "name": "Did Dib Nev",
+        "overview": "Barney and Nev's camping trip is put on hold, so Nev decides to camp alone at home.",
+        "air_date": "2008-12-17",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529890,
+        "name": "NevQuest",
+        "overview": "Nev and Crazy Keith are on a quest to free the magical, wintry land of Nevia.",
+        "air_date": "2008-12-18",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529892,
+        "name": "Back in the Day",
+        "overview": "A freak turn of events transports Nev back to Victorian times. Can he escape Angry Pants?",
+        "air_date": "2008-12-19",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529891,
+        "name": "Frog Prince",
+        "overview": "Barney eats Crazy Keith's spaghetti bolognese and promptly turns into a frog.",
+        "air_date": "2009-01-05",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529893,
+        "name": "Arty Time",
+        "overview": "Prank enters an art competition, but Nev's painting is accidentally entered too.",
+        "air_date": "2009-01-06",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529895,
+        "name": "Out of Control",
+        "overview": "Nev borrows Aunt Barbara's old TV, but does not bargain on it having special powers.",
+        "air_date": "2009-01-07",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529894,
+        "name": "Invisible Nev",
+        "overview": "Barney's rent money goes missing and he is threatened with eviction, only Nev can help.",
+        "air_date": "2009-12-08",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529897,
+        "name": "A Star Is Born",
+        "overview": "Nev and Crazy Keith become an instant internet hit after composing the Jibadeah Rap.",
+        "air_date": "2009-01-09",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529896,
+        "name": "Love Potion",
+        "overview": "Prank accidentally drinks love potion and falls in love with his arch nemesis, Nev.",
+        "air_date": "2009-01-12",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529899,
+        "name": "Jamageddon",
+        "overview": "Aunt Barbara tasks Melanie, her niece, with making jam, with disastrous consequences.",
+        "air_date": "2009-01-13",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529898,
+        "name": "Cavebear",
+        "overview": "Nev and Keith discover a 'prehysterical' blue bearasaurus, frozen in time.",
+        "air_date": "2009-01-14",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529900,
+        "name": "Freaky Fur Day",
+        "overview": "Nev and Mr Prank are swallowed up by a beanbag and emerge with their bodies swapped over.",
+        "air_date": "2009-01-15",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529902,
+        "name": "Wedding Belles",
+        "overview": "Postie declares her lottery win, and greedy Angry Pants asks her to marry him.",
+        "air_date": "2009-01-16",
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529901,
+        "name": "Bird Brain",
+        "overview": "A special episode celebrating Red Nose Day with a guest appearance from Jason Donovan.",
+        "air_date": "2009-03-10",
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529864,
+        "name": "Robopostie Rampage",
+        "overview": "Postie loses her job and is replaced by a robot who causes havoc in the block.",
+        "air_date": "2009-12-07",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529865,
+        "name": "Nev in the Hood",
+        "overview": "When Nev is ill, Keith writes him a story in which Nev becomes Robin of Bearwood Forest.",
+        "air_date": "2009-12-08",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529866,
+        "name": "Sock Mess Monster",
+        "overview": "Barney's laundry transforms into a sock monster determined to hunt down anything smelly.",
+        "air_date": "2009-12-09",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529867,
+        "name": "Crazy Keith: Extreme Koala",
+        "overview": "Barney's cousin Melanie pops by to show off Clooney, the adorable school guinea pig.",
+        "air_date": "2009-12-10",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529868,
+        "name": "A Bear's Tale",
+        "overview": "Mr Prank has come last in The Historical Caretaking Re-enactment Society Games - again!",
+        "air_date": "2009-12-11",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529869,
+        "name": "Two Bears and a Baby",
+        "overview": "Prank's mission to regain his youthfulness goes wrong and he turns into a screaming baby.",
+        "air_date": "2009-12-14",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529870,
+        "name": "Mr Scary Head",
+        "overview": "Nev and Crazy Keith attempt to spook Barney's cousin Melanie with a scary mask.",
+        "air_date": "2009-12-15",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529871,
+        "name": "Radio Doris",
+        "overview": "Everyone is moving to the beat of Radio Doris, thanks to DJ Crazy Keith.",
+        "air_date": "2009-12-16",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529873,
+        "name": "Nev Through the Looking Glass",
+        "overview": "Nev and Crazy Keith find a magic mirror and end up in a topsy turvy world.",
+        "air_date": "2009-12-17",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529872,
+        "name": "Cousin Dev",
+        "overview": "Dev, a blue bear who looks remarkably like Nev, arrives claiming to be his cousin.",
+        "air_date": "2009-12-18",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529874,
+        "name": "The Strange Case of Mr Prank",
+        "overview": "Mr Prank's body is taken over by an evil scientist on a mission to rule the world.",
+        "air_date": "2009-12-21",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529876,
+        "name": "Take Me To Your Ice Cream",
+        "overview": "A meteor crashes through the ceiling of Barney's flat and lands in his living room.",
+        "air_date": "2009-12-22",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529875,
+        "name": "The Legend of Angry Pants' Gold",
+        "overview": "Mr Prank announces that he is going to retire from caretaking and travel the world.",
+        "air_date": "2009-12-23",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529903,
+        "name": "Hero to Zero",
+        "overview": "Crazy Keith tries out a new invention which gives Nev and Keith superhero powers.",
+        "air_date": "2010-10-06",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529904,
+        "name": "Yummy Mummy",
+        "overview": "Love is in the air when an Egyptian mummy comes to life and claps eyes on Aunt Barbara.",
+        "air_date": "2010-10-13",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529905,
+        "name": "School's In",
+        "overview": "Aunt Barbara sets up a classroom in Barney's flat and everyone must attend.",
+        "air_date": "2010-10-20",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529907,
+        "name": "Nev the Bear Wizard",
+        "overview": "Nev wakes in the middle of the night to discover a tiny new door in the bedroom wall.",
+        "air_date": "2010-10-27",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529906,
+        "name": "Big Dog Little Pants",
+        "overview": "An accident occurs and growing powder spills all over Barney's flat.",
+        "air_date": "2010-11-03",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529908,
+        "name": "King of the Swingers",
+        "overview": "Barney gives Nev a set of mini golf clubs and asks Mr Prank to teach Nev how to use them.",
+        "air_date": "2010-11-10",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529910,
+        "name": "Pimples",
+        "overview": "When Cousin Melanie sees Barney's new electric skateboard she is green with envy.",
+        "air_date": "2010-11-17",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529909,
+        "name": "Sing a Song of Secrets",
+        "overview": "Barney discovers an old musical box belonging to Uncle Rupert.",
+        "air_date": "2010-11-24",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529911,
+        "name": "Wibbles",
+        "overview": "The whole of Barney's flat is taken over with wibbles, and they are hungry.",
+        "air_date": "2010-12-01",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529912,
+        "name": "Mission Impawsable",
+        "overview": "Nev and Keith set out on a mission to rescue Postie and Aunt Barbara.",
+        "air_date": "2010-12-08",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529913,
+        "name": "Alice in Nevvieland",
+        "overview": "In her absence, Aunt Barbara arranges for her sister, Alice, to check on Prank all day.",
+        "air_date": "2010-12-15",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529914,
+        "name": "Doris of Doom",
+        "overview": "Crazy Keith's beloved Doris is captured by the caretaker and given to Bandit the cat.",
+        "air_date": "2010-12-20",
+        "season_number": 4,
+        "episode_number": 12,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 529915,
+        "name": "Caught on Camera",
+        "overview": "Prank comes up with a wicked plan to rid the flat of Nev and Barney for good.",
+        "air_date": "2010-12-21",
+        "season_number": 4,
+        "episode_number": 13,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt1179798:1:1",
         "title": "Homeless and Angry",
+        "released": "2007-09-03",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2007-09-03T00:00:00.000Z",
         "overview": "When Nev floods Caretaker Prank's flat, the latter responds very angrily. To make amends, Barney invites him to stay the night, but Mr Prank has only one thing on his mind - revenge. On discovering Barney is a deep sleeper, Prank seizes the opportunity to be rid of Nev once and for all.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/1/w780.jpg",
-        "moviedb_id": 529838
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1gOnBlpLCcVQ1ZS3U7kZOUFcIk2.jpg",
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:2",
         "title": "Hair Today",
+        "released": "2007-09-04",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2007-09-04T00:00:00.000Z",
         "overview": "Caretaker Prank's hair problem looks like it is over when he takes delivery of a wig.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/2/w780.jpg",
-        "moviedb_id": 529839
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aiVPkG3s3o9DIWuitOB8Q0yLGub.jpg",
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:3",
         "title": "Marathon Nev",
+        "released": "2007-09-05",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2007-09-05T00:00:00.000Z",
         "overview": "It's the day of the local fun run and Nev is determined not to run. He'd much rather watch TV and eat crisps.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/3/w780.jpg",
-        "moviedb_id": 529841
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5dp1Ie7oPjidS9hLHtONGtO9xDl.jpg",
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:4",
         "title": "Raffle Hassle",
+        "released": "2007-09-06",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2007-09-06T00:00:00.000Z",
         "overview": "Barney and Nev organise a raffle to raise some funds after destroying Mr Prank's business.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/4/w780.jpg",
-        "moviedb_id": 529840
+        "thumbnail": "https://image.tmdb.org/t/p/w500/amiZvROu7EiZj4yyn8EcMvp2V0Q.jpg",
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:5",
         "title": "Portrait",
+        "released": "2007-09-07",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2007-09-07T00:00:00.000Z",
         "overview": "A big blue portrait of Nev pops up in Mr Prank's newly-painted hallway.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/5/w780.jpg",
-        "moviedb_id": 529842
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hriLELozSov1YcxgfkF6rXbe0bK.jpg",
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:6",
         "title": "Ice Cream Celebrity Chef",
+        "released": "2007-09-10",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2007-09-10T00:00:00.000Z",
         "overview": "Prank is visited by celebrity ice cream chef Gordon Ramshorn for an ice cream tasting.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/6/w780.jpg",
-        "moviedb_id": 529843
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cU5zL1u5H3d4dqZUFafQR5CVI6X.jpg",
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:7",
         "title": "Bunfight at the Ice Cream Corral",
+        "released": "2007-09-11",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2007-09-11T00:00:00.000Z",
         "overview": "Mr Prank challenges Nev to a bunfight at noon after his ice creams are stolen.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/7/w780.jpg",
-        "moviedb_id": 529844
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rxHYzLw3IQtmox94ZRkN2ExdNgR.jpg",
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:8",
         "title": "A Right Pair of Pants",
+        "released": "2007-09-12",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2007-09-12T00:00:00.000Z",
         "overview": "Barney's pet tarantula escapes and Mr Prank's twin brother visits.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/8/w780.jpg",
-        "moviedb_id": 529845
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ldWzfSS9MPaj3VuVinBogfwvot6.jpg",
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:9",
         "title": "Treasure Hunt",
+        "released": "2007-09-13",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2007-09-13T00:00:00.000Z",
         "overview": "Nev looks for mystery treasure that is buried somewhere in the flat.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/9/w780.jpg",
-        "moviedb_id": 529846
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:10",
         "title": "Magic Box",
+        "released": "2007-09-14",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2007-09-14T00:00:00.000Z",
         "overview": "When a mystery trunk is delivered to Nev and Barney's front door, magic starts occurring.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/10/w780.jpg",
-        "moviedb_id": 529847
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pP2KpCyUQgHSL9aHSxKyrRpUQJG.jpg",
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:11",
         "title": "That Sinking Feeling",
+        "released": "2007-09-18",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2007-09-18T00:00:00.000Z",
         "overview": "When the sink in Barney's kitchen explodes, Caretaker Prank is called in to fix it.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/11/w780.jpg",
-        "moviedb_id": 529850
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lwOxD58qg9z7ElOn0A4ZxFvKjsj.jpg",
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:12",
         "title": "Genie in the Lamp",
+        "released": "2007-09-17",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2007-09-18T00:00:01.000Z",
         "overview": "When Prank hears Barney rehearsing lines for Aladdin, he believes there is a real genie in the block of flats.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/12/w780.jpg",
-        "moviedb_id": 529848
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g9azf0mvCaXdKSGmeEKuASYBE0j.jpg",
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:13",
         "title": "For Sale",
+        "released": "2007-09-20",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2007-09-20T00:00:00.000Z",
         "overview": "Caretaker Prank calls a residents' meeting - the flats are to be sold to raise funds for Barney's uncle Rupert.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/13/w780.jpg",
-        "moviedb_id": 529851
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:14",
         "title": "Pets Win Prizes",
+        "released": "2007-09-20",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2007-09-20T00:00:01.000Z",
         "overview": "The local sports centre is holding an exotic pet contest and Mr Prank is desperate to enter.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/14/w780.jpg",
-        "moviedb_id": 529849
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:15",
         "title": "Clown Law",
+        "released": "2007-09-21",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2007-09-21T00:00:00.000Z",
         "overview": "A spate of burglaries has Mr Prank on alert, making it tricky for Nev to organise a party.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/15/w780.jpg",
-        "moviedb_id": 529852
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:16",
         "title": "Bin Man Nev",
+        "released": "2007-09-24",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2007-09-24T00:00:00.000Z",
         "overview": "Barney and Nev's dirty flat fails to impress Beatrice, so the boys action a spring clean.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/16/w780.jpg",
-        "moviedb_id": 529853
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:17",
         "title": "Enter Mr Angry Pants Left",
+        "released": "2007-09-25",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2007-09-25T00:00:00.000Z",
         "overview": "When Caretaker Prank is the only attendee at Barney's panto auditions, he is awarded the role of Ali Baba's 40th thief.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/17/w780.jpg",
-        "moviedb_id": 529855
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:18",
         "title": "Unhappy Halloween",
+        "released": "2007-09-26",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2007-09-26T00:00:00.000Z",
         "overview": "It's the night before Halloween. While Barney teaches Nev how to trick or treat, Mr Prank and his nephew Bouncer Boy conspire to spook the pair out of their home with a visit from ghostly Headless Henry the Postman.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/18/w780.jpg",
-        "moviedb_id": 529854
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:19",
         "title": "Valentine",
+        "released": "2007-09-27",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2007-09-27T00:00:00.000Z",
         "overview": "When the only card Barney receives on Valentine's Day is from his mum, Nev decides to play cupid. Mr Prank, meanwhile, has hundreds of cards from an unwanted admirer.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/19/w780.jpg",
-        "moviedb_id": 529856
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:20",
         "title": "Strictly Dumb Dancing",
+        "released": "2007-09-28",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2007-09-28T00:00:00.000Z",
         "overview": "When Barney admits he can't dance, Nev sets out to teach him with a little help from Beatrice and the surprisingly agile Mr Prank.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/20/w780.jpg",
-        "moviedb_id": 529857
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:21",
         "title": "Rumble in the Jumble",
+        "released": "2007-10-01",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2007-10-01T00:00:00.000Z",
         "overview": "When Nev is blamed by Mr Prank for smashing up Barney's trike, he organises a jumble sale to raise funds for repairs. Among the jumble, Nev discovers Mr Prank's secret diary and uncovers a series of plots to blacken his name.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/21/w780.jpg",
-        "moviedb_id": 529858
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:22",
         "title": "Holiday",
+        "released": "2007-10-02",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2007-10-02T00:00:00.000Z",
         "overview": "To their disappointment, Barney and Nev's holiday abroad is cancelled when Nev washes the tickets and passports.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/22/w780.jpg",
-        "moviedb_id": 529859
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:23",
         "title": "Robot Rat Catcher",
+        "released": "2007-10-03",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2007-10-03T00:00:00.000Z",
         "overview": "After Postie mistakenly identifies Keith the koala as a rodent, Caretaker Prank takes delivery of the Robot Rat Catcher. To Barney's horror, rather than ridding the flat of pests, the robot is uncontrollable and chooses Nev as its target.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/23/w780.jpg",
-        "moviedb_id": 529860
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:24",
         "title": "No Joke",
+        "released": "2007-10-04",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2007-10-04T00:00:00.000Z",
         "overview": "When Bouncer Boy receives a joke kit for his birthday, he spends the day at Barney's flat trying the tricks on Nev. In an attempt to put an end to Bouncer's pranks, Nev enlists the help of Crazy Keith the koala and embarks on some practical joking of his own.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/24/w780.jpg",
-        "moviedb_id": 529861
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:25",
         "title": "Blinga Stinga",
+        "released": "2007-10-05",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2007-10-05T00:00:00.000Z",
         "overview": "Mr Prank discovers that he can make a fortune by selling an unusually flavoured ice cream.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/25/w780.jpg",
-        "moviedb_id": 529862
+        "runtime": 23
       },
       {
         "id": "tt1179798:1:26",
         "title": "Mr Ice Cream Head",
+        "released": "2007-10-08",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2007-10-08T00:00:00.000Z",
         "overview": "In an attempt to save Mr Prank's ice cream business and her own job, Beatrice ropes the gang into making a TV advert. Barney composes the musical jingle, Beatrice operates the camera and Keith is lined up to edit.\n\nThe team looks certain to succeed, until Nev makes a blundering error...",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/1/26/w780.jpg",
-        "moviedb_id": 529863
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:1",
         "title": "Gnome Laughing Matter",
+        "released": "2008-12-01",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2008-12-01T00:00:00.000Z",
         "overview": "Aunt Barbara's new gnome turns out to be more than just an ornament: it's a spy.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/1/w780.jpg",
-        "moviedb_id": 529878
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:2",
         "title": "Day of the Terrific",
+        "released": "2008-12-02",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2008-12-02T00:00:00.000Z",
         "overview": "Barney buys Nev a plant which he feeds excessively. The plant threatens to eat them!",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/2/w780.jpg",
-        "moviedb_id": 529879
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:3",
         "title": "It's Cow or Never",
+        "released": "2008-12-03",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2008-12-03T00:00:00.000Z",
         "overview": "Mr Prank buys a cow to give him the freshest milk for his ice cream.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/3/w780.jpg",
-        "moviedb_id": 529877
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:4",
         "title": "Hypnotwits",
+        "released": "2008-12-04",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2008-12-04T00:00:00.000Z",
         "overview": "Nev uses his hypnotism skills when he is accused of stealing Mr Prank's brand new mobile.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/4/w780.jpg",
-        "moviedb_id": 529881
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:5",
         "title": "Curse of the Werebear",
+        "released": "2008-12-05",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2008-12-05T00:00:00.000Z",
         "overview": "Crazy Keith the koala is cursed to turn into a hairy, scary, shoe-eating monster.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/5/w780.jpg",
-        "moviedb_id": 529880
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:6",
         "title": "Around the Flat in Eighty Days",
+        "released": "2008-12-08",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2008-12-08T00:00:00.000Z",
         "overview": "Barney goes to Egypt and Prank moves in to look after Nev.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/6/w780.jpg",
-        "moviedb_id": 529883
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:7",
         "title": "Operation Nev",
+        "released": "2008-12-09",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2008-12-09T00:00:00.000Z",
         "overview": "Nev accidentally hurts Prank and faces paying the medical bill.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/7/w780.jpg",
-        "moviedb_id": 529882
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:8",
         "title": "Teething Trouble",
+        "released": "2008-12-10",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2008-12-10T00:00:00.000Z",
         "overview": "Neville grows his first tooth and panics when it looks like a scary fang.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/8/w780.jpg",
-        "moviedb_id": 529885
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:9",
         "title": "Everyone Loves Chops",
+        "released": "2008-12-11",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2008-12-11T00:00:00.000Z",
         "overview": "Chops, the dog who lives in Aunt Barbara's handbag, emerges as the world's cutest pooch.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/9/w780.jpg",
-        "moviedb_id": 529884
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:10",
         "title": "The Perfect Ice-Cream Flavour",
+        "released": "2008-12-12",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2008-12-12T00:00:00.000Z",
         "overview": "Mr Prank experiments with unusual ingredients for his new ice-cream flavour.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/10/w780.jpg",
-        "moviedb_id": 529887
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:11",
         "title": "Shaken And Stirred",
+        "released": "2008-12-15",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2008-12-15T00:00:00.000Z",
         "overview": "Aunt Barbara's smoothie party is a disaster thanks to Angry Pants and Nev.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/11/w780.jpg",
-        "moviedb_id": 529886
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:12",
         "title": "Postman Nev",
+        "released": "2008-12-16",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2008-12-16T00:00:00.000Z",
         "overview": "Postie sprains her ankle, so Nev takes over her rounds - wearing the wrong glasses!",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/12/w780.jpg",
-        "moviedb_id": 529888
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:13",
         "title": "Did Dib Nev",
+        "released": "2008-12-17",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2008-12-17T00:00:00.000Z",
         "overview": "Barney and Nev's camping trip is put on hold, so Nev decides to camp alone at home.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/13/w780.jpg",
-        "moviedb_id": 529889
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:14",
         "title": "NevQuest",
+        "released": "2008-12-18",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2008-12-18T00:00:00.000Z",
         "overview": "Nev and Crazy Keith are on a quest to free the magical, wintry land of Nevia.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/14/w780.jpg",
-        "moviedb_id": 529890
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:15",
         "title": "Back in the Day",
+        "released": "2008-12-19",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2008-12-19T00:00:00.000Z",
         "overview": "A freak turn of events transports Nev back to Victorian times. Can he escape Angry Pants?",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/15/w780.jpg",
-        "moviedb_id": 529892
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:16",
         "title": "Frog Prince",
+        "released": "2009-01-05",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2009-01-05T00:00:00.000Z",
         "overview": "Barney eats Crazy Keith's spaghetti bolognese and promptly turns into a frog.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/16/w780.jpg",
-        "moviedb_id": 529891
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:17",
         "title": "Arty Time",
+        "released": "2009-01-06",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2009-01-06T00:00:00.000Z",
         "overview": "Prank enters an art competition, but Nev's painting is accidentally entered too.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/17/w780.jpg",
-        "moviedb_id": 529893
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:18",
         "title": "Out of Control",
+        "released": "2009-01-07",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2009-01-07T00:00:00.000Z",
         "overview": "Nev borrows Aunt Barbara's old TV, but does not bargain on it having special powers.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/18/w780.jpg",
-        "moviedb_id": 529895
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:19",
         "title": "Invisible Nev",
+        "released": "2009-12-08",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2009-12-08T00:00:00.000Z",
         "overview": "Barney's rent money goes missing and he is threatened with eviction, only Nev can help.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/19/w780.jpg",
-        "moviedb_id": 529894
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:20",
         "title": "A Star Is Born",
+        "released": "2009-01-09",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2009-12-08T00:00:01.000Z",
         "overview": "Nev and Crazy Keith become an instant internet hit after composing the Jibadeah Rap.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/20/w780.jpg",
-        "moviedb_id": 529897
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:21",
         "title": "Love Potion",
+        "released": "2009-01-12",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2009-12-08T00:00:02.000Z",
         "overview": "Prank accidentally drinks love potion and falls in love with his arch nemesis, Nev.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/21/w780.jpg",
-        "moviedb_id": 529896
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:22",
         "title": "Jamageddon",
+        "released": "2009-01-13",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2009-12-08T00:00:03.000Z",
         "overview": "Aunt Barbara tasks Melanie, her niece, with making jam, with disastrous consequences.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/22/w780.jpg",
-        "moviedb_id": 529899
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:23",
         "title": "Cavebear",
+        "released": "2009-01-14",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2009-12-08T00:00:04.000Z",
         "overview": "Nev and Keith discover a 'prehysterical' blue bearasaurus, frozen in time.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/23/w780.jpg",
-        "moviedb_id": 529898
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:24",
         "title": "Freaky Fur Day",
+        "released": "2009-01-15",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2009-12-08T00:00:05.000Z",
         "overview": "Nev and Mr Prank are swallowed up by a beanbag and emerge with their bodies swapped over.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/24/w780.jpg",
-        "moviedb_id": 529900
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:25",
         "title": "Wedding Belles",
+        "released": "2009-01-16",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2009-12-08T00:00:06.000Z",
         "overview": "Postie declares her lottery win, and greedy Angry Pants asks her to marry him.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/25/w780.jpg",
-        "moviedb_id": 529902
+        "runtime": 23
       },
       {
         "id": "tt1179798:2:26",
         "title": "Bird Brain",
+        "released": "2009-03-10",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2009-12-08T00:00:07.000Z",
         "overview": "A special episode celebrating Red Nose Day with a guest appearance from Jason Donovan.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/2/26/w780.jpg",
-        "moviedb_id": 529901
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:1",
         "title": "Robopostie Rampage",
+        "released": "2009-12-07",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2009-12-08T00:00:08.000Z",
         "overview": "Postie loses her job and is replaced by a robot who causes havoc in the block.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/1/w780.jpg",
-        "moviedb_id": 529864
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:2",
         "title": "Nev in the Hood",
+        "released": "2009-12-08",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2009-12-08T00:00:09.000Z",
         "overview": "When Nev is ill, Keith writes him a story in which Nev becomes Robin of Bearwood Forest.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/2/w780.jpg",
-        "moviedb_id": 529865
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:3",
         "title": "Sock Mess Monster",
+        "released": "2009-12-09",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2009-12-09T00:00:00.000Z",
         "overview": "Barney's laundry transforms into a sock monster determined to hunt down anything smelly.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/3/w780.jpg",
-        "moviedb_id": 529866
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:4",
         "title": "Crazy Keith: Extreme Koala",
+        "released": "2009-12-10",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2009-12-10T00:00:00.000Z",
         "overview": "Barney's cousin Melanie pops by to show off Clooney, the adorable school guinea pig.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/4/w780.jpg",
-        "moviedb_id": 529867
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:5",
         "title": "A Bear's Tale",
+        "released": "2009-12-11",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2009-12-11T00:00:00.000Z",
         "overview": "Mr Prank has come last in The Historical Caretaking Re-enactment Society Games - again!",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/5/w780.jpg",
-        "moviedb_id": 529868
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:6",
         "title": "Two Bears and a Baby",
+        "released": "2009-12-14",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2009-12-14T00:00:00.000Z",
         "overview": "Prank's mission to regain his youthfulness goes wrong and he turns into a screaming baby.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/6/w780.jpg",
-        "moviedb_id": 529869
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:7",
         "title": "Mr Scary Head",
+        "released": "2009-12-15",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2009-12-15T00:00:00.000Z",
         "overview": "Nev and Crazy Keith attempt to spook Barney's cousin Melanie with a scary mask.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/7/w780.jpg",
-        "moviedb_id": 529870
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:8",
         "title": "Radio Doris",
+        "released": "2009-12-16",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2009-12-16T00:00:00.000Z",
         "overview": "Everyone is moving to the beat of Radio Doris, thanks to DJ Crazy Keith.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/8/w780.jpg",
-        "moviedb_id": 529871
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:9",
         "title": "Nev Through the Looking Glass",
+        "released": "2009-12-17",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2009-12-17T00:00:00.000Z",
         "overview": "Nev and Crazy Keith find a magic mirror and end up in a topsy turvy world.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/9/w780.jpg",
-        "moviedb_id": 529873
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:10",
         "title": "Cousin Dev",
+        "released": "2009-12-18",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2009-12-18T00:00:00.000Z",
         "overview": "Dev, a blue bear who looks remarkably like Nev, arrives claiming to be his cousin.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/10/w780.jpg",
-        "moviedb_id": 529872
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:11",
         "title": "The Strange Case of Mr Prank",
+        "released": "2009-12-21",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2009-12-21T00:00:00.000Z",
         "overview": "Mr Prank's body is taken over by an evil scientist on a mission to rule the world.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/11/w780.jpg",
-        "moviedb_id": 529874
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:12",
         "title": "Take Me To Your Ice Cream",
+        "released": "2009-12-22",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2009-12-22T00:00:00.000Z",
         "overview": "A meteor crashes through the ceiling of Barney's flat and lands in his living room.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/12/w780.jpg",
-        "moviedb_id": 529876
+        "runtime": 23
       },
       {
         "id": "tt1179798:3:13",
         "title": "The Legend of Angry Pants' Gold",
+        "released": "2009-12-23",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2009-12-23T00:00:00.000Z",
         "overview": "Mr Prank announces that he is going to retire from caretaking and travel the world.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/3/13/w780.jpg",
-        "moviedb_id": 529875
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:1",
         "title": "Hero to Zero",
+        "released": "2010-10-06",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2010-10-06T00:00:00.000Z",
         "overview": "Crazy Keith tries out a new invention which gives Nev and Keith superhero powers.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/1/w780.jpg",
-        "moviedb_id": 529903
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:2",
         "title": "Yummy Mummy",
+        "released": "2010-10-13",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2010-10-13T00:00:00.000Z",
         "overview": "Love is in the air when an Egyptian mummy comes to life and claps eyes on Aunt Barbara.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/2/w780.jpg",
-        "moviedb_id": 529904
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:3",
         "title": "School's In",
+        "released": "2010-10-20",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2010-10-20T00:00:00.000Z",
         "overview": "Aunt Barbara sets up a classroom in Barney's flat and everyone must attend.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/3/w780.jpg",
-        "moviedb_id": 529905
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:4",
         "title": "Nev the Bear Wizard",
+        "released": "2010-10-27",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2010-10-27T00:00:00.000Z",
         "overview": "Nev wakes in the middle of the night to discover a tiny new door in the bedroom wall.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/4/w780.jpg",
-        "moviedb_id": 529907
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:5",
         "title": "Big Dog Little Pants",
+        "released": "2010-11-03",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2010-11-03T00:00:00.000Z",
         "overview": "An accident occurs and growing powder spills all over Barney's flat.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/5/w780.jpg",
-        "moviedb_id": 529906
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:6",
         "title": "King of the Swingers",
+        "released": "2010-11-10",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2010-11-10T00:00:00.000Z",
         "overview": "Barney gives Nev a set of mini golf clubs and asks Mr Prank to teach Nev how to use them.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/6/w780.jpg",
-        "moviedb_id": 529908
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:7",
         "title": "Pimples",
+        "released": "2010-11-17",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2010-11-17T00:00:00.000Z",
         "overview": "When Cousin Melanie sees Barney's new electric skateboard she is green with envy.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/7/w780.jpg",
-        "moviedb_id": 529910
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:8",
         "title": "Sing a Song of Secrets",
+        "released": "2010-11-24",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2010-11-24T00:00:00.000Z",
         "overview": "Barney discovers an old musical box belonging to Uncle Rupert.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/8/w780.jpg",
-        "moviedb_id": 529909
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:9",
         "title": "Wibbles",
+        "released": "2010-12-01",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "2010-12-01T00:00:00.000Z",
         "overview": "The whole of Barney's flat is taken over with wibbles, and they are hungry.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/9/w780.jpg",
-        "moviedb_id": 529911
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:10",
         "title": "Mission Impawsable",
+        "released": "2010-12-08",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "2010-12-08T00:00:00.000Z",
         "overview": "Nev and Keith set out on a mission to rescue Postie and Aunt Barbara.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/10/w780.jpg",
-        "moviedb_id": 529912
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:11",
         "title": "Alice in Nevvieland",
+        "released": "2010-12-15",
         "season": 4,
         "episode": 11,
-        "number": 11,
-        "released": "2010-12-15T00:00:00.000Z",
         "overview": "In her absence, Aunt Barbara arranges for her sister, Alice, to check on Prank all day.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/11/w780.jpg",
-        "moviedb_id": 529913
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:12",
         "title": "Doris of Doom",
+        "released": "2010-12-20",
         "season": 4,
         "episode": 12,
-        "number": 12,
-        "released": "2010-12-20T00:00:00.000Z",
         "overview": "Crazy Keith's beloved Doris is captured by the caretaker and given to Bandit the cat.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/12/w780.jpg",
-        "moviedb_id": 529914
+        "runtime": 23
       },
       {
         "id": "tt1179798:4:13",
         "title": "Caught on Camera",
+        "released": "2010-12-21",
         "season": 4,
         "episode": 13,
-        "number": 13,
-        "released": "2010-12-21T00:00:00.000Z",
         "overview": "Prank comes up with a wicked plan to rid the flat of Nev and Barney for good.",
-        "thumbnail": "https://episodes.metahub.space/tt1179798/4/13/w780.jpg",
-        "moviedb_id": 529915
+        "runtime": 23
       }
     ]
   }

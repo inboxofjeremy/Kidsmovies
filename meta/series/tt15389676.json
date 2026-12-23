@@ -17,226 +17,446 @@
     "imdb": "tt15389676",
     "tmdb_id": "133106",
     "tvdb_id": "409758",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2021-09-23",
+        "episode_count": 10,
+        "poster_path": "/waiOdWWnjM07iYUxxY9kP4lzj5r.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Season two takes Wolfboy to a new realm underneath the Everything Factory where Nyx attempts to lure him to the dark side. With his Spryte friends and new allies, Wolfboy engages in a quest to unite the forces of creation and destruction, and realizes that being different is what makes him special – and ultimately, it’s the oddballs and dreamers who change the world.",
+        "air_date": "2022-09-29",
+        "episode_count": 10,
+        "poster_path": "/gdEXA8G4Bynu4vCzMkqwudGglMe.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3202110,
+        "name": "Wolfboy Finds Adventure",
+        "overview": "Wolfboy spies curious-looking creatures at his new boarding school and follows them down a glowing portal.",
+        "air_date": "2021-09-23",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/nw4aeldO2bL7qEiAMH2b0OgWfhG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3202120,
+        "name": "Wolfboy Gets a Bed / Wolfboy Makes a Blunder",
+        "overview": "Sprytes from the rival dorm challenge Wolfboy to complete the risky star trial. Wolfboy creates a peculiar little friend.",
+        "air_date": "2021-09-23",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": "/zIYuqtr28189vHBp9VsY3mkRzku.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3202122,
+        "name": "There's Trouble in the Wood / Sprout Makes the Team",
+        "overview": "Wolfboy, Xandra, and Sprout volunteer to care for sick trees. A spryte game between dorms brings out Xandra's competitive side.",
+        "air_date": "2021-09-23",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/5fr9CZxiobyLlHulxPw3OelPUQQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3202124,
+        "name": "Losing Track of Time / Chaos Comes to Class",
+        "overview": "The gang goes on a time-traveling adventure to undo Wolfboy's mistake. A disarray attack unleashes something remarkable in Wolfboy.",
+        "air_date": "2021-09-23",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 26,
+        "still_path": "/r2z2VPd2mft4M4e6HGmx9nvyFui.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3202126,
+        "name": "Wolfboy Finds a Memory",
+        "overview": "Wolfboy, Xandra, and Sprout sneak into the Memory Maze to find out why Luxcraft’s pendant is so familiar to Wolfboy.",
+        "air_date": "2021-09-23",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 26,
+        "still_path": "/liMYr5l6IfBPlzYX9jXV2J81Wz4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3202127,
+        "name": "Wolfboy Goes Home / Wolfboy Makes a Snowflake",
+        "overview": "Xandra and Sprout join Wolfboy on his trip home to see his mother. Wolfboy helps Blip find his confidence.",
+        "air_date": "2021-09-23",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": "/c8k5HHkdPpiw7wL0dVMPedInFhE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3238079,
+        "name": "Grandmother Tells a Story / Grandmother Loses Her Crown",
+        "overview": "Wolfboy visits Xandra and Sprout's home to celebrate Elderspryte Day. Grandmother Figwort's beloved crown is stolen.",
+        "air_date": "2021-09-23",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 26,
+        "still_path": "/gYdbChgPwCC98UaPpnYHrLSnVen.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3238083,
+        "name": "Nobody Started It! / Wolfboy Begins His Training",
+        "overview": "Dorm rivalry reaches peak silliness with an all-out prank war. Luxcraft begins training Wolfboy to harness his powers.",
+        "air_date": "2021-09-23",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": "/sVBWeoN35mRvS2pWmSeuYLxTq0N.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3238085,
+        "name": "We Laugh and Cry / We Don't Know Who to Trust",
+        "overview": "Wolfboy's secret training leaves him no time to focus on the Laugh Lab assignment. Wolfboy tells his friends the truth about everything.",
+        "air_date": "2021-09-23",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 26,
+        "still_path": "/4D6wEBSwOL3yOwMxEu09Iyhqi0T.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3238088,
+        "name": "Wolfboy Follows His Dreams",
+        "overview": "An intense dream causes Wolfboy to sleepwalk toward a forbidden area, so the gang heads to the Dream Lab for help.",
+        "air_date": "2021-09-23",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 25,
+        "still_path": "/A5DzrLYPqC1kKqacum6xUrDUyjk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3919738,
+        "name": "Wolfboy Takes a Ride / Wolfboy Talks with Nyx",
+        "overview": "Wolfboy steps through the infamous \"passage\" and finds himself in the Disarray Realm. Wolfboy finally meets Nyx, and she's not what he imagined.",
+        "air_date": "2022-09-29",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 26,
+        "still_path": "/7EzsGtCDufFUtbyynNBLJqsnocS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982235,
+        "name": "Nyx Answers a Question / Wolfboy and Seth Escape",
+        "overview": "While honing his destruction powers, Wolfboy meets a young disarray named Seth. Startling discoveries are made during a daring getaway.",
+        "air_date": "2022-09-29",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 26,
+        "still_path": "/melHKj3uhZV2RU54LTP1EOZmGOT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982237,
+        "name": "A Dinosaur Comes for Tea / Things Seem Unsound",
+        "overview": "Xandra and Sprout have a difficult time warming up to Seth. The value of Seth's skills come to light after a disarray incident in the Sound Lab.",
+        "air_date": "2022-09-29",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 26,
+        "still_path": "/zNSmxANd9iicC0rWlHFrKFaVwq3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982239,
+        "name": "The Color Fades / Wolfboy Frolics with the Enemy",
+        "overview": "Vibrant flowers on the surface come under attack from the disarrays. Xandra's favorite comic series reveals clues to Wolfboy's prophecy.",
+        "air_date": "2022-09-29",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 26,
+        "still_path": "/oCtbnItWZGHoOCzuSIwXxWsziKp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982241,
+        "name": "The Bubble Is Popped / Xandra Finds a Memory",
+        "overview": "The sprytes celebrate their most beloved holiday: Bubble Day! Xandra finds the strength to watch the one memory of her parents she has yet to see.",
+        "air_date": "2022-09-29",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 26,
+        "still_path": "/26V4xOj1vlaMpreTEMouHqUlUGn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982597,
+        "name": "Wolfboy Takes the Plunge / The Stars Are Restored",
+        "overview": "Luxcraft's decision leaves Wolfboy feeling even more unsure about who to trust. The gang makes a shocking discovery in Luxcraft's office.",
+        "air_date": "2022-09-29",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 26,
+        "still_path": "/lAitePVhpQMkye5KFUGoAgOqAbf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982601,
+        "name": "We Search Above / We Search Below",
+        "overview": "The gang sets off on a quest, but Sprout stays behind to help a critter in need. Seth realizes her true potential after meeting the Mountain Ancient.",
+        "air_date": "2022-09-29",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 26,
+        "still_path": "/kiHIcrCEgvzKeGiWjjMWYD4Je6Z.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982603,
+        "name": "We Search for Balance / We Search for Change",
+        "overview": "Wolfboy and the gang must help the Water Ancients resolve an old feud. In the Forest Zone, the gang meets a very demanding Ancient.",
+        "air_date": "2022-09-29",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 26,
+        "still_path": "/b7coaejUj73LFxElgGSxwwieAFk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982608,
+        "name": "Wolfboy's Heart to Heart / The World's in Disarray",
+        "overview": "A frustrated Wolfboy feels overwhelmed by the pressures of being a hero. Newfound clarity guides Wolfboy to meet with Nyx and the Elders.",
+        "air_date": "2022-09-29",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": "/ozqxnuI5cwFCVepwKfbfhsgBWWJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982610,
+        "name": "Something Quite Unexpected Happens",
+        "overview": "Nyx puts Wolfboy in a difficult position, forcing him to choose between his friends and the fate of the world.",
+        "air_date": "2022-09-29",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 27,
+        "still_path": "/pc9XluB6YoChcHW9ORyFkZ32tVr.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt15389676:1:1",
         "title": "Wolfboy Finds Adventure",
+        "released": "2021-09-23",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-09-23T00:00:00.000Z",
         "overview": "Wolfboy spies curious-looking creatures at his new boarding school and follows them down a glowing portal.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/1/1/w780.jpg",
-        "moviedb_id": 3202110
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nw4aeldO2bL7qEiAMH2b0OgWfhG.jpg",
+        "runtime": 24
       },
       {
         "id": "tt15389676:1:2",
         "title": "Wolfboy Gets a Bed / Wolfboy Makes a Blunder",
+        "released": "2021-09-23",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-09-23T00:00:01.000Z",
         "overview": "Sprytes from the rival dorm challenge Wolfboy to complete the risky star trial. Wolfboy creates a peculiar little friend.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/1/2/w780.jpg",
-        "moviedb_id": 3202120
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zIYuqtr28189vHBp9VsY3mkRzku.jpg",
+        "runtime": 25
       },
       {
         "id": "tt15389676:1:3",
         "title": "There's Trouble in the Wood / Sprout Makes the Team",
+        "released": "2021-09-23",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2021-09-23T00:00:02.000Z",
         "overview": "Wolfboy, Xandra, and Sprout volunteer to care for sick trees. A spryte game between dorms brings out Xandra's competitive side.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/1/3/w780.jpg",
-        "moviedb_id": 3202122
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5fr9CZxiobyLlHulxPw3OelPUQQ.jpg",
+        "runtime": 24
       },
       {
         "id": "tt15389676:1:4",
         "title": "Losing Track of Time / Chaos Comes to Class",
+        "released": "2021-09-23",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2021-09-23T00:00:03.000Z",
         "overview": "The gang goes on a time-traveling adventure to undo Wolfboy's mistake. A disarray attack unleashes something remarkable in Wolfboy.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/1/4/w780.jpg",
-        "moviedb_id": 3202124
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r2z2VPd2mft4M4e6HGmx9nvyFui.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:1:5",
         "title": "Wolfboy Finds a Memory",
+        "released": "2021-09-23",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2021-09-23T00:00:04.000Z",
         "overview": "Wolfboy, Xandra, and Sprout sneak into the Memory Maze to find out why Luxcraft’s pendant is so familiar to Wolfboy.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/1/5/w780.jpg",
-        "moviedb_id": 3202126
+        "thumbnail": "https://image.tmdb.org/t/p/w500/liMYr5l6IfBPlzYX9jXV2J81Wz4.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:1:6",
         "title": "Wolfboy Goes Home / Wolfboy Makes a Snowflake",
+        "released": "2021-09-23",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2021-09-23T00:00:05.000Z",
         "overview": "Xandra and Sprout join Wolfboy on his trip home to see his mother. Wolfboy helps Blip find his confidence.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/1/6/w780.jpg",
-        "moviedb_id": 3202127
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c8k5HHkdPpiw7wL0dVMPedInFhE.jpg",
+        "runtime": 25
       },
       {
         "id": "tt15389676:1:7",
         "title": "Grandmother Tells a Story / Grandmother Loses Her Crown",
+        "released": "2021-09-23",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2021-09-23T00:00:06.000Z",
         "overview": "Wolfboy visits Xandra and Sprout's home to celebrate Elderspryte Day. Grandmother Figwort's beloved crown is stolen.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/1/7/w780.jpg",
-        "moviedb_id": 3238079
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gYdbChgPwCC98UaPpnYHrLSnVen.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:1:8",
         "title": "Nobody Started It! / Wolfboy Begins His Training",
+        "released": "2021-09-23",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2021-09-23T00:00:07.000Z",
         "overview": "Dorm rivalry reaches peak silliness with an all-out prank war. Luxcraft begins training Wolfboy to harness his powers.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/1/8/w780.jpg",
-        "moviedb_id": 3238083
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sVBWeoN35mRvS2pWmSeuYLxTq0N.jpg",
+        "runtime": 24
       },
       {
         "id": "tt15389676:1:9",
         "title": "We Laugh and Cry / We Don't Know Who to Trust",
+        "released": "2021-09-23",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2021-09-23T00:00:08.000Z",
         "overview": "Wolfboy's secret training leaves him no time to focus on the Laugh Lab assignment. Wolfboy tells his friends the truth about everything.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/1/9/w780.jpg",
-        "moviedb_id": 3238085
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4D6wEBSwOL3yOwMxEu09Iyhqi0T.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:1:10",
         "title": "Wolfboy Follows His Dreams",
+        "released": "2021-09-23",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2021-09-23T00:00:09.000Z",
         "overview": "An intense dream causes Wolfboy to sleepwalk toward a forbidden area, so the gang heads to the Dream Lab for help.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/1/10/w780.jpg",
-        "moviedb_id": 3238088
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A5DzrLYPqC1kKqacum6xUrDUyjk.jpg",
+        "runtime": 25
       },
       {
         "id": "tt15389676:2:1",
         "title": "Wolfboy Takes a Ride / Wolfboy Talks with Nyx",
+        "released": "2022-09-29",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-09-29T00:00:00.000Z",
         "overview": "Wolfboy steps through the infamous \"passage\" and finds himself in the Disarray Realm. Wolfboy finally meets Nyx, and she's not what he imagined.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/2/1/w780.jpg",
-        "moviedb_id": 3919738
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7EzsGtCDufFUtbyynNBLJqsnocS.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:2:2",
         "title": "Nyx Answers a Question / Wolfboy and Seth Escape",
+        "released": "2022-09-29",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-09-29T00:00:01.000Z",
         "overview": "While honing his destruction powers, Wolfboy meets a young disarray named Seth. Startling discoveries are made during a daring getaway.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/2/2/w780.jpg",
-        "moviedb_id": 3982235
+        "thumbnail": "https://image.tmdb.org/t/p/w500/melHKj3uhZV2RU54LTP1EOZmGOT.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:2:3",
         "title": "A Dinosaur Comes for Tea / Things Seem Unsound",
+        "released": "2022-09-29",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-09-29T00:00:02.000Z",
         "overview": "Xandra and Sprout have a difficult time warming up to Seth. The value of Seth's skills come to light after a disarray incident in the Sound Lab.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/2/3/w780.jpg",
-        "moviedb_id": 3982237
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zNSmxANd9iicC0rWlHFrKFaVwq3.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:2:4",
         "title": "The Color Fades / Wolfboy Frolics with the Enemy",
+        "released": "2022-09-29",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-09-29T00:00:03.000Z",
         "overview": "Vibrant flowers on the surface come under attack from the disarrays. Xandra's favorite comic series reveals clues to Wolfboy's prophecy.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/2/4/w780.jpg",
-        "moviedb_id": 3982239
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oCtbnItWZGHoOCzuSIwXxWsziKp.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:2:5",
         "title": "The Bubble Is Popped / Xandra Finds a Memory",
+        "released": "2022-09-29",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-09-29T00:00:04.000Z",
         "overview": "The sprytes celebrate their most beloved holiday: Bubble Day! Xandra finds the strength to watch the one memory of her parents she has yet to see.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/2/5/w780.jpg",
-        "moviedb_id": 3982241
+        "thumbnail": "https://image.tmdb.org/t/p/w500/26V4xOj1vlaMpreTEMouHqUlUGn.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:2:6",
         "title": "Wolfboy Takes the Plunge / The Stars Are Restored",
+        "released": "2022-09-29",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-09-29T00:00:05.000Z",
         "overview": "Luxcraft's decision leaves Wolfboy feeling even more unsure about who to trust. The gang makes a shocking discovery in Luxcraft's office.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/2/6/w780.jpg",
-        "moviedb_id": 3982597
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lAitePVhpQMkye5KFUGoAgOqAbf.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:2:7",
         "title": "We Search Above / We Search Below",
+        "released": "2022-09-29",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-09-29T00:00:06.000Z",
         "overview": "The gang sets off on a quest, but Sprout stays behind to help a critter in need. Seth realizes her true potential after meeting the Mountain Ancient.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/2/7/w780.jpg",
-        "moviedb_id": 3982601
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kiHIcrCEgvzKeGiWjjMWYD4Je6Z.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:2:8",
         "title": "We Search for Balance / We Search for Change",
+        "released": "2022-09-29",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2022-09-29T00:00:07.000Z",
         "overview": "Wolfboy and the gang must help the Water Ancients resolve an old feud. In the Forest Zone, the gang meets a very demanding Ancient.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/2/8/w780.jpg",
-        "moviedb_id": 3982603
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b7coaejUj73LFxElgGSxwwieAFk.jpg",
+        "runtime": 26
       },
       {
         "id": "tt15389676:2:9",
         "title": "Wolfboy's Heart to Heart / The World's in Disarray",
+        "released": "2022-09-29",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2022-09-29T00:00:08.000Z",
         "overview": "A frustrated Wolfboy feels overwhelmed by the pressures of being a hero. Newfound clarity guides Wolfboy to meet with Nyx and the Elders.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/2/9/w780.jpg",
-        "moviedb_id": 3982608
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ozqxnuI5cwFCVepwKfbfhsgBWWJ.jpg",
+        "runtime": 24
       },
       {
         "id": "tt15389676:2:10",
         "title": "Something Quite Unexpected Happens",
+        "released": "2022-09-29",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2022-09-29T00:00:09.000Z",
         "overview": "Nyx puts Wolfboy in a difficult position, forcing him to choose between his friends and the fate of the world.",
-        "thumbnail": "https://episodes.metahub.space/tt15389676/2/10/w780.jpg",
-        "moviedb_id": 3982610
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pc9XluB6YoChcHW9ORyFkZ32tVr.jpg",
+        "runtime": 27
       }
     ]
   }

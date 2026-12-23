@@ -17,127 +17,239 @@
     "imdb": "tt10219416",
     "tmdb_id": "101097",
     "tvdb_id": "367529",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-03-27",
+        "episode_count": 11,
+        "poster_path": "/aNKDOWgFfKYyKO3TudHnzYb6Isx.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2203256,
+        "name": "Bibbidi Bobbidi Bon Appetit",
+        "overview": "In this “Cinderella” inspired challenge, the first two families, the Merrill family and Robbins family, are asked to magically transform a classic comfort food in to a gourmet meal.",
+        "air_date": "2020-03-27",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": "/swhpr1UIXzgK9HfZutjbXUmrwmi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2210333,
+        "name": "Diagnosis: Delicious",
+        "overview": "In round two of “Be Our Chef,” two new families, the Wells and Platt families, are tasked with a “Big Hero 6” inspired challenge to make a dessert that is healthy and delicious. But before heading to the kitchen, the families visit the super-huggable Baymax at Epcot for inspiration. Both families are hoping for their first win. But who will crumble first?",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2219187,
+        "name": "Hidden Within",
+        "overview": "Returning to the kitchen for another round, the Merrill family battles newcomers, the Perez family, for a “Mulan” themed challenge. This round, the families must create a main dish. But similar to Mulan’s journey to find her inner hidden warrior, the teams must use an unexpected and hidden ingredient in their dish to collect the win.",
+        "air_date": "2020-04-10",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2232151,
+        "name": "Curiouser and Curiouser",
+        "overview": "The Perez family faces the Robbins family for an “Alice in Wonderland” challenge. After meeting with Alice and The Mad Hatter and eating a Cheshire Cat’s tail at Magic Kingdom Park they must use that inspiration to prepare their very own version of a bite-sized dessert.",
+        "air_date": "2020-04-17",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2336799,
+        "name": "Beyond the Reef",
+        "overview": "The Merrill and Wells families tackle the \"Moana\" land-and-sea challenge.",
+        "air_date": "2020-04-24",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2336800,
+        "name": "Slimy Yet Satisfying",
+        "overview": "DescriptionThe Perez and Platt families aim to rule the land in the \"Lion King\" challenge.",
+        "air_date": "2020-05-01",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2336801,
+        "name": "Anyone Can Cook",
+        "overview": "The Wells and Perez families re-imagine a family favorite in the \"Ratatouille\" challenge.",
+        "air_date": "2020-05-08",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2336802,
+        "name": "Worth Melting For",
+        "overview": "The Merrill and Platt families try to play it cool in the \"Frozen\" dessert challenge.",
+        "air_date": "2020-05-15",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2336803,
+        "name": "Tiana's Palace",
+        "overview": "The Wells and Robbins families jump right in on the \"Princess and the Frog\" challenge.",
+        "air_date": "2020-05-22",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2336804,
+        "name": "Woody's Lunchbox",
+        "overview": "The Platt and Robbins families are laser focused in the \"Toy Soldier\" challenge.",
+        "air_date": "2020-05-29",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2336805,
+        "name": "The Spectacular Finale",
+        "overview": "Two families face off a final rematch; one draws inspiration from \"Beauty and the Beast,\" while the other draws inspiration from \"Aladdin.\"",
+        "air_date": "2020-06-05",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10219416:1:1",
         "title": "Bibbidi Bobbidi Bon Appetit",
+        "released": "2020-03-27",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-03-27T00:00:00.000Z",
         "overview": "In this “Cinderella” inspired challenge, the first two families, the Merrill family and Robbins family, are asked to magically transform a classic comfort food in to a gourmet meal.",
-        "thumbnail": "https://episodes.metahub.space/tt10219416/1/1/w780.jpg",
-        "moviedb_id": 2203256
+        "thumbnail": "https://image.tmdb.org/t/p/w500/swhpr1UIXzgK9HfZutjbXUmrwmi.jpg",
+        "runtime": 25
       },
       {
         "id": "tt10219416:1:2",
         "title": "Diagnosis: Delicious",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-04-03T00:00:00.000Z",
         "overview": "In round two of “Be Our Chef,” two new families, the Wells and Platt families, are tasked with a “Big Hero 6” inspired challenge to make a dessert that is healthy and delicious. But before heading to the kitchen, the families visit the super-huggable Baymax at Epcot for inspiration. Both families are hoping for their first win. But who will crumble first?",
-        "thumbnail": "https://episodes.metahub.space/tt10219416/1/2/w780.jpg",
-        "moviedb_id": 2210333
+        "runtime": 25
       },
       {
         "id": "tt10219416:1:3",
         "title": "Hidden Within",
+        "released": "2020-04-10",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-04-10T00:00:00.000Z",
         "overview": "Returning to the kitchen for another round, the Merrill family battles newcomers, the Perez family, for a “Mulan” themed challenge. This round, the families must create a main dish. But similar to Mulan’s journey to find her inner hidden warrior, the teams must use an unexpected and hidden ingredient in their dish to collect the win.",
-        "thumbnail": "https://episodes.metahub.space/tt10219416/1/3/w780.jpg",
-        "moviedb_id": 2219187
+        "runtime": 25
       },
       {
         "id": "tt10219416:1:4",
         "title": "Curiouser and Curiouser",
+        "released": "2020-04-17",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-04-17T00:00:00.000Z",
         "overview": "The Perez family faces the Robbins family for an “Alice in Wonderland” challenge. After meeting with Alice and The Mad Hatter and eating a Cheshire Cat’s tail at Magic Kingdom Park they must use that inspiration to prepare their very own version of a bite-sized dessert.",
-        "thumbnail": "https://episodes.metahub.space/tt10219416/1/4/w780.jpg",
-        "moviedb_id": 2232151
+        "runtime": 25
       },
       {
         "id": "tt10219416:1:5",
         "title": "Beyond the Reef",
+        "released": "2020-04-24",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-04-24T00:00:00.000Z",
         "overview": "The Merrill and Wells families tackle the \"Moana\" land-and-sea challenge.",
-        "thumbnail": "https://episodes.metahub.space/tt10219416/1/5/w780.jpg",
-        "moviedb_id": 2336799
+        "runtime": 25
       },
       {
         "id": "tt10219416:1:6",
         "title": "Slimy Yet Satisfying",
+        "released": "2020-05-01",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-05-01T00:00:00.000Z",
         "overview": "DescriptionThe Perez and Platt families aim to rule the land in the \"Lion King\" challenge.",
-        "thumbnail": "https://episodes.metahub.space/tt10219416/1/6/w780.jpg",
-        "moviedb_id": 2336800
+        "runtime": 25
       },
       {
         "id": "tt10219416:1:7",
         "title": "Anyone Can Cook",
+        "released": "2020-05-08",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-05-08T00:00:00.000Z",
         "overview": "The Wells and Perez families re-imagine a family favorite in the \"Ratatouille\" challenge.",
-        "thumbnail": "https://episodes.metahub.space/tt10219416/1/7/w780.jpg",
-        "moviedb_id": 2336801
+        "runtime": 25
       },
       {
         "id": "tt10219416:1:8",
         "title": "Worth Melting For",
+        "released": "2020-05-15",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-05-15T00:00:00.000Z",
         "overview": "The Merrill and Platt families try to play it cool in the \"Frozen\" dessert challenge.",
-        "thumbnail": "https://episodes.metahub.space/tt10219416/1/8/w780.jpg",
-        "moviedb_id": 2336802
+        "runtime": 25
       },
       {
         "id": "tt10219416:1:9",
         "title": "Tiana's Palace",
+        "released": "2020-05-22",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2020-05-22T00:00:00.000Z",
         "overview": "The Wells and Robbins families jump right in on the \"Princess and the Frog\" challenge.",
-        "thumbnail": "https://episodes.metahub.space/tt10219416/1/9/w780.jpg",
-        "moviedb_id": 2336803
+        "runtime": 25
       },
       {
         "id": "tt10219416:1:10",
         "title": "Woody's Lunchbox",
+        "released": "2020-05-29",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2020-05-29T00:00:00.000Z",
         "overview": "The Platt and Robbins families are laser focused in the \"Toy Soldier\" challenge.",
-        "thumbnail": "https://episodes.metahub.space/tt10219416/1/10/w780.jpg",
-        "moviedb_id": 2336804
+        "runtime": 25
       },
       {
         "id": "tt10219416:1:11",
         "title": "The Spectacular Finale",
+        "released": "2020-06-05",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2020-06-05T00:00:00.000Z",
         "overview": "Two families face off a final rematch; one draws inspiration from \"Beauty and the Beast,\" while the other draws inspiration from \"Aladdin.\"",
-        "thumbnail": "https://episodes.metahub.space/tt10219416/1/11/w780.jpg",
-        "moviedb_id": 2336805
+        "runtime": 25
       }
     ]
   }

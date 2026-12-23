@@ -16,138 +16,246 @@
     "imdb": "tt0380941",
     "tmdb_id": "646",
     "tvdb_id": "260554",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1989-09-14",
+        "episode_count": 12,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 36353,
+        "name": "Tower of London",
+        "overview": "",
+        "air_date": "1989-09-14",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 36348,
+        "name": "Cookery Class",
+        "overview": "",
+        "air_date": "1989-09-21",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 36349,
+        "name": "Circus Lion",
+        "overview": "",
+        "air_date": "1989-09-28",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 36350,
+        "name": "Amusement Park",
+        "overview": "",
+        "air_date": "1989-10-05",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 36351,
+        "name": "Waxworks",
+        "overview": "",
+        "air_date": "1989-10-12",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 36352,
+        "name": "Pantomime",
+        "overview": "",
+        "air_date": "1989-10-19",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 36354,
+        "name": "Haunted House",
+        "overview": "",
+        "air_date": "1989-10-26",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 36355,
+        "name": "Silly Daydream",
+        "overview": "",
+        "air_date": "1989-11-02",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 36356,
+        "name": "Camping Holiday",
+        "overview": "",
+        "air_date": "1990-09-10",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 36357,
+        "name": "Treasure Hunt",
+        "overview": "",
+        "air_date": "1990-09-17",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 36358,
+        "name": "A Dickens of A Mess",
+        "overview": "",
+        "air_date": "1990-09-24",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 36347,
+        "name": "Dog Show",
+        "overview": "",
+        "air_date": "1990-10-01",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 10,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0380941:1:1",
         "title": "Tower of London",
+        "released": "1989-09-14",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1989-09-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/1/w780.jpg",
-        "moviedb_id": 36353
+        "runtime": 10
       },
       {
         "id": "tt0380941:1:2",
         "title": "Cookery Class",
+        "released": "1989-09-21",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1989-09-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/2/w780.jpg",
-        "moviedb_id": 36348
+        "runtime": 10
       },
       {
         "id": "tt0380941:1:3",
         "title": "Circus Lion",
+        "released": "1989-09-28",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1989-09-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/3/w780.jpg",
-        "moviedb_id": 36349
+        "runtime": 10
       },
       {
         "id": "tt0380941:1:4",
         "title": "Amusement Park",
+        "released": "1989-10-05",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1989-10-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/4/w780.jpg",
-        "moviedb_id": 36350
+        "runtime": 10
       },
       {
         "id": "tt0380941:1:5",
         "title": "Waxworks",
+        "released": "1989-10-12",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1989-10-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/5/w780.jpg",
-        "moviedb_id": 36351
+        "runtime": 10
       },
       {
         "id": "tt0380941:1:6",
         "title": "Pantomime",
+        "released": "1989-10-19",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1989-10-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/6/w780.jpg",
-        "moviedb_id": 36352
+        "runtime": 10
       },
       {
         "id": "tt0380941:1:7",
         "title": "Haunted House",
+        "released": "1989-10-26",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1989-10-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/7/w780.jpg",
-        "moviedb_id": 36354
+        "runtime": 10
       },
       {
         "id": "tt0380941:1:8",
         "title": "Silly Daydream",
+        "released": "1989-11-02",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1989-11-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/8/w780.jpg",
-        "moviedb_id": 36355
+        "runtime": 10
       },
       {
         "id": "tt0380941:1:9",
         "title": "Camping Holiday",
+        "released": "1990-09-10",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1990-09-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/9/w780.jpg",
-        "moviedb_id": 36356
+        "runtime": 10
       },
       {
         "id": "tt0380941:1:10",
         "title": "Treasure Hunt",
+        "released": "1990-09-17",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1990-09-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/10/w780.jpg",
-        "moviedb_id": 36357
+        "runtime": 10
       },
       {
         "id": "tt0380941:1:11",
         "title": "A Dickens of A Mess",
+        "released": "1990-09-24",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1990-09-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/11/w780.jpg",
-        "moviedb_id": 36358
+        "runtime": 10
       },
       {
         "id": "tt0380941:1:12",
         "title": "Dog Show",
+        "released": "1990-10-01",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1990-10-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0380941/1/12/w780.jpg",
-        "moviedb_id": 36347
+        "runtime": 10
       }
     ]
   }

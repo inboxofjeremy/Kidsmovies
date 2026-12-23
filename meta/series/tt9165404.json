@@ -20,622 +20,1196 @@
     "imdb": "tt9165404",
     "tmdb_id": "93310",
     "tvdb_id": "368927",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Happy-go-lucky chicken Archibald may not remember to do his chores, but he never forgets to have fun. After all, life's an adventure!",
+        "air_date": "2019-09-06",
+        "episode_count": 26,
+        "poster_path": "/pTWRVtOIyiAAUczIvCreqLSld5W.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Whether he's trapped in a mall, rescuing a rocking chair or planning a honeymoon, Archibald is always all-in — and never, ever bored.",
+        "air_date": "2020-03-20",
+        "episode_count": 26,
+        "poster_path": "/vE23bw0FrAVUosh9QEtvSnl262n.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2021-02-18",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2021-04-22",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2021-07-15",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 6,
+        "name": "Season 6",
+        "overview": "",
+        "air_date": "2021-10-14",
+        "episode_count": 1,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1920721,
+        "name": "Chicken at Sea",
+        "overview": "Archibald hits the high seas to help out endangered turtles.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1920724,
+        "name": "The Keymaster",
+        "overview": "It's Archibald to the rescue when the citizens of Crackridge report a series of thefts.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": "/9s5Ym62fBpQxtCHxhwOgkzI4DBi.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 1920727,
+        "name": "Best in Showbot",
+        "overview": "Archibald hides inside Loy's robot after accidentally breaking it.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1920729,
+        "name": "The Secret of Madame Baroness",
+        "overview": "A lost boomerang leads to a job working for a fancy singer.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1920731,
+        "name": "The Oath of the Compass",
+        "overview": "Archibald must think fast after forgetting to mail invites to his sister's party.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1920733,
+        "name": "Garbage Fruit",
+        "overview": "Archibald uses his other senses when he's temporarily unable to see.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": "/Kxa7B2Rzw6rgMIb3K3hAv3KrsS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1933854,
+        "name": "Glide & Gobble",
+        "overview": "Stranded in a canyon, Archibald and his siblings search for a way out.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1933855,
+        "name": "Wheelie, No Hands",
+        "overview": "When it comes to bike riding, Archibald has serious skills. Who knew?",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 12,
+        "still_path": "/8MciAR3z2raJnHZ6VaLOXoED5F1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1933856,
+        "name": "The Missing Piece",
+        "overview": "Archibald goes on a scavenger hunt for a missing puzzle piece.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1933857,
+        "name": "The Scotchman",
+        "overview": "Archibald marches to a creepy house to deliver a package.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": "/6Ofb9FRoi6DDe3oqn9V0lnODIvI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1933858,
+        "name": "Mountain Mayhem",
+        "overview": "After winning a citizen swap contest, Archibald moves to a mountain town for a week.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 12,
+        "still_path": "/vgvZDpr5sk9PoEnH8kZ0ue92XNS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1933859,
+        "name": "The Gator Spinner Max",
+        "overview": "Archibald finds a practical use for his pal's wacky invention.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1933860,
+        "name": "Dino-Can-Do",
+        "overview": "Crackridge's new resident dinosaur has a hard time fitting in.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315636,
+        "name": "The Big Bad Bug",
+        "overview": "Archibald and a new friend attempt to conquer their fear of the basement.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315637,
+        "name": "Stuck in Skates",
+        "overview": "After ice skating with his pen pal, Archibald can't remove his too-tight skates.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 12,
+        "still_path": "/htdGBVLSiycJDmVwmIcxUAFdv3l.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315638,
+        "name": "Lawn Circles",
+        "overview": "Crackridge has crop circles. Could aliens really be responsible?",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315639,
+        "name": "Lights, Camera, Crackridge!",
+        "overview": "Archibald scores a job as a movie star's stunt double.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 12,
+        "still_path": "/exurbIzLVF6x8EBKWyA19RojFmB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315640,
+        "name": "Karaoke Dokey",
+        "overview": "Loy starts to lose it after getting a disappointing score on Archibald's karaoke video game.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315641,
+        "name": "The Enchanted Mansion",
+        "overview": "While serving as Finly's magical assistant, Archibald gets lost in a spooky mansion.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315642,
+        "name": "The Shell Game",
+        "overview": "Archibald helps a grumpy hermit crab find a new shell.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 12,
+        "still_path": "/7wWQJ3IxhQrFjya14rS7usIRkQi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315643,
+        "name": "Strutter Sitting",
+        "overview": "The Strutter siblings hold a yard sale and babysit at the same time.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315644,
+        "name": "Corny-O Chaos",
+        "overview": "Archibald races for a big prize: a lifetime supply of his favorite cereal.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315645,
+        "name": "The Chicken Has Landed",
+        "overview": "Archibald takes an unexpected trip to outer space.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 12,
+        "still_path": "/jb37qe35EpEXTicWXOWdT816nfv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315646,
+        "name": "The Night of the Nibbler",
+        "overview": "When a yummy recipe goes missing, Archibald P.I. sets out to crack the case.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315647,
+        "name": "The Primrose Classic",
+        "overview": "A professional paper airplane thrower hires Archibald to be his caddie.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315648,
+        "name": "The Blimpateers",
+        "overview": "While floating through the sky, Archibald bumps into birds who live in a blimp.",
+        "air_date": "2019-09-06",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 12,
+        "still_path": "/dDz7rxu7T0DNznHCnOTara9iaGO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2195784,
+        "name": "The Mall Walkers",
+        "overview": "Archibald stumbles upon a crime in progress while trapped in the mall overnight.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": "/qyzu2gNxxHzSzcNhLuMq6rNMt9o.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2212225,
+        "name": "Treasured Tattoo",
+        "overview": "A whale's tattooed map inspires Archibald to go on a treasure hunt.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315649,
+        "name": "The Compost Elf",
+        "overview": "The streets get trashy when Archibald misinforms folks about compost.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": "/ea4sxj7fVdZl5EWFJh9yYyLpvG3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315651,
+        "name": "Meet Ya at the Stump",
+        "overview": "Archibald and his pals rally when their favorite hangout is threatened.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315652,
+        "name": "A Taste of Crackridge",
+        "overview": "Archibald's Souper Stew is a surprise hit with the residents of Crackridge.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": "/pzyh9TZSdAIOFxBBsORKGCK5SLB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315653,
+        "name": "The Bird and the Bee",
+        "overview": "Archibald and his pal Bea reminisce about how they first met.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315654,
+        "name": "Lake Ball Pit",
+        "overview": "Cannonball! Archibald becomes a lifeguard at Lake Ball Pit.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 12,
+        "still_path": "/1hr6Th3T9uvLKUsLuCo6DwCNPZj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315655,
+        "name": "The Poppy Corn Festival",
+        "overview": "When Loy can't get along with a rival, Archibald gets a lesson in the art of sarcasm.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315659,
+        "name": "The Paperbirds",
+        "overview": "A gang of crooks mistakes Archibald for a criminal mastermind.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 12,
+        "still_path": "/jemFLOxGFGi2eqWugJWaXoSFUIx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315660,
+        "name": "Rock and Egg Roll",
+        "overview": "Archibald unearths a rock with mysterious — and feather-raising — powers.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315661,
+        "name": "The Chair Museum",
+        "overview": "Archibald's plan to help Sage recover his beloved rocking chair hits a snag.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 12,
+        "still_path": "/1pFGhRZzzaKlq45LgaxQSRzTDd3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315662,
+        "name": "The Legend of Crackerfoot",
+        "overview": "Archibald and his siblings scour the woods for the legendary Crackerfoot.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315664,
+        "name": "Baritone Tea (1)",
+        "overview": "Uh, oh — Archibald accidentally drinks all of Finly's vocal-enhancing tea on the eve of his brother's big concert!",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 12,
+        "still_path": "/mJ7lPh3rhy1kcLKXqXJhWnGugBK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315854,
+        "name": "Baritone Tea (2)",
+        "overview": "",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315855,
+        "name": "Déjà Flu",
+        "overview": "It's Archibald to the rescue when Loy, Sage and Finly come down with a bad case of the Déjà Flu.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 12,
+        "still_path": "/3fgAFVYQdQUTTnv3RMljp2RJW7i.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315856,
+        "name": "Crackridge Live!",
+        "overview": "Archibald and Cousin Ashley take over the airwaves.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315857,
+        "name": "House of the Future",
+        "overview": "Loy upgrades the house with a few seemingly helpful robotic enhancements.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 12,
+        "still_path": "/cGjCO1H7MKkLBjIEKXCYKOC3aFE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315858,
+        "name": "Dr. Buttersocks",
+        "overview": "Archibald becomes a sock-puppet wrestling superstar.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315859,
+        "name": "The Royal Strutters",
+        "overview": "After pulling a sword from a tree, Sage is crowned king for the day.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 12,
+        "still_path": "/6tiiEhQ2MXSWE9echp6v0JkjsPx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315860,
+        "name": "Impromptu Cruise",
+        "overview": "Archibald wins a fancy vacation aboard a luxury cruise.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315862,
+        "name": "The Four Flamingos",
+        "overview": "Archibald eats too many beets and teams up with lumberjacks for a logging competition.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 12,
+        "still_path": "/pNtgDkaeYfeImuXm1dvKiSXnsQZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315863,
+        "name": "The Roaring Rooster",
+        "overview": "Sage tries to earn all his Roaring Rooster badges in one day.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315864,
+        "name": "Dang, I'm Rich!",
+        "overview": "Cousin Ashley sets out to strike it rich and buy himself a mansion.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 12,
+        "still_path": "/33khLT8FD4Pc25AIDbOc4xZ4lJX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315865,
+        "name": "Power Play",
+        "overview": "Archibald explores Crackridge during a blackout with a new pal.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2315866,
+        "name": "Big Fun Town",
+        "overview": "Archibald and Bea plan another couple's long overdue honeymoon.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 12,
+        "still_path": "/1N5TMvEIXW3vpIi06yoVblWstSF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2315867,
+        "name": "New Crackridge",
+        "overview": "Is a tornado coming to Crackridge? Archibald sure seems to think so.",
+        "air_date": "2020-03-20",
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7956288,
+        "name": "A Tiny Problem",
+        "overview": "",
+        "air_date": "2021-02-18",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7956289,
+        "name": "Unpoppable",
+        "overview": "",
+        "air_date": "2021-04-22",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7956290,
+        "name": "Win a Day with Nitro Ned",
+        "overview": "",
+        "air_date": "2021-07-15",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7956291,
+        "name": "See You Next Plursday / The Doppelganger",
+        "overview": "",
+        "air_date": "2021-10-14",
+        "season_number": 6,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt9165404:1:1",
         "title": "Chicken at Sea",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-09-06T00:00:00.000Z",
         "overview": "Archibald hits the high seas to help out endangered turtles.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/1/w780.jpg",
-        "moviedb_id": 1920721
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:2",
         "title": "The Keymaster",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2019-09-06T00:00:01.000Z",
         "overview": "It's Archibald to the rescue when the citizens of Crackridge report a series of thefts.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/2/w780.jpg",
-        "moviedb_id": 1920724
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9s5Ym62fBpQxtCHxhwOgkzI4DBi.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:3",
         "title": "Best in Showbot",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2019-09-06T00:00:02.000Z",
         "overview": "Archibald hides inside Loy's robot after accidentally breaking it.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/3/w780.jpg",
-        "moviedb_id": 1920727
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:4",
         "title": "The Secret of Madame Baroness",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2019-09-06T00:00:03.000Z",
         "overview": "A lost boomerang leads to a job working for a fancy singer.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/4/w780.jpg",
-        "moviedb_id": 1920729
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:5",
         "title": "The Oath of the Compass",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2019-09-06T00:00:04.000Z",
         "overview": "Archibald must think fast after forgetting to mail invites to his sister's party.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/5/w780.jpg",
-        "moviedb_id": 1920731
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:6",
         "title": "Garbage Fruit",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2019-09-06T00:00:05.000Z",
         "overview": "Archibald uses his other senses when he's temporarily unable to see.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/6/w780.jpg",
-        "moviedb_id": 1920733
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Kxa7B2Rzw6rgMIb3K3hAv3KrsS.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:7",
         "title": "Glide & Gobble",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2019-09-06T00:00:06.000Z",
         "overview": "Stranded in a canyon, Archibald and his siblings search for a way out.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/7/w780.jpg",
-        "moviedb_id": 1933854
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:8",
         "title": "Wheelie, No Hands",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2019-09-06T00:00:07.000Z",
         "overview": "When it comes to bike riding, Archibald has serious skills. Who knew?",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/8/w780.jpg",
-        "moviedb_id": 1933855
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8MciAR3z2raJnHZ6VaLOXoED5F1.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:9",
         "title": "The Missing Piece",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2019-09-06T00:00:08.000Z",
         "overview": "Archibald goes on a scavenger hunt for a missing puzzle piece.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/9/w780.jpg",
-        "moviedb_id": 1933856
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:10",
         "title": "The Scotchman",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2019-09-06T00:00:09.000Z",
         "overview": "Archibald marches to a creepy house to deliver a package.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/10/w780.jpg",
-        "moviedb_id": 1933857
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6Ofb9FRoi6DDe3oqn9V0lnODIvI.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:11",
         "title": "Mountain Mayhem",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2019-09-06T00:00:10.000Z",
         "overview": "After winning a citizen swap contest, Archibald moves to a mountain town for a week.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/11/w780.jpg",
-        "moviedb_id": 1933858
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vgvZDpr5sk9PoEnH8kZ0ue92XNS.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:12",
         "title": "The Gator Spinner Max",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2019-09-06T00:00:11.000Z",
         "overview": "Archibald finds a practical use for his pal's wacky invention.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/12/w780.jpg",
-        "moviedb_id": 1933859
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:13",
         "title": "Dino-Can-Do",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2019-09-06T00:00:12.000Z",
         "overview": "Crackridge's new resident dinosaur has a hard time fitting in.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/13/w780.jpg",
-        "moviedb_id": 1933860
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:14",
         "title": "The Big Bad Bug",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2019-09-06T00:00:13.000Z",
         "overview": "Archibald and a new friend attempt to conquer their fear of the basement.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/14/w780.jpg",
-        "moviedb_id": 2315636
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:15",
         "title": "Stuck in Skates",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2019-09-06T00:00:14.000Z",
         "overview": "After ice skating with his pen pal, Archibald can't remove his too-tight skates.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/15/w780.jpg",
-        "moviedb_id": 2315637
+        "thumbnail": "https://image.tmdb.org/t/p/w500/htdGBVLSiycJDmVwmIcxUAFdv3l.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:16",
         "title": "Lawn Circles",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2019-09-06T00:00:15.000Z",
         "overview": "Crackridge has crop circles. Could aliens really be responsible?",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/16/w780.jpg",
-        "moviedb_id": 2315638
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:17",
         "title": "Lights, Camera, Crackridge!",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2019-09-06T00:00:16.000Z",
         "overview": "Archibald scores a job as a movie star's stunt double.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/17/w780.jpg",
-        "moviedb_id": 2315639
+        "thumbnail": "https://image.tmdb.org/t/p/w500/exurbIzLVF6x8EBKWyA19RojFmB.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:18",
         "title": "Karaoke Dokey",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2019-09-06T00:00:17.000Z",
         "overview": "Loy starts to lose it after getting a disappointing score on Archibald's karaoke video game.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/18/w780.jpg",
-        "moviedb_id": 2315640
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:19",
         "title": "The Enchanted Mansion",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2019-09-06T00:00:18.000Z",
         "overview": "While serving as Finly's magical assistant, Archibald gets lost in a spooky mansion.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/19/w780.jpg",
-        "moviedb_id": 2315641
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:20",
         "title": "The Shell Game",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2019-09-06T00:00:19.000Z",
         "overview": "Archibald helps a grumpy hermit crab find a new shell.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/20/w780.jpg",
-        "moviedb_id": 2315642
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7wWQJ3IxhQrFjya14rS7usIRkQi.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:21",
         "title": "Strutter Sitting",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2019-09-06T00:00:20.000Z",
         "overview": "The Strutter siblings hold a yard sale and babysit at the same time.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/21/w780.jpg",
-        "moviedb_id": 2315643
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:22",
         "title": "Corny-O Chaos",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2019-09-06T00:00:21.000Z",
         "overview": "Archibald races for a big prize: a lifetime supply of his favorite cereal.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/22/w780.jpg",
-        "moviedb_id": 2315644
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:23",
         "title": "The Chicken Has Landed",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2019-09-06T00:00:22.000Z",
         "overview": "Archibald takes an unexpected trip to outer space.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/23/w780.jpg",
-        "moviedb_id": 2315645
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jb37qe35EpEXTicWXOWdT816nfv.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:24",
         "title": "The Night of the Nibbler",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2019-09-06T00:00:23.000Z",
         "overview": "When a yummy recipe goes missing, Archibald P.I. sets out to crack the case.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/24/w780.jpg",
-        "moviedb_id": 2315646
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:25",
         "title": "The Primrose Classic",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2019-09-06T00:00:24.000Z",
         "overview": "A professional paper airplane thrower hires Archibald to be his caddie.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/25/w780.jpg",
-        "moviedb_id": 2315647
+        "runtime": 12
       },
       {
         "id": "tt9165404:1:26",
         "title": "The Blimpateers",
+        "released": "2019-09-06",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2019-09-06T00:00:25.000Z",
         "overview": "While floating through the sky, Archibald bumps into birds who live in a blimp.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/1/26/w780.jpg",
-        "moviedb_id": 2315648
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dDz7rxu7T0DNznHCnOTara9iaGO.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:1",
         "title": "The Mall Walkers",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2020-03-20T00:00:00.000Z",
         "overview": "Archibald stumbles upon a crime in progress while trapped in the mall overnight.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/1/w780.jpg",
-        "moviedb_id": 2195784
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qyzu2gNxxHzSzcNhLuMq6rNMt9o.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:2",
         "title": "Treasured Tattoo",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2020-03-20T00:00:01.000Z",
         "overview": "A whale's tattooed map inspires Archibald to go on a treasure hunt.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/2/w780.jpg",
-        "moviedb_id": 2212225
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:3",
         "title": "The Compost Elf",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2020-03-20T00:00:02.000Z",
         "overview": "The streets get trashy when Archibald misinforms folks about compost.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/3/w780.jpg",
-        "moviedb_id": 2315649
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ea4sxj7fVdZl5EWFJh9yYyLpvG3.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:4",
         "title": "Meet Ya at the Stump",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2020-03-20T00:00:03.000Z",
         "overview": "Archibald and his pals rally when their favorite hangout is threatened.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/4/w780.jpg",
-        "moviedb_id": 2315651
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:5",
         "title": "A Taste of Crackridge",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2020-03-20T00:00:04.000Z",
         "overview": "Archibald's Souper Stew is a surprise hit with the residents of Crackridge.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/5/w780.jpg",
-        "moviedb_id": 2315652
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pzyh9TZSdAIOFxBBsORKGCK5SLB.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:6",
         "title": "The Bird and the Bee",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2020-03-20T00:00:05.000Z",
         "overview": "Archibald and his pal Bea reminisce about how they first met.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/6/w780.jpg",
-        "moviedb_id": 2315653
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:7",
         "title": "Lake Ball Pit",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2020-03-20T00:00:06.000Z",
         "overview": "Cannonball! Archibald becomes a lifeguard at Lake Ball Pit.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/7/w780.jpg",
-        "moviedb_id": 2315654
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1hr6Th3T9uvLKUsLuCo6DwCNPZj.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:8",
         "title": "The Poppy Corn Festival",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2020-03-20T00:00:07.000Z",
         "overview": "When Loy can't get along with a rival, Archibald gets a lesson in the art of sarcasm.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/8/w780.jpg",
-        "moviedb_id": 2315655
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:9",
         "title": "The Paperbirds",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2020-03-20T00:00:08.000Z",
         "overview": "A gang of crooks mistakes Archibald for a criminal mastermind.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/9/w780.jpg",
-        "moviedb_id": 2315659
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jemFLOxGFGi2eqWugJWaXoSFUIx.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:10",
         "title": "Rock and Egg Roll",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2020-03-20T00:00:09.000Z",
         "overview": "Archibald unearths a rock with mysterious — and feather-raising — powers.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/10/w780.jpg",
-        "moviedb_id": 2315660
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:11",
         "title": "The Chair Museum",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2020-03-20T00:00:10.000Z",
         "overview": "Archibald's plan to help Sage recover his beloved rocking chair hits a snag.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/11/w780.jpg",
-        "moviedb_id": 2315661
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1pFGhRZzzaKlq45LgaxQSRzTDd3.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:12",
         "title": "The Legend of Crackerfoot",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2020-03-20T00:00:11.000Z",
         "overview": "Archibald and his siblings scour the woods for the legendary Crackerfoot.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/12/w780.jpg",
-        "moviedb_id": 2315662
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:13",
         "title": "Baritone Tea (1)",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2020-03-20T00:00:12.000Z",
         "overview": "Uh, oh — Archibald accidentally drinks all of Finly's vocal-enhancing tea on the eve of his brother's big concert!",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/13/w780.jpg",
-        "moviedb_id": 2315664
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mJ7lPh3rhy1kcLKXqXJhWnGugBK.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:14",
         "title": "Baritone Tea (2)",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2020-03-20T00:00:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/14/w780.jpg",
-        "moviedb_id": 2315854
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:15",
         "title": "Déjà Flu",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2020-03-20T00:00:14.000Z",
         "overview": "It's Archibald to the rescue when Loy, Sage and Finly come down with a bad case of the Déjà Flu.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/15/w780.jpg",
-        "moviedb_id": 2315855
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3fgAFVYQdQUTTnv3RMljp2RJW7i.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:16",
         "title": "Crackridge Live!",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2020-03-20T00:00:15.000Z",
         "overview": "Archibald and Cousin Ashley take over the airwaves.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/16/w780.jpg",
-        "moviedb_id": 2315856
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:17",
         "title": "House of the Future",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2020-03-20T00:00:16.000Z",
         "overview": "Loy upgrades the house with a few seemingly helpful robotic enhancements.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/17/w780.jpg",
-        "moviedb_id": 2315857
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cGjCO1H7MKkLBjIEKXCYKOC3aFE.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:18",
         "title": "Dr. Buttersocks",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2020-03-20T00:00:17.000Z",
         "overview": "Archibald becomes a sock-puppet wrestling superstar.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/18/w780.jpg",
-        "moviedb_id": 2315858
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:19",
         "title": "The Royal Strutters",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2020-03-20T00:00:18.000Z",
         "overview": "After pulling a sword from a tree, Sage is crowned king for the day.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/19/w780.jpg",
-        "moviedb_id": 2315859
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6tiiEhQ2MXSWE9echp6v0JkjsPx.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:20",
         "title": "Impromptu Cruise",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2020-03-20T00:00:19.000Z",
         "overview": "Archibald wins a fancy vacation aboard a luxury cruise.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/20/w780.jpg",
-        "moviedb_id": 2315860
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:21",
         "title": "The Four Flamingos",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2020-03-20T00:00:20.000Z",
         "overview": "Archibald eats too many beets and teams up with lumberjacks for a logging competition.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/21/w780.jpg",
-        "moviedb_id": 2315862
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pNtgDkaeYfeImuXm1dvKiSXnsQZ.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:22",
         "title": "The Roaring Rooster",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2020-03-20T00:00:21.000Z",
         "overview": "Sage tries to earn all his Roaring Rooster badges in one day.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/22/w780.jpg",
-        "moviedb_id": 2315863
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:23",
         "title": "Dang, I'm Rich!",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2020-03-20T00:00:22.000Z",
         "overview": "Cousin Ashley sets out to strike it rich and buy himself a mansion.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/23/w780.jpg",
-        "moviedb_id": 2315864
+        "thumbnail": "https://image.tmdb.org/t/p/w500/33khLT8FD4Pc25AIDbOc4xZ4lJX.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:24",
         "title": "Power Play",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2020-03-20T00:00:23.000Z",
         "overview": "Archibald explores Crackridge during a blackout with a new pal.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/24/w780.jpg",
-        "moviedb_id": 2315865
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:25",
         "title": "Big Fun Town",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2020-03-20T00:00:24.000Z",
         "overview": "Archibald and Bea plan another couple's long overdue honeymoon.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/25/w780.jpg",
-        "moviedb_id": 2315866
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1N5TMvEIXW3vpIi06yoVblWstSF.jpg",
+        "runtime": 12
       },
       {
         "id": "tt9165404:2:26",
         "title": "New Crackridge",
+        "released": "2020-03-20",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2020-03-20T00:00:25.000Z",
         "overview": "Is a tornado coming to Crackridge? Archibald sure seems to think so.",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/2/26/w780.jpg",
-        "moviedb_id": 2315867
+        "runtime": 12
       },
       {
         "id": "tt9165404:3:1",
         "title": "A Tiny Problem",
+        "released": "2021-02-18",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2021-02-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/3/1/w780.jpg",
-        "moviedb_id": 7956288
+        "runtime": 11
       },
       {
         "id": "tt9165404:4:1",
         "title": "Unpoppable",
+        "released": "2021-04-22",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2021-04-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/4/1/w780.jpg",
-        "moviedb_id": 7956289
+        "runtime": 12
       },
       {
         "id": "tt9165404:5:1",
         "title": "Win a Day with Nitro Ned",
+        "released": "2021-07-15",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2021-07-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/5/1/w780.jpg",
-        "moviedb_id": 7956290
+        "runtime": 12
       },
       {
         "id": "tt9165404:6:1",
         "title": "See You Next Plursday / The Doppelganger",
+        "released": "2021-10-14",
         "season": 6,
         "episode": 1,
-        "number": 1,
-        "released": "2021-10-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9165404/6/1/w780.jpg",
-        "moviedb_id": 7956291
+        "runtime": 22
       }
     ]
   }

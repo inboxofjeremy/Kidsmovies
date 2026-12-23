@@ -19,149 +19,265 @@
     "imdb": "tt0239192",
     "tmdb_id": "131",
     "tvdb_id": "72323",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1977-09-10",
+        "episode_count": 13,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 7287,
+        "name": "Morpheus: The Sinister Sentinel",
+        "overview": "Another sentinel with an evil alignment and who has the power of Astrea, Hercules and Mercury combined, comes to Earth for revenge.",
+        "air_date": "1977-09-10",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7288,
+        "name": "Space Giants",
+        "overview": "The Sentinels have to deal with giant tough-to-beat robots who are initially after some gold as fuel.",
+        "air_date": "1977-09-17",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7290,
+        "name": "The Time Traveller",
+        "overview": "A human from an advanced time period has returned to stop the construction of a moon base by destroying the supply rockets (unmanned) shortly after launch.",
+        "air_date": "1977-09-24",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7289,
+        "name": "The Sorceress",
+        "overview": "A large section of the north pole has vanished, and the Sentinels are dispatched to investigate.",
+        "air_date": "1977-10-01",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7291,
+        "name": "The Return of Anubis",
+        "overview": "Anubis is revived and wants to exact revenge on human beings. The Sentinels have to stop this from happening.",
+        "air_date": "1977-10-08",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7292,
+        "name": "The Wizard of Od",
+        "overview": "The Sentinels travel to an alternate universe to investigate and defeat a device that alters reality.",
+        "air_date": "1977-10-15",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7293,
+        "name": "The Prime Sentinel",
+        "overview": "Another Sentinel One-like computer, known as the Prime Sentinel, has been compromised by an evil unknown force, and the Sentinels journey into space to fix the problem.",
+        "air_date": "1977-10-22",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7294,
+        "name": "Commander Nemo",
+        "overview": "An eco-terrorist threatens civilization and the Sentinels travel into the ocean to find and stop him.",
+        "air_date": "1977-10-29",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7295,
+        "name": "Voyage to the Inner World",
+        "overview": "Astrea is kidnapped with the intent to use her to power an underground civilization against her will. Hercules, Mercury, Sentinel One and MO use their spaceship to burrow their way to the city to rescue her.",
+        "air_date": "1977-11-05",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7296,
+        "name": "Loki",
+        "overview": "A powerful human from another dimension is freed and sends Hercules and Mercury into his dimension which allows him to steal their spaceship and use it in an attempt to conquer his original dimension that he came from.",
+        "air_date": "1977-11-12",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7297,
+        "name": "Fauna",
+        "overview": "A young girl who has telepathy and can control wild animals, is attacking a laboratory in a forest. The Sentinels are dispatched to investigate.",
+        "air_date": "1977-11-19",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7298,
+        "name": "The Jupiter Spore",
+        "overview": "When an alien plant spore is brought to Earth by a returing space probe, it endangers the planet when it begins to grow uncontrollably. The Sentinels must consult a wise cosmic sage before deciding on a course of action.",
+        "air_date": "1977-11-26",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7299,
+        "name": "The Worldship",
+        "overview": "A large planetoid is on a direct collision course with earth. The Sentinels come to the conclusion that the planetoid must be destroyed to save the earth, so using their spaceship, they intercept the planetoid and find out that further investigation is needed.",
+        "air_date": "1977-12-03",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0239192:1:1",
         "title": "Morpheus: The Sinister Sentinel",
+        "released": "1977-09-10",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1977-09-10T00:00:00.000Z",
-        "overview": "Another sentinel with an evil alignment and who has the power of Astrea, Hercules and Mercury combined, comes to Earth for revenge.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/1/w780.jpg",
-        "moviedb_id": 7287
+        "overview": "Another sentinel with an evil alignment and who has the power of Astrea, Hercules and Mercury combined, comes to Earth for revenge."
       },
       {
         "id": "tt0239192:1:2",
         "title": "Space Giants",
+        "released": "1977-09-17",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1977-09-17T00:00:00.000Z",
-        "overview": "The Sentinels have to deal with giant tough-to-beat robots who are initially after some gold as fuel.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/2/w780.jpg",
-        "moviedb_id": 7288
+        "overview": "The Sentinels have to deal with giant tough-to-beat robots who are initially after some gold as fuel."
       },
       {
         "id": "tt0239192:1:3",
         "title": "The Time Traveller",
+        "released": "1977-09-24",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1977-09-24T00:00:00.000Z",
-        "overview": "A human from an advanced time period has returned to stop the construction of a moon base by destroying the supply rockets (unmanned) shortly after launch.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/3/w780.jpg",
-        "moviedb_id": 7290
+        "overview": "A human from an advanced time period has returned to stop the construction of a moon base by destroying the supply rockets (unmanned) shortly after launch."
       },
       {
         "id": "tt0239192:1:4",
         "title": "The Sorceress",
+        "released": "1977-10-01",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1977-10-01T00:00:00.000Z",
-        "overview": "A large section of the north pole has vanished, and the Sentinels are dispatched to investigate.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/4/w780.jpg",
-        "moviedb_id": 7289
+        "overview": "A large section of the north pole has vanished, and the Sentinels are dispatched to investigate."
       },
       {
         "id": "tt0239192:1:5",
         "title": "The Return of Anubis",
+        "released": "1977-10-08",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1977-10-08T00:00:00.000Z",
-        "overview": "Anubis is revived and wants to exact revenge on human beings. The Sentinels have to stop this from happening.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/5/w780.jpg",
-        "moviedb_id": 7291
+        "overview": "Anubis is revived and wants to exact revenge on human beings. The Sentinels have to stop this from happening."
       },
       {
         "id": "tt0239192:1:6",
         "title": "The Wizard of Od",
+        "released": "1977-10-15",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1977-10-15T00:00:00.000Z",
-        "overview": "The Sentinels travel to an alternate universe to investigate and defeat a device that alters reality.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/6/w780.jpg",
-        "moviedb_id": 7292
+        "overview": "The Sentinels travel to an alternate universe to investigate and defeat a device that alters reality."
       },
       {
         "id": "tt0239192:1:7",
         "title": "The Prime Sentinel",
+        "released": "1977-10-22",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1977-10-22T00:00:00.000Z",
-        "overview": "Another Sentinel One-like computer, known as the Prime Sentinel, has been compromised by an evil unknown force, and the Sentinels journey into space to fix the problem.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/7/w780.jpg",
-        "moviedb_id": 7293
+        "overview": "Another Sentinel One-like computer, known as the Prime Sentinel, has been compromised by an evil unknown force, and the Sentinels journey into space to fix the problem."
       },
       {
         "id": "tt0239192:1:8",
         "title": "Commander Nemo",
+        "released": "1977-10-29",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1977-10-29T00:00:00.000Z",
-        "overview": "An eco-terrorist threatens civilization and the Sentinels travel into the ocean to find and stop him.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/8/w780.jpg",
-        "moviedb_id": 7294
+        "overview": "An eco-terrorist threatens civilization and the Sentinels travel into the ocean to find and stop him."
       },
       {
         "id": "tt0239192:1:9",
         "title": "Voyage to the Inner World",
+        "released": "1977-11-05",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1977-11-05T00:00:00.000Z",
-        "overview": "Astrea is kidnapped with the intent to use her to power an underground civilization against her will. Hercules, Mercury, Sentinel One and MO use their spaceship to burrow their way to the city to rescue her.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/9/w780.jpg",
-        "moviedb_id": 7295
+        "overview": "Astrea is kidnapped with the intent to use her to power an underground civilization against her will. Hercules, Mercury, Sentinel One and MO use their spaceship to burrow their way to the city to rescue her."
       },
       {
         "id": "tt0239192:1:10",
         "title": "Loki",
+        "released": "1977-11-12",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1977-11-12T00:00:00.000Z",
-        "overview": "A powerful human from another dimension is freed and sends Hercules and Mercury into his dimension which allows him to steal their spaceship and use it in an attempt to conquer his original dimension that he came from.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/10/w780.jpg",
-        "moviedb_id": 7296
+        "overview": "A powerful human from another dimension is freed and sends Hercules and Mercury into his dimension which allows him to steal their spaceship and use it in an attempt to conquer his original dimension that he came from."
       },
       {
         "id": "tt0239192:1:11",
         "title": "Fauna",
+        "released": "1977-11-19",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1977-11-19T00:00:00.000Z",
-        "overview": "A young girl who has telepathy and can control wild animals, is attacking a laboratory in a forest. The Sentinels are dispatched to investigate.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/11/w780.jpg",
-        "moviedb_id": 7297
+        "overview": "A young girl who has telepathy and can control wild animals, is attacking a laboratory in a forest. The Sentinels are dispatched to investigate."
       },
       {
         "id": "tt0239192:1:12",
         "title": "The Jupiter Spore",
+        "released": "1977-11-26",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1977-11-26T00:00:00.000Z",
-        "overview": "When an alien plant spore is brought to Earth by a returing space probe, it endangers the planet when it begins to grow uncontrollably. The Sentinels must consult a wise cosmic sage before deciding on a course of action.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/12/w780.jpg",
-        "moviedb_id": 7298
+        "overview": "When an alien plant spore is brought to Earth by a returing space probe, it endangers the planet when it begins to grow uncontrollably. The Sentinels must consult a wise cosmic sage before deciding on a course of action."
       },
       {
         "id": "tt0239192:1:13",
         "title": "The Worldship",
+        "released": "1977-12-03",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1977-12-03T00:00:00.000Z",
-        "overview": "A large planetoid is on a direct collision course with earth. The Sentinels come to the conclusion that the planetoid must be destroyed to save the earth, so using their spaceship, they intercept the planetoid and find out that further investigation is needed.",
-        "thumbnail": "https://episodes.metahub.space/tt0239192/1/13/w780.jpg",
-        "moviedb_id": 7299
+        "overview": "A large planetoid is on a direct collision course with earth. The Sentinels come to the conclusion that the planetoid must be destroyed to save the earth, so using their spaceship, they intercept the planetoid and find out that further investigation is needed."
       }
     ]
   }

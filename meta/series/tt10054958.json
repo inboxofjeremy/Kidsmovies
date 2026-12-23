@@ -16,303 +16,571 @@
     "imdb": "tt10054958",
     "tmdb_id": "87775",
     "tvdb_id": "361334",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2019-05-11",
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2019-04-01",
+        "episode_count": 12,
+        "poster_path": "/gySXt3oUJwsdgmg6qIvINIxWG1t.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2020-10-31",
+        "episode_count": 12,
+        "poster_path": "/wYK1sQ8hO1M1G1UJNjXkJI1ENIY.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2052287,
+        "name": "Revealed With Jace Norman",
+        "overview": "This insider special explores how Jace Norman went undercover as The Substitute to prank a group of unsuspecting students. Pop-up bubbles feature show trivia and behind-the-scenes secrets that reveal the making of this epic prank.",
+        "air_date": "2019-05-11",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2052288,
+        "name": "Revealed with Lilly Singh",
+        "overview": "This insider special explores how comedian, Lilly Singh, went undercover as The Substitute to prank a group of unsuspecting students. Pop-up bubbles feature show trivia and behind-the-scenes secrets that reveal the making of this epic prank.",
+        "air_date": "2019-06-15",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2264473,
+        "name": "Top 10 Wildest Pranks",
+        "overview": "A countdown of the top 10 wildest moments and pranks from season one of The Substitute which includes some bonus, never-before-seen footage.",
+        "air_date": "2020-05-09",
+        "season_number": 0,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/o0ADqG2CiIkbZVHVUAdFyVINQOl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1734115,
+        "name": "Jace Norman",
+        "overview": "A hidden camera prank show where Nickelodeon superstar Jace Norman (Henry Danger) is transformed by a team of special effects artists to go undercover as a substitute teacher to surprise a class of unsuspecting students.",
+        "air_date": "2019-04-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/5gsuDEEfMFJmidF0SlEWTl8WgMj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1745003,
+        "name": "Lilly Singh",
+        "overview": "Multi-talented sensation Lilly Singh goes undercover as a strange substitute teacher in this hidden camera show. As The Substitute, Lilly will push the students of Woodrow Wilson Middle School to their limits with her bizarre behavior.",
+        "air_date": "2019-05-18",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/f4Hdize0Lh69SY12VjB3FBuCIHk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1945063,
+        "name": "John Cena",
+        "overview": "A hidden camera prank show, where John Cena is transformed by a team of special effects artists to go undercover as a substitute teacher to surprise a class of unsuspecting students.",
+        "air_date": "2019-10-04",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/3GmsmpyoUsDiQqc1OrCBaPCAhYi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1984598,
+        "name": "Ne-Yo",
+        "overview": "A hidden camera prank show, where celebrities are transformed by a team of special effects artists to go undercover as substitute teachers to surprise a class of unsuspecting students. Guest Star: Ne-Yo",
+        "air_date": "2019-11-30",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/7ksYHiCWq8vyf71HSyj329MvDnp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1778143,
+        "name": "The Bella Twins",
+        "overview": "WWE Superstar Nikki Bella turns into three quirky characters: a dog trainer-turned-gym teacher, a Bridesmaidzilla, and a clown doubling as a career counselor. Her sister Brie Bella plays puppet master as Nikki goes undercover as The Substitute.",
+        "air_date": "2020-01-31",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/gLuS04p18Pemxs61uKy0YUmiPW0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1800902,
+        "name": "Rico & Raini Rodriguez",
+        "overview": "Actor Rico Rodriguez goes undercover as The Substitute, while his sister Raini Rodriguez pulls the string behind the scene. Rico plays a wacky neat freak, an intense karate instructor, and a middle school sub who thinks he’s teaching kindergarteners.",
+        "air_date": "2020-02-07",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/s1p6xm4juM3Rw55pEBeGly3iFDO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2061298,
+        "name": "Asher Angel",
+        "overview": "Musician and movie star Asher Angel goes undercover as The Substitute. Asher is disguised as a snooty former child genius, an obnoxious world record holder, and an overeager competitive eater.",
+        "air_date": "2020-02-08",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/sjyTZEujlusPK0ovknOJjfXjb1T.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2061299,
+        "name": "Shaun White",
+        "overview": "Professional Skateboarder Shaun White goes undercover as The Substitute and is transformed into a side hustling entrepreneur, a free spirited fashion savant, and an uptight, “by the rules” teacher with a special skill up his sleeve.",
+        "air_date": "2020-02-15",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/2ax9C7xNDpvLOfRdpJUMLdsLEho.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2061300,
+        "name": "JoJo Siwa",
+        "overview": "Superstar JoJo Siwa is transformed into The Substitute! Students on a space center field trip have a close encounter with Substitute staffer JoJo undercover as an unusual robot, a Pluto super fan, and a nerd who needs a major confidence boost.",
+        "air_date": "2020-02-22",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": "/c7LDP7yykDe2YsaiA6ooD5g2XTp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2174240,
+        "name": "Johnny Orlando",
+        "overview": "Singer Johnny Orlando goes undercover as The Substitute where he is transformed into a colorful choreographer, a super-competitive jock, and a geography teacher who thinks everything is an escape room.",
+        "air_date": "2020-03-07",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 23,
+        "still_path": "/ssHfDhcnuNJygEZVtQ2KDp3We11.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2174241,
+        "name": "Cooper Barnes",
+        "overview": "Actor Cooper Barnes goes undercover as The Substitute where he is transformed into three outrageous characters: an archeologist who thinks he’s psychic, a wacky motivational speaker, and a paranoid spy.",
+        "air_date": "2020-03-14",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": "/7N3y3Du7Dq0UXA4bnVpz1xIyWZf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2174242,
+        "name": "Kel Mitchell",
+        "overview": "Comedian Kel Mitchell transforms into a Substitute staffer who gives students a field trip to the park that they won’t forget! Kel unleashes new characters such as a crazy frontiersman, a wild survivalist, and lizard expert with a shocking secret.",
+        "air_date": "2020-03-28",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 23,
+        "still_path": "/6URDB3Z3i7HS1ml0HGsULscqbO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2519385,
+        "name": "Baby Ariel",
+        "overview": "Superstar influencer Ariel Martin casts a spell on kids who are on a spooky haunted house field trip in this Halloween episode of The Substitute.",
+        "air_date": "2020-10-31",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 1
+      },
+      {
+        "id": 2519386,
+        "name": "Chloe Kim",
+        "overview": "Olympic gold medalist and X Games champion Chloe Kim has a bad hair day, gets herself into a pickle, and defies a game of hot lava as The Substitute.",
+        "air_date": "2020-11-07",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 4
+      },
+      {
+        "id": 2519387,
+        "name": "Chris Paul",
+        "overview": "Basketball star Chris Paul goes astro-nuts, becomes a piece of art, and slam dunks as The Substitute.",
+        "air_date": "2020-11-14",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 5
+      },
+      {
+        "id": 2519388,
+        "name": "The Miz",
+        "overview": "Pro wrestler Mike \"The Miz\" Mezanin says heyo to mayo, goes astronomical, and gets prehistoric as The Substitute.",
+        "air_date": "2020-11-21",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 4
+      },
+      {
+        "id": 3830503,
+        "name": "Gabriel Iglesias",
+        "overview": "",
+        "air_date": "2020-11-28",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 5
+      },
+      {
+        "id": 3830504,
+        "name": "DeAndre Jordan",
+        "overview": "",
+        "air_date": "2020-12-05",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 6
+      },
+      {
+        "id": 3830505,
+        "name": "Peyton List",
+        "overview": "",
+        "air_date": "2020-12-12",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 7
+      },
+      {
+        "id": 3830506,
+        "name": "Zedd",
+        "overview": "",
+        "air_date": "2020-12-19",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 3
+      },
+      {
+        "id": 3830507,
+        "name": "Lele Pons",
+        "overview": "",
+        "air_date": "2020-12-26",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 6
+      },
+      {
+        "id": 3830508,
+        "name": "Why Don’t We",
+        "overview": "",
+        "air_date": "2021-01-02",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 5
+      },
+      {
+        "id": 3830509,
+        "name": "Ty Dolla $ign",
+        "overview": "",
+        "air_date": "2021-01-09",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 6
+      },
+      {
+        "id": 3830510,
+        "name": "Juanpa Zurita",
+        "overview": "",
+        "air_date": "2021-01-16",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 3
+      }
+    ],
     "videos": [
       {
         "id": "tt10054958:0:1",
         "title": "Revealed With Jace Norman",
+        "released": "2019-05-11",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2019-05-11T00:00:00.000Z",
         "overview": "This insider special explores how Jace Norman went undercover as The Substitute to prank a group of unsuspecting students. Pop-up bubbles feature show trivia and behind-the-scenes secrets that reveal the making of this epic prank.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/0/1/w780.jpg",
-        "moviedb_id": 2052287
+        "runtime": 23
       },
       {
         "id": "tt10054958:0:2",
         "title": "Revealed with Lilly Singh",
+        "released": "2019-06-15",
         "season": 0,
         "episode": 2,
-        "number": 2,
-        "released": "2019-06-15T00:00:00.000Z",
         "overview": "This insider special explores how comedian, Lilly Singh, went undercover as The Substitute to prank a group of unsuspecting students. Pop-up bubbles feature show trivia and behind-the-scenes secrets that reveal the making of this epic prank.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/0/2/w780.jpg",
-        "moviedb_id": 2052288
+        "runtime": 23
       },
       {
         "id": "tt10054958:0:3",
         "title": "Top 10 Wildest Pranks",
+        "released": "2020-05-09",
         "season": 0,
         "episode": 3,
-        "number": 3,
-        "released": "2020-05-09T00:00:00.000Z",
         "overview": "A countdown of the top 10 wildest moments and pranks from season one of The Substitute which includes some bonus, never-before-seen footage.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/0/3/w780.jpg",
-        "moviedb_id": 2264473
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o0ADqG2CiIkbZVHVUAdFyVINQOl.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:1",
         "title": "Jace Norman",
+        "released": "2019-04-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-04-01T00:00:00.000Z",
         "overview": "A hidden camera prank show where Nickelodeon superstar Jace Norman (Henry Danger) is transformed by a team of special effects artists to go undercover as a substitute teacher to surprise a class of unsuspecting students.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/1/w780.jpg",
-        "moviedb_id": 1734115
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5gsuDEEfMFJmidF0SlEWTl8WgMj.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:2",
         "title": "Lilly Singh",
+        "released": "2019-05-18",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2019-05-18T00:00:00.000Z",
         "overview": "Multi-talented sensation Lilly Singh goes undercover as a strange substitute teacher in this hidden camera show. As The Substitute, Lilly will push the students of Woodrow Wilson Middle School to their limits with her bizarre behavior.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/2/w780.jpg",
-        "moviedb_id": 1745003
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f4Hdize0Lh69SY12VjB3FBuCIHk.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:3",
         "title": "John Cena",
+        "released": "2019-10-04",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2019-10-04T00:00:00.000Z",
         "overview": "A hidden camera prank show, where John Cena is transformed by a team of special effects artists to go undercover as a substitute teacher to surprise a class of unsuspecting students.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/3/w780.jpg",
-        "moviedb_id": 1945063
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3GmsmpyoUsDiQqc1OrCBaPCAhYi.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:4",
         "title": "Ne-Yo",
+        "released": "2019-11-30",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2019-11-30T00:00:00.000Z",
         "overview": "A hidden camera prank show, where celebrities are transformed by a team of special effects artists to go undercover as substitute teachers to surprise a class of unsuspecting students. Guest Star: Ne-Yo",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/4/w780.jpg",
-        "moviedb_id": 1984598
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7ksYHiCWq8vyf71HSyj329MvDnp.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:5",
         "title": "The Bella Twins",
+        "released": "2020-01-31",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-01-31T00:00:00.000Z",
         "overview": "WWE Superstar Nikki Bella turns into three quirky characters: a dog trainer-turned-gym teacher, a Bridesmaidzilla, and a clown doubling as a career counselor. Her sister Brie Bella plays puppet master as Nikki goes undercover as The Substitute.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/5/w780.jpg",
-        "moviedb_id": 1778143
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gLuS04p18Pemxs61uKy0YUmiPW0.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:6",
         "title": "Rico & Raini Rodriguez",
+        "released": "2020-02-07",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-02-07T00:00:00.000Z",
         "overview": "Actor Rico Rodriguez goes undercover as The Substitute, while his sister Raini Rodriguez pulls the string behind the scene. Rico plays a wacky neat freak, an intense karate instructor, and a middle school sub who thinks he’s teaching kindergarteners.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/6/w780.jpg",
-        "moviedb_id": 1800902
+        "thumbnail": "https://image.tmdb.org/t/p/w500/s1p6xm4juM3Rw55pEBeGly3iFDO.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:7",
         "title": "Asher Angel",
+        "released": "2020-02-08",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-02-08T00:00:00.000Z",
         "overview": "Musician and movie star Asher Angel goes undercover as The Substitute. Asher is disguised as a snooty former child genius, an obnoxious world record holder, and an overeager competitive eater.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/7/w780.jpg",
-        "moviedb_id": 2061298
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sjyTZEujlusPK0ovknOJjfXjb1T.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:8",
         "title": "Shaun White",
+        "released": "2020-02-15",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-02-15T00:00:00.000Z",
         "overview": "Professional Skateboarder Shaun White goes undercover as The Substitute and is transformed into a side hustling entrepreneur, a free spirited fashion savant, and an uptight, “by the rules” teacher with a special skill up his sleeve.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/8/w780.jpg",
-        "moviedb_id": 2061299
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2ax9C7xNDpvLOfRdpJUMLdsLEho.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:9",
         "title": "JoJo Siwa",
+        "released": "2020-02-22",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2020-02-22T00:00:00.000Z",
         "overview": "Superstar JoJo Siwa is transformed into The Substitute! Students on a space center field trip have a close encounter with Substitute staffer JoJo undercover as an unusual robot, a Pluto super fan, and a nerd who needs a major confidence boost.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/9/w780.jpg",
-        "moviedb_id": 2061300
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c7LDP7yykDe2YsaiA6ooD5g2XTp.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:10",
         "title": "Johnny Orlando",
+        "released": "2020-03-07",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2020-03-07T00:00:00.000Z",
         "overview": "Singer Johnny Orlando goes undercover as The Substitute where he is transformed into a colorful choreographer, a super-competitive jock, and a geography teacher who thinks everything is an escape room.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/10/w780.jpg",
-        "moviedb_id": 2174240
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ssHfDhcnuNJygEZVtQ2KDp3We11.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:11",
         "title": "Cooper Barnes",
+        "released": "2020-03-14",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2020-03-14T00:00:00.000Z",
         "overview": "Actor Cooper Barnes goes undercover as The Substitute where he is transformed into three outrageous characters: an archeologist who thinks he’s psychic, a wacky motivational speaker, and a paranoid spy.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/11/w780.jpg",
-        "moviedb_id": 2174241
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7N3y3Du7Dq0UXA4bnVpz1xIyWZf.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:1:12",
         "title": "Kel Mitchell",
+        "released": "2020-03-28",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2020-03-28T00:00:00.000Z",
         "overview": "Comedian Kel Mitchell transforms into a Substitute staffer who gives students a field trip to the park that they won’t forget! Kel unleashes new characters such as a crazy frontiersman, a wild survivalist, and lizard expert with a shocking secret.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/1/12/w780.jpg",
-        "moviedb_id": 2174242
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6URDB3Z3i7HS1ml0HGsULscqbO.jpg",
+        "runtime": 23
       },
       {
         "id": "tt10054958:2:1",
         "title": "Baby Ariel",
+        "released": "2020-10-31",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2020-10-31T00:00:00.000Z",
         "overview": "Superstar influencer Ariel Martin casts a spell on kids who are on a spooky haunted house field trip in this Halloween episode of The Substitute.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/1/w780.jpg",
-        "moviedb_id": 2519385
+        "runtime": 23
       },
       {
         "id": "tt10054958:2:2",
         "title": "Chloe Kim",
+        "released": "2020-11-07",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2020-11-07T00:00:00.000Z",
         "overview": "Olympic gold medalist and X Games champion Chloe Kim has a bad hair day, gets herself into a pickle, and defies a game of hot lava as The Substitute.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/2/w780.jpg",
-        "moviedb_id": 2519386
+        "runtime": 23
       },
       {
         "id": "tt10054958:2:3",
         "title": "Chris Paul",
+        "released": "2020-11-14",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2020-11-14T00:00:00.000Z",
         "overview": "Basketball star Chris Paul goes astro-nuts, becomes a piece of art, and slam dunks as The Substitute.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/3/w780.jpg",
-        "moviedb_id": 2519387
+        "runtime": 23
       },
       {
         "id": "tt10054958:2:4",
         "title": "The Miz",
+        "released": "2020-11-21",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2020-11-21T00:00:00.000Z",
         "overview": "Pro wrestler Mike \"The Miz\" Mezanin says heyo to mayo, goes astronomical, and gets prehistoric as The Substitute.",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/4/w780.jpg",
-        "moviedb_id": 2519388
+        "runtime": 23
       },
       {
         "id": "tt10054958:2:5",
         "title": "Gabriel Iglesias",
+        "released": "2020-11-28",
         "season": 2,
-        "episode": 5,
-        "number": 5,
-        "released": "2020-11-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/5/w780.jpg",
-        "moviedb_id": 3830503
+        "episode": 5
       },
       {
         "id": "tt10054958:2:6",
         "title": "DeAndre Jordan",
+        "released": "2020-12-05",
         "season": 2,
-        "episode": 6,
-        "number": 6,
-        "released": "2020-12-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/6/w780.jpg",
-        "moviedb_id": 3830504
+        "episode": 6
       },
       {
         "id": "tt10054958:2:7",
         "title": "Peyton List",
+        "released": "2020-12-12",
         "season": 2,
-        "episode": 7,
-        "number": 7,
-        "released": "2020-12-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/7/w780.jpg",
-        "moviedb_id": 3830505
+        "episode": 7
       },
       {
         "id": "tt10054958:2:8",
         "title": "Zedd",
+        "released": "2020-12-19",
         "season": 2,
-        "episode": 8,
-        "number": 8,
-        "released": "2020-12-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/8/w780.jpg",
-        "moviedb_id": 3830506
+        "episode": 8
       },
       {
         "id": "tt10054958:2:9",
         "title": "Lele Pons",
+        "released": "2020-12-26",
         "season": 2,
-        "episode": 9,
-        "number": 9,
-        "released": "2020-12-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/9/w780.jpg",
-        "moviedb_id": 3830507
+        "episode": 9
       },
       {
         "id": "tt10054958:2:10",
         "title": "Why Don’t We",
+        "released": "2021-01-02",
         "season": 2,
-        "episode": 10,
-        "number": 10,
-        "released": "2021-01-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/10/w780.jpg",
-        "moviedb_id": 3830508
+        "episode": 10
       },
       {
         "id": "tt10054958:2:11",
         "title": "Ty Dolla $ign",
+        "released": "2021-01-09",
         "season": 2,
-        "episode": 11,
-        "number": 11,
-        "released": "2021-01-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/11/w780.jpg",
-        "moviedb_id": 3830509
+        "episode": 11
       },
       {
         "id": "tt10054958:2:12",
         "title": "Juanpa Zurita",
+        "released": "2021-01-16",
         "season": 2,
-        "episode": 12,
-        "number": 12,
-        "released": "2021-01-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10054958/2/12/w780.jpg",
-        "moviedb_id": 3830510
+        "episode": 12
       }
     ]
   }

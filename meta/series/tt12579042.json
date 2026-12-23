@@ -16,248 +16,488 @@
     "imdb": "tt12579042",
     "tmdb_id": "98566",
     "tvdb_id": "376147",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Collection 1",
+        "overview": "",
+        "air_date": "2020-01-24",
+        "episode_count": 14,
+        "poster_path": "/wyMqpRT3k94VqNR2jAkOxwjqfgO.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Collection 2",
+        "overview": "",
+        "air_date": "2021-08-04",
+        "episode_count": 8,
+        "poster_path": "/fsUHOym88n3Eu96az74eN6XHcv7.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2060670,
+        "name": "Puddles",
+        "overview": "An adventurous young boy discovers that puddles can be portals to a fantastical world, but struggles to get his sister’s attention away from her phone to see the magic in the world around her.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/uBR7pJxVoxdls63fdhkon7hK1B6.jpg",
+        "vote_average": 8.5
+      },
+      {
+        "id": 2060671,
+        "name": "Exchange Student",
+        "overview": "Life is hard enough for an exchange student at a new school, but as the only earthling at a school for aliens, the central character in this fanciful story is the ultimate outsider and must prove her worth to be accepted by her unusual new classmates.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/8bNoCfz6xo1vBJdKoH5vsNUvpjL.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 2060672,
+        "name": "Lucky Toupée",
+        "overview": "This clever bit of balderdash lifts the lid on an original tale about a hijacked hairpiece, a gang of larcenous leprechauns, and a budding romance.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 6,
+        "still_path": "/ztQDdSl0sKpKQcUEFH0qopqsxE5.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 2060673,
+        "name": "Just a Thought",
+        "overview": "An awkward 12-year-old boy named Ollie experiences “bubble trouble” when his true feelings for a girl are embarrassingly revealed in the form of a physical thought bubble.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": "/iYgJQSrCY9XBHT6XN8GxmWP50D2.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 2060674,
+        "name": "Cycles",
+        "overview": "A story-centered around the true meaning of creating a home and the life that it holds inside its walls.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 9,
+        "still_path": "/5qeOF67XhvyJj9k8IQjwVKsfTsd.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 2060675,
+        "name": "Lightning in a Bottle",
+        "overview": "During a thunderstorm, a young boy’s effort to capture lightning in a glass bottle as part of a science fair project succeeds beyond his wildest expectations, but is shocked when he discovers the consequences of this unnatural feat.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/18ENsBTKinoGdhLmDxMslyImHl6.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 2060676,
+        "name": "The Race",
+        "overview": "Grim desperately needs one more soul to win his work competition, but his last scheduled collection at a rigorous bike race turns his world upside-down. At the finish line, he learns that life is not always about the trophy at the end of the race.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": "/hwuFhvoaOwkdyUTbUYzJFdGGTRX.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 2060677,
+        "name": "Hair-Jitsu",
+        "overview": "A young girl faces off against an evil hairdresser as she goes through imaginative lengths to avoid her first haircut.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": "/qw1YpQz3HMYW46SwtU0FrsZDWUb.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 2060678,
+        "name": "Downtown",
+        "overview": "A commuter’s disappointment in missing the bus turns into a colorful and unexpected joyride when the surrounding street art bursts to life, revealing the heart of the city from an entirely new perspective.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": "/517K5Upt4h74LcKi0mTjJCigr6s.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 2060679,
+        "name": "Jing Hua",
+        "overview": "A grieving martial artist pays tribute to her recently departed teacher by creating a painted world using a magical form of kung fu.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 7,
+        "still_path": "/xGwNCP6ZxeIjdOUGyE3fsv5sVv5.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 2060680,
+        "name": "Drop",
+        "overview": "A newly-formed raindrop falls to earth for the first time and has an unlikely and heartfelt encounter with a young girl that proves to be uplifting for both.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 8,
+        "still_path": "/6CbyLjTQtT5ZCAd6XJFC9SfiDqe.jpg",
+        "vote_average": 6.3
+      },
+      {
+        "id": 2060681,
+        "name": "Zenith",
+        "overview": "A luminous, ethereal stag bounds effortlessly through a dark expanse of the universe, leaving a galaxy of stars in its wake. When it accidentally creates a black hole that threatens to devour everything in sight, the stag is forced to make a decision that will leave a lasting impression.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 6,
+        "still_path": "/rfk0NhkXIQMK9ms4yyCOc5sz6m1.jpg",
+        "vote_average": 6.4
+      },
+      {
+        "id": 2060682,
+        "name": "Elephant in the Room",
+        "overview": "A lost baby elephant is taken in by a boy and his father to work on their banana plantation. As the two quickly bond, the boy discovers that his new best friend yearns for her family and home in the wild.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 8,
+        "still_path": "/rzkIq6LTaseL44R5TVer4hd1Duy.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 2060683,
+        "name": "Fetch",
+        "overview": "A child wants to play fetch with her pet. Unfortunately he’s wandered deep into an imposing forest.",
+        "air_date": "2020-01-24",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 7,
+        "still_path": "/q9llsdVEGICwAmR967VYhqBI7uQ.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 3075810,
+        "name": "Crosswalk",
+        "overview": "A law-abiding citizen must find his inner strength to cross the street at a light that won't change.",
+        "air_date": "2021-08-04",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/mcIqA1995K6UiDnzKm9uZDviMow.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 3075809,
+        "name": "Going Home",
+        "overview": "A story about growing up and the meaning of home in which a young adult repeatedly visits his hometown, but with every new arrival he starts to face the inevitable: change.",
+        "air_date": "2021-08-04",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/tiAnDv4atisKHqmAqHgDXjUBXuZ.jpg",
+        "vote_average": 7.3
+      },
+      {
+        "id": 3075812,
+        "name": "No. 2 to Kettering",
+        "overview": "On a dreary, ordinary morning, a girl learns how the power of laughter can lift even the most sullen among her fellow bus riders along their journey to Kettering.",
+        "air_date": "2021-08-04",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 6,
+        "still_path": "/7tHypiFFfpyLbaIl1dBatgTpUDX.jpg",
+        "vote_average": 5.6
+      },
+      {
+        "id": 3034749,
+        "name": "Dinosaur Barbarian",
+        "overview": "Battling evil is all in a day's work for Dinosaur Barbarian, but what about taking out the trash? Sometimes even a superhero needs to clean up his act.",
+        "air_date": "2021-08-04",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 6,
+        "still_path": "/fZHT1fLFuA2lX88poxVwWSd6GgL.jpg",
+        "vote_average": 5.6
+      },
+      {
+        "id": 3075811,
+        "name": "Songs to Sing in the Dark",
+        "overview": "Two creatures living in the depths of a dark cave engage in a battle of acoustic one-upmanship. As things escalate, they come to realize that they are stronger together.",
+        "air_date": "2021-08-04",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 5,
+        "still_path": "/fcD8Npn1B0jd9CssF9kLg4zO8O4.jpg",
+        "vote_average": 6.4
+      },
+      {
+        "id": 3909522,
+        "name": "Reflect",
+        "overview": "A ballet dancer battles her own reflection, overcoming doubt and fear by channeling her inner strength, grace and power.",
+        "air_date": "2022-09-14",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 3,
+        "still_path": "/70BLuRrF8CN7jcPRG3aFmnBoQ0M.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 7061755,
+        "name": "Life Drawings",
+        "overview": "An artist's passion and perseverance are told through a series of self-portraits.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": "/hRkEsKXUqbqEKRMnx6tdy4Rnw5B.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7061756,
+        "name": "Maddie & the Test",
+        "overview": "Ten-year-old Maddie confronts her deepest fears during a test at school.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 6,
+        "still_path": "/2qNhkroYVcmrL5MNdZSTNQwxBlX.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt12579042:1:1",
         "title": "Puddles",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-01-24T00:00:00.000Z",
         "overview": "An adventurous young boy discovers that puddles can be portals to a fantastical world, but struggles to get his sister’s attention away from her phone to see the magic in the world around her.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/1/w780.jpg",
-        "moviedb_id": 2060670
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uBR7pJxVoxdls63fdhkon7hK1B6.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:1:2",
         "title": "Exchange Student",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-01-24T00:00:01.000Z",
         "overview": "Life is hard enough for an exchange student at a new school, but as the only earthling at a school for aliens, the central character in this fanciful story is the ultimate outsider and must prove her worth to be accepted by her unusual new classmates.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/2/w780.jpg",
-        "moviedb_id": 2060671
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8bNoCfz6xo1vBJdKoH5vsNUvpjL.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:1:3",
         "title": "Lucky Toupée",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-01-24T00:00:02.000Z",
         "overview": "This clever bit of balderdash lifts the lid on an original tale about a hijacked hairpiece, a gang of larcenous leprechauns, and a budding romance.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/3/w780.jpg",
-        "moviedb_id": 2060672
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ztQDdSl0sKpKQcUEFH0qopqsxE5.jpg",
+        "runtime": 6
       },
       {
         "id": "tt12579042:1:4",
         "title": "Just a Thought",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-01-24T00:00:03.000Z",
         "overview": "An awkward 12-year-old boy named Ollie experiences “bubble trouble” when his true feelings for a girl are embarrassingly revealed in the form of a physical thought bubble.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/4/w780.jpg",
-        "moviedb_id": 2060673
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iYgJQSrCY9XBHT6XN8GxmWP50D2.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:1:5",
         "title": "Cycles",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-01-24T00:00:04.000Z",
         "overview": "A story-centered around the true meaning of creating a home and the life that it holds inside its walls.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/5/w780.jpg",
-        "moviedb_id": 2060674
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5qeOF67XhvyJj9k8IQjwVKsfTsd.jpg",
+        "runtime": 9
       },
       {
         "id": "tt12579042:1:6",
         "title": "Lightning in a Bottle",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-01-24T00:00:05.000Z",
         "overview": "During a thunderstorm, a young boy’s effort to capture lightning in a glass bottle as part of a science fair project succeeds beyond his wildest expectations, but is shocked when he discovers the consequences of this unnatural feat.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/6/w780.jpg",
-        "moviedb_id": 2060675
+        "thumbnail": "https://image.tmdb.org/t/p/w500/18ENsBTKinoGdhLmDxMslyImHl6.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:1:7",
         "title": "The Race",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-01-24T00:00:06.000Z",
         "overview": "Grim desperately needs one more soul to win his work competition, but his last scheduled collection at a rigorous bike race turns his world upside-down. At the finish line, he learns that life is not always about the trophy at the end of the race.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/7/w780.jpg",
-        "moviedb_id": 2060676
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hwuFhvoaOwkdyUTbUYzJFdGGTRX.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:1:8",
         "title": "Hair-Jitsu",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-01-24T00:00:07.000Z",
         "overview": "A young girl faces off against an evil hairdresser as she goes through imaginative lengths to avoid her first haircut.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/8/w780.jpg",
-        "moviedb_id": 2060677
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qw1YpQz3HMYW46SwtU0FrsZDWUb.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:1:9",
         "title": "Downtown",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2020-01-24T00:00:08.000Z",
         "overview": "A commuter’s disappointment in missing the bus turns into a colorful and unexpected joyride when the surrounding street art bursts to life, revealing the heart of the city from an entirely new perspective.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/9/w780.jpg",
-        "moviedb_id": 2060678
+        "thumbnail": "https://image.tmdb.org/t/p/w500/517K5Upt4h74LcKi0mTjJCigr6s.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:1:10",
         "title": "Jing Hua",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2020-01-24T00:00:09.000Z",
         "overview": "A grieving martial artist pays tribute to her recently departed teacher by creating a painted world using a magical form of kung fu.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/10/w780.jpg",
-        "moviedb_id": 2060679
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xGwNCP6ZxeIjdOUGyE3fsv5sVv5.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:1:11",
         "title": "Drop",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2020-01-24T00:00:10.000Z",
         "overview": "A newly-formed raindrop falls to earth for the first time and has an unlikely and heartfelt encounter with a young girl that proves to be uplifting for both.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/11/w780.jpg",
-        "moviedb_id": 2060680
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6CbyLjTQtT5ZCAd6XJFC9SfiDqe.jpg",
+        "runtime": 8
       },
       {
         "id": "tt12579042:1:12",
         "title": "Zenith",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2020-01-24T00:00:11.000Z",
         "overview": "A luminous, ethereal stag bounds effortlessly through a dark expanse of the universe, leaving a galaxy of stars in its wake. When it accidentally creates a black hole that threatens to devour everything in sight, the stag is forced to make a decision that will leave a lasting impression.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/12/w780.jpg",
-        "moviedb_id": 2060681
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rfk0NhkXIQMK9ms4yyCOc5sz6m1.jpg",
+        "runtime": 6
       },
       {
         "id": "tt12579042:1:13",
         "title": "Elephant in the Room",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2020-01-24T00:00:12.000Z",
         "overview": "A lost baby elephant is taken in by a boy and his father to work on their banana plantation. As the two quickly bond, the boy discovers that his new best friend yearns for her family and home in the wild.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/13/w780.jpg",
-        "moviedb_id": 2060682
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rzkIq6LTaseL44R5TVer4hd1Duy.jpg",
+        "runtime": 8
       },
       {
         "id": "tt12579042:1:14",
         "title": "Fetch",
+        "released": "2020-01-24",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2020-01-24T00:00:13.000Z",
         "overview": "A child wants to play fetch with her pet. Unfortunately he’s wandered deep into an imposing forest.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/1/14/w780.jpg",
-        "moviedb_id": 2060683
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q9llsdVEGICwAmR967VYhqBI7uQ.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:2:1",
         "title": "Crosswalk",
+        "released": "2021-08-04",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2021-08-04T00:00:00.000Z",
         "overview": "A law-abiding citizen must find his inner strength to cross the street at a light that won't change.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/2/1/w780.jpg",
-        "moviedb_id": 3075810
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mcIqA1995K6UiDnzKm9uZDviMow.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:2:2",
         "title": "Going Home",
+        "released": "2021-08-04",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2021-08-04T00:00:01.000Z",
         "overview": "A story about growing up and the meaning of home in which a young adult repeatedly visits his hometown, but with every new arrival he starts to face the inevitable: change.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/2/2/w780.jpg",
-        "moviedb_id": 3075809
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tiAnDv4atisKHqmAqHgDXjUBXuZ.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:2:3",
         "title": "No. 2 to Kettering",
+        "released": "2021-08-04",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2021-08-04T00:00:02.000Z",
         "overview": "On a dreary, ordinary morning, a girl learns how the power of laughter can lift even the most sullen among her fellow bus riders along their journey to Kettering.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/2/3/w780.jpg",
-        "moviedb_id": 3075812
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7tHypiFFfpyLbaIl1dBatgTpUDX.jpg",
+        "runtime": 6
       },
       {
         "id": "tt12579042:2:4",
         "title": "Dinosaur Barbarian",
+        "released": "2021-08-04",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2021-08-04T00:00:03.000Z",
         "overview": "Battling evil is all in a day's work for Dinosaur Barbarian, but what about taking out the trash? Sometimes even a superhero needs to clean up his act.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/2/4/w780.jpg",
-        "moviedb_id": 3034749
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fZHT1fLFuA2lX88poxVwWSd6GgL.jpg",
+        "runtime": 6
       },
       {
         "id": "tt12579042:2:5",
         "title": "Songs to Sing in the Dark",
+        "released": "2021-08-04",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2021-08-04T00:00:04.000Z",
         "overview": "Two creatures living in the depths of a dark cave engage in a battle of acoustic one-upmanship. As things escalate, they come to realize that they are stronger together.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/2/5/w780.jpg",
-        "moviedb_id": 3075811
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fcD8Npn1B0jd9CssF9kLg4zO8O4.jpg",
+        "runtime": 5
       },
       {
         "id": "tt12579042:2:6",
         "title": "Reflect",
+        "released": "2022-09-14",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-09-14T00:00:00.000Z",
         "overview": "A ballet dancer battles her own reflection, overcoming doubt and fear by channeling her inner strength, grace and power.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/2/6/w780.jpg",
-        "moviedb_id": 3909522
+        "thumbnail": "https://image.tmdb.org/t/p/w500/70BLuRrF8CN7jcPRG3aFmnBoQ0M.jpg",
+        "runtime": 3
       },
       {
         "id": "tt12579042:2:7",
         "title": "Life Drawings",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2026-03-19T00:00:00.000Z",
         "overview": "An artist's passion and perseverance are told through a series of self-portraits.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/2/7/w780.jpg",
-        "moviedb_id": 7061755
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hRkEsKXUqbqEKRMnx6tdy4Rnw5B.jpg",
+        "runtime": 7
       },
       {
         "id": "tt12579042:2:8",
         "title": "Maddie & the Test",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2026-03-19T00:00:01.000Z",
         "overview": "Ten-year-old Maddie confronts her deepest fears during a test at school.",
-        "thumbnail": "https://episodes.metahub.space/tt12579042/2/8/w780.jpg",
-        "moviedb_id": 7061756
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2qNhkroYVcmrL5MNdZSTNQwxBlX.jpg",
+        "runtime": 6
       }
     ]
   }

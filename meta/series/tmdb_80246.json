@@ -15,6 +15,120 @@
     "imdb_id": null,
     "imdb": null,
     "tmdb_id": "80246",
-    "tvdb_id": "354012"
+    "tvdb_id": "354012",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2018-06-15",
+        "episode_count": 5,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1507283,
+        "name": "Princess Grizbot",
+        "overview": "Grizelda's Grizmos build her a giant robot so she can keep the people of Rainbow Kingdom safe. But she's doing it for all the wrong reasons.",
+        "air_date": "2018-06-15",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 2
+      },
+      {
+        "id": 1507413,
+        "name": "Hino Tari Hullabaloo",
+        "overview": "Big problems arise when a too-busy True offers to watch a valuable egg for the Rainbow King, then puts Bartleby in charge of babysitting.",
+        "air_date": "2018-06-15",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1507414,
+        "name": "Queens of the Day and Night",
+        "overview": "The Rainbow Kingdom comes to a standstill when the Day Queen and the Night Queen decide to stick the sun and the moon together.",
+        "air_date": "2018-06-15",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1507415,
+        "name": "True Switcheroo",
+        "overview": "After digging up a powerful crystal that smells like peppermint, True and Bartleby switch places and get trapped inside each other's bodies!",
+        "air_date": "2018-06-15",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 1
+      },
+      {
+        "id": 1507416,
+        "name": "Fee Fi Fo Frookie",
+        "overview": "When Frookie and Bartleby get stuck inside a troll's twisty maze, True and Grizelda must work together to rescue them.",
+        "air_date": "2018-06-15",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
+    "videos": [
+      {
+        "id": "tmdb:80246:1:1",
+        "title": "Princess Grizbot",
+        "released": "2018-06-15",
+        "season": 1,
+        "episode": 1,
+        "overview": "Grizelda's Grizmos build her a giant robot so she can keep the people of Rainbow Kingdom safe. But she's doing it for all the wrong reasons.",
+        "runtime": 24
+      },
+      {
+        "id": "tmdb:80246:1:2",
+        "title": "Hino Tari Hullabaloo",
+        "released": "2018-06-15",
+        "season": 1,
+        "episode": 2,
+        "overview": "Big problems arise when a too-busy True offers to watch a valuable egg for the Rainbow King, then puts Bartleby in charge of babysitting.",
+        "runtime": 24
+      },
+      {
+        "id": "tmdb:80246:1:3",
+        "title": "Queens of the Day and Night",
+        "released": "2018-06-15",
+        "season": 1,
+        "episode": 3,
+        "overview": "The Rainbow Kingdom comes to a standstill when the Day Queen and the Night Queen decide to stick the sun and the moon together.",
+        "runtime": 24
+      },
+      {
+        "id": "tmdb:80246:1:4",
+        "title": "True Switcheroo",
+        "released": "2018-06-15",
+        "season": 1,
+        "episode": 4,
+        "overview": "After digging up a powerful crystal that smells like peppermint, True and Bartleby switch places and get trapped inside each other's bodies!",
+        "runtime": 24
+      },
+      {
+        "id": "tmdb:80246:1:5",
+        "title": "Fee Fi Fo Frookie",
+        "released": "2018-06-15",
+        "season": 1,
+        "episode": 5,
+        "overview": "When Frookie and Bartleby get stuck inside a troll's twisty maze, True and Grizelda must work together to rescue them.",
+        "runtime": 24
+      }
+    ]
   }
 }

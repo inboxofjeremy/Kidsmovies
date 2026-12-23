@@ -18,446 +18,826 @@
     "imdb": "tt10242176",
     "tmdb_id": "105348",
     "tvdb_id": "367041",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2019-07-20",
+        "episode_count": 20,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2020-04-15",
+        "episode_count": 20,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3147534,
+        "name": "Little Trouble in Big China",
+        "overview": "It’s the Lunar New year and Odlulu has accidentally brought a stone dragon to life!",
+        "air_date": "2019-07-20",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3147571,
+        "name": "A Wanderer in Paris",
+        "overview": "Odlulu has a magical shrinking key in France and has set her sights on the Great Race (aka the Tour de France).",
+        "air_date": "2019-07-21",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179653,
+        "name": "A Day in Turkey",
+        "overview": "Waldo and Wenda go to Turkey to find a sleeping rug for Arf. They meet a fellow Wanderer, Yasemin, and realize that their Turkish rug is actually a map to the Doubling Key!",
+        "air_date": "2019-07-27",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179654,
+        "name": "The Big New Mexico Pepper Hunt",
+        "overview": "When Odlulu challenges the Wanderers to win best chili (and a magic key) at the annual chili cook-off in New Mexico, Whitebeard pulls out his family recipe.",
+        "air_date": "2019-08-03",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179655,
+        "name": "Victoria Falls & Winters",
+        "overview": "When the watering hole at a Zimbabwean animal park dries up, the Wanderers arrive to the scene with a rain producing Weather Key.",
+        "air_date": "2019-08-10",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179657,
+        "name": "Vienna Voice-Versa",
+        "overview": "When Whitebeard attempts to magically enhance his voice for a singing duet with an old Wizard friend, he accidentally switches bodies with Arf.",
+        "air_date": "2019-08-17",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179658,
+        "name": "Costa Rica… IN COLOR!",
+        "overview": "Waldo and Wenda head to the Costa Rican rain forest to meet up with Wizard Featherbird and investigate why the beautiful birds of the forest have lost their color.",
+        "air_date": "2019-08-24",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179659,
+        "name": "Hang Ten in Tahiti",
+        "overview": "Waldo and Wenda head to Tahiti to help Wizard Wavybeard find his lost Wave Key. Odlulu sees the Wave Key as her chance to win the surf competition and earn a statue of herself on the beach.",
+        "air_date": "2019-08-31",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179661,
+        "name": "Yukon Do It",
+        "overview": "Arf gets a chance to run with sled dogs when he travels with Waldo and Wenda to wintry northern Canada to deliver an important package to Wizard Whitebeard is off watching the Northern Lights with a fellow wizard.",
+        "air_date": "2019-09-07",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179662,
+        "name": "The Strength of Scotland",
+        "overview": "Everyone heads to Scotland, where Odlulu is using the Strength Key to give her an advantage in the Highland Games.",
+        "air_date": "2019-09-14",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179664,
+        "name": "Hit or Myth in Greece",
+        "overview": "When Odlulu uses the Greek Myth Key to bring Greek myths to life so she can capture the Golden Fleece, the Wanderers embark on a legendary quest to restore order in modern Athens with the help of the mythic Jason of the Argo.",
+        "air_date": "2019-09-21",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 3179665,
+        "name": "Venice the Menace",
+        "overview": "Odlulu is in Venice, where she aims to become belle of the Venetian Carnival ball with the help of the Crystal Glass Key.",
+        "air_date": "2019-09-28",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179666,
+        "name": "Australian Blunder Down Under",
+        "overview": "When a mother kangaroo hops away with Waldo's hat on her head and Fritz in her pouch, Waldo, Wenda and Odlulu must work together to find them in the Australian outback by using the Talk to Animals Key.",
+        "air_date": "2019-10-05",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179667,
+        "name": "Big in Japan",
+        "overview": "When Odlulu zaps Fritz with the Mega Mega Monster key, he grows to the monster size and tries to eat all the noodles in the city.",
+        "air_date": "2019-10-12",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179668,
+        "name": "A New York Minute",
+        "overview": "Wizard Whitebeard has been training for months for a marathon in New York City. But Odlulu wants to win the race, so she uses the Slo-Mo Key to slow down all of the other runners.",
+        "air_date": "2019-10-19",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179669,
+        "name": "Bahama Drama",
+        "overview": "When Odlulu uses the Bubble Key to raise a sunken pirate ship in the Bahamas in her quest for sunken treasure.",
+        "air_date": "2019-10-26",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179670,
+        "name": "Chilling Out in Antarctica",
+        "overview": "The Wanderers travel to Antarctica to witness the annual march of the emperor penguins.",
+        "air_date": "2019-11-02",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179671,
+        "name": "Mini Mayhem in Moscow",
+        "overview": "After Whitebeard uses the Grow Key to make himself 40 feet tall, the key breaks! So the Wanderers take the key to Wizard Fix-It in Moscow.",
+        "air_date": "2019-11-09",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179672,
+        "name": "The Swiss Mess",
+        "overview": "The Wanderers head to Switzerland to get chocolate for Whitebeard's chocolate fondue fountain.",
+        "air_date": "2019-11-16",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3179673,
+        "name": "A Wanderer's Christmas",
+        "overview": "When Odlulu finds out she's on Santa's Naughty List, she travels the globe and tries to spread holiday cheer by adding to various Christmas celebra",
+        "air_date": "2019-11-23",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2328284,
+        "name": "It's on Like Amazon!",
+        "overview": "Waldo and Wenda go on a mission to return the borrowed Quick Bloom Key to its owner, an Amazon-dwelling wizard named Vinebeard.",
+        "air_date": "2020-04-15",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814138,
+        "name": "Mumbai Dance Party",
+        "overview": "Waldo, Wenda and Wizard Whitebeard visit a fellow Wizard in Mumbai to take part in a big Bollywood dance number.",
+        "air_date": "2020-04-22",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814142,
+        "name": "Riddle Me This, Egypt",
+        "overview": "Waldo and Wenda accompany Wizard Dustybeard on his latest archaeology expedition: finding the Lost Chamber of Magic Keys.",
+        "air_date": "2020-04-29",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814144,
+        "name": "Mad About Madagascar",
+        "overview": "The Wanderers travel to Madagascar to get fresh vanilla for Wizard Flambė. Odlulu is already there; using the Bouncy-Bounce Key to build an ice cream parlor up in a Baobab tree!",
+        "air_date": "2020-05-06",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814147,
+        "name": "Norway Out",
+        "overview": "Odlulu is on the hunt for the Wind Key so she can use it as the world's greatest hair dryer. But the Wind Key is too powerful for Odlulu to handle.",
+        "air_date": "2020-05-13",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814150,
+        "name": "Shadows of Bali",
+        "overview": "Odlulu uses the Shadow Puppet Key to create her own living shadows. When her mischievous shadows run off with the key.",
+        "air_date": "2020-05-20",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814152,
+        "name": "Where's Woof",
+        "overview": "When Woof disappears into the magic suitcase, Waldo and Wenda launch an international search for their happily wandering puppy.",
+        "air_date": "2020-05-27",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814153,
+        "name": "Jolly Olde England",
+        "overview": "Waldo and Wenda's plan to watch a soccer game in London is interrupted when Odlulu and Fritz use the Key in the Stone to summon a medieval castle in the middle of modern-day England.",
+        "air_date": "2020-06-03",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814155,
+        "name": "Galapagos a Go-Go",
+        "overview": "When Odlulu uses the Become an Animal Key to transform herself into different animals, she accidentally disrupts the Galapagos Islands animal populations.",
+        "air_date": "2020-06-10",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814157,
+        "name": "Toddle-Lu, Mexico City",
+        "overview": "Odlulu wants her own quinceañera, a traditional Mexican celebration for a girl's 15th birthday, so she uses the Grow-Up Key to skip ahead a few years.",
+        "air_date": "2020-06-17",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814160,
+        "name": "Mongolia-saurus",
+        "overview": "The Wanderers receive a WanderPost with some odd news from paleontologist, WIZARD AMBER: living dinosaurs are roaming around Mongolia!",
+        "air_date": "2020-06-24",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814162,
+        "name": "Nepal: Yeti or Not",
+        "overview": "When a Yeti is spotted in Nepal, chasing away all the locals, the Wanderers investigate only to find out it’s another Odlulu plot.",
+        "air_date": "2020-07-01",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814165,
+        "name": "A Welsh Trick & Treat",
+        "overview": "It’s Halloween time and the Wanderers get a WanderPost from Odlulu issuing a challenge: \"Come to my Haunted House in Wales… if you dare!\"",
+        "air_date": "2020-07-08",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814167,
+        "name": "Uh-Oh, Canada",
+        "overview": "The Wanderers and Whitebeard visit Wizard Blizzardbeard in Quebec City, Canada, for the big Wanderers Ice Hockey Tournament.",
+        "air_date": "2020-07-15",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814169,
+        "name": "Blue Moon Over Argentina",
+        "overview": "Odlulu takes the Guitar Key from Wizard Melodia in order to be the best guitar player in Buenos Aires. Only problem is that the Guitar Key is what Wizard Melodia plays the guitar to control the rising & setting of the blue moon every 2.5 years.",
+        "air_date": "2020-07-22",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814170,
+        "name": "Once Upon a Time in Denmark",
+        "overview": "When Odlulu uses the Fairytale Key to pull Hans Christian Andersen’s fairytale characters from an old storybook and into present day Copenhagen, the Wanderers must rely on their knowledge of these timeless stories to put these characters back where they belong.",
+        "air_date": "2020-07-29",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814171,
+        "name": "Baa-Baa for Now, New Zealand",
+        "overview": "When Odlulu enters Fritz as a dog in a sheepherding competition, Fritz uses the Magnet Key to gently guide all the sheep. But when he loses control of the sheep and they spill into Auckland, the Wanderers must find a way to lead the flock back where they belong.",
+        "air_date": "2020-08-05",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814172,
+        "name": "Trolling Through Iceland",
+        "overview": "When Odlulu uses a Wake-A-Troll Key to get her kite down from a tree, she accidentally brings two mythical Icelandic creatures to life. Using their wits and some Icelandic troll knowledge, the Wanderers must find a way to turn these mischievous creatures back to rock.",
+        "air_date": "2020-08-12",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814173,
+        "name": "Gibraltar Rocks!",
+        "overview": "When Waldo and Wenda head to WWS Great Magic Key Vault, located in Gibraltar, to find Whitebeard a key for his birthday, they find that Odlulu has already cleaned out the vault; the Wanderers must round up all these keys, and they’ll have to do it in time for Whitebeard’s surprise birthday party.",
+        "air_date": "2020-08-19",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2814174,
+        "name": "Flipping for Japan",
+        "overview": "Waldo and Wenda return to Japan for the big Wanderer gymnastics competition.",
+        "air_date": "2020-08-26",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10242176:1:1",
         "title": "Little Trouble in Big China",
+        "released": "2019-07-20",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-07-20T00:00:00.000Z",
         "overview": "It’s the Lunar New year and Odlulu has accidentally brought a stone dragon to life!",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/1/w780.jpg",
-        "moviedb_id": 3147534
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:2",
         "title": "A Wanderer in Paris",
+        "released": "2019-07-21",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2019-07-21T00:00:00.000Z",
         "overview": "Odlulu has a magical shrinking key in France and has set her sights on the Great Race (aka the Tour de France).",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/2/w780.jpg",
-        "moviedb_id": 3147571
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:3",
         "title": "A Day in Turkey",
+        "released": "2019-07-27",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2019-07-27T00:00:00.000Z",
         "overview": "Waldo and Wenda go to Turkey to find a sleeping rug for Arf. They meet a fellow Wanderer, Yasemin, and realize that their Turkish rug is actually a map to the Doubling Key!",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/3/w780.jpg",
-        "moviedb_id": 3179653
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:4",
         "title": "The Big New Mexico Pepper Hunt",
+        "released": "2019-08-03",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2019-08-03T00:00:00.000Z",
         "overview": "When Odlulu challenges the Wanderers to win best chili (and a magic key) at the annual chili cook-off in New Mexico, Whitebeard pulls out his family recipe.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/4/w780.jpg",
-        "moviedb_id": 3179654
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:5",
         "title": "Victoria Falls & Winters",
+        "released": "2019-08-10",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2019-08-10T00:00:00.000Z",
         "overview": "When the watering hole at a Zimbabwean animal park dries up, the Wanderers arrive to the scene with a rain producing Weather Key.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/5/w780.jpg",
-        "moviedb_id": 3179655
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:6",
         "title": "Vienna Voice-Versa",
+        "released": "2019-08-17",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2019-08-17T00:00:00.000Z",
         "overview": "When Whitebeard attempts to magically enhance his voice for a singing duet with an old Wizard friend, he accidentally switches bodies with Arf.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/6/w780.jpg",
-        "moviedb_id": 3179657
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:7",
         "title": "Costa Rica… IN COLOR!",
+        "released": "2019-08-24",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2019-08-24T00:00:00.000Z",
         "overview": "Waldo and Wenda head to the Costa Rican rain forest to meet up with Wizard Featherbird and investigate why the beautiful birds of the forest have lost their color.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/7/w780.jpg",
-        "moviedb_id": 3179658
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:8",
         "title": "Hang Ten in Tahiti",
+        "released": "2019-08-31",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2019-08-31T00:00:00.000Z",
         "overview": "Waldo and Wenda head to Tahiti to help Wizard Wavybeard find his lost Wave Key. Odlulu sees the Wave Key as her chance to win the surf competition and earn a statue of herself on the beach.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/8/w780.jpg",
-        "moviedb_id": 3179659
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:9",
         "title": "Yukon Do It",
+        "released": "2019-09-07",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2019-09-07T00:00:00.000Z",
         "overview": "Arf gets a chance to run with sled dogs when he travels with Waldo and Wenda to wintry northern Canada to deliver an important package to Wizard Whitebeard is off watching the Northern Lights with a fellow wizard.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/9/w780.jpg",
-        "moviedb_id": 3179661
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:10",
         "title": "The Strength of Scotland",
+        "released": "2019-09-14",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2019-09-14T00:00:00.000Z",
         "overview": "Everyone heads to Scotland, where Odlulu is using the Strength Key to give her an advantage in the Highland Games.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/10/w780.jpg",
-        "moviedb_id": 3179662
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:11",
         "title": "Hit or Myth in Greece",
+        "released": "2019-09-21",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2019-09-21T00:00:00.000Z",
         "overview": "When Odlulu uses the Greek Myth Key to bring Greek myths to life so she can capture the Golden Fleece, the Wanderers embark on a legendary quest to restore order in modern Athens with the help of the mythic Jason of the Argo.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/11/w780.jpg",
-        "moviedb_id": 3179664
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:12",
         "title": "Venice the Menace",
+        "released": "2019-09-28",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2019-09-28T00:00:00.000Z",
         "overview": "Odlulu is in Venice, where she aims to become belle of the Venetian Carnival ball with the help of the Crystal Glass Key.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/12/w780.jpg",
-        "moviedb_id": 3179665
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:13",
         "title": "Australian Blunder Down Under",
+        "released": "2019-10-05",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2019-10-05T00:00:00.000Z",
         "overview": "When a mother kangaroo hops away with Waldo's hat on her head and Fritz in her pouch, Waldo, Wenda and Odlulu must work together to find them in the Australian outback by using the Talk to Animals Key.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/13/w780.jpg",
-        "moviedb_id": 3179666
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:14",
         "title": "Big in Japan",
+        "released": "2019-10-12",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2019-10-12T00:00:00.000Z",
         "overview": "When Odlulu zaps Fritz with the Mega Mega Monster key, he grows to the monster size and tries to eat all the noodles in the city.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/14/w780.jpg",
-        "moviedb_id": 3179667
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:15",
         "title": "A New York Minute",
+        "released": "2019-10-19",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2019-10-19T00:00:00.000Z",
         "overview": "Wizard Whitebeard has been training for months for a marathon in New York City. But Odlulu wants to win the race, so she uses the Slo-Mo Key to slow down all of the other runners.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/15/w780.jpg",
-        "moviedb_id": 3179668
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:16",
         "title": "Bahama Drama",
+        "released": "2019-10-26",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2019-10-26T00:00:00.000Z",
         "overview": "When Odlulu uses the Bubble Key to raise a sunken pirate ship in the Bahamas in her quest for sunken treasure.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/16/w780.jpg",
-        "moviedb_id": 3179669
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:17",
         "title": "Chilling Out in Antarctica",
+        "released": "2019-11-02",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2019-11-02T00:00:00.000Z",
         "overview": "The Wanderers travel to Antarctica to witness the annual march of the emperor penguins.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/17/w780.jpg",
-        "moviedb_id": 3179670
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:18",
         "title": "Mini Mayhem in Moscow",
+        "released": "2019-11-09",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2019-11-09T00:00:00.000Z",
         "overview": "After Whitebeard uses the Grow Key to make himself 40 feet tall, the key breaks! So the Wanderers take the key to Wizard Fix-It in Moscow.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/18/w780.jpg",
-        "moviedb_id": 3179671
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:19",
         "title": "The Swiss Mess",
+        "released": "2019-11-16",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2019-11-16T00:00:00.000Z",
         "overview": "The Wanderers head to Switzerland to get chocolate for Whitebeard's chocolate fondue fountain.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/19/w780.jpg",
-        "moviedb_id": 3179672
+        "runtime": 22
       },
       {
         "id": "tt10242176:1:20",
         "title": "A Wanderer's Christmas",
+        "released": "2019-11-23",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2019-11-23T00:00:00.000Z",
         "overview": "When Odlulu finds out she's on Santa's Naughty List, she travels the globe and tries to spread holiday cheer by adding to various Christmas celebra",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/1/20/w780.jpg",
-        "moviedb_id": 3179673
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:1",
         "title": "It's on Like Amazon!",
+        "released": "2020-04-15",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2020-04-15T00:00:00.000Z",
         "overview": "Waldo and Wenda go on a mission to return the borrowed Quick Bloom Key to its owner, an Amazon-dwelling wizard named Vinebeard.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/1/w780.jpg",
-        "moviedb_id": 2328284
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:2",
         "title": "Mumbai Dance Party",
+        "released": "2020-04-22",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2020-04-22T00:00:00.000Z",
         "overview": "Waldo, Wenda and Wizard Whitebeard visit a fellow Wizard in Mumbai to take part in a big Bollywood dance number.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/2/w780.jpg",
-        "moviedb_id": 2814138
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:3",
         "title": "Riddle Me This, Egypt",
+        "released": "2020-04-29",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2020-04-29T00:00:00.000Z",
         "overview": "Waldo and Wenda accompany Wizard Dustybeard on his latest archaeology expedition: finding the Lost Chamber of Magic Keys.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/3/w780.jpg",
-        "moviedb_id": 2814142
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:4",
         "title": "Mad About Madagascar",
+        "released": "2020-05-06",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2020-05-06T00:00:00.000Z",
         "overview": "The Wanderers travel to Madagascar to get fresh vanilla for Wizard Flambė. Odlulu is already there; using the Bouncy-Bounce Key to build an ice cream parlor up in a Baobab tree!",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/4/w780.jpg",
-        "moviedb_id": 2814144
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:5",
         "title": "Norway Out",
+        "released": "2020-05-13",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2020-05-13T00:00:00.000Z",
         "overview": "Odlulu is on the hunt for the Wind Key so she can use it as the world's greatest hair dryer. But the Wind Key is too powerful for Odlulu to handle.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/5/w780.jpg",
-        "moviedb_id": 2814147
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:6",
         "title": "Shadows of Bali",
+        "released": "2020-05-20",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2020-05-20T00:00:00.000Z",
         "overview": "Odlulu uses the Shadow Puppet Key to create her own living shadows. When her mischievous shadows run off with the key.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/6/w780.jpg",
-        "moviedb_id": 2814150
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:7",
         "title": "Where's Woof",
+        "released": "2020-05-27",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2020-05-27T00:00:00.000Z",
         "overview": "When Woof disappears into the magic suitcase, Waldo and Wenda launch an international search for their happily wandering puppy.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/7/w780.jpg",
-        "moviedb_id": 2814152
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:8",
         "title": "Jolly Olde England",
+        "released": "2020-06-03",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2020-06-03T00:00:00.000Z",
         "overview": "Waldo and Wenda's plan to watch a soccer game in London is interrupted when Odlulu and Fritz use the Key in the Stone to summon a medieval castle in the middle of modern-day England.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/8/w780.jpg",
-        "moviedb_id": 2814153
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:9",
         "title": "Galapagos a Go-Go",
+        "released": "2020-06-10",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2020-06-10T00:00:00.000Z",
         "overview": "When Odlulu uses the Become an Animal Key to transform herself into different animals, she accidentally disrupts the Galapagos Islands animal populations.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/9/w780.jpg",
-        "moviedb_id": 2814155
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:10",
         "title": "Toddle-Lu, Mexico City",
+        "released": "2020-06-17",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2020-06-17T00:00:00.000Z",
         "overview": "Odlulu wants her own quinceañera, a traditional Mexican celebration for a girl's 15th birthday, so she uses the Grow-Up Key to skip ahead a few years.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/10/w780.jpg",
-        "moviedb_id": 2814157
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:11",
         "title": "Mongolia-saurus",
+        "released": "2020-06-24",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2020-06-24T00:00:00.000Z",
         "overview": "The Wanderers receive a WanderPost with some odd news from paleontologist, WIZARD AMBER: living dinosaurs are roaming around Mongolia!",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/11/w780.jpg",
-        "moviedb_id": 2814160
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:12",
         "title": "Nepal: Yeti or Not",
+        "released": "2020-07-01",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2020-07-01T00:00:00.000Z",
         "overview": "When a Yeti is spotted in Nepal, chasing away all the locals, the Wanderers investigate only to find out it’s another Odlulu plot.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/12/w780.jpg",
-        "moviedb_id": 2814162
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:13",
         "title": "A Welsh Trick & Treat",
+        "released": "2020-07-08",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2020-07-08T00:00:00.000Z",
         "overview": "It’s Halloween time and the Wanderers get a WanderPost from Odlulu issuing a challenge: \"Come to my Haunted House in Wales… if you dare!\"",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/13/w780.jpg",
-        "moviedb_id": 2814165
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:14",
         "title": "Uh-Oh, Canada",
+        "released": "2020-07-15",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2020-07-15T00:00:00.000Z",
         "overview": "The Wanderers and Whitebeard visit Wizard Blizzardbeard in Quebec City, Canada, for the big Wanderers Ice Hockey Tournament.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/14/w780.jpg",
-        "moviedb_id": 2814167
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:15",
         "title": "Blue Moon Over Argentina",
+        "released": "2020-07-22",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2020-07-22T00:00:00.000Z",
         "overview": "Odlulu takes the Guitar Key from Wizard Melodia in order to be the best guitar player in Buenos Aires. Only problem is that the Guitar Key is what Wizard Melodia plays the guitar to control the rising & setting of the blue moon every 2.5 years.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/15/w780.jpg",
-        "moviedb_id": 2814169
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:16",
         "title": "Once Upon a Time in Denmark",
+        "released": "2020-07-29",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2020-07-29T00:00:00.000Z",
         "overview": "When Odlulu uses the Fairytale Key to pull Hans Christian Andersen’s fairytale characters from an old storybook and into present day Copenhagen, the Wanderers must rely on their knowledge of these timeless stories to put these characters back where they belong.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/16/w780.jpg",
-        "moviedb_id": 2814170
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:17",
         "title": "Baa-Baa for Now, New Zealand",
+        "released": "2020-08-05",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2020-08-05T00:00:00.000Z",
         "overview": "When Odlulu enters Fritz as a dog in a sheepherding competition, Fritz uses the Magnet Key to gently guide all the sheep. But when he loses control of the sheep and they spill into Auckland, the Wanderers must find a way to lead the flock back where they belong.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/17/w780.jpg",
-        "moviedb_id": 2814171
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:18",
         "title": "Trolling Through Iceland",
+        "released": "2020-08-12",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2020-08-12T00:00:00.000Z",
         "overview": "When Odlulu uses a Wake-A-Troll Key to get her kite down from a tree, she accidentally brings two mythical Icelandic creatures to life. Using their wits and some Icelandic troll knowledge, the Wanderers must find a way to turn these mischievous creatures back to rock.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/18/w780.jpg",
-        "moviedb_id": 2814172
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:19",
         "title": "Gibraltar Rocks!",
+        "released": "2020-08-19",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2020-08-19T00:00:00.000Z",
         "overview": "When Waldo and Wenda head to WWS Great Magic Key Vault, located in Gibraltar, to find Whitebeard a key for his birthday, they find that Odlulu has already cleaned out the vault; the Wanderers must round up all these keys, and they’ll have to do it in time for Whitebeard’s surprise birthday party.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/19/w780.jpg",
-        "moviedb_id": 2814173
+        "runtime": 22
       },
       {
         "id": "tt10242176:2:20",
         "title": "Flipping for Japan",
+        "released": "2020-08-26",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2020-08-26T00:00:00.000Z",
         "overview": "Waldo and Wenda return to Japan for the big Wanderer gymnastics competition.",
-        "thumbnail": "https://episodes.metahub.space/tt10242176/2/20/w780.jpg",
-        "moviedb_id": 2814174
+        "runtime": 22
       }
     ]
   }

@@ -16,556 +16,929 @@
     "imdb": "tt30332037",
     "tmdb_id": "275502",
     "tvdb_id": "449595",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "episode_count": 26,
+        "poster_path": "/hHiDEK3CCOYcIJXUsg71LWcCir4.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "episode_count": 24,
+        "poster_path": "/dTcHzn3sOPQXTVu0V9ChFqhD4fb.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5714197,
+        "name": "The Wobbly Fang",
+        "overview": "First episode",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714204,
+        "name": "The School Trip",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714206,
+        "name": "Isadora Goes Vampire",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714207,
+        "name": "Double Booked",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714209,
+        "name": "Broken Wand",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714210,
+        "name": "Ghost Goal",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714225,
+        "name": "The Shooting Star",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714222,
+        "name": "Unsleepover",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714220,
+        "name": "Save the Tree",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714228,
+        "name": "Three’s a Crowd",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714292,
+        "name": "Vampire Talent Show",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714294,
+        "name": "The Glitter Dragon",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714320,
+        "name": "Flight Fright",
+        "overview": "",
+        "air_date": "2024-02-17",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714321,
+        "name": "The New Girl",
+        "overview": "",
+        "air_date": "2024-02-17",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714323,
+        "name": "Dragon Camp",
+        "overview": "",
+        "air_date": "2024-02-17",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714324,
+        "name": "Sponge and Sprinkles",
+        "overview": "",
+        "air_date": "2024-02-17",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714325,
+        "name": "Fairy Vampire Kitten",
+        "overview": "",
+        "air_date": "2024-02-17",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714326,
+        "name": "Isadora Moon’s Winter Magic",
+        "overview": "",
+        "air_date": "2024-02-17",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714327,
+        "name": "Too Many Mirabelles",
+        "overview": "",
+        "air_date": "2024-02-17",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714328,
+        "name": "Catch that Fang",
+        "overview": "",
+        "air_date": "2024-03-07",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714329,
+        "name": "Ghost Hunt",
+        "overview": "",
+        "air_date": "2024-03-23",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714330,
+        "name": "The Dragon Migration",
+        "overview": "",
+        "air_date": "2024-03-24",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714331,
+        "name": "Fairy Lessons",
+        "overview": "",
+        "air_date": "2024-03-25",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714333,
+        "name": "Fly Isadora Fly!",
+        "overview": "",
+        "air_date": "2024-03-26",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714334,
+        "name": "Isadora Takes Charge",
+        "overview": "",
+        "air_date": "2024-03-27",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714335,
+        "name": "Playground Craze",
+        "overview": "",
+        "air_date": "2024-03-28",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714303,
+        "name": "Isadora Moon’s Mermaid Adventure",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714304,
+        "name": "Isadora Has a Birthday",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714305,
+        "name": "False Fangs",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714306,
+        "name": "Mermaid Sleepover",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714307,
+        "name": "Zoe’s Magical Moment",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714308,
+        "name": "Omari Finds His Groove",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714309,
+        "name": "The Sea Unicorn",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714311,
+        "name": "Hide and Shriek",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714312,
+        "name": "Grandbabysitting",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714313,
+        "name": "Primrose’s Bluebells",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714314,
+        "name": "Moon Mansion Mystery",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5714315,
+        "name": "Snow Dragon Trek",
+        "overview": "",
+        "air_date": "2024-09-01",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938977,
+        "name": "Magic Pox",
+        "overview": "",
+        "air_date": "2024-09-08",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938978,
+        "name": "Mignonette Moves In",
+        "overview": "",
+        "air_date": "2024-09-15",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938979,
+        "name": "Fairy Forest Ballet",
+        "overview": "",
+        "air_date": "2024-09-22",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938980,
+        "name": "The Lost Crown",
+        "overview": "",
+        "air_date": "2024-09-29",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938981,
+        "name": "Isadora Goes to the Ballet",
+        "overview": "",
+        "air_date": "2024-10-06",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938982,
+        "name": "Brooms Behaving Badly",
+        "overview": "",
+        "air_date": "2024-10-13",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938984,
+        "name": "Rainbow Quest",
+        "overview": "",
+        "air_date": "2024-10-20",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938985,
+        "name": "Delphina Rules",
+        "overview": "",
+        "air_date": "2024-10-27",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938987,
+        "name": "Oscar Finds His Boo",
+        "overview": "",
+        "air_date": "2024-11-03",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938988,
+        "name": "Wilbur's Magical Mishap",
+        "overview": "",
+        "air_date": "2024-11-10",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938991,
+        "name": "Grandpa Makes Magic",
+        "overview": "",
+        "air_date": "2024-11-17",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6938992,
+        "name": "Aunt Crystal's Magic",
+        "overview": "",
+        "air_date": "2024-11-24",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt30332037:1:1",
         "title": "The Wobbly Fang",
+        "released": "2023-11-17",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-11-17T00:00:00.000Z",
-        "overview": "First episode",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/1/w780.jpg",
-        "moviedb_id": 5714197
+        "overview": "First episode"
       },
       {
         "id": "tt30332037:1:2",
         "title": "The School Trip",
+        "released": "2023-11-17",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "2023-11-17T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/2/w780.jpg",
-        "moviedb_id": 5714204
+        "episode": 2
       },
       {
         "id": "tt30332037:1:3",
         "title": "Isadora Goes Vampire",
+        "released": "2023-11-17",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "2023-11-17T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/3/w780.jpg",
-        "moviedb_id": 5714206
+        "episode": 3
       },
       {
         "id": "tt30332037:1:4",
         "title": "Double Booked",
+        "released": "2023-11-17",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "2023-11-17T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/4/w780.jpg",
-        "moviedb_id": 5714207
+        "episode": 4
       },
       {
         "id": "tt30332037:1:5",
         "title": "Broken Wand",
+        "released": "2023-11-17",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "2023-11-17T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/5/w780.jpg",
-        "moviedb_id": 5714209
+        "episode": 5
       },
       {
         "id": "tt30332037:1:6",
         "title": "Ghost Goal",
+        "released": "2023-11-17",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "2023-11-17T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/6/w780.jpg",
-        "moviedb_id": 5714210
+        "episode": 6
       },
       {
         "id": "tt30332037:1:7",
         "title": "The Shooting Star",
+        "released": "2023-11-17",
         "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "2023-11-17T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/7/w780.jpg",
-        "moviedb_id": 5714225
+        "episode": 7
       },
       {
         "id": "tt30332037:1:8",
         "title": "Unsleepover",
+        "released": "2023-11-17",
         "season": 1,
-        "episode": 8,
-        "number": 8,
-        "released": "2023-11-17T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/8/w780.jpg",
-        "moviedb_id": 5714222
+        "episode": 8
       },
       {
         "id": "tt30332037:1:9",
         "title": "Save the Tree",
+        "released": "2023-11-17",
         "season": 1,
-        "episode": 9,
-        "number": 9,
-        "released": "2023-11-17T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/9/w780.jpg",
-        "moviedb_id": 5714220
+        "episode": 9
       },
       {
         "id": "tt30332037:1:10",
         "title": "Three’s a Crowd",
+        "released": "2023-11-17",
         "season": 1,
-        "episode": 10,
-        "number": 10,
-        "released": "2023-11-17T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/10/w780.jpg",
-        "moviedb_id": 5714228
+        "episode": 10
       },
       {
         "id": "tt30332037:1:11",
         "title": "Vampire Talent Show",
+        "released": "2023-11-17",
         "season": 1,
-        "episode": 11,
-        "number": 11,
-        "released": "2023-11-17T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/11/w780.jpg",
-        "moviedb_id": 5714292
+        "episode": 11
       },
       {
         "id": "tt30332037:1:12",
         "title": "The Glitter Dragon",
+        "released": "2023-11-17",
         "season": 1,
-        "episode": 12,
-        "number": 12,
-        "released": "2023-11-17T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/12/w780.jpg",
-        "moviedb_id": 5714294
+        "episode": 12
       },
       {
         "id": "tt30332037:1:13",
         "title": "Flight Fright",
+        "released": "2024-02-17",
         "season": 1,
-        "episode": 13,
-        "number": 13,
-        "released": "2024-02-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/13/w780.jpg",
-        "moviedb_id": 5714320
+        "episode": 13
       },
       {
         "id": "tt30332037:1:14",
         "title": "The New Girl",
+        "released": "2024-02-17",
         "season": 1,
-        "episode": 14,
-        "number": 14,
-        "released": "2024-02-17T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/14/w780.jpg",
-        "moviedb_id": 5714321
+        "episode": 14
       },
       {
         "id": "tt30332037:1:15",
         "title": "Dragon Camp",
+        "released": "2024-02-17",
         "season": 1,
-        "episode": 15,
-        "number": 15,
-        "released": "2024-02-17T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/15/w780.jpg",
-        "moviedb_id": 5714323
+        "episode": 15
       },
       {
         "id": "tt30332037:1:16",
         "title": "Sponge and Sprinkles",
+        "released": "2024-02-17",
         "season": 1,
-        "episode": 16,
-        "number": 16,
-        "released": "2024-02-17T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/16/w780.jpg",
-        "moviedb_id": 5714324
+        "episode": 16
       },
       {
         "id": "tt30332037:1:17",
         "title": "Fairy Vampire Kitten",
+        "released": "2024-02-17",
         "season": 1,
-        "episode": 17,
-        "number": 17,
-        "released": "2024-02-17T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/17/w780.jpg",
-        "moviedb_id": 5714325
+        "episode": 17
       },
       {
         "id": "tt30332037:1:18",
         "title": "Isadora Moon’s Winter Magic",
+        "released": "2024-02-17",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2024-02-17T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/18/w780.jpg",
-        "moviedb_id": 5714326
+        "runtime": 22
       },
       {
         "id": "tt30332037:1:19",
         "title": "Too Many Mirabelles",
+        "released": "2024-02-17",
         "season": 1,
-        "episode": 19,
-        "number": 19,
-        "released": "2024-02-17T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/19/w780.jpg",
-        "moviedb_id": 5714327
+        "episode": 19
       },
       {
         "id": "tt30332037:1:20",
         "title": "Catch that Fang",
+        "released": "2024-03-07",
         "season": 1,
-        "episode": 20,
-        "number": 20,
-        "released": "2024-03-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/20/w780.jpg",
-        "moviedb_id": 5714328
+        "episode": 20
       },
       {
         "id": "tt30332037:1:21",
         "title": "Ghost Hunt",
+        "released": "2024-03-23",
         "season": 1,
-        "episode": 21,
-        "number": 21,
-        "released": "2024-03-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/21/w780.jpg",
-        "moviedb_id": 5714329
+        "episode": 21
       },
       {
         "id": "tt30332037:1:22",
         "title": "The Dragon Migration",
+        "released": "2024-03-24",
         "season": 1,
-        "episode": 22,
-        "number": 22,
-        "released": "2024-03-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/22/w780.jpg",
-        "moviedb_id": 5714330
+        "episode": 22
       },
       {
         "id": "tt30332037:1:23",
         "title": "Fairy Lessons",
+        "released": "2024-03-25",
         "season": 1,
-        "episode": 23,
-        "number": 23,
-        "released": "2024-03-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/23/w780.jpg",
-        "moviedb_id": 5714331
+        "episode": 23
       },
       {
         "id": "tt30332037:1:24",
         "title": "Fly Isadora Fly!",
+        "released": "2024-03-26",
         "season": 1,
-        "episode": 24,
-        "number": 24,
-        "released": "2024-03-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/24/w780.jpg",
-        "moviedb_id": 5714333
+        "episode": 24
       },
       {
         "id": "tt30332037:1:25",
         "title": "Isadora Takes Charge",
+        "released": "2024-03-27",
         "season": 1,
-        "episode": 25,
-        "number": 25,
-        "released": "2024-03-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/25/w780.jpg",
-        "moviedb_id": 5714334
+        "episode": 25
       },
       {
         "id": "tt30332037:1:26",
         "title": "Playground Craze",
+        "released": "2024-03-28",
         "season": 1,
-        "episode": 26,
-        "number": 26,
-        "released": "2024-03-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/1/26/w780.jpg",
-        "moviedb_id": 5714335
+        "episode": 26
       },
       {
         "id": "tt30332037:2:1",
         "title": "Isadora Moon’s Mermaid Adventure",
+        "released": "2024-09-01",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-09-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/1/w780.jpg",
-        "moviedb_id": 5714303
+        "runtime": 22
       },
       {
         "id": "tt30332037:2:2",
         "title": "Isadora Has a Birthday",
+        "released": "2024-09-01",
         "season": 2,
-        "episode": 2,
-        "number": 2,
-        "released": "2024-09-01T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/2/w780.jpg",
-        "moviedb_id": 5714304
+        "episode": 2
       },
       {
         "id": "tt30332037:2:3",
         "title": "False Fangs",
+        "released": "2024-09-01",
         "season": 2,
-        "episode": 3,
-        "number": 3,
-        "released": "2024-09-01T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/3/w780.jpg",
-        "moviedb_id": 5714305
+        "episode": 3
       },
       {
         "id": "tt30332037:2:4",
         "title": "Mermaid Sleepover",
+        "released": "2024-09-01",
         "season": 2,
-        "episode": 4,
-        "number": 4,
-        "released": "2024-09-01T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/4/w780.jpg",
-        "moviedb_id": 5714306
+        "episode": 4
       },
       {
         "id": "tt30332037:2:5",
         "title": "Zoe’s Magical Moment",
+        "released": "2024-09-01",
         "season": 2,
-        "episode": 5,
-        "number": 5,
-        "released": "2024-09-01T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/5/w780.jpg",
-        "moviedb_id": 5714307
+        "episode": 5
       },
       {
         "id": "tt30332037:2:6",
         "title": "Omari Finds His Groove",
+        "released": "2024-09-01",
         "season": 2,
-        "episode": 6,
-        "number": 6,
-        "released": "2024-09-01T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/6/w780.jpg",
-        "moviedb_id": 5714308
+        "episode": 6
       },
       {
         "id": "tt30332037:2:7",
         "title": "The Sea Unicorn",
+        "released": "2024-09-01",
         "season": 2,
-        "episode": 7,
-        "number": 7,
-        "released": "2024-09-01T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/7/w780.jpg",
-        "moviedb_id": 5714309
+        "episode": 7
       },
       {
         "id": "tt30332037:2:8",
         "title": "Hide and Shriek",
+        "released": "2024-09-01",
         "season": 2,
-        "episode": 8,
-        "number": 8,
-        "released": "2024-09-01T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/8/w780.jpg",
-        "moviedb_id": 5714311
+        "episode": 8
       },
       {
         "id": "tt30332037:2:9",
         "title": "Grandbabysitting",
+        "released": "2024-09-01",
         "season": 2,
-        "episode": 9,
-        "number": 9,
-        "released": "2024-09-01T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/9/w780.jpg",
-        "moviedb_id": 5714312
+        "episode": 9
       },
       {
         "id": "tt30332037:2:10",
         "title": "Primrose’s Bluebells",
+        "released": "2024-09-01",
         "season": 2,
-        "episode": 10,
-        "number": 10,
-        "released": "2024-09-01T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/10/w780.jpg",
-        "moviedb_id": 5714313
+        "episode": 10
       },
       {
         "id": "tt30332037:2:11",
         "title": "Moon Mansion Mystery",
+        "released": "2024-09-01",
         "season": 2,
-        "episode": 11,
-        "number": 11,
-        "released": "2024-09-01T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/11/w780.jpg",
-        "moviedb_id": 5714314
+        "episode": 11
       },
       {
         "id": "tt30332037:2:12",
         "title": "Snow Dragon Trek",
+        "released": "2024-09-01",
         "season": 2,
-        "episode": 12,
-        "number": 12,
-        "released": "2024-09-01T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/12/w780.jpg",
-        "moviedb_id": 5714315
+        "episode": 12
       },
       {
         "id": "tt30332037:2:13",
         "title": "Magic Pox",
+        "released": "2024-09-08",
         "season": 2,
-        "episode": 13,
-        "number": 13,
-        "released": "2024-09-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/13/w780.jpg",
-        "moviedb_id": 6938977
+        "episode": 13
       },
       {
         "id": "tt30332037:2:14",
         "title": "Mignonette Moves In",
+        "released": "2024-09-15",
         "season": 2,
-        "episode": 14,
-        "number": 14,
-        "released": "2024-09-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/14/w780.jpg",
-        "moviedb_id": 6938978
+        "episode": 14
       },
       {
         "id": "tt30332037:2:15",
         "title": "Fairy Forest Ballet",
+        "released": "2024-09-22",
         "season": 2,
-        "episode": 15,
-        "number": 15,
-        "released": "2024-09-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/15/w780.jpg",
-        "moviedb_id": 6938979
+        "episode": 15
       },
       {
         "id": "tt30332037:2:16",
         "title": "The Lost Crown",
+        "released": "2024-09-29",
         "season": 2,
-        "episode": 16,
-        "number": 16,
-        "released": "2024-09-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/16/w780.jpg",
-        "moviedb_id": 6938980
+        "episode": 16
       },
       {
         "id": "tt30332037:2:17",
         "title": "Isadora Goes to the Ballet",
+        "released": "2024-10-06",
         "season": 2,
-        "episode": 17,
-        "number": 17,
-        "released": "2024-10-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/17/w780.jpg",
-        "moviedb_id": 6938981
+        "episode": 17
       },
       {
         "id": "tt30332037:2:18",
         "title": "Brooms Behaving Badly",
+        "released": "2024-10-13",
         "season": 2,
-        "episode": 18,
-        "number": 18,
-        "released": "2024-10-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/18/w780.jpg",
-        "moviedb_id": 6938982
+        "episode": 18
       },
       {
         "id": "tt30332037:2:19",
         "title": "Rainbow Quest",
+        "released": "2024-10-20",
         "season": 2,
-        "episode": 19,
-        "number": 19,
-        "released": "2024-10-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/19/w780.jpg",
-        "moviedb_id": 6938984
+        "episode": 19
       },
       {
         "id": "tt30332037:2:20",
         "title": "Delphina Rules",
+        "released": "2024-10-27",
         "season": 2,
-        "episode": 20,
-        "number": 20,
-        "released": "2024-10-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/20/w780.jpg",
-        "moviedb_id": 6938985
+        "episode": 20
       },
       {
         "id": "tt30332037:2:21",
         "title": "Oscar Finds His Boo",
+        "released": "2024-11-03",
         "season": 2,
-        "episode": 21,
-        "number": 21,
-        "released": "2024-11-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/21/w780.jpg",
-        "moviedb_id": 6938987
+        "episode": 21
       },
       {
         "id": "tt30332037:2:22",
         "title": "Wilbur's Magical Mishap",
+        "released": "2024-11-10",
         "season": 2,
-        "episode": 22,
-        "number": 22,
-        "released": "2024-11-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/22/w780.jpg",
-        "moviedb_id": 6938988
+        "episode": 22
       },
       {
         "id": "tt30332037:2:23",
         "title": "Grandpa Makes Magic",
+        "released": "2024-11-17",
         "season": 2,
-        "episode": 23,
-        "number": 23,
-        "released": "2024-11-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/23/w780.jpg",
-        "moviedb_id": 6938991
+        "episode": 23
       },
       {
         "id": "tt30332037:2:24",
         "title": "Aunt Crystal's Magic",
+        "released": "2024-11-24",
         "season": 2,
-        "episode": 24,
-        "number": 24,
-        "released": "2024-11-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30332037/2/24/w780.jpg",
-        "moviedb_id": 6938992
+        "episode": 24
       }
     ]
   }

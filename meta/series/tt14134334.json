@@ -17,303 +17,617 @@
     "imdb": "tt14134334",
     "tmdb_id": "158691",
     "tvdb_id": "416741",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Chapter 1",
+        "overview": "",
+        "air_date": "2022-05-26",
+        "episode_count": 1,
+        "poster_path": "/AjnGSKuK2sN0qaW3eF7oSxOIEHd.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Chapter 2",
+        "overview": "Music and magic return as the ponies learn more about the power of their Cutie Marks. But a crafty villain is waiting in the wings with an evil plot!",
+        "air_date": "2022-09-26",
+        "episode_count": 8,
+        "poster_path": "/mhKEbaih4zbOZOL2ScAB2nlUWCh.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Chapter 3",
+        "overview": "",
+        "air_date": "2022-11-21",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Chapter 4",
+        "overview": "The evil Opaline is on a mission to steal the ponies' Cutie Marks and become the most powerful Alicorn — unless the Mane 5 can stop her in time!",
+        "air_date": "2023-06-06",
+        "episode_count": 7,
+        "poster_path": null
+      },
+      {
+        "season_number": 5,
+        "name": "Chapter 5",
+        "overview": "Now that Opaline has captured Sparky's Dragonfire, the evil Alicorn is stronger than ever — and she won't stop until she has all the power of Equestria!",
+        "air_date": "2023-09-18",
+        "episode_count": 6,
+        "poster_path": null
+      },
+      {
+        "season_number": 6,
+        "name": "Chapter 6",
+        "overview": "",
+        "air_date": "2023-11-23",
+        "episode_count": 4,
+        "poster_path": "/2EXxWqxRWwlvKZsXEgMLmcOBLlh.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3530282,
+        "name": "Make Your Mark",
+        "overview": "Something's wrong with Equestria's magic, and it's throwing the annual Maretime Bay Day festival into a tailspin! Can Zipp figure out what's going on?",
+        "air_date": "2022-05-26",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 45,
+        "still_path": "/tckwpCZCfCAvEmpoUFfUJp5FhXh.jpg",
+        "vote_average": 8.7
+      },
+      {
+        "id": 3976041,
+        "name": "Izzy Does It",
+        "overview": "Thanks to Pipp, a colorful birthday gift Izzy made for Sunny has gone viral. Everypony wants one — but poor Izzy's creativity can't keep up!",
+        "air_date": "2022-09-26",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/b1Sxv0lXqXsliDrHPvxNViRdzuM.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3976042,
+        "name": "Growing Pains",
+        "overview": "Magic's gone wild in Maretime Bay, and Sheriff Hitch is determined to rein it in — unaware that an evil pony is standing by to steal it all for herself.",
+        "air_date": "2022-09-26",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/i3VbfhOd4odTdITWgYBhGq4Pnbi.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 3976043,
+        "name": "Portrait of a Princess",
+        "overview": "With Pipp and Zipp focused on Royal Portrait Day, Opaline sends Misty on an evil errand to lure the two sisters into a trap.",
+        "air_date": "2022-09-26",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/hXMioLefuyOxWL3oRnMQvLf1ylt.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3976044,
+        "name": "Ali-Conned",
+        "overview": "When her Alicorn magic comes out unexpectedly, Sunny's suddenly mega-popular. Pipp borrows Sparky for the day to boost her likes on social media.",
+        "air_date": "2022-09-26",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/zJKkT9LcGup09tUMGzNmai67ivG.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3976045,
+        "name": "The Cutie Mark Mix-Up",
+        "overview": "Sunny and Hitch learn what it's like to trot in each others' horseshoes. Opaline sends a spy to the Crystal Brighthouse, where animals are running amok!",
+        "air_date": "2022-09-26",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/8rpQk2WrF4tUwo9LGovNRVDAWew.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3976046,
+        "name": "The Traditional Unicorn Sleep-Over",
+        "overview": "Izzy invites newcomer Misty to a sleepover with sing-alongs, hoof readings, ponycorn and more! But Zipp has a funny feeling about the gang's new friend.",
+        "air_date": "2022-09-26",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/owfkirYn5RWajM29NHYy1uktBgc.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3976048,
+        "name": "Hoof Done It?",
+        "overview": "Detective Zipp is on the case to find a thief when Sunny's magic lantern goes missing. Misty seems to be the prime suspect... or is she?",
+        "air_date": "2022-09-26",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/olAS0rdXi90woOX1EMC2acB5sZI.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 3976050,
+        "name": "Have You Seen This Dragon?",
+        "overview": "First it was Sunny's lantern. Now Sparky is gone! So it's all hooves on deck to find Hitch's baby dragon buddy ASAPP — as soon as pony-possible.",
+        "air_date": "2022-09-26",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/32qjPMbkgQD4YNWYSWhCv9m8DCF.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 6992843,
+        "name": "Winter Wishday",
+        "overview": "It's Winter Wishday! Can the Mane 5 celebrate their holiday traditions and still make it back in time to exchange gifts under the Wishing Star for Sunny?",
+        "air_date": "2022-11-21",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 45,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4498844,
+        "name": "Bridlewoodstock",
+        "overview": "",
+        "air_date": "2023-06-06",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 45,
+        "still_path": "/eRiItBCE9CpW5gVAuPyMdJIPVMY.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4498845,
+        "name": "Top Remodel",
+        "overview": "",
+        "air_date": "2023-06-06",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/op2omGYk3swjYJ5SiOnbS85f0r9.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 4498846,
+        "name": "The Jinxie Games",
+        "overview": "",
+        "air_date": "2023-06-06",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/o5N5LCbryiiu1kKdGZZyP8lYF0s.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 4498847,
+        "name": "Sunny Side Up",
+        "overview": "",
+        "air_date": "2023-06-06",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/OFQjTGXtQdpmSXJtejqmrwjaiH.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4498848,
+        "name": "The Manesquerade Ball",
+        "overview": "",
+        "air_date": "2023-06-06",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/8Lvl0vsKabUgIuQw8LhiCm9EfuN.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4498849,
+        "name": "A Little Horse",
+        "overview": "",
+        "air_date": "2023-06-06",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/c3yNAQos9tf81IR7aM7pVUkjfnF.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 4498850,
+        "name": "Missing the Mark",
+        "overview": "",
+        "air_date": "2023-06-13",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/rRROYrN75UlJKSJ9vFCCyIewp02.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4741021,
+        "name": "Cutie Blossom Bash",
+        "overview": "It's the annual Equestria Cutie Blossom Bash! But Misty feels nervous to be honored alongside all the other ponies who received their Cutie Marks.",
+        "air_date": "2023-09-18",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/ifDmlYLd620vJGJihkyd9R2yM31.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4741022,
+        "name": "Family Trees (1)",
+        "overview": "Is Misty having bad dreams... or visions of the future? The group heads to Bridlewood to see if the Wishing Tree can offer any clues.",
+        "air_date": "2023-09-18",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/7vBhFNoRah3d2M2cFEXG4nDt1GZ.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4741023,
+        "name": "Family Trees (2)",
+        "overview": "According to the Breezies, Misty's key has the power to take her to the place she most wants to go. Could it help her find answers about her family?",
+        "air_date": "2023-09-18",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/t7FQgZI3r1oQZ9BoV90eD8fPSBv.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4741024,
+        "name": "Father of the Bridlewood",
+        "overview": "Misty is over the lunar moon to be reunited with her father. But as they reconnect, she realizes there's a lot she doesn't remember about her past.",
+        "air_date": "2023-09-18",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/6XncdQ1wiOEtT1rFdzmalJ4rWRY.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4741025,
+        "name": "Mane Smelody",
+        "overview": "Pipp stumbles upon a strange plant that can instantly shine a pony's hoof for a luxury, all-natural hooficure treatment. The only problem? It stinks!",
+        "air_date": "2023-09-18",
+        "season_number": 5,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/hrmSAih7sv8mmW5o7LZAnnkDPGt.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4741026,
+        "name": "Nightmare on Mane Street",
+        "overview": "On Nightmare Night, the ponies busy themselves planning their favorite spooky traditions. But there's one scary guest they weren't expecting.",
+        "air_date": "2023-09-18",
+        "season_number": 5,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/iPENi4FHXmgTC7ttAzuWvLJkooQ.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4984507,
+        "name": "The Isle of Scaly",
+        "overview": "The Ponies visit the Isle of Scaly to ask the dragons help to join their fight to stop Opaline... but the dragons aren't sure they should trust them.",
+        "air_date": "2023-11-23",
+        "season_number": 6,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/v00EOlC9pGepDuPT6qwMB1wvx5R.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4984527,
+        "name": "Roots of All Evil Pt. 1",
+        "overview": "The Ponies need to figure out how Opaline is stealing the Cutie Marks and fast! Luckily, Opaline isn't the only pony with dragons on their side.",
+        "air_date": "2023-11-23",
+        "season_number": 6,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/3OU0orOnObnSRZ0oL8ps71UnWZM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4984546,
+        "name": "Roots of All Evil Pt. 2",
+        "overview": "From Zephyr Heights to Bridlewood, Opaline is on a mission to capture the last of the cutie mark magic. But true power comes from friendship, not by force!",
+        "air_date": "2023-11-23",
+        "season_number": 6,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/h3bUhkiE2gajl7mJfJrbfQDkXRT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4984553,
+        "name": "Secrets of Starlight",
+        "overview": "The Together Tree portal leads the ponies to a glittery wonderland called Starlight Ridge. But are the local Auroricorns hiding something?",
+        "air_date": "2023-11-23",
+        "season_number": 6,
+        "episode_number": 4,
+        "runtime": 45,
+        "still_path": "/fJI6hXpziltaJpbrgirWiGfQj0.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt14134334:1:1",
         "title": "Make Your Mark",
+        "released": "2022-05-26",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-05-26T00:00:00.000Z",
         "overview": "Something's wrong with Equestria's magic, and it's throwing the annual Maretime Bay Day festival into a tailspin! Can Zipp figure out what's going on?",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/1/1/w780.jpg",
-        "moviedb_id": 3530282
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tckwpCZCfCAvEmpoUFfUJp5FhXh.jpg",
+        "runtime": 45
       },
       {
         "id": "tt14134334:2:1",
         "title": "Izzy Does It",
+        "released": "2022-09-26",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-09-26T00:00:00.000Z",
         "overview": "Thanks to Pipp, a colorful birthday gift Izzy made for Sunny has gone viral. Everypony wants one — but poor Izzy's creativity can't keep up!",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/2/1/w780.jpg",
-        "moviedb_id": 3976041
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b1Sxv0lXqXsliDrHPvxNViRdzuM.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:2:2",
         "title": "Growing Pains",
+        "released": "2022-09-26",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-09-26T00:00:01.000Z",
         "overview": "Magic's gone wild in Maretime Bay, and Sheriff Hitch is determined to rein it in — unaware that an evil pony is standing by to steal it all for herself.",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/2/2/w780.jpg",
-        "moviedb_id": 3976042
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i3VbfhOd4odTdITWgYBhGq4Pnbi.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:2:3",
         "title": "Portrait of a Princess",
+        "released": "2022-09-26",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-09-26T00:00:02.000Z",
         "overview": "With Pipp and Zipp focused on Royal Portrait Day, Opaline sends Misty on an evil errand to lure the two sisters into a trap.",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/2/3/w780.jpg",
-        "moviedb_id": 3976043
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hXMioLefuyOxWL3oRnMQvLf1ylt.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:2:4",
         "title": "Ali-Conned",
+        "released": "2022-09-26",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-09-26T00:00:03.000Z",
         "overview": "When her Alicorn magic comes out unexpectedly, Sunny's suddenly mega-popular. Pipp borrows Sparky for the day to boost her likes on social media.",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/2/4/w780.jpg",
-        "moviedb_id": 3976044
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zJKkT9LcGup09tUMGzNmai67ivG.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:2:5",
         "title": "The Cutie Mark Mix-Up",
+        "released": "2022-09-26",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-09-26T00:00:04.000Z",
         "overview": "Sunny and Hitch learn what it's like to trot in each others' horseshoes. Opaline sends a spy to the Crystal Brighthouse, where animals are running amok!",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/2/5/w780.jpg",
-        "moviedb_id": 3976045
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8rpQk2WrF4tUwo9LGovNRVDAWew.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:2:6",
         "title": "The Traditional Unicorn Sleep-Over",
+        "released": "2022-09-26",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-09-26T00:00:05.000Z",
         "overview": "Izzy invites newcomer Misty to a sleepover with sing-alongs, hoof readings, ponycorn and more! But Zipp has a funny feeling about the gang's new friend.",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/2/6/w780.jpg",
-        "moviedb_id": 3976046
+        "thumbnail": "https://image.tmdb.org/t/p/w500/owfkirYn5RWajM29NHYy1uktBgc.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:2:7",
         "title": "Hoof Done It?",
+        "released": "2022-09-26",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-09-26T00:00:06.000Z",
         "overview": "Detective Zipp is on the case to find a thief when Sunny's magic lantern goes missing. Misty seems to be the prime suspect... or is she?",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/2/7/w780.jpg",
-        "moviedb_id": 3976048
+        "thumbnail": "https://image.tmdb.org/t/p/w500/olAS0rdXi90woOX1EMC2acB5sZI.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:2:8",
         "title": "Have You Seen This Dragon?",
+        "released": "2022-09-26",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2022-09-26T00:00:07.000Z",
         "overview": "First it was Sunny's lantern. Now Sparky is gone! So it's all hooves on deck to find Hitch's baby dragon buddy ASAPP — as soon as pony-possible.",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/2/8/w780.jpg",
-        "moviedb_id": 3976050
+        "thumbnail": "https://image.tmdb.org/t/p/w500/32qjPMbkgQD4YNWYSWhCv9m8DCF.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:3:1",
         "title": "Winter Wishday",
+        "released": "2022-11-21",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2022-11-21T00:00:00.000Z",
         "overview": "It's Winter Wishday! Can the Mane 5 celebrate their holiday traditions and still make it back in time to exchange gifts under the Wishing Star for Sunny?",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/3/1/w780.jpg",
-        "moviedb_id": 6992843
+        "runtime": 45
       },
       {
         "id": "tt14134334:4:1",
         "title": "Bridlewoodstock",
+        "released": "2023-06-06",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2023-06-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/4/1/w780.jpg",
-        "moviedb_id": 4498844
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eRiItBCE9CpW5gVAuPyMdJIPVMY.jpg",
+        "runtime": 45
       },
       {
         "id": "tt14134334:4:2",
         "title": "Top Remodel",
+        "released": "2023-06-06",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2023-06-06T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/4/2/w780.jpg",
-        "moviedb_id": 4498845
+        "thumbnail": "https://image.tmdb.org/t/p/w500/op2omGYk3swjYJ5SiOnbS85f0r9.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:4:3",
         "title": "The Jinxie Games",
+        "released": "2023-06-06",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2023-06-06T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/4/3/w780.jpg",
-        "moviedb_id": 4498846
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o5N5LCbryiiu1kKdGZZyP8lYF0s.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:4:4",
         "title": "Sunny Side Up",
+        "released": "2023-06-06",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2023-06-06T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/4/4/w780.jpg",
-        "moviedb_id": 4498847
+        "thumbnail": "https://image.tmdb.org/t/p/w500/OFQjTGXtQdpmSXJtejqmrwjaiH.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:4:5",
         "title": "The Manesquerade Ball",
+        "released": "2023-06-06",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2023-06-06T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/4/5/w780.jpg",
-        "moviedb_id": 4498848
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8Lvl0vsKabUgIuQw8LhiCm9EfuN.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:4:6",
         "title": "A Little Horse",
+        "released": "2023-06-06",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2023-06-06T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/4/6/w780.jpg",
-        "moviedb_id": 4498849
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c3yNAQos9tf81IR7aM7pVUkjfnF.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:4:7",
         "title": "Missing the Mark",
+        "released": "2023-06-13",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2023-06-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/4/7/w780.jpg",
-        "moviedb_id": 4498850
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rRROYrN75UlJKSJ9vFCCyIewp02.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:5:1",
         "title": "Cutie Blossom Bash",
+        "released": "2023-09-18",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2023-09-18T00:00:00.000Z",
         "overview": "It's the annual Equestria Cutie Blossom Bash! But Misty feels nervous to be honored alongside all the other ponies who received their Cutie Marks.",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/5/1/w780.jpg",
-        "moviedb_id": 4741021
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ifDmlYLd620vJGJihkyd9R2yM31.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:5:2",
         "title": "Family Trees (1)",
+        "released": "2023-09-18",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "2023-09-18T00:00:01.000Z",
         "overview": "Is Misty having bad dreams... or visions of the future? The group heads to Bridlewood to see if the Wishing Tree can offer any clues.",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/5/2/w780.jpg",
-        "moviedb_id": 4741022
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7vBhFNoRah3d2M2cFEXG4nDt1GZ.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:5:3",
         "title": "Family Trees (2)",
+        "released": "2023-09-18",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "2023-09-18T00:00:02.000Z",
         "overview": "According to the Breezies, Misty's key has the power to take her to the place she most wants to go. Could it help her find answers about her family?",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/5/3/w780.jpg",
-        "moviedb_id": 4741023
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t7FQgZI3r1oQZ9BoV90eD8fPSBv.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:5:4",
         "title": "Father of the Bridlewood",
+        "released": "2023-09-18",
         "season": 5,
         "episode": 4,
-        "number": 4,
-        "released": "2023-09-18T00:00:03.000Z",
         "overview": "Misty is over the lunar moon to be reunited with her father. But as they reconnect, she realizes there's a lot she doesn't remember about her past.",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/5/4/w780.jpg",
-        "moviedb_id": 4741024
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6XncdQ1wiOEtT1rFdzmalJ4rWRY.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:5:5",
         "title": "Mane Smelody",
+        "released": "2023-09-18",
         "season": 5,
         "episode": 5,
-        "number": 5,
-        "released": "2023-09-18T00:00:04.000Z",
         "overview": "Pipp stumbles upon a strange plant that can instantly shine a pony's hoof for a luxury, all-natural hooficure treatment. The only problem? It stinks!",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/5/5/w780.jpg",
-        "moviedb_id": 4741025
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hrmSAih7sv8mmW5o7LZAnnkDPGt.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:5:6",
         "title": "Nightmare on Mane Street",
+        "released": "2023-09-18",
         "season": 5,
         "episode": 6,
-        "number": 6,
-        "released": "2023-09-18T00:00:05.000Z",
         "overview": "On Nightmare Night, the ponies busy themselves planning their favorite spooky traditions. But there's one scary guest they weren't expecting.",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/5/6/w780.jpg",
-        "moviedb_id": 4741026
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iPENi4FHXmgTC7ttAzuWvLJkooQ.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:6:1",
         "title": "The Isle of Scaly",
+        "released": "2023-11-23",
         "season": 6,
         "episode": 1,
-        "number": 1,
-        "released": "2023-11-23T00:00:00.000Z",
         "overview": "The Ponies visit the Isle of Scaly to ask the dragons help to join their fight to stop Opaline... but the dragons aren't sure they should trust them.",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/6/1/w780.jpg",
-        "moviedb_id": 4984507
+        "thumbnail": "https://image.tmdb.org/t/p/w500/v00EOlC9pGepDuPT6qwMB1wvx5R.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:6:2",
         "title": "Roots of All Evil Pt. 1",
+        "released": "2023-11-23",
         "season": 6,
         "episode": 2,
-        "number": 2,
-        "released": "2023-11-23T00:00:01.000Z",
         "overview": "The Ponies need to figure out how Opaline is stealing the Cutie Marks and fast! Luckily, Opaline isn't the only pony with dragons on their side.",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/6/2/w780.jpg",
-        "moviedb_id": 4984527
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3OU0orOnObnSRZ0oL8ps71UnWZM.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:6:3",
         "title": "Roots of All Evil Pt. 2",
+        "released": "2023-11-23",
         "season": 6,
         "episode": 3,
-        "number": 3,
-        "released": "2023-11-23T00:00:02.000Z",
         "overview": "From Zephyr Heights to Bridlewood, Opaline is on a mission to capture the last of the cutie mark magic. But true power comes from friendship, not by force!",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/6/3/w780.jpg",
-        "moviedb_id": 4984546
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h3bUhkiE2gajl7mJfJrbfQDkXRT.jpg",
+        "runtime": 23
       },
       {
         "id": "tt14134334:6:4",
         "title": "Secrets of Starlight",
+        "released": "2023-11-23",
         "season": 6,
         "episode": 4,
-        "number": 4,
-        "released": "2023-11-23T00:00:03.000Z",
         "overview": "The Together Tree portal leads the ponies to a glittery wonderland called Starlight Ridge. But are the local Auroricorns hiding something?",
-        "thumbnail": "https://episodes.metahub.space/tt14134334/6/4/w780.jpg",
-        "moviedb_id": 4984553
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fJI6hXpziltaJpbrgirWiGfQj0.jpg",
+        "runtime": 45
       }
     ]
   }

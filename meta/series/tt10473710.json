@@ -18,226 +18,416 @@
     "imdb": "tt10473710",
     "tmdb_id": "131478",
     "tvdb_id": "383820",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2021-09-13",
+        "episode_count": 10,
+        "poster_path": "/avs0E7SmdKtmqdg4f5mILMnKIRY.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2022-03-03",
+        "episode_count": 10,
+        "poster_path": "/5QmwXan0ckQ2oxy6tjMEomzGRYq.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3140845,
+        "name": "Best Laid Plans",
+        "overview": "Ellen, Becky and Freckle’s plans for a perfect day go hilariously wrong when Gramsy misplaces her car keys.",
+        "air_date": "2021-09-13",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3229388,
+        "name": "Cheer Up, Charlie Cat",
+        "overview": "After Ellen tries unsuccessfully to cheer up her cat Charlie, she learns that even though she won’t always be able to make her friends feel better, she can still be there when times get hard.",
+        "air_date": "2021-09-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3229389,
+        "name": "Don't Rain on My Parade",
+        "overview": "When a storm threatens to cancel Freckle’s first parade, Ellen tries to convince the Storm King to stop raining.",
+        "air_date": "2021-09-13",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3229390,
+        "name": "Little Helen",
+        "overview": "Ellen worries that Becky and Freckle will have more fun with the next-door neighbor’s granddaughter Helen than with her.",
+        "air_date": "2021-09-13",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3229391,
+        "name": "Oldie But a Goodie",
+        "overview": "Ellen, Freckle, and Becky decide to dress like grown-ups to try to get into Gramsy’s game night.",
+        "air_date": "2021-09-13",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3229392,
+        "name": "A Great Gift for Gramsy",
+        "overview": "Ellen and Becky struggle to find the perfect gift for Gramsy on Grandparents Appreciation Day.",
+        "air_date": "2021-09-13",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3229393,
+        "name": "Fine Feathered Friends",
+        "overview": "After struggling to help a lonely macaw make a friend at the aviary, Ellen realizes that she has made a new friend herself.",
+        "air_date": "2021-09-13",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3229394,
+        "name": "Becky's Big Problem",
+        "overview": "When Ellen moves hide-and-seek into Gramsy’s huge walk-in closet, Becky discovers that while she’s not the best hider, she is the best finder!",
+        "air_date": "2021-09-13",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3456088,
+        "name": "Happy Elloween",
+        "overview": "After deciding they’re old enough to go trick-or-treating without a grown-up, Ellen, Freckle, and Becky must overcome their fears when Halloween turns out to be spookier than they expected.",
+        "air_date": "2021-10-14",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3456089,
+        "name": "NOLA Confidential",
+        "overview": "When the garden they planted for Gramsy is mysteriously destroyed, Ellen, Freckle, and Becky play detective to find the culprit.",
+        "air_date": "2021-10-14",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3521843,
+        "name": "Laissez Les Bons Temps Rouler",
+        "overview": "",
+        "air_date": "2022-03-03",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3578070,
+        "name": "Freckle the Magnificent",
+        "overview": "",
+        "air_date": "2022-03-03",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3578072,
+        "name": "Bored Games",
+        "overview": "",
+        "air_date": "2022-03-03",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3578075,
+        "name": "A Room of One’s Own",
+        "overview": "",
+        "air_date": "2022-03-03",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3578076,
+        "name": "Gramsy and the Beast",
+        "overview": "",
+        "air_date": "2022-03-03",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3578077,
+        "name": "A Fairytale Ending",
+        "overview": "",
+        "air_date": "2022-03-03",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3578078,
+        "name": "Express Yourself",
+        "overview": "",
+        "air_date": "2022-03-03",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3578079,
+        "name": "The Tooth Will Set You Free",
+        "overview": "",
+        "air_date": "2022-03-03",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3578080,
+        "name": "Roughin’ It",
+        "overview": "",
+        "air_date": "2022-03-03",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3578082,
+        "name": "Tallulah Ties the Knot",
+        "overview": "",
+        "air_date": "2022-03-03",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10473710:1:1",
         "title": "Best Laid Plans",
+        "released": "2021-09-13",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-09-13T00:00:00.000Z",
         "overview": "Ellen, Becky and Freckle’s plans for a perfect day go hilariously wrong when Gramsy misplaces her car keys.",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/1/1/w780.jpg",
-        "moviedb_id": 3140845
+        "runtime": 11
       },
       {
         "id": "tt10473710:1:2",
         "title": "Cheer Up, Charlie Cat",
+        "released": "2021-09-13",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-09-13T00:00:01.000Z",
         "overview": "After Ellen tries unsuccessfully to cheer up her cat Charlie, she learns that even though she won’t always be able to make her friends feel better, she can still be there when times get hard.",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/1/2/w780.jpg",
-        "moviedb_id": 3229388
+        "runtime": 11
       },
       {
         "id": "tt10473710:1:3",
         "title": "Don't Rain on My Parade",
+        "released": "2021-09-13",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2021-09-13T00:00:02.000Z",
         "overview": "When a storm threatens to cancel Freckle’s first parade, Ellen tries to convince the Storm King to stop raining.",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/1/3/w780.jpg",
-        "moviedb_id": 3229389
+        "runtime": 11
       },
       {
         "id": "tt10473710:1:4",
         "title": "Little Helen",
+        "released": "2021-09-13",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2021-09-13T00:00:03.000Z",
         "overview": "Ellen worries that Becky and Freckle will have more fun with the next-door neighbor’s granddaughter Helen than with her.",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/1/4/w780.jpg",
-        "moviedb_id": 3229390
+        "runtime": 11
       },
       {
         "id": "tt10473710:1:5",
         "title": "Oldie But a Goodie",
+        "released": "2021-09-13",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2021-09-13T00:00:04.000Z",
         "overview": "Ellen, Freckle, and Becky decide to dress like grown-ups to try to get into Gramsy’s game night.",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/1/5/w780.jpg",
-        "moviedb_id": 3229391
+        "runtime": 11
       },
       {
         "id": "tt10473710:1:6",
         "title": "A Great Gift for Gramsy",
+        "released": "2021-09-13",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2021-09-13T00:00:05.000Z",
         "overview": "Ellen and Becky struggle to find the perfect gift for Gramsy on Grandparents Appreciation Day.",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/1/6/w780.jpg",
-        "moviedb_id": 3229392
+        "runtime": 11
       },
       {
         "id": "tt10473710:1:7",
         "title": "Fine Feathered Friends",
+        "released": "2021-09-13",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2021-09-13T00:00:06.000Z",
         "overview": "After struggling to help a lonely macaw make a friend at the aviary, Ellen realizes that she has made a new friend herself.",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/1/7/w780.jpg",
-        "moviedb_id": 3229393
+        "runtime": 11
       },
       {
         "id": "tt10473710:1:8",
         "title": "Becky's Big Problem",
+        "released": "2021-09-13",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2021-09-13T00:00:07.000Z",
         "overview": "When Ellen moves hide-and-seek into Gramsy’s huge walk-in closet, Becky discovers that while she’s not the best hider, she is the best finder!",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/1/8/w780.jpg",
-        "moviedb_id": 3229394
+        "runtime": 11
       },
       {
         "id": "tt10473710:1:9",
         "title": "Happy Elloween",
+        "released": "2021-10-14",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2021-10-14T00:00:00.000Z",
         "overview": "After deciding they’re old enough to go trick-or-treating without a grown-up, Ellen, Freckle, and Becky must overcome their fears when Halloween turns out to be spookier than they expected.",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/1/9/w780.jpg",
-        "moviedb_id": 3456088
+        "runtime": 11
       },
       {
         "id": "tt10473710:1:10",
         "title": "NOLA Confidential",
+        "released": "2021-10-14",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2021-10-14T00:00:01.000Z",
         "overview": "When the garden they planted for Gramsy is mysteriously destroyed, Ellen, Freckle, and Becky play detective to find the culprit.",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/1/10/w780.jpg",
-        "moviedb_id": 3456089
+        "runtime": 11
       },
       {
         "id": "tt10473710:2:1",
         "title": "Laissez Les Bons Temps Rouler",
+        "released": "2022-03-03",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-03-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/2/1/w780.jpg",
-        "moviedb_id": 3521843
+        "runtime": 11
       },
       {
         "id": "tt10473710:2:2",
         "title": "Freckle the Magnificent",
+        "released": "2022-03-03",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-03-03T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/2/2/w780.jpg",
-        "moviedb_id": 3578070
+        "runtime": 11
       },
       {
         "id": "tt10473710:2:3",
         "title": "Bored Games",
+        "released": "2022-03-03",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-03-03T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/2/3/w780.jpg",
-        "moviedb_id": 3578072
+        "runtime": 11
       },
       {
         "id": "tt10473710:2:4",
         "title": "A Room of One’s Own",
+        "released": "2022-03-03",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-03-03T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/2/4/w780.jpg",
-        "moviedb_id": 3578075
+        "runtime": 11
       },
       {
         "id": "tt10473710:2:5",
         "title": "Gramsy and the Beast",
+        "released": "2022-03-03",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-03-03T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/2/5/w780.jpg",
-        "moviedb_id": 3578076
+        "runtime": 11
       },
       {
         "id": "tt10473710:2:6",
         "title": "A Fairytale Ending",
+        "released": "2022-03-03",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-03-03T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/2/6/w780.jpg",
-        "moviedb_id": 3578077
+        "runtime": 11
       },
       {
         "id": "tt10473710:2:7",
         "title": "Express Yourself",
+        "released": "2022-03-03",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-03-03T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/2/7/w780.jpg",
-        "moviedb_id": 3578078
+        "runtime": 11
       },
       {
         "id": "tt10473710:2:8",
         "title": "The Tooth Will Set You Free",
+        "released": "2022-03-03",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2022-03-03T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/2/8/w780.jpg",
-        "moviedb_id": 3578079
+        "runtime": 11
       },
       {
         "id": "tt10473710:2:9",
         "title": "Roughin’ It",
+        "released": "2022-03-03",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2022-03-03T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/2/9/w780.jpg",
-        "moviedb_id": 3578080
+        "runtime": 11
       },
       {
         "id": "tt10473710:2:10",
         "title": "Tallulah Ties the Knot",
+        "released": "2022-03-03",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2022-03-03T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10473710/2/10/w780.jpg",
-        "moviedb_id": 3578082
+        "runtime": 11
       }
     ]
   }

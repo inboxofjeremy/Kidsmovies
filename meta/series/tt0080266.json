@@ -19,237 +19,434 @@
     "imdb": "tt0080266",
     "tmdb_id": "1071",
     "tvdb_id": "276365",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1980-11-08",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1981-09-19",
+        "episode_count": 8,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1132085,
+        "name": "A Close Encounter with a Strange Kind / The Robotnappers / A Fit Night Out for Bats / Piggy Bank Prank / The Chinese Food Factory / Muscle Beach",
+        "overview": "While out camping in the woods, Shaggy, who is asleep in his sleeping bag, is kidnapped by aliens, and it is up to Scooby and Scrappy to rescue him.\n\nThe guys end up with a flat tire in front of an old mansion, and when a storm comes, they go inside for help and shelter. While inside they find it is inhabited by a vampire.\n\nShaggy, Scooby and Scrappy get jobs as night watchmen for a Chinese Food Factory, but one night a ghost is seen lurking and is caught stealing the safe.",
+        "air_date": "1980-11-08",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 60,
+        "still_path": "/qFBNKkAaIXP5gAykPqTYefv4ffu.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 1273005,
+        "name": "Scooby's Desert Dilemma / The Rare Scare / The Old Cat and Mouse Game / Kitty Sitter / Stowaways / One of Our Aircraft Carriers is Missing",
+        "overview": "The guys hide from a sandstorm in an Arabian-style castle, where they encounter an evil magician who wants to test his spells on the guys.\n\nThe guys are visiting Andes, where they meet up with an odd cat man and his feline companion; and when the guys shrink in the \"shrinking pool\", they look more and more like mice.\n\nThe guys are in search of food and head over to Captain Jack's floating restaurant, but they soon discover they boarded a ship setting off for sea, and the crew will throw any stowaways overboard to the sharks.",
+        "air_date": "1980-11-08",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 60,
+        "still_path": "/heXxh9RUSDNL1FtIBSXuIJ3333J.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 1273008,
+        "name": "Mummy's the Word / Silence is Golden / Hang in There, Scooby / The Shocking Lady Strikes Again / Stuntman Scooby / Spring Cleaning",
+        "overview": "",
+        "air_date": "1980-11-22",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 60,
+        "still_path": "/rjgceesszgm9m3M7zi9AQKLZY9n.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 1273009,
+        "name": "Scooby's Ding-A-Ling Circus / The Kangaroo Hop / Scooby's Fantastic Island / Cur Wash / Long John Scrappy / The Blur",
+        "overview": "",
+        "air_date": "1980-11-29",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 60,
+        "still_path": "/u4v6xdhDyIzVAlMcw3KNuAni8dx.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 1273010,
+        "name": "Scooby's Bull Fright / Irona Versus Demona / Scooby Ghosts West / Chef's Surprise / A Bungle in the Jungle / The Snow Bounders",
+        "overview": "",
+        "air_date": "1980-12-06",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 60,
+        "still_path": "/g4Nyd9mo9Gx1hYaXBNjxl4zvCb.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 1273011,
+        "name": "Scooby's Fun Zone / The Abominable Snow Plan / Swamp Witch / Miss Robot America / Sir Scooby and the Black Knight / Constructo",
+        "overview": "",
+        "air_date": "1980-12-13",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 60,
+        "still_path": "/fdBiYbP8OY8yQLfg3hciuLDk5EQ.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 1273012,
+        "name": "Waxworld / The Greatest Invention in the World / Scooby in Wonderland / Who's Afraid of the Big Bad Bug / Scrappy's Birthday / Counterfeit Dollar",
+        "overview": "",
+        "air_date": "1980-12-20",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 60,
+        "still_path": "/AhAXwWHCDVnARLTH2LVP1klzR4N.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 1273014,
+        "name": "South Seas Scare / Mystery Mountain / Scooby's Swiss Miss / Poor Little Richbillies / Alaskan King Coward / Chowhound",
+        "overview": "",
+        "air_date": "1980-12-27",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 5636125,
+        "name": "Et Tu, Scoob? / Wiped Out / Soggy Bog Scooby / Welcome Uncle Cautious / Scooby Gumbo / Disaster Master",
+        "overview": "",
+        "air_date": "1981-01-03",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1273015,
+        "name": "Way Out Scooby / T.V. Dollar / Strongman Scooby / Disappearing Dignitaries / Moonlight Madness / The Most Unforgetable Butler",
+        "overview": "",
+        "air_date": "1981-01-10",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1273016,
+        "name": "Dog Tag Scooby / Prankster Beware / Scooby at the Center of the World / Clothes Make the Butler / Scooby's Trip to Ahz / Phantom of the Movies",
+        "overview": "",
+        "air_date": "1981-01-17",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1273017,
+        "name": "A Fright At the Opera / Cave Boy Richie / Robot Ranch / Young Irona / Surprised Spies / The Great Charity Train Robbery",
+        "overview": "",
+        "air_date": "1981-01-24",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1273018,
+        "name": "The Invasion of the Scooby Snatchers / Baseball Dollar / Scooby Dooby Guru / The Sinsiter Sports Spectacular / Scooby and the Bandit / It's No Giggling Matter",
+        "overview": "",
+        "air_date": "1981-01-31",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1273025,
+        "name": "\"Scooby Nocchio\" / \"Space Shark\" / \"Lighthouse Keeper Scooby\" / \"The Chef's Watch Dog\" / \"Scooby's Roots\" / \"Schoolhouse Romp\"",
+        "overview": "",
+        "air_date": "1981-09-19",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1273026,
+        "name": "\"Scooby's Escape From Atlantis\" / \"Richie of the Round Table\" / \"Excalibur Scooby\" / \"I Want My Mummy\" / \"Scooby Saves the World\" / \"Canine Cadet\"",
+        "overview": "",
+        "air_date": "1981-09-26",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1273027,
+        "name": "\"Scooby Dooby Goo\" / \"Voodoo Island\" / \"Rickshaw Scooby\" / \"Tooth is Stranger than Fiction\" / \"Scooby's Luck of the Irish\" / \"Butlering Made Easy\"",
+        "overview": "",
+        "air_date": "1981-10-03",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1273028,
+        "name": "\"Backstage Scooby\" / \"A Special Talent\" / \"Scooby's House of Mystery\" / \"Villains Incorporated\" / \"Sweet Dreams Scooby\" / \"Bye-Bye Baby\"",
+        "overview": "",
+        "air_date": "1981-10-10",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1273029,
+        "name": "\"Scooby-Doo 2000\" / \"Rich Mice\" / \"Punk Rock Scooby\" / \"King Bee\" / \"Canine to Five\" / \"Chilly Dog\"",
+        "overview": "",
+        "air_date": "1981-10-17",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1273030,
+        "name": "\"Hardhat Scooby\" / \"Money Talks\" / \"Hothouse Scooby\" / \"Mischief Movie\" / \"Pigskin Scooby\" / \"An Ordinary Day\"",
+        "overview": "",
+        "air_date": "1981-10-24",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1273031,
+        "name": "\"Sopwith Scooby\" / \"Dog Gone\" / \"Tenderbigfoot\" / \"Carnival Man\" / \"Scooby and the Beanstalk\" / \"The Day the Estate Stood Still\"",
+        "overview": "",
+        "air_date": "1981-10-31",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1273032,
+        "name": "\"rr\" / \"Around the World on Eighty Cents\" / \"rr\" / \"No Substitute for a Watch Dog\" / \"rr\" / \"Robot Robber\"",
+        "overview": "",
+        "air_date": "1981-11-07",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 60,
+        "still_path": null,
+        "vote_average": 10
+      }
+    ],
     "videos": [
       {
         "id": "tt0080266:1:1",
         "title": "A Close Encounter with a Strange Kind / The Robotnappers / A Fit Night Out for Bats / Piggy Bank Prank / The Chinese Food Factory / Muscle Beach",
+        "released": "1980-11-08",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1980-11-08T00:00:00.000Z",
         "overview": "While out camping in the woods, Shaggy, who is asleep in his sleeping bag, is kidnapped by aliens, and it is up to Scooby and Scrappy to rescue him.\n\nThe guys end up with a flat tire in front of an old mansion, and when a storm comes, they go inside for help and shelter. While inside they find it is inhabited by a vampire.\n\nShaggy, Scooby and Scrappy get jobs as night watchmen for a Chinese Food Factory, but one night a ghost is seen lurking and is caught stealing the safe.",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/1/w780.jpg",
-        "moviedb_id": 1132085
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qFBNKkAaIXP5gAykPqTYefv4ffu.jpg",
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:2",
         "title": "Scooby's Desert Dilemma / The Rare Scare / The Old Cat and Mouse Game / Kitty Sitter / Stowaways / One of Our Aircraft Carriers is Missing",
+        "released": "1980-11-08",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1980-11-08T00:00:01.000Z",
         "overview": "The guys hide from a sandstorm in an Arabian-style castle, where they encounter an evil magician who wants to test his spells on the guys.\n\nThe guys are visiting Andes, where they meet up with an odd cat man and his feline companion; and when the guys shrink in the \"shrinking pool\", they look more and more like mice.\n\nThe guys are in search of food and head over to Captain Jack's floating restaurant, but they soon discover they boarded a ship setting off for sea, and the crew will throw any stowaways overboard to the sharks.",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/2/w780.jpg",
-        "moviedb_id": 1273005
+        "thumbnail": "https://image.tmdb.org/t/p/w500/heXxh9RUSDNL1FtIBSXuIJ3333J.jpg",
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:3",
         "title": "Mummy's the Word / Silence is Golden / Hang in There, Scooby / The Shocking Lady Strikes Again / Stuntman Scooby / Spring Cleaning",
+        "released": "1980-11-22",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1980-11-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/3/w780.jpg",
-        "moviedb_id": 1273008
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rjgceesszgm9m3M7zi9AQKLZY9n.jpg",
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:4",
         "title": "Scooby's Ding-A-Ling Circus / The Kangaroo Hop / Scooby's Fantastic Island / Cur Wash / Long John Scrappy / The Blur",
+        "released": "1980-11-29",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1980-11-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/4/w780.jpg",
-        "moviedb_id": 1273009
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u4v6xdhDyIzVAlMcw3KNuAni8dx.jpg",
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:5",
         "title": "Scooby's Bull Fright / Irona Versus Demona / Scooby Ghosts West / Chef's Surprise / A Bungle in the Jungle / The Snow Bounders",
+        "released": "1980-12-06",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1980-12-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/5/w780.jpg",
-        "moviedb_id": 1273010
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g4Nyd9mo9Gx1hYaXBNjxl4zvCb.jpg",
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:6",
         "title": "Scooby's Fun Zone / The Abominable Snow Plan / Swamp Witch / Miss Robot America / Sir Scooby and the Black Knight / Constructo",
+        "released": "1980-12-13",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1980-12-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/6/w780.jpg",
-        "moviedb_id": 1273011
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fdBiYbP8OY8yQLfg3hciuLDk5EQ.jpg",
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:7",
         "title": "Waxworld / The Greatest Invention in the World / Scooby in Wonderland / Who's Afraid of the Big Bad Bug / Scrappy's Birthday / Counterfeit Dollar",
+        "released": "1980-12-20",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1980-12-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/7/w780.jpg",
-        "moviedb_id": 1273012
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AhAXwWHCDVnARLTH2LVP1klzR4N.jpg",
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:8",
         "title": "South Seas Scare / Mystery Mountain / Scooby's Swiss Miss / Poor Little Richbillies / Alaskan King Coward / Chowhound",
+        "released": "1980-12-27",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1980-12-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/8/w780.jpg",
-        "moviedb_id": 1273014
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:9",
         "title": "Et Tu, Scoob? / Wiped Out / Soggy Bog Scooby / Welcome Uncle Cautious / Scooby Gumbo / Disaster Master",
+        "released": "1981-01-03",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1981-01-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/9/w780.jpg",
-        "moviedb_id": 5636125
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:10",
         "title": "Way Out Scooby / T.V. Dollar / Strongman Scooby / Disappearing Dignitaries / Moonlight Madness / The Most Unforgetable Butler",
+        "released": "1981-01-10",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1981-01-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/10/w780.jpg",
-        "moviedb_id": 1273015
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:11",
         "title": "Dog Tag Scooby / Prankster Beware / Scooby at the Center of the World / Clothes Make the Butler / Scooby's Trip to Ahz / Phantom of the Movies",
+        "released": "1981-01-17",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1981-01-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/11/w780.jpg",
-        "moviedb_id": 1273016
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:12",
         "title": "A Fright At the Opera / Cave Boy Richie / Robot Ranch / Young Irona / Surprised Spies / The Great Charity Train Robbery",
+        "released": "1981-01-24",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1981-01-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/12/w780.jpg",
-        "moviedb_id": 1273017
+        "runtime": 60
       },
       {
         "id": "tt0080266:1:13",
         "title": "The Invasion of the Scooby Snatchers / Baseball Dollar / Scooby Dooby Guru / The Sinsiter Sports Spectacular / Scooby and the Bandit / It's No Giggling Matter",
+        "released": "1981-01-31",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1981-01-31T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/1/13/w780.jpg",
-        "moviedb_id": 1273018
+        "runtime": 60
       },
       {
         "id": "tt0080266:2:1",
         "title": "\"Scooby Nocchio\" / \"Space Shark\" / \"Lighthouse Keeper Scooby\" / \"The Chef's Watch Dog\" / \"Scooby's Roots\" / \"Schoolhouse Romp\"",
+        "released": "1981-09-19",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1981-09-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/2/1/w780.jpg",
-        "moviedb_id": 1273025
+        "runtime": 60
       },
       {
         "id": "tt0080266:2:2",
         "title": "\"Scooby's Escape From Atlantis\" / \"Richie of the Round Table\" / \"Excalibur Scooby\" / \"I Want My Mummy\" / \"Scooby Saves the World\" / \"Canine Cadet\"",
+        "released": "1981-09-26",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1981-09-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/2/2/w780.jpg",
-        "moviedb_id": 1273026
+        "runtime": 60
       },
       {
         "id": "tt0080266:2:3",
         "title": "\"Scooby Dooby Goo\" / \"Voodoo Island\" / \"Rickshaw Scooby\" / \"Tooth is Stranger than Fiction\" / \"Scooby's Luck of the Irish\" / \"Butlering Made Easy\"",
+        "released": "1981-10-03",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1981-10-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/2/3/w780.jpg",
-        "moviedb_id": 1273027
+        "runtime": 60
       },
       {
         "id": "tt0080266:2:4",
         "title": "\"Backstage Scooby\" / \"A Special Talent\" / \"Scooby's House of Mystery\" / \"Villains Incorporated\" / \"Sweet Dreams Scooby\" / \"Bye-Bye Baby\"",
+        "released": "1981-10-10",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1981-10-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/2/4/w780.jpg",
-        "moviedb_id": 1273028
+        "runtime": 60
       },
       {
         "id": "tt0080266:2:5",
         "title": "\"Scooby-Doo 2000\" / \"Rich Mice\" / \"Punk Rock Scooby\" / \"King Bee\" / \"Canine to Five\" / \"Chilly Dog\"",
+        "released": "1981-10-17",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1981-10-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/2/5/w780.jpg",
-        "moviedb_id": 1273029
+        "runtime": 60
       },
       {
         "id": "tt0080266:2:6",
         "title": "\"Hardhat Scooby\" / \"Money Talks\" / \"Hothouse Scooby\" / \"Mischief Movie\" / \"Pigskin Scooby\" / \"An Ordinary Day\"",
+        "released": "1981-10-24",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1981-10-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/2/6/w780.jpg",
-        "moviedb_id": 1273030
+        "runtime": 60
       },
       {
         "id": "tt0080266:2:7",
         "title": "\"Sopwith Scooby\" / \"Dog Gone\" / \"Tenderbigfoot\" / \"Carnival Man\" / \"Scooby and the Beanstalk\" / \"The Day the Estate Stood Still\"",
+        "released": "1981-10-31",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1981-10-31T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/2/7/w780.jpg",
-        "moviedb_id": 1273031
+        "runtime": 60
       },
       {
         "id": "tt0080266:2:8",
         "title": "\"rr\" / \"Around the World on Eighty Cents\" / \"rr\" / \"No Substitute for a Watch Dog\" / \"rr\" / \"Robot Robber\"",
+        "released": "1981-11-07",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1981-11-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0080266/2/8/w780.jpg",
-        "moviedb_id": 1273032
+        "runtime": 60
       }
     ]
   }

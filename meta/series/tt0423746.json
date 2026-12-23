@@ -20,578 +20,1134 @@
     "imdb": "tt0423746",
     "tmdb_id": "3428",
     "tvdb_id": "253986",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2004-09-18",
+        "episode_count": 13,
+        "poster_path": "/3pI9K40uvZSFb4cBIrlX7s98oER.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2005-02-06",
+        "episode_count": 13,
+        "poster_path": "/3pI9K40uvZSFb4cBIrlX7s98oER.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2005-10-24",
+        "episode_count": 13,
+        "poster_path": "/JQZ0TNY0AwBylHVwkf7kmB7GMa.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2006-09-09",
+        "episode_count": 13,
+        "poster_path": "/JQZ0TNY0AwBylHVwkf7kmB7GMa.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 248407,
+        "name": "Chiro's Girl",
+        "overview": "Chiro falls for a new girl, Jinmay, not knowing that she's a robot under the Skeleton King's control, but even Jinmay doesn't know it. Jinmay's monkey companion, Sakko, who was secretly a spy for the Skeleton King, took her to the Skeleton King's lair and then constructed her to be evil. Then it's a showdown between the monkey team and an evil robot Jinmay, under the control of Sakko. Jinmay must remember the good memories with Chiro to get back control of herself, and then stop the evil Skeleton King.",
+        "air_date": "2004-09-18",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": "/gQnQPxeRnHJnjacGLLT8IJ7d1dN.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 248411,
+        "name": "Depths of Fear",
+        "overview": "It's hot in Shuggazoom City. Very hot. So the monkeys decide to cool off with a swim, and everyone seems excited; except Sprx-77 and Chiro. But the water begins to rise, and soon floods the city. On a rescue mission, Chiro's fear holds him back once more, and no doubt would he have drowned if the team had not saved him at the last minute. Deciding to get to the source of the problem, they plunge down to the deep depths of Shuggazoom's water base, to find that the pillars holding everything up are terribly corroded. And the massive dents look oddly like teeth marks...",
+        "air_date": "2004-09-25",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": "/7mVKU1n3Y3tp5RbycRxq7MscsHq.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 248412,
+        "name": "Planetoid Q",
+        "overview": "Just as Chiro is beginning to understand the mysterious Power Primate, an enormous planetoid known as Q is detected headed straight toward the planet. Gibson's plan is to fly up in the Super Robot, and blast Q with Otto's newly completed gravaton disrupter. Simple, right? Not quite. Imagine the team's surprise when they discover that the giant planetoid is actually a living, speaking space creature! Their only hope is to be swallowed by Q, and disable the propulsion unit within it. Unfortunately for Chiro and the monkey team, this task won't be as easy to carry out as it sounds.",
+        "air_date": "2004-10-02",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": "/bXli36VgRjyiHT6kqpmt3lKC5MN.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 248413,
+        "name": "Magnetic Menace",
+        "overview": "On patrol of the city, Sparx detects a strange force nearby. Chiro is eager to watch his favorite TV show The Sun Riders, so the magnet-fisted monkey insists that he go alone. He hasn't gone far when the other monkeys realize he's disappeared, and they can't contact him in any way. They set out to find him, and after a bumpy ride in the Super Robot, they find themselves stranded in a wasteland of junk, occupied by Lord Scrapperton, a man who has \"upgraded\" all of his human parts to make himself fully robot. But this guy seems way too happy - creepy happy - and Chiro is suspicious. He keeps the cybernetic collector busy while the monkeys search for their friend.\n\nGuest appearance: Eric Idle as Scrapperton",
+        "air_date": "2004-10-09",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": "/1BO7LZ22HXoWMdoE1vsMfJfGDaR.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 248414,
+        "name": "The Sun Riders",
+        "overview": "Chiro is explaining to the monkeys about his favorite TV show, The Sun Riders, when they see that the Formless are spotted in Shuggazoom City. They find out that the Formless are chasing The Sun Riders. After rescuing them, Chiro invites them to team up while the monkeys fix there bikes. While they're training with Chiro, he and the monkeys find out that they work for Skeleton King and that they have taken control of the Super Robot.\n\nGuest appearance: Keone Young as Super Quasiar and Meredith Salenger as Aurora Six",
+        "air_date": "2004-10-16",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": "/ashvkp2PAnrXEigqntEFCSLPRy1.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 248416,
+        "name": "Secret of the Sixth Monkey",
+        "overview": "After a narrow victory against an eye creature, Antauri tells the monkeys to create new techniques by tomorrow. Chiro stumbles upon a monkey helmet and monkey glove which makes a shield. Antauri tells him of the original leader and that the glove used to belong to him. Meanwhile, in space, a strange creature finds the other glove, and brings it to the Skeleton King. He is then revealed to be an orange monkey named Mandarin, the original leader of the Hyperforce.\n\nGuest appearance: James Hong as Mandarin",
+        "air_date": "2004-10-23",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": "/17eWsc6iVQCiBVcyXt3kDcBvgYo.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 248418,
+        "name": "Pit of Doom",
+        "overview": "With the monkeys always beating the Formless before he does, Chiro is starting to feel a bit useless. After a failed attempt to catch the creatures before his teammates did, he discovers that the citizens of Shuggazoom City have mysteriously disappeared. And a trip inside a weird elevator with no buttons leaves Chiro imprisoned in a massive pit. But with the help of the Power Primate, he is able to call the team. They come to him rescue, only to be captured as well. Can the Hyperforce rescue the citizens of Shuggazoom from the Pit of Doom? Will they defeat Elevator Monster.",
+        "air_date": "2004-10-30",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": "/oPAN8M8DHPdM8ix4wGl6neBM6zA.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 248419,
+        "name": "Thingy",
+        "overview": "After saving a small abandoned creature from an avalanche of rocks on Shuggazoom's moon, Ranger 7, Chiro takes a liking to the little guy just like Chloe, much to Gibson's dismay, adopts it until they can find its true home planet. At first Chiro has a blast with Thingy, until weird things start happening. The Super Robot's functions go out of whack, even dumping Gibson into deep space. It seems as if Thingy is to blame, but it turns out that a virus created by the Skeleton King is making the Robot fall apart. To make matters worse, the virus has infected Gibson, transforming him into an evil mutant minion of the Skeleton King!\n\nGuest appearance: Frank Welker as Thingy",
+        "air_date": "2004-10-31",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": "/8HK0QqlQq6OgwoBTgurmhg1AdP8.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 248421,
+        "name": "Flytor",
+        "overview": "Chiro, who is tired of giving up his precious time to protect the city, suggests that an automatic defense system should be constructed to keep Shuggazoom City safe, so he doesn't have to. Otto and Gibson create the perfect line of defense, and it works magnificently after an attack by a weird [space] creature. But things start to get out of hand when three horrifying beasts slip through the cracks. The team successfully captures them, only to have them merge and go on a destruction spree! Now Chiro must take responsibility for relying on a machine to do the job that he was chosen to do, and stop Flytor with the team's help - even if it means shutting down their impressive defense grid for good.",
+        "air_date": "2004-11-06",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": "/gtyu1dw31cI8HRYOpHH8t2oFDaN.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 248422,
+        "name": "A Man Called Krinkle",
+        "overview": "Meet Gyrus Krinkle, a man who dreams of becoming part of the Monkey Team. But when Chiro turns him down, he realizes it's time to take matters into his own hands. Krinkle hatches a scheme to make himself leader of the monkeys - whether they want it or not.\n\nGuest appearance: Jeffrey Combs as Gyrus Krinkle",
+        "air_date": "2004-11-20",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": "/pe66GrMmBaMUzHV5buH9Cd4tMza.jpg",
+        "vote_average": 8
+      },
+      {
+        "id": 248424,
+        "name": "Ape New World",
+        "overview": "In deep space, the Super Robot is locked in fierce battle, and as a last resort, hyperspeed is activated. The team soon finds themselves landed in a strange place where the monkeys are worshiped as the \"Redeemers.\" The robotic ape inhabitants claim that this place is actually Shugazoom City - 2 million years into the future! But Chiro isn't so sure that the strange primates are telling the truth...\n\nGuest appearance: Jeff Bennett takes over the role of Scrapperton",
+        "air_date": "2004-12-04",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": "/zshy6tWQMtXK83rvE6nm7ClRBYx.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 248426,
+        "name": "Circus of Ooze",
+        "overview": "When the team hits the circus for a day of food and fun, they get that and much more than they wanted. The mysterious ringmaster has taken an interest in the monkeys, and soon captures them with the help of the strange [Snake] Charmer and the enchanting [Jungle] Girl. With the monkeys forced to perform and Chiro being held captive as well, only Otto can save the day. But can they free the rest of the team and stop these side show freaks from transforming all of Shuggazoom's citizens into creepy clowns?\n\nGuest appearance: Robert Englund as the Ringmaster",
+        "air_date": "2004-12-11",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": "/mhpAeP78lUfgVgGrHiKFPEAMeNw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248428,
+        "name": "Hidden Fortress",
+        "overview": "A foe known as the \"Supreme Destructor\" is causing havoc. He apparently killed Jinmay. The monkeys and Chiro travel to outer space in search of the villain. He is revealed to be Mandarin, working for the Skeleton King. The monkeys are busy trying to escape through an obstacle course, so they can't help Chiro beat him. Antauri sends Chiro a message to use the Power Primate to defeat Mandarin. Then, Sakko appears, also working for Skeleton King. Can the Power Primate's force defeat all three of these evil fiends?",
+        "air_date": "2004-12-18",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": "/5wGaxQP0tRJIVulyhF6H5lRMoL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248431,
+        "name": "Skeleton King",
+        "overview": "With only Gibson and a half damaged Super Robot, Chiro must mount a rescue against the Citadel of Bone to save the Hyperforce from tortuous brainwashing by Mandarin and Sakko. As Chiro and Gibson explore the citadel's nightmarish interior they discover secrets of Chiro's past as well as a secret of Skeleton King himself. Can Chiro harness the Power Primate, free his friends, and defeat Skeleton King before he unleashes a wave of evil on Shuggazoom?",
+        "air_date": "2005-02-06",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": "/wVizmHr9MOpTIlwuRsyQaFZKDhn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2768154,
+        "name": "World of Giants",
+        "overview": "When Sparx says that Tolomac 3 is just another piece of rock floating in space, he couldn't be more wrong. It turns out that there's an entire kingdom of giants living there, and they've mistaken the Super Robot for one of their own. Sparx decides to take advantage of the situation and pose as a knight, but the Robot is losing power, and unless the team can find the nearby energy source, they'll be stuck there for good! But there's one who doesn't want them to leave - he wants to get rid of this \"square-headed knight\" himself... But don't forget the new \"girlfriend\" Sparx gets while he's there.\n\nGuest appearance: Rip Taylor as King of Giants",
+        "air_date": "2005-02-12",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": "/yemPViTHbMuOBjlCYA82wH1qy8m.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248433,
+        "name": "The Lords of Soturix 7",
+        "overview": "Responding to a distress call, the Super Robot crash lands on Soturix 7. To make things worse, an energy field around the planet has shorted out the robot, Chiro's powers, AND the minds of the rest of the Monkey Team! Now Chiro must brave Skurgg's sadistic games, survive the desert, and reclaim his friends... and his only hope is to connect with the Power Primate on an entirely new level.\n\nGuest appearance: Wil Wheaton as Skurgg",
+        "air_date": "2005-02-19",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": "/4Kk40jpC9MkYCmxrTSPIbEc3Ugy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248435,
+        "name": "In the Grip of Evil",
+        "overview": "It all started with the nightmares. But nobody could've predicted how much more they would soon become. The team is whisked away to a strange dream world where all their hopes, fears, and memories are seemingly reality - including Skeleton King. The monkeys and Chiro are about to discover something they thought they'd all forgotten. But memories can never completely fade...",
+        "air_date": "2005-02-25",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": "/fRo1BI15ijmLrBvJnwFofSbNHn3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248439,
+        "name": "Versus Chiro",
+        "overview": "It was just an ordinary day of training - until Chiro's head blew off! It turns out to be a Formless clone, and the monkeys are on a wild chase around the city to find the real one. Meanwhile, the real Chiro is held hostage at Mandarin's fortress. It won't be easy to escape - there are deformed clones at every corner! Can the monkeys rescue Chiro in time?",
+        "air_date": "2005-03-05",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": "/ji3OCEPhKyzhOxfKUj0jIqGsLxo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248440,
+        "name": "Shadow Over Shuggazoom",
+        "overview": "Skeleton King plants an eye monster in the waters of Shuggazoom. The monster grows, then attacks all the citizens. When someone look into its gigantic eye, they become mind-controlled zombies. It also controls Sparx, Gibson, Nova and Otto! Only Chiro and Antauri, and two other kids, BT and Glenny resist the spell only for Glenny to get attacked and bitten by Otto and Nova, while Antauri and BT looks into its eye turning them into zombies. But soon enough, Chiro is the only one left. Can Chiro stop the monster and save all the citizens of Shuggazoom along with their monkey comrades?",
+        "air_date": "2005-03-12",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": "/4z187nSwDG0ze7Xa2H6Caseqt1k.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248442,
+        "name": "The Sun Riders Return",
+        "overview": "Chasing the latest Skeleton King monster into space, the Monkey Team encounters not only the villain's latest diabolical scheme, but an apparently reformed team of Sun Riders. But the questions remains... can these villains truly be trusted?",
+        "air_date": "2005-03-19",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": "/mLBsU8q50Ndetu3ZdS2iF8CRnzE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248444,
+        "name": "Hunt for the Citadel of Bone",
+        "overview": "When a fragment of the Citadel of Bone is spotted, you can be sure the Hyperforce is after it. But when they come across an old piloting legend, the team get a lot more than they bargained for. Sure enough, the Citadel is still in existence - and restoring itself. Will the monkey team be able retrieve this strange man's crew and to put an end to the evil before it starts? Or will this legend let his thirst for revenge end everything - including their lives?\n\nGuest appearance: Lance Henriksen as Mobius Quint",
+        "air_date": "2005-04-09",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": "/zjHbHXymNdpJrZwwuXpytWB0eK2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248445,
+        "name": "Snowbound",
+        "overview": "Snow hits Shuggazoom City and it brings up not only endless questions from Gibson, but weird behavior from Nova. She won't go in the cold and a snowball to the head gets her so flustered, her body temperature alone can melt the snow. When the Hyperforce realizes there are other forces at work, they go beneath the surface to get to the source of the freeze. Haunted by memories of her past, the yellow monkey tries to keep her cool. But when the rest of the team is frozen solid, it's the last straw for Nova, and it's time to see just how powerful one monkey's temper can be...",
+        "air_date": "2005-04-16",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": "/iqGrK4bgYnEi0sANRcpvHi3Fcvr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248447,
+        "name": "Wonder Fun Meat World",
+        "overview": "A new meat joint has opened up in Shuggazoom, and everyone in the city seems to be taken by this eatery. Even Otto is under its spell! But soon things start to get ugly - literally - when meat mutants begin to attack. Could Wonder Fun Meat World be more than it's cracked up to be?",
+        "air_date": "2005-04-23",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": "/7G4AedPdby7Sp7SQW1YyiFT27Oj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2768155,
+        "name": "Skeleton King Threat",
+        "overview": "The Monkey Team is finally able to talk to the citizens of Shuggazoom! Now with this new ability, they've decided to let everyone in on the true danger that surrounds them - the Skeleton King threat.",
+        "air_date": "2005-04-30",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": "/dMkmurkKTZHqAZvnQbqr4veT9dj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248449,
+        "name": "Antauri's Masters",
+        "overview": "Antauri, sensing a disturbance in the Power Primate, heads off to see the ones who taught him the ways of the mystical energy. Fearful that his friend may not return, Chiro stows away in the Brain Scrambler, and joins Antauri on his mission. But upon arrival, things start to go south as the monkey's master informs him that the \"Dark Ones\" have returned and that the Power Primate is deteriorating - and proves himself a traitor as well. Now Chiro must fight his way past the temple's guardians to get to Antauri and stop Master Zan. But could the Power Primate be coming to an end?\n\nGuest appearance: Michael York as Master Zan",
+        "air_date": "2005-05-07",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": "/ljrkdAqtPOsdS3akA2VhonR9PWf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248450,
+        "name": "I, Chiro",
+        "overview": "The Power Primate is gone and the Dark Ones will soon wreak havoc upon Shuggazoom. All seems lost. But with one last hope, Chiro will have to do the unimaginable to save Shuggazoom, and while most of the team have fallen, the only ones that still stand are Chiro and Antauri.\n\nAs they battle the Skeleton King and defeating them, Antauri is seriously damaged and wounded by Mandarin, but Chiro defeats him, but, as Skeleton King was reviving, Antauri sacrifices himself to save Chiro, as he gets destroyed, a bolt of lightning gets into Chiro's body, nearly killing him, and nearly stopping reviving Skeleton King. As the team are back again, they wanted to save Chiro, that was uncontrollable going into an unknown region, the savage lands.",
+        "air_date": "2005-05-15",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": "/sx1Q7c7A6a08ZXJ2bnrZRfGrjJ9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248452,
+        "name": "The Savage Lands: Part I",
+        "overview": "After all that has happened, Chiro, now in a strange new form, discovers a whole new world beneath Shuggazoom's surface. As the remaining Monkey Team member Jinmay search for him, he's on a search of his own... for Antauri. Well, he wants to put Antauri's power primate in the silver monkey suit. When the others finally find him, all they want is for Chiro to come home where he belongs. They are unaware of the greater journey that lies ahead.\n\nGuest appearance: Hynden Walch as Valeena",
+        "air_date": "2005-10-24",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": "/tiNHbrEt2VdB3vu48lliLbGMLqQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248471,
+        "name": "The Savage Lands: Part II",
+        "overview": "After all that has happened, Chiro, now in a strange new form, discovers a whole new world beneath Shuggazoom's surface. As the remaining Monkey Team member Jinmay search for him, he's on a search of his own... for Antauri. Well, he wants to put Antauri's power primate in the silver monkey suit. When the others finally find him, all they want is for Chiro to come home where he belongs. They are unaware of the greater journey that lies ahead.\n\nGuest appearance: Hynden Walch as Valeena",
+        "air_date": "2005-10-24",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": "/5nzPlslzPIlrdKloSRj9ARHuJvm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248453,
+        "name": "Season of the Skull",
+        "overview": "In hot pursuit of the Dark One Worm, the Super Robot is mysteriously transported to a strange village where everything is, as Otto puts it, \"spook-tacular.\" The citizens turn to the Monkey Team for help, claiming that they are plagued by a curse that is taking away their little ones. Nova knows it is not true literally But what secrets are these strange people really hiding? Trivia: This episode is Halloween-inspired, despite the fact that it aired before Halloween.\n\nGuest appearance: Angus Scrimm as Magistrate and Cassandra Peterson as Severina",
+        "air_date": "2005-10-30",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": "/3Vwfge0pJACYzbX9THDwTdM8uCX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248455,
+        "name": "A Ghost in the Machinder",
+        "overview": "While still on the hunt for the Dark One Worm, the gang is pulled into a massive spaceship by an Artificial Intelligence whose colony was destroyed by Skeleton King, and is now bent on destroying anyone who has something organic. And on top of that, it separates Antauri from the others. Will the Hyperforce find Antauri and beat this A.I. with the aid of the Super Robot which is suddenly displaying an intelligence of its own...?\n\nGuest appearance: S. Scott Bullock as the Super Computer",
+        "air_date": "2005-11-07",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": "/joRZXuZy9MyVF4HW3aj7dpbvfVl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248457,
+        "name": "The Stranded Seven",
+        "overview": "Attacked by a swarm of evil giant praying mantises, the Super Robot crashes on a distant world with nowhere to go. Until the Hyperforce meets the feline inhabitants, that is. It seems the Mantidons have been plaguing them for quite some time, and some look to the team for help while others turn them away. Should the Monkey Team stay and help? And will it make a difference if they do?",
+        "air_date": "2005-11-21",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": "/kkVp5oa2VH7Hgbl3SDikEMG54hc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248458,
+        "name": "Girl Trouble",
+        "overview": "While out joy-riding, Chiro stumbles upon an old space station where he finds two girls that are being held as slaves by a monster. Meanwhile, the girl's father goes to the monkeys for help. But he isn't exactly what he seems to be...\n\nGuest appearance: Lacey Chabert as Surthanna, Busy Philipps as Korlianne, and Kurtwood Smith as Ciracus",
+        "air_date": "2005-12-10",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": "/pTEgnXm3voCFxf1eZ16DeG5uRrU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248460,
+        "name": "Brothers in Arms",
+        "overview": "Still on their journey, Gibson's lecture on wormholes is interrupted when an alien robot mech unexpectedly attacks the Super Robot. The Monkey Team fights back, only to lose Gibson during the battle. Stranded on a strange world, the blue monkey finds that he is not alone - also stranded is a member of the team whose mech attacked them. At first it seems the two will never get along, but when a new enemy arises, can they work together to save their teams - and themselves?\n\nGuest appearance: Aaron Ruell as Suupa",
+        "air_date": "2005-12-16",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": "/4Lw2UttB0pMLvh8gmpX2awcMaSd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248461,
+        "name": "Monster Battle Club Now!",
+        "overview": "Despite his already impressive combat prowess, it wouldn't hurt if Chiro learned some new moves. So the team heads to a distant planet to visit Nova's former master, only to find it corrupted by the Skeleton King Worm. Luckily, they are able to find Master Offay, who agrees to train Chiro. The leader of the Hyperforce is soon ready to compete in the tournament that will decide the team's freedom, all the while being affected by the planet's corrupted atmosphere. But while searching for a way out Sparx, Nova, Gibson, and Otto make a startling discovery about Nova's former master...\n\nGuest appearance: Mako Iwamatsu as Master Offay",
+        "air_date": "2005-12-19",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": "/euF5HtfdiQItqMIVdcMma8JmX9F.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248463,
+        "name": "Meet the Wigglenog",
+        "overview": "While playing laser quest inside the super robot, a strange creature called the Wigglenog appears before the team promising to grant their hearts with three wishes. Gibson accidentally wishes that Otto was smarter and finds he has a gigantic brain. Then the Hyperforce soon discover that with dealing with the Wigglenog, they should be careful what they wish for as when the Wigglenog grants his third wish, he is freed from his cosmic prison to conquer the cosmos! Can The Hyperforce defeat this seemly all powerful trickster?\n\nGuest appearance: John Kassir as the Wigglenog",
+        "air_date": "2006-01-01",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": "/tIffq4q4hXvGAFG762ZaoXFiPgR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248465,
+        "name": "Big Lug",
+        "overview": "Desperately in need of fuel, the Hyperforce stops at an intergalactic truck stop, and becomes enthralled with the contents of the stop's store. While the monkeys play around with the merchandise, Chiro stumbles upon the Lug, the stop's tourist attraction. Appalled by the conditions the creature is being kept in, he decides to set it free. But imagine his surprise when he discovers that the \"lug\" is actually a transformed human - and that the money-hungry owners of the truck stop have turned him into a Lug to replace the old one! When the monkey team look for Chiro, he turned. Can they ever get back to normal?\n\nGuest appearance: Diedrich Bader as the Craven gang and Dee Bradley Baker as the Lug",
+        "air_date": "2006-01-16",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": "/1Fy8kVSymPVOvrxqMl1vOCm29jd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248466,
+        "name": "Prototype",
+        "overview": "Hot on the Dark One's trail, the Super Robot suddenly changes its course to a barren planet stripped of its resources, leaving the Monkey Team baffled. They wind up in a strange laboratory where they encounter a brilliant scientist who has been reduced to nothing but a brain - and claims that he is one of the Super Robot's creators. It turns out that it was the prototype of a long line of fighting robots and the most recent one, the Prometheus Five, that has relentlessly attacking the scientist and his creations. The team sets out to help, but the Super Robot won't seem to let them attack this new robot. In fact, the two actually communicate! And through this, the Hyperforce - and the Robot - learns that there is more to the story than the scientist has told them...\n\nGuest appearance: Scott Menville as Slingshot/Prometheus Five",
+        "air_date": "2006-02-05",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": "/8nKgmY6u5wNf7Bpk26pW1hot3Rt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248468,
+        "name": "Wormhole",
+        "overview": "The time has finally come - the final showdown with the Skeleton King Worm. Armed with explosives and a plan, the Hyperforce readies to face what could be their last battle. But the plan falls apart when the team loses Nova to the Worm...and is dragged through a wormhole to what seems to be a whole other dimension. Can the remaining members of the Hyperforce gets back to normal and defeat the Worm...without Nova?\n\nGuest appearance: Jim Cummings as The Being",
+        "air_date": "2006-02-13",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": "/5jjajpQoxBzZVvYeRCLOPHmNEn4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248469,
+        "name": "Belly of the Beast",
+        "overview": "Finding themselves trapped within the Worm, the Hyperforce struggles to regain their composure after the day's past events. This doesn't keep them from their mission, however. As Antauri sets out, Sparx, Gibson, and Otto deal with the Skeleton King Droid. All the while, Chiro, separated from his teammates finds out that an old foe has survived within the Dark One's digestive tract and is plotting his vengeance. Is all lost for the Monkey Team? Dark One Worm aims to attack planet Earth.",
+        "air_date": "2006-02-20",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": "/daQZ8DJG7qD0URY7DMa33mnJi5C.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248474,
+        "name": "Galactic Smash: Space Attack (1)",
+        "overview": "The Monkey Team is recruited to play in the world's most dangerous game: Galactic Smash, by an unknown female warrior who requires their assistance, and a cheat device has claimed that they are the only ones who can save the world.\n\nGuest appearance: Tara Strong (Extreme Ghostbusters) as Olianna and Arthur Burghardt (Los Luchadores) as the Commodore Game Master",
+        "air_date": "2006-09-09",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": "/b7vYC4uWISBTUJYGCgPF01CbFn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248477,
+        "name": "Galactic Smash: Game Over (2)",
+        "overview": "Chiro and the Monkey Team have been separated, and the Super Robot has been torn into pieces, but with Shuggazoom now as the target in Galactic Smash, Chiro must find a way to reunite his friends and destroy the evil threatening their home world.",
+        "air_date": "2006-09-16",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": "/kNXd1lJTB0kbAUMgVZ6uQ1jUNwD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248479,
+        "name": "Incident on Ranger 7",
+        "overview": "The Monkey Team runs into an old enemy, Gyrus Krinkle, at the prison on Ranger 7 when Chiro is mysteriously kidnapped and the monkeys must find him.",
+        "air_date": "2006-09-23",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": "/wOy0qZMef5m85bpYLUWeEDtL1QV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248481,
+        "name": "Ghosts of Shuggazoom",
+        "overview": "The monkey team discovers a deserted Shuggazoom City with druid-like creatures called Wraiths until Jinmay arrives to help the team. As things appear to get better, Chiro gets a busted ankle, and the evil Valeena returns for revenge on the monkey team. Will Jinmay and the monkeys save the city?",
+        "air_date": "2006-09-23",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": "/hwtsAqVqPAJewvXZXSglST6yLxH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248484,
+        "name": "Invasion of the Vreen",
+        "overview": "When a race of super evolved insects arrives to conquer Shuggazoom, the Hyperforce has to stop them before they devour everyone in the city.",
+        "air_date": "2006-09-30",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": "/feqZTnEG0eyTtzWEzaA5TJZFhyI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248483,
+        "name": "Evil Ages",
+        "overview": "The Hyperforce decides to visit the Shuggazoom Museum, which contains past relics and antiques from the city's ancient past. Everything is going fine, until The Curator transports our heroes into the different histories of Shuggazoom! Will they be able to find their way back to the present?\n\nGuest appearance: Danny Mann as the Museum Curator and his Ancestors",
+        "air_date": "2006-10-14",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": "/kqMFU7ThUKhOEZAIJ65Jf0Z3TNZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248486,
+        "name": "Night of Fear",
+        "overview": "While patrolling the city, Sparx crash lands the Fist Rocket 3 in front of the Super Robot. When they rescue him they find he has lost his sight. Then Gibson turns into a drooling insane idiot, Antauri starts to lose control of his body and Mandarin takes control of his mind, Nova starts to see scary hallucinations, Chiro turns into a little boy, and clam monsters chase Otto. Who could be bring their phobias to life and will the monkeys stop who ever's behind it?",
+        "air_date": "2006-10-21",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": "/3x5FUiN5WphZocaboVdz6iyOzWD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248488,
+        "name": "The Hills Have 5",
+        "overview": "A gang named the Wild Five terrorize Shuggazoom, leading to Nova and Jinmay being captured. Chiro, Antauri, Gibson, Otto and Sparx must release the one Wild Five member they caught to find them, not knowing the leader of the Wild Five has reprogrammed Jinmay into one of them.\n\nGuest appearance: Henry Rollins as Outrageous and Keith Morris as Hoodie",
+        "air_date": "2006-10-28",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": "/bp28QkebylOiOEnlm94sKquriwS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248494,
+        "name": "Demon of the Deep",
+        "overview": "When the Shuggazoom is attacked by aquatic monsters, the Hyperforce are saved by Captain Protesus. He tells the team that the monsters are only the beginning and an ancient demon entombed deep under the sea will awaken by the next dawn. Only the black crystal from the Hostile Depths can save them. But does the Captain want to stop the ancient monster or release it?\n\nGuest appearance: John Rhys-Davies as Captain Proteus",
+        "air_date": "2006-11-04",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": "/b0Zc9iI2en4HI2K7SKs6vm7uf0h.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248490,
+        "name": "Secret Society",
+        "overview": "A mysterious underground cult steals the Skeleton King' skull to gain limitless power, leading to a series of curses that fall upon Shuggazoom. The Hyperforce investigates beneath the city to stop the cult and the catastrophes. Meanwhile, witch Valeena and Mandarin set out to the same location to retrieve the skull.",
+        "air_date": "2006-11-11",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": "/6eDYjSYCZGEFZbA7fsZe3UsE4WQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248493,
+        "name": "Golden Age",
+        "overview": "The monkey team picks up a stranger called Captain Shuggazoom. He was the former protector of Shuggazoom and the Alchemist's friend. Will the monkey team finally learn the full truth of their creator? What happens if something dangerous is also awakened along with Captain Shuggazoom?\n\nGuest appearance: Bruce Campbell as Captain Shuggazoom",
+        "air_date": "2006-11-18",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": "/AvefoUPmCqnscXDrvxQ8D1cutRq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248496,
+        "name": "Object of Hate",
+        "overview": "In order to revive the insidious Skeleton King, Valeena the Skull Sorceress must find three sacred items that represent her master's soul. Learning of this, the Hyperforce and Jinmay set off to find these items before the sorceress does. But getting hold of these items are easier said than done since they might contain more than just power...",
+        "air_date": "2006-12-09",
+        "season_number": 4,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": "/4Y2FFaH2rleotg7YAvli4tyfXqz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 248497,
+        "name": "Soul of Evil",
+        "overview": "The Hyperforce are racing against time as Mandarin and Valeena and a newly turned evil Sparx try to retrieve the Soul of Evil, which will help to bring back Skeleton King. Will they succeed and stop them? Will they save Sparx from the darkness? Or is all lost for Shuggazoom and the universe?",
+        "air_date": "2006-12-16",
+        "season_number": 4,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": "/yuDi6Lio2NUN2PDmW1TiJyQ2gKA.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0423746:1:1",
         "title": "Chiro's Girl",
+        "released": "2004-09-18",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2004-09-18T00:00:00.000Z",
         "overview": "Chiro falls for a new girl, Jinmay, not knowing that she's a robot under the Skeleton King's control, but even Jinmay doesn't know it. Jinmay's monkey companion, Sakko, who was secretly a spy for the Skeleton King, took her to the Skeleton King's lair and then constructed her to be evil. Then it's a showdown between the monkey team and an evil robot Jinmay, under the control of Sakko. Jinmay must remember the good memories with Chiro to get back control of herself, and then stop the evil Skeleton King.",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/1/w780.jpg",
-        "moviedb_id": 248407
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gQnQPxeRnHJnjacGLLT8IJ7d1dN.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:2",
         "title": "Depths of Fear",
+        "released": "2004-09-25",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2004-09-25T00:00:00.000Z",
         "overview": "It's hot in Shuggazoom City. Very hot. So the monkeys decide to cool off with a swim, and everyone seems excited; except Sprx-77 and Chiro. But the water begins to rise, and soon floods the city. On a rescue mission, Chiro's fear holds him back once more, and no doubt would he have drowned if the team had not saved him at the last minute. Deciding to get to the source of the problem, they plunge down to the deep depths of Shuggazoom's water base, to find that the pillars holding everything up are terribly corroded. And the massive dents look oddly like teeth marks...",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/2/w780.jpg",
-        "moviedb_id": 248411
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7mVKU1n3Y3tp5RbycRxq7MscsHq.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:3",
         "title": "Planetoid Q",
+        "released": "2004-10-02",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2004-10-02T00:00:00.000Z",
         "overview": "Just as Chiro is beginning to understand the mysterious Power Primate, an enormous planetoid known as Q is detected headed straight toward the planet. Gibson's plan is to fly up in the Super Robot, and blast Q with Otto's newly completed gravaton disrupter. Simple, right? Not quite. Imagine the team's surprise when they discover that the giant planetoid is actually a living, speaking space creature! Their only hope is to be swallowed by Q, and disable the propulsion unit within it. Unfortunately for Chiro and the monkey team, this task won't be as easy to carry out as it sounds.",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/3/w780.jpg",
-        "moviedb_id": 248412
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bXli36VgRjyiHT6kqpmt3lKC5MN.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:4",
         "title": "Magnetic Menace",
+        "released": "2004-10-09",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2004-10-09T00:00:00.000Z",
         "overview": "On patrol of the city, Sparx detects a strange force nearby. Chiro is eager to watch his favorite TV show The Sun Riders, so the magnet-fisted monkey insists that he go alone. He hasn't gone far when the other monkeys realize he's disappeared, and they can't contact him in any way. They set out to find him, and after a bumpy ride in the Super Robot, they find themselves stranded in a wasteland of junk, occupied by Lord Scrapperton, a man who has \"upgraded\" all of his human parts to make himself fully robot. But this guy seems way too happy - creepy happy - and Chiro is suspicious. He keeps the cybernetic collector busy while the monkeys search for their friend.\n\nGuest appearance: Eric Idle as Scrapperton",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/4/w780.jpg",
-        "moviedb_id": 248413
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1BO7LZ22HXoWMdoE1vsMfJfGDaR.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:5",
         "title": "The Sun Riders",
+        "released": "2004-10-16",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2004-10-16T00:00:00.000Z",
         "overview": "Chiro is explaining to the monkeys about his favorite TV show, The Sun Riders, when they see that the Formless are spotted in Shuggazoom City. They find out that the Formless are chasing The Sun Riders. After rescuing them, Chiro invites them to team up while the monkeys fix there bikes. While they're training with Chiro, he and the monkeys find out that they work for Skeleton King and that they have taken control of the Super Robot.\n\nGuest appearance: Keone Young as Super Quasiar and Meredith Salenger as Aurora Six",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/5/w780.jpg",
-        "moviedb_id": 248414
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ashvkp2PAnrXEigqntEFCSLPRy1.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:6",
         "title": "Secret of the Sixth Monkey",
+        "released": "2004-10-23",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2004-10-23T00:00:00.000Z",
         "overview": "After a narrow victory against an eye creature, Antauri tells the monkeys to create new techniques by tomorrow. Chiro stumbles upon a monkey helmet and monkey glove which makes a shield. Antauri tells him of the original leader and that the glove used to belong to him. Meanwhile, in space, a strange creature finds the other glove, and brings it to the Skeleton King. He is then revealed to be an orange monkey named Mandarin, the original leader of the Hyperforce.\n\nGuest appearance: James Hong as Mandarin",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/6/w780.jpg",
-        "moviedb_id": 248416
+        "thumbnail": "https://image.tmdb.org/t/p/w500/17eWsc6iVQCiBVcyXt3kDcBvgYo.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:7",
         "title": "Pit of Doom",
+        "released": "2004-10-30",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2004-10-30T00:00:00.000Z",
         "overview": "With the monkeys always beating the Formless before he does, Chiro is starting to feel a bit useless. After a failed attempt to catch the creatures before his teammates did, he discovers that the citizens of Shuggazoom City have mysteriously disappeared. And a trip inside a weird elevator with no buttons leaves Chiro imprisoned in a massive pit. But with the help of the Power Primate, he is able to call the team. They come to him rescue, only to be captured as well. Can the Hyperforce rescue the citizens of Shuggazoom from the Pit of Doom? Will they defeat Elevator Monster.",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/7/w780.jpg",
-        "moviedb_id": 248418
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oPAN8M8DHPdM8ix4wGl6neBM6zA.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:8",
         "title": "Thingy",
+        "released": "2004-10-31",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2004-10-31T00:00:00.000Z",
         "overview": "After saving a small abandoned creature from an avalanche of rocks on Shuggazoom's moon, Ranger 7, Chiro takes a liking to the little guy just like Chloe, much to Gibson's dismay, adopts it until they can find its true home planet. At first Chiro has a blast with Thingy, until weird things start happening. The Super Robot's functions go out of whack, even dumping Gibson into deep space. It seems as if Thingy is to blame, but it turns out that a virus created by the Skeleton King is making the Robot fall apart. To make matters worse, the virus has infected Gibson, transforming him into an evil mutant minion of the Skeleton King!\n\nGuest appearance: Frank Welker as Thingy",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/8/w780.jpg",
-        "moviedb_id": 248419
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8HK0QqlQq6OgwoBTgurmhg1AdP8.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:9",
         "title": "Flytor",
+        "released": "2004-11-06",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2004-11-06T00:00:00.000Z",
         "overview": "Chiro, who is tired of giving up his precious time to protect the city, suggests that an automatic defense system should be constructed to keep Shuggazoom City safe, so he doesn't have to. Otto and Gibson create the perfect line of defense, and it works magnificently after an attack by a weird [space] creature. But things start to get out of hand when three horrifying beasts slip through the cracks. The team successfully captures them, only to have them merge and go on a destruction spree! Now Chiro must take responsibility for relying on a machine to do the job that he was chosen to do, and stop Flytor with the team's help - even if it means shutting down their impressive defense grid for good.",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/9/w780.jpg",
-        "moviedb_id": 248421
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gtyu1dw31cI8HRYOpHH8t2oFDaN.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:10",
         "title": "A Man Called Krinkle",
+        "released": "2004-11-20",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2004-11-20T00:00:00.000Z",
         "overview": "Meet Gyrus Krinkle, a man who dreams of becoming part of the Monkey Team. But when Chiro turns him down, he realizes it's time to take matters into his own hands. Krinkle hatches a scheme to make himself leader of the monkeys - whether they want it or not.\n\nGuest appearance: Jeffrey Combs as Gyrus Krinkle",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/10/w780.jpg",
-        "moviedb_id": 248422
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pe66GrMmBaMUzHV5buH9Cd4tMza.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:11",
         "title": "Ape New World",
+        "released": "2004-12-04",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2004-12-04T00:00:00.000Z",
         "overview": "In deep space, the Super Robot is locked in fierce battle, and as a last resort, hyperspeed is activated. The team soon finds themselves landed in a strange place where the monkeys are worshiped as the \"Redeemers.\" The robotic ape inhabitants claim that this place is actually Shugazoom City - 2 million years into the future! But Chiro isn't so sure that the strange primates are telling the truth...\n\nGuest appearance: Jeff Bennett takes over the role of Scrapperton",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/11/w780.jpg",
-        "moviedb_id": 248424
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zshy6tWQMtXK83rvE6nm7ClRBYx.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:12",
         "title": "Circus of Ooze",
+        "released": "2004-12-11",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2004-12-11T00:00:00.000Z",
         "overview": "When the team hits the circus for a day of food and fun, they get that and much more than they wanted. The mysterious ringmaster has taken an interest in the monkeys, and soon captures them with the help of the strange [Snake] Charmer and the enchanting [Jungle] Girl. With the monkeys forced to perform and Chiro being held captive as well, only Otto can save the day. But can they free the rest of the team and stop these side show freaks from transforming all of Shuggazoom's citizens into creepy clowns?\n\nGuest appearance: Robert Englund as the Ringmaster",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/12/w780.jpg",
-        "moviedb_id": 248426
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mhpAeP78lUfgVgGrHiKFPEAMeNw.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:1:13",
         "title": "Hidden Fortress",
+        "released": "2004-12-18",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2004-12-18T00:00:00.000Z",
         "overview": "A foe known as the \"Supreme Destructor\" is causing havoc. He apparently killed Jinmay. The monkeys and Chiro travel to outer space in search of the villain. He is revealed to be Mandarin, working for the Skeleton King. The monkeys are busy trying to escape through an obstacle course, so they can't help Chiro beat him. Antauri sends Chiro a message to use the Power Primate to defeat Mandarin. Then, Sakko appears, also working for Skeleton King. Can the Power Primate's force defeat all three of these evil fiends?",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/1/13/w780.jpg",
-        "moviedb_id": 248428
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5wGaxQP0tRJIVulyhF6H5lRMoL.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:1",
         "title": "Skeleton King",
+        "released": "2005-02-06",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2005-02-06T00:00:00.000Z",
         "overview": "With only Gibson and a half damaged Super Robot, Chiro must mount a rescue against the Citadel of Bone to save the Hyperforce from tortuous brainwashing by Mandarin and Sakko. As Chiro and Gibson explore the citadel's nightmarish interior they discover secrets of Chiro's past as well as a secret of Skeleton King himself. Can Chiro harness the Power Primate, free his friends, and defeat Skeleton King before he unleashes a wave of evil on Shuggazoom?",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/1/w780.jpg",
-        "moviedb_id": 248431
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wVizmHr9MOpTIlwuRsyQaFZKDhn.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:2",
         "title": "World of Giants",
+        "released": "2005-02-12",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2005-02-12T00:00:00.000Z",
         "overview": "When Sparx says that Tolomac 3 is just another piece of rock floating in space, he couldn't be more wrong. It turns out that there's an entire kingdom of giants living there, and they've mistaken the Super Robot for one of their own. Sparx decides to take advantage of the situation and pose as a knight, but the Robot is losing power, and unless the team can find the nearby energy source, they'll be stuck there for good! But there's one who doesn't want them to leave - he wants to get rid of this \"square-headed knight\" himself... But don't forget the new \"girlfriend\" Sparx gets while he's there.\n\nGuest appearance: Rip Taylor as King of Giants",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/2/w780.jpg",
-        "moviedb_id": 2768154
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yemPViTHbMuOBjlCYA82wH1qy8m.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:3",
         "title": "The Lords of Soturix 7",
+        "released": "2005-02-19",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2005-02-19T00:00:00.000Z",
         "overview": "Responding to a distress call, the Super Robot crash lands on Soturix 7. To make things worse, an energy field around the planet has shorted out the robot, Chiro's powers, AND the minds of the rest of the Monkey Team! Now Chiro must brave Skurgg's sadistic games, survive the desert, and reclaim his friends... and his only hope is to connect with the Power Primate on an entirely new level.\n\nGuest appearance: Wil Wheaton as Skurgg",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/3/w780.jpg",
-        "moviedb_id": 248433
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4Kk40jpC9MkYCmxrTSPIbEc3Ugy.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:4",
         "title": "In the Grip of Evil",
+        "released": "2005-02-25",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2005-02-25T00:00:00.000Z",
         "overview": "It all started with the nightmares. But nobody could've predicted how much more they would soon become. The team is whisked away to a strange dream world where all their hopes, fears, and memories are seemingly reality - including Skeleton King. The monkeys and Chiro are about to discover something they thought they'd all forgotten. But memories can never completely fade...",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/4/w780.jpg",
-        "moviedb_id": 248435
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fRo1BI15ijmLrBvJnwFofSbNHn3.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:5",
         "title": "Versus Chiro",
+        "released": "2005-03-05",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2005-03-05T00:00:00.000Z",
         "overview": "It was just an ordinary day of training - until Chiro's head blew off! It turns out to be a Formless clone, and the monkeys are on a wild chase around the city to find the real one. Meanwhile, the real Chiro is held hostage at Mandarin's fortress. It won't be easy to escape - there are deformed clones at every corner! Can the monkeys rescue Chiro in time?",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/5/w780.jpg",
-        "moviedb_id": 248439
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ji3OCEPhKyzhOxfKUj0jIqGsLxo.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:6",
         "title": "Shadow Over Shuggazoom",
+        "released": "2005-03-12",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2005-03-12T00:00:00.000Z",
         "overview": "Skeleton King plants an eye monster in the waters of Shuggazoom. The monster grows, then attacks all the citizens. When someone look into its gigantic eye, they become mind-controlled zombies. It also controls Sparx, Gibson, Nova and Otto! Only Chiro and Antauri, and two other kids, BT and Glenny resist the spell only for Glenny to get attacked and bitten by Otto and Nova, while Antauri and BT looks into its eye turning them into zombies. But soon enough, Chiro is the only one left. Can Chiro stop the monster and save all the citizens of Shuggazoom along with their monkey comrades?",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/6/w780.jpg",
-        "moviedb_id": 248440
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4z187nSwDG0ze7Xa2H6Caseqt1k.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:7",
         "title": "The Sun Riders Return",
+        "released": "2005-03-19",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2005-03-19T00:00:00.000Z",
         "overview": "Chasing the latest Skeleton King monster into space, the Monkey Team encounters not only the villain's latest diabolical scheme, but an apparently reformed team of Sun Riders. But the questions remains... can these villains truly be trusted?",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/7/w780.jpg",
-        "moviedb_id": 248442
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mLBsU8q50Ndetu3ZdS2iF8CRnzE.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:8",
         "title": "Hunt for the Citadel of Bone",
+        "released": "2005-04-09",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2005-04-09T00:00:00.000Z",
         "overview": "When a fragment of the Citadel of Bone is spotted, you can be sure the Hyperforce is after it. But when they come across an old piloting legend, the team get a lot more than they bargained for. Sure enough, the Citadel is still in existence - and restoring itself. Will the monkey team be able retrieve this strange man's crew and to put an end to the evil before it starts? Or will this legend let his thirst for revenge end everything - including their lives?\n\nGuest appearance: Lance Henriksen as Mobius Quint",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/8/w780.jpg",
-        "moviedb_id": 248444
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zjHbHXymNdpJrZwwuXpytWB0eK2.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:9",
         "title": "Snowbound",
+        "released": "2005-04-16",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2005-04-16T00:00:00.000Z",
         "overview": "Snow hits Shuggazoom City and it brings up not only endless questions from Gibson, but weird behavior from Nova. She won't go in the cold and a snowball to the head gets her so flustered, her body temperature alone can melt the snow. When the Hyperforce realizes there are other forces at work, they go beneath the surface to get to the source of the freeze. Haunted by memories of her past, the yellow monkey tries to keep her cool. But when the rest of the team is frozen solid, it's the last straw for Nova, and it's time to see just how powerful one monkey's temper can be...",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/9/w780.jpg",
-        "moviedb_id": 248445
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iqGrK4bgYnEi0sANRcpvHi3Fcvr.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:10",
         "title": "Wonder Fun Meat World",
+        "released": "2005-04-23",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2005-04-23T00:00:00.000Z",
         "overview": "A new meat joint has opened up in Shuggazoom, and everyone in the city seems to be taken by this eatery. Even Otto is under its spell! But soon things start to get ugly - literally - when meat mutants begin to attack. Could Wonder Fun Meat World be more than it's cracked up to be?",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/10/w780.jpg",
-        "moviedb_id": 248447
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7G4AedPdby7Sp7SQW1YyiFT27Oj.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:11",
         "title": "Skeleton King Threat",
+        "released": "2005-04-30",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2005-04-30T00:00:00.000Z",
         "overview": "The Monkey Team is finally able to talk to the citizens of Shuggazoom! Now with this new ability, they've decided to let everyone in on the true danger that surrounds them - the Skeleton King threat.",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/11/w780.jpg",
-        "moviedb_id": 2768155
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dMkmurkKTZHqAZvnQbqr4veT9dj.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:12",
         "title": "Antauri's Masters",
+        "released": "2005-05-07",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2005-05-07T00:00:00.000Z",
         "overview": "Antauri, sensing a disturbance in the Power Primate, heads off to see the ones who taught him the ways of the mystical energy. Fearful that his friend may not return, Chiro stows away in the Brain Scrambler, and joins Antauri on his mission. But upon arrival, things start to go south as the monkey's master informs him that the \"Dark Ones\" have returned and that the Power Primate is deteriorating - and proves himself a traitor as well. Now Chiro must fight his way past the temple's guardians to get to Antauri and stop Master Zan. But could the Power Primate be coming to an end?\n\nGuest appearance: Michael York as Master Zan",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/12/w780.jpg",
-        "moviedb_id": 248449
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ljrkdAqtPOsdS3akA2VhonR9PWf.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:2:13",
         "title": "I, Chiro",
+        "released": "2005-05-15",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2005-05-15T00:00:00.000Z",
         "overview": "The Power Primate is gone and the Dark Ones will soon wreak havoc upon Shuggazoom. All seems lost. But with one last hope, Chiro will have to do the unimaginable to save Shuggazoom, and while most of the team have fallen, the only ones that still stand are Chiro and Antauri.\n\nAs they battle the Skeleton King and defeating them, Antauri is seriously damaged and wounded by Mandarin, but Chiro defeats him, but, as Skeleton King was reviving, Antauri sacrifices himself to save Chiro, as he gets destroyed, a bolt of lightning gets into Chiro's body, nearly killing him, and nearly stopping reviving Skeleton King. As the team are back again, they wanted to save Chiro, that was uncontrollable going into an unknown region, the savage lands.",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/2/13/w780.jpg",
-        "moviedb_id": 248450
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sx1Q7c7A6a08ZXJ2bnrZRfGrjJ9.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:1",
         "title": "The Savage Lands: Part I",
+        "released": "2005-10-24",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2005-10-24T00:00:00.000Z",
         "overview": "After all that has happened, Chiro, now in a strange new form, discovers a whole new world beneath Shuggazoom's surface. As the remaining Monkey Team member Jinmay search for him, he's on a search of his own... for Antauri. Well, he wants to put Antauri's power primate in the silver monkey suit. When the others finally find him, all they want is for Chiro to come home where he belongs. They are unaware of the greater journey that lies ahead.\n\nGuest appearance: Hynden Walch as Valeena",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/1/w780.jpg",
-        "moviedb_id": 248452
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tiNHbrEt2VdB3vu48lliLbGMLqQ.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:2",
         "title": "The Savage Lands: Part II",
+        "released": "2005-10-24",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2005-10-24T00:00:01.000Z",
         "overview": "After all that has happened, Chiro, now in a strange new form, discovers a whole new world beneath Shuggazoom's surface. As the remaining Monkey Team member Jinmay search for him, he's on a search of his own... for Antauri. Well, he wants to put Antauri's power primate in the silver monkey suit. When the others finally find him, all they want is for Chiro to come home where he belongs. They are unaware of the greater journey that lies ahead.\n\nGuest appearance: Hynden Walch as Valeena",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/2/w780.jpg",
-        "moviedb_id": 248471
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5nzPlslzPIlrdKloSRj9ARHuJvm.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:3",
         "title": "Season of the Skull",
+        "released": "2005-10-30",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2005-10-30T00:00:00.000Z",
         "overview": "In hot pursuit of the Dark One Worm, the Super Robot is mysteriously transported to a strange village where everything is, as Otto puts it, \"spook-tacular.\" The citizens turn to the Monkey Team for help, claiming that they are plagued by a curse that is taking away their little ones. Nova knows it is not true literally But what secrets are these strange people really hiding? Trivia: This episode is Halloween-inspired, despite the fact that it aired before Halloween.\n\nGuest appearance: Angus Scrimm as Magistrate and Cassandra Peterson as Severina",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/3/w780.jpg",
-        "moviedb_id": 248453
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3Vwfge0pJACYzbX9THDwTdM8uCX.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:4",
         "title": "A Ghost in the Machinder",
+        "released": "2005-11-07",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2005-11-07T00:00:00.000Z",
         "overview": "While still on the hunt for the Dark One Worm, the gang is pulled into a massive spaceship by an Artificial Intelligence whose colony was destroyed by Skeleton King, and is now bent on destroying anyone who has something organic. And on top of that, it separates Antauri from the others. Will the Hyperforce find Antauri and beat this A.I. with the aid of the Super Robot which is suddenly displaying an intelligence of its own...?\n\nGuest appearance: S. Scott Bullock as the Super Computer",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/4/w780.jpg",
-        "moviedb_id": 248455
+        "thumbnail": "https://image.tmdb.org/t/p/w500/joRZXuZy9MyVF4HW3aj7dpbvfVl.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:5",
         "title": "The Stranded Seven",
+        "released": "2005-11-21",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2005-11-21T00:00:00.000Z",
         "overview": "Attacked by a swarm of evil giant praying mantises, the Super Robot crashes on a distant world with nowhere to go. Until the Hyperforce meets the feline inhabitants, that is. It seems the Mantidons have been plaguing them for quite some time, and some look to the team for help while others turn them away. Should the Monkey Team stay and help? And will it make a difference if they do?",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/5/w780.jpg",
-        "moviedb_id": 248457
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kkVp5oa2VH7Hgbl3SDikEMG54hc.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:6",
         "title": "Girl Trouble",
+        "released": "2005-12-10",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2005-12-10T00:00:00.000Z",
         "overview": "While out joy-riding, Chiro stumbles upon an old space station where he finds two girls that are being held as slaves by a monster. Meanwhile, the girl's father goes to the monkeys for help. But he isn't exactly what he seems to be...\n\nGuest appearance: Lacey Chabert as Surthanna, Busy Philipps as Korlianne, and Kurtwood Smith as Ciracus",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/6/w780.jpg",
-        "moviedb_id": 248458
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pTEgnXm3voCFxf1eZ16DeG5uRrU.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:7",
         "title": "Brothers in Arms",
+        "released": "2005-12-16",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2005-12-16T00:00:00.000Z",
         "overview": "Still on their journey, Gibson's lecture on wormholes is interrupted when an alien robot mech unexpectedly attacks the Super Robot. The Monkey Team fights back, only to lose Gibson during the battle. Stranded on a strange world, the blue monkey finds that he is not alone - also stranded is a member of the team whose mech attacked them. At first it seems the two will never get along, but when a new enemy arises, can they work together to save their teams - and themselves?\n\nGuest appearance: Aaron Ruell as Suupa",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/7/w780.jpg",
-        "moviedb_id": 248460
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4Lw2UttB0pMLvh8gmpX2awcMaSd.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:8",
         "title": "Monster Battle Club Now!",
+        "released": "2005-12-19",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2005-12-19T00:00:00.000Z",
         "overview": "Despite his already impressive combat prowess, it wouldn't hurt if Chiro learned some new moves. So the team heads to a distant planet to visit Nova's former master, only to find it corrupted by the Skeleton King Worm. Luckily, they are able to find Master Offay, who agrees to train Chiro. The leader of the Hyperforce is soon ready to compete in the tournament that will decide the team's freedom, all the while being affected by the planet's corrupted atmosphere. But while searching for a way out Sparx, Nova, Gibson, and Otto make a startling discovery about Nova's former master...\n\nGuest appearance: Mako Iwamatsu as Master Offay",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/8/w780.jpg",
-        "moviedb_id": 248461
+        "thumbnail": "https://image.tmdb.org/t/p/w500/euF5HtfdiQItqMIVdcMma8JmX9F.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:9",
         "title": "Meet the Wigglenog",
+        "released": "2006-01-01",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2006-01-01T00:00:00.000Z",
         "overview": "While playing laser quest inside the super robot, a strange creature called the Wigglenog appears before the team promising to grant their hearts with three wishes. Gibson accidentally wishes that Otto was smarter and finds he has a gigantic brain. Then the Hyperforce soon discover that with dealing with the Wigglenog, they should be careful what they wish for as when the Wigglenog grants his third wish, he is freed from his cosmic prison to conquer the cosmos! Can The Hyperforce defeat this seemly all powerful trickster?\n\nGuest appearance: John Kassir as the Wigglenog",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/9/w780.jpg",
-        "moviedb_id": 248463
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tIffq4q4hXvGAFG762ZaoXFiPgR.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:10",
         "title": "Big Lug",
+        "released": "2006-01-16",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2006-01-16T00:00:00.000Z",
         "overview": "Desperately in need of fuel, the Hyperforce stops at an intergalactic truck stop, and becomes enthralled with the contents of the stop's store. While the monkeys play around with the merchandise, Chiro stumbles upon the Lug, the stop's tourist attraction. Appalled by the conditions the creature is being kept in, he decides to set it free. But imagine his surprise when he discovers that the \"lug\" is actually a transformed human - and that the money-hungry owners of the truck stop have turned him into a Lug to replace the old one! When the monkey team look for Chiro, he turned. Can they ever get back to normal?\n\nGuest appearance: Diedrich Bader as the Craven gang and Dee Bradley Baker as the Lug",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/10/w780.jpg",
-        "moviedb_id": 248465
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1Fy8kVSymPVOvrxqMl1vOCm29jd.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:11",
         "title": "Prototype",
+        "released": "2006-02-05",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2006-02-05T00:00:00.000Z",
         "overview": "Hot on the Dark One's trail, the Super Robot suddenly changes its course to a barren planet stripped of its resources, leaving the Monkey Team baffled. They wind up in a strange laboratory where they encounter a brilliant scientist who has been reduced to nothing but a brain - and claims that he is one of the Super Robot's creators. It turns out that it was the prototype of a long line of fighting robots and the most recent one, the Prometheus Five, that has relentlessly attacking the scientist and his creations. The team sets out to help, but the Super Robot won't seem to let them attack this new robot. In fact, the two actually communicate! And through this, the Hyperforce - and the Robot - learns that there is more to the story than the scientist has told them...\n\nGuest appearance: Scott Menville as Slingshot/Prometheus Five",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/11/w780.jpg",
-        "moviedb_id": 248466
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8nKgmY6u5wNf7Bpk26pW1hot3Rt.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:12",
         "title": "Wormhole",
+        "released": "2006-02-13",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2006-02-13T00:00:00.000Z",
         "overview": "The time has finally come - the final showdown with the Skeleton King Worm. Armed with explosives and a plan, the Hyperforce readies to face what could be their last battle. But the plan falls apart when the team loses Nova to the Worm...and is dragged through a wormhole to what seems to be a whole other dimension. Can the remaining members of the Hyperforce gets back to normal and defeat the Worm...without Nova?\n\nGuest appearance: Jim Cummings as The Being",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/12/w780.jpg",
-        "moviedb_id": 248468
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5jjajpQoxBzZVvYeRCLOPHmNEn4.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:3:13",
         "title": "Belly of the Beast",
+        "released": "2006-02-20",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2006-02-20T00:00:00.000Z",
         "overview": "Finding themselves trapped within the Worm, the Hyperforce struggles to regain their composure after the day's past events. This doesn't keep them from their mission, however. As Antauri sets out, Sparx, Gibson, and Otto deal with the Skeleton King Droid. All the while, Chiro, separated from his teammates finds out that an old foe has survived within the Dark One's digestive tract and is plotting his vengeance. Is all lost for the Monkey Team? Dark One Worm aims to attack planet Earth.",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/3/13/w780.jpg",
-        "moviedb_id": 248469
+        "thumbnail": "https://image.tmdb.org/t/p/w500/daQZ8DJG7qD0URY7DMa33mnJi5C.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:1",
         "title": "Galactic Smash: Space Attack (1)",
+        "released": "2006-09-09",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2006-09-09T00:00:00.000Z",
         "overview": "The Monkey Team is recruited to play in the world's most dangerous game: Galactic Smash, by an unknown female warrior who requires their assistance, and a cheat device has claimed that they are the only ones who can save the world.\n\nGuest appearance: Tara Strong (Extreme Ghostbusters) as Olianna and Arthur Burghardt (Los Luchadores) as the Commodore Game Master",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/1/w780.jpg",
-        "moviedb_id": 248474
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b7vYC4uWISBTUJYGCgPF01CbFn.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:2",
         "title": "Galactic Smash: Game Over (2)",
+        "released": "2006-09-16",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2006-09-16T00:00:00.000Z",
         "overview": "Chiro and the Monkey Team have been separated, and the Super Robot has been torn into pieces, but with Shuggazoom now as the target in Galactic Smash, Chiro must find a way to reunite his friends and destroy the evil threatening their home world.",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/2/w780.jpg",
-        "moviedb_id": 248477
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kNXd1lJTB0kbAUMgVZ6uQ1jUNwD.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:3",
         "title": "Incident on Ranger 7",
+        "released": "2006-09-23",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2006-09-23T00:00:00.000Z",
         "overview": "The Monkey Team runs into an old enemy, Gyrus Krinkle, at the prison on Ranger 7 when Chiro is mysteriously kidnapped and the monkeys must find him.",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/3/w780.jpg",
-        "moviedb_id": 248479
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wOy0qZMef5m85bpYLUWeEDtL1QV.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:4",
         "title": "Ghosts of Shuggazoom",
+        "released": "2006-09-23",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2006-09-23T00:00:01.000Z",
         "overview": "The monkey team discovers a deserted Shuggazoom City with druid-like creatures called Wraiths until Jinmay arrives to help the team. As things appear to get better, Chiro gets a busted ankle, and the evil Valeena returns for revenge on the monkey team. Will Jinmay and the monkeys save the city?",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/4/w780.jpg",
-        "moviedb_id": 248481
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hwtsAqVqPAJewvXZXSglST6yLxH.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:5",
         "title": "Invasion of the Vreen",
+        "released": "2006-09-30",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2006-09-30T00:00:00.000Z",
         "overview": "When a race of super evolved insects arrives to conquer Shuggazoom, the Hyperforce has to stop them before they devour everyone in the city.",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/5/w780.jpg",
-        "moviedb_id": 248484
+        "thumbnail": "https://image.tmdb.org/t/p/w500/feqZTnEG0eyTtzWEzaA5TJZFhyI.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:6",
         "title": "Evil Ages",
+        "released": "2006-10-14",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2006-10-14T00:00:00.000Z",
         "overview": "The Hyperforce decides to visit the Shuggazoom Museum, which contains past relics and antiques from the city's ancient past. Everything is going fine, until The Curator transports our heroes into the different histories of Shuggazoom! Will they be able to find their way back to the present?\n\nGuest appearance: Danny Mann as the Museum Curator and his Ancestors",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/6/w780.jpg",
-        "moviedb_id": 248483
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kqMFU7ThUKhOEZAIJ65Jf0Z3TNZ.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:7",
         "title": "Night of Fear",
+        "released": "2006-10-21",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2006-10-21T00:00:00.000Z",
         "overview": "While patrolling the city, Sparx crash lands the Fist Rocket 3 in front of the Super Robot. When they rescue him they find he has lost his sight. Then Gibson turns into a drooling insane idiot, Antauri starts to lose control of his body and Mandarin takes control of his mind, Nova starts to see scary hallucinations, Chiro turns into a little boy, and clam monsters chase Otto. Who could be bring their phobias to life and will the monkeys stop who ever's behind it?",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/7/w780.jpg",
-        "moviedb_id": 248486
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3x5FUiN5WphZocaboVdz6iyOzWD.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:8",
         "title": "The Hills Have 5",
+        "released": "2006-10-28",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2006-10-28T00:00:00.000Z",
         "overview": "A gang named the Wild Five terrorize Shuggazoom, leading to Nova and Jinmay being captured. Chiro, Antauri, Gibson, Otto and Sparx must release the one Wild Five member they caught to find them, not knowing the leader of the Wild Five has reprogrammed Jinmay into one of them.\n\nGuest appearance: Henry Rollins as Outrageous and Keith Morris as Hoodie",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/8/w780.jpg",
-        "moviedb_id": 248488
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bp28QkebylOiOEnlm94sKquriwS.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:9",
         "title": "Demon of the Deep",
+        "released": "2006-11-04",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "2006-11-04T00:00:00.000Z",
         "overview": "When the Shuggazoom is attacked by aquatic monsters, the Hyperforce are saved by Captain Protesus. He tells the team that the monsters are only the beginning and an ancient demon entombed deep under the sea will awaken by the next dawn. Only the black crystal from the Hostile Depths can save them. But does the Captain want to stop the ancient monster or release it?\n\nGuest appearance: John Rhys-Davies as Captain Proteus",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/9/w780.jpg",
-        "moviedb_id": 248494
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b0Zc9iI2en4HI2K7SKs6vm7uf0h.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:10",
         "title": "Secret Society",
+        "released": "2006-11-11",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "2006-11-11T00:00:00.000Z",
         "overview": "A mysterious underground cult steals the Skeleton King' skull to gain limitless power, leading to a series of curses that fall upon Shuggazoom. The Hyperforce investigates beneath the city to stop the cult and the catastrophes. Meanwhile, witch Valeena and Mandarin set out to the same location to retrieve the skull.",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/10/w780.jpg",
-        "moviedb_id": 248490
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6eDYjSYCZGEFZbA7fsZe3UsE4WQ.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:11",
         "title": "Golden Age",
+        "released": "2006-11-18",
         "season": 4,
         "episode": 11,
-        "number": 11,
-        "released": "2006-11-18T00:00:00.000Z",
         "overview": "The monkey team picks up a stranger called Captain Shuggazoom. He was the former protector of Shuggazoom and the Alchemist's friend. Will the monkey team finally learn the full truth of their creator? What happens if something dangerous is also awakened along with Captain Shuggazoom?\n\nGuest appearance: Bruce Campbell as Captain Shuggazoom",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/11/w780.jpg",
-        "moviedb_id": 248493
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AvefoUPmCqnscXDrvxQ8D1cutRq.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:12",
         "title": "Object of Hate",
+        "released": "2006-12-09",
         "season": 4,
         "episode": 12,
-        "number": 12,
-        "released": "2006-12-09T00:00:00.000Z",
         "overview": "In order to revive the insidious Skeleton King, Valeena the Skull Sorceress must find three sacred items that represent her master's soul. Learning of this, the Hyperforce and Jinmay set off to find these items before the sorceress does. But getting hold of these items are easier said than done since they might contain more than just power...",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/12/w780.jpg",
-        "moviedb_id": 248496
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4Y2FFaH2rleotg7YAvli4tyfXqz.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0423746:4:13",
         "title": "Soul of Evil",
+        "released": "2006-12-16",
         "season": 4,
         "episode": 13,
-        "number": 13,
-        "released": "2006-12-16T00:00:00.000Z",
         "overview": "The Hyperforce are racing against time as Mandarin and Valeena and a newly turned evil Sparx try to retrieve the Soul of Evil, which will help to bring back Skeleton King. Will they succeed and stop them? Will they save Sparx from the darkness? Or is all lost for Shuggazoom and the universe?",
-        "thumbnail": "https://episodes.metahub.space/tt0423746/4/13/w780.jpg",
-        "moviedb_id": 248497
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yuDi6Lio2NUN2PDmW1TiJyQ2gKA.jpg",
+        "runtime": 30
       }
     ]
   }

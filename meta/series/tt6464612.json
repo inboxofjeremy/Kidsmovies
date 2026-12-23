@@ -15,62 +15,102 @@
     "imdb": "tt6464612",
     "tmdb_id": "70779",
     "tvdb_id": "314563",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Limited Series",
+        "overview": "",
+        "air_date": "2016-03-04",
+        "episode_count": 4,
+        "poster_path": "/edhC89WTjV2gnJVRSKaxpzUCwgi.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1288781,
+        "name": "Camp Wild Hearts",
+        "overview": "The friends' beloved summer camp faces a sneaky threat. Mia wonders if her competitive streak will get in the way of a budding romance.",
+        "air_date": "2016-03-04",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/3yMBMmpvJn8fvTQSyEnuHlkgImw.jpg",
+        "vote_average": 8.3
+      },
+      {
+        "id": 1288782,
+        "name": "Slam Dunk",
+        "overview": "With their basketball season headed for disaster, the friends get some much-needed help from an unexpected source.",
+        "air_date": "2016-03-04",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/p4cAmJrud2fHIA9ic6gBXBOcFvx.jpg",
+        "vote_average": 8.1
+      },
+      {
+        "id": 1384136,
+        "name": "Keepin' It Real",
+        "overview": "To save their webcast, the friends shoot a documentary about pop star Livi. But they have trouble sticking to their pledge to keep things honest.",
+        "air_date": "2016-06-10",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/4JhEkoflVQmNzPH0LnisZHM2nd6.jpg",
+        "vote_average": 8.2
+      },
+      {
+        "id": 1384137,
+        "name": "Roomies",
+        "overview": "Stephanie's week goes from bad to worse when she's forced to share a room with her biggest rival: the spoiled and snooty Tanya.",
+        "air_date": "2016-06-10",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/zt3JtasJszvfjV0cWsT8AQ7tN82.jpg",
+        "vote_average": 9.8
+      }
+    ],
     "videos": [
       {
-        "name": "Camp Wild Hearts",
-        "season": 1,
-        "number": 1,
-        "firstAired": "2016-03-04T12:00:00.000Z",
-        "tvdb_id": 5708351,
-        "rating": "0",
-        "overview": "The Friends' fun summer camp vacation is threatened by the Mayor's plan to tear down the camp. Meanwhile, Mia wonders if being a winner at sports will make her a loser at romance.",
-        "thumbnail": "https://episodes.metahub.space/tt6464612/1/1/w780.jpg",
         "id": "tt6464612:1:1",
-        "released": "2016-03-04T12:00:00.000Z",
+        "title": "Camp Wild Hearts",
+        "released": "2016-03-04",
+        "season": 1,
         "episode": 1,
-        "description": "The Friends' fun summer camp vacation is threatened by the Mayor's plan to tear down the camp. Meanwhile, Mia wonders if being a winner at sports will make her a loser at romance."
+        "overview": "The friends' beloved summer camp faces a sneaky threat. Mia wonders if her competitive streak will get in the way of a budding romance.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3yMBMmpvJn8fvTQSyEnuHlkgImw.jpg",
+        "runtime": 23
       },
       {
-        "name": "Slam Dunk",
-        "season": 1,
-        "number": 2,
-        "firstAired": "2016-03-04T12:00:00.000Z",
-        "tvdb_id": 5708352,
-        "rating": "0",
-        "overview": "The Friends' basketball team, the Streaks, is in danger of getting cut if they can't find a coach and a replacement for an injured teammate. The answer comes from a surprising source, and leads to a battle for the championship against Tanya's team.",
-        "thumbnail": "https://episodes.metahub.space/tt6464612/1/2/w780.jpg",
         "id": "tt6464612:1:2",
-        "released": "2016-03-04T12:00:00.000Z",
+        "title": "Slam Dunk",
+        "released": "2016-03-04",
+        "season": 1,
         "episode": 2,
-        "description": "The Friends' basketball team, the Streaks, is in danger of getting cut if they can't find a coach and a replacement for an injured teammate. The answer comes from a surprising source, and leads to a battle for the championship against Tanya's team."
+        "overview": "With their basketball season headed for disaster, the friends get some much-needed help from an unexpected source.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p4cAmJrud2fHIA9ic6gBXBOcFvx.jpg",
+        "runtime": 23
       },
       {
-        "name": "Roomies",
-        "season": 1,
-        "number": 3,
-        "firstAired": "2016-03-04T12:00:00.000Z",
-        "tvdb_id": 6808842,
-        "rating": "0",
-        "overview": "Stephanie's week goes from bad to worse when she's forced to share a room with her biggest rival: the spoiled and snooty Tanya.",
-        "thumbnail": "https://episodes.metahub.space/tt6464612/1/3/w780.jpg",
         "id": "tt6464612:1:3",
-        "released": "2016-03-04T12:00:00.000Z",
+        "title": "Keepin' It Real",
+        "released": "2016-06-10",
+        "season": 1,
         "episode": 3,
-        "description": "Stephanie's week goes from bad to worse when she's forced to share a room with her biggest rival: the spoiled and snooty Tanya."
+        "overview": "To save their webcast, the friends shoot a documentary about pop star Livi. But they have trouble sticking to their pledge to keep things honest.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4JhEkoflVQmNzPH0LnisZHM2nd6.jpg",
+        "runtime": 23
       },
       {
-        "name": "Keepin' It Real",
-        "season": 1,
-        "number": 4,
-        "firstAired": "2016-03-04T12:00:00.000Z",
-        "tvdb_id": 6808840,
-        "rating": "0",
-        "overview": "To save their webcast, the friends shoot a documentary about pop star Livi. But they have trouble sticking to their pledge to keep things honest.",
-        "thumbnail": "https://episodes.metahub.space/tt6464612/1/4/w780.jpg",
         "id": "tt6464612:1:4",
-        "released": "2016-03-04T12:00:00.000Z",
+        "title": "Roomies",
+        "released": "2016-06-10",
+        "season": 1,
         "episode": 4,
-        "description": "To save their webcast, the friends shoot a documentary about pop star Livi. But they have trouble sticking to their pledge to keep things honest."
+        "overview": "Stephanie's week goes from bad to worse when she's forced to share a room with her biggest rival: the spoiled and snooty Tanya.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zt3JtasJszvfjV0cWsT8AQ7tN82.jpg",
+        "runtime": 23
       }
     ]
   }

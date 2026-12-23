@@ -17,226 +17,413 @@
     "imdb": "tt32598989",
     "tmdb_id": "261557",
     "tvdb_id": "456628",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2024-08-08",
+        "episode_count": 10,
+        "poster_path": "/5qi92v86SWDJd3yA8hMqpU9mX1H.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2025-06-07",
+        "episode_count": 10,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5530101,
+        "name": "Sparks Stroller Surfing",
+        "overview": "Sparks accidentally goes 'Stroller Surfing' through Kittydale when he gets caught behind Mr. Puppypaws' stroller on his SuperKitty Kit.",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 2,
+        "still_path": "/wruHIPCHKnOvxci95WXjNnrNSQU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5530102,
+        "name": "Ginny's Pawesome Party",
+        "overview": "When time runs out to set up a surprise party, Ginny lends a helping paw and party-preps SuperKitty-style!",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5530103,
+        "name": "Buddy The Babysitter",
+        "overview": "When Buddy offers to watch Quacksley for Mr. Puppypaws, Quacksley's naptime turns into a rubber duckie rescue!",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5530104,
+        "name": "Bitsy's Tube Trouble",
+        "overview": "Bitsy is trying to get to the SuperKitty Cavern to see Buddy's latest dance move, but the Transportation Tube keeps dropping her in random locations around Kittydale!",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5530105,
+        "name": "Oopsie Kitty!",
+        "overview": "Learn Bitsy's 'Oopsie Kitty' dance in this tail-shaking music video, celebrating making mistakes, brushing yourself off, and getting back up again.",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5530106,
+        "name": "Dress Like a SuperKitty",
+        "overview": "Bitsy makes a video on her Kittycorder to show 'How to Dress Like a SuperKitty,' highlighting the supersuits and superpowers of all the SuperKitties.",
+        "air_date": "2024-08-08",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 2,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741548,
+        "name": "Let's Purr 'N' Go!",
+        "overview": "Bitsy and Ginny team up to play with their cute bunny friends in the Purr 'N' Go.",
+        "air_date": "2024-11-11",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741549,
+        "name": "Playing SuperKitties",
+        "overview": "The SuperKitties join their friend, Happy, in playing a fun 'Pretend SuperKitties' game at the Purr 'N' Play.",
+        "air_date": "2024-11-11",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741550,
+        "name": "Quacksley's Playdate",
+        "overview": "Mr. Puppypaws has been stealing pet toys all over Kittydale, and the SuperKitties must find out why.",
+        "air_date": "2024-11-11",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741551,
+        "name": "Catch That Kite!",
+        "overview": "It's a windy day in Kittydale, and the SuperKitties must work together to catch Chibi's runaway kite.",
+        "air_date": "2024-11-11",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741557,
+        "name": "Let's Go Su-Purr Wild!",
+        "overview": "Join the SuperKitties and their friends as they go Su-Purr Wild in this roaring music video.",
+        "air_date": "2025-06-07",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741560,
+        "name": "The Superkitties' Wild Scavenger Hunt",
+        "overview": "When the SuperKitties have a scavenger hunt in the Kittydale Wild Jungle, Mr. Puppypaws decides he should be the one to find the treasure.",
+        "air_date": "2025-08-01",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741561,
+        "name": "Willa's Wild Treehouse",
+        "overview": "Join Bitsy as she tours Willa's pawesome treehouse in the Kittydale Wild Jungle and meets some funny-and-furry friends along the way.",
+        "air_date": "2025-08-08",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741562,
+        "name": "Su-Purr Wild Copter Rescue",
+        "overview": "Buddy and Sparks buckle up and take a ride in the Su-Purr Wild Copter to help Lab Rat find her bestie, Otto.",
+        "air_date": "2025-08-08",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741563,
+        "name": "Ginny's Su-Purr Wild Chase",
+        "overview": "When a sneaky lizard runs away with Mr. Puppypaws' stroller remote, Ginny uses her Su-Purr wild skills to get it back and save the day.",
+        "air_date": "2025-08-08",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741564,
+        "name": "Bitsy's Wild Sleepover",
+        "overview": "Bitsy and Willa are having the best sleepover ever, but after Willa falls asleep, Bitsy and the baby animals go on a nighttime adventure through the Kittydale Wild Jungle.",
+        "air_date": "2025-08-08",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741565,
+        "name": "Sparks' Pink-Tastic Pursuit",
+        "overview": "When Sparks finds out Zsa-Zsa is turning everything in the Kittydale Wild Jungle pink, he zips to the rescue on his Su-Purr Wild SuperKitty Kit to stop her master plan.",
+        "air_date": "2025-08-08",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741566,
+        "name": "Buddy's Balloon Adventure",
+        "overview": "When a bush baby loses her balloon, Buddy and Mr. Puppypaws race to catch it first.",
+        "air_date": "2025-08-08",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741567,
+        "name": "Wildcat Cavern Catch",
+        "overview": "The SuperKitties and Willa play a game of Cavern Catch.",
+        "air_date": "2025-08-08",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6741568,
+        "name": "The Jungle Jam",
+        "overview": "Willa calls for the SuperKitties' help when Zsa-Zsa steals her jungle friends' musical instruments.",
+        "air_date": "2025-08-08",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt32598989:1:1",
         "title": "Sparks Stroller Surfing",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2024-08-08T00:00:00.000Z",
         "overview": "Sparks accidentally goes 'Stroller Surfing' through Kittydale when he gets caught behind Mr. Puppypaws' stroller on his SuperKitty Kit.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/1/1/w780.jpg",
-        "moviedb_id": 5530101
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wruHIPCHKnOvxci95WXjNnrNSQU.jpg",
+        "runtime": 2
       },
       {
         "id": "tt32598989:1:2",
         "title": "Ginny's Pawesome Party",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-08-08T00:00:01.000Z",
         "overview": "When time runs out to set up a surprise party, Ginny lends a helping paw and party-preps SuperKitty-style!",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/1/2/w780.jpg",
-        "moviedb_id": 5530102
+        "runtime": 2
       },
       {
         "id": "tt32598989:1:3",
         "title": "Buddy The Babysitter",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-08-08T00:00:02.000Z",
         "overview": "When Buddy offers to watch Quacksley for Mr. Puppypaws, Quacksley's naptime turns into a rubber duckie rescue!",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/1/3/w780.jpg",
-        "moviedb_id": 5530103
+        "runtime": 2
       },
       {
         "id": "tt32598989:1:4",
         "title": "Bitsy's Tube Trouble",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2024-08-08T00:00:03.000Z",
         "overview": "Bitsy is trying to get to the SuperKitty Cavern to see Buddy's latest dance move, but the Transportation Tube keeps dropping her in random locations around Kittydale!",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/1/4/w780.jpg",
-        "moviedb_id": 5530104
+        "runtime": 2
       },
       {
         "id": "tt32598989:1:5",
         "title": "Oopsie Kitty!",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2024-08-08T00:00:04.000Z",
         "overview": "Learn Bitsy's 'Oopsie Kitty' dance in this tail-shaking music video, celebrating making mistakes, brushing yourself off, and getting back up again.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/1/5/w780.jpg",
-        "moviedb_id": 5530105
+        "runtime": 2
       },
       {
         "id": "tt32598989:1:6",
         "title": "Dress Like a SuperKitty",
+        "released": "2024-08-08",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2024-08-08T00:00:05.000Z",
         "overview": "Bitsy makes a video on her Kittycorder to show 'How to Dress Like a SuperKitty,' highlighting the supersuits and superpowers of all the SuperKitties.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/1/6/w780.jpg",
-        "moviedb_id": 5530106
+        "runtime": 2
       },
       {
         "id": "tt32598989:1:7",
         "title": "Let's Purr 'N' Go!",
+        "released": "2024-11-11",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2024-11-11T00:00:00.000Z",
-        "overview": "Bitsy and Ginny team up to play with their cute bunny friends in the Purr 'N' Go.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/1/7/w780.jpg",
-        "moviedb_id": 6741548
+        "overview": "Bitsy and Ginny team up to play with their cute bunny friends in the Purr 'N' Go."
       },
       {
         "id": "tt32598989:1:8",
         "title": "Playing SuperKitties",
+        "released": "2024-11-11",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2024-11-11T00:00:01.000Z",
-        "overview": "The SuperKitties join their friend, Happy, in playing a fun 'Pretend SuperKitties' game at the Purr 'N' Play.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/1/8/w780.jpg",
-        "moviedb_id": 6741549
+        "overview": "The SuperKitties join their friend, Happy, in playing a fun 'Pretend SuperKitties' game at the Purr 'N' Play."
       },
       {
         "id": "tt32598989:1:9",
         "title": "Quacksley's Playdate",
+        "released": "2024-11-11",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2024-11-11T00:00:02.000Z",
-        "overview": "Mr. Puppypaws has been stealing pet toys all over Kittydale, and the SuperKitties must find out why.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/1/9/w780.jpg",
-        "moviedb_id": 6741550
+        "overview": "Mr. Puppypaws has been stealing pet toys all over Kittydale, and the SuperKitties must find out why."
       },
       {
         "id": "tt32598989:1:10",
         "title": "Catch That Kite!",
+        "released": "2024-11-11",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2024-11-11T00:00:03.000Z",
-        "overview": "It's a windy day in Kittydale, and the SuperKitties must work together to catch Chibi's runaway kite.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/1/10/w780.jpg",
-        "moviedb_id": 6741551
+        "overview": "It's a windy day in Kittydale, and the SuperKitties must work together to catch Chibi's runaway kite."
       },
       {
         "id": "tt32598989:2:1",
         "title": "Let's Go Su-Purr Wild!",
+        "released": "2025-06-07",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2025-06-07T00:00:00.000Z",
-        "overview": "Join the SuperKitties and their friends as they go Su-Purr Wild in this roaring music video.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/2/1/w780.jpg",
-        "moviedb_id": 6741557
+        "overview": "Join the SuperKitties and their friends as they go Su-Purr Wild in this roaring music video."
       },
       {
         "id": "tt32598989:2:2",
         "title": "The Superkitties' Wild Scavenger Hunt",
+        "released": "2025-08-01",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2025-08-01T00:00:00.000Z",
-        "overview": "When the SuperKitties have a scavenger hunt in the Kittydale Wild Jungle, Mr. Puppypaws decides he should be the one to find the treasure.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/2/2/w780.jpg",
-        "moviedb_id": 6741560
+        "overview": "When the SuperKitties have a scavenger hunt in the Kittydale Wild Jungle, Mr. Puppypaws decides he should be the one to find the treasure."
       },
       {
         "id": "tt32598989:2:3",
         "title": "Willa's Wild Treehouse",
+        "released": "2025-08-08",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2025-08-08T00:00:00.000Z",
-        "overview": "Join Bitsy as she tours Willa's pawesome treehouse in the Kittydale Wild Jungle and meets some funny-and-furry friends along the way.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/2/3/w780.jpg",
-        "moviedb_id": 6741561
+        "overview": "Join Bitsy as she tours Willa's pawesome treehouse in the Kittydale Wild Jungle and meets some funny-and-furry friends along the way."
       },
       {
         "id": "tt32598989:2:4",
         "title": "Su-Purr Wild Copter Rescue",
+        "released": "2025-08-08",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2025-08-08T00:00:01.000Z",
-        "overview": "Buddy and Sparks buckle up and take a ride in the Su-Purr Wild Copter to help Lab Rat find her bestie, Otto.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/2/4/w780.jpg",
-        "moviedb_id": 6741562
+        "overview": "Buddy and Sparks buckle up and take a ride in the Su-Purr Wild Copter to help Lab Rat find her bestie, Otto."
       },
       {
         "id": "tt32598989:2:5",
         "title": "Ginny's Su-Purr Wild Chase",
+        "released": "2025-08-08",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2025-08-08T00:00:02.000Z",
-        "overview": "When a sneaky lizard runs away with Mr. Puppypaws' stroller remote, Ginny uses her Su-Purr wild skills to get it back and save the day.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/2/5/w780.jpg",
-        "moviedb_id": 6741563
+        "overview": "When a sneaky lizard runs away with Mr. Puppypaws' stroller remote, Ginny uses her Su-Purr wild skills to get it back and save the day."
       },
       {
         "id": "tt32598989:2:6",
         "title": "Bitsy's Wild Sleepover",
+        "released": "2025-08-08",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2025-08-08T00:00:03.000Z",
-        "overview": "Bitsy and Willa are having the best sleepover ever, but after Willa falls asleep, Bitsy and the baby animals go on a nighttime adventure through the Kittydale Wild Jungle.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/2/6/w780.jpg",
-        "moviedb_id": 6741564
+        "overview": "Bitsy and Willa are having the best sleepover ever, but after Willa falls asleep, Bitsy and the baby animals go on a nighttime adventure through the Kittydale Wild Jungle."
       },
       {
         "id": "tt32598989:2:7",
         "title": "Sparks' Pink-Tastic Pursuit",
+        "released": "2025-08-08",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2025-08-08T00:00:04.000Z",
-        "overview": "When Sparks finds out Zsa-Zsa is turning everything in the Kittydale Wild Jungle pink, he zips to the rescue on his Su-Purr Wild SuperKitty Kit to stop her master plan.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/2/7/w780.jpg",
-        "moviedb_id": 6741565
+        "overview": "When Sparks finds out Zsa-Zsa is turning everything in the Kittydale Wild Jungle pink, he zips to the rescue on his Su-Purr Wild SuperKitty Kit to stop her master plan."
       },
       {
         "id": "tt32598989:2:8",
         "title": "Buddy's Balloon Adventure",
+        "released": "2025-08-08",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2025-08-08T00:00:05.000Z",
-        "overview": "When a bush baby loses her balloon, Buddy and Mr. Puppypaws race to catch it first.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/2/8/w780.jpg",
-        "moviedb_id": 6741566
+        "overview": "When a bush baby loses her balloon, Buddy and Mr. Puppypaws race to catch it first."
       },
       {
         "id": "tt32598989:2:9",
         "title": "Wildcat Cavern Catch",
+        "released": "2025-08-08",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2025-08-08T00:00:06.000Z",
-        "overview": "The SuperKitties and Willa play a game of Cavern Catch.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/2/9/w780.jpg",
-        "moviedb_id": 6741567
+        "overview": "The SuperKitties and Willa play a game of Cavern Catch."
       },
       {
         "id": "tt32598989:2:10",
         "title": "The Jungle Jam",
+        "released": "2025-08-08",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2025-08-08T00:00:07.000Z",
-        "overview": "Willa calls for the SuperKitties' help when Zsa-Zsa steals her jungle friends' musical instruments.",
-        "thumbnail": "https://episodes.metahub.space/tt32598989/2/10/w780.jpg",
-        "moviedb_id": 6741568
+        "overview": "Willa calls for the SuperKitties' help when Zsa-Zsa steals her jungle friends' musical instruments."
       }
     ]
   }

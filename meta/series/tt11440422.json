@@ -15,325 +15,594 @@
     "imdb": "tt11440422",
     "tmdb_id": "115101",
     "tvdb_id": "385446",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-07-14",
+        "episode_count": 13,
+        "poster_path": "/vL5gaFnc6c6TGKnctpqheMThVNQ.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2021-11-19",
+        "episode_count": 8,
+        "poster_path": "/vL5gaFnc6c6TGKnctpqheMThVNQ.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2022-06-04",
+        "episode_count": 8,
+        "poster_path": "/30EGSvOHqzhoFSwrVJaxukm8Y3y.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2580795,
+        "name": "The Outsider",
+        "overview": "Londoner Issie’s boring new life in New Zealand suddenly gets exciting when she encounters a frightened horse running through the wilderness.",
+        "air_date": "2020-07-14",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2592878,
+        "name": "The Bond",
+        "overview": "Issie discovers that rescue horse Blaze has life-threatening injuries. When Tom insists that Blaze is impossible to tame and can't be saved, Issie refuses to give up on her.",
+        "air_date": "2020-07-21",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2592881,
+        "name": "The Sacrifice",
+        "overview": "At the stables' Family Fun Day, the kids compete with rivals Dulmoth Park. Issie's visions become hard to ignore and her reckless behaviour endangers her future at the stables.",
+        "air_date": "2020-07-28",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2592883,
+        "name": "The Tides",
+        "overview": "Issie looks for Mystic on a remote beach and finds buried treasure, which could be connected to her visions. And secrets are revealed when she and Caleb get trapped together on the beach.",
+        "air_date": "2020-08-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2592885,
+        "name": "The Revenge",
+        "overview": "Issie attends a party at the local marae and humiliates herself by taking her revenge against Natasha too far. Meanwhile, Dan's grandmother may hold the key to Issie's shipwreck vision.",
+        "air_date": "2020-08-11",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2592887,
+        "name": "The Lost Herd",
+        "overview": "Issie gets a new vision of Mystic running through the forest along an old railway track and wonders if this might be the clue that will lead her to Blaze's herd. After some encouragement, Issie decides to ride out on Blaze to find the tracks, and Caroline, Caleb, Dan and Natasha join her on the mission. As they journey deeper into the forest, past their favourite swimming hole, the kids make a series of bewildering discoveries and eventually realise they're completely and utterly lost. With one of the gang's future ambitions at stake, they face a race against time to ...",
+        "air_date": "2020-08-18",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2592889,
+        "name": "The Switch",
+        "overview": "Issie rides Blaze in the Cross-Country Trials against rivals Dulmoth Park - but is Caroline really fit enough to compete? And who spooked Blaze right before Issie's ride?",
+        "air_date": "2020-09-01",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2592891,
+        "name": "The Storm",
+        "overview": "A storm sees the kids staying over at the stables, Natasha takes a chance in her friendship with Dan, Issie discovers the truth about Hexronn and the gang launch a campaign.",
+        "air_date": "2021-03-23",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3240559,
+        "name": "The Secret",
+        "overview": "Hexron tries to get Kauri Point's support at the council meeting. Izzie is publicly shamed when her hard past is revealed. Kauri Point relationships are all strained.",
+        "air_date": "2021-03-23",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3240561,
+        "name": "The Discovery",
+        "overview": "",
+        "air_date": "2021-03-23",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3240562,
+        "name": "The Claim",
+        "overview": "",
+        "air_date": "2021-03-23",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3240564,
+        "name": "The Truth",
+        "overview": "",
+        "air_date": "2021-03-23",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3240565,
+        "name": "The Return",
+        "overview": "",
+        "air_date": "2021-03-23",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3435786,
+        "name": "The Tourist",
+        "overview": "",
+        "air_date": "2021-11-19",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3435787,
+        "name": "The Deception",
+        "overview": "",
+        "air_date": "2021-11-19",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3435788,
+        "name": "The Wager",
+        "overview": "",
+        "air_date": "2021-11-19",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3435789,
+        "name": "The Doubt",
+        "overview": "",
+        "air_date": "2021-11-19",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3435790,
+        "name": "The Betrayal",
+        "overview": "",
+        "air_date": "2021-11-19",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3435791,
+        "name": "The Reckoning",
+        "overview": "",
+        "air_date": "2021-11-19",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3435792,
+        "name": "The Prophecy",
+        "overview": "",
+        "air_date": "2021-11-19",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3435793,
+        "name": "The New Future",
+        "overview": "",
+        "air_date": "2021-11-19",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3957393,
+        "name": "The Intruder",
+        "overview": "",
+        "air_date": "2022-06-04",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3957395,
+        "name": "The Set-Up",
+        "overview": "",
+        "air_date": "2022-06-04",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3957398,
+        "name": "The Challenger",
+        "overview": "",
+        "air_date": "2022-06-04",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3957400,
+        "name": "The Double-Cross",
+        "overview": "",
+        "air_date": "2022-06-04",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3957402,
+        "name": "The Downfall",
+        "overview": "",
+        "air_date": "2022-06-04",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3957404,
+        "name": "The Conspiracy",
+        "overview": "",
+        "air_date": "2022-06-04",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3957408,
+        "name": "The Serpent",
+        "overview": "",
+        "air_date": "2022-06-04",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3957417,
+        "name": "The Spoils",
+        "overview": "",
+        "air_date": "2022-06-04",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt11440422:1:1",
         "title": "The Outsider",
+        "released": "2020-07-14",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-07-14T00:00:00.000Z",
         "overview": "Londoner Issie’s boring new life in New Zealand suddenly gets exciting when she encounters a frightened horse running through the wilderness.",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/1/w780.jpg",
-        "moviedb_id": 2580795
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:2",
         "title": "The Bond",
+        "released": "2020-07-21",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-07-21T00:00:00.000Z",
         "overview": "Issie discovers that rescue horse Blaze has life-threatening injuries. When Tom insists that Blaze is impossible to tame and can't be saved, Issie refuses to give up on her.",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/2/w780.jpg",
-        "moviedb_id": 2592878
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:3",
         "title": "The Sacrifice",
+        "released": "2020-07-28",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-07-28T00:00:00.000Z",
         "overview": "At the stables' Family Fun Day, the kids compete with rivals Dulmoth Park. Issie's visions become hard to ignore and her reckless behaviour endangers her future at the stables.",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/3/w780.jpg",
-        "moviedb_id": 2592881
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:4",
         "title": "The Tides",
+        "released": "2020-08-04",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-08-04T00:00:00.000Z",
         "overview": "Issie looks for Mystic on a remote beach and finds buried treasure, which could be connected to her visions. And secrets are revealed when she and Caleb get trapped together on the beach.",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/4/w780.jpg",
-        "moviedb_id": 2592883
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:5",
         "title": "The Revenge",
+        "released": "2020-08-11",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-08-11T00:00:00.000Z",
         "overview": "Issie attends a party at the local marae and humiliates herself by taking her revenge against Natasha too far. Meanwhile, Dan's grandmother may hold the key to Issie's shipwreck vision.",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/5/w780.jpg",
-        "moviedb_id": 2592885
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:6",
         "title": "The Lost Herd",
+        "released": "2020-08-18",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-08-18T00:00:00.000Z",
         "overview": "Issie gets a new vision of Mystic running through the forest along an old railway track and wonders if this might be the clue that will lead her to Blaze's herd. After some encouragement, Issie decides to ride out on Blaze to find the tracks, and Caroline, Caleb, Dan and Natasha join her on the mission. As they journey deeper into the forest, past their favourite swimming hole, the kids make a series of bewildering discoveries and eventually realise they're completely and utterly lost. With one of the gang's future ambitions at stake, they face a race against time to ...",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/6/w780.jpg",
-        "moviedb_id": 2592887
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:7",
         "title": "The Switch",
+        "released": "2020-09-01",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-09-01T00:00:00.000Z",
         "overview": "Issie rides Blaze in the Cross-Country Trials against rivals Dulmoth Park - but is Caroline really fit enough to compete? And who spooked Blaze right before Issie's ride?",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/7/w780.jpg",
-        "moviedb_id": 2592889
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:8",
         "title": "The Storm",
+        "released": "2021-03-23",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2021-03-23T00:00:00.000Z",
         "overview": "A storm sees the kids staying over at the stables, Natasha takes a chance in her friendship with Dan, Issie discovers the truth about Hexronn and the gang launch a campaign.",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/8/w780.jpg",
-        "moviedb_id": 2592891
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:9",
         "title": "The Secret",
+        "released": "2021-03-23",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2021-03-23T00:00:01.000Z",
         "overview": "Hexron tries to get Kauri Point's support at the council meeting. Izzie is publicly shamed when her hard past is revealed. Kauri Point relationships are all strained.",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/9/w780.jpg",
-        "moviedb_id": 3240559
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:10",
         "title": "The Discovery",
+        "released": "2021-03-23",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2021-03-23T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/10/w780.jpg",
-        "moviedb_id": 3240561
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:11",
         "title": "The Claim",
+        "released": "2021-03-23",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2021-03-23T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/11/w780.jpg",
-        "moviedb_id": 3240562
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:12",
         "title": "The Truth",
+        "released": "2021-03-23",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2021-03-23T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/12/w780.jpg",
-        "moviedb_id": 3240564
+        "runtime": 28
       },
       {
         "id": "tt11440422:1:13",
         "title": "The Return",
+        "released": "2021-03-23",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2021-03-23T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/1/13/w780.jpg",
-        "moviedb_id": 3240565
+        "runtime": 28
       },
       {
         "id": "tt11440422:2:1",
         "title": "The Tourist",
+        "released": "2021-11-19",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2021-11-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/2/1/w780.jpg",
-        "moviedb_id": 3435786
+        "runtime": 28
       },
       {
         "id": "tt11440422:2:2",
         "title": "The Deception",
+        "released": "2021-11-19",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2021-11-19T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/2/2/w780.jpg",
-        "moviedb_id": 3435787
+        "runtime": 28
       },
       {
         "id": "tt11440422:2:3",
         "title": "The Wager",
+        "released": "2021-11-19",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2021-11-19T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/2/3/w780.jpg",
-        "moviedb_id": 3435788
+        "runtime": 28
       },
       {
         "id": "tt11440422:2:4",
         "title": "The Doubt",
+        "released": "2021-11-19",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2021-11-19T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/2/4/w780.jpg",
-        "moviedb_id": 3435789
+        "runtime": 28
       },
       {
         "id": "tt11440422:2:5",
         "title": "The Betrayal",
+        "released": "2021-11-19",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2021-11-19T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/2/5/w780.jpg",
-        "moviedb_id": 3435790
+        "runtime": 28
       },
       {
         "id": "tt11440422:2:6",
         "title": "The Reckoning",
+        "released": "2021-11-19",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2021-11-19T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/2/6/w780.jpg",
-        "moviedb_id": 3435791
+        "runtime": 28
       },
       {
         "id": "tt11440422:2:7",
         "title": "The Prophecy",
+        "released": "2021-11-19",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2021-11-19T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/2/7/w780.jpg",
-        "moviedb_id": 3435792
+        "runtime": 28
       },
       {
         "id": "tt11440422:2:8",
         "title": "The New Future",
+        "released": "2021-11-19",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2021-11-19T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/2/8/w780.jpg",
-        "moviedb_id": 3435793
+        "runtime": 28
       },
       {
         "id": "tt11440422:3:1",
         "title": "The Intruder",
+        "released": "2022-06-04",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2022-06-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/3/1/w780.jpg",
-        "moviedb_id": 3957393
+        "runtime": 28
       },
       {
         "id": "tt11440422:3:2",
         "title": "The Set-Up",
+        "released": "2022-06-04",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2022-06-04T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/3/2/w780.jpg",
-        "moviedb_id": 3957395
+        "runtime": 28
       },
       {
         "id": "tt11440422:3:3",
         "title": "The Challenger",
+        "released": "2022-06-04",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2022-06-04T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/3/3/w780.jpg",
-        "moviedb_id": 3957398
+        "runtime": 28
       },
       {
         "id": "tt11440422:3:4",
         "title": "The Double-Cross",
+        "released": "2022-06-04",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2022-06-04T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/3/4/w780.jpg",
-        "moviedb_id": 3957400
+        "runtime": 28
       },
       {
         "id": "tt11440422:3:5",
         "title": "The Downfall",
+        "released": "2022-06-04",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2022-06-04T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/3/5/w780.jpg",
-        "moviedb_id": 3957402
+        "runtime": 28
       },
       {
         "id": "tt11440422:3:6",
         "title": "The Conspiracy",
+        "released": "2022-06-04",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2022-06-04T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/3/6/w780.jpg",
-        "moviedb_id": 3957404
+        "runtime": 28
       },
       {
         "id": "tt11440422:3:7",
         "title": "The Serpent",
+        "released": "2022-06-04",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2022-06-04T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/3/7/w780.jpg",
-        "moviedb_id": 3957408
+        "runtime": 28
       },
       {
         "id": "tt11440422:3:8",
         "title": "The Spoils",
+        "released": "2022-06-04",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2022-06-04T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt11440422/3/8/w780.jpg",
-        "moviedb_id": 3957417
+        "runtime": 28
       }
     ]
   }

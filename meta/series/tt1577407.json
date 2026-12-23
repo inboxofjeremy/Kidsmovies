@@ -15,721 +15,1286 @@
     "imdb": "tt1577407",
     "tmdb_id": "126692",
     "tvdb_id": "172001",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1995-02-03",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1995-04-28",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "1996-08-15",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "1996-11-14",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "episode_count": 13,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2990879,
+        "name": "Arrival",
+        "overview": "Hammy wanders far from home and meets Martha Mouse, who takes him to see Turtle, the Wise Old Frog and GP the Guinea Pig.",
+        "air_date": "1995-02-03",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5039385,
+        "name": "The Boothouse",
+        "overview": "",
+        "air_date": "1995-02-10",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5039386,
+        "name": "Mist",
+        "overview": "",
+        "air_date": "1995-02-17",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5040629,
+        "name": "Birdwatching",
+        "overview": "",
+        "air_date": "1995-02-24",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5040631,
+        "name": "The Contest with the Wind",
+        "overview": "",
+        "air_date": "1995-03-03",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5040633,
+        "name": "Acorns",
+        "overview": "",
+        "air_date": "1995-03-10",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5040634,
+        "name": "Granny Rabbit",
+        "overview": "",
+        "air_date": "1995-03-17",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5040639,
+        "name": "The Golden Flower",
+        "overview": "",
+        "air_date": "1995-03-24",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5040643,
+        "name": "The Aeroplane",
+        "overview": "",
+        "air_date": "1995-03-31",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5040647,
+        "name": "Bubbles",
+        "overview": "",
+        "air_date": "1995-04-07",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5040648,
+        "name": "The Monster",
+        "overview": "",
+        "air_date": "1995-04-14",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5040650,
+        "name": "A-Diving We Shall Go",
+        "overview": "",
+        "air_date": "1995-04-21",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5040651,
+        "name": "Garage Sale",
+        "overview": "",
+        "air_date": "1995-04-28",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044095,
+        "name": "The Golden Coach",
+        "overview": "",
+        "air_date": "1995-04-28",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044096,
+        "name": "Hammy's Wings",
+        "overview": "",
+        "air_date": "1995-05-12",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044098,
+        "name": "King of the Riverbank",
+        "overview": "",
+        "air_date": "1995-05-19",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044099,
+        "name": "Tugboat Toadie - Part 1",
+        "overview": "",
+        "air_date": "1995-05-26",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044100,
+        "name": "Tugboat Toadie - Part 2",
+        "overview": "",
+        "air_date": "1995-06-02",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044101,
+        "name": "Popcorn",
+        "overview": "",
+        "air_date": "1995-06-09",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044102,
+        "name": "The Flood",
+        "overview": "",
+        "air_date": "1995-06-16",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044103,
+        "name": "Hairbrush Henry",
+        "overview": "",
+        "air_date": "1995-06-23",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044104,
+        "name": "The Loneliness of Wind",
+        "overview": "",
+        "air_date": "1995-06-30",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044105,
+        "name": "Fore!",
+        "overview": "",
+        "air_date": "1995-07-07",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044106,
+        "name": "Scaryday",
+        "overview": "",
+        "air_date": "1995-07-14",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044107,
+        "name": "Autumn",
+        "overview": "",
+        "air_date": "1995-07-21",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044108,
+        "name": "A Winter's Tale",
+        "overview": "",
+        "air_date": "1995-07-28",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044109,
+        "name": "Spring Has Sprung",
+        "overview": "",
+        "air_date": "1996-08-15",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044110,
+        "name": "Little Red Hammy Hoops",
+        "overview": "",
+        "air_date": "1996-08-22",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044111,
+        "name": "Package from the Sky",
+        "overview": "",
+        "air_date": "1996-08-29",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044112,
+        "name": "The Music Box",
+        "overview": "",
+        "air_date": "1996-09-05",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044113,
+        "name": "Ship Ahoy!",
+        "overview": "",
+        "air_date": "1996-09-12",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044114,
+        "name": "The Bat Story",
+        "overview": "",
+        "air_date": "1996-09-19",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044115,
+        "name": "The Visit",
+        "overview": "",
+        "air_date": "1996-09-26",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044116,
+        "name": "Sherlock Hammy",
+        "overview": "",
+        "air_date": "1996-10-03",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044117,
+        "name": "Soap Box Derby",
+        "overview": "",
+        "air_date": "1996-10-10",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044118,
+        "name": "Hammy to the Rescue",
+        "overview": "",
+        "air_date": "1996-10-17",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044119,
+        "name": "Corkers",
+        "overview": "",
+        "air_date": "1996-10-24",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044120,
+        "name": "Captain Toadie's Band",
+        "overview": "",
+        "air_date": "1996-10-31",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044121,
+        "name": "GP's Amazing Machine",
+        "overview": "",
+        "air_date": "1996-11-07",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044122,
+        "name": "Who Am I?",
+        "overview": "",
+        "air_date": "1996-11-14",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044123,
+        "name": "Dig",
+        "overview": "",
+        "air_date": "1996-11-21",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044124,
+        "name": "The Big Wheel",
+        "overview": "",
+        "air_date": "1996-11-28",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044125,
+        "name": "The Riverbank Fair",
+        "overview": "",
+        "air_date": "1996-12-05",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044126,
+        "name": "A Trip to the Stars",
+        "overview": "",
+        "air_date": "1996-12-12",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044127,
+        "name": "The Trunk of Hats",
+        "overview": "",
+        "air_date": "1996-12-19",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044128,
+        "name": "Daredevil GP",
+        "overview": "",
+        "air_date": "1996-12-26",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044129,
+        "name": "The General Store",
+        "overview": "",
+        "air_date": "1997-01-02",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044130,
+        "name": "The Cuckoo's Tale",
+        "overview": "",
+        "air_date": "1997-01-09",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044131,
+        "name": "Let It Rain",
+        "overview": "",
+        "air_date": "1997-01-16",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044132,
+        "name": "Boros",
+        "overview": "",
+        "air_date": "1997-01-23",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044133,
+        "name": "Circus",
+        "overview": "",
+        "air_date": "1997-01-30",
+        "season_number": 4,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044134,
+        "name": "Humbug's Christmas",
+        "overview": "",
+        "air_date": "1997-02-06",
+        "season_number": 4,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044135,
+        "name": "Unstoppable Turtle",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044136,
+        "name": "The Legend of the Bells",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044137,
+        "name": "I Can Do Everything",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044138,
+        "name": "The Shell Game",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044139,
+        "name": "The Singing Biker",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044140,
+        "name": "Houseboat",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044141,
+        "name": "Eggs Ahoy!",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044142,
+        "name": "The Little Hamster That Could",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044143,
+        "name": "The Computer and the Bagpipes",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044144,
+        "name": "The Butterfly",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044145,
+        "name": "It's About Time",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044146,
+        "name": "Boros Returns",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5044147,
+        "name": "The Trip to Away",
+        "overview": "",
+        "air_date": "1998-09-21",
+        "season_number": 5,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt1577407:1:1",
         "title": "Arrival",
+        "released": "1995-02-03",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1995-02-03T00:00:00.000Z",
         "overview": "Hammy wanders far from home and meets Martha Mouse, who takes him to see Turtle, the Wise Old Frog and GP the Guinea Pig.",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/1/w780.jpg",
-        "moviedb_id": 2990879
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:2",
         "title": "The Boothouse",
+        "released": "1995-02-10",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1995-02-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/2/w780.jpg",
-        "moviedb_id": 5039385
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:3",
         "title": "Mist",
+        "released": "1995-02-17",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1995-02-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/3/w780.jpg",
-        "moviedb_id": 5039386
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:4",
         "title": "Birdwatching",
+        "released": "1995-02-24",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1995-02-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/4/w780.jpg",
-        "moviedb_id": 5040629
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:5",
         "title": "The Contest with the Wind",
+        "released": "1995-03-03",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1995-03-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/5/w780.jpg",
-        "moviedb_id": 5040631
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:6",
         "title": "Acorns",
+        "released": "1995-03-10",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1995-03-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/6/w780.jpg",
-        "moviedb_id": 5040633
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:7",
         "title": "Granny Rabbit",
+        "released": "1995-03-17",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1995-03-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/7/w780.jpg",
-        "moviedb_id": 5040634
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:8",
         "title": "The Golden Flower",
+        "released": "1995-03-24",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1995-03-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/8/w780.jpg",
-        "moviedb_id": 5040639
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:9",
         "title": "The Aeroplane",
+        "released": "1995-03-31",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1995-03-31T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/9/w780.jpg",
-        "moviedb_id": 5040643
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:10",
         "title": "Bubbles",
+        "released": "1995-04-07",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1995-04-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/10/w780.jpg",
-        "moviedb_id": 5040647
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:11",
         "title": "The Monster",
+        "released": "1995-04-14",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1995-04-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/11/w780.jpg",
-        "moviedb_id": 5040648
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:12",
         "title": "A-Diving We Shall Go",
+        "released": "1995-04-21",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1995-04-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/12/w780.jpg",
-        "moviedb_id": 5040650
+        "runtime": 24
       },
       {
         "id": "tt1577407:1:13",
         "title": "Garage Sale",
+        "released": "1995-04-28",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1995-04-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/1/13/w780.jpg",
-        "moviedb_id": 5040651
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:1",
         "title": "The Golden Coach",
+        "released": "1995-04-28",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1995-04-28T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/1/w780.jpg",
-        "moviedb_id": 5044095
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:2",
         "title": "Hammy's Wings",
+        "released": "1995-05-12",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1995-05-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/2/w780.jpg",
-        "moviedb_id": 5044096
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:3",
         "title": "King of the Riverbank",
+        "released": "1995-05-19",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1995-05-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/3/w780.jpg",
-        "moviedb_id": 5044098
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:4",
         "title": "Tugboat Toadie - Part 1",
+        "released": "1995-05-26",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1995-05-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/4/w780.jpg",
-        "moviedb_id": 5044099
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:5",
         "title": "Tugboat Toadie - Part 2",
+        "released": "1995-06-02",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1995-06-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/5/w780.jpg",
-        "moviedb_id": 5044100
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:6",
         "title": "Popcorn",
+        "released": "1995-06-09",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1995-06-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/6/w780.jpg",
-        "moviedb_id": 5044101
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:7",
         "title": "The Flood",
+        "released": "1995-06-16",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1995-06-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/7/w780.jpg",
-        "moviedb_id": 5044102
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:8",
         "title": "Hairbrush Henry",
+        "released": "1995-06-23",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1995-06-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/8/w780.jpg",
-        "moviedb_id": 5044103
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:9",
         "title": "The Loneliness of Wind",
+        "released": "1995-06-30",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1995-06-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/9/w780.jpg",
-        "moviedb_id": 5044104
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:10",
         "title": "Fore!",
+        "released": "1995-07-07",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1995-07-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/10/w780.jpg",
-        "moviedb_id": 5044105
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:11",
         "title": "Scaryday",
+        "released": "1995-07-14",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "1995-07-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/11/w780.jpg",
-        "moviedb_id": 5044106
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:12",
         "title": "Autumn",
+        "released": "1995-07-21",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "1995-07-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/12/w780.jpg",
-        "moviedb_id": 5044107
+        "runtime": 24
       },
       {
         "id": "tt1577407:2:13",
         "title": "A Winter's Tale",
+        "released": "1995-07-28",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "1995-07-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/2/13/w780.jpg",
-        "moviedb_id": 5044108
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:1",
         "title": "Spring Has Sprung",
+        "released": "1996-08-15",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "1996-08-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/1/w780.jpg",
-        "moviedb_id": 5044109
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:2",
         "title": "Little Red Hammy Hoops",
+        "released": "1996-08-22",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "1996-08-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/2/w780.jpg",
-        "moviedb_id": 5044110
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:3",
         "title": "Package from the Sky",
+        "released": "1996-08-29",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "1996-08-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/3/w780.jpg",
-        "moviedb_id": 5044111
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:4",
         "title": "The Music Box",
+        "released": "1996-09-05",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "1996-09-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/4/w780.jpg",
-        "moviedb_id": 5044112
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:5",
         "title": "Ship Ahoy!",
+        "released": "1996-09-12",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "1996-09-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/5/w780.jpg",
-        "moviedb_id": 5044113
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:6",
         "title": "The Bat Story",
+        "released": "1996-09-19",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "1996-09-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/6/w780.jpg",
-        "moviedb_id": 5044114
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:7",
         "title": "The Visit",
+        "released": "1996-09-26",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "1996-09-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/7/w780.jpg",
-        "moviedb_id": 5044115
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:8",
         "title": "Sherlock Hammy",
+        "released": "1996-10-03",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "1996-10-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/8/w780.jpg",
-        "moviedb_id": 5044116
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:9",
         "title": "Soap Box Derby",
+        "released": "1996-10-10",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "1996-10-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/9/w780.jpg",
-        "moviedb_id": 5044117
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:10",
         "title": "Hammy to the Rescue",
+        "released": "1996-10-17",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "1996-10-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/10/w780.jpg",
-        "moviedb_id": 5044118
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:11",
         "title": "Corkers",
+        "released": "1996-10-24",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "1996-10-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/11/w780.jpg",
-        "moviedb_id": 5044119
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:12",
         "title": "Captain Toadie's Band",
+        "released": "1996-10-31",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "1996-10-31T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/12/w780.jpg",
-        "moviedb_id": 5044120
+        "runtime": 24
       },
       {
         "id": "tt1577407:3:13",
         "title": "GP's Amazing Machine",
+        "released": "1996-11-07",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "1996-11-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/3/13/w780.jpg",
-        "moviedb_id": 5044121
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:1",
         "title": "Who Am I?",
+        "released": "1996-11-14",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "1996-11-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/1/w780.jpg",
-        "moviedb_id": 5044122
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:2",
         "title": "Dig",
+        "released": "1996-11-21",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "1996-11-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/2/w780.jpg",
-        "moviedb_id": 5044123
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:3",
         "title": "The Big Wheel",
+        "released": "1996-11-28",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "1996-11-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/3/w780.jpg",
-        "moviedb_id": 5044124
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:4",
         "title": "The Riverbank Fair",
+        "released": "1996-12-05",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "1996-12-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/4/w780.jpg",
-        "moviedb_id": 5044125
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:5",
         "title": "A Trip to the Stars",
+        "released": "1996-12-12",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "1996-12-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/5/w780.jpg",
-        "moviedb_id": 5044126
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:6",
         "title": "The Trunk of Hats",
+        "released": "1996-12-19",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "1996-12-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/6/w780.jpg",
-        "moviedb_id": 5044127
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:7",
         "title": "Daredevil GP",
+        "released": "1996-12-26",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "1996-12-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/7/w780.jpg",
-        "moviedb_id": 5044128
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:8",
         "title": "The General Store",
+        "released": "1997-01-02",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "1997-01-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/8/w780.jpg",
-        "moviedb_id": 5044129
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:9",
         "title": "The Cuckoo's Tale",
+        "released": "1997-01-09",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "1997-01-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/9/w780.jpg",
-        "moviedb_id": 5044130
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:10",
         "title": "Let It Rain",
+        "released": "1997-01-16",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "1997-01-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/10/w780.jpg",
-        "moviedb_id": 5044131
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:11",
         "title": "Boros",
+        "released": "1997-01-23",
         "season": 4,
         "episode": 11,
-        "number": 11,
-        "released": "1997-01-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/11/w780.jpg",
-        "moviedb_id": 5044132
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:12",
         "title": "Circus",
+        "released": "1997-01-30",
         "season": 4,
         "episode": 12,
-        "number": 12,
-        "released": "1997-01-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/12/w780.jpg",
-        "moviedb_id": 5044133
+        "runtime": 24
       },
       {
         "id": "tt1577407:4:13",
         "title": "Humbug's Christmas",
+        "released": "1997-02-06",
         "season": 4,
         "episode": 13,
-        "number": 13,
-        "released": "1997-02-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/4/13/w780.jpg",
-        "moviedb_id": 5044134
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:1",
         "title": "Unstoppable Turtle",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "1998-09-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/1/w780.jpg",
-        "moviedb_id": 5044135
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:2",
         "title": "The Legend of the Bells",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "1998-09-21T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/2/w780.jpg",
-        "moviedb_id": 5044136
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:3",
         "title": "I Can Do Everything",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "1998-09-21T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/3/w780.jpg",
-        "moviedb_id": 5044137
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:4",
         "title": "The Shell Game",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 4,
-        "number": 4,
-        "released": "1998-09-21T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/4/w780.jpg",
-        "moviedb_id": 5044138
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:5",
         "title": "The Singing Biker",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 5,
-        "number": 5,
-        "released": "1998-09-21T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/5/w780.jpg",
-        "moviedb_id": 5044139
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:6",
         "title": "Houseboat",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 6,
-        "number": 6,
-        "released": "1998-09-21T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/6/w780.jpg",
-        "moviedb_id": 5044140
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:7",
         "title": "Eggs Ahoy!",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 7,
-        "number": 7,
-        "released": "1998-09-21T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/7/w780.jpg",
-        "moviedb_id": 5044141
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:8",
         "title": "The Little Hamster That Could",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 8,
-        "number": 8,
-        "released": "1998-09-21T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/8/w780.jpg",
-        "moviedb_id": 5044142
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:9",
         "title": "The Computer and the Bagpipes",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 9,
-        "number": 9,
-        "released": "1998-09-21T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/9/w780.jpg",
-        "moviedb_id": 5044143
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:10",
         "title": "The Butterfly",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 10,
-        "number": 10,
-        "released": "1998-09-21T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/10/w780.jpg",
-        "moviedb_id": 5044144
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:11",
         "title": "It's About Time",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 11,
-        "number": 11,
-        "released": "1998-09-21T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/11/w780.jpg",
-        "moviedb_id": 5044145
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:12",
         "title": "Boros Returns",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 12,
-        "number": 12,
-        "released": "1998-09-21T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/12/w780.jpg",
-        "moviedb_id": 5044146
+        "runtime": 24
       },
       {
         "id": "tt1577407:5:13",
         "title": "The Trip to Away",
+        "released": "1998-09-21",
         "season": 5,
         "episode": 13,
-        "number": 13,
-        "released": "1998-09-21T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1577407/5/13/w780.jpg",
-        "moviedb_id": 5044147
+        "runtime": 24
       }
     ]
   }

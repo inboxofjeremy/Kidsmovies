@@ -16,6 +16,83 @@
     "imdb_id": "tt1403783",
     "imdb": "tt1403783",
     "tmdb_id": "118744",
-    "tvdb_id": "395979"
+    "tvdb_id": "395979",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2021-02-11",
+        "episode_count": 3,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2728345,
+        "name": "The Person I Most Admire",
+        "overview": "Jess Beaker loves her life with her mum Tracy, until famous footballer Sean Godfrey enters the picture!",
+        "air_date": "2021-02-12",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": "/5n58ft4Kk6mqm2MB70UOPo6FLgn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2728353,
+        "name": "Like a Family",
+        "overview": "Jess and Tracy move into Sean’s mansion - but will the millionaire lifestyle be everything they dreamed of?",
+        "air_date": "2021-02-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": "/wAdA4Lb6PzaSILNbkKeASvksOdB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2728355,
+        "name": "I Want My Mum Back",
+        "overview": "Tracy is devastated by Sean’s betrayal, while Jess decides to take matters into her own hands and pays Sean a visit.",
+        "air_date": "2021-02-14",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": "/uf0olaML8cOYK8xu2lc2QI2AqU1.jpg",
+        "vote_average": 0
+      }
+    ],
+    "videos": [
+      {
+        "id": "tt1403783:1:1",
+        "title": "The Person I Most Admire",
+        "released": "2021-02-12",
+        "season": 1,
+        "episode": 1,
+        "overview": "Jess Beaker loves her life with her mum Tracy, until famous footballer Sean Godfrey enters the picture!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5n58ft4Kk6mqm2MB70UOPo6FLgn.jpg",
+        "runtime": 30
+      },
+      {
+        "id": "tt1403783:1:2",
+        "title": "Like a Family",
+        "released": "2021-02-13",
+        "season": 1,
+        "episode": 2,
+        "overview": "Jess and Tracy move into Sean’s mansion - but will the millionaire lifestyle be everything they dreamed of?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wAdA4Lb6PzaSILNbkKeASvksOdB.jpg",
+        "runtime": 30
+      },
+      {
+        "id": "tt1403783:1:3",
+        "title": "I Want My Mum Back",
+        "released": "2021-02-14",
+        "season": 1,
+        "episode": 3,
+        "overview": "Tracy is devastated by Sean’s betrayal, while Jess decides to take matters into her own hands and pays Sean a visit.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uf0olaML8cOYK8xu2lc2QI2AqU1.jpg",
+        "runtime": 30
+      }
+    ]
   }
 }

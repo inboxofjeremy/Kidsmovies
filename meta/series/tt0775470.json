@@ -20,132 +20,333 @@
     "imdb": "tt0775470",
     "tmdb_id": "32097",
     "tvdb_id": "143311",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2008-05-01",
+        "episode_count": 1,
+        "poster_path": "/jmuAaBSFtyJKQBmXTlMY9WaXBAd.jpg"
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2008-01-27",
+        "episode_count": 9,
+        "poster_path": "/kScYcJYECG8R0W3ZFc2SeD3r3s4.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2010-02-01",
+        "episode_count": 5,
+        "poster_path": "/jCaqLzznfmAtBGH7NTzgjCwHrLp.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 763528,
+        "name": "Calculating The Ultimate Warrior",
+        "overview": "World champion martial arts masters meet cutting-edge technology to test the most complex weapon on earth-the human body.",
+        "air_date": "2008-05-01",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 763529,
+        "name": "Pilot",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 0,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 763530,
+        "name": "Mixed Martial Arts",
+        "overview": "Analyze the unique fighting styles of legendary UFC champions like Randy Couture, Bas Rutten, Tito Ortiz and Dean Lister. Compare their strengths, advantages and limitations.",
+        "air_date": "2008-01-27",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 60,
+        "still_path": "/nUqruZ7GXpeXdnq5tpXfI8FTpya.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 763531,
+        "name": "Special Forces",
+        "overview": "Special operations are elite military units trained for unconventional warfare. Now these warrior athletes are put to the test by science and cutting-edge technologies to exhibit their maximum capabilities under the most adverse circumstances.",
+        "air_date": "2008-01-27",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 60,
+        "still_path": "/vVPrNW6Vaybe5uggnTYvYvBB3el.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 763532,
+        "name": "Self Defense",
+        "overview": "Masters of self-defense cut loose on cutting-edge technology to answer the question: If caught in a fight for your life, what would you do?",
+        "air_date": "2008-06-09",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 60,
+        "still_path": "/6lF0ewJp2WJWO8M0lnC0JmbNbc8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3907100,
+        "name": "Fight Like an Animal",
+        "overview": "For centuries, martial artists have been inspired by the animal kingdom. But can a human strike as fast as a snake, be as nimble as a monkey or as powerful as a tiger? The Fight Science team tests whether kung fu experts stack up against their animal counterparts.",
+        "air_date": "2010-02-07",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 60,
+        "still_path": "/dKcXxtxMCk4qiZWdssArGrB2kim.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3907101,
+        "name": "Stealth Fighters",
+        "overview": "The Fight Science team explores the deadly art of stealth fighters, from hidden defenses to infiltration and escape skills - and discovers some results that defy science. Experts in Brazilian capoeira, karate, tae kwon do, and muay Thai kickboxing execute hair-trigger techniques that push the limits of human ability. A martial artist demonstrates evasive maneuvers and a Shaolin warrior breaks a steal-tipped spear aimed at his throat, allegedly by manipulating the body's powerful energy.",
+        "air_date": "2010-02-11",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 60,
+        "still_path": "/klXkEY2kLTEAwqOdVVUPEAXXo0n.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3907102,
+        "name": "Human Weapon",
+        "overview": "What techniques can the average person use to survive a life-or-death confrontation? To examine methods of turning victims into victors, a team of self-defense experts employ a variety of advanced biomechanical sensors, high-speed photography and 3D animation in the custom-designed lab. You'll see how experts predict an attack before it happens, and how they prevail in a fight even when they are outmatched applying force to vulnerable points on an assailant's body.",
+        "air_date": "2010-02-18",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 60,
+        "still_path": "/m0ygraBDXNQjRH8esI7purabIWL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3907103,
+        "name": "Super Cops",
+        "overview": "They keep our streets safe using high-tech equipment, knowledge of human behavior and nerves of steel. But a cops number one challenge is surviving - and not killing anyone in the process. In a life-or-death situation, can technology determine who fails and who lives to fight another day? SWAT put police techniques and equipment through the ultimate stress test.",
+        "air_date": "2010-02-25",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 60,
+        "still_path": "/5w3FSqzOP6i4yNjFWn3OOCVt70F.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3907104,
+        "name": "Ultimate Soldiers",
+        "overview": "Special operations forces are an elite breed of soldiers with the ultimate military training, superior physicality and extraordinary mental ability, especially under stress. The Fight Science team of scientists push these legendary fighters past their breaking point. A sniper is challenged to shoot between heartbeats while enduring temperature extremes inside a glass box. An Air Force pilot and an Army Ranger are spun in a gyroscope to test their ability to fight spatial disorientation.",
+        "air_date": "2010-10-18",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 60,
+        "still_path": "/oBU4BA4VnGk3sQB0pCNXanjWG2X.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 763533,
+        "name": "Ultimate Soldiers",
+        "overview": "Special operations forces are an elite breed of soldiers with the ultimate military training, superior physicality and extraordinary mental ability, especially under stress. The Fight Science team of scientists push these legendary fighters past their breaking point. A sniper is challenged to shoot between heartbeats while enduring temperature extremes inside a glass box. An Air Force pilot and an Army Ranger are spun in a gyroscope to test their ability to fight spatial disorientation.",
+        "air_date": "2010-02-01",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 763534,
+        "name": "Fight Like an Animal",
+        "overview": "For centuries, martial artists have been inspired by the animal kingdom. But can a human strike as fast as a snake, be as nimble as a monkey or as powerful as a tiger? The Fight Science team tests whether kung fu experts stack up against their animal counterparts.",
+        "air_date": "2010-02-04",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 763535,
+        "name": "Stealth Fighters",
+        "overview": "The Fight Science team explores the deadly art of stealth fighters, from hidden defenses to infiltration and escape skills - and discovers some results that defy science. Experts in Brazilian capoeira, karate, tae kwon do, and muay Thai kickboxing execute hair-trigger techniques that push the limits of human ability. A martial artist demonstrates evasive maneuvers and a Shaolin warrior breaks a steal-tipped spear aimed at his throat, allegedly by manipulating the body's powerful energy.",
+        "air_date": "2010-02-11",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 763536,
+        "name": "Human Weapon",
+        "overview": "What techniques can the average person use to survive a life-or-death confrontation? To examine methods of turning victims into victors, a team of self-defense experts employ a variety of advanced biomechanical sensors, high-speed photography and 3D animation in the custom-designed lab. You'll see how experts predict an attack before it happens, and how they prevail in a fight even when they are outmatched applying force to vulnerable points on an assailant's body.",
+        "air_date": "2010-02-18",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 763537,
+        "name": "Super Cops",
+        "overview": "They keep our streets safe using high-tech equipment, knowledge of human behavior and nerves of steel. But a cops number one challenge is surviving - and not killing anyone in the process. In a life-or-death situation, can technology determine who fails and who lives to fight another day? SWAT put police techniques and equipment through the ultimate stress test.",
+        "air_date": "2010-02-25",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
-        "name": "Mixed Martial Arts",
-        "season": 1,
-        "number": 1,
-        "firstAired": "2008-01-27T08:00:00.000Z",
-        "tvdb_id": 1759171,
-        "rating": "0",
-        "overview": "Analyze the unique fighting styles of legendary UFC champions like Randy Couture, Bas Rutten, Tito Ortiz and Dean Lister. Compare their strengths, advantages and limitations.\r\n",
-        "thumbnail": "https://episodes.metahub.space/tt0775470/1/1/w780.jpg",
-        "id": "tt0775470:1:1",
-        "released": "2008-01-27T08:00:00.000Z",
-        "episode": 1,
-        "description": "Analyze the unique fighting styles of legendary UFC champions like Randy Couture, Bas Rutten, Tito Ortiz and Dean Lister. Compare their strengths, advantages and limitations.\r\n"
-      },
-      {
-        "name": "Special Ops",
-        "season": 1,
-        "number": 2,
-        "firstAired": "2008-01-27T08:00:00.000Z",
-        "tvdb_id": 1759181,
-        "rating": "0",
-        "overview": "Special operations are elite military units trained for unconventional warfare. Now these warrior athletes are put to the test by science and cutting-edge technologies to exhibit their maximum capabilities under the most adverse circumstances.",
-        "thumbnail": "https://episodes.metahub.space/tt0775470/1/2/w780.jpg",
-        "id": "tt0775470:1:2",
-        "released": "2008-01-27T08:00:00.000Z",
-        "episode": 2,
-        "description": "Special operations are elite military units trained for unconventional warfare. Now these warrior athletes are put to the test by science and cutting-edge technologies to exhibit their maximum capabilities under the most adverse circumstances."
-      },
-      {
-        "name": "Fighting Back",
-        "season": 1,
-        "number": 3,
-        "firstAired": "2008-06-09T08:00:00.000Z",
-        "tvdb_id": 1759191,
-        "rating": "0",
-        "overview": "Masters of self-defense cut loose on cutting-edge technology to answer the question: If caught in a fight for your life, what would you do?",
-        "thumbnail": "https://episodes.metahub.space/tt0775470/1/3/w780.jpg",
-        "id": "tt0775470:1:3",
-        "released": "2008-06-09T08:00:00.000Z",
-        "episode": 3,
-        "description": "Masters of self-defense cut loose on cutting-edge technology to answer the question: If caught in a fight for your life, what would you do?"
-      },
-      {
-        "name": "Ultimate Soldiers",
-        "season": 1,
-        "number": 8,
-        "firstAired": "2010-10-18T08:00:00.000Z",
-        "tvdb_id": 2336421,
-        "rating": "0",
-        "overview": "Special operations forces are an elite breed of soldiers with the ultimate military training, superior physicality and extraordinary mental ability, especially under stress. The Fight Science team of scientists push these legendary fighters past their breaking point. A sniper is challenged to shoot between heartbeats while enduring temperature extremes inside a glass box. An Air Force pilot and an Army Ranger are spun in a gyroscope to test their ability to fight spatial disorientation.",
-        "thumbnail": "https://episodes.metahub.space/tt0775470/1/8/w780.jpg",
-        "id": "tt0775470:1:8",
-        "released": "2010-10-18T08:00:00.000Z",
-        "episode": 8,
-        "description": "Special operations forces are an elite breed of soldiers with the ultimate military training, superior physicality and extraordinary mental ability, especially under stress. The Fight Science team of scientists push these legendary fighters past their breaking point. A sniper is challenged to shoot between heartbeats while enduring temperature extremes inside a glass box. An Air Force pilot and an Army Ranger are spun in a gyroscope to test their ability to fight spatial disorientation."
-      },
-      {
-        "name": "Fight Like an Animal",
-        "season": 1,
-        "number": 4,
-        "firstAired": "2010-02-07T08:00:00.000Z",
-        "tvdb_id": 2336431,
-        "rating": "0",
-        "overview": "For centuries, martial artists have been inspired by the animal kingdom. But can a human strike as fast as a snake, be as nimble as a monkey or as powerful as a tiger? The Fight Science team tests whether kung fu experts stack up against their animal counterparts.",
-        "thumbnail": "https://episodes.metahub.space/tt0775470/1/4/w780.jpg",
-        "id": "tt0775470:1:4",
-        "released": "2010-02-07T08:00:00.000Z",
-        "episode": 4,
-        "description": "For centuries, martial artists have been inspired by the animal kingdom. But can a human strike as fast as a snake, be as nimble as a monkey or as powerful as a tiger? The Fight Science team tests whether kung fu experts stack up against their animal counterparts."
-      },
-      {
-        "name": "Stealth Fighters",
-        "season": 1,
-        "number": 5,
-        "firstAired": "2010-02-11T08:00:00.000Z",
-        "tvdb_id": 2336441,
-        "rating": "0",
-        "overview": "The Fight Science team explores the deadly art of stealth fighters, from hidden defenses to infiltration and escape skills - and discovers some results that defy science. Experts in Brazilian capoeira, karate, tae kwon do, and muay Thai kickboxing execute hair-trigger techniques that push the limits of human ability. A martial artist demonstrates evasive maneuvers and a Shaolin warrior breaks a steal-tipped spear aimed at his throat, allegedly by manipulating the body's powerful energy.",
-        "thumbnail": "https://episodes.metahub.space/tt0775470/1/5/w780.jpg",
-        "id": "tt0775470:1:5",
-        "released": "2010-02-11T08:00:00.000Z",
-        "episode": 5,
-        "description": "The Fight Science team explores the deadly art of stealth fighters, from hidden defenses to infiltration and escape skills - and discovers some results that defy science. Experts in Brazilian capoeira, karate, tae kwon do, and muay Thai kickboxing execute hair-trigger techniques that push the limits of human ability. A martial artist demonstrates evasive maneuvers and a Shaolin warrior breaks a steal-tipped spear aimed at his throat, allegedly by manipulating the body's powerful energy."
-      },
-      {
-        "name": "Human Weapon",
-        "season": 1,
-        "number": 6,
-        "firstAired": "2010-02-18T08:00:00.000Z",
-        "tvdb_id": 2336451,
-        "rating": "0",
-        "overview": "What techniques can the average person use to survive a life-or-death confrontation? To examine methods of turning victims into victors, a team of self-defense experts employ a variety of advanced biomechanical sensors, high-speed photography and 3D animation in the custom-designed lab. You'll see how experts predict an attack before it happens, and how they prevail in a fight even when they are outmatched applying force to vulnerable points on an assailant's body.",
-        "thumbnail": "https://episodes.metahub.space/tt0775470/1/6/w780.jpg",
-        "id": "tt0775470:1:6",
-        "released": "2010-02-18T08:00:00.000Z",
-        "episode": 6,
-        "description": "What techniques can the average person use to survive a life-or-death confrontation? To examine methods of turning victims into victors, a team of self-defense experts employ a variety of advanced biomechanical sensors, high-speed photography and 3D animation in the custom-designed lab. You'll see how experts predict an attack before it happens, and how they prevail in a fight even when they are outmatched applying force to vulnerable points on an assailant's body."
-      },
-      {
-        "name": "Super Cops",
-        "season": 1,
-        "number": 7,
-        "firstAired": "2010-02-25T08:00:00.000Z",
-        "tvdb_id": 2336461,
-        "rating": "0",
-        "overview": "They keep our streets safe using high-tech equipment, knowledge of human behavior and nerves of steel. But a cops number one challenge is surviving - and not killing anyone in the process. In a life-or-death situation, can technology determine who fails and who lives to fight another day? SWAT put police techniques and equipment through the ultimate stress test.",
-        "thumbnail": "https://episodes.metahub.space/tt0775470/1/7/w780.jpg",
-        "id": "tt0775470:1:7",
-        "released": "2010-02-25T08:00:00.000Z",
-        "episode": 7,
-        "description": "They keep our streets safe using high-tech equipment, knowledge of human behavior and nerves of steel. But a cops number one challenge is surviving - and not killing anyone in the process. In a life-or-death situation, can technology determine who fails and who lives to fight another day? SWAT put police techniques and equipment through the ultimate stress test."
-      },
-      {
-        "name": "Calculating The Ultimate Warrior",
-        "season": 0,
-        "number": 1,
-        "firstAired": "2008-05-01T08:00:00.000Z",
-        "tvdb_id": 2360951,
-        "rating": "0",
-        "overview": "World champion martial arts masters meet cutting-edge technology to test the most complex weapon on earth-the human body.",
-        "thumbnail": "https://episodes.metahub.space/tt0775470/0/1/w780.jpg",
         "id": "tt0775470:0:1",
-        "released": "2008-05-01T08:00:00.000Z",
+        "title": "Calculating The Ultimate Warrior",
+        "released": "2008-05-01",
+        "season": 0,
         "episode": 1,
-        "description": "World champion martial arts masters meet cutting-edge technology to test the most complex weapon on earth-the human body."
+        "overview": "World champion martial arts masters meet cutting-edge technology to test the most complex weapon on earth-the human body."
+      },
+      {
+        "id": "tt0775470:1:0",
+        "title": "Pilot",
+        "season": 1,
+        "episode": 0
+      },
+      {
+        "id": "tt0775470:1:1",
+        "title": "Mixed Martial Arts",
+        "released": "2008-01-27",
+        "season": 1,
+        "episode": 1,
+        "overview": "Analyze the unique fighting styles of legendary UFC champions like Randy Couture, Bas Rutten, Tito Ortiz and Dean Lister. Compare their strengths, advantages and limitations.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nUqruZ7GXpeXdnq5tpXfI8FTpya.jpg",
+        "runtime": 60
+      },
+      {
+        "id": "tt0775470:1:2",
+        "title": "Special Forces",
+        "released": "2008-01-27",
+        "season": 1,
+        "episode": 2,
+        "overview": "Special operations are elite military units trained for unconventional warfare. Now these warrior athletes are put to the test by science and cutting-edge technologies to exhibit their maximum capabilities under the most adverse circumstances.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vVPrNW6Vaybe5uggnTYvYvBB3el.jpg",
+        "runtime": 60
+      },
+      {
+        "id": "tt0775470:1:3",
+        "title": "Self Defense",
+        "released": "2008-06-09",
+        "season": 1,
+        "episode": 3,
+        "overview": "Masters of self-defense cut loose on cutting-edge technology to answer the question: If caught in a fight for your life, what would you do?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6lF0ewJp2WJWO8M0lnC0JmbNbc8.jpg",
+        "runtime": 60
+      },
+      {
+        "id": "tt0775470:1:4",
+        "title": "Fight Like an Animal",
+        "released": "2010-02-07",
+        "season": 1,
+        "episode": 4,
+        "overview": "For centuries, martial artists have been inspired by the animal kingdom. But can a human strike as fast as a snake, be as nimble as a monkey or as powerful as a tiger? The Fight Science team tests whether kung fu experts stack up against their animal counterparts.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dKcXxtxMCk4qiZWdssArGrB2kim.jpg",
+        "runtime": 60
+      },
+      {
+        "id": "tt0775470:1:5",
+        "title": "Stealth Fighters",
+        "released": "2010-02-11",
+        "season": 1,
+        "episode": 5,
+        "overview": "The Fight Science team explores the deadly art of stealth fighters, from hidden defenses to infiltration and escape skills - and discovers some results that defy science. Experts in Brazilian capoeira, karate, tae kwon do, and muay Thai kickboxing execute hair-trigger techniques that push the limits of human ability. A martial artist demonstrates evasive maneuvers and a Shaolin warrior breaks a steal-tipped spear aimed at his throat, allegedly by manipulating the body's powerful energy.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/klXkEY2kLTEAwqOdVVUPEAXXo0n.jpg",
+        "runtime": 60
+      },
+      {
+        "id": "tt0775470:1:6",
+        "title": "Human Weapon",
+        "released": "2010-02-18",
+        "season": 1,
+        "episode": 6,
+        "overview": "What techniques can the average person use to survive a life-or-death confrontation? To examine methods of turning victims into victors, a team of self-defense experts employ a variety of advanced biomechanical sensors, high-speed photography and 3D animation in the custom-designed lab. You'll see how experts predict an attack before it happens, and how they prevail in a fight even when they are outmatched applying force to vulnerable points on an assailant's body.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m0ygraBDXNQjRH8esI7purabIWL.jpg",
+        "runtime": 60
+      },
+      {
+        "id": "tt0775470:1:7",
+        "title": "Super Cops",
+        "released": "2010-02-25",
+        "season": 1,
+        "episode": 7,
+        "overview": "They keep our streets safe using high-tech equipment, knowledge of human behavior and nerves of steel. But a cops number one challenge is surviving - and not killing anyone in the process. In a life-or-death situation, can technology determine who fails and who lives to fight another day? SWAT put police techniques and equipment through the ultimate stress test.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5w3FSqzOP6i4yNjFWn3OOCVt70F.jpg",
+        "runtime": 60
+      },
+      {
+        "id": "tt0775470:1:8",
+        "title": "Ultimate Soldiers",
+        "released": "2010-10-18",
+        "season": 1,
+        "episode": 8,
+        "overview": "Special operations forces are an elite breed of soldiers with the ultimate military training, superior physicality and extraordinary mental ability, especially under stress. The Fight Science team of scientists push these legendary fighters past their breaking point. A sniper is challenged to shoot between heartbeats while enduring temperature extremes inside a glass box. An Air Force pilot and an Army Ranger are spun in a gyroscope to test their ability to fight spatial disorientation.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oBU4BA4VnGk3sQB0pCNXanjWG2X.jpg",
+        "runtime": 60
+      },
+      {
+        "id": "tt0775470:3:1",
+        "title": "Ultimate Soldiers",
+        "released": "2010-02-01",
+        "season": 3,
+        "episode": 1,
+        "overview": "Special operations forces are an elite breed of soldiers with the ultimate military training, superior physicality and extraordinary mental ability, especially under stress. The Fight Science team of scientists push these legendary fighters past their breaking point. A sniper is challenged to shoot between heartbeats while enduring temperature extremes inside a glass box. An Air Force pilot and an Army Ranger are spun in a gyroscope to test their ability to fight spatial disorientation."
+      },
+      {
+        "id": "tt0775470:3:2",
+        "title": "Fight Like an Animal",
+        "released": "2010-02-04",
+        "season": 3,
+        "episode": 2,
+        "overview": "For centuries, martial artists have been inspired by the animal kingdom. But can a human strike as fast as a snake, be as nimble as a monkey or as powerful as a tiger? The Fight Science team tests whether kung fu experts stack up against their animal counterparts."
+      },
+      {
+        "id": "tt0775470:3:3",
+        "title": "Stealth Fighters",
+        "released": "2010-02-11",
+        "season": 3,
+        "episode": 3,
+        "overview": "The Fight Science team explores the deadly art of stealth fighters, from hidden defenses to infiltration and escape skills - and discovers some results that defy science. Experts in Brazilian capoeira, karate, tae kwon do, and muay Thai kickboxing execute hair-trigger techniques that push the limits of human ability. A martial artist demonstrates evasive maneuvers and a Shaolin warrior breaks a steal-tipped spear aimed at his throat, allegedly by manipulating the body's powerful energy."
+      },
+      {
+        "id": "tt0775470:3:4",
+        "title": "Human Weapon",
+        "released": "2010-02-18",
+        "season": 3,
+        "episode": 4,
+        "overview": "What techniques can the average person use to survive a life-or-death confrontation? To examine methods of turning victims into victors, a team of self-defense experts employ a variety of advanced biomechanical sensors, high-speed photography and 3D animation in the custom-designed lab. You'll see how experts predict an attack before it happens, and how they prevail in a fight even when they are outmatched applying force to vulnerable points on an assailant's body."
+      },
+      {
+        "id": "tt0775470:3:5",
+        "title": "Super Cops",
+        "released": "2010-02-25",
+        "season": 3,
+        "episode": 5,
+        "overview": "They keep our streets safe using high-tech equipment, knowledge of human behavior and nerves of steel. But a cops number one challenge is surviving - and not killing anyone in the process. In a life-or-death situation, can technology determine who fails and who lives to fight another day? SWAT put police techniques and equipment through the ultimate stress test."
       }
     ]
   }

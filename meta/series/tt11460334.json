@@ -16,50 +16,99 @@
     "imdb": "tt11460334",
     "tmdb_id": "103676",
     "tvdb_id": "401175",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Simple songs mix with colorful animation to teach youngsters about concepts such as animals, vehicles, numbers, colors and more.",
+        "air_date": "2017-11-22",
+        "episode_count": 4,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2277067,
+        "name": "Colors",
+        "overview": "Green trees, blue skies, red flowers -- the world is made up of many colors, and the Color Train song takes you on a trip through all of them.",
+        "air_date": "2017-11-22",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": "/x4f2H6koiU3hfvqD2vDJL6Cxqd9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4125903,
+        "name": "Animals",
+        "overview": "Hop like a kangaroo, roar like a lion, tweet like a bird and learn about plenty of other animals in a song-filled visit to the zoo.",
+        "air_date": "2017-11-29",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": "/uBhKI87sHqBtPMgGIC9E53UG1TU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4125904,
+        "name": "Numbers",
+        "overview": "Learn to count to 20 through a musical trip on the Numbers train, and let a song with a dancing clock teach you how to tell the time.",
+        "air_date": "2017-12-06",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": "/5OZUeEjf5VbhJkcisGW4pXFp2pD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4125905,
+        "name": "Vehicles",
+        "overview": "The wheels on the bus go round-and-round, and boats row gently down the stream. Learn about vehicles in an episode packed with classic nursery rhymes.",
+        "air_date": "2017-12-13",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": "/2SmyxC33WC7hqfDVw70ddGN6NOc.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt11460334:1:1",
         "title": "Colors",
+        "released": "2017-11-22",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2017-11-22T00:00:00.000Z",
         "overview": "Green trees, blue skies, red flowers -- the world is made up of many colors, and the Color Train song takes you on a trip through all of them.",
-        "thumbnail": "https://episodes.metahub.space/tt11460334/1/1/w780.jpg",
-        "moviedb_id": 2277067
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x4f2H6koiU3hfvqD2vDJL6Cxqd9.jpg",
+        "runtime": 30
       },
       {
         "id": "tt11460334:1:2",
         "title": "Animals",
+        "released": "2017-11-29",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2017-11-29T00:00:00.000Z",
         "overview": "Hop like a kangaroo, roar like a lion, tweet like a bird and learn about plenty of other animals in a song-filled visit to the zoo.",
-        "thumbnail": "https://episodes.metahub.space/tt11460334/1/2/w780.jpg",
-        "moviedb_id": 4125903
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uBhKI87sHqBtPMgGIC9E53UG1TU.jpg"
       },
       {
         "id": "tt11460334:1:3",
         "title": "Numbers",
+        "released": "2017-12-06",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2017-12-06T00:00:00.000Z",
         "overview": "Learn to count to 20 through a musical trip on the Numbers train, and let a song with a dancing clock teach you how to tell the time.",
-        "thumbnail": "https://episodes.metahub.space/tt11460334/1/3/w780.jpg",
-        "moviedb_id": 4125904
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5OZUeEjf5VbhJkcisGW4pXFp2pD.jpg"
       },
       {
         "id": "tt11460334:1:4",
         "title": "Vehicles",
+        "released": "2017-12-13",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2017-12-13T00:00:00.000Z",
         "overview": "The wheels on the bus go round-and-round, and boats row gently down the stream. Learn about vehicles in an episode packed with classic nursery rhymes.",
-        "thumbnail": "https://episodes.metahub.space/tt11460334/1/4/w780.jpg",
-        "moviedb_id": 4125905
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2SmyxC33WC7hqfDVw70ddGN6NOc.jpg"
       }
     ]
   }

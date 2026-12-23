@@ -17,71 +17,118 @@
     "imdb": "tt1179797",
     "tmdb_id": "244712",
     "tvdb_id": "387204",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1985-03-26",
+        "episode_count": 5,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5104411,
+        "name": "Down the Rabbit Hole & The Pool of Tears",
+        "overview": "Alice follows a White Rabbit and goes on an adventure in Wonderland, changing sizes when drink strage liquids and meeting strange animals when almost drown in her own tears.",
+        "air_date": "1985-03-26",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5104473,
+        "name": "A Long Tale A Little Bill & Advice foram a Catterpillar",
+        "overview": "Alice hear the story of the Mouse and encounter a Catterpillar.",
+        "air_date": "1985-04-02",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5104475,
+        "name": "Pig and Pepper and Onto a Tea-Party",
+        "overview": "Alice meets the Duchess and the Cheshire cat, who sends her to a very strange tea party.",
+        "air_date": "1985-04-09",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5104478,
+        "name": "A Mad Tea-Party and The Queen's Croquet-Ground",
+        "overview": "Alice meets the March Hare and the Mad Hatter, then goes to a beautiful garden where the Queen of Hearts invites her to play croquet.",
+        "air_date": "1985-04-16",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5104483,
+        "name": "The Mock Turtle's Story, the Lobster Quadrille and Who Stole the Tarts?",
+        "overview": "Alice listen to the story of the Mock Turtle, and partcipates on a very curious trial.",
+        "air_date": "1985-04-23",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
-        "name": "Down the Rabbit Hole and the Pool of Tears",
-        "season": 1,
-        "number": 1,
-        "firstAired": "1985-03-25T23:00:00.000Z",
-        "tvdb_id": 7897368,
-        "rating": "0",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1179797/1/1/w780.jpg",
         "id": "tt1179797:1:1",
-        "released": "1985-03-25T23:00:00.000Z",
-        "episode": 1
+        "title": "Down the Rabbit Hole & The Pool of Tears",
+        "released": "1985-03-26",
+        "season": 1,
+        "episode": 1,
+        "overview": "Alice follows a White Rabbit and goes on an adventure in Wonderland, changing sizes when drink strage liquids and meeting strange animals when almost drown in her own tears.",
+        "runtime": 20
       },
       {
-        "name": "A Long Tail, a Little Bill and Advice from a Caterpillar",
-        "season": 1,
-        "number": 2,
-        "firstAired": "1985-04-01T23:00:00.000Z",
-        "tvdb_id": 7897370,
-        "rating": "0",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1179797/1/2/w780.jpg",
         "id": "tt1179797:1:2",
-        "released": "1985-04-01T23:00:00.000Z",
-        "episode": 2
+        "title": "A Long Tale A Little Bill & Advice foram a Catterpillar",
+        "released": "1985-04-02",
+        "season": 1,
+        "episode": 2,
+        "overview": "Alice hear the story of the Mouse and encounter a Catterpillar.",
+        "runtime": 20
       },
       {
-        "name": "Pig and Pepper and on to a Tea Party",
-        "season": 1,
-        "number": 3,
-        "firstAired": "1985-05-08T23:00:00.000Z",
-        "tvdb_id": 7897372,
-        "rating": "0",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1179797/1/3/w780.jpg",
         "id": "tt1179797:1:3",
-        "released": "1985-05-08T23:00:00.000Z",
-        "episode": 3
+        "title": "Pig and Pepper and Onto a Tea-Party",
+        "released": "1985-04-09",
+        "season": 1,
+        "episode": 3,
+        "overview": "Alice meets the Duchess and the Cheshire cat, who sends her to a very strange tea party.",
+        "runtime": 20
       },
       {
-        "name": "A Mad Tea Party and the Queen's Croquet Ground",
-        "season": 1,
-        "number": 4,
-        "firstAired": "1985-04-15T23:00:00.000Z",
-        "tvdb_id": 7897373,
-        "rating": "0",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1179797/1/4/w780.jpg",
         "id": "tt1179797:1:4",
-        "released": "1985-04-15T23:00:00.000Z",
-        "episode": 4
+        "title": "A Mad Tea-Party and The Queen's Croquet-Ground",
+        "released": "1985-04-16",
+        "season": 1,
+        "episode": 4,
+        "overview": "Alice meets the March Hare and the Mad Hatter, then goes to a beautiful garden where the Queen of Hearts invites her to play croquet.",
+        "runtime": 20
       },
       {
-        "name": "The Mock Turtle's Story, the Lobster Quadrille and Who Stole the Tarts?",
-        "season": 1,
-        "number": 5,
-        "firstAired": "1985-04-22T23:00:00.000Z",
-        "tvdb_id": 7897374,
-        "rating": "0",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1179797/1/5/w780.jpg",
         "id": "tt1179797:1:5",
-        "released": "1985-04-22T23:00:00.000Z",
-        "episode": 5
+        "title": "The Mock Turtle's Story, the Lobster Quadrille and Who Stole the Tarts?",
+        "released": "1985-04-23",
+        "season": 1,
+        "episode": 5,
+        "overview": "Alice listen to the story of the Mock Turtle, and partcipates on a very curious trial.",
+        "runtime": 20
       }
     ]
   }

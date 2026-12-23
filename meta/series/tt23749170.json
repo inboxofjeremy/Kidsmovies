@@ -16,347 +16,661 @@
     "imdb": "tt23749170",
     "tmdb_id": "235973",
     "tvdb_id": "427104",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2024-02-05",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-11-11",
+        "episode_count": 30,
+        "poster_path": "/rrPN8LcRDpX6zcrn3l9eVs54Q3l.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5563416,
+        "name": "Tom and Jerry is Having Fun",
+        "overview": "A collaboration short between Tom to Jerry and Aeon Cinema shown in Aeon Cinema theaters before films.",
+        "air_date": "2024-02-05",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 1,
+        "still_path": "/ytZNif3Qcb8lZppNO8PmqJXPgqu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4767227,
+        "name": "Heart-Pounding! Party Time!",
+        "overview": "Tom chases Jerry all around a table full of colorful party food.",
+        "air_date": "2022-11-11",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 1,
+        "still_path": "/njQJRIVVhjCUibZXbZhFVCJJWDJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4767234,
+        "name": "Rainbow Candy Shop!",
+        "overview": "Tom, Jerry, and Tuffy run around a colorful candy shop.",
+        "air_date": "2022-11-11",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 1,
+        "still_path": "/c1tzb84nF64cvZv1DhPYLtFIwBU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4767236,
+        "name": "Fluffy Bakery!",
+        "overview": "Tom, Jerry, and Tuffy try to get the better of each other with baking!",
+        "air_date": "2023-02-10",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 1,
+        "still_path": "/16C3ysJxfNlI9sHcxmyFFptjUxz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4767242,
+        "name": "Bubble Bath Time!",
+        "overview": "It's bathtime for Tom, Jerry, and Tuffy!",
+        "air_date": "2023-02-22",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 1,
+        "still_path": "/yYjJ3Tay9IpFla3TMzSJMN25VWX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4767244,
+        "name": "Sleepless Night!",
+        "overview": "Tom's music-making is keeping Jerry awake!",
+        "air_date": "2023-04-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 1,
+        "still_path": "/1JTnTw5KuA9KJtBVH674lZElhKk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4767246,
+        "name": "Kitchen Fight!",
+        "overview": "Tom and Jerry fight—with food!",
+        "air_date": "2023-04-05",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 1,
+        "still_path": "/27eX1nkopCXHBAgJeBgFQPjJA8F.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4767249,
+        "name": "Doll House!",
+        "overview": "Tuffy has fun in a dollhouse—but then Tom arrives!",
+        "air_date": "2023-09-05",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 1,
+        "still_path": "/2Iid5NFTujaHwBXaXnXAtqeb5My.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5214282,
+        "name": "Cheese Day",
+        "overview": "Tom, Jerry, and Tuffy have fun at the cheese festival!",
+        "air_date": "2023-11-05",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 1,
+        "still_path": "/ktK3hJxwe4WZW0RoVpJrDoHRGne.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5214283,
+        "name": "Diner",
+        "overview": "Jerry and Tuffy make trouble for Tom in a roller-skate cafe.",
+        "air_date": "2024-03-05",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 1,
+        "still_path": "/roamCWbNS1whkr8ZcCFS0XjZ9GR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5337010,
+        "name": "Squishy",
+        "overview": "Tom explores just how squishy Tuffy is, but Jerry's not standing by!",
+        "air_date": "2024-04-05",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 1,
+        "still_path": "/cUWErcURolREnyqGCNN1boh08t8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5337012,
+        "name": "Picnic",
+        "overview": "Tom, Jerry, and Tuffy go on a picnic.",
+        "air_date": "2024-05-05",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 1,
+        "still_path": "/ofKer4tliydBGeqrpVcvfkQU0du.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5525401,
+        "name": "Travel",
+        "overview": "Tom, Jerry, and Tuffy go sight-seeing!",
+        "air_date": "2024-08-05",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 1,
+        "still_path": "/mOXjjexabDlOh8fkzaMD0kQuKMT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5584169,
+        "name": "School Days",
+        "overview": "Jerry tries to teach Tuffy about cats, but learns a lesson of his own!",
+        "air_date": "2024-09-05",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 2,
+        "still_path": "/sI7CWcvoqds8qm8DbiVb0O6C2QZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5650447,
+        "name": "Halloween",
+        "overview": "Jerry and Tuffy give Tom a fright!",
+        "air_date": "2024-10-05",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 2,
+        "still_path": "/ubFAKJk3N0hm2HDMHBZR91VbAve.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5731592,
+        "name": "Playing with Snow",
+        "overview": "Tom, Jerry, and Tuffy play in the fresh-fallen snow.",
+        "air_date": "2024-11-05",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 1,
+        "still_path": "/cCjPe3wRE2Y6XIZC18elW0DkKi5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5817667,
+        "name": "Happy Holiday",
+        "overview": "It's the holidays at Tom, Jerry, and Tuffy's house!",
+        "air_date": "2024-12-05",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 1,
+        "still_path": "/oGXKO4ub66EgklRqjgQm2HfWsSY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5868261,
+        "name": "New Year",
+        "overview": "Tom, Jerry, and friends ring in the new year.",
+        "air_date": "2024-12-27",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 1,
+        "still_path": "/tK7iWeL28wHiSIYFXXzLsYyTgHd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5964082,
+        "name": "Happy Birthday",
+        "overview": "Jerry and Tuffy throw a surprise party for Tom!",
+        "air_date": "2025-02-05",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 1,
+        "still_path": "/wRtbgsSznoKtvE4DJSoXmz4ivfi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6024448,
+        "name": "Cherry Blossoms",
+        "overview": "The cherries have blossomed - but Tom has eyes only for his crush!",
+        "air_date": "2025-03-05",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 1,
+        "still_path": "/9CtOw2S16R6wDkmDLSo620BvgCe.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6100175,
+        "name": "Happy Easter",
+        "overview": "Tom and Jerry celebrate Easter with a new friend!",
+        "air_date": "2025-04-05",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 1,
+        "still_path": "/eOUbmNmB6QcomKzmXUFNaKw8RxZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6210631,
+        "name": "Play Day (Koinobori)",
+        "overview": "May 5th is \"Tom and Jerry Pretend Play Day\"!? Spike and Tyke, the father-and-son duo, make an appearance! They get caught up in the chaotic antics of Tom and Jerry!",
+        "air_date": "2025-05-05",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 1,
+        "still_path": "/6jG9pektzh3zGhlLOBPLXUkbArJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6291244,
+        "name": "Rain Charm (Teru Teru Bozu)",
+        "overview": "Tuffy is crying because he can't go outside because of the rain. Will Teru Teru Bouzu listen to him...?",
+        "air_date": "2025-06-05",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 1,
+        "still_path": "/rmeSrEykyi9tdxkA7HnPf9QuS3n.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6578166,
+        "name": "Let's Go! Harvest Festival",
+        "overview": "",
+        "air_date": "2025-10-05",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6659645,
+        "name": "Let's Go! Carnival",
+        "overview": "",
+        "air_date": "2025-11-05",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6744662,
+        "name": "Let's Go! Café",
+        "overview": "",
+        "air_date": "2025-12-05",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6813838,
+        "name": "Let's Go! Piano Concert",
+        "overview": "",
+        "air_date": "2026-01-05",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6917811,
+        "name": "Let's Go! Bowling",
+        "overview": "",
+        "air_date": "2026-02-05",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7012703,
+        "name": "Let's Go! Sushi Restaurant",
+        "overview": "",
+        "air_date": "2026-03-05",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7108080,
+        "name": "Episode 29",
+        "overview": "",
+        "air_date": "2026-04-03",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7232316,
+        "name": "Episode 30",
+        "overview": "",
+        "air_date": "2026-05-05",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt23749170:0:1",
         "title": "Tom and Jerry is Having Fun",
+        "released": "2024-02-05",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2024-02-05T00:00:00.000Z",
         "overview": "A collaboration short between Tom to Jerry and Aeon Cinema shown in Aeon Cinema theaters before films.",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/0/1/w780.jpg",
-        "moviedb_id": 5563416
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ytZNif3Qcb8lZppNO8PmqJXPgqu.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:1",
         "title": "Heart-Pounding! Party Time!",
+        "released": "2022-11-11",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-11-11T00:00:00.000Z",
         "overview": "Tom chases Jerry all around a table full of colorful party food.",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/1/w780.jpg",
-        "moviedb_id": 4767227
+        "thumbnail": "https://image.tmdb.org/t/p/w500/njQJRIVVhjCUibZXbZhFVCJJWDJ.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:2",
         "title": "Rainbow Candy Shop!",
+        "released": "2022-11-11",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-11-11T00:00:01.000Z",
         "overview": "Tom, Jerry, and Tuffy run around a colorful candy shop.",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/2/w780.jpg",
-        "moviedb_id": 4767234
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c1tzb84nF64cvZv1DhPYLtFIwBU.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:3",
         "title": "Fluffy Bakery!",
+        "released": "2023-02-10",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2023-02-10T00:00:00.000Z",
         "overview": "Tom, Jerry, and Tuffy try to get the better of each other with baking!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/3/w780.jpg",
-        "moviedb_id": 4767236
+        "thumbnail": "https://image.tmdb.org/t/p/w500/16C3ysJxfNlI9sHcxmyFFptjUxz.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:4",
         "title": "Bubble Bath Time!",
+        "released": "2023-02-22",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2023-02-22T00:00:00.000Z",
         "overview": "It's bathtime for Tom, Jerry, and Tuffy!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/4/w780.jpg",
-        "moviedb_id": 4767242
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yYjJ3Tay9IpFla3TMzSJMN25VWX.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:5",
         "title": "Sleepless Night!",
+        "released": "2023-04-04",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2023-04-04T00:00:00.000Z",
         "overview": "Tom's music-making is keeping Jerry awake!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/5/w780.jpg",
-        "moviedb_id": 4767244
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1JTnTw5KuA9KJtBVH674lZElhKk.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:6",
         "title": "Kitchen Fight!",
+        "released": "2023-04-05",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2023-04-05T00:00:00.000Z",
         "overview": "Tom and Jerry fight—with food!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/6/w780.jpg",
-        "moviedb_id": 4767246
+        "thumbnail": "https://image.tmdb.org/t/p/w500/27eX1nkopCXHBAgJeBgFQPjJA8F.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:7",
         "title": "Doll House!",
+        "released": "2023-09-05",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2023-09-05T00:00:00.000Z",
         "overview": "Tuffy has fun in a dollhouse—but then Tom arrives!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/7/w780.jpg",
-        "moviedb_id": 4767249
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2Iid5NFTujaHwBXaXnXAtqeb5My.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:8",
         "title": "Cheese Day",
+        "released": "2023-11-05",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2023-11-05T00:00:00.000Z",
         "overview": "Tom, Jerry, and Tuffy have fun at the cheese festival!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/8/w780.jpg",
-        "moviedb_id": 5214282
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ktK3hJxwe4WZW0RoVpJrDoHRGne.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:9",
         "title": "Diner",
+        "released": "2024-03-05",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2024-03-05T00:00:00.000Z",
         "overview": "Jerry and Tuffy make trouble for Tom in a roller-skate cafe.",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/9/w780.jpg",
-        "moviedb_id": 5214283
+        "thumbnail": "https://image.tmdb.org/t/p/w500/roamCWbNS1whkr8ZcCFS0XjZ9GR.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:10",
         "title": "Squishy",
+        "released": "2024-04-05",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2024-04-05T00:00:00.000Z",
         "overview": "Tom explores just how squishy Tuffy is, but Jerry's not standing by!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/10/w780.jpg",
-        "moviedb_id": 5337010
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cUWErcURolREnyqGCNN1boh08t8.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:11",
         "title": "Picnic",
+        "released": "2024-05-05",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2024-05-05T00:00:00.000Z",
         "overview": "Tom, Jerry, and Tuffy go on a picnic.",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/11/w780.jpg",
-        "moviedb_id": 5337012
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ofKer4tliydBGeqrpVcvfkQU0du.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:12",
         "title": "Travel",
+        "released": "2024-08-05",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2024-08-05T00:00:00.000Z",
         "overview": "Tom, Jerry, and Tuffy go sight-seeing!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/12/w780.jpg",
-        "moviedb_id": 5525401
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mOXjjexabDlOh8fkzaMD0kQuKMT.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:13",
         "title": "School Days",
+        "released": "2024-09-05",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2024-09-05T00:00:00.000Z",
         "overview": "Jerry tries to teach Tuffy about cats, but learns a lesson of his own!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/13/w780.jpg",
-        "moviedb_id": 5584169
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sI7CWcvoqds8qm8DbiVb0O6C2QZ.jpg",
+        "runtime": 2
       },
       {
         "id": "tt23749170:1:14",
         "title": "Halloween",
+        "released": "2024-10-05",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2024-10-05T00:00:00.000Z",
         "overview": "Jerry and Tuffy give Tom a fright!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/14/w780.jpg",
-        "moviedb_id": 5650447
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ubFAKJk3N0hm2HDMHBZR91VbAve.jpg",
+        "runtime": 2
       },
       {
         "id": "tt23749170:1:15",
         "title": "Playing with Snow",
+        "released": "2024-11-05",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2024-11-05T00:00:00.000Z",
         "overview": "Tom, Jerry, and Tuffy play in the fresh-fallen snow.",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/15/w780.jpg",
-        "moviedb_id": 5731592
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cCjPe3wRE2Y6XIZC18elW0DkKi5.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:16",
         "title": "Happy Holiday",
+        "released": "2024-12-05",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2024-12-05T00:00:00.000Z",
         "overview": "It's the holidays at Tom, Jerry, and Tuffy's house!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/16/w780.jpg",
-        "moviedb_id": 5817667
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oGXKO4ub66EgklRqjgQm2HfWsSY.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:17",
         "title": "New Year",
+        "released": "2024-12-27",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2024-12-27T00:00:00.000Z",
         "overview": "Tom, Jerry, and friends ring in the new year.",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/17/w780.jpg",
-        "moviedb_id": 5868261
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tK7iWeL28wHiSIYFXXzLsYyTgHd.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:18",
         "title": "Happy Birthday",
+        "released": "2025-02-05",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2025-02-05T00:00:00.000Z",
         "overview": "Jerry and Tuffy throw a surprise party for Tom!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/18/w780.jpg",
-        "moviedb_id": 5964082
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wRtbgsSznoKtvE4DJSoXmz4ivfi.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:19",
         "title": "Cherry Blossoms",
+        "released": "2025-03-05",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2025-03-05T00:00:00.000Z",
         "overview": "The cherries have blossomed - but Tom has eyes only for his crush!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/19/w780.jpg",
-        "moviedb_id": 6024448
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9CtOw2S16R6wDkmDLSo620BvgCe.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:20",
         "title": "Happy Easter",
+        "released": "2025-04-05",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2025-04-05T00:00:00.000Z",
         "overview": "Tom and Jerry celebrate Easter with a new friend!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/20/w780.jpg",
-        "moviedb_id": 6100175
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eOUbmNmB6QcomKzmXUFNaKw8RxZ.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:21",
         "title": "Play Day (Koinobori)",
+        "released": "2025-05-05",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2025-05-05T00:00:00.000Z",
         "overview": "May 5th is \"Tom and Jerry Pretend Play Day\"!? Spike and Tyke, the father-and-son duo, make an appearance! They get caught up in the chaotic antics of Tom and Jerry!",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/21/w780.jpg",
-        "moviedb_id": 6210631
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6jG9pektzh3zGhlLOBPLXUkbArJ.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:22",
         "title": "Rain Charm (Teru Teru Bozu)",
+        "released": "2025-06-05",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2025-06-05T00:00:00.000Z",
         "overview": "Tuffy is crying because he can't go outside because of the rain. Will Teru Teru Bouzu listen to him...?",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/22/w780.jpg",
-        "moviedb_id": 6291244
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rmeSrEykyi9tdxkA7HnPf9QuS3n.jpg",
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:23",
         "title": "Let's Go! Harvest Festival",
+        "released": "2025-10-05",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2025-10-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/23/w780.jpg",
-        "moviedb_id": 6578166
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:24",
         "title": "Let's Go! Carnival",
+        "released": "2025-11-05",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2025-11-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/24/w780.jpg",
-        "moviedb_id": 6659645
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:25",
         "title": "Let's Go! Café",
+        "released": "2025-12-05",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2025-12-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/25/w780.jpg",
-        "moviedb_id": 6744662
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:26",
         "title": "Let's Go! Piano Concert",
+        "released": "2026-01-05",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2026-01-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/26/w780.jpg",
-        "moviedb_id": 6813838
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:27",
         "title": "Let's Go! Bowling",
+        "released": "2026-02-05",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2026-02-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/27/w780.jpg",
-        "moviedb_id": 6917811
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:28",
         "title": "Let's Go! Sushi Restaurant",
+        "released": "2026-03-05",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2026-03-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/28/w780.jpg",
-        "moviedb_id": 7012703
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:29",
         "title": "Episode 29",
+        "released": "2026-04-03",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "2026-04-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/29/w780.jpg",
-        "moviedb_id": 7108080
+        "runtime": 1
       },
       {
         "id": "tt23749170:1:30",
         "title": "Episode 30",
+        "released": "2026-05-05",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "2026-05-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23749170/1/30/w780.jpg",
-        "moviedb_id": 7232316
+        "runtime": 1
       }
     ]
   }

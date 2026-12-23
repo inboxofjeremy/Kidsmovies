@@ -16,138 +16,249 @@
     "imdb": "tt13614746",
     "tmdb_id": "115266",
     "tvdb_id": "391159",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-12-04",
+        "episode_count": 6,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2021-12-03",
+        "episode_count": 6,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2587366,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2587367,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2599709,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 45,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2599710,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2599711,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2599712,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3399848,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2021-12-03",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 40,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3399849,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2021-12-03",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 50,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3399850,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2021-12-10",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 45,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3399853,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2021-12-10",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 45,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3399938,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2021-12-17",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 45,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3399939,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2021-12-17",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 45,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt13614746:1:1",
         "title": "Episode 1",
+        "released": "2020-12-04",
         "season": 1,
-        "episode": 1,
-        "number": 1,
-        "released": "2020-12-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/1/1/w780.jpg",
-        "moviedb_id": 2587366
+        "episode": 1
       },
       {
         "id": "tt13614746:1:2",
         "title": "Episode 2",
+        "released": "2020-12-04",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "2020-12-04T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/1/2/w780.jpg",
-        "moviedb_id": 2587367
+        "episode": 2
       },
       {
         "id": "tt13614746:1:3",
         "title": "Episode 3",
+        "released": "2020-12-04",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-12-04T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/1/3/w780.jpg",
-        "moviedb_id": 2599709
+        "runtime": 45
       },
       {
         "id": "tt13614746:1:4",
         "title": "Episode 4",
+        "released": "2020-12-04",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "2020-12-04T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/1/4/w780.jpg",
-        "moviedb_id": 2599710
+        "episode": 4
       },
       {
         "id": "tt13614746:1:5",
         "title": "Episode 5",
+        "released": "2020-12-04",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "2020-12-04T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/1/5/w780.jpg",
-        "moviedb_id": 2599711
+        "episode": 5
       },
       {
         "id": "tt13614746:1:6",
         "title": "Episode 6",
+        "released": "2020-12-04",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "2020-12-04T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/1/6/w780.jpg",
-        "moviedb_id": 2599712
+        "episode": 6
       },
       {
         "id": "tt13614746:2:1",
         "title": "Episode 1",
+        "released": "2021-12-03",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2021-12-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/2/1/w780.jpg",
-        "moviedb_id": 3399848
+        "runtime": 40
       },
       {
         "id": "tt13614746:2:2",
         "title": "Episode 2",
+        "released": "2021-12-03",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2021-12-03T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/2/2/w780.jpg",
-        "moviedb_id": 3399849
+        "runtime": 50
       },
       {
         "id": "tt13614746:2:3",
         "title": "Episode 3",
+        "released": "2021-12-10",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2021-12-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/2/3/w780.jpg",
-        "moviedb_id": 3399850
+        "runtime": 45
       },
       {
         "id": "tt13614746:2:4",
         "title": "Episode 4",
+        "released": "2021-12-10",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2021-12-10T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/2/4/w780.jpg",
-        "moviedb_id": 3399853
+        "runtime": 45
       },
       {
         "id": "tt13614746:2:5",
         "title": "Episode 5",
+        "released": "2021-12-17",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2021-12-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/2/5/w780.jpg",
-        "moviedb_id": 3399938
+        "runtime": 45
       },
       {
         "id": "tt13614746:2:6",
         "title": "Episode 6",
+        "released": "2021-12-17",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2021-12-17T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13614746/2/6/w780.jpg",
-        "moviedb_id": 3399939
+        "runtime": 45
       }
     ]
   }

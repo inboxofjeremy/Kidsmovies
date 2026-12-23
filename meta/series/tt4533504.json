@@ -14,72 +14,140 @@
     "imdb": "tt4533504",
     "tmdb_id": "117434",
     "tvdb_id": "277208",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "The stars of CBeebies take part in stargazing, exploring the amazing spectacle of the night sky.",
+        "air_date": "2014-01-06",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2021-01-18",
+        "episode_count": 5,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2676632,
+        "name": "The Moon",
+        "overview": "Maggie helps Chris and the Stargazers look up at the moon and find out how craters are made.",
+        "air_date": "2014-01-06",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2684405,
+        "name": "The Grand Tour",
+        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System.",
+        "air_date": "2021-01-18",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2684411,
+        "name": "Jupiter",
+        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Speaking from Mission Control, Robert the Robot instructs Chris, Maggie and the Stargazers to set a course for the giant planet, Jupiter.",
+        "air_date": "2021-01-18",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2684412,
+        "name": "Saturn",
+        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Robert the Robot instructs Chris, Maggie and the Stargazers to set a course for the next planet on their journey, Saturn. Before setting off, Maggie explains how excited people were when Voyager sent back the first pictures of Saturn and its rings.",
+        "air_date": "2021-01-18",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2684413,
+        "name": "Uranus",
+        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Robert the Robot tells Chris, Maggie and the Stargazers that the next stop on their journey is Uranus. Maggie explains that it took Voyager 2 five years to make the journey from Saturn to Uranus – it’s nearly three billion kilometres away from earth!",
+        "air_date": "2021-01-18",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2684414,
+        "name": "Neptune and beyond",
+        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Robert the Robot tells Chris, Maggie and the Stargazers that the final stop on their journey is the planet Neptune. Maggie explains Neptune is the last planet in our solar system, over four billion kilometres away from planet Earth.",
+        "air_date": "2021-01-18",
+        "season_number": 5,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt4533504:1:1",
         "title": "The Moon",
+        "released": "2014-01-06",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2014-01-06T00:00:00.000Z",
-        "overview": "Maggie helps Chris and the Stargazers look up at the moon and find out how craters are made.",
-        "thumbnail": "https://episodes.metahub.space/tt4533504/1/1/w780.jpg",
-        "moviedb_id": 2676632
+        "overview": "Maggie helps Chris and the Stargazers look up at the moon and find out how craters are made."
       },
       {
         "id": "tt4533504:5:1",
         "title": "The Grand Tour",
+        "released": "2021-01-18",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2021-01-18T00:00:00.000Z",
-        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System.",
-        "thumbnail": "https://episodes.metahub.space/tt4533504/5/1/w780.jpg",
-        "moviedb_id": 2684405
+        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System."
       },
       {
         "id": "tt4533504:5:2",
         "title": "Jupiter",
+        "released": "2021-01-18",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "2021-01-18T00:00:01.000Z",
-        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Speaking from Mission Control, Robert the Robot instructs Chris, Maggie and the Stargazers to set a course for the giant planet, Jupiter.",
-        "thumbnail": "https://episodes.metahub.space/tt4533504/5/2/w780.jpg",
-        "moviedb_id": 2684411
+        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Speaking from Mission Control, Robert the Robot instructs Chris, Maggie and the Stargazers to set a course for the giant planet, Jupiter."
       },
       {
         "id": "tt4533504:5:3",
         "title": "Saturn",
+        "released": "2021-01-18",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "2021-01-18T00:00:02.000Z",
-        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Robert the Robot instructs Chris, Maggie and the Stargazers to set a course for the next planet on their journey, Saturn. Before setting off, Maggie explains how excited people were when Voyager sent back the first pictures of Saturn and its rings.",
-        "thumbnail": "https://episodes.metahub.space/tt4533504/5/3/w780.jpg",
-        "moviedb_id": 2684412
+        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Robert the Robot instructs Chris, Maggie and the Stargazers to set a course for the next planet on their journey, Saturn. Before setting off, Maggie explains how excited people were when Voyager sent back the first pictures of Saturn and its rings."
       },
       {
         "id": "tt4533504:5:4",
         "title": "Uranus",
+        "released": "2021-01-18",
         "season": 5,
         "episode": 4,
-        "number": 4,
-        "released": "2021-01-18T00:00:03.000Z",
-        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Robert the Robot tells Chris, Maggie and the Stargazers that the next stop on their journey is Uranus. Maggie explains that it took Voyager 2 five years to make the journey from Saturn to Uranus – it’s nearly three billion kilometres away from earth!",
-        "thumbnail": "https://episodes.metahub.space/tt4533504/5/4/w780.jpg",
-        "moviedb_id": 2684413
+        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Robert the Robot tells Chris, Maggie and the Stargazers that the next stop on their journey is Uranus. Maggie explains that it took Voyager 2 five years to make the journey from Saturn to Uranus – it’s nearly three billion kilometres away from earth!"
       },
       {
         "id": "tt4533504:5:5",
         "title": "Neptune and beyond",
+        "released": "2021-01-18",
         "season": 5,
         "episode": 5,
-        "number": 5,
-        "released": "2021-01-18T00:00:04.000Z",
-        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Robert the Robot tells Chris, Maggie and the Stargazers that the final stop on their journey is the planet Neptune. Maggie explains Neptune is the last planet in our solar system, over four billion kilometres away from planet Earth.",
-        "thumbnail": "https://episodes.metahub.space/tt4533504/5/5/w780.jpg",
-        "moviedb_id": 2684414
+        "overview": "Inspired by the Voyager missions, CBeebies Stargazing: Space Explorers takes pre-schoolers on a journey of discovery through the Solar System. Robert the Robot tells Chris, Maggie and the Stargazers that the final stop on their journey is the planet Neptune. Maggie explains Neptune is the last planet in our solar system, over four billion kilometres away from planet Earth."
       }
     ]
   }

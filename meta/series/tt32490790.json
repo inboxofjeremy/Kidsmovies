@@ -15,292 +15,572 @@
     "imdb": "tt32490790",
     "tmdb_id": "226745",
     "tvdb_id": "435436",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2024-06-13",
+        "episode_count": 13,
+        "poster_path": "/9nattIEv3PZS5G837CexeePsu22.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Snoopy and the Beagle Scouts are looking forward to carefree time in the majestic landscape of Camp Spring Lake. Along with Charlie Brown and the rest of the Peanuts gang, join Snoopy and the birds as they hike, swim and leap their way through another round of fun and adventure in the Great Outdoors! This summer at Camp Snoopy, search for the elusive hedge toad, build towering sandcastles and debate the merits of hot dogs versus hamburgers.",
+        "air_date": "2026-06-25",
+        "episode_count": 13,
+        "poster_path": "/yURnxCVmzstpcQrPk4uj6tluD2Y.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4452372,
+        "name": "A Beagle Scout Prepares / Teach a Bird to Fish",
+        "overview": "Snoopy takes action after hearing his troop is at risk of being dissolved. The Beagle Scouts set out to earn their fishing badges.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": "/dfYHEBWA5kRRuAEtYf4ABx1sKad.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 5379370,
+        "name": "Homesick Sally / Red Haired Letter Day",
+        "overview": "Sally struggles to adjust to camp—but a new friend hops into her life. Charlie Brown enlists Snoopy's help to deliver a special letter.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 27,
+        "still_path": "/1W3VSkxvbjXwvJvvSfi2nLtpO2t.jpg",
+        "vote_average": 7.5
+      },
+      {
+        "id": 5379371,
+        "name": "To Dive or Not to Dive / Foul Weather Friends",
+        "overview": "Peppermint Patty's fear of diving sends her Snoopy's way. The Beagle Scouts attempt to build a shelter as Sally and Naomi fight over bracelets.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 27,
+        "still_path": "/r6p1qcaIXtMePTjsxaROiO0m5Do.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 5379372,
+        "name": "Blueberry Birds / A Banner Day",
+        "overview": "Snoopy and the Beagle Scouts embark on a mission to earn their foraging badges. Charlie Brown is determined to win a \"Piney\" award.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 27,
+        "still_path": "/lmx1wmaqBOJbEQ8dVrfUbHCC09s.jpg",
+        "vote_average": 6.5
+      },
+      {
+        "id": 5379373,
+        "name": "Campfire Yarns / Beagle Point or Bust",
+        "overview": "The kids tell scary campfire stories, but Charlie Brown is lost for words. Snoopy's journal sheds light on an ill-fated canoe voyage to Beagle Point.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 27,
+        "still_path": "/9R2dGV3U20ZFlCkrzAvVi0GpoUZ.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 5379374,
+        "name": "Beagle vs Bug / Camp Song",
+        "overview": "Snoopy encounters a new nemesis: a mosquito that won't leave him alone. Schroeder thinks the camp's official song is due for an update.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 27,
+        "still_path": "/re6Muijx2pzhU5vCBBPhWVL4p91.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 5379375,
+        "name": "Leave It Like You Found It / Camp Mascot",
+        "overview": "The Beagle Scouts and the kids enjoy a hidden oasis, but their playtime upsets Linus. Charlie Brown and Snoopy compete to be camp mascot.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 27,
+        "still_path": "/gKWUlL3caaHtLYLn46YjkqDRyeS.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 5379377,
+        "name": "Farewell, My Blanket / Operation Pizza",
+        "overview": "Linus' blanket gets snagged and unravels on a hike, leaving him frazzled. Snoopy tries to crash the kids' build-your-own-pizza night.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 27,
+        "still_path": "/x5dnSXdnDsGa54eONyGU1WtmhhN.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 5379378,
+        "name": "Bed Heads & Beagle Care / The Great Gold Rush",
+        "overview": "Snoopy wants the Beagle Scouts to try for the dog-care badge—by pampering him. A scavenger hunt sends the kids on a wild goose chase.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 26,
+        "still_path": "/8lHAhkvLCTYoKrK3aq7vI9IDHoj.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 5379379,
+        "name": "Ring Toss / Letters Home",
+        "overview": "Sally feels left out when Naomi and Snoopy play ring toss. The kids write home about their best days at camp.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 27,
+        "still_path": "/1gpHXy5eVpsGc3p3PLQTqBjDkJ.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 5408712,
+        "name": "Camp Crush / Counselor for a Day",
+        "overview": "Peppermint Patty is convinced Charlie Brown has a crush on her and wants to let him down easy. Marcie is chosen to be camp counselor for a day.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 27,
+        "still_path": "/nsBbixaxkwt8qDGMZqDKuEtVRg6.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 5408713,
+        "name": "Sally's Tooth / The Chewing Gum Dilemma",
+        "overview": "Sally loses a tooth and worries the tooth fairy won't know she's at camp. Charlie Brown's fortunate find turns into candy chaos.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 27,
+        "still_path": "/1nYunJyfCaL8VMd9kY6uUoxmgeY.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 5408715,
+        "name": "Summer Friends / Last Day of Camp",
+        "overview": "With camp nearing its end, Sally faces saying goodbye to her new friend Naomi. Snoopy and the Beagle Scouts race to earn one last badge.",
+        "air_date": "2024-06-13",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 27,
+        "still_path": "/qzecDZL3LVzYXkcAE8lkoy0QH0R.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 7291339,
+        "name": "Following in the Pawprints / Roughing It",
+        "overview": "Snoopy looks to the famous First Beagle Scout to help motivate his lazy troop. Feeling like camp is too easy, Peppermint Patty tries roughing it.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": "/mqbssslOtr2ik3ADouPdA9owhoU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348357,
+        "name": "Big Fish Called Big Red / Listen Up, Kid",
+        "overview": "A rainy day sets the scene for stories about legendary fish Big Red. The gang tries to cheer up an unhappy camper.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": "/e6yOaKg5H4ZXnG4vPiLV1Fi97zM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348346,
+        "name": "Camp Mail / The Crafting Bug",
+        "overview": "Charlie Brown realizes being the camp postmaster is no easy task. Naomi gets Snoopy hooked on the art of crafting.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": "/z4VsSbTnAnRw7EFPQMKF4RQKVRp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348347,
+        "name": "The King of the Sandcastle / A New Camp Record",
+        "overview": "When Snoopy spends a day on shore, he takes up extreme sandcastle building. Peppermint Patty is determined to break a camp record.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": "/tgYUJNkGEqv59K0pUv0JgoFimf8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348348,
+        "name": "A Clubhouse Built for Two / A Camp Divided",
+        "overview": "The discovery of a new clubhouse is a very hard secret to keep. Snoopy settles the great camp debate: hamburgers or hot dogs?",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": "/xDNBpb2xfGxZ7kH9mnALjBNISEN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348349,
+        "name": "Cactus Cubs / Sally's Ghost",
+        "overview": "Snoopy wants to impress his brother, but his troop is in poor form. After a prank, Sally wants Charlie Brown and Snoopy to get even on her behalf.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": "/fQv9ZSpVYkZcH64euWaDyICVZFL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348350,
+        "name": "Camp Rodeo / The Hedge Toad",
+        "overview": "Snoopy breaks a promise to his troop when he ditches them for a camp rodeo. Linus commits to proving the existence of a legendary critter.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": "/BCaGTQy10ycOarW0JrgAcZ4aim.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348351,
+        "name": "Just Ducky / Buzzsaw",
+        "overview": "Snoopy feels guilty after taking something that isn't his. Embarrassed by a mean nickname, Marcie asks Snoopy for help.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": "/fV8eNq69qt2ycuzwZys8pTYZ08o.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348352,
+        "name": "Peggy Jean / Camp Cahoots",
+        "overview": "Charlie Brown tries to impress a nice girl from another camp. Lucy decides to be easygoing for once, but Snoopy's antics test her patience.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": "/zybje47zhoMq56WsqcmjasVRqW0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348353,
+        "name": "Junior Counselor / Too Cool for Camp",
+        "overview": "Charlie Brown becomes a junior counselor—and the camp stickler. Joe Cool makes an appearance at summer camp, but it isn't his scene.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": "/dDNQutZ7H9VdFwoG9bk7oCS2Q2j.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348354,
+        "name": "The Marshmallow Tree / The Balancing Rock",
+        "overview": "When a scout disappears, Snoopy and the troop leave no stone unturned. The Beagle Scouts take on more than they can carry while trying to help.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": "/muol7ykDpe14iORzUGZPbAUQqOB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348355,
+        "name": "Fortune Beagle / Perseids & Paddleball",
+        "overview": "Indecisive Charlie Brown decides to leave his fate to a paper fortune teller. Woodstock's new toy soon becomes a full-blown obsession.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 22,
+        "still_path": "/22AdYb3DfLzku1sMerMS4xxYFIT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7348356,
+        "name": "The Sally Situation / Memory Book",
+        "overview": "Detective Snoopy and Charlie Brown must figure out why Sally's upset. It's time to fill up the camp memory book, and Lucy wants it to be perfect.",
+        "air_date": "2026-06-25",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 22,
+        "still_path": "/28gj6RKHykdjNy9TPN4khRYlhLK.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt32490790:1:1",
         "title": "A Beagle Scout Prepares / Teach a Bird to Fish",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2024-06-13T00:00:00.000Z",
         "overview": "Snoopy takes action after hearing his troop is at risk of being dissolved. The Beagle Scouts set out to earn their fishing badges.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/1/w780.jpg",
-        "moviedb_id": 4452372
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dfYHEBWA5kRRuAEtYf4ABx1sKad.jpg",
+        "runtime": 25
       },
       {
         "id": "tt32490790:1:2",
         "title": "Homesick Sally / Red Haired Letter Day",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-06-13T00:00:01.000Z",
         "overview": "Sally struggles to adjust to camp—but a new friend hops into her life. Charlie Brown enlists Snoopy's help to deliver a special letter.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/2/w780.jpg",
-        "moviedb_id": 5379370
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1W3VSkxvbjXwvJvvSfi2nLtpO2t.jpg",
+        "runtime": 27
       },
       {
         "id": "tt32490790:1:3",
         "title": "To Dive or Not to Dive / Foul Weather Friends",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-06-13T00:00:02.000Z",
         "overview": "Peppermint Patty's fear of diving sends her Snoopy's way. The Beagle Scouts attempt to build a shelter as Sally and Naomi fight over bracelets.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/3/w780.jpg",
-        "moviedb_id": 5379371
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r6p1qcaIXtMePTjsxaROiO0m5Do.jpg",
+        "runtime": 27
       },
       {
         "id": "tt32490790:1:4",
         "title": "Blueberry Birds / A Banner Day",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2024-06-13T00:00:03.000Z",
         "overview": "Snoopy and the Beagle Scouts embark on a mission to earn their foraging badges. Charlie Brown is determined to win a \"Piney\" award.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/4/w780.jpg",
-        "moviedb_id": 5379372
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lmx1wmaqBOJbEQ8dVrfUbHCC09s.jpg",
+        "runtime": 27
       },
       {
         "id": "tt32490790:1:5",
         "title": "Campfire Yarns / Beagle Point or Bust",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2024-06-13T00:00:04.000Z",
         "overview": "The kids tell scary campfire stories, but Charlie Brown is lost for words. Snoopy's journal sheds light on an ill-fated canoe voyage to Beagle Point.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/5/w780.jpg",
-        "moviedb_id": 5379373
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9R2dGV3U20ZFlCkrzAvVi0GpoUZ.jpg",
+        "runtime": 27
       },
       {
         "id": "tt32490790:1:6",
         "title": "Beagle vs Bug / Camp Song",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2024-06-13T00:00:05.000Z",
         "overview": "Snoopy encounters a new nemesis: a mosquito that won't leave him alone. Schroeder thinks the camp's official song is due for an update.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/6/w780.jpg",
-        "moviedb_id": 5379374
+        "thumbnail": "https://image.tmdb.org/t/p/w500/re6Muijx2pzhU5vCBBPhWVL4p91.jpg",
+        "runtime": 27
       },
       {
         "id": "tt32490790:1:7",
         "title": "Leave It Like You Found It / Camp Mascot",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2024-06-13T00:00:06.000Z",
         "overview": "The Beagle Scouts and the kids enjoy a hidden oasis, but their playtime upsets Linus. Charlie Brown and Snoopy compete to be camp mascot.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/7/w780.jpg",
-        "moviedb_id": 5379375
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gKWUlL3caaHtLYLn46YjkqDRyeS.jpg",
+        "runtime": 27
       },
       {
         "id": "tt32490790:1:8",
         "title": "Farewell, My Blanket / Operation Pizza",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2024-06-13T00:00:07.000Z",
         "overview": "Linus' blanket gets snagged and unravels on a hike, leaving him frazzled. Snoopy tries to crash the kids' build-your-own-pizza night.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/8/w780.jpg",
-        "moviedb_id": 5379377
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x5dnSXdnDsGa54eONyGU1WtmhhN.jpg",
+        "runtime": 27
       },
       {
         "id": "tt32490790:1:9",
         "title": "Bed Heads & Beagle Care / The Great Gold Rush",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2024-06-13T00:00:08.000Z",
         "overview": "Snoopy wants the Beagle Scouts to try for the dog-care badge—by pampering him. A scavenger hunt sends the kids on a wild goose chase.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/9/w780.jpg",
-        "moviedb_id": 5379378
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8lHAhkvLCTYoKrK3aq7vI9IDHoj.jpg",
+        "runtime": 26
       },
       {
         "id": "tt32490790:1:10",
         "title": "Ring Toss / Letters Home",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2024-06-13T00:00:09.000Z",
         "overview": "Sally feels left out when Naomi and Snoopy play ring toss. The kids write home about their best days at camp.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/10/w780.jpg",
-        "moviedb_id": 5379379
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1gpHXy5eVpsGc3p3PLQTqBjDkJ.jpg",
+        "runtime": 27
       },
       {
         "id": "tt32490790:1:11",
         "title": "Camp Crush / Counselor for a Day",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2024-06-13T00:00:10.000Z",
         "overview": "Peppermint Patty is convinced Charlie Brown has a crush on her and wants to let him down easy. Marcie is chosen to be camp counselor for a day.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/11/w780.jpg",
-        "moviedb_id": 5408712
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nsBbixaxkwt8qDGMZqDKuEtVRg6.jpg",
+        "runtime": 27
       },
       {
         "id": "tt32490790:1:12",
         "title": "Sally's Tooth / The Chewing Gum Dilemma",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2024-06-13T00:00:11.000Z",
         "overview": "Sally loses a tooth and worries the tooth fairy won't know she's at camp. Charlie Brown's fortunate find turns into candy chaos.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/12/w780.jpg",
-        "moviedb_id": 5408713
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1nYunJyfCaL8VMd9kY6uUoxmgeY.jpg",
+        "runtime": 27
       },
       {
         "id": "tt32490790:1:13",
         "title": "Summer Friends / Last Day of Camp",
+        "released": "2024-06-13",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2024-06-13T00:00:12.000Z",
         "overview": "With camp nearing its end, Sally faces saying goodbye to her new friend Naomi. Snoopy and the Beagle Scouts race to earn one last badge.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/1/13/w780.jpg",
-        "moviedb_id": 5408715
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qzecDZL3LVzYXkcAE8lkoy0QH0R.jpg",
+        "runtime": 27
       },
       {
         "id": "tt32490790:2:1",
         "title": "Following in the Pawprints / Roughing It",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2026-06-25T00:00:00.000Z",
         "overview": "Snoopy looks to the famous First Beagle Scout to help motivate his lazy troop. Feeling like camp is too easy, Peppermint Patty tries roughing it.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/1/w780.jpg",
-        "moviedb_id": 7291339
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mqbssslOtr2ik3ADouPdA9owhoU.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:2",
         "title": "Big Fish Called Big Red / Listen Up, Kid",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2026-06-25T00:00:01.000Z",
         "overview": "A rainy day sets the scene for stories about legendary fish Big Red. The gang tries to cheer up an unhappy camper.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/2/w780.jpg",
-        "moviedb_id": 7348357
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e6yOaKg5H4ZXnG4vPiLV1Fi97zM.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:3",
         "title": "Camp Mail / The Crafting Bug",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2026-06-25T00:00:02.000Z",
         "overview": "Charlie Brown realizes being the camp postmaster is no easy task. Naomi gets Snoopy hooked on the art of crafting.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/3/w780.jpg",
-        "moviedb_id": 7348346
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z4VsSbTnAnRw7EFPQMKF4RQKVRp.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:4",
         "title": "The King of the Sandcastle / A New Camp Record",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2026-06-25T00:00:03.000Z",
         "overview": "When Snoopy spends a day on shore, he takes up extreme sandcastle building. Peppermint Patty is determined to break a camp record.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/4/w780.jpg",
-        "moviedb_id": 7348347
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tgYUJNkGEqv59K0pUv0JgoFimf8.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:5",
         "title": "A Clubhouse Built for Two / A Camp Divided",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2026-06-25T00:00:04.000Z",
         "overview": "The discovery of a new clubhouse is a very hard secret to keep. Snoopy settles the great camp debate: hamburgers or hot dogs?",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/5/w780.jpg",
-        "moviedb_id": 7348348
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xDNBpb2xfGxZ7kH9mnALjBNISEN.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:6",
         "title": "Cactus Cubs / Sally's Ghost",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2026-06-25T00:00:05.000Z",
         "overview": "Snoopy wants to impress his brother, but his troop is in poor form. After a prank, Sally wants Charlie Brown and Snoopy to get even on her behalf.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/6/w780.jpg",
-        "moviedb_id": 7348349
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fQv9ZSpVYkZcH64euWaDyICVZFL.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:7",
         "title": "Camp Rodeo / The Hedge Toad",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2026-06-25T00:00:06.000Z",
         "overview": "Snoopy breaks a promise to his troop when he ditches them for a camp rodeo. Linus commits to proving the existence of a legendary critter.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/7/w780.jpg",
-        "moviedb_id": 7348350
+        "thumbnail": "https://image.tmdb.org/t/p/w500/BCaGTQy10ycOarW0JrgAcZ4aim.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:8",
         "title": "Just Ducky / Buzzsaw",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2026-06-25T00:00:07.000Z",
         "overview": "Snoopy feels guilty after taking something that isn't his. Embarrassed by a mean nickname, Marcie asks Snoopy for help.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/8/w780.jpg",
-        "moviedb_id": 7348351
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fV8eNq69qt2ycuzwZys8pTYZ08o.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:9",
         "title": "Peggy Jean / Camp Cahoots",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2026-06-25T00:00:08.000Z",
         "overview": "Charlie Brown tries to impress a nice girl from another camp. Lucy decides to be easygoing for once, but Snoopy's antics test her patience.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/9/w780.jpg",
-        "moviedb_id": 7348352
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zybje47zhoMq56WsqcmjasVRqW0.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:10",
         "title": "Junior Counselor / Too Cool for Camp",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2026-06-25T00:00:09.000Z",
         "overview": "Charlie Brown becomes a junior counselor—and the camp stickler. Joe Cool makes an appearance at summer camp, but it isn't his scene.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/10/w780.jpg",
-        "moviedb_id": 7348353
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dDNQutZ7H9VdFwoG9bk7oCS2Q2j.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:11",
         "title": "The Marshmallow Tree / The Balancing Rock",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2026-06-25T00:00:10.000Z",
         "overview": "When a scout disappears, Snoopy and the troop leave no stone unturned. The Beagle Scouts take on more than they can carry while trying to help.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/11/w780.jpg",
-        "moviedb_id": 7348354
+        "thumbnail": "https://image.tmdb.org/t/p/w500/muol7ykDpe14iORzUGZPbAUQqOB.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:12",
         "title": "Fortune Beagle / Perseids & Paddleball",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2026-06-25T00:00:11.000Z",
         "overview": "Indecisive Charlie Brown decides to leave his fate to a paper fortune teller. Woodstock's new toy soon becomes a full-blown obsession.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/12/w780.jpg",
-        "moviedb_id": 7348355
+        "thumbnail": "https://image.tmdb.org/t/p/w500/22AdYb3DfLzku1sMerMS4xxYFIT.jpg",
+        "runtime": 22
       },
       {
         "id": "tt32490790:2:13",
         "title": "The Sally Situation / Memory Book",
+        "released": "2026-06-25",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2026-06-25T00:00:12.000Z",
         "overview": "Detective Snoopy and Charlie Brown must figure out why Sally's upset. It's time to fill up the camp memory book, and Lucy wants it to be perfect.",
-        "thumbnail": "https://episodes.metahub.space/tt32490790/2/13/w780.jpg",
-        "moviedb_id": 7348356
+        "thumbnail": "https://image.tmdb.org/t/p/w500/28gj6RKHykdjNy9TPN4khRYlhLK.jpg",
+        "runtime": 22
       }
     ]
   }

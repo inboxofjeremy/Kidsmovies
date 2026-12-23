@@ -19,292 +19,570 @@
     "imdb": "tt0096642",
     "tmdb_id": "805",
     "tvdb_id": "78765",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "1993-12-24",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Series 1",
+        "overview": "",
+        "air_date": "1989-11-16",
+        "episode_count": 6,
+        "poster_path": "/tHsATxCNDiK12lhKiBt9S49DHlV.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Series 2",
+        "overview": "",
+        "air_date": "1990-11-15",
+        "episode_count": 6,
+        "poster_path": "/rjFG7fcZ49jRKhgwN26JF1cR8Z2.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Series 3",
+        "overview": "",
+        "air_date": "1993-01-07",
+        "episode_count": 6,
+        "poster_path": "/nJeoJkLweolnnTfsbD8IlFdzMGp.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Series 4",
+        "overview": "",
+        "air_date": "1994-01-05",
+        "episode_count": 7,
+        "poster_path": "/66bpdg9slljqiqKSpVvCnc716sI.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1403285,
+        "name": "Maid Marian and Much the Mini-Mart Manager's Son",
+        "overview": "A handsome stranger, Much, arrives in town and offers to get King John some weapons for a fee. Marian denies fancying Much and doesn't quite trust him. Guy is mistaken for the Great Toad Monster.",
+        "air_date": "1993-12-24",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 48,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1086909,
+        "name": "How the Band Got Together",
+        "overview": "Fed up with the Sheriff's oppressive rule, Maid Marian recruits a motley crew of misfits to form her band of Merry Men. Together, they embark on their first adventure to steal from the rich and give to the poor, all while trying to outwit the bumbling Sheriff's henchmen.",
+        "air_date": "1989-11-16",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1086910,
+        "name": "Robert the Incredible Chicken",
+        "overview": "When the Merry Men discover a chicken with the extraordinary ability to predict the future, they must protect it from the Sheriff, who wants to exploit the chicken's talents for his own gain.",
+        "air_date": "1989-11-23",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1086911,
+        "name": "A Game Called John",
+        "overview": "The Sheriff is tasked with inventing something to make the King famous and his legacy live on; he comes up with a game, played on a table, with sticks, balls, and pockets around the outside - but just can't get it to 'work' properly…",
+        "air_date": "1989-11-30",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1086912,
+        "name": "The Miracle of St Charlene",
+        "overview": "Marian and the gang attempt to cross a river, but are missing a bridge. Meanwhile, the King comes into some money - if he can find it!",
+        "air_date": "1989-12-07",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1086913,
+        "name": "The Sharp End of a Cow",
+        "overview": "The Sheriff is on the hunt for the Merry Men's camp, but finds it hard to get past the cunning security Marian developed - unless he can come up with a disguise.",
+        "air_date": "1989-12-14",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1086914,
+        "name": "The Whitish Knight",
+        "overview": "A mysterious white knight is seen around Worksop. Or was he more of a beige colour? Either way, the Merry Men wonder if the knight is King Richard, home at last.",
+        "air_date": "1989-12-21",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403266,
+        "name": "The Beast of Bolsover",
+        "overview": "Marian battles against the foulest, most disgusting, bad-breathed squirrel strangler in the East Midlands.",
+        "air_date": "1990-11-15",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403267,
+        "name": "The Worksop Egg Fairy",
+        "overview": "The superstitious villagers believe the \"Worksop Egg Fairy\" has supplied them with eggs. The Merry Men use the fact that King John wants one to protect the villagers against him.",
+        "air_date": "1990-11-22",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403268,
+        "name": "Little Brown Noses",
+        "overview": "After the Sheriff arrests Gladys' chicken, for illegal parking, Marian helps the villagers to raise the money to pay the fine.",
+        "air_date": "1990-11-29",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403269,
+        "name": "Rabies in Love",
+        "overview": "Rabies falls in love with Fergi, the only person who beat him at arm-wrestling. However, he soon finds out that she is the main attraction at the wedding of the year.",
+        "air_date": "1990-12-06",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403270,
+        "name": "Rotten Rose (1)",
+        "overview": "Marian's mischievous old classmate, 'Rotten' Rose Scargill, is Robin's biggest fan. However, once she realises that she can make some money turning him over to the authorities, she deceives Robin.",
+        "air_date": "1990-12-13",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403271,
+        "name": "Rotten Rose (2)",
+        "overview": "The Merry Men must hatch a plan to free both Robin and Marian from jail. However, without Marian's help, can the Merry Men figure out what to do?",
+        "air_date": "1990-12-20",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403272,
+        "name": "The Big Baby",
+        "overview": "The Sheriff makes a giant jelly baby to look like King John, so the Merry Men steal it. Meanwhile, Barrington discovers he has a talent for impressions.",
+        "air_date": "1993-01-07",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403273,
+        "name": "Driving Ambition",
+        "overview": "Marian decides to hold a singing competition to cheer up the villagers. Guy enters with his song.",
+        "air_date": "1993-01-14",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403274,
+        "name": "Keeping Mum",
+        "overview": "Marian's mum is coming to stay. However, her mum thinks she is a dentist, not a freedom fighter, and all the Merry Men have to play along.",
+        "air_date": "1993-01-28",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403275,
+        "name": "They Came from Outer Space",
+        "overview": "The villagers of Worksop panic when a comet appears in the sky. King John decides he needs protection against an alien invasion, and sells the villagers clothes to pay for it.",
+        "air_date": "1993-01-28",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403276,
+        "name": "Robin and the Beansprout",
+        "overview": "After Robin throws away a beansprout, it appears to have grown into a tree. In a series of events, similar to Jack and the Beanstalk, Robin manages to steal dinner.",
+        "air_date": "1993-02-04",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403277,
+        "name": "The Great Mud Harvest",
+        "overview": "With the villagers unable to keep up with taxes, there are redundancies at the castle. First to go is Gary, and the Sheriff's job also on the line.",
+        "air_date": "1993-02-11",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403278,
+        "name": "Tunnel Vision",
+        "overview": "The peasants protest against the tunnel. Marian and Rose are tied together. The sheriff thinks he's invisible and insults King John.",
+        "air_date": "1994-01-05",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403279,
+        "name": "Bouncy Sheriff",
+        "overview": "The Sheriff buys a home improvement from Rose to get rid of Guy and his toys. Marian leaves the band but is captured by King John.",
+        "air_date": "1994-01-12",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403280,
+        "name": "Raining Forks",
+        "overview": "The villagers are taken to the seaside by the sheriff and forced to build a holiday camp for the royal family to celebrate 'High Forks' night. Marian plans an escape.",
+        "air_date": "1994-01-19",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403281,
+        "name": "The Wise Woman of Worksop",
+        "overview": "Marian and the Merry Men seek a cure for their insomnia from the Wise Woman. Her sleepy cake has some side effects though.",
+        "air_date": "1994-01-26",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403282,
+        "name": "Robin the Bad",
+        "overview": "What has made Robin so nasty? He breaks toys, throws Snooker into a dung heap and worse. Marian decides to take action.",
+        "air_date": "1994-02-02",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403283,
+        "name": "The Nice Sumatran",
+        "overview": "Spooky goings-on force King John to reconsider his position. Guy takes over as king, whilst John wanders into the outlaw's hideout.",
+        "air_date": "1994-02-09",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1403284,
+        "name": "Voyage to the Bottom of the Forest",
+        "overview": "Marian and the Merry Men are transported to a strange place called 'Workflop', ruled by the evil witch Gladys. Is this a parallel universe or something even stranger?",
+        "air_date": "1994-02-16",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0096642:0:1",
         "title": "Maid Marian and Much the Mini-Mart Manager's Son",
+        "released": "1993-12-24",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "1993-12-24T00:00:00.000Z",
         "overview": "A handsome stranger, Much, arrives in town and offers to get King John some weapons for a fee. Marian denies fancying Much and doesn't quite trust him. Guy is mistaken for the Great Toad Monster.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/0/1/w780.jpg",
-        "moviedb_id": 1403285
+        "runtime": 48
       },
       {
         "id": "tt0096642:1:1",
         "title": "How the Band Got Together",
+        "released": "1989-11-16",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1989-11-16T00:00:00.000Z",
         "overview": "Fed up with the Sheriff's oppressive rule, Maid Marian recruits a motley crew of misfits to form her band of Merry Men. Together, they embark on their first adventure to steal from the rich and give to the poor, all while trying to outwit the bumbling Sheriff's henchmen.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/1/1/w780.jpg",
-        "moviedb_id": 1086909
+        "runtime": 24
       },
       {
         "id": "tt0096642:1:2",
         "title": "Robert the Incredible Chicken",
+        "released": "1989-11-23",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1989-11-23T00:00:00.000Z",
         "overview": "When the Merry Men discover a chicken with the extraordinary ability to predict the future, they must protect it from the Sheriff, who wants to exploit the chicken's talents for his own gain.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/1/2/w780.jpg",
-        "moviedb_id": 1086910
+        "runtime": 24
       },
       {
         "id": "tt0096642:1:3",
         "title": "A Game Called John",
+        "released": "1989-11-30",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1989-11-30T00:00:00.000Z",
         "overview": "The Sheriff is tasked with inventing something to make the King famous and his legacy live on; he comes up with a game, played on a table, with sticks, balls, and pockets around the outside - but just can't get it to 'work' properly…",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/1/3/w780.jpg",
-        "moviedb_id": 1086911
+        "runtime": 24
       },
       {
         "id": "tt0096642:1:4",
         "title": "The Miracle of St Charlene",
+        "released": "1989-12-07",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1989-12-07T00:00:00.000Z",
         "overview": "Marian and the gang attempt to cross a river, but are missing a bridge. Meanwhile, the King comes into some money - if he can find it!",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/1/4/w780.jpg",
-        "moviedb_id": 1086912
+        "runtime": 24
       },
       {
         "id": "tt0096642:1:5",
         "title": "The Sharp End of a Cow",
+        "released": "1989-12-14",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1989-12-14T00:00:00.000Z",
         "overview": "The Sheriff is on the hunt for the Merry Men's camp, but finds it hard to get past the cunning security Marian developed - unless he can come up with a disguise.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/1/5/w780.jpg",
-        "moviedb_id": 1086913
+        "runtime": 24
       },
       {
         "id": "tt0096642:1:6",
         "title": "The Whitish Knight",
+        "released": "1989-12-21",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1989-12-21T00:00:00.000Z",
         "overview": "A mysterious white knight is seen around Worksop. Or was he more of a beige colour? Either way, the Merry Men wonder if the knight is King Richard, home at last.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/1/6/w780.jpg",
-        "moviedb_id": 1086914
+        "runtime": 24
       },
       {
         "id": "tt0096642:2:1",
         "title": "The Beast of Bolsover",
+        "released": "1990-11-15",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1990-11-15T00:00:00.000Z",
         "overview": "Marian battles against the foulest, most disgusting, bad-breathed squirrel strangler in the East Midlands.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/2/1/w780.jpg",
-        "moviedb_id": 1403266
+        "runtime": 24
       },
       {
         "id": "tt0096642:2:2",
         "title": "The Worksop Egg Fairy",
+        "released": "1990-11-22",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1990-11-22T00:00:00.000Z",
         "overview": "The superstitious villagers believe the \"Worksop Egg Fairy\" has supplied them with eggs. The Merry Men use the fact that King John wants one to protect the villagers against him.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/2/2/w780.jpg",
-        "moviedb_id": 1403267
+        "runtime": 24
       },
       {
         "id": "tt0096642:2:3",
         "title": "Little Brown Noses",
+        "released": "1990-11-29",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1990-11-29T00:00:00.000Z",
         "overview": "After the Sheriff arrests Gladys' chicken, for illegal parking, Marian helps the villagers to raise the money to pay the fine.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/2/3/w780.jpg",
-        "moviedb_id": 1403268
+        "runtime": 24
       },
       {
         "id": "tt0096642:2:4",
         "title": "Rabies in Love",
+        "released": "1990-12-06",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1990-12-06T00:00:00.000Z",
         "overview": "Rabies falls in love with Fergi, the only person who beat him at arm-wrestling. However, he soon finds out that she is the main attraction at the wedding of the year.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/2/4/w780.jpg",
-        "moviedb_id": 1403269
+        "runtime": 24
       },
       {
         "id": "tt0096642:2:5",
         "title": "Rotten Rose (1)",
+        "released": "1990-12-13",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1990-12-13T00:00:00.000Z",
         "overview": "Marian's mischievous old classmate, 'Rotten' Rose Scargill, is Robin's biggest fan. However, once she realises that she can make some money turning him over to the authorities, she deceives Robin.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/2/5/w780.jpg",
-        "moviedb_id": 1403270
+        "runtime": 24
       },
       {
         "id": "tt0096642:2:6",
         "title": "Rotten Rose (2)",
+        "released": "1990-12-20",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1990-12-20T00:00:00.000Z",
         "overview": "The Merry Men must hatch a plan to free both Robin and Marian from jail. However, without Marian's help, can the Merry Men figure out what to do?",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/2/6/w780.jpg",
-        "moviedb_id": 1403271
+        "runtime": 24
       },
       {
         "id": "tt0096642:3:1",
         "title": "The Big Baby",
+        "released": "1993-01-07",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "1993-01-07T00:00:00.000Z",
         "overview": "The Sheriff makes a giant jelly baby to look like King John, so the Merry Men steal it. Meanwhile, Barrington discovers he has a talent for impressions.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/3/1/w780.jpg",
-        "moviedb_id": 1403272
+        "runtime": 24
       },
       {
         "id": "tt0096642:3:2",
         "title": "Driving Ambition",
+        "released": "1993-01-14",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "1993-01-14T00:00:00.000Z",
         "overview": "Marian decides to hold a singing competition to cheer up the villagers. Guy enters with his song.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/3/2/w780.jpg",
-        "moviedb_id": 1403273
+        "runtime": 24
       },
       {
         "id": "tt0096642:3:3",
         "title": "Keeping Mum",
+        "released": "1993-01-28",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "1993-01-28T00:00:00.000Z",
         "overview": "Marian's mum is coming to stay. However, her mum thinks she is a dentist, not a freedom fighter, and all the Merry Men have to play along.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/3/3/w780.jpg",
-        "moviedb_id": 1403274
+        "runtime": 24
       },
       {
         "id": "tt0096642:3:4",
         "title": "They Came from Outer Space",
+        "released": "1993-01-28",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "1993-01-28T00:00:01.000Z",
         "overview": "The villagers of Worksop panic when a comet appears in the sky. King John decides he needs protection against an alien invasion, and sells the villagers clothes to pay for it.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/3/4/w780.jpg",
-        "moviedb_id": 1403275
+        "runtime": 24
       },
       {
         "id": "tt0096642:3:5",
         "title": "Robin and the Beansprout",
+        "released": "1993-02-04",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "1993-02-04T00:00:00.000Z",
         "overview": "After Robin throws away a beansprout, it appears to have grown into a tree. In a series of events, similar to Jack and the Beanstalk, Robin manages to steal dinner.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/3/5/w780.jpg",
-        "moviedb_id": 1403276
+        "runtime": 24
       },
       {
         "id": "tt0096642:3:6",
         "title": "The Great Mud Harvest",
+        "released": "1993-02-11",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "1993-02-11T00:00:00.000Z",
         "overview": "With the villagers unable to keep up with taxes, there are redundancies at the castle. First to go is Gary, and the Sheriff's job also on the line.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/3/6/w780.jpg",
-        "moviedb_id": 1403277
+        "runtime": 24
       },
       {
         "id": "tt0096642:4:1",
         "title": "Tunnel Vision",
+        "released": "1994-01-05",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "1994-01-05T00:00:00.000Z",
         "overview": "The peasants protest against the tunnel. Marian and Rose are tied together. The sheriff thinks he's invisible and insults King John.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/4/1/w780.jpg",
-        "moviedb_id": 1403278
+        "runtime": 24
       },
       {
         "id": "tt0096642:4:2",
         "title": "Bouncy Sheriff",
+        "released": "1994-01-12",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "1994-01-12T00:00:00.000Z",
         "overview": "The Sheriff buys a home improvement from Rose to get rid of Guy and his toys. Marian leaves the band but is captured by King John.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/4/2/w780.jpg",
-        "moviedb_id": 1403279
+        "runtime": 24
       },
       {
         "id": "tt0096642:4:3",
         "title": "Raining Forks",
+        "released": "1994-01-19",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "1994-01-19T00:00:00.000Z",
         "overview": "The villagers are taken to the seaside by the sheriff and forced to build a holiday camp for the royal family to celebrate 'High Forks' night. Marian plans an escape.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/4/3/w780.jpg",
-        "moviedb_id": 1403280
+        "runtime": 24
       },
       {
         "id": "tt0096642:4:4",
         "title": "The Wise Woman of Worksop",
+        "released": "1994-01-26",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "1994-01-26T00:00:00.000Z",
         "overview": "Marian and the Merry Men seek a cure for their insomnia from the Wise Woman. Her sleepy cake has some side effects though.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/4/4/w780.jpg",
-        "moviedb_id": 1403281
+        "runtime": 24
       },
       {
         "id": "tt0096642:4:5",
         "title": "Robin the Bad",
+        "released": "1994-02-02",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "1994-02-02T00:00:00.000Z",
         "overview": "What has made Robin so nasty? He breaks toys, throws Snooker into a dung heap and worse. Marian decides to take action.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/4/5/w780.jpg",
-        "moviedb_id": 1403282
+        "runtime": 24
       },
       {
         "id": "tt0096642:4:6",
         "title": "The Nice Sumatran",
+        "released": "1994-02-09",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "1994-02-09T00:00:00.000Z",
         "overview": "Spooky goings-on force King John to reconsider his position. Guy takes over as king, whilst John wanders into the outlaw's hideout.",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/4/6/w780.jpg",
-        "moviedb_id": 1403283
+        "runtime": 24
       },
       {
         "id": "tt0096642:4:7",
         "title": "Voyage to the Bottom of the Forest",
+        "released": "1994-02-16",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "1994-02-16T00:00:00.000Z",
         "overview": "Marian and the Merry Men are transported to a strange place called 'Workflop', ruled by the evil witch Gladys. Is this a parallel universe or something even stranger?",
-        "thumbnail": "https://episodes.metahub.space/tt0096642/4/7/w780.jpg",
-        "moviedb_id": 1403284
+        "runtime": 24
       }
     ]
   }

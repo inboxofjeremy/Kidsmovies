@@ -17,435 +17,740 @@
     "imdb": "tt15409276",
     "tmdb_id": "135878",
     "tvdb_id": "411108",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2021-09-15",
+        "episode_count": 18,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2022-09-14",
+        "episode_count": 5,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2023-09-06",
+        "episode_count": 16,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3269915,
+        "name": "Week 1",
+        "overview": "Nate Burleson and Young Dylan review \"slimeified\" highlights of Week 1.",
+        "air_date": "2021-09-15",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269917,
+        "name": "Week 2",
+        "overview": "",
+        "air_date": "2021-09-22",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269918,
+        "name": "Week 3",
+        "overview": "",
+        "air_date": "2021-09-29",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269919,
+        "name": "Week 4",
+        "overview": "",
+        "air_date": "2021-10-06",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269920,
+        "name": "Week 5",
+        "overview": "",
+        "air_date": "2021-10-13",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269922,
+        "name": "Week 6",
+        "overview": "",
+        "air_date": "2021-10-20",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269923,
+        "name": "Week 7",
+        "overview": "",
+        "air_date": "2021-10-27",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269924,
+        "name": "Week 8",
+        "overview": "Join Nate Burleson, Nickelodeon star Dylan Gilmer and kids sports correspondent Dylan Schefter as the end zones become the \"slime zones\" for watching NFL highlights like you've never seen them before.",
+        "air_date": "2021-11-03",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269925,
+        "name": "Week 9",
+        "overview": "",
+        "air_date": "2021-11-10",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269927,
+        "name": "Week 10",
+        "overview": "",
+        "air_date": "2021-11-17",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269928,
+        "name": "Week 11",
+        "overview": "",
+        "air_date": "2021-11-24",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269929,
+        "name": "Week 12",
+        "overview": "",
+        "air_date": "2021-12-01",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269930,
+        "name": "Week 13",
+        "overview": "",
+        "air_date": "2021-12-08",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269931,
+        "name": "Week 14",
+        "overview": "",
+        "air_date": "2021-12-15",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269932,
+        "name": "Week 15",
+        "overview": "",
+        "air_date": "2021-12-22",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269934,
+        "name": "Week 16",
+        "overview": "",
+        "air_date": "2021-12-29",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269935,
+        "name": "Week 17",
+        "overview": "",
+        "air_date": "2022-01-05",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3269936,
+        "name": "Week 18",
+        "overview": "",
+        "air_date": "2022-01-12",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3981017,
+        "name": "Week 1",
+        "overview": "",
+        "air_date": "2022-09-14",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3981018,
+        "name": "Week 2",
+        "overview": "",
+        "air_date": "2022-09-14",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3981019,
+        "name": "Week 3",
+        "overview": "",
+        "air_date": "2022-09-14",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3981020,
+        "name": "Week 4",
+        "overview": "",
+        "air_date": "2022-09-14",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3981021,
+        "name": "Week 5",
+        "overview": "",
+        "air_date": "2022-09-14",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020413,
+        "name": "Week 1",
+        "overview": "",
+        "air_date": "2023-09-06",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020414,
+        "name": "Week 2",
+        "overview": "",
+        "air_date": "2023-09-13",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020416,
+        "name": "Week 3",
+        "overview": "",
+        "air_date": "2023-09-20",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020417,
+        "name": "Week 4",
+        "overview": "",
+        "air_date": "2023-09-27",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020418,
+        "name": "Week 5",
+        "overview": "",
+        "air_date": "2023-10-04",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020419,
+        "name": "Week 6",
+        "overview": "",
+        "air_date": "2023-10-11",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020421,
+        "name": "Week 7",
+        "overview": "",
+        "air_date": "2023-10-18",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020423,
+        "name": "Week 8",
+        "overview": "",
+        "air_date": "2023-10-25",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020424,
+        "name": "Week 9",
+        "overview": "",
+        "air_date": "2023-11-01",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020426,
+        "name": "Week 10",
+        "overview": "",
+        "air_date": "2023-11-08",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020427,
+        "name": "Week 11",
+        "overview": "",
+        "air_date": "2023-11-15",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020428,
+        "name": "Week 12",
+        "overview": "",
+        "air_date": "2023-11-22",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020429,
+        "name": "Week 13",
+        "overview": "",
+        "air_date": "2023-11-29",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020430,
+        "name": "Week 14",
+        "overview": "",
+        "air_date": "2023-12-06",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020431,
+        "name": "Week 15",
+        "overview": "",
+        "air_date": "2023-12-13",
+        "season_number": 3,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5020432,
+        "name": "Week 16",
+        "overview": "",
+        "air_date": "2023-12-20",
+        "season_number": 3,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt15409276:1:1",
         "title": "Week 1",
+        "released": "2021-09-15",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-09-15T00:00:00.000Z",
-        "overview": "Nate Burleson and Young Dylan review \"slimeified\" highlights of Week 1.",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/1/w780.jpg",
-        "moviedb_id": 3269915
+        "overview": "Nate Burleson and Young Dylan review \"slimeified\" highlights of Week 1."
       },
       {
         "id": "tt15409276:1:2",
         "title": "Week 2",
+        "released": "2021-09-22",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "2021-09-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/2/w780.jpg",
-        "moviedb_id": 3269917
+        "episode": 2
       },
       {
         "id": "tt15409276:1:3",
         "title": "Week 3",
+        "released": "2021-09-29",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "2021-09-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/3/w780.jpg",
-        "moviedb_id": 3269918
+        "episode": 3
       },
       {
         "id": "tt15409276:1:4",
         "title": "Week 4",
+        "released": "2021-10-06",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "2021-10-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/4/w780.jpg",
-        "moviedb_id": 3269919
+        "episode": 4
       },
       {
         "id": "tt15409276:1:5",
         "title": "Week 5",
+        "released": "2021-10-13",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "2021-10-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/5/w780.jpg",
-        "moviedb_id": 3269920
+        "episode": 5
       },
       {
         "id": "tt15409276:1:6",
         "title": "Week 6",
+        "released": "2021-10-20",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "2021-10-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/6/w780.jpg",
-        "moviedb_id": 3269922
+        "episode": 6
       },
       {
         "id": "tt15409276:1:7",
         "title": "Week 7",
+        "released": "2021-10-27",
         "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "2021-10-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/7/w780.jpg",
-        "moviedb_id": 3269923
+        "episode": 7
       },
       {
         "id": "tt15409276:1:8",
         "title": "Week 8",
+        "released": "2021-11-03",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2021-11-03T00:00:00.000Z",
         "overview": "Join Nate Burleson, Nickelodeon star Dylan Gilmer and kids sports correspondent Dylan Schefter as the end zones become the \"slime zones\" for watching NFL highlights like you've never seen them before.",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/8/w780.jpg",
-        "moviedb_id": 3269924
+        "runtime": 30
       },
       {
         "id": "tt15409276:1:9",
         "title": "Week 9",
+        "released": "2021-11-10",
         "season": 1,
-        "episode": 9,
-        "number": 9,
-        "released": "2021-11-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/9/w780.jpg",
-        "moviedb_id": 3269925
+        "episode": 9
       },
       {
         "id": "tt15409276:1:10",
         "title": "Week 10",
+        "released": "2021-11-17",
         "season": 1,
-        "episode": 10,
-        "number": 10,
-        "released": "2021-11-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/10/w780.jpg",
-        "moviedb_id": 3269927
+        "episode": 10
       },
       {
         "id": "tt15409276:1:11",
         "title": "Week 11",
+        "released": "2021-11-24",
         "season": 1,
-        "episode": 11,
-        "number": 11,
-        "released": "2021-11-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/11/w780.jpg",
-        "moviedb_id": 3269928
+        "episode": 11
       },
       {
         "id": "tt15409276:1:12",
         "title": "Week 12",
+        "released": "2021-12-01",
         "season": 1,
-        "episode": 12,
-        "number": 12,
-        "released": "2021-12-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/12/w780.jpg",
-        "moviedb_id": 3269929
+        "episode": 12
       },
       {
         "id": "tt15409276:1:13",
         "title": "Week 13",
+        "released": "2021-12-08",
         "season": 1,
-        "episode": 13,
-        "number": 13,
-        "released": "2021-12-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/13/w780.jpg",
-        "moviedb_id": 3269930
+        "episode": 13
       },
       {
         "id": "tt15409276:1:14",
         "title": "Week 14",
+        "released": "2021-12-15",
         "season": 1,
-        "episode": 14,
-        "number": 14,
-        "released": "2021-12-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/14/w780.jpg",
-        "moviedb_id": 3269931
+        "episode": 14
       },
       {
         "id": "tt15409276:1:15",
         "title": "Week 15",
+        "released": "2021-12-22",
         "season": 1,
-        "episode": 15,
-        "number": 15,
-        "released": "2021-12-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/15/w780.jpg",
-        "moviedb_id": 3269932
+        "episode": 15
       },
       {
         "id": "tt15409276:1:16",
         "title": "Week 16",
+        "released": "2021-12-29",
         "season": 1,
-        "episode": 16,
-        "number": 16,
-        "released": "2021-12-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/16/w780.jpg",
-        "moviedb_id": 3269934
+        "episode": 16
       },
       {
         "id": "tt15409276:1:17",
         "title": "Week 17",
+        "released": "2022-01-05",
         "season": 1,
-        "episode": 17,
-        "number": 17,
-        "released": "2022-01-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/17/w780.jpg",
-        "moviedb_id": 3269935
+        "episode": 17
       },
       {
         "id": "tt15409276:1:18",
         "title": "Week 18",
+        "released": "2022-01-12",
         "season": 1,
-        "episode": 18,
-        "number": 18,
-        "released": "2022-01-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/1/18/w780.jpg",
-        "moviedb_id": 3269936
+        "episode": 18
       },
       {
         "id": "tt15409276:2:1",
         "title": "Week 1",
+        "released": "2022-09-14",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-09-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/2/1/w780.jpg",
-        "moviedb_id": 3981017
+        "runtime": 30
       },
       {
         "id": "tt15409276:2:2",
         "title": "Week 2",
+        "released": "2022-09-14",
         "season": 2,
-        "episode": 2,
-        "number": 2,
-        "released": "2022-09-14T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/2/2/w780.jpg",
-        "moviedb_id": 3981018
+        "episode": 2
       },
       {
         "id": "tt15409276:2:3",
         "title": "Week 3",
+        "released": "2022-09-14",
         "season": 2,
-        "episode": 3,
-        "number": 3,
-        "released": "2022-09-14T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/2/3/w780.jpg",
-        "moviedb_id": 3981019
+        "episode": 3
       },
       {
         "id": "tt15409276:2:4",
         "title": "Week 4",
+        "released": "2022-09-14",
         "season": 2,
-        "episode": 4,
-        "number": 4,
-        "released": "2022-09-14T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/2/4/w780.jpg",
-        "moviedb_id": 3981020
+        "episode": 4
       },
       {
         "id": "tt15409276:2:5",
         "title": "Week 5",
+        "released": "2022-09-14",
         "season": 2,
-        "episode": 5,
-        "number": 5,
-        "released": "2022-09-14T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/2/5/w780.jpg",
-        "moviedb_id": 3981021
+        "episode": 5
       },
       {
         "id": "tt15409276:3:1",
         "title": "Week 1",
+        "released": "2023-09-06",
         "season": 3,
-        "episode": 1,
-        "number": 1,
-        "released": "2023-09-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/1/w780.jpg",
-        "moviedb_id": 5020413
+        "episode": 1
       },
       {
         "id": "tt15409276:3:2",
         "title": "Week 2",
+        "released": "2023-09-13",
         "season": 3,
-        "episode": 2,
-        "number": 2,
-        "released": "2023-09-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/2/w780.jpg",
-        "moviedb_id": 5020414
+        "episode": 2
       },
       {
         "id": "tt15409276:3:3",
         "title": "Week 3",
+        "released": "2023-09-20",
         "season": 3,
-        "episode": 3,
-        "number": 3,
-        "released": "2023-09-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/3/w780.jpg",
-        "moviedb_id": 5020416
+        "episode": 3
       },
       {
         "id": "tt15409276:3:4",
         "title": "Week 4",
+        "released": "2023-09-27",
         "season": 3,
-        "episode": 4,
-        "number": 4,
-        "released": "2023-09-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/4/w780.jpg",
-        "moviedb_id": 5020417
+        "episode": 4
       },
       {
         "id": "tt15409276:3:5",
         "title": "Week 5",
+        "released": "2023-10-04",
         "season": 3,
-        "episode": 5,
-        "number": 5,
-        "released": "2023-10-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/5/w780.jpg",
-        "moviedb_id": 5020418
+        "episode": 5
       },
       {
         "id": "tt15409276:3:6",
         "title": "Week 6",
+        "released": "2023-10-11",
         "season": 3,
-        "episode": 6,
-        "number": 6,
-        "released": "2023-10-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/6/w780.jpg",
-        "moviedb_id": 5020419
+        "episode": 6
       },
       {
         "id": "tt15409276:3:7",
         "title": "Week 7",
+        "released": "2023-10-18",
         "season": 3,
-        "episode": 7,
-        "number": 7,
-        "released": "2023-10-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/7/w780.jpg",
-        "moviedb_id": 5020421
+        "episode": 7
       },
       {
         "id": "tt15409276:3:8",
         "title": "Week 8",
+        "released": "2023-10-25",
         "season": 3,
-        "episode": 8,
-        "number": 8,
-        "released": "2023-10-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/8/w780.jpg",
-        "moviedb_id": 5020423
+        "episode": 8
       },
       {
         "id": "tt15409276:3:9",
         "title": "Week 9",
+        "released": "2023-11-01",
         "season": 3,
-        "episode": 9,
-        "number": 9,
-        "released": "2023-11-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/9/w780.jpg",
-        "moviedb_id": 5020424
+        "episode": 9
       },
       {
         "id": "tt15409276:3:10",
         "title": "Week 10",
+        "released": "2023-11-08",
         "season": 3,
-        "episode": 10,
-        "number": 10,
-        "released": "2023-11-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/10/w780.jpg",
-        "moviedb_id": 5020426
+        "episode": 10
       },
       {
         "id": "tt15409276:3:11",
         "title": "Week 11",
+        "released": "2023-11-15",
         "season": 3,
-        "episode": 11,
-        "number": 11,
-        "released": "2023-11-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/11/w780.jpg",
-        "moviedb_id": 5020427
+        "episode": 11
       },
       {
         "id": "tt15409276:3:12",
         "title": "Week 12",
+        "released": "2023-11-22",
         "season": 3,
-        "episode": 12,
-        "number": 12,
-        "released": "2023-11-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/12/w780.jpg",
-        "moviedb_id": 5020428
+        "episode": 12
       },
       {
         "id": "tt15409276:3:13",
         "title": "Week 13",
+        "released": "2023-11-29",
         "season": 3,
-        "episode": 13,
-        "number": 13,
-        "released": "2023-11-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/13/w780.jpg",
-        "moviedb_id": 5020429
+        "episode": 13
       },
       {
         "id": "tt15409276:3:14",
         "title": "Week 14",
+        "released": "2023-12-06",
         "season": 3,
-        "episode": 14,
-        "number": 14,
-        "released": "2023-12-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/14/w780.jpg",
-        "moviedb_id": 5020430
+        "episode": 14
       },
       {
         "id": "tt15409276:3:15",
         "title": "Week 15",
+        "released": "2023-12-13",
         "season": 3,
-        "episode": 15,
-        "number": 15,
-        "released": "2023-12-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/15/w780.jpg",
-        "moviedb_id": 5020431
+        "episode": 15
       },
       {
         "id": "tt15409276:3:16",
         "title": "Week 16",
+        "released": "2023-12-20",
         "season": 3,
-        "episode": 16,
-        "number": 16,
-        "released": "2023-12-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15409276/3/16/w780.jpg",
-        "moviedb_id": 5020432
+        "episode": 16
       }
     ]
   }

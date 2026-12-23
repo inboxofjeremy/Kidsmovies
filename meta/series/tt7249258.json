@@ -18,72 +18,138 @@
     "imdb": "tt7249258",
     "tmdb_id": "73919",
     "tvdb_id": "329035",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Miniseries",
+        "overview": "Follow Scott Lang as Ant-Man, dealing with everything from super villains to miniature alien invasions (and occasionally helping Cassie with her homework). Along with The Wasp and Hank Pym, Ant-Man protects the world one inch at a time.",
+        "air_date": "2017-06-10",
+        "episode_count": 6,
+        "poster_path": "/6msLuFmP5MjyDW6x8vXHnFM86li.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1366582,
+        "name": "Science Fair",
+        "overview": "",
+        "air_date": "2017-06-10",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 2,
+        "still_path": "/oFnYNGqQhVCiFZai6kOFAXIFORm.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 1366585,
+        "name": "Alien Invasion",
+        "overview": "",
+        "air_date": "2017-06-10",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 2,
+        "still_path": "/gajzrFdup6QPON9E5ODtEc41o36.jpg",
+        "vote_average": 4.5
+      },
+      {
+        "id": 1366586,
+        "name": "Soup Time",
+        "overview": "",
+        "air_date": "2017-06-10",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 2,
+        "still_path": "/zZcf0uVSl9PbxCktPdeil0E7HpW.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 1366587,
+        "name": "Exterminator",
+        "overview": "",
+        "air_date": "2017-06-11",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 2,
+        "still_path": "/6NIwDLUVjxmu2rv0Aqehl8Q3POg.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 1366588,
+        "name": "Proton Cube",
+        "overview": "",
+        "air_date": "2017-06-11",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 2,
+        "still_path": "/847yErYB0wsAXoZ0iIRePad8nOU.jpg",
+        "vote_average": 5.5
+      },
+      {
+        "id": 1366589,
+        "name": "Not a Date",
+        "overview": "",
+        "air_date": "2017-06-11",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 2,
+        "still_path": "/yuySgs7WsGObJmamXlNqsfOIgZR.jpg",
+        "vote_average": 5.5
+      }
+    ],
     "videos": [
       {
         "id": "tt7249258:1:1",
         "title": "Science Fair",
+        "released": "2017-06-10",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2017-06-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt7249258/1/1/w780.jpg",
-        "moviedb_id": 1366582
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oFnYNGqQhVCiFZai6kOFAXIFORm.jpg",
+        "runtime": 2
       },
       {
         "id": "tt7249258:1:2",
         "title": "Alien Invasion",
+        "released": "2017-06-10",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2017-06-10T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt7249258/1/2/w780.jpg",
-        "moviedb_id": 1366585
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gajzrFdup6QPON9E5ODtEc41o36.jpg",
+        "runtime": 2
       },
       {
         "id": "tt7249258:1:3",
         "title": "Soup Time",
+        "released": "2017-06-10",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2017-06-10T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt7249258/1/3/w780.jpg",
-        "moviedb_id": 1366586
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zZcf0uVSl9PbxCktPdeil0E7HpW.jpg",
+        "runtime": 2
       },
       {
         "id": "tt7249258:1:4",
         "title": "Exterminator",
+        "released": "2017-06-11",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2017-06-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt7249258/1/4/w780.jpg",
-        "moviedb_id": 1366587
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6NIwDLUVjxmu2rv0Aqehl8Q3POg.jpg",
+        "runtime": 2
       },
       {
         "id": "tt7249258:1:5",
         "title": "Proton Cube",
+        "released": "2017-06-11",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2017-06-11T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt7249258/1/5/w780.jpg",
-        "moviedb_id": 1366588
+        "thumbnail": "https://image.tmdb.org/t/p/w500/847yErYB0wsAXoZ0iIRePad8nOU.jpg",
+        "runtime": 2
       },
       {
         "id": "tt7249258:1:6",
         "title": "Not a Date",
+        "released": "2017-06-11",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2017-06-11T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt7249258/1/6/w780.jpg",
-        "moviedb_id": 1366589
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yuySgs7WsGObJmamXlNqsfOIgZR.jpg",
+        "runtime": 2
       }
     ]
   }

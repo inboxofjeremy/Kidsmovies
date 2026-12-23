@@ -18,435 +18,827 @@
     "imdb": "tt9165434",
     "tmdb_id": "105034",
     "tvdb_id": "384116",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-06-19",
+        "episode_count": 12,
+        "poster_path": "/5wTSMaDMmMu8PAC0PKv4uf4PLlq.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2021-06-15",
+        "episode_count": 27,
+        "poster_path": "/5wTSMaDMmMu8PAC0PKv4uf4PLlq.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2314001,
+        "name": "Mary Mary Had a Little Lamb",
+        "overview": "A little lamb has been following Mary Mary around, but she needs some alone time!",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/rmDfsMBqWa6q2yrpVF3oWCUNiUS.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2314004,
+        "name": "Cosmo's Moon Jump",
+        "overview": "Cosmo the cow dreams of jumping over the moon — just like his mom.",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/jF1bxqINwltoYtDCo6jRQ5B4GLa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2314006,
+        "name": "The Trouble with Humpty",
+        "overview": "Humpty Dumpty wants to play with Daisy and Cole, but his worried Mumpty doesn't want him to get hurt.",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/dsGilKYPSBgA3CJTYtuEUuBgSTj.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 2314007,
+        "name": "Cheer Up, Twinkle Star",
+        "overview": "The friends fly to space to find a special star.",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/rHj8tjc0Mr0iA55ACYAUv2vjBiz.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 2314008,
+        "name": "The Snorey Roary Rain Monster",
+        "overview": "Rainy-day boredom leads Cole and Daisy to a \"monster\" who's not as scary as he sounds.",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/6JNSEDI9Zf7xmAzuP1L7g7Oysi6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2314009,
+        "name": "The Bunnies' Shoe House",
+        "overview": "The friends help a bunny and her babies look for a new home.",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/dYVEh2tyx6YEDmDWc4FYAHGL4ag.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2314010,
+        "name": "Super Kitten and Power Pupster",
+        "overview": "Two helpful heroes step in to find Baa Baa Black Sheep's wool.",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2314011,
+        "name": "What's the Time, Hickory?",
+        "overview": "Something's off in Rhyme Time Town when day suddenly turns into night!",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2314012,
+        "name": "Ms. MacDonald's Farmers",
+        "overview": "Ms. MacDonald asks Daisy and Cole to keep an eye on her farm ... but nothing goes as planned!",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2314013,
+        "name": "Jaime's Bridge Has Fallen Down",
+        "overview": "The friends work together to rebuild a broken bridge.",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2314014,
+        "name": "Race Car Relay",
+        "overview": "Jack and Jill can't get their water down the hill without tumbling down after it!",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 2314015,
+        "name": "Mary Mary's Contrary Tea Party",
+        "overview": "While playing pirates, Daisy and Cole search for tea party treasures.",
+        "air_date": "2020-06-19",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 9
+      },
+      {
+        "id": 3050344,
+        "name": "Sneezy Train",
+        "overview": "The whole town is decorated with pretty rings of roses, but Jaime can't stop sneezing.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/kE90DkaWn7sG5HPt0VQvNRgi0Mz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050345,
+        "name": "Round the Mulberry Bush",
+        "overview": "Daisy and Cole search for mulberries to make a special treat.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/q9GEb1461I46QuYaQAwwKVegyLT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050346,
+        "name": "The Missing Watering Can",
+        "overview": "Mary Mary's watering can goes missing, so Daisy and Cole try to solve the mystery.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/oG0EWZ5EJ98jGNcbV7ZbLvlw5t3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050349,
+        "name": "Daisy's Daisy",
+        "overview": "While playing doctor, the friends find a flower that needs care.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": "/xVUg3SKLRR5kNsbNI8jwYIVb4EI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050352,
+        "name": "Wizarding Weather",
+        "overview": "Daisy and Cole cast a spell to control a rain cloud.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/fa5IT2jeRVAtdBSMKAKmCX9CBuR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050354,
+        "name": "Hayley the Comet",
+        "overview": "The Cow Who Jumps Over the Moon can't do her thing because all the stars have moved.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/iFuQJv5YMN4mlyjEguNiNAsmano.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050356,
+        "name": "Princess Portia's Birthday Party",
+        "overview": "Daisy, Cole, Humpty and his Mumpty visit the Rhyme Time Town Castle for the first time and help prepare the perfect birthday party for the princess.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/vQ1jwKFyA8TxZq3O8AuQ0O59qhP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050357,
+        "name": "Hush-A-Bye Dragon",
+        "overview": "A baby dragon can't stop crying, so Daisy and Cole take care of the cute creature while Mary Mary and Humpty search for his parents.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": "/41xvlTPfBHMT2rYCjHDR17fRO0G.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050358,
+        "name": "Cat King Cole",
+        "overview": "Baa Baa Black Sheep tries to take over rock band practice.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": "/7rYxd0Y4Zc4b2tQEkAkFOJnrtCA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050359,
+        "name": "Hickory Helpers' Camping Trip",
+        "overview": "Humpty goes on his first overnight camping trip with the rest of the Hickory Helpers.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": "/dxCEucYXEglI7bORw02y7IrTL2n.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050360,
+        "name": "The Rainbow Treasure",
+        "overview": "Humpty, Daisy and Cole hunt for treasure at the end of the rainbow.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": "/6LV9RTtpPSbr3IS5OhVdwIKfrbo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050361,
+        "name": "The Wizards' Key",
+        "overview": "Hickory’s fast asleep, and the one thing that will wake him up? Wizard magic.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": "/i6cl9chh6XszULNDTBUNjxUi5Nn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050362,
+        "name": "Lions vs. Unicorns",
+        "overview": "Everyone gets competitive during a contest to find out the best knights in town.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": "/6BnqASgV4f8lgqSfikqT4ruYNuk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050363,
+        "name": "Four and Twenty Blackbirds",
+        "overview": "Daisy and Cole call for a rescue mission when their kite flies away.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 24,
+        "still_path": "/wadeCIMmeXaNZCixMmHKZjcPgJ8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050364,
+        "name": "Dinosaurs on the Farm",
+        "overview": "The friends dress up as their favorite dinosaurs, clomping and roaring around town.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 24,
+        "still_path": "/2t3FMBG4soNg2bAcRfxBRWiOtar.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3050365,
+        "name": "Mary Mary's Hungry Friend",
+        "overview": "Daisy and Cole look for a new home for a hungry caterpillar.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3050366,
+        "name": "Let's Build a Scarecrow",
+        "overview": "Ms. Mac needs a scarecrow, so Daisy and Cole figure out how to build one.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3050367,
+        "name": "Super Egg",
+        "overview": "Humpty has a hard time getting down from the highest tree in town.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3050368,
+        "name": "Search and Rescue Training Day",
+        "overview": "The friends complete practice missions while looking for any opportunity to help.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3050369,
+        "name": "Lady Ladle's Circus",
+        "overview": "Lady Ladle brings jugglers, acrobats and a trapeze to town!",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3050370,
+        "name": "Three Kind Mice",
+        "overview": "Who cleaned up Ms. Mac's barn and put up all the twinkly lights? Maybe a tiny trio.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3050371,
+        "name": "Speedy Delivery",
+        "overview": "Mother Goose needs to deliver a gift for Jack and Jill.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3050372,
+        "name": "Rub-A-Dub Pirates",
+        "overview": "Yo-ho-ho and off they go on a pirate adventure — aboard a speedy bathtub!",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3050373,
+        "name": "New Best Friends",
+        "overview": "The sled dog racing team howls a tune while speeding through the snow.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3050374,
+        "name": "Sandcastles",
+        "overview": "Everyone puts on their construction hats for Itsy Bitsy Spider's sandcastle competition.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3050375,
+        "name": "Bo Peep's Sheep",
+        "overview": "Daisy and Cole play detective to find Bo Peep’s lost sheep.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3050376,
+        "name": "Indigo the Unicorn",
+        "overview": "Everyone at the castle is excited to meet a real unicorn! But before the party can start, the enchanted creature must practice his magic some more.",
+        "air_date": "2021-06-15",
+        "season_number": 2,
+        "episode_number": 27,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt9165434:1:1",
         "title": "Mary Mary Had a Little Lamb",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-06-19T00:00:00.000Z",
         "overview": "A little lamb has been following Mary Mary around, but she needs some alone time!",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/1/w780.jpg",
-        "moviedb_id": 2314001
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rmDfsMBqWa6q2yrpVF3oWCUNiUS.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:1:2",
         "title": "Cosmo's Moon Jump",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-06-19T00:00:01.000Z",
         "overview": "Cosmo the cow dreams of jumping over the moon — just like his mom.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/2/w780.jpg",
-        "moviedb_id": 2314004
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jF1bxqINwltoYtDCo6jRQ5B4GLa.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:1:3",
         "title": "The Trouble with Humpty",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-06-19T00:00:02.000Z",
         "overview": "Humpty Dumpty wants to play with Daisy and Cole, but his worried Mumpty doesn't want him to get hurt.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/3/w780.jpg",
-        "moviedb_id": 2314006
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dsGilKYPSBgA3CJTYtuEUuBgSTj.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:1:4",
         "title": "Cheer Up, Twinkle Star",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-06-19T00:00:03.000Z",
         "overview": "The friends fly to space to find a special star.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/4/w780.jpg",
-        "moviedb_id": 2314007
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rHj8tjc0Mr0iA55ACYAUv2vjBiz.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:1:5",
         "title": "The Snorey Roary Rain Monster",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-06-19T00:00:04.000Z",
         "overview": "Rainy-day boredom leads Cole and Daisy to a \"monster\" who's not as scary as he sounds.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/5/w780.jpg",
-        "moviedb_id": 2314008
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6JNSEDI9Zf7xmAzuP1L7g7Oysi6.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:1:6",
         "title": "The Bunnies' Shoe House",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-06-19T00:00:05.000Z",
         "overview": "The friends help a bunny and her babies look for a new home.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/6/w780.jpg",
-        "moviedb_id": 2314009
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dYVEh2tyx6YEDmDWc4FYAHGL4ag.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:1:7",
         "title": "Super Kitten and Power Pupster",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-06-19T00:00:06.000Z",
         "overview": "Two helpful heroes step in to find Baa Baa Black Sheep's wool.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/7/w780.jpg",
-        "moviedb_id": 2314010
+        "runtime": 24
       },
       {
         "id": "tt9165434:1:8",
         "title": "What's the Time, Hickory?",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-06-19T00:00:07.000Z",
         "overview": "Something's off in Rhyme Time Town when day suddenly turns into night!",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/8/w780.jpg",
-        "moviedb_id": 2314011
+        "runtime": 24
       },
       {
         "id": "tt9165434:1:9",
         "title": "Ms. MacDonald's Farmers",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2020-06-19T00:00:08.000Z",
         "overview": "Ms. MacDonald asks Daisy and Cole to keep an eye on her farm ... but nothing goes as planned!",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/9/w780.jpg",
-        "moviedb_id": 2314012
+        "runtime": 24
       },
       {
         "id": "tt9165434:1:10",
         "title": "Jaime's Bridge Has Fallen Down",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2020-06-19T00:00:09.000Z",
         "overview": "The friends work together to rebuild a broken bridge.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/10/w780.jpg",
-        "moviedb_id": 2314013
+        "runtime": 24
       },
       {
         "id": "tt9165434:1:11",
         "title": "Race Car Relay",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2020-06-19T00:00:10.000Z",
         "overview": "Jack and Jill can't get their water down the hill without tumbling down after it!",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/11/w780.jpg",
-        "moviedb_id": 2314014
+        "runtime": 24
       },
       {
         "id": "tt9165434:1:12",
         "title": "Mary Mary's Contrary Tea Party",
+        "released": "2020-06-19",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2020-06-19T00:00:11.000Z",
         "overview": "While playing pirates, Daisy and Cole search for tea party treasures.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/1/12/w780.jpg",
-        "moviedb_id": 2314015
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:1",
         "title": "Sneezy Train",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2021-06-15T00:00:00.000Z",
         "overview": "The whole town is decorated with pretty rings of roses, but Jaime can't stop sneezing.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/1/w780.jpg",
-        "moviedb_id": 3050344
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kE90DkaWn7sG5HPt0VQvNRgi0Mz.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:2",
         "title": "Round the Mulberry Bush",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2021-06-15T00:00:01.000Z",
         "overview": "Daisy and Cole search for mulberries to make a special treat.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/2/w780.jpg",
-        "moviedb_id": 3050345
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q9GEb1461I46QuYaQAwwKVegyLT.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:3",
         "title": "The Missing Watering Can",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2021-06-15T00:00:02.000Z",
         "overview": "Mary Mary's watering can goes missing, so Daisy and Cole try to solve the mystery.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/3/w780.jpg",
-        "moviedb_id": 3050346
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oG0EWZ5EJ98jGNcbV7ZbLvlw5t3.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:4",
         "title": "Daisy's Daisy",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2021-06-15T00:00:03.000Z",
         "overview": "While playing doctor, the friends find a flower that needs care.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/4/w780.jpg",
-        "moviedb_id": 3050349
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xVUg3SKLRR5kNsbNI8jwYIVb4EI.jpg",
+        "runtime": 25
       },
       {
         "id": "tt9165434:2:5",
         "title": "Wizarding Weather",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2021-06-15T00:00:04.000Z",
         "overview": "Daisy and Cole cast a spell to control a rain cloud.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/5/w780.jpg",
-        "moviedb_id": 3050352
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fa5IT2jeRVAtdBSMKAKmCX9CBuR.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:6",
         "title": "Hayley the Comet",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2021-06-15T00:00:05.000Z",
         "overview": "The Cow Who Jumps Over the Moon can't do her thing because all the stars have moved.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/6/w780.jpg",
-        "moviedb_id": 3050354
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iFuQJv5YMN4mlyjEguNiNAsmano.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:7",
         "title": "Princess Portia's Birthday Party",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2021-06-15T00:00:06.000Z",
         "overview": "Daisy, Cole, Humpty and his Mumpty visit the Rhyme Time Town Castle for the first time and help prepare the perfect birthday party for the princess.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/7/w780.jpg",
-        "moviedb_id": 3050356
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vQ1jwKFyA8TxZq3O8AuQ0O59qhP.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:8",
         "title": "Hush-A-Bye Dragon",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2021-06-15T00:00:07.000Z",
         "overview": "A baby dragon can't stop crying, so Daisy and Cole take care of the cute creature while Mary Mary and Humpty search for his parents.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/8/w780.jpg",
-        "moviedb_id": 3050357
+        "thumbnail": "https://image.tmdb.org/t/p/w500/41xvlTPfBHMT2rYCjHDR17fRO0G.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:9",
         "title": "Cat King Cole",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2021-06-15T00:00:08.000Z",
         "overview": "Baa Baa Black Sheep tries to take over rock band practice.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/9/w780.jpg",
-        "moviedb_id": 3050358
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7rYxd0Y4Zc4b2tQEkAkFOJnrtCA.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:10",
         "title": "Hickory Helpers' Camping Trip",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2021-06-15T00:00:09.000Z",
         "overview": "Humpty goes on his first overnight camping trip with the rest of the Hickory Helpers.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/10/w780.jpg",
-        "moviedb_id": 3050359
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dxCEucYXEglI7bORw02y7IrTL2n.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:11",
         "title": "The Rainbow Treasure",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2021-06-15T00:00:10.000Z",
         "overview": "Humpty, Daisy and Cole hunt for treasure at the end of the rainbow.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/11/w780.jpg",
-        "moviedb_id": 3050360
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6LV9RTtpPSbr3IS5OhVdwIKfrbo.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:12",
         "title": "The Wizards' Key",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2021-06-15T00:00:11.000Z",
         "overview": "Hickory’s fast asleep, and the one thing that will wake him up? Wizard magic.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/12/w780.jpg",
-        "moviedb_id": 3050361
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i6cl9chh6XszULNDTBUNjxUi5Nn.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:13",
         "title": "Lions vs. Unicorns",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2021-06-15T00:00:12.000Z",
         "overview": "Everyone gets competitive during a contest to find out the best knights in town.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/13/w780.jpg",
-        "moviedb_id": 3050362
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6BnqASgV4f8lgqSfikqT4ruYNuk.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:14",
         "title": "Four and Twenty Blackbirds",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2021-06-15T00:00:13.000Z",
         "overview": "Daisy and Cole call for a rescue mission when their kite flies away.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/14/w780.jpg",
-        "moviedb_id": 3050363
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wadeCIMmeXaNZCixMmHKZjcPgJ8.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:15",
         "title": "Dinosaurs on the Farm",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2021-06-15T00:00:14.000Z",
         "overview": "The friends dress up as their favorite dinosaurs, clomping and roaring around town.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/15/w780.jpg",
-        "moviedb_id": 3050364
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2t3FMBG4soNg2bAcRfxBRWiOtar.jpg",
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:16",
         "title": "Mary Mary's Hungry Friend",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2021-06-15T00:00:15.000Z",
         "overview": "Daisy and Cole look for a new home for a hungry caterpillar.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/16/w780.jpg",
-        "moviedb_id": 3050365
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:17",
         "title": "Let's Build a Scarecrow",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2021-06-15T00:00:16.000Z",
         "overview": "Ms. Mac needs a scarecrow, so Daisy and Cole figure out how to build one.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/17/w780.jpg",
-        "moviedb_id": 3050366
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:18",
         "title": "Super Egg",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2021-06-15T00:00:17.000Z",
         "overview": "Humpty has a hard time getting down from the highest tree in town.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/18/w780.jpg",
-        "moviedb_id": 3050367
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:19",
         "title": "Search and Rescue Training Day",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2021-06-15T00:00:18.000Z",
         "overview": "The friends complete practice missions while looking for any opportunity to help.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/19/w780.jpg",
-        "moviedb_id": 3050368
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:20",
         "title": "Lady Ladle's Circus",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2021-06-15T00:00:19.000Z",
         "overview": "Lady Ladle brings jugglers, acrobats and a trapeze to town!",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/20/w780.jpg",
-        "moviedb_id": 3050369
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:21",
         "title": "Three Kind Mice",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2021-06-15T00:00:20.000Z",
         "overview": "Who cleaned up Ms. Mac's barn and put up all the twinkly lights? Maybe a tiny trio.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/21/w780.jpg",
-        "moviedb_id": 3050370
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:22",
         "title": "Speedy Delivery",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2021-06-15T00:00:21.000Z",
         "overview": "Mother Goose needs to deliver a gift for Jack and Jill.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/22/w780.jpg",
-        "moviedb_id": 3050371
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:23",
         "title": "Rub-A-Dub Pirates",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2021-06-15T00:00:22.000Z",
         "overview": "Yo-ho-ho and off they go on a pirate adventure — aboard a speedy bathtub!",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/23/w780.jpg",
-        "moviedb_id": 3050372
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:24",
         "title": "New Best Friends",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2021-06-15T00:00:23.000Z",
         "overview": "The sled dog racing team howls a tune while speeding through the snow.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/24/w780.jpg",
-        "moviedb_id": 3050373
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:25",
         "title": "Sandcastles",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2021-06-15T00:00:24.000Z",
         "overview": "Everyone puts on their construction hats for Itsy Bitsy Spider's sandcastle competition.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/25/w780.jpg",
-        "moviedb_id": 3050374
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:26",
         "title": "Bo Peep's Sheep",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2021-06-15T00:00:25.000Z",
         "overview": "Daisy and Cole play detective to find Bo Peep’s lost sheep.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/26/w780.jpg",
-        "moviedb_id": 3050375
+        "runtime": 24
       },
       {
         "id": "tt9165434:2:27",
         "title": "Indigo the Unicorn",
+        "released": "2021-06-15",
         "season": 2,
         "episode": 27,
-        "number": 27,
-        "released": "2021-06-15T00:00:26.000Z",
         "overview": "Everyone at the castle is excited to meet a real unicorn! But before the party can start, the enchanted creature must practice his magic some more.",
-        "thumbnail": "https://episodes.metahub.space/tt9165434/2/27/w780.jpg",
-        "moviedb_id": 3050376
+        "runtime": 24
       }
     ]
   }

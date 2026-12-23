@@ -17,292 +17,469 @@
     "imdb": "tt0202207",
     "tmdb_id": "9798",
     "tvdb_id": "261083",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1991-09-15",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 13,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 411053,
+        "name": "Wild Boar of Sherwood",
+        "overview": "",
+        "air_date": "1991-09-15",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411054,
+        "name": "The Viking Treasure",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411055,
+        "name": "Duel of Thieves",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411056,
+        "name": "Hagalah's Day in Court",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411057,
+        "name": "The Black Bog of Sherwood",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411058,
+        "name": "The King of the Outlaws",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411059,
+        "name": "The Prince who was Late for Dinner",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411060,
+        "name": "Smuggler's Cove",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411061,
+        "name": "The Band Takes the Cake",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411062,
+        "name": "Good News, Bad News",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411063,
+        "name": "Fowl Play",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411064,
+        "name": "The Return of Jesse Strongbow",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411065,
+        "name": "The Knights Armor",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411066,
+        "name": "Sherwood Stakes",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411067,
+        "name": "You're Gonna Be a Star",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411068,
+        "name": "The Black Viper",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411069,
+        "name": "The Magic Carpet",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411070,
+        "name": "Jest in Time",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411071,
+        "name": "Message from a Distant Land",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411072,
+        "name": "The Spanish Prince",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411073,
+        "name": "The Babe in the Woods",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411074,
+        "name": "The Underhills",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411075,
+        "name": "The Shrouded Man",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411076,
+        "name": "The Phantom Horse",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411077,
+        "name": "Merry No More",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 411078,
+        "name": "For Love or Money",
+        "overview": "",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0202207:1:1",
         "title": "Wild Boar of Sherwood",
+        "released": "1991-09-15",
         "season": 1,
-        "episode": 1,
-        "number": 1,
-        "released": "1991-09-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/1/w780.jpg",
-        "moviedb_id": 411053
+        "episode": 1
       },
       {
         "id": "tt0202207:1:2",
         "title": "The Viking Treasure",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "1991-09-15T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/2/w780.jpg",
-        "moviedb_id": 411054
+        "episode": 2
       },
       {
         "id": "tt0202207:1:3",
         "title": "Duel of Thieves",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "1991-09-15T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/3/w780.jpg",
-        "moviedb_id": 411055
+        "episode": 3
       },
       {
         "id": "tt0202207:1:4",
         "title": "Hagalah's Day in Court",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "1991-09-15T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/4/w780.jpg",
-        "moviedb_id": 411056
+        "episode": 4
       },
       {
         "id": "tt0202207:1:5",
         "title": "The Black Bog of Sherwood",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "1991-09-15T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/5/w780.jpg",
-        "moviedb_id": 411057
+        "episode": 5
       },
       {
         "id": "tt0202207:1:6",
         "title": "The King of the Outlaws",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "1991-09-15T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/6/w780.jpg",
-        "moviedb_id": 411058
+        "episode": 6
       },
       {
         "id": "tt0202207:1:7",
         "title": "The Prince who was Late for Dinner",
         "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "1991-09-15T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/7/w780.jpg",
-        "moviedb_id": 411059
+        "episode": 7
       },
       {
         "id": "tt0202207:1:8",
         "title": "Smuggler's Cove",
         "season": 1,
-        "episode": 8,
-        "number": 8,
-        "released": "1991-09-15T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/8/w780.jpg",
-        "moviedb_id": 411060
+        "episode": 8
       },
       {
         "id": "tt0202207:1:9",
         "title": "The Band Takes the Cake",
         "season": 1,
-        "episode": 9,
-        "number": 9,
-        "released": "1991-09-15T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/9/w780.jpg",
-        "moviedb_id": 411061
+        "episode": 9
       },
       {
         "id": "tt0202207:1:10",
         "title": "Good News, Bad News",
         "season": 1,
-        "episode": 10,
-        "number": 10,
-        "released": "1991-09-15T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/10/w780.jpg",
-        "moviedb_id": 411062
+        "episode": 10
       },
       {
         "id": "tt0202207:1:11",
         "title": "Fowl Play",
         "season": 1,
-        "episode": 11,
-        "number": 11,
-        "released": "1991-09-15T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/11/w780.jpg",
-        "moviedb_id": 411063
+        "episode": 11
       },
       {
         "id": "tt0202207:1:12",
         "title": "The Return of Jesse Strongbow",
         "season": 1,
-        "episode": 12,
-        "number": 12,
-        "released": "1991-09-15T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/12/w780.jpg",
-        "moviedb_id": 411064
+        "episode": 12
       },
       {
         "id": "tt0202207:1:13",
         "title": "The Knights Armor",
         "season": 1,
-        "episode": 13,
-        "number": 13,
-        "released": "1991-09-15T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/1/13/w780.jpg",
-        "moviedb_id": 411065
+        "episode": 13
       },
       {
         "id": "tt0202207:2:1",
         "title": "Sherwood Stakes",
         "season": 2,
-        "episode": 1,
-        "number": 1,
-        "released": "1991-09-15T00:00:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/1/w780.jpg",
-        "moviedb_id": 411066
+        "episode": 1
       },
       {
         "id": "tt0202207:2:2",
         "title": "You're Gonna Be a Star",
         "season": 2,
-        "episode": 2,
-        "number": 2,
-        "released": "1991-09-15T00:00:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/2/w780.jpg",
-        "moviedb_id": 411067
+        "episode": 2
       },
       {
         "id": "tt0202207:2:3",
         "title": "The Black Viper",
         "season": 2,
-        "episode": 3,
-        "number": 3,
-        "released": "1991-09-15T00:00:15.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/3/w780.jpg",
-        "moviedb_id": 411068
+        "episode": 3
       },
       {
         "id": "tt0202207:2:4",
         "title": "The Magic Carpet",
         "season": 2,
-        "episode": 4,
-        "number": 4,
-        "released": "1991-09-15T00:00:16.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/4/w780.jpg",
-        "moviedb_id": 411069
+        "episode": 4
       },
       {
         "id": "tt0202207:2:5",
         "title": "Jest in Time",
         "season": 2,
-        "episode": 5,
-        "number": 5,
-        "released": "1991-09-15T00:00:17.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/5/w780.jpg",
-        "moviedb_id": 411070
+        "episode": 5
       },
       {
         "id": "tt0202207:2:6",
         "title": "Message from a Distant Land",
         "season": 2,
-        "episode": 6,
-        "number": 6,
-        "released": "1991-09-15T00:00:18.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/6/w780.jpg",
-        "moviedb_id": 411071
+        "episode": 6
       },
       {
         "id": "tt0202207:2:7",
         "title": "The Spanish Prince",
         "season": 2,
-        "episode": 7,
-        "number": 7,
-        "released": "1991-09-15T00:00:19.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/7/w780.jpg",
-        "moviedb_id": 411072
+        "episode": 7
       },
       {
         "id": "tt0202207:2:8",
         "title": "The Babe in the Woods",
         "season": 2,
-        "episode": 8,
-        "number": 8,
-        "released": "1991-09-15T00:00:20.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/8/w780.jpg",
-        "moviedb_id": 411073
+        "episode": 8
       },
       {
         "id": "tt0202207:2:9",
         "title": "The Underhills",
         "season": 2,
-        "episode": 9,
-        "number": 9,
-        "released": "1991-09-15T00:00:21.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/9/w780.jpg",
-        "moviedb_id": 411074
+        "episode": 9
       },
       {
         "id": "tt0202207:2:10",
         "title": "The Shrouded Man",
         "season": 2,
-        "episode": 10,
-        "number": 10,
-        "released": "1991-09-15T00:00:22.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/10/w780.jpg",
-        "moviedb_id": 411075
+        "episode": 10
       },
       {
         "id": "tt0202207:2:11",
         "title": "The Phantom Horse",
         "season": 2,
-        "episode": 11,
-        "number": 11,
-        "released": "1991-09-15T00:00:23.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/11/w780.jpg",
-        "moviedb_id": 411076
+        "episode": 11
       },
       {
         "id": "tt0202207:2:12",
         "title": "Merry No More",
         "season": 2,
-        "episode": 12,
-        "number": 12,
-        "released": "1991-09-15T00:00:24.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/12/w780.jpg",
-        "moviedb_id": 411077
+        "episode": 12
       },
       {
         "id": "tt0202207:2:13",
         "title": "For Love or Money",
         "season": 2,
-        "episode": 13,
-        "number": 13,
-        "released": "1991-09-15T00:00:25.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0202207/2/13/w780.jpg",
-        "moviedb_id": 411078
+        "episode": 13
       }
     ]
   }

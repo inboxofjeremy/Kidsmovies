@@ -17,578 +17,1040 @@
     "imdb": "tt0364890",
     "tmdb_id": "13399",
     "tvdb_id": "77188",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2000-09-08",
+        "episode_count": 26,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2001-11-03",
+        "episode_count": 26,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 498174,
+        "name": "Timothy Goes To School",
+        "overview": "It's Timothy's first day of School, but one of Timothy's new classmates, Claude, questions him on his clothing choices.",
+        "air_date": "2000-09-08",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498173,
+        "name": "Yoko",
+        "overview": "Yoko feels like an outcast when she is teased about her Japanese lunches. Mrs. Jenkins decides to sort this out by holding an \"International Food Day\".",
+        "air_date": "2000-09-15",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498176,
+        "name": "On the Fritz",
+        "overview": "Fritz makes a big mess and blames all of it on \"the mess fairy\". However, once the Franks find out about it, Fritz must own up.",
+        "air_date": "2000-10-06",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498175,
+        "name": "The Great Obstacle Course",
+        "overview": "The children at Hilltop School run a Sports Day, but Claude and Grace are the only ones who care about winning.",
+        "air_date": "2000-09-22",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498178,
+        "name": "Small Change",
+        "overview": "Nora is reluctant to change her room or any change for that matter.",
+        "air_date": "2000-10-13",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498183,
+        "name": "Shy Charles",
+        "overview": "Charles' shy nature proves to be problematic at times, but when he ends up in a problem that he needs to solve on his own, it's Charles to the rescue!",
+        "air_date": "2000-09-29",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498181,
+        "name": "Don't Lose It Lilly",
+        "overview": "The children respectfully show Lilly how she can remember everything.",
+        "air_date": "2000-10-20",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498180,
+        "name": "Frankless Frank",
+        "overview": "Frank #1 has a fever and has to stay at home, and Frank #2 feels lonely.",
+        "air_date": "2000-10-21",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498184,
+        "name": "Paint by Numbers",
+        "overview": "Doris likes to paint abstract art, but the only person that she knows who appreciates it is Charles.",
+        "air_date": "2000-10-28",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498182,
+        "name": "The Sleepover",
+        "overview": "After hearing that the mischievous Frank twins are coming over for a sleepover, Timothy hides his favorite stuffed toy penguin as he thinks that the Franks will make fun of him.",
+        "air_date": "2000-10-28",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498179,
+        "name": "The Music Tree",
+        "overview": "When Mrs. Jenkins plans to construct a Music Tree and plans a spring symphony with Yoko as the lead cast, Yoko gets stage fright.",
+        "air_date": "2000-11-04",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498177,
+        "name": "Team Project",
+        "overview": "It's Team Project day at Hilltop School, and Timothy partners himself with Claude, but Claude refuses to let him to do any of the work.",
+        "air_date": "2000-10-29",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498162,
+        "name": "Cherry Blossom",
+        "overview": "Yoko grows a Japanese Sakura plant, but soon starts to grow impatient. She learns that patience can make things grow faster than you think.",
+        "air_date": "2000-11-11",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984259,
+        "name": "Talent Show",
+        "overview": "When Mrs. Jenkins holds a Talent Show, Grace is excited to perform her dances. However, after revealing that she has sprained her ankle, she is distraught about not performing. However, she realizes that her replacement role as director ends up being the most important role of them all.",
+        "air_date": "2000-11-11",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984260,
+        "name": "Scary Monsters",
+        "overview": "Nora is scared of Dinosaurs, which proves to be problematic when the class go on a field trip to the museum to see the dinosaurs.",
+        "air_date": "2000-11-18",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984261,
+        "name": "Lifesaver Lilly",
+        "overview": "Hilltop School borrows the library's Goldfish while it is closed. Lilly wants to look after the fish, but her classmates are skeptical about her remembering to look after it. However, when a snowstorm closes the school and freezes the water supply, Lilly comes to the rescue.",
+        "air_date": "2000-11-18",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984262,
+        "name": "Red Thunder",
+        "overview": "Timothy uses his new Red Thunder in a School Safety Day, but after experiencing Doris' brothers doing BMX skills afterwards, he learns why safety is important.",
+        "air_date": "2000-11-25",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984263,
+        "name": "Putting It All Together",
+        "overview": "The children have to put together a jigsaw puzzle for a picnic in an hour, can they complete it in time?",
+        "air_date": "2000-11-25",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984264,
+        "name": "The Big Snowfall",
+        "overview": "Doris unsuccessfully tries to show responsibility while looking after Lilly on her first snowfall.",
+        "air_date": "2000-12-02",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984265,
+        "name": "Forever Friends",
+        "overview": "Timothy's friendship with Yoko becomes strained as Yoko has to practice her ballet recital with Grace.",
+        "air_date": "2000-12-02",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984266,
+        "name": "Taking the Plunge",
+        "overview": "It's the summer, and Claude is finding excuses not to swim. When Timothy finds out he can not swim, he takes it upon himself to teach Claude how to.",
+        "air_date": "2000-12-09",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984267,
+        "name": "Timothy's Way",
+        "overview": "Timothy cannot think of anything to teach the children at school. Can his marble games help?",
+        "air_date": "2000-12-09",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984268,
+        "name": "The Treefort and the Sandcastle",
+        "overview": "The children at school split themselves into a boys-only Treefort club and a girls-only sandcastle club. However, they soon get bored.",
+        "air_date": "2000-12-16",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984269,
+        "name": "Get Well Soon",
+        "overview": "When Mrs. Jenkins has an injury, Miss Appleberry fills in as their substitute teacher. While everyone makes a get well soon card, Fritz is making something different with bugs, leftovers and worms. What unusual thing is he making?",
+        "air_date": "2000-12-16",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984270,
+        "name": "In the Spotlight",
+        "overview": "It's Charles' turn In the Spotlight, but his shy nature proves problematic, and he needs Timothy's help.",
+        "air_date": "2000-12-23",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984271,
+        "name": "Fritz on the Move",
+        "overview": "When Timothy finds out that Fritz is moving away, he is very upset. Mrs. Jenkins shows him many ways to make him feel better and see Fritz again.",
+        "air_date": "2000-12-23",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498159,
+        "name": "Many Happy Returns",
+        "overview": "The students at Hiltop School remember the times they spent with Fritz, while Timothy finds out that Fritz has an even bigger surprise for him.",
+        "air_date": "2001-11-03",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498163,
+        "name": "You're Invited",
+        "overview": "Everybody gets an invitation to Lilly's spring party except Doris. Thinking she is left out, Doris tries to be friendly to Lilly, but her attempts prove to be problematic.",
+        "air_date": "2001-11-03",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498160,
+        "name": "The Greatest",
+        "overview": "Because he found Nora's pet iguana, Timothy is forced to help all the children.",
+        "air_date": "2001-11-10",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498165,
+        "name": "Rocky Friendship",
+        "overview": "When Charles and Fritz argue over a rare red rock, Timothy has to decide who should have it.",
+        "air_date": "2001-11-10",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498164,
+        "name": "Two for Tea",
+        "overview": "Yoko's mother comes to the school in order to demonstrate the Japanese tea ceremony called \"Sado\". However, Nora's conflicts with her ideas of parties, not understanding the differences between how Yoko does things and how she does things.",
+        "air_date": "2001-11-17",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498166,
+        "name": "Abracadabra",
+        "overview": "When Grace peeks into Fritz's magic book and steals Fritz's magic talent, Fritz blames Timothy for supposedly telling her. Grace must admit to what she did before it's too late.",
+        "air_date": "2001-11-17",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498167,
+        "name": "The Taketombo",
+        "overview": "Yoko receives a Japanese toy called a Taketombo. However, when the Franks accidentally break it, they must find a way to repair it. They learn how they can turn a mistake into something even better.",
+        "air_date": "2001-11-24",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498161,
+        "name": "Having a Wonderful Time",
+        "overview": "The students of the school visit Hilltop Park and Grace becomes ultra-prepared, but Lilly worries that she is not having fun.",
+        "air_date": "2001-11-24",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498168,
+        "name": "The Shutterbug",
+        "overview": "Timothy brings a camera to the school, but when he takes his pictures, he thinks that none of the photographs are precise enough to be put in an album.",
+        "air_date": "2001-12-01",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498169,
+        "name": "The Friendship Stone",
+        "overview": "Nora and Lilly exchange a lucky penny for a painted stone as they are real friends. But when Lilly loses the stone, she thinks Nora won't be her friend anymore.",
+        "air_date": "2001-12-01",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498171,
+        "name": "New Found Franks",
+        "overview": "The Franks always do things together, but when they decide to split up and see what it's like doing things separately, they learn that it's as fun to do things with their classmates as much as they do things together.",
+        "air_date": "2001-12-08",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498170,
+        "name": "When I Grow Up",
+        "overview": "When Henry gets recognition for five years of safe bus driving, Mrs. Jenkins asks the children to share what they want to be when they grow up.",
+        "air_date": "2001-12-08",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 498172,
+        "name": "The School Play",
+        "overview": "Yoko is chosen to be a tooth with a cavity in the school play about dental care, but she is not very satisfied with her part. Can she find a way to make her part fun?",
+        "air_date": "2001-12-15",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984287,
+        "name": "Full of Beans",
+        "overview": "The Franks go too far with their jokes which makes all of the children, including each other, angry and wound up.",
+        "air_date": "2001-12-15",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984288,
+        "name": "Read Me a Story",
+        "overview": "When Nora's Mum tells her that she can read all by herself now, Nora fears that her beloved storytime with her mother could come to an end.",
+        "air_date": "2001-12-22",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984289,
+        "name": "The Gift",
+        "overview": "Nora wants to get a special gift for Yoko's birthday party, so she eats her least favorite cereal because it has an emerald ballet slipper as a prize.",
+        "air_date": "2001-12-22",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984290,
+        "name": "Measuring Up",
+        "overview": "Charles finds out that he is the smallest in the class, but he finds out that Doris, who is the biggest in the class, is the youngest in her family.",
+        "air_date": "2001-12-29",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984291,
+        "name": "Lost and Found",
+        "overview": "When Yoko's mother shows her a special set of netsuke figures made by Yoko's grandfather, she allows Yoko to take them in for In the Spotlight. However, they get stolen by somebody, and nobody knows who has taken them, leaving Yoko very sad.",
+        "air_date": "2001-12-29",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984292,
+        "name": "Professor Fritz",
+        "overview": "Fritz develops a rocket experiment for an open house day, but after the experiment goes wrong, Fritz just gives up and loses his self-confidence.",
+        "air_date": "2002-01-05",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984293,
+        "name": "Two Tutu Friends",
+        "overview": "Grace invites Doris to her ballet class. However, a quarrel over an accident Grace has causes them to split up.",
+        "air_date": "2002-01-05",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984294,
+        "name": "My Family",
+        "overview": "Nora is tired of having her baby brother Jack, but she soon learns what fun an infant sibling can be.",
+        "air_date": "2002-01-12",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984295,
+        "name": "Just in Time",
+        "overview": "Lilly puts her favorite doll Thumbelina in the time capsule box, but soon she begins to regret it.",
+        "air_date": "2002-01-12",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984296,
+        "name": "Charles the Athlete",
+        "overview": "When Charles finishes last in a race, The Franks want to teach Charles how to be an athlete, but he does not show any interest.",
+        "air_date": "2002-01-19",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984297,
+        "name": "Be My Valentine",
+        "overview": "Lilly, Yoko, Charles and Timothy make Valentine's Day cards for each other, but Lilly mixes them up and puts them in the wrong cubbies.",
+        "air_date": "2002-01-19",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984298,
+        "name": "Mama Don't Go",
+        "overview": "Juanita is new to Hilltop School. Timothy and Yoko help her manage without her needing her mother with her.",
+        "air_date": "2002-01-26",
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6984299,
+        "name": "Making New Friends",
+        "overview": "Juanita struggles to make new friends, so Timothy, who becomes the Captain of the Ship of Friends of the class, shows her what fun she could discover.",
+        "air_date": "2002-01-26",
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0364890:1:1",
         "title": "Timothy Goes To School",
+        "released": "2000-09-08",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2000-09-08T00:00:00.000Z",
         "overview": "It's Timothy's first day of School, but one of Timothy's new classmates, Claude, questions him on his clothing choices.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/1/w780.jpg",
-        "moviedb_id": 498174
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:2",
         "title": "Yoko",
+        "released": "2000-09-15",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2000-09-15T00:00:00.000Z",
         "overview": "Yoko feels like an outcast when she is teased about her Japanese lunches. Mrs. Jenkins decides to sort this out by holding an \"International Food Day\".",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/2/w780.jpg",
-        "moviedb_id": 498173
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:3",
         "title": "On the Fritz",
+        "released": "2000-10-06",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2000-10-06T00:00:00.000Z",
         "overview": "Fritz makes a big mess and blames all of it on \"the mess fairy\". However, once the Franks find out about it, Fritz must own up.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/3/w780.jpg",
-        "moviedb_id": 498176
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:4",
         "title": "The Great Obstacle Course",
+        "released": "2000-09-22",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2000-10-06T00:00:01.000Z",
         "overview": "The children at Hilltop School run a Sports Day, but Claude and Grace are the only ones who care about winning.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/4/w780.jpg",
-        "moviedb_id": 498175
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:5",
         "title": "Small Change",
+        "released": "2000-10-13",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2000-10-13T00:00:00.000Z",
         "overview": "Nora is reluctant to change her room or any change for that matter.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/5/w780.jpg",
-        "moviedb_id": 498178
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:6",
         "title": "Shy Charles",
+        "released": "2000-09-29",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2000-10-13T00:00:01.000Z",
         "overview": "Charles' shy nature proves to be problematic at times, but when he ends up in a problem that he needs to solve on his own, it's Charles to the rescue!",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/6/w780.jpg",
-        "moviedb_id": 498183
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:7",
         "title": "Don't Lose It Lilly",
+        "released": "2000-10-20",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2000-10-20T00:00:00.000Z",
         "overview": "The children respectfully show Lilly how she can remember everything.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/7/w780.jpg",
-        "moviedb_id": 498181
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:8",
         "title": "Frankless Frank",
+        "released": "2000-10-21",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2000-10-21T00:00:00.000Z",
         "overview": "Frank #1 has a fever and has to stay at home, and Frank #2 feels lonely.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/8/w780.jpg",
-        "moviedb_id": 498180
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:9",
         "title": "Paint by Numbers",
+        "released": "2000-10-28",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2000-10-28T00:00:00.000Z",
         "overview": "Doris likes to paint abstract art, but the only person that she knows who appreciates it is Charles.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/9/w780.jpg",
-        "moviedb_id": 498184
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:10",
         "title": "The Sleepover",
+        "released": "2000-10-28",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2000-10-28T00:00:01.000Z",
         "overview": "After hearing that the mischievous Frank twins are coming over for a sleepover, Timothy hides his favorite stuffed toy penguin as he thinks that the Franks will make fun of him.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/10/w780.jpg",
-        "moviedb_id": 498182
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:11",
         "title": "The Music Tree",
+        "released": "2000-11-04",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2000-11-04T00:00:00.000Z",
         "overview": "When Mrs. Jenkins plans to construct a Music Tree and plans a spring symphony with Yoko as the lead cast, Yoko gets stage fright.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/11/w780.jpg",
-        "moviedb_id": 498179
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:12",
         "title": "Team Project",
+        "released": "2000-10-29",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2000-11-04T00:00:01.000Z",
         "overview": "It's Team Project day at Hilltop School, and Timothy partners himself with Claude, but Claude refuses to let him to do any of the work.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/12/w780.jpg",
-        "moviedb_id": 498177
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:13",
         "title": "Cherry Blossom",
+        "released": "2000-11-11",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2000-11-11T00:00:00.000Z",
         "overview": "Yoko grows a Japanese Sakura plant, but soon starts to grow impatient. She learns that patience can make things grow faster than you think.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/13/w780.jpg",
-        "moviedb_id": 498162
+        "runtime": 30
       },
       {
         "id": "tt0364890:1:14",
         "title": "Talent Show",
+        "released": "2000-11-11",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2000-11-11T00:00:01.000Z",
-        "overview": "When Mrs. Jenkins holds a Talent Show, Grace is excited to perform her dances. However, after revealing that she has sprained her ankle, she is distraught about not performing. However, she realizes that her replacement role as director ends up being the most important role of them all.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/14/w780.jpg",
-        "moviedb_id": 6984259
+        "overview": "When Mrs. Jenkins holds a Talent Show, Grace is excited to perform her dances. However, after revealing that she has sprained her ankle, she is distraught about not performing. However, she realizes that her replacement role as director ends up being the most important role of them all."
       },
       {
         "id": "tt0364890:1:15",
         "title": "Scary Monsters",
+        "released": "2000-11-18",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2000-11-18T00:00:00.000Z",
-        "overview": "Nora is scared of Dinosaurs, which proves to be problematic when the class go on a field trip to the museum to see the dinosaurs.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/15/w780.jpg",
-        "moviedb_id": 6984260
+        "overview": "Nora is scared of Dinosaurs, which proves to be problematic when the class go on a field trip to the museum to see the dinosaurs."
       },
       {
         "id": "tt0364890:1:16",
         "title": "Lifesaver Lilly",
+        "released": "2000-11-18",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2000-11-18T00:00:01.000Z",
-        "overview": "Hilltop School borrows the library's Goldfish while it is closed. Lilly wants to look after the fish, but her classmates are skeptical about her remembering to look after it. However, when a snowstorm closes the school and freezes the water supply, Lilly comes to the rescue.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/16/w780.jpg",
-        "moviedb_id": 6984261
+        "overview": "Hilltop School borrows the library's Goldfish while it is closed. Lilly wants to look after the fish, but her classmates are skeptical about her remembering to look after it. However, when a snowstorm closes the school and freezes the water supply, Lilly comes to the rescue."
       },
       {
         "id": "tt0364890:1:17",
         "title": "Red Thunder",
+        "released": "2000-11-25",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2000-11-25T00:00:00.000Z",
-        "overview": "Timothy uses his new Red Thunder in a School Safety Day, but after experiencing Doris' brothers doing BMX skills afterwards, he learns why safety is important.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/17/w780.jpg",
-        "moviedb_id": 6984262
+        "overview": "Timothy uses his new Red Thunder in a School Safety Day, but after experiencing Doris' brothers doing BMX skills afterwards, he learns why safety is important."
       },
       {
         "id": "tt0364890:1:18",
         "title": "Putting It All Together",
+        "released": "2000-11-25",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2000-11-25T00:00:01.000Z",
-        "overview": "The children have to put together a jigsaw puzzle for a picnic in an hour, can they complete it in time?",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/18/w780.jpg",
-        "moviedb_id": 6984263
+        "overview": "The children have to put together a jigsaw puzzle for a picnic in an hour, can they complete it in time?"
       },
       {
         "id": "tt0364890:1:19",
         "title": "The Big Snowfall",
+        "released": "2000-12-02",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2000-12-02T00:00:00.000Z",
-        "overview": "Doris unsuccessfully tries to show responsibility while looking after Lilly on her first snowfall.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/19/w780.jpg",
-        "moviedb_id": 6984264
+        "overview": "Doris unsuccessfully tries to show responsibility while looking after Lilly on her first snowfall."
       },
       {
         "id": "tt0364890:1:20",
         "title": "Forever Friends",
+        "released": "2000-12-02",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2000-12-02T00:00:01.000Z",
-        "overview": "Timothy's friendship with Yoko becomes strained as Yoko has to practice her ballet recital with Grace.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/20/w780.jpg",
-        "moviedb_id": 6984265
+        "overview": "Timothy's friendship with Yoko becomes strained as Yoko has to practice her ballet recital with Grace."
       },
       {
         "id": "tt0364890:1:21",
         "title": "Taking the Plunge",
+        "released": "2000-12-09",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2000-12-09T00:00:00.000Z",
-        "overview": "It's the summer, and Claude is finding excuses not to swim. When Timothy finds out he can not swim, he takes it upon himself to teach Claude how to.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/21/w780.jpg",
-        "moviedb_id": 6984266
+        "overview": "It's the summer, and Claude is finding excuses not to swim. When Timothy finds out he can not swim, he takes it upon himself to teach Claude how to."
       },
       {
         "id": "tt0364890:1:22",
         "title": "Timothy's Way",
+        "released": "2000-12-09",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2000-12-09T00:00:01.000Z",
-        "overview": "Timothy cannot think of anything to teach the children at school. Can his marble games help?",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/22/w780.jpg",
-        "moviedb_id": 6984267
+        "overview": "Timothy cannot think of anything to teach the children at school. Can his marble games help?"
       },
       {
         "id": "tt0364890:1:23",
         "title": "The Treefort and the Sandcastle",
+        "released": "2000-12-16",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2000-12-16T00:00:00.000Z",
-        "overview": "The children at school split themselves into a boys-only Treefort club and a girls-only sandcastle club. However, they soon get bored.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/23/w780.jpg",
-        "moviedb_id": 6984268
+        "overview": "The children at school split themselves into a boys-only Treefort club and a girls-only sandcastle club. However, they soon get bored."
       },
       {
         "id": "tt0364890:1:24",
         "title": "Get Well Soon",
+        "released": "2000-12-16",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2000-12-16T00:00:01.000Z",
-        "overview": "When Mrs. Jenkins has an injury, Miss Appleberry fills in as their substitute teacher. While everyone makes a get well soon card, Fritz is making something different with bugs, leftovers and worms. What unusual thing is he making?",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/24/w780.jpg",
-        "moviedb_id": 6984269
+        "overview": "When Mrs. Jenkins has an injury, Miss Appleberry fills in as their substitute teacher. While everyone makes a get well soon card, Fritz is making something different with bugs, leftovers and worms. What unusual thing is he making?"
       },
       {
         "id": "tt0364890:1:25",
         "title": "In the Spotlight",
+        "released": "2000-12-23",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2000-12-23T00:00:00.000Z",
-        "overview": "It's Charles' turn In the Spotlight, but his shy nature proves problematic, and he needs Timothy's help.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/25/w780.jpg",
-        "moviedb_id": 6984270
+        "overview": "It's Charles' turn In the Spotlight, but his shy nature proves problematic, and he needs Timothy's help."
       },
       {
         "id": "tt0364890:1:26",
         "title": "Fritz on the Move",
+        "released": "2000-12-23",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2000-12-23T00:00:01.000Z",
-        "overview": "When Timothy finds out that Fritz is moving away, he is very upset. Mrs. Jenkins shows him many ways to make him feel better and see Fritz again.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/1/26/w780.jpg",
-        "moviedb_id": 6984271
+        "overview": "When Timothy finds out that Fritz is moving away, he is very upset. Mrs. Jenkins shows him many ways to make him feel better and see Fritz again."
       },
       {
         "id": "tt0364890:2:1",
         "title": "Many Happy Returns",
+        "released": "2001-11-03",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2001-11-03T00:00:00.000Z",
         "overview": "The students at Hiltop School remember the times they spent with Fritz, while Timothy finds out that Fritz has an even bigger surprise for him.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/1/w780.jpg",
-        "moviedb_id": 498159
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:2",
         "title": "You're Invited",
+        "released": "2001-11-03",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2001-11-03T00:00:01.000Z",
         "overview": "Everybody gets an invitation to Lilly's spring party except Doris. Thinking she is left out, Doris tries to be friendly to Lilly, but her attempts prove to be problematic.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/2/w780.jpg",
-        "moviedb_id": 498163
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:3",
         "title": "The Greatest",
+        "released": "2001-11-10",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2001-11-10T00:00:00.000Z",
         "overview": "Because he found Nora's pet iguana, Timothy is forced to help all the children.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/3/w780.jpg",
-        "moviedb_id": 498160
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:4",
         "title": "Rocky Friendship",
+        "released": "2001-11-10",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2001-11-10T00:00:01.000Z",
         "overview": "When Charles and Fritz argue over a rare red rock, Timothy has to decide who should have it.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/4/w780.jpg",
-        "moviedb_id": 498165
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:5",
         "title": "Two for Tea",
+        "released": "2001-11-17",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2001-11-17T00:00:00.000Z",
         "overview": "Yoko's mother comes to the school in order to demonstrate the Japanese tea ceremony called \"Sado\". However, Nora's conflicts with her ideas of parties, not understanding the differences between how Yoko does things and how she does things.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/5/w780.jpg",
-        "moviedb_id": 498164
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:6",
         "title": "Abracadabra",
+        "released": "2001-11-17",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2001-11-17T00:00:01.000Z",
         "overview": "When Grace peeks into Fritz's magic book and steals Fritz's magic talent, Fritz blames Timothy for supposedly telling her. Grace must admit to what she did before it's too late.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/6/w780.jpg",
-        "moviedb_id": 498166
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:7",
         "title": "The Taketombo",
+        "released": "2001-11-24",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2001-11-24T00:00:00.000Z",
         "overview": "Yoko receives a Japanese toy called a Taketombo. However, when the Franks accidentally break it, they must find a way to repair it. They learn how they can turn a mistake into something even better.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/7/w780.jpg",
-        "moviedb_id": 498167
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:8",
         "title": "Having a Wonderful Time",
+        "released": "2001-11-24",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2001-11-24T00:00:01.000Z",
         "overview": "The students of the school visit Hilltop Park and Grace becomes ultra-prepared, but Lilly worries that she is not having fun.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/8/w780.jpg",
-        "moviedb_id": 498161
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:9",
         "title": "The Shutterbug",
+        "released": "2001-12-01",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2001-12-01T00:00:00.000Z",
         "overview": "Timothy brings a camera to the school, but when he takes his pictures, he thinks that none of the photographs are precise enough to be put in an album.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/9/w780.jpg",
-        "moviedb_id": 498168
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:10",
         "title": "The Friendship Stone",
+        "released": "2001-12-01",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2001-12-01T00:00:01.000Z",
         "overview": "Nora and Lilly exchange a lucky penny for a painted stone as they are real friends. But when Lilly loses the stone, she thinks Nora won't be her friend anymore.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/10/w780.jpg",
-        "moviedb_id": 498169
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:11",
         "title": "New Found Franks",
+        "released": "2001-12-08",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2001-12-08T00:00:00.000Z",
         "overview": "The Franks always do things together, but when they decide to split up and see what it's like doing things separately, they learn that it's as fun to do things with their classmates as much as they do things together.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/11/w780.jpg",
-        "moviedb_id": 498171
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:12",
         "title": "When I Grow Up",
+        "released": "2001-12-08",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2001-12-08T00:00:01.000Z",
         "overview": "When Henry gets recognition for five years of safe bus driving, Mrs. Jenkins asks the children to share what they want to be when they grow up.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/12/w780.jpg",
-        "moviedb_id": 498170
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:13",
         "title": "The School Play",
+        "released": "2001-12-15",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2001-12-15T00:00:00.000Z",
         "overview": "Yoko is chosen to be a tooth with a cavity in the school play about dental care, but she is not very satisfied with her part. Can she find a way to make her part fun?",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/13/w780.jpg",
-        "moviedb_id": 498172
+        "runtime": 30
       },
       {
         "id": "tt0364890:2:14",
         "title": "Full of Beans",
+        "released": "2001-12-15",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2001-12-15T00:00:01.000Z",
-        "overview": "The Franks go too far with their jokes which makes all of the children, including each other, angry and wound up.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/14/w780.jpg",
-        "moviedb_id": 6984287
+        "overview": "The Franks go too far with their jokes which makes all of the children, including each other, angry and wound up."
       },
       {
         "id": "tt0364890:2:15",
         "title": "Read Me a Story",
+        "released": "2001-12-22",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2001-12-22T00:00:00.000Z",
-        "overview": "When Nora's Mum tells her that she can read all by herself now, Nora fears that her beloved storytime with her mother could come to an end.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/15/w780.jpg",
-        "moviedb_id": 6984288
+        "overview": "When Nora's Mum tells her that she can read all by herself now, Nora fears that her beloved storytime with her mother could come to an end."
       },
       {
         "id": "tt0364890:2:16",
         "title": "The Gift",
+        "released": "2001-12-22",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2001-12-22T00:00:01.000Z",
-        "overview": "Nora wants to get a special gift for Yoko's birthday party, so she eats her least favorite cereal because it has an emerald ballet slipper as a prize.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/16/w780.jpg",
-        "moviedb_id": 6984289
+        "overview": "Nora wants to get a special gift for Yoko's birthday party, so she eats her least favorite cereal because it has an emerald ballet slipper as a prize."
       },
       {
         "id": "tt0364890:2:17",
         "title": "Measuring Up",
+        "released": "2001-12-29",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2001-12-29T00:00:00.000Z",
-        "overview": "Charles finds out that he is the smallest in the class, but he finds out that Doris, who is the biggest in the class, is the youngest in her family.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/17/w780.jpg",
-        "moviedb_id": 6984290
+        "overview": "Charles finds out that he is the smallest in the class, but he finds out that Doris, who is the biggest in the class, is the youngest in her family."
       },
       {
         "id": "tt0364890:2:18",
         "title": "Lost and Found",
+        "released": "2001-12-29",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2001-12-29T00:00:01.000Z",
-        "overview": "When Yoko's mother shows her a special set of netsuke figures made by Yoko's grandfather, she allows Yoko to take them in for In the Spotlight. However, they get stolen by somebody, and nobody knows who has taken them, leaving Yoko very sad.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/18/w780.jpg",
-        "moviedb_id": 6984291
+        "overview": "When Yoko's mother shows her a special set of netsuke figures made by Yoko's grandfather, she allows Yoko to take them in for In the Spotlight. However, they get stolen by somebody, and nobody knows who has taken them, leaving Yoko very sad."
       },
       {
         "id": "tt0364890:2:19",
         "title": "Professor Fritz",
+        "released": "2002-01-05",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2002-01-05T00:00:00.000Z",
-        "overview": "Fritz develops a rocket experiment for an open house day, but after the experiment goes wrong, Fritz just gives up and loses his self-confidence.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/19/w780.jpg",
-        "moviedb_id": 6984292
+        "overview": "Fritz develops a rocket experiment for an open house day, but after the experiment goes wrong, Fritz just gives up and loses his self-confidence."
       },
       {
         "id": "tt0364890:2:20",
         "title": "Two Tutu Friends",
+        "released": "2002-01-05",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2002-01-05T00:00:01.000Z",
-        "overview": "Grace invites Doris to her ballet class. However, a quarrel over an accident Grace has causes them to split up.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/20/w780.jpg",
-        "moviedb_id": 6984293
+        "overview": "Grace invites Doris to her ballet class. However, a quarrel over an accident Grace has causes them to split up."
       },
       {
         "id": "tt0364890:2:21",
         "title": "My Family",
+        "released": "2002-01-12",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2002-01-12T00:00:00.000Z",
-        "overview": "Nora is tired of having her baby brother Jack, but she soon learns what fun an infant sibling can be.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/21/w780.jpg",
-        "moviedb_id": 6984294
+        "overview": "Nora is tired of having her baby brother Jack, but she soon learns what fun an infant sibling can be."
       },
       {
         "id": "tt0364890:2:22",
         "title": "Just in Time",
+        "released": "2002-01-12",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2002-01-12T00:00:01.000Z",
-        "overview": "Lilly puts her favorite doll Thumbelina in the time capsule box, but soon she begins to regret it.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/22/w780.jpg",
-        "moviedb_id": 6984295
+        "overview": "Lilly puts her favorite doll Thumbelina in the time capsule box, but soon she begins to regret it."
       },
       {
         "id": "tt0364890:2:23",
         "title": "Charles the Athlete",
+        "released": "2002-01-19",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2002-01-19T00:00:00.000Z",
-        "overview": "When Charles finishes last in a race, The Franks want to teach Charles how to be an athlete, but he does not show any interest.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/23/w780.jpg",
-        "moviedb_id": 6984296
+        "overview": "When Charles finishes last in a race, The Franks want to teach Charles how to be an athlete, but he does not show any interest."
       },
       {
         "id": "tt0364890:2:24",
         "title": "Be My Valentine",
+        "released": "2002-01-19",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2002-01-19T00:00:01.000Z",
-        "overview": "Lilly, Yoko, Charles and Timothy make Valentine's Day cards for each other, but Lilly mixes them up and puts them in the wrong cubbies.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/24/w780.jpg",
-        "moviedb_id": 6984297
+        "overview": "Lilly, Yoko, Charles and Timothy make Valentine's Day cards for each other, but Lilly mixes them up and puts them in the wrong cubbies."
       },
       {
         "id": "tt0364890:2:25",
         "title": "Mama Don't Go",
+        "released": "2002-01-26",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2002-01-26T00:00:00.000Z",
-        "overview": "Juanita is new to Hilltop School. Timothy and Yoko help her manage without her needing her mother with her.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/25/w780.jpg",
-        "moviedb_id": 6984298
+        "overview": "Juanita is new to Hilltop School. Timothy and Yoko help her manage without her needing her mother with her."
       },
       {
         "id": "tt0364890:2:26",
         "title": "Making New Friends",
+        "released": "2002-01-26",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2002-01-26T00:00:01.000Z",
-        "overview": "Juanita struggles to make new friends, so Timothy, who becomes the Captain of the Ship of Friends of the class, shows her what fun she could discover.",
-        "thumbnail": "https://episodes.metahub.space/tt0364890/2/26/w780.jpg",
-        "moviedb_id": 6984299
+        "overview": "Juanita struggles to make new friends, so Timothy, who becomes the Captain of the Ship of Friends of the class, shows her what fun she could discover."
       }
     ]
   }

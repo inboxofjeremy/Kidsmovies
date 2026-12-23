@@ -17,226 +17,418 @@
     "imdb": "tt5102426",
     "tmdb_id": "16794",
     "tvdb_id": "163071",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1991-06-01",
+        "episode_count": 10,
+        "poster_path": "/uAd7Qx0CBN0tDw9ZX8CTZHJhm85.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1995-06-01",
+        "episode_count": 10,
+        "poster_path": "/kJfuHoBSxkIhsH4R4YoRKp4fVo8.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 550423,
+        "name": "Christopher Columbus",
+        "overview": "While the whole world sailed east on the path to find China, Columbus believed it could be reached in two weeks… by sailing west! Finally, after securing the support of Queen Isabella of Spain, Columbus set sail. After three weeks of sailing and no sight of land, his crew threatened mutiny. At the moment when all seemed lost and Columbus considered turning back, land was discovered. Columbus realized his dream and America was discovered.",
+        "air_date": "1991-06-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": "/wqsPNmOrfOC2u1fa4qhAMYMeSDf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 550424,
+        "name": "William Bradford: The First Thanksgiving",
+        "overview": "William Bradford fled with the Pilgrims to the new world, where he discovered that the price for religious freedom was hunger, sickness and death. As a peacemaker, he befriended the Native Americans who taught the struggling Pilgrims how to survive. By the end of the first year, William Bradford became Governor of the new land. After their first critical harvest, he set aside time for the Pilgrims and their new Native American friends to feast together and express their thanks to God. Thus, William Bradford became the Father of Thanksgiving Day.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": "/fFNH6YidhLwlqKSDFgLybbYSsd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 550425,
+        "name": "George Washington",
+        "overview": "George Washington, “The father of America,” comes to life in this remarkable story about his extraordinary accomplishments as a military leader. Retrace Washington’s steps from “the shot heard ’round the world” at Lexington to the dark days of Valley Forge. Follow his contributions to the forming of a new nation and final peace in 1783. This inspiring tale shows Washington at his best—courageous, determined, humble, brave, and patriotic.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": "/kRWcHxdVbKY3mGf4wRDEZMaQDL4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 550426,
+        "name": "Benjamin Franklin",
+        "overview": "High into the stormy sky, a kite with iron points bobs in the wind. Suddenly, lightning cuts through the sky and a spark emits from the key attached to the kite string. As Ben Franklin watched the lightning in Philadelphia’s night sky, he came up with a brilliant discovery—one that would change the world forever. Now, through this remarkable story, you can join this remarkable scientist, inventor and statesman as he rewrites human history because of his experiments with electricity.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": "/ojlThoTKJg8lR4gqgAataioJOaU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 550427,
+        "name": "Abraham Lincoln",
+        "overview": "Over a century ago, only one man stood in the way of the disintegration of the United States of America—and he was a gangly, storytelling country lawyer from Illinois with no political experience at the national level. And yet by the sheer force of his will and his uncompromising stand on critical issues, Abraham Lincoln not only saved the nation but carved out an immortal place in world history. This fascinating story inspires viewers with the life of America’s most beloved president.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": "/jsfQSWWrXnR2utKuKcb7NPqrWEA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 550428,
+        "name": "Thomas Edison",
+        "overview": "Never was genius more fun! Thomas Edison opens up the laboratory of America’s most celebrated inventor and invites you to explore its secrets. This fast-paced, bird’s eye view of Edison’s legendary career takes you to behind the scenes to reveal the daily discoveries with “the Wizard of Menlo Park.” Sprinkled with humor and packed with little-known details about the search for a working electric light bulb, this story will help you see for yourself why Edison quipped, “Genius is about one percent inspiration and ninety-nine percent perspiration.”",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": "/AaMJXSzqjNRjxPD8SSnnOCgKnB4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 550429,
+        "name": "Florence Nightingale",
+        "overview": "It was the height of the Crimean War, and English soldiers were wounded and dying by the hundreds. The shocking conditions of British field hospitals only worsened potential recovery. Into these rat and flea-infested facilities stepped a woman of uncompromising convictions, great patience and an iron will. When Florence Nightingale, “The Lady of the Lamp,” arrived on the scene, the science and practice of nursing soon changed all over the world, forever.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": "/zi8CKsddSJKowAwU8Ne9bKu3BSX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 550431,
+        "name": "Pocahontas",
+        "overview": "Except for the raw courage of Native American princess, Pocahontas, the English settlers at Jamestown in the early 17th century would have died from starvation and exposure. Her brave intervention saved the settlers’ lives and brought peace between two very different peoples. Recapture all the drama and suspense that filled the early days of America’s colonization. History comes alive as you meet an inquisitive girl who grows into a great ambassador for peace.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": "/fdckz7tXMo2OTe8MmzzDpTYAIwr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 550430,
+        "name": "Louis Pasteur",
+        "overview": "The time is 1860, and cholera is beginning to spread throughout France's chicken population. Louis Pasteur and his assistant, Emile Roux, collect samples and deduce that disease can be transmitted through air. They then draw blood from the chickens and see an unidentified germ in the specimens. While Pasteur and Roux work with the samples of blood, Pasteur has a debilitating stroke. From his bed, he expresses his determination to live, and continues to work with Roux by writing him notes. He tells Roux to inject the chickens with the contaminated blood. The chickens die. When Pasteur finally comes back to the laboratory, they discover the blood has altered from time. When they inject this blood into the chickens again, the cholera germs are killed.They have created a vaccination for the chickens. Meanwhile, sheep begin to die from anthrax. Even though other scientists mock Pasteur's findings, they agree to let him experiment on 25 sheep...",
+        "air_date": "1995-04-04",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": "/mdzVMoMq8T8xtYMqek1OQRqtPZc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 550433,
+        "name": "Maccabees: The Story of Hanukkah",
+        "overview": "Journey to Palestine of the second century B.C., where Antiochus, a Syrian-Greek king, rules over the people of Israel, confronting them with a trying test of their faith. They must bow down and accept the Greek gods…or die! Some submit, but not the Maccabees, a small group true to the faith of their fathers. The spirit and determination of the Maccabees lives today in the celebration of Hanukkah, The Feast of Lights.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": "/nUIGx3eyFogQipAsYAkZXQN6tym.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1553893,
+        "name": "Alexander Graham Bell",
+        "overview": "\"You have a gem of a great idea, if you can perfect it,\" Joseph Henry of the Smithsonian Institute tells Alexander Graham Bell when he presents his theory for the invention of the telephone. When Thomas Watson and Bell begin their work for a multiple telegraph, Bell becomes convinced that he can send the complex sounds of human speech over a wire from its vibrations. Mr. Hubbard, the financier of the telegraph project, laughs when Bell first tells him about the idea for the project and says he will not finance it. Frustrated, Bell and Watson begin to work on the telephone while working on the telegraph without Hubbard knowing it. Bell is constantly inspired by his deaf students and longs to teach them to speak and communicate. His first dedication had always been to be a teacher of the deaf. But, as Bell becomes more and more engrossed in making the telephone invention work, he has little time to work with the students. As the inventors experience triumph in transmitting sound while playing with the telegraph, Bell is distressed to learn of a student, David, who is giving up and going home because he is frustrated with his inability to speak. He meets David at the train as he is leaving to convince him to stay and keep trying, but David refuses. Bell is greatly disappointed in his failure to help the boy and in the unsuccessful attempts to make the telephone work. Bell is frustrated and tired. As he rests on a park bench, his spirit is renewed when a mime communicates with him. He realizes he could never fail if he keeps trying. He and Watson continue working on the telephone with great enthusiasm. Finally, the telephone experimenting works as sound is transmitted through a tube. Watson clearly understands Bell when he says, \"Watson, come here. I want you.\" As they share the joys of success, school begins again. Bell is rewarded by the return of David who has practiced all summer and knows he can succeed, too.",
+        "air_date": "1995-06-01",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": "/aHeRrmE6MWW4JhpjC8KFM8grM75.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1606442,
+        "name": "Beethoven",
+        "overview": "Even as a young boy, Beethoven marched to the beat of a different drummer. Trained in the traditional music methods by his father, Beethoven was an accomplished pianist by the age of 12. But he yearned to try new sounds and persevered until audiences heard his music. By his early twenties, this persistent young man performed for Joseph Haydn, who compared him to the great Mozart. Sadly, Beethoven began to lose his hearing, but he threw himself even more deeply into his music, composing \"Fur Elise,\" \"Sonata Pathetique\" and the dramatic \"Fifth Symphony\" years later, audience members heard what he could not and leapt to their feet in ecstatic appreciation for such passionate music. His creativity gave the world then, as it does today, music that stirs the soul. The video begins in 1827 with 30,000 people paying tribute to the great Beethoven in Vienna, Austria. Then the video switches to his life as a child. Beethoven was driven by his father without patience and love to practice playing the music of Mozart and Haydn on the piano; however, Beethoven preferred to improvise and play his own style of music. This enraged his father as it did many symphony patrons later in life. Beethoven was honored to be asked to move to Vienna and have Haydn as his instructor. After years of playing for royalty, Beethoven was frustrated that all the audiences wished only to hear music from Mozart and Haydn. So, Beethoven decided to move to the countryside where he could compose music as he wished. While living in the countryside, Beethoven noticed his hearing loss was getting more severe and feared going deaf. The world was going through a revolution. The America Colonies threw off the British Empire, and common people replaced the King and Queen of France. Beethoven believed that since the world was changing all around him that music should change also. Beethoven's performances were not embraced by the majority because of his visceral style and the war going on around him; however, Beethoven never gave up despite his despair and lack of encouragement. His courage to keep writing from the heart and his desire to play from the heart would eventually be accepted by the world. As a tribute to the soldiers, Beethoven was commissioned to write a symphony in honor of Wellington's victory over Napoleon. \"The Wellington's Victory\" was a favorite of the people of Vienna even though it was not one of Beethoven's favorites. Tragically, Beethoven's success could not be enjoyed. His health was fading quickly. In his last days, Beethoven finally wrote the symphony that touched his heart. The Ninth Symphony was his final work with the choral music put to Schiller's poem, \"Ode to Joy.\" \"Ode to Joy\" spoke to the heart with words, and Beethoven's Ninth Symphony spoke to the heart with music. Sadly, Beethoven did not conduct his last piece of work because of his complete hearing loss. The applause was not heard by Beethoven; but the sight of the audience standing and continually applauding was Beethoven's acknowledgment of the appreciation felt by the Vienna people and the world.",
+        "air_date": "2005-01-01",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": "/8H0rekH4U1ZV2hwk5zNbRgToYr1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1606491,
+        "name": "Harriet Tubman",
+        "overview": "Harriet Tubman has never known what it means to be free. Having been born and raised into slavery, she works hard and does as she is told. However, she longs to be free and hopes to escape to the \"promise land.\" After hearing about an \"underground railroad\" and learning of a Quaker woman up the river who helps slaves \"get on,\" Harriet tells her father she is escaping. He fears for he life and tells her there isn't really an underground railroad, but she is determined to go. Once at the Quaker woman's home, Harriet learns that the Underground Railroad is a route guided by \"conductors\" to the North. She goes forward and makes it to the main station in Philadelphia, Pennsylvania. Once there, she is surprised to learn of the many different routes slaves are able to take to freedom. Hearing of her sister and family's proceeding sale, Harriet vows she will never be free until her family is free. Against the stationmaster's warnings, she heads South. Harriet continues to go back and forth from the North to the South and becomes known as the \"Moses of her people\" with a reward posted for her for $40,000. Harriet is able to successfully rescue her entire family, as well as 300 slaves on 17 dangerous missions to the Confederate South.",
+        "air_date": "1996-06-01",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": "/525ZLtuH7D7Va85bX37Z4RYUV0u.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1606492,
+        "name": "The Wright Brothers",
+        "overview": "Two bicycle repairmen embark on their dream to fly. With no formal training as either scientists or engineers, they study Lilienthal's diagrams for his glider and learn from experience the keys to controlled flight. As young boys, Wilbur and Orville Wright are full of ideas, enthusiasm and dreams. Above their bicycle repair shop they discover how birds are able to balance by tilting their wings - wing warping. They want to make a glider to do the same thing. \"You have a dream, you should do it,\" their father encourages them. After writing to the \"center of knowledge for flight'\" Octave Chanute, they learn the best place to glide is Kitty Hawk, North Carolina. They tell Chanute about wing warping and make him promise not to tell anyone until they can perfect it. Their first attempts are unsuccessful, however, as they realize that Lilienthal's figures were incorrect. Wilbur and Orville begin experimenting with the figures. Meanwhile, others are beginning to take flight, but only in the beginning stages. Finally, Wilbur and Orville manage a controlled flight. All they need to do is add an engine. Chanute lets the wing-warping idea slip when he is challenged, but the Wright brothers are not worried - the rest of the world doesn't know how it works. After a 59 second flight, Wilbur and Orville take Santos-Durmont, the French flyer, up on his challenge to show the world they can fly in France and on August 8,1908 the Wright brothers demonstrate to the world the power of controlled flight.",
+        "air_date": "1996-06-01",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": "/9kTmsGyIBgkftn3cdLqfj2FieEf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1606516,
+        "name": "Helen Keller",
+        "overview": "When Helen Keller was a young child, she contracted a high fever that left her sightless and unable to hear. Being the parents of a non-seeing and non-hearing child was a hardship on two loving parents who did all they could but seemed to do it in the wrong way. Out of desperation, they hired a young educator, Anne Sullivan, to teach and train the young Helen. Much to the parent's dismay, Sullivan was a strict and firm disciplinarian with the young, spoiled Keller girl. Sullivan and Helen Keller moved into a house not far down the lane from the main Keller house. There they began to develop a trust and relationship of love and respect for each other. This soon turned into an atmosphere that was ripe for learning without the interference of the Keller parents. Once Helen Keller began to put meaning with the finger spelling that she was doing, she began to learn many words at a rapid rate. Her world began to open and she was able to complete her education and continue advanced training at the university.",
+        "air_date": "1996-06-01",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": "/A6ffdyhALHIC28zvs9VIsNUUMa3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1606517,
+        "name": "Leonardo da Vinci",
+        "overview": "A youthful Leonardo da Vinci studies art under his master, Verrochio in Florence, Italy in 1473. While working as an apprentice under Andrea del Verrocchio, Leonardo learns about color, shading, sculpturing, panel painting and painting of altarpieces. Self-discipline is the key to success in Verrochio's opinion. In 1498, Leonardo is under the service of the Duke and Duchess of Milan. He is commissioned to sculpt a statue of the Duke's father and paint \" The Last Supper\" for the monks in their dining hall. The Duchess of Milan asks Leonardo to produce a play about stars, planets and space. He is obviously not excited about the project because of the time it will take away from his masterpieces. During the play, Leonardo sees a young boy, Salai, steal some money from the stagehands. Salai tells Leonardo that he is homeless and hopes to become an artist like Leonardo some day. Leonardo invites Salai to live with him and tells him that he will teach him how to paint. The city of Milan erupts into fire while at war. Salai and Leonardo escape with all his sketches and return to Milan. Milan is different from what Leonardo remembers. The apprentice school is no longer being used. Leonardo meets a young Michelangelo. It becomes apparent that Michelangelo and Leonardo's thoughts about training in the arts are very different. Passion and creativity versus discipline and rules. Salai becomes reckless and rebellious. Leonardo strives to keep Salai on the path of righteousness. While trying to develop a method to conserve wall paintings, one of Leonardo's paintings begins to melt off the wall. Leonardo is discouraged and decides to return to Milan. Salai decides to stay in Florence with Michelangelo. Leonardo leaves feeling like a failure. Upon his return to Milan, he visits his painting, \"The Last Supper,\" and sees that young apprentices are using his painting as their study. The young apprentices ask to shake the master's hand, Leonardo da Vinci's hand.",
+        "air_date": "1996-06-01",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": "/w4MhNOCoVhESccfzKSyNhB2ozDC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1606518,
+        "name": "Joan of Arc",
+        "overview": "As a young girl, Joan lived in the French countryside. One day, she heard voices from heaven talking to her. The voices told Joan that she was called to help fight for the freedom of France. They also told her that Prince Charles was to be anointed and crowned the rightful king of France. Joan went to see Prince Charles but the Prince said to send her away. The warrior, Le Hire, reminded Charles of a prophesy that said a young maiden would save France. Prince Charles agreed to see Joan but planned to prove that she was a fake. Charles switched clothes with his tailor and hid in the crowd of people when Joan entered the room. He believed if Joan had special powers, she would be able to identify him. Joan was not fooled and she quickly bowed before him. The Prince was convinced so he made her a commander in his army. Under Joan's command new supplies and soldiers made it into Orleans and the English fled. Talbot, the leader of the English military, believed Joan must be a witch because she could not have beat the English in battle without the help of the devil. Joan was captured and tried on the charges of witchcraft and heresy. Cauchon, a bishop of the church, found Joan guilty and sentenced her to death by fire. After Joan's death La Hire and Dunois asked King Charles for control of the army. They wanted to continue what Joan had begun. The war continued for twenty two years before Joan's people were set free. Twenty five years after Joan's death, the trial condemning her was pronounced invalid and her name was cleared.",
+        "air_date": "1996-06-01",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": "/lrMXvKYIpChqRolttbt0TlOIM3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1606520,
+        "name": "Marco Polo",
+        "overview": "The time is 1296 in Turkey. Marco Polo, his father and his uncle have just returned after a twenty five-year journey of the East. They tell the Duke of Venice about the riches they have found. The Duke of Venice doubts the stories of riches from China. Not long after he returned a war broke out between the cities of Genoa and Venice. Marco went to fight in a war. He met a sailor named Rusticello. Rusticello was also a writer. Marco and his new friend are captured by the Duke and Duchess of Genoa. The Duchess was impressed with Marco Polo's stories and visits him in prison. Marco tells the Duchess about his adventures in China and Kublai Kahn. During this time, Rusticello continues to write about the adventures of Marco Polo. After spending years in prison, the war is over and Marco is released. Rustincello shows him the book he has written about his adventures. Marco doubts that anyone would believe him and asks Rusticello to share his stories. The Travels of Marco Polo became one of the most influential books of the Middle Ages.",
+        "air_date": "1997-06-01",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": "/puVzPPknslB7kE54bs2mldCGwtT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1553898,
+        "name": "Galileo",
+        "overview": "The time is 1589 in Pisa Italy. As a professor in a university classroom, Galileo questions the ideas of Aristotle. Knowing that he could be convicted of heresy, he continues to teach that the sun is the center of the universe and not the earth. He proves his theories by improving a toy called the spyglass. With his new invention of the telescope, he discovers Jupiter has moons revolving around it. This was the proof he needs to show that not everything revolves around the earth. Clavius, a friend of Galileos, convinces him to sign a document that says he will not teach that Aristotle is wrong, so he can continue to share his theories. Pope Urban tells Galileo that he can write a book if he presents both his and Aristotles views fairly. Columbe, being jealous of Galileo, finds the document signed by Galileo promising not to teach that Aristole is wrong. Columbe has a forger add to the document that Galileo also promises never to teach his own theories again. Galileo is found guilty of heresy and is sentenced to house arrest. His faithful servant, Sagredo, is at his side as he dies. Sagredo takes the writings of Galileo and smuggles them into Holland where they can be printed.",
+        "air_date": "1997-06-01",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": "/rHtNMfimwjioJtEtMeVG0gwT5tl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1606522,
+        "name": "Marie Curie",
+        "overview": "As a young girl, Marie learns things quickly and her family knows she is very bright. Her country, Poland, is ruled by Russia and everyone has to learn Russian in order to attend the university, Marie watches her sister, Bronya, struggle to learn Russian, but for Marie learning the language is easy. The time has come for Bronya to go to the university. Marie accompanies her father and sister to the University of Warsaw. It is there they learn that all universities in Poland have been closed to women. After Marie graduates at the top of her class, she attends a secret university held in a local museum. Marie comes up with a plan that will allow both she and her sister to attend school at the Sorbonne in Paris. Marie works as a governess so she can support Bronya as she goes to school to become a doctor. After working for five years it is Marie's turn to go to Paris to study at the Sorbonne University. She is a top student and earns a masters degree in physics in just two years. The next year Marie earns a masters degree in mathematics. While in Paris, Marie meets and marries Pierre Curie. When Pierre is approached by Professor Lippman and Professor Bouty about becoming a professor at Sorbonne, he declines and says Marie is the best choice for the position. Pierre tells the professors of Marie's many accomplishments, including the discovery of radium. He tells how she demonstrated her love for science and mankind by giving away the secret of radium instead of selling it and becoming wealthy. Pierre tells how Marie is the first woman to receive her doctorate and the Nobel Prize. Because there has never been a woman professor at the Sorbonne, Professor Lippman and Professor Bouty will only allow Marie to work as a chief assistant to Pierre. Marie is thrilled to work with her husband at the university. Two years later, Pierre Curie is killed in an accident with a horse drawn wagon. With a new year about to begin at the Sorbonne, Professor Lippman and Professor Bouty ask Marie to join the school as a Professor of Physics. At first, Marie declines but then remembers a promise she made to Pierre - if one of us dies, the other must go on. Marie accepts the job and becomes the first woman professor at the Sorbonne.",
+        "air_date": "1997-06-01",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": "/5OTic6hhIVm42KZg6g8AKsTLVH5.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt5102426:1:1",
         "title": "Christopher Columbus",
+        "released": "1991-06-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1991-06-01T00:00:00.000Z",
         "overview": "While the whole world sailed east on the path to find China, Columbus believed it could be reached in two weeks… by sailing west! Finally, after securing the support of Queen Isabella of Spain, Columbus set sail. After three weeks of sailing and no sight of land, his crew threatened mutiny. At the moment when all seemed lost and Columbus considered turning back, land was discovered. Columbus realized his dream and America was discovered.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/1/1/w780.jpg",
-        "moviedb_id": 550423
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wqsPNmOrfOC2u1fa4qhAMYMeSDf.jpg"
       },
       {
         "id": "tt5102426:1:2",
         "title": "William Bradford: The First Thanksgiving",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1991-06-01T00:00:01.000Z",
         "overview": "William Bradford fled with the Pilgrims to the new world, where he discovered that the price for religious freedom was hunger, sickness and death. As a peacemaker, he befriended the Native Americans who taught the struggling Pilgrims how to survive. By the end of the first year, William Bradford became Governor of the new land. After their first critical harvest, he set aside time for the Pilgrims and their new Native American friends to feast together and express their thanks to God. Thus, William Bradford became the Father of Thanksgiving Day.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/1/2/w780.jpg",
-        "moviedb_id": 550424
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fFNH6YidhLwlqKSDFgLybbYSsd.jpg"
       },
       {
         "id": "tt5102426:1:3",
         "title": "George Washington",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1991-06-01T00:00:02.000Z",
         "overview": "George Washington, “The father of America,” comes to life in this remarkable story about his extraordinary accomplishments as a military leader. Retrace Washington’s steps from “the shot heard ’round the world” at Lexington to the dark days of Valley Forge. Follow his contributions to the forming of a new nation and final peace in 1783. This inspiring tale shows Washington at his best—courageous, determined, humble, brave, and patriotic.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/1/3/w780.jpg",
-        "moviedb_id": 550425
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kRWcHxdVbKY3mGf4wRDEZMaQDL4.jpg"
       },
       {
         "id": "tt5102426:1:4",
         "title": "Benjamin Franklin",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1991-06-01T00:00:03.000Z",
         "overview": "High into the stormy sky, a kite with iron points bobs in the wind. Suddenly, lightning cuts through the sky and a spark emits from the key attached to the kite string. As Ben Franklin watched the lightning in Philadelphia’s night sky, he came up with a brilliant discovery—one that would change the world forever. Now, through this remarkable story, you can join this remarkable scientist, inventor and statesman as he rewrites human history because of his experiments with electricity.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/1/4/w780.jpg",
-        "moviedb_id": 550426
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ojlThoTKJg8lR4gqgAataioJOaU.jpg"
       },
       {
         "id": "tt5102426:1:5",
         "title": "Abraham Lincoln",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1991-06-01T00:00:04.000Z",
         "overview": "Over a century ago, only one man stood in the way of the disintegration of the United States of America—and he was a gangly, storytelling country lawyer from Illinois with no political experience at the national level. And yet by the sheer force of his will and his uncompromising stand on critical issues, Abraham Lincoln not only saved the nation but carved out an immortal place in world history. This fascinating story inspires viewers with the life of America’s most beloved president.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/1/5/w780.jpg",
-        "moviedb_id": 550427
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jsfQSWWrXnR2utKuKcb7NPqrWEA.jpg"
       },
       {
         "id": "tt5102426:1:6",
         "title": "Thomas Edison",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1991-06-01T00:00:05.000Z",
         "overview": "Never was genius more fun! Thomas Edison opens up the laboratory of America’s most celebrated inventor and invites you to explore its secrets. This fast-paced, bird’s eye view of Edison’s legendary career takes you to behind the scenes to reveal the daily discoveries with “the Wizard of Menlo Park.” Sprinkled with humor and packed with little-known details about the search for a working electric light bulb, this story will help you see for yourself why Edison quipped, “Genius is about one percent inspiration and ninety-nine percent perspiration.”",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/1/6/w780.jpg",
-        "moviedb_id": 550428
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AaMJXSzqjNRjxPD8SSnnOCgKnB4.jpg"
       },
       {
         "id": "tt5102426:1:7",
         "title": "Florence Nightingale",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1991-06-01T00:00:06.000Z",
         "overview": "It was the height of the Crimean War, and English soldiers were wounded and dying by the hundreds. The shocking conditions of British field hospitals only worsened potential recovery. Into these rat and flea-infested facilities stepped a woman of uncompromising convictions, great patience and an iron will. When Florence Nightingale, “The Lady of the Lamp,” arrived on the scene, the science and practice of nursing soon changed all over the world, forever.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/1/7/w780.jpg",
-        "moviedb_id": 550429
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zi8CKsddSJKowAwU8Ne9bKu3BSX.jpg"
       },
       {
         "id": "tt5102426:1:8",
         "title": "Pocahontas",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1991-06-01T00:00:07.000Z",
         "overview": "Except for the raw courage of Native American princess, Pocahontas, the English settlers at Jamestown in the early 17th century would have died from starvation and exposure. Her brave intervention saved the settlers’ lives and brought peace between two very different peoples. Recapture all the drama and suspense that filled the early days of America’s colonization. History comes alive as you meet an inquisitive girl who grows into a great ambassador for peace.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/1/8/w780.jpg",
-        "moviedb_id": 550431
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fdckz7tXMo2OTe8MmzzDpTYAIwr.jpg"
       },
       {
         "id": "tt5102426:1:9",
         "title": "Louis Pasteur",
+        "released": "1995-04-04",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1995-04-04T00:00:00.000Z",
         "overview": "The time is 1860, and cholera is beginning to spread throughout France's chicken population. Louis Pasteur and his assistant, Emile Roux, collect samples and deduce that disease can be transmitted through air. They then draw blood from the chickens and see an unidentified germ in the specimens. While Pasteur and Roux work with the samples of blood, Pasteur has a debilitating stroke. From his bed, he expresses his determination to live, and continues to work with Roux by writing him notes. He tells Roux to inject the chickens with the contaminated blood. The chickens die. When Pasteur finally comes back to the laboratory, they discover the blood has altered from time. When they inject this blood into the chickens again, the cholera germs are killed.They have created a vaccination for the chickens. Meanwhile, sheep begin to die from anthrax. Even though other scientists mock Pasteur's findings, they agree to let him experiment on 25 sheep...",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/1/9/w780.jpg",
-        "moviedb_id": 550430
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mdzVMoMq8T8xtYMqek1OQRqtPZc.jpg"
       },
       {
         "id": "tt5102426:1:10",
         "title": "Maccabees: The Story of Hanukkah",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1995-04-04T00:00:01.000Z",
         "overview": "Journey to Palestine of the second century B.C., where Antiochus, a Syrian-Greek king, rules over the people of Israel, confronting them with a trying test of their faith. They must bow down and accept the Greek gods…or die! Some submit, but not the Maccabees, a small group true to the faith of their fathers. The spirit and determination of the Maccabees lives today in the celebration of Hanukkah, The Feast of Lights.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/1/10/w780.jpg",
-        "moviedb_id": 550433
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nUIGx3eyFogQipAsYAkZXQN6tym.jpg"
       },
       {
         "id": "tt5102426:2:1",
         "title": "Alexander Graham Bell",
+        "released": "1995-06-01",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1995-06-01T00:00:00.000Z",
         "overview": "\"You have a gem of a great idea, if you can perfect it,\" Joseph Henry of the Smithsonian Institute tells Alexander Graham Bell when he presents his theory for the invention of the telephone. When Thomas Watson and Bell begin their work for a multiple telegraph, Bell becomes convinced that he can send the complex sounds of human speech over a wire from its vibrations. Mr. Hubbard, the financier of the telegraph project, laughs when Bell first tells him about the idea for the project and says he will not finance it. Frustrated, Bell and Watson begin to work on the telephone while working on the telegraph without Hubbard knowing it. Bell is constantly inspired by his deaf students and longs to teach them to speak and communicate. His first dedication had always been to be a teacher of the deaf. But, as Bell becomes more and more engrossed in making the telephone invention work, he has little time to work with the students. As the inventors experience triumph in transmitting sound while playing with the telegraph, Bell is distressed to learn of a student, David, who is giving up and going home because he is frustrated with his inability to speak. He meets David at the train as he is leaving to convince him to stay and keep trying, but David refuses. Bell is greatly disappointed in his failure to help the boy and in the unsuccessful attempts to make the telephone work. Bell is frustrated and tired. As he rests on a park bench, his spirit is renewed when a mime communicates with him. He realizes he could never fail if he keeps trying. He and Watson continue working on the telephone with great enthusiasm. Finally, the telephone experimenting works as sound is transmitted through a tube. Watson clearly understands Bell when he says, \"Watson, come here. I want you.\" As they share the joys of success, school begins again. Bell is rewarded by the return of David who has practiced all summer and knows he can succeed, too.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/2/1/w780.jpg",
-        "moviedb_id": 1553893
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aHeRrmE6MWW4JhpjC8KFM8grM75.jpg"
       },
       {
         "id": "tt5102426:2:2",
         "title": "Beethoven",
+        "released": "2005-01-01",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2005-01-01T00:00:00.000Z",
         "overview": "Even as a young boy, Beethoven marched to the beat of a different drummer. Trained in the traditional music methods by his father, Beethoven was an accomplished pianist by the age of 12. But he yearned to try new sounds and persevered until audiences heard his music. By his early twenties, this persistent young man performed for Joseph Haydn, who compared him to the great Mozart. Sadly, Beethoven began to lose his hearing, but he threw himself even more deeply into his music, composing \"Fur Elise,\" \"Sonata Pathetique\" and the dramatic \"Fifth Symphony\" years later, audience members heard what he could not and leapt to their feet in ecstatic appreciation for such passionate music. His creativity gave the world then, as it does today, music that stirs the soul. The video begins in 1827 with 30,000 people paying tribute to the great Beethoven in Vienna, Austria. Then the video switches to his life as a child. Beethoven was driven by his father without patience and love to practice playing the music of Mozart and Haydn on the piano; however, Beethoven preferred to improvise and play his own style of music. This enraged his father as it did many symphony patrons later in life. Beethoven was honored to be asked to move to Vienna and have Haydn as his instructor. After years of playing for royalty, Beethoven was frustrated that all the audiences wished only to hear music from Mozart and Haydn. So, Beethoven decided to move to the countryside where he could compose music as he wished. While living in the countryside, Beethoven noticed his hearing loss was getting more severe and feared going deaf. The world was going through a revolution. The America Colonies threw off the British Empire, and common people replaced the King and Queen of France. Beethoven believed that since the world was changing all around him that music should change also. Beethoven's performances were not embraced by the majority because of his visceral style and the war going on around him; however, Beethoven never gave up despite his despair and lack of encouragement. His courage to keep writing from the heart and his desire to play from the heart would eventually be accepted by the world. As a tribute to the soldiers, Beethoven was commissioned to write a symphony in honor of Wellington's victory over Napoleon. \"The Wellington's Victory\" was a favorite of the people of Vienna even though it was not one of Beethoven's favorites. Tragically, Beethoven's success could not be enjoyed. His health was fading quickly. In his last days, Beethoven finally wrote the symphony that touched his heart. The Ninth Symphony was his final work with the choral music put to Schiller's poem, \"Ode to Joy.\" \"Ode to Joy\" spoke to the heart with words, and Beethoven's Ninth Symphony spoke to the heart with music. Sadly, Beethoven did not conduct his last piece of work because of his complete hearing loss. The applause was not heard by Beethoven; but the sight of the audience standing and continually applauding was Beethoven's acknowledgment of the appreciation felt by the Vienna people and the world.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/2/2/w780.jpg",
-        "moviedb_id": 1606442
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8H0rekH4U1ZV2hwk5zNbRgToYr1.jpg"
       },
       {
         "id": "tt5102426:2:3",
         "title": "Harriet Tubman",
+        "released": "1996-06-01",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2005-01-01T00:00:01.000Z",
         "overview": "Harriet Tubman has never known what it means to be free. Having been born and raised into slavery, she works hard and does as she is told. However, she longs to be free and hopes to escape to the \"promise land.\" After hearing about an \"underground railroad\" and learning of a Quaker woman up the river who helps slaves \"get on,\" Harriet tells her father she is escaping. He fears for he life and tells her there isn't really an underground railroad, but she is determined to go. Once at the Quaker woman's home, Harriet learns that the Underground Railroad is a route guided by \"conductors\" to the North. She goes forward and makes it to the main station in Philadelphia, Pennsylvania. Once there, she is surprised to learn of the many different routes slaves are able to take to freedom. Hearing of her sister and family's proceeding sale, Harriet vows she will never be free until her family is free. Against the stationmaster's warnings, she heads South. Harriet continues to go back and forth from the North to the South and becomes known as the \"Moses of her people\" with a reward posted for her for $40,000. Harriet is able to successfully rescue her entire family, as well as 300 slaves on 17 dangerous missions to the Confederate South.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/2/3/w780.jpg",
-        "moviedb_id": 1606491
+        "thumbnail": "https://image.tmdb.org/t/p/w500/525ZLtuH7D7Va85bX37Z4RYUV0u.jpg"
       },
       {
         "id": "tt5102426:2:4",
         "title": "The Wright Brothers",
+        "released": "1996-06-01",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2005-01-01T00:00:02.000Z",
         "overview": "Two bicycle repairmen embark on their dream to fly. With no formal training as either scientists or engineers, they study Lilienthal's diagrams for his glider and learn from experience the keys to controlled flight. As young boys, Wilbur and Orville Wright are full of ideas, enthusiasm and dreams. Above their bicycle repair shop they discover how birds are able to balance by tilting their wings - wing warping. They want to make a glider to do the same thing. \"You have a dream, you should do it,\" their father encourages them. After writing to the \"center of knowledge for flight'\" Octave Chanute, they learn the best place to glide is Kitty Hawk, North Carolina. They tell Chanute about wing warping and make him promise not to tell anyone until they can perfect it. Their first attempts are unsuccessful, however, as they realize that Lilienthal's figures were incorrect. Wilbur and Orville begin experimenting with the figures. Meanwhile, others are beginning to take flight, but only in the beginning stages. Finally, Wilbur and Orville manage a controlled flight. All they need to do is add an engine. Chanute lets the wing-warping idea slip when he is challenged, but the Wright brothers are not worried - the rest of the world doesn't know how it works. After a 59 second flight, Wilbur and Orville take Santos-Durmont, the French flyer, up on his challenge to show the world they can fly in France and on August 8,1908 the Wright brothers demonstrate to the world the power of controlled flight.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/2/4/w780.jpg",
-        "moviedb_id": 1606492
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9kTmsGyIBgkftn3cdLqfj2FieEf.jpg"
       },
       {
         "id": "tt5102426:2:5",
         "title": "Helen Keller",
+        "released": "1996-06-01",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2005-01-01T00:00:03.000Z",
         "overview": "When Helen Keller was a young child, she contracted a high fever that left her sightless and unable to hear. Being the parents of a non-seeing and non-hearing child was a hardship on two loving parents who did all they could but seemed to do it in the wrong way. Out of desperation, they hired a young educator, Anne Sullivan, to teach and train the young Helen. Much to the parent's dismay, Sullivan was a strict and firm disciplinarian with the young, spoiled Keller girl. Sullivan and Helen Keller moved into a house not far down the lane from the main Keller house. There they began to develop a trust and relationship of love and respect for each other. This soon turned into an atmosphere that was ripe for learning without the interference of the Keller parents. Once Helen Keller began to put meaning with the finger spelling that she was doing, she began to learn many words at a rapid rate. Her world began to open and she was able to complete her education and continue advanced training at the university.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/2/5/w780.jpg",
-        "moviedb_id": 1606516
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A6ffdyhALHIC28zvs9VIsNUUMa3.jpg"
       },
       {
         "id": "tt5102426:2:6",
         "title": "Leonardo da Vinci",
+        "released": "1996-06-01",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2005-01-01T00:00:04.000Z",
         "overview": "A youthful Leonardo da Vinci studies art under his master, Verrochio in Florence, Italy in 1473. While working as an apprentice under Andrea del Verrocchio, Leonardo learns about color, shading, sculpturing, panel painting and painting of altarpieces. Self-discipline is the key to success in Verrochio's opinion. In 1498, Leonardo is under the service of the Duke and Duchess of Milan. He is commissioned to sculpt a statue of the Duke's father and paint \" The Last Supper\" for the monks in their dining hall. The Duchess of Milan asks Leonardo to produce a play about stars, planets and space. He is obviously not excited about the project because of the time it will take away from his masterpieces. During the play, Leonardo sees a young boy, Salai, steal some money from the stagehands. Salai tells Leonardo that he is homeless and hopes to become an artist like Leonardo some day. Leonardo invites Salai to live with him and tells him that he will teach him how to paint. The city of Milan erupts into fire while at war. Salai and Leonardo escape with all his sketches and return to Milan. Milan is different from what Leonardo remembers. The apprentice school is no longer being used. Leonardo meets a young Michelangelo. It becomes apparent that Michelangelo and Leonardo's thoughts about training in the arts are very different. Passion and creativity versus discipline and rules. Salai becomes reckless and rebellious. Leonardo strives to keep Salai on the path of righteousness. While trying to develop a method to conserve wall paintings, one of Leonardo's paintings begins to melt off the wall. Leonardo is discouraged and decides to return to Milan. Salai decides to stay in Florence with Michelangelo. Leonardo leaves feeling like a failure. Upon his return to Milan, he visits his painting, \"The Last Supper,\" and sees that young apprentices are using his painting as their study. The young apprentices ask to shake the master's hand, Leonardo da Vinci's hand.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/2/6/w780.jpg",
-        "moviedb_id": 1606517
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w4MhNOCoVhESccfzKSyNhB2ozDC.jpg"
       },
       {
         "id": "tt5102426:2:7",
         "title": "Joan of Arc",
+        "released": "1996-06-01",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2005-01-01T00:00:05.000Z",
         "overview": "As a young girl, Joan lived in the French countryside. One day, she heard voices from heaven talking to her. The voices told Joan that she was called to help fight for the freedom of France. They also told her that Prince Charles was to be anointed and crowned the rightful king of France. Joan went to see Prince Charles but the Prince said to send her away. The warrior, Le Hire, reminded Charles of a prophesy that said a young maiden would save France. Prince Charles agreed to see Joan but planned to prove that she was a fake. Charles switched clothes with his tailor and hid in the crowd of people when Joan entered the room. He believed if Joan had special powers, she would be able to identify him. Joan was not fooled and she quickly bowed before him. The Prince was convinced so he made her a commander in his army. Under Joan's command new supplies and soldiers made it into Orleans and the English fled. Talbot, the leader of the English military, believed Joan must be a witch because she could not have beat the English in battle without the help of the devil. Joan was captured and tried on the charges of witchcraft and heresy. Cauchon, a bishop of the church, found Joan guilty and sentenced her to death by fire. After Joan's death La Hire and Dunois asked King Charles for control of the army. They wanted to continue what Joan had begun. The war continued for twenty two years before Joan's people were set free. Twenty five years after Joan's death, the trial condemning her was pronounced invalid and her name was cleared.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/2/7/w780.jpg",
-        "moviedb_id": 1606518
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lrMXvKYIpChqRolttbt0TlOIM3.jpg"
       },
       {
         "id": "tt5102426:2:8",
         "title": "Marco Polo",
+        "released": "1997-06-01",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2005-01-01T00:00:06.000Z",
         "overview": "The time is 1296 in Turkey. Marco Polo, his father and his uncle have just returned after a twenty five-year journey of the East. They tell the Duke of Venice about the riches they have found. The Duke of Venice doubts the stories of riches from China. Not long after he returned a war broke out between the cities of Genoa and Venice. Marco went to fight in a war. He met a sailor named Rusticello. Rusticello was also a writer. Marco and his new friend are captured by the Duke and Duchess of Genoa. The Duchess was impressed with Marco Polo's stories and visits him in prison. Marco tells the Duchess about his adventures in China and Kublai Kahn. During this time, Rusticello continues to write about the adventures of Marco Polo. After spending years in prison, the war is over and Marco is released. Rustincello shows him the book he has written about his adventures. Marco doubts that anyone would believe him and asks Rusticello to share his stories. The Travels of Marco Polo became one of the most influential books of the Middle Ages.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/2/8/w780.jpg",
-        "moviedb_id": 1606520
+        "thumbnail": "https://image.tmdb.org/t/p/w500/puVzPPknslB7kE54bs2mldCGwtT.jpg"
       },
       {
         "id": "tt5102426:2:9",
         "title": "Galileo",
+        "released": "1997-06-01",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2005-01-01T00:00:07.000Z",
         "overview": "The time is 1589 in Pisa Italy. As a professor in a university classroom, Galileo questions the ideas of Aristotle. Knowing that he could be convicted of heresy, he continues to teach that the sun is the center of the universe and not the earth. He proves his theories by improving a toy called the spyglass. With his new invention of the telescope, he discovers Jupiter has moons revolving around it. This was the proof he needs to show that not everything revolves around the earth. Clavius, a friend of Galileos, convinces him to sign a document that says he will not teach that Aristotle is wrong, so he can continue to share his theories. Pope Urban tells Galileo that he can write a book if he presents both his and Aristotles views fairly. Columbe, being jealous of Galileo, finds the document signed by Galileo promising not to teach that Aristole is wrong. Columbe has a forger add to the document that Galileo also promises never to teach his own theories again. Galileo is found guilty of heresy and is sentenced to house arrest. His faithful servant, Sagredo, is at his side as he dies. Sagredo takes the writings of Galileo and smuggles them into Holland where they can be printed.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/2/9/w780.jpg",
-        "moviedb_id": 1553898
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rHtNMfimwjioJtEtMeVG0gwT5tl.jpg"
       },
       {
         "id": "tt5102426:2:10",
         "title": "Marie Curie",
+        "released": "1997-06-01",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2005-01-01T00:00:08.000Z",
         "overview": "As a young girl, Marie learns things quickly and her family knows she is very bright. Her country, Poland, is ruled by Russia and everyone has to learn Russian in order to attend the university, Marie watches her sister, Bronya, struggle to learn Russian, but for Marie learning the language is easy. The time has come for Bronya to go to the university. Marie accompanies her father and sister to the University of Warsaw. It is there they learn that all universities in Poland have been closed to women. After Marie graduates at the top of her class, she attends a secret university held in a local museum. Marie comes up with a plan that will allow both she and her sister to attend school at the Sorbonne in Paris. Marie works as a governess so she can support Bronya as she goes to school to become a doctor. After working for five years it is Marie's turn to go to Paris to study at the Sorbonne University. She is a top student and earns a masters degree in physics in just two years. The next year Marie earns a masters degree in mathematics. While in Paris, Marie meets and marries Pierre Curie. When Pierre is approached by Professor Lippman and Professor Bouty about becoming a professor at Sorbonne, he declines and says Marie is the best choice for the position. Pierre tells the professors of Marie's many accomplishments, including the discovery of radium. He tells how she demonstrated her love for science and mankind by giving away the secret of radium instead of selling it and becoming wealthy. Pierre tells how Marie is the first woman to receive her doctorate and the Nobel Prize. Because there has never been a woman professor at the Sorbonne, Professor Lippman and Professor Bouty will only allow Marie to work as a chief assistant to Pierre. Marie is thrilled to work with her husband at the university. Two years later, Pierre Curie is killed in an accident with a horse drawn wagon. With a new year about to begin at the Sorbonne, Professor Lippman and Professor Bouty ask Marie to join the school as a Professor of Physics. At first, Marie declines but then remembers a promise she made to Pierre - if one of us dies, the other must go on. Marie accepts the job and becomes the first woman professor at the Sorbonne.",
-        "thumbnail": "https://episodes.metahub.space/tt5102426/2/10/w780.jpg",
-        "moviedb_id": 1606522
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5OTic6hhIVm42KZg6g8AKsTLVH5.jpg"
       }
     ]
   }

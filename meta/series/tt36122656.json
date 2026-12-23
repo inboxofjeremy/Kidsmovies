@@ -16,556 +16,1068 @@
     "imdb": "tt36122656",
     "tmdb_id": "286170",
     "tvdb_id": "461334",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2025-06-06",
+        "episode_count": 27,
+        "poster_path": "/zLrGuZhORW4H8ILhc53eiCdfe03.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2026-01-09",
+        "episode_count": 23,
+        "poster_path": "/23EyMxte296dUtKnbGPBGkCYVa2.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 6200862,
+        "name": "Best Summer Ever?",
+        "overview": "Jack and Lily are half-siblings living on opposite ends of the world — until Jack shows up on Lily's doorstep for the summer. Their arguing sends the family's new grooming trailer careening through town and they must save their family's livelihood and Halmoni, who is stuck inside.",
+        "air_date": "2025-06-06",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": "/ijJGxT5HIcGt4Hehku8INXcbMM4.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6278905,
+        "name": "Sad, Single, and Stranded",
+        "overview": "Will and Min show Jack around to help him find a good story. Lily spills boba in Jack's suitcase and tries to hide the evidence.",
+        "air_date": "2025-06-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/zfvhvbQiMGPalMeJ6Gjiw178MFz.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6278907,
+        "name": "A Waste of a Perfect Summer Day",
+        "overview": "Jack tries to find the big picture as Lily shows him how to spend a perfect summer day in Canyon Valley.",
+        "air_date": "2025-06-13",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/yWrztiPijcOQzkjeO2TWpF8qEbO.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6292467,
+        "name": "Woori World",
+        "overview": "Lily and Jack embark on the epic quest of navigating their local Asian market, Woori World, competing to find a highly coveted box of imported Hallasand cookies.",
+        "air_date": "2025-06-20",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/kxDyFVEwc5izjWmFC62DZzq81RH.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6292471,
+        "name": "Finding FlamingoFan85",
+        "overview": "When someone trashes the Groom & Board with a nasty online review, Lily won't rest until she finds out who FlamingoFan85 really is. With Jack's help, the mystery only gets weirder.",
+        "air_date": "2025-06-20",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/hyg8imOS43zvOnBoA4sBZPVxNQ.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6292472,
+        "name": "Just a Little Pipe Problem",
+        "overview": "When Jack and Lily mess up the plumbing at the Groom & Board, things spiral fast! While Min and Jack rush to the hardware store for a fix, Lily and Will try to clean up the mess.",
+        "air_date": "2025-06-21",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/bhtQWdIsSFhSurbIzLoZNLBsMGe.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6292475,
+        "name": "Camp Chuck",
+        "overview": "Chuck's got a new hustle: theatre camp! Jack and Lily are sure it's a scam, but there's more to the chaotic show than they realized.",
+        "air_date": "2025-06-21",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/50gvR63YPWPMDsAlTGxnrA19NJp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6292615,
+        "name": "The Three Ravens",
+        "overview": "Ellie and the kids investigate cryptic Mrs. Withers, but when Jack goes missing in her creepy home, Ellie and Lily must save him.",
+        "air_date": "2025-06-27",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/suLtFRROxwfAfiPqAyDmaEhSdPB.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6292616,
+        "name": "Left Holding the Bag",
+        "overview": "Eager to become master criminals, Lily and Jack help Chuck with his dirty laundry, but are they ready for a life of crime?",
+        "air_date": "2025-06-27",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/3Nn7j15T4uAlotFQQXj2ck7RtGE.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6324238,
+        "name": "The Meatball of Canyon Valley",
+        "overview": "When Halmoni chooses Jack over Lily to be her Trot dance competition partner, a jealous Lily seeks revenge.",
+        "air_date": "2025-07-11",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/ujparFONGrEnG9g31LNo0ol69A9.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6324240,
+        "name": "Sticky Fingers",
+        "overview": "Min asks Jack to run a simple errand, but Charlie the Gibbon intervenes, sending Jack and Lily chasing after him.",
+        "air_date": "2025-07-11",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/1rAC8C3aP389XKqk0YCZS2PUBxA.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6352690,
+        "name": "Warriors Against the Realm",
+        "overview": "Lily introduces Jack to her favorite video game, but when he keeps losing, Jack binges the game and turns into a toxic troll.",
+        "air_date": "2025-07-18",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/2pSYVT0t8U1URvuvcMaSYVsnLwl.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6352691,
+        "name": "Sungandeul",
+        "overview": "Slice of life vignettes that illustrate the modern-day family dynamic.",
+        "air_date": "2025-07-18",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/9d7oGGJYGQpzDL7wjlpQdlqxi63.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6399543,
+        "name": "The Boba-Get",
+        "overview": "The kids try to save the café using pucker limes, but are quickly forced to save Canyon Valley from the pucker.",
+        "air_date": "2025-07-25",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/dYmeIHvKZg1V45jaBcDMRe4Ey4O.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6399545,
+        "name": "Be Your Own Bean",
+        "overview": "Lily and Min both realize how similar they are to their moms.",
+        "air_date": "2025-07-25",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/dm8A6aWU85IFQRYZ8VjWWfJoaXm.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6399548,
+        "name": "Meats of Strength",
+        "overview": "Beef invites Jack to a sleepover, but Jack, a sleepover newbie, freaks out over impressing his friend.",
+        "air_date": "2025-08-01",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/gzuGweE3bXfQgD30plsGvyiP6DI.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6399551,
+        "name": "Dead Ed's",
+        "overview": "Jack and Lily try to prove they're the one true local, enduring a series of bizarre quests in the local dive.",
+        "air_date": "2025-08-01",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/aLzsv10XspRVxF8J2lPNPssy5Vd.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6426852,
+        "name": "The Secret of Lake Island",
+        "overview": "Lily introduces Jack to the deserted Lake Island theme park. When they get stranded, their new friendship quickly crumbles.",
+        "air_date": "2025-08-08",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/nLIDZGJ1JHdQSItOhC8ymFFbG73.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6426858,
+        "name": "Father, Son, and Furniture Store",
+        "overview": "Will tries to connect with Jack at the oddball store Mike A's, but everything goes awry and they must fight.",
+        "air_date": "2025-08-08",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/1A1pkEoEetAW9zkRgBXIjxTQYeV.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6442188,
+        "name": "LAD",
+        "overview": "Lily and her BFFs Anusha and Debs fight to win the coveted trophy at Hank n Beans arcade.",
+        "air_date": "2025-08-15",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/xBtgM29RudAu9vSUX4baGKXgblP.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6442191,
+        "name": "Before 10am",
+        "overview": "Determined to learn the truth about Jack's secret morning life, Lily does the unthinkable and wakes up early but her sleuthing gets them both in big trouble.",
+        "air_date": "2025-08-15",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/yGBCOg8nrPP5atdE9Dtgb4dVeVH.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6555445,
+        "name": "Mrs. Withers' Parables",
+        "overview": "In an anthology of Halloween stories told by Mrs. Withers, Min encounters a terrifying doppelganger, Will fends off a Toastpocalypse, Jack and Lily bury the wrong pet, and the kids get sucked into a video game.",
+        "air_date": "2025-10-03",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 22,
+        "still_path": "/bxCn13DJc5c14Xmd4ZlfYXnC7fG.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6691273,
+        "name": "Where There's a Will, There's a Way",
+        "overview": "During a heatwave, Will tries to fix the broken air conditioning to protect his family.",
+        "air_date": "2025-12-12",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": "/5kbY6MQu1mVEP2xKjA70UEIVrO7.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6691280,
+        "name": "Lost in Sauce",
+        "overview": "Ellie's bossy behavior at Raven Club makes Jack and Lil quit, forcing her to save her friendships and her investigation.",
+        "air_date": "2025-12-12",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": "/vL82LWhJ05iRytJ1uKveG5lIf5U.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6691284,
+        "name": "Journey to the Otter Side",
+        "overview": "The family is excited to take Jack to Lake World, Lily's favorite theme park. However, after a disappointing day, they discover Lily's favorite ride has vanished. The children must embark on a thrilling adventure to find it and save their holiday.",
+        "air_date": "2026-01-02",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 22,
+        "still_path": "/97vn247pLYQLMCkZUyHWZf2BUGn.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6691282,
+        "name": "N/A",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6691283,
+        "name": "N/A",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6552935,
+        "name": "Basic Zipper Merging Etiquette",
+        "overview": "The family gets stuck in a traffic jam that leads to all human civility getting thrown out the passenger side window.",
+        "air_date": "2026-01-09",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/4W6c5HIXQiqpd7nSXLQE8JiouAp.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6552936,
+        "name": "How to Bag a Beast",
+        "overview": "Jack and Lily attempt to catch a legendary town fish, despite horror stories from townsfolk who have tried and failed before them.",
+        "air_date": "2026-01-09",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/nfGBuKpxXwhEeIkpYVtasKPC5Jz.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6785010,
+        "name": "Follow the Sprinkles",
+        "overview": "When Lily begins digging to discover why her favorite ice cream van is selling shaved ice, she uncovers a town-wide conspiracy.",
+        "air_date": "2026-01-16",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/wovpN3zmbd5vxuQa1J8udQt5GGy.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6785009,
+        "name": "Canyon Valley V. Dirk",
+        "overview": "Dirk is wrongly accused of stealing a Canyon Valley landmark, so Min comes out of retirement as a lawyer to help him.",
+        "air_date": "2026-01-16",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/6rDlSftUUM2bx66qHyP4NIbOcpn.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6691444,
+        "name": "Wrong Text",
+        "overview": "Jack gets his first phone and immediately sends the wrong text to Will, forcing the kids to do whatever it takes to delete it.",
+        "air_date": "2026-01-23",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/42eT2AFEPauWyf8mM5TwvDD3cF7.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 6691445,
+        "name": "Emergency Family Tribunal",
+        "overview": "When the last hallasand goes missing, fingers point to Halmoni and only a family tribunal will set the record straight.",
+        "air_date": "2026-01-23",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/e0VFoM9W9EMBL559uWMgzqSFhOH.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 6785086,
+        "name": "J-LAD",
+        "overview": "Jack hangs with LAD, but his desperate attempts to fit in have disastrous consequences.",
+        "air_date": "2026-01-30",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/k1DMrTNkduP04TyKODeOXvDAiVH.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6785087,
+        "name": "Big Honey",
+        "overview": "Jack and Lil both think they are entitled to their grandparents bee farm. But when they realize that Grandma and Grandpa Wylde intend to sell it to a major corporation, they must team up to stop the deal at all costs.",
+        "air_date": "2026-01-30",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/wRUq0faqrFaJ6OFdcrnejj9bbQE.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6785088,
+        "name": "Caught Rubber-Handed",
+        "overview": "Chuck moves in with the Wylde-Paks after Lily and Jack accidentally destroy his house, but they must hide his awful roommate habits from their parents.",
+        "air_date": "2026-02-06",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/5eveuvPMXgfaYKcJCeKvN0cwLrL.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6785089,
+        "name": "And... Action!",
+        "overview": "Seeking closure on her favorite K-Drama, Lily films her own finale with her family as the cast and crew.",
+        "air_date": "2026-02-06",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/vuERGnWIGU6WszE9FfVDmvClSVg.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6785091,
+        "name": "Prison Break",
+        "overview": "When Jack and Lil are grounded by Will and Min, who are then grounded by Halmoni, the family team up to escape their punishment.",
+        "air_date": "2026-02-13",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/aUPyYGVhS4akmAMBoaQgWPbMvQE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6785090,
+        "name": "Canyon Valley Film Festival",
+        "overview": "Canyon Valley hosts a festival and Jack’s excited to enter, until the pressure to deliver a masterpiece gets to him.",
+        "air_date": "2026-02-13",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/zVx2QQTeDQIzr9QdknSqcHf9ivU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6785092,
+        "name": "Dubu",
+        "overview": "Halmoni falls in love with a customer's dog, and rather than return him, she dog-naps him and goes on the lam.",
+        "air_date": "2026-02-20",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/bM61juQjGqoCNZ54eMNhEQo4X7e.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6785093,
+        "name": "Jack's Day Off",
+        "overview": "Jack volunteers to run the Groom & Board solo, but when a pet snake causes chaos he must protect the other pets from the jaws of death!",
+        "air_date": "2026-02-20",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/mFb2ScXGyRAXYxWhChxjPq3BiwN.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6785119,
+        "name": "Summer Chuseok",
+        "overview": "In an attempt to get out of the dentist, Lily insists on a summer celebration of the fall holiday Chuseok.",
+        "air_date": "2025-02-27",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/89DTHys5xB3qBFE6qz1N1YnEOIw.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6785120,
+        "name": "Putting Up with the Plovers",
+        "overview": "When Will accidentally befriends an annoying man, his sorry attempts at a break-up make things painfully awkward for the whole family.",
+        "air_date": "2025-02-27",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/mbiEB2TY6Ok8G2KIvtoiaBzU7a.jpg",
+        "vote_average": 7
+      },
+      {
+        "id": 6785121,
+        "name": "The Real Woori World",
+        "overview": "Min tries to avoid the usual Woori World chaos, but when the family splits up, they all get lost in their own fiascos.",
+        "air_date": "2026-03-06",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/pKbjSoKRUyoedaNsyYB0E5CT7AP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6785122,
+        "name": "The Collector",
+        "overview": "Jack’s mission to find the rare DVD sequel of his favorite movie leads him to the mysterious Collector.",
+        "air_date": "2026-03-06",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/6GeWSX6fwRvsDrsOIZM7XihbU8X.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6785123,
+        "name": "Halmoni Learns the Internet",
+        "overview": "Halmoni feels she looks helpless about technology, so she becomes a master hacker and vows to destroy their internet forever.",
+        "air_date": "2026-03-13",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/61IiZ0MhIS8Zq2IDMsjyDPASk6G.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6785124,
+        "name": "The Library",
+        "overview": "Lily must retrieve a book from the dreaded library, a horrifying maze of unknown terrors.",
+        "air_date": "2026-03-13",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/oIaJraoQGCORh4Mdgewg84RViAn.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6785125,
+        "name": "Date Night",
+        "overview": "Will and Min’s date ends up in a rideshare turf war. Meanwhile, at home, Halmoni throws a party as the kids try to prove they can watch themselves.",
+        "air_date": "2026-04-03",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/vxS9BNEhGQLwxZ51KzvtqHAm1aq.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6785126,
+        "name": "Behind the Jingle",
+        "overview": "The family gets famous after their Groom & Board Jingle hits #1, but fame is fickle and tears them apart.",
+        "air_date": "2026-04-03",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/pHwZjBF0LY1CBWnVlOFh1B184Pl.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 6785127,
+        "name": "Best Summer Ever!",
+        "overview": "The end of the summer has arrived and the family throws Jack a goodbye party, but he only cares about impressing his mom when she comes to Canyon Valley. When she arrives at the airport, the kids go on a wild adventure to get Jack there on time.",
+        "air_date": "2026-04-10",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 22,
+        "still_path": "/34jY2CjfK2gFW1I8AMPdkdAnBK0.jpg",
+        "vote_average": 7
+      }
+    ],
     "videos": [
       {
         "id": "tt36122656:1:1",
         "title": "Best Summer Ever?",
+        "released": "2025-06-06",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2025-06-06T00:00:00.000Z",
         "overview": "Jack and Lily are half-siblings living on opposite ends of the world — until Jack shows up on Lily's doorstep for the summer. Their arguing sends the family's new grooming trailer careening through town and they must save their family's livelihood and Halmoni, who is stuck inside.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/1/w780.jpg",
-        "moviedb_id": 6200862
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ijJGxT5HIcGt4Hehku8INXcbMM4.jpg",
+        "runtime": 22
       },
       {
         "id": "tt36122656:1:2",
         "title": "Sad, Single, and Stranded",
+        "released": "2025-06-13",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2025-06-13T00:00:00.000Z",
         "overview": "Will and Min show Jack around to help him find a good story. Lily spills boba in Jack's suitcase and tries to hide the evidence.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/2/w780.jpg",
-        "moviedb_id": 6278905
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zfvhvbQiMGPalMeJ6Gjiw178MFz.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:3",
         "title": "A Waste of a Perfect Summer Day",
+        "released": "2025-06-13",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2025-06-13T00:00:01.000Z",
         "overview": "Jack tries to find the big picture as Lily shows him how to spend a perfect summer day in Canyon Valley.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/3/w780.jpg",
-        "moviedb_id": 6278907
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yWrztiPijcOQzkjeO2TWpF8qEbO.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:4",
         "title": "Woori World",
+        "released": "2025-06-20",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2025-06-20T00:00:00.000Z",
         "overview": "Lily and Jack embark on the epic quest of navigating their local Asian market, Woori World, competing to find a highly coveted box of imported Hallasand cookies.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/4/w780.jpg",
-        "moviedb_id": 6292467
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kxDyFVEwc5izjWmFC62DZzq81RH.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:5",
         "title": "Finding FlamingoFan85",
+        "released": "2025-06-20",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2025-06-20T00:00:01.000Z",
         "overview": "When someone trashes the Groom & Board with a nasty online review, Lily won't rest until she finds out who FlamingoFan85 really is. With Jack's help, the mystery only gets weirder.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/5/w780.jpg",
-        "moviedb_id": 6292471
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hyg8imOS43zvOnBoA4sBZPVxNQ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:6",
         "title": "Just a Little Pipe Problem",
+        "released": "2025-06-21",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2025-06-21T00:00:00.000Z",
         "overview": "When Jack and Lily mess up the plumbing at the Groom & Board, things spiral fast! While Min and Jack rush to the hardware store for a fix, Lily and Will try to clean up the mess.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/6/w780.jpg",
-        "moviedb_id": 6292472
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bhtQWdIsSFhSurbIzLoZNLBsMGe.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:7",
         "title": "Camp Chuck",
+        "released": "2025-06-21",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2025-06-21T00:00:01.000Z",
         "overview": "Chuck's got a new hustle: theatre camp! Jack and Lily are sure it's a scam, but there's more to the chaotic show than they realized.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/7/w780.jpg",
-        "moviedb_id": 6292475
+        "thumbnail": "https://image.tmdb.org/t/p/w500/50gvR63YPWPMDsAlTGxnrA19NJp.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:8",
         "title": "The Three Ravens",
+        "released": "2025-06-27",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2025-06-27T00:00:00.000Z",
         "overview": "Ellie and the kids investigate cryptic Mrs. Withers, but when Jack goes missing in her creepy home, Ellie and Lily must save him.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/8/w780.jpg",
-        "moviedb_id": 6292615
+        "thumbnail": "https://image.tmdb.org/t/p/w500/suLtFRROxwfAfiPqAyDmaEhSdPB.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:9",
         "title": "Left Holding the Bag",
+        "released": "2025-06-27",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2025-06-27T00:00:01.000Z",
         "overview": "Eager to become master criminals, Lily and Jack help Chuck with his dirty laundry, but are they ready for a life of crime?",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/9/w780.jpg",
-        "moviedb_id": 6292616
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3Nn7j15T4uAlotFQQXj2ck7RtGE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:10",
         "title": "The Meatball of Canyon Valley",
+        "released": "2025-07-11",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2025-07-11T00:00:00.000Z",
         "overview": "When Halmoni chooses Jack over Lily to be her Trot dance competition partner, a jealous Lily seeks revenge.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/10/w780.jpg",
-        "moviedb_id": 6324238
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ujparFONGrEnG9g31LNo0ol69A9.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:11",
         "title": "Sticky Fingers",
+        "released": "2025-07-11",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2025-07-11T00:00:01.000Z",
         "overview": "Min asks Jack to run a simple errand, but Charlie the Gibbon intervenes, sending Jack and Lily chasing after him.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/11/w780.jpg",
-        "moviedb_id": 6324240
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1rAC8C3aP389XKqk0YCZS2PUBxA.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:12",
         "title": "Warriors Against the Realm",
+        "released": "2025-07-18",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2025-07-18T00:00:00.000Z",
         "overview": "Lily introduces Jack to her favorite video game, but when he keeps losing, Jack binges the game and turns into a toxic troll.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/12/w780.jpg",
-        "moviedb_id": 6352690
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2pSYVT0t8U1URvuvcMaSYVsnLwl.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:13",
         "title": "Sungandeul",
+        "released": "2025-07-18",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2025-07-18T00:00:01.000Z",
         "overview": "Slice of life vignettes that illustrate the modern-day family dynamic.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/13/w780.jpg",
-        "moviedb_id": 6352691
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9d7oGGJYGQpzDL7wjlpQdlqxi63.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:14",
         "title": "The Boba-Get",
+        "released": "2025-07-25",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2025-07-25T00:00:00.000Z",
         "overview": "The kids try to save the café using pucker limes, but are quickly forced to save Canyon Valley from the pucker.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/14/w780.jpg",
-        "moviedb_id": 6399543
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dYmeIHvKZg1V45jaBcDMRe4Ey4O.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:15",
         "title": "Be Your Own Bean",
+        "released": "2025-07-25",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2025-07-25T00:00:01.000Z",
         "overview": "Lily and Min both realize how similar they are to their moms.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/15/w780.jpg",
-        "moviedb_id": 6399545
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dm8A6aWU85IFQRYZ8VjWWfJoaXm.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:16",
         "title": "Meats of Strength",
+        "released": "2025-08-01",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2025-08-01T00:00:00.000Z",
         "overview": "Beef invites Jack to a sleepover, but Jack, a sleepover newbie, freaks out over impressing his friend.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/16/w780.jpg",
-        "moviedb_id": 6399548
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gzuGweE3bXfQgD30plsGvyiP6DI.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:17",
         "title": "Dead Ed's",
+        "released": "2025-08-01",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2025-08-01T00:00:01.000Z",
         "overview": "Jack and Lily try to prove they're the one true local, enduring a series of bizarre quests in the local dive.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/17/w780.jpg",
-        "moviedb_id": 6399551
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aLzsv10XspRVxF8J2lPNPssy5Vd.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:18",
         "title": "The Secret of Lake Island",
+        "released": "2025-08-08",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2025-08-08T00:00:00.000Z",
         "overview": "Lily introduces Jack to the deserted Lake Island theme park. When they get stranded, their new friendship quickly crumbles.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/18/w780.jpg",
-        "moviedb_id": 6426852
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nLIDZGJ1JHdQSItOhC8ymFFbG73.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:19",
         "title": "Father, Son, and Furniture Store",
+        "released": "2025-08-08",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2025-08-08T00:00:01.000Z",
         "overview": "Will tries to connect with Jack at the oddball store Mike A's, but everything goes awry and they must fight.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/19/w780.jpg",
-        "moviedb_id": 6426858
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1A1pkEoEetAW9zkRgBXIjxTQYeV.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:20",
         "title": "LAD",
+        "released": "2025-08-15",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2025-08-15T00:00:00.000Z",
         "overview": "Lily and her BFFs Anusha and Debs fight to win the coveted trophy at Hank n Beans arcade.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/20/w780.jpg",
-        "moviedb_id": 6442188
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xBtgM29RudAu9vSUX4baGKXgblP.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:21",
         "title": "Before 10am",
+        "released": "2025-08-15",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2025-08-15T00:00:01.000Z",
         "overview": "Determined to learn the truth about Jack's secret morning life, Lily does the unthinkable and wakes up early but her sleuthing gets them both in big trouble.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/21/w780.jpg",
-        "moviedb_id": 6442191
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yGBCOg8nrPP5atdE9Dtgb4dVeVH.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:22",
         "title": "Mrs. Withers' Parables",
+        "released": "2025-10-03",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2025-10-03T00:00:00.000Z",
         "overview": "In an anthology of Halloween stories told by Mrs. Withers, Min encounters a terrifying doppelganger, Will fends off a Toastpocalypse, Jack and Lily bury the wrong pet, and the kids get sucked into a video game.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/22/w780.jpg",
-        "moviedb_id": 6555445
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bxCn13DJc5c14Xmd4ZlfYXnC7fG.jpg",
+        "runtime": 22
       },
       {
         "id": "tt36122656:1:23",
         "title": "Where There's a Will, There's a Way",
+        "released": "2025-12-12",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2025-12-12T00:00:00.000Z",
         "overview": "During a heatwave, Will tries to fix the broken air conditioning to protect his family.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/23/w780.jpg",
-        "moviedb_id": 6691273
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5kbY6MQu1mVEP2xKjA70UEIVrO7.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:24",
         "title": "Lost in Sauce",
+        "released": "2025-12-12",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2025-12-12T00:00:01.000Z",
         "overview": "Ellie's bossy behavior at Raven Club makes Jack and Lil quit, forcing her to save her friendships and her investigation.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/24/w780.jpg",
-        "moviedb_id": 6691280
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vL82LWhJ05iRytJ1uKveG5lIf5U.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:1:25",
         "title": "Journey to the Otter Side",
+        "released": "2026-01-02",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2026-01-02T00:00:00.000Z",
         "overview": "The family is excited to take Jack to Lake World, Lily's favorite theme park. However, after a disappointing day, they discover Lily's favorite ride has vanished. The children must embark on a thrilling adventure to find it and save their holiday.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/25/w780.jpg",
-        "moviedb_id": 6691284
+        "thumbnail": "https://image.tmdb.org/t/p/w500/97vn247pLYQLMCkZUyHWZf2BUGn.jpg",
+        "runtime": 22
       },
       {
         "id": "tt36122656:1:26",
         "title": "N/A",
         "season": 1,
-        "episode": 26,
-        "number": 26,
-        "released": "2026-01-02T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/26/w780.jpg",
-        "moviedb_id": 6691282
+        "episode": 26
       },
       {
         "id": "tt36122656:1:27",
         "title": "N/A",
         "season": 1,
-        "episode": 27,
-        "number": 27,
-        "released": "2026-01-02T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/1/27/w780.jpg",
-        "moviedb_id": 6691283
+        "episode": 27
       },
       {
         "id": "tt36122656:2:1",
         "title": "Basic Zipper Merging Etiquette",
+        "released": "2026-01-09",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2026-01-09T00:00:00.000Z",
         "overview": "The family gets stuck in a traffic jam that leads to all human civility getting thrown out the passenger side window.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/1/w780.jpg",
-        "moviedb_id": 6552935
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4W6c5HIXQiqpd7nSXLQE8JiouAp.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:2",
         "title": "How to Bag a Beast",
+        "released": "2026-01-09",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2026-01-09T00:00:01.000Z",
         "overview": "Jack and Lily attempt to catch a legendary town fish, despite horror stories from townsfolk who have tried and failed before them.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/2/w780.jpg",
-        "moviedb_id": 6552936
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nfGBuKpxXwhEeIkpYVtasKPC5Jz.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:3",
         "title": "Follow the Sprinkles",
+        "released": "2026-01-16",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2026-01-16T00:00:00.000Z",
         "overview": "When Lily begins digging to discover why her favorite ice cream van is selling shaved ice, she uncovers a town-wide conspiracy.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/3/w780.jpg",
-        "moviedb_id": 6785010
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wovpN3zmbd5vxuQa1J8udQt5GGy.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:4",
         "title": "Canyon Valley V. Dirk",
+        "released": "2026-01-16",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2026-01-16T00:00:01.000Z",
         "overview": "Dirk is wrongly accused of stealing a Canyon Valley landmark, so Min comes out of retirement as a lawyer to help him.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/4/w780.jpg",
-        "moviedb_id": 6785009
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6rDlSftUUM2bx66qHyP4NIbOcpn.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:5",
         "title": "Wrong Text",
+        "released": "2026-01-23",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2026-01-23T00:00:00.000Z",
         "overview": "Jack gets his first phone and immediately sends the wrong text to Will, forcing the kids to do whatever it takes to delete it.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/5/w780.jpg",
-        "moviedb_id": 6691444
+        "thumbnail": "https://image.tmdb.org/t/p/w500/42eT2AFEPauWyf8mM5TwvDD3cF7.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:6",
         "title": "Emergency Family Tribunal",
+        "released": "2026-01-23",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2026-01-23T00:00:01.000Z",
         "overview": "When the last hallasand goes missing, fingers point to Halmoni and only a family tribunal will set the record straight.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/6/w780.jpg",
-        "moviedb_id": 6691445
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e0VFoM9W9EMBL559uWMgzqSFhOH.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:7",
         "title": "J-LAD",
+        "released": "2026-01-30",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2026-01-30T00:00:00.000Z",
         "overview": "Jack hangs with LAD, but his desperate attempts to fit in have disastrous consequences.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/7/w780.jpg",
-        "moviedb_id": 6785086
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k1DMrTNkduP04TyKODeOXvDAiVH.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:8",
         "title": "Big Honey",
+        "released": "2026-01-30",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2026-01-30T00:00:01.000Z",
         "overview": "Jack and Lil both think they are entitled to their grandparents bee farm. But when they realize that Grandma and Grandpa Wylde intend to sell it to a major corporation, they must team up to stop the deal at all costs.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/8/w780.jpg",
-        "moviedb_id": 6785087
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wRUq0faqrFaJ6OFdcrnejj9bbQE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:9",
         "title": "Caught Rubber-Handed",
+        "released": "2026-02-06",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2026-02-06T00:00:00.000Z",
         "overview": "Chuck moves in with the Wylde-Paks after Lily and Jack accidentally destroy his house, but they must hide his awful roommate habits from their parents.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/9/w780.jpg",
-        "moviedb_id": 6785088
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5eveuvPMXgfaYKcJCeKvN0cwLrL.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:10",
         "title": "And... Action!",
+        "released": "2026-02-06",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2026-02-06T00:00:01.000Z",
         "overview": "Seeking closure on her favorite K-Drama, Lily films her own finale with her family as the cast and crew.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/10/w780.jpg",
-        "moviedb_id": 6785089
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vuERGnWIGU6WszE9FfVDmvClSVg.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:11",
         "title": "Prison Break",
+        "released": "2026-02-13",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2026-02-13T00:00:00.000Z",
         "overview": "When Jack and Lil are grounded by Will and Min, who are then grounded by Halmoni, the family team up to escape their punishment.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/11/w780.jpg",
-        "moviedb_id": 6785091
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aUPyYGVhS4akmAMBoaQgWPbMvQE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:12",
         "title": "Canyon Valley Film Festival",
+        "released": "2026-02-13",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2026-02-13T00:00:01.000Z",
         "overview": "Canyon Valley hosts a festival and Jack’s excited to enter, until the pressure to deliver a masterpiece gets to him.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/12/w780.jpg",
-        "moviedb_id": 6785090
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zVx2QQTeDQIzr9QdknSqcHf9ivU.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:13",
         "title": "Dubu",
+        "released": "2026-02-20",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2026-02-20T00:00:00.000Z",
         "overview": "Halmoni falls in love with a customer's dog, and rather than return him, she dog-naps him and goes on the lam.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/13/w780.jpg",
-        "moviedb_id": 6785092
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bM61juQjGqoCNZ54eMNhEQo4X7e.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:14",
         "title": "Jack's Day Off",
+        "released": "2026-02-20",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2026-02-20T00:00:01.000Z",
         "overview": "Jack volunteers to run the Groom & Board solo, but when a pet snake causes chaos he must protect the other pets from the jaws of death!",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/14/w780.jpg",
-        "moviedb_id": 6785093
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mFb2ScXGyRAXYxWhChxjPq3BiwN.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:15",
         "title": "Summer Chuseok",
+        "released": "2025-02-27",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2026-02-20T00:00:02.000Z",
         "overview": "In an attempt to get out of the dentist, Lily insists on a summer celebration of the fall holiday Chuseok.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/15/w780.jpg",
-        "moviedb_id": 6785119
+        "thumbnail": "https://image.tmdb.org/t/p/w500/89DTHys5xB3qBFE6qz1N1YnEOIw.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:16",
         "title": "Putting Up with the Plovers",
+        "released": "2025-02-27",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2026-02-20T00:00:03.000Z",
         "overview": "When Will accidentally befriends an annoying man, his sorry attempts at a break-up make things painfully awkward for the whole family.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/16/w780.jpg",
-        "moviedb_id": 6785120
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mbiEB2TY6Ok8G2KIvtoiaBzU7a.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:17",
         "title": "The Real Woori World",
+        "released": "2026-03-06",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2026-03-06T00:00:00.000Z",
         "overview": "Min tries to avoid the usual Woori World chaos, but when the family splits up, they all get lost in their own fiascos.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/17/w780.jpg",
-        "moviedb_id": 6785121
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pKbjSoKRUyoedaNsyYB0E5CT7AP.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:18",
         "title": "The Collector",
+        "released": "2026-03-06",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2026-03-06T00:00:01.000Z",
         "overview": "Jack’s mission to find the rare DVD sequel of his favorite movie leads him to the mysterious Collector.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/18/w780.jpg",
-        "moviedb_id": 6785122
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6GeWSX6fwRvsDrsOIZM7XihbU8X.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:19",
         "title": "Halmoni Learns the Internet",
+        "released": "2026-03-13",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2026-03-13T00:00:00.000Z",
         "overview": "Halmoni feels she looks helpless about technology, so she becomes a master hacker and vows to destroy their internet forever.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/19/w780.jpg",
-        "moviedb_id": 6785123
+        "thumbnail": "https://image.tmdb.org/t/p/w500/61IiZ0MhIS8Zq2IDMsjyDPASk6G.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:20",
         "title": "The Library",
+        "released": "2026-03-13",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2026-03-13T00:00:01.000Z",
         "overview": "Lily must retrieve a book from the dreaded library, a horrifying maze of unknown terrors.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/20/w780.jpg",
-        "moviedb_id": 6785124
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oIaJraoQGCORh4Mdgewg84RViAn.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:21",
         "title": "Date Night",
+        "released": "2026-04-03",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2026-04-03T00:00:00.000Z",
         "overview": "Will and Min’s date ends up in a rideshare turf war. Meanwhile, at home, Halmoni throws a party as the kids try to prove they can watch themselves.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/21/w780.jpg",
-        "moviedb_id": 6785125
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vxS9BNEhGQLwxZ51KzvtqHAm1aq.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:22",
         "title": "Behind the Jingle",
+        "released": "2026-04-03",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2026-04-03T00:00:01.000Z",
         "overview": "The family gets famous after their Groom & Board Jingle hits #1, but fame is fickle and tears them apart.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/22/w780.jpg",
-        "moviedb_id": 6785126
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pHwZjBF0LY1CBWnVlOFh1B184Pl.jpg",
+        "runtime": 11
       },
       {
         "id": "tt36122656:2:23",
         "title": "Best Summer Ever!",
+        "released": "2026-04-10",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2026-04-10T00:00:00.000Z",
         "overview": "The end of the summer has arrived and the family throws Jack a goodbye party, but he only cares about impressing his mom when she comes to Canyon Valley. When she arrives at the airport, the kids go on a wild adventure to get Jack there on time.",
-        "thumbnail": "https://episodes.metahub.space/tt36122656/2/23/w780.jpg",
-        "moviedb_id": 6785127
+        "thumbnail": "https://image.tmdb.org/t/p/w500/34jY2CjfK2gFW1I8AMPdkdAnBK0.jpg",
+        "runtime": 22
       }
     ]
   }

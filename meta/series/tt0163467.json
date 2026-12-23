@@ -17,202 +17,821 @@
     "imdb": "tt0163467",
     "tmdb_id": "5657",
     "tvdb_id": "87331",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "1981-12-19",
+        "episode_count": 2,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Series 1",
+        "overview": "",
+        "air_date": "1980-09-05",
+        "episode_count": 8,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Series 2",
+        "overview": "",
+        "air_date": "1981-04-03",
+        "episode_count": 5,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Series 3",
+        "overview": "",
+        "air_date": "1981-09-04",
+        "episode_count": 8,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Series 4",
+        "overview": "",
+        "air_date": "1982-09-17",
+        "episode_count": 17,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3808411,
+        "name": "Merry Christmas Mickey",
+        "overview": "",
+        "air_date": "1981-12-19",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3808412,
+        "name": "PantoMickey",
+        "overview": "When the school pantomime is cancelled, Mickey organizes his own.",
+        "air_date": "1981-12-26",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364955,
+        "name": "Metal Mickey Lives",
+        "overview": "Ken Wilberforce is building a robot he has named Metal Mickey. It becomes sentient when girl next door Janey feeds it a Galactic Fizzbomb. Now all Ken and his siblings have to do is to convince their dad that Mickey can be useful around the house so he will let them keep him.",
+        "air_date": "1980-09-06",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364956,
+        "name": "School Master Mickey",
+        "overview": "Granny and Metal Mickey have done Steve and Haley's homework. Mickey's answers are so outstanding that the teachers immediately suspect foul play and end up deducing Gran is scientific a genius.",
+        "air_date": "1980-09-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364957,
+        "name": "Mickey Makes Money",
+        "overview": "Mickey acquires the power to reproduce money in order to replace father's plants and Granny ends up on trial for counterfeiting.",
+        "air_date": "1980-09-20",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364959,
+        "name": "Taking The Mickey",
+        "overview": "Burglars Jonathan and Harry break into the Wilberforce home and decide to kidnap Metal Mickey and hold him for ransom. However, Mr. W has no intention of paying. Not even when Granny stumbles upon the burglar's hiding place and gets kidnapped as well.",
+        "air_date": "1980-09-27",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364960,
+        "name": "Hiccy Mickey",
+        "overview": "Father warns his family that he is expecting his boss Mr Barraclough and his wife to call that evening, and that everything in the house must be tidy for the visit. Then, Mickey gets hiccups...",
+        "air_date": "1980-10-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364961,
+        "name": "Top Secret Mickey",
+        "overview": "News of walking-talking robot Metal Mickey starts to spread. Naturally, the government boffins want to take him to pieces. But Mickey's young friends won't let that happen.",
+        "air_date": "1980-10-11",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364963,
+        "name": "Mickey In Love",
+        "overview": "Haley is sweet sixteen and Mickey's transistors glow with love. But rejection is a bitter pill when she tells him she prefers human company.",
+        "air_date": "1980-10-18",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364965,
+        "name": "Music Man Mickey",
+        "overview": "Mickey makes music - and is an overnight sensation! How can the family cope with his sudden success?",
+        "air_date": "1980-10-25",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364966,
+        "name": "Caveman Mickey",
+        "overview": "Mickey gets bored, so he takes himself and the family back in time to meet Queen Victoria. Unfortunately, he underestimates his powers!",
+        "air_date": "1981-04-04",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364967,
+        "name": "The Demon Barber",
+        "overview": "Janey needs help when her boss at the hairdresser's takes the day off. Mickey has his own ideas and creates the 'metal look', while Granny recalls the locks of her youth...",
+        "air_date": "1981-04-11",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364968,
+        "name": "Hard Man Mickey",
+        "overview": "Mickey suffers a personality change when he is affected by the light of the moon and Ken's beam projector. He insults his family and leaves home to join a gang of punks.",
+        "air_date": "1981-04-18",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364969,
+        "name": "Many a Mickey",
+        "overview": "Haley is making a cake for her parents' anniversary, while Mickey is arrested for robbing a bank. When she goes to the police station, she thinks she is seeing double...",
+        "air_date": "1981-04-25",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364970,
+        "name": "Mickey Plays Cupid",
+        "overview": "Steve falls in love, but the object of his affections has eyes for another - especially after Metal Mickey shows of his magic powers.",
+        "air_date": "1981-05-02",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364972,
+        "name": "It Came from Outer Mickey",
+        "overview": "",
+        "air_date": "1981-09-05",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364974,
+        "name": "A Girlfriend for Mickey",
+        "overview": "",
+        "air_date": "1981-09-12",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364975,
+        "name": "Goodbye Mickey",
+        "overview": "",
+        "air_date": "1981-09-19",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364976,
+        "name": "Mickey and the Future",
+        "overview": "",
+        "air_date": "1981-09-26",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364977,
+        "name": "Football Crazy Mickey",
+        "overview": "",
+        "air_date": "1981-10-03",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364978,
+        "name": "Medical Mickey",
+        "overview": "",
+        "air_date": "1981-10-10",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364979,
+        "name": "Fairy Godmother Mickey",
+        "overview": "",
+        "air_date": "1981-10-17",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364980,
+        "name": "Marshal Mickey",
+        "overview": "",
+        "air_date": "1981-10-24",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364981,
+        "name": "Maturity Mickey",
+        "overview": "",
+        "air_date": "1982-09-18",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364982,
+        "name": "A Night Out with Mickey",
+        "overview": "",
+        "air_date": "1982-09-25",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364983,
+        "name": "Go Away Mickey",
+        "overview": "",
+        "air_date": "1982-10-02",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364985,
+        "name": "Video Mickey",
+        "overview": "",
+        "air_date": "1982-10-09",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364986,
+        "name": "His Worship, the Mickey",
+        "overview": "",
+        "air_date": "1982-10-16",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364987,
+        "name": "Yogi Mickey",
+        "overview": "",
+        "air_date": "1982-10-23",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364989,
+        "name": "Fancy Mickey",
+        "overview": "",
+        "air_date": "1982-10-30",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364990,
+        "name": "Mickey Meets Mumsie",
+        "overview": "",
+        "air_date": "1982-11-06",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364991,
+        "name": "Mickey Under Siege",
+        "overview": "",
+        "air_date": "1982-11-13",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364992,
+        "name": "The Incredible Shrinking Mickey",
+        "overview": "",
+        "air_date": "1982-11-20",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364993,
+        "name": "Mickey Pops the Question",
+        "overview": "",
+        "air_date": "1982-11-27",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364994,
+        "name": "Somebody Stop Mickey",
+        "overview": "",
+        "air_date": "1982-12-04",
+        "season_number": 4,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364996,
+        "name": "Mickey Saves the World",
+        "overview": "",
+        "air_date": "1982-12-11",
+        "season_number": 4,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364997,
+        "name": "Detective Mickey Christmas",
+        "overview": "",
+        "air_date": "1982-12-18",
+        "season_number": 4,
+        "episode_number": 14,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364998,
+        "name": "Mickey to the Rescue",
+        "overview": "",
+        "air_date": "1983-01-01",
+        "season_number": 4,
+        "episode_number": 15,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 364999,
+        "name": "Mickey and the Magic Wishbone",
+        "overview": "",
+        "air_date": "1983-01-08",
+        "season_number": 4,
+        "episode_number": 16,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 365000,
+        "name": "Series 4, Episode 17",
+        "overview": "",
+        "air_date": null,
+        "season_number": 4,
+        "episode_number": 17,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
-        "name": "I Can Boogie Song",
-        "season": 0,
-        "number": 1,
-        "firstAired": null,
-        "tvdb_id": 6552889,
-        "rating": "",
-        "overview": "Taken from Season 1 episode 8 - Music Man Mickey",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/0/1/w780.jpg",
         "id": "tt0163467:0:1",
-        "released": null,
-        "episode": 1,
-        "description": "Taken from Season 1 episode 8 - Music Man Mickey"
+        "title": "Merry Christmas Mickey",
+        "released": "1981-12-19",
+        "season": 0,
+        "episode": 1
       },
       {
-        "name": "Metal Mickey Lives",
-        "season": 1,
-        "number": 1,
-        "firstAired": "1980-09-05T23:00:00.000Z",
-        "tvdb_id": 491651,
-        "rating": "7.0",
-        "overview": "Ken Wilburforce is building a robot he has named Metal Mickey. It becomes sentient when girl next door Janey feeds it a Galactic Fizzbomb. Now all Ken and his siblings have to do is to convince their dad that Mickey can be useful around the house so he will let them keep him",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/1/1/w780.jpg",
+        "id": "tt0163467:0:2",
+        "title": "PantoMickey",
+        "released": "1981-12-26",
+        "season": 0,
+        "episode": 2,
+        "overview": "When the school pantomime is cancelled, Mickey organizes his own."
+      },
+      {
         "id": "tt0163467:1:1",
-        "released": "1980-09-05T23:00:00.000Z",
+        "title": "Metal Mickey Lives",
+        "released": "1980-09-06",
+        "season": 1,
         "episode": 1,
-        "description": "Ken Wilburforce is building a robot he has named Metal Mickey. It becomes sentient when girl next door Janey feeds it a Galactic Fizzbomb. Now all Ken and his siblings have to do is to convince their dad that Mickey can be useful around the house so he will let them keep him"
+        "overview": "Ken Wilberforce is building a robot he has named Metal Mickey. It becomes sentient when girl next door Janey feeds it a Galactic Fizzbomb. Now all Ken and his siblings have to do is to convince their dad that Mickey can be useful around the house so he will let them keep him.",
+        "runtime": 30
       },
       {
-        "name": "School Master Mickey",
-        "season": 1,
-        "number": 2,
-        "firstAired": "1980-09-12T23:00:00.000Z",
-        "tvdb_id": 491661,
-        "rating": "",
-        "overview": "Granny and Metal Mickey have done Steve and Haley's homework. Mickey's answers are so outstanding that the teachers immediately suspect foul play and end up deducing Gran is scientific a genius",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/1/2/w780.jpg",
         "id": "tt0163467:1:2",
-        "released": "1980-09-12T23:00:00.000Z",
+        "title": "School Master Mickey",
+        "released": "1980-09-13",
+        "season": 1,
         "episode": 2,
-        "description": "Granny and Metal Mickey have done Steve and Haley's homework. Mickey's answers are so outstanding that the teachers immediately suspect foul play and end up deducing Gran is scientific a genius"
+        "overview": "Granny and Metal Mickey have done Steve and Haley's homework. Mickey's answers are so outstanding that the teachers immediately suspect foul play and end up deducing Gran is scientific a genius.",
+        "runtime": 30
       },
       {
-        "name": "Mickey Makes Money",
-        "season": 1,
-        "number": 3,
-        "firstAired": "1980-09-19T23:00:00.000Z",
-        "tvdb_id": 491671,
-        "rating": "",
-        "overview": "Mickey gots the power to reproduce money in order to replace father's plants and Granny ends up on trial for counterfeiting",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/1/3/w780.jpg",
         "id": "tt0163467:1:3",
-        "released": "1980-09-19T23:00:00.000Z",
+        "title": "Mickey Makes Money",
+        "released": "1980-09-20",
+        "season": 1,
         "episode": 3,
-        "description": "Mickey gots the power to reproduce money in order to replace father's plants and Granny ends up on trial for counterfeiting"
+        "overview": "Mickey acquires the power to reproduce money in order to replace father's plants and Granny ends up on trial for counterfeiting.",
+        "runtime": 30
       },
       {
-        "name": "Taking The Mickey",
-        "season": 1,
-        "number": 4,
-        "firstAired": "1980-09-26T23:00:00.000Z",
-        "tvdb_id": 491681,
-        "rating": "",
-        "overview": "Burglars Jonathan and Harry break into the Wilburforce home and decide to kidnap Metal Mickey and hold him for ransom. However, Mr. W. has no intention of paying. Not even when Granny stumbles upon the burglar's hiding place and gets kidnapped as well",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/1/4/w780.jpg",
         "id": "tt0163467:1:4",
-        "released": "1980-09-26T23:00:00.000Z",
+        "title": "Taking The Mickey",
+        "released": "1980-09-27",
+        "season": 1,
         "episode": 4,
-        "description": "Burglars Jonathan and Harry break into the Wilburforce home and decide to kidnap Metal Mickey and hold him for ransom. However, Mr. W. has no intention of paying. Not even when Granny stumbles upon the burglar's hiding place and gets kidnapped as well"
+        "overview": "Burglars Jonathan and Harry break into the Wilberforce home and decide to kidnap Metal Mickey and hold him for ransom. However, Mr. W has no intention of paying. Not even when Granny stumbles upon the burglar's hiding place and gets kidnapped as well.",
+        "runtime": 30
       },
       {
-        "name": "Hiccy Mickey",
-        "season": 1,
-        "number": 5,
-        "firstAired": "1980-10-03T23:00:00.000Z",
-        "tvdb_id": 491691,
-        "rating": "",
-        "overview": "Father warns his family that he is expecting his boss Mr Barraclough and his wife to call that evening, and that everything in the house must be tidy for the visit. Then, Mickey gets hiccups...",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/1/5/w780.jpg",
         "id": "tt0163467:1:5",
-        "released": "1980-10-03T23:00:00.000Z",
+        "title": "Hiccy Mickey",
+        "released": "1980-10-04",
+        "season": 1,
         "episode": 5,
-        "description": "Father warns his family that he is expecting his boss Mr Barraclough and his wife to call that evening, and that everything in the house must be tidy for the visit. Then, Mickey gets hiccups..."
+        "overview": "Father warns his family that he is expecting his boss Mr Barraclough and his wife to call that evening, and that everything in the house must be tidy for the visit. Then, Mickey gets hiccups...",
+        "runtime": 30
       },
       {
-        "name": "Top Secret Mickey",
-        "season": 1,
-        "number": 6,
-        "firstAired": "1980-10-10T23:00:00.000Z",
-        "tvdb_id": 491701,
-        "rating": "",
-        "overview": "News of walking-talking robot Metal Mickey starts to spread. Naturally, the government boffins want to take him to pieces. But Mickey's young friends won't let that happen",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/1/6/w780.jpg",
         "id": "tt0163467:1:6",
-        "released": "1980-10-10T23:00:00.000Z",
+        "title": "Top Secret Mickey",
+        "released": "1980-10-11",
+        "season": 1,
         "episode": 6,
-        "description": "News of walking-talking robot Metal Mickey starts to spread. Naturally, the government boffins want to take him to pieces. But Mickey's young friends won't let that happen"
+        "overview": "News of walking-talking robot Metal Mickey starts to spread. Naturally, the government boffins want to take him to pieces. But Mickey's young friends won't let that happen.",
+        "runtime": 30
       },
       {
-        "name": "Mickey In Love",
-        "season": 1,
-        "number": 7,
-        "firstAired": "1980-10-17T23:00:00.000Z",
-        "tvdb_id": 491711,
-        "rating": "",
-        "overview": "Haley is sweet sixteen and Mickey's transistors glow with love. But rejection is a bitter pill when Haley tells him she prefers human company",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/1/7/w780.jpg",
         "id": "tt0163467:1:7",
-        "released": "1980-10-17T23:00:00.000Z",
-        "episode": 7,
-        "description": "Haley is sweet sixteen and Mickey's transistors glow with love. But rejection is a bitter pill when Haley tells him she prefers human company"
-      },
-      {
-        "name": "Music Man Mickey",
+        "title": "Mickey In Love",
+        "released": "1980-10-18",
         "season": 1,
-        "number": 8,
-        "firstAired": "1980-10-24T23:00:00.000Z",
-        "tvdb_id": 491721,
-        "rating": "",
-        "overview": "Mickey makes music - and is an overnight sensation! How can the family cope with his sudden success?\r\n",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/1/8/w780.jpg",
+        "episode": 7,
+        "overview": "Haley is sweet sixteen and Mickey's transistors glow with love. But rejection is a bitter pill when she tells him she prefers human company.",
+        "runtime": 30
+      },
+      {
         "id": "tt0163467:1:8",
-        "released": "1980-10-24T23:00:00.000Z",
+        "title": "Music Man Mickey",
+        "released": "1980-10-25",
+        "season": 1,
         "episode": 8,
-        "description": "Mickey makes music - and is an overnight sensation! How can the family cope with his sudden success?\r\n"
+        "overview": "Mickey makes music - and is an overnight sensation! How can the family cope with his sudden success?",
+        "runtime": 30
       },
       {
-        "name": "Caveman Mickey",
-        "season": 2,
-        "number": 1,
-        "firstAired": "1981-04-03T23:00:00.000Z",
-        "tvdb_id": 1378161,
-        "rating": "",
-        "overview": "Mickey, the five-foot robot who lives with a London family, gets bored. So he takes himself and the family back in time to meet Queen Victoria. Unfortunately, Mickey underestimates his powers!",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/2/1/w780.jpg",
         "id": "tt0163467:2:1",
-        "released": "1981-04-03T23:00:00.000Z",
+        "title": "Caveman Mickey",
+        "released": "1981-04-04",
+        "season": 2,
         "episode": 1,
-        "description": "Mickey, the five-foot robot who lives with a London family, gets bored. So he takes himself and the family back in time to meet Queen Victoria. Unfortunately, Mickey underestimates his powers!"
+        "overview": "Mickey gets bored, so he takes himself and the family back in time to meet Queen Victoria. Unfortunately, he underestimates his powers!",
+        "runtime": 30
       },
       {
-        "name": "The Demon Barber",
-        "season": 2,
-        "number": 2,
-        "firstAired": "1981-04-10T23:00:00.000Z",
-        "tvdb_id": 1378171,
-        "rating": "",
-        "overview": "Janey needs help when her boss at the hairdresser's takes the day off. Mickey has his own ideas and creates the 'metal look', while Granny recalls the locks of her youth...",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/2/2/w780.jpg",
         "id": "tt0163467:2:2",
-        "released": "1981-04-10T23:00:00.000Z",
+        "title": "The Demon Barber",
+        "released": "1981-04-11",
+        "season": 2,
         "episode": 2,
-        "description": "Janey needs help when her boss at the hairdresser's takes the day off. Mickey has his own ideas and creates the 'metal look', while Granny recalls the locks of her youth..."
+        "overview": "Janey needs help when her boss at the hairdresser's takes the day off. Mickey has his own ideas and creates the 'metal look', while Granny recalls the locks of her youth...",
+        "runtime": 30
       },
       {
-        "name": "Hard Man Mickey",
-        "season": 2,
-        "number": 3,
-        "firstAired": "1981-04-17T23:00:00.000Z",
-        "tvdb_id": 1378181,
-        "rating": "",
-        "overview": "Mickey suffers a personality change when he is affected by the light of the moon and Ken's beam projector. He insults his family and leaves home to join a gang of punks.",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/2/3/w780.jpg",
         "id": "tt0163467:2:3",
-        "released": "1981-04-17T23:00:00.000Z",
+        "title": "Hard Man Mickey",
+        "released": "1981-04-18",
+        "season": 2,
         "episode": 3,
-        "description": "Mickey suffers a personality change when he is affected by the light of the moon and Ken's beam projector. He insults his family and leaves home to join a gang of punks."
+        "overview": "Mickey suffers a personality change when he is affected by the light of the moon and Ken's beam projector. He insults his family and leaves home to join a gang of punks.",
+        "runtime": 30
       },
       {
-        "name": "Many A Mickey",
-        "season": 2,
-        "number": 4,
-        "firstAired": "1981-04-24T23:00:00.000Z",
-        "tvdb_id": 1378191,
-        "rating": "",
-        "overview": "Haley is making a cake for Mother and Father's anniversary, when Mickey is arrested for robbing a bank. When Haley goes to the police station, she thinks she is seeing double...",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/2/4/w780.jpg",
         "id": "tt0163467:2:4",
-        "released": "1981-04-24T23:00:00.000Z",
+        "title": "Many a Mickey",
+        "released": "1981-04-25",
+        "season": 2,
         "episode": 4,
-        "description": "Haley is making a cake for Mother and Father's anniversary, when Mickey is arrested for robbing a bank. When Haley goes to the police station, she thinks she is seeing double..."
+        "overview": "Haley is making a cake for her parents' anniversary, while Mickey is arrested for robbing a bank. When she goes to the police station, she thinks she is seeing double...",
+        "runtime": 30
       },
       {
-        "name": "Mickey Plays Cupid",
-        "season": 2,
-        "number": 5,
-        "firstAired": "1981-05-01T23:00:00.000Z",
-        "tvdb_id": 1378201,
-        "rating": "",
-        "overview": "Steve falls in love, but the object of his affections has eyes for another - especially after Metal Mickey shows of his magic powers.",
-        "thumbnail": "https://episodes.metahub.space/tt0163467/2/5/w780.jpg",
         "id": "tt0163467:2:5",
-        "released": "1981-05-01T23:00:00.000Z",
+        "title": "Mickey Plays Cupid",
+        "released": "1981-05-02",
+        "season": 2,
         "episode": 5,
-        "description": "Steve falls in love, but the object of his affections has eyes for another - especially after Metal Mickey shows of his magic powers."
+        "overview": "Steve falls in love, but the object of his affections has eyes for another - especially after Metal Mickey shows of his magic powers.",
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:3:1",
+        "title": "It Came from Outer Mickey",
+        "released": "1981-09-05",
+        "season": 3,
+        "episode": 1,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:3:2",
+        "title": "A Girlfriend for Mickey",
+        "released": "1981-09-12",
+        "season": 3,
+        "episode": 2,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:3:3",
+        "title": "Goodbye Mickey",
+        "released": "1981-09-19",
+        "season": 3,
+        "episode": 3,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:3:4",
+        "title": "Mickey and the Future",
+        "released": "1981-09-26",
+        "season": 3,
+        "episode": 4,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:3:5",
+        "title": "Football Crazy Mickey",
+        "released": "1981-10-03",
+        "season": 3,
+        "episode": 5,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:3:6",
+        "title": "Medical Mickey",
+        "released": "1981-10-10",
+        "season": 3,
+        "episode": 6,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:3:7",
+        "title": "Fairy Godmother Mickey",
+        "released": "1981-10-17",
+        "season": 3,
+        "episode": 7,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:3:8",
+        "title": "Marshal Mickey",
+        "released": "1981-10-24",
+        "season": 3,
+        "episode": 8,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:1",
+        "title": "Maturity Mickey",
+        "released": "1982-09-18",
+        "season": 4,
+        "episode": 1,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:2",
+        "title": "A Night Out with Mickey",
+        "released": "1982-09-25",
+        "season": 4,
+        "episode": 2,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:3",
+        "title": "Go Away Mickey",
+        "released": "1982-10-02",
+        "season": 4,
+        "episode": 3,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:4",
+        "title": "Video Mickey",
+        "released": "1982-10-09",
+        "season": 4,
+        "episode": 4,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:5",
+        "title": "His Worship, the Mickey",
+        "released": "1982-10-16",
+        "season": 4,
+        "episode": 5,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:6",
+        "title": "Yogi Mickey",
+        "released": "1982-10-23",
+        "season": 4,
+        "episode": 6,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:7",
+        "title": "Fancy Mickey",
+        "released": "1982-10-30",
+        "season": 4,
+        "episode": 7,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:8",
+        "title": "Mickey Meets Mumsie",
+        "released": "1982-11-06",
+        "season": 4,
+        "episode": 8,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:9",
+        "title": "Mickey Under Siege",
+        "released": "1982-11-13",
+        "season": 4,
+        "episode": 9,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:10",
+        "title": "The Incredible Shrinking Mickey",
+        "released": "1982-11-20",
+        "season": 4,
+        "episode": 10,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:11",
+        "title": "Mickey Pops the Question",
+        "released": "1982-11-27",
+        "season": 4,
+        "episode": 11,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:12",
+        "title": "Somebody Stop Mickey",
+        "released": "1982-12-04",
+        "season": 4,
+        "episode": 12,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:13",
+        "title": "Mickey Saves the World",
+        "released": "1982-12-11",
+        "season": 4,
+        "episode": 13,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:14",
+        "title": "Detective Mickey Christmas",
+        "released": "1982-12-18",
+        "season": 4,
+        "episode": 14,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:15",
+        "title": "Mickey to the Rescue",
+        "released": "1983-01-01",
+        "season": 4,
+        "episode": 15,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:16",
+        "title": "Mickey and the Magic Wishbone",
+        "released": "1983-01-08",
+        "season": 4,
+        "episode": 16,
+        "runtime": 30
+      },
+      {
+        "id": "tt0163467:4:17",
+        "title": "Series 4, Episode 17",
+        "season": 4,
+        "episode": 17,
+        "runtime": 30
       }
     ]
   }

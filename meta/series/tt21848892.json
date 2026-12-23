@@ -14,446 +14,866 @@
     "imdb": "tt21848892",
     "tmdb_id": "213297",
     "tvdb_id": "438453",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-10-10",
+        "episode_count": 20,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2023-11-27",
+        "episode_count": 20,
+        "poster_path": "/A4jhqfxhIsZu54Q9yU6vanzUa1m.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4028537,
+        "name": "Birdsong",
+        "overview": "Beep and Mort come across a bird singing a beautiful song in the forest. They work with the villagers to create a gift for the bird so that the bird might gift them with its song once again.",
+        "air_date": "2022-10-10",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/AgCR4mxMIFSp00KbBzXrTOv5SGo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028539,
+        "name": "Mort Gets the Grumps",
+        "overview": "Mort wakes up with a case of the grumps that begin to spread throughout Mollyvale! Beep, Mort and Pop work together to turn the situation around and save Mollyvale from this unhappy affliction.",
+        "air_date": "2022-10-11",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/xAA3naLBapYsj4Jcd565U9owkPd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028540,
+        "name": "My Best Friend",
+        "overview": "On the way to a picnic with Mort, Beep becomes mesmerised by her own reflection and thinks she has found her new best friend. But as the sun sets, Beep realises that Mort is the best friend she could ask for.",
+        "air_date": "2022-10-12",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/197noIm1N4wi0v4hYLuk54sydfF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028541,
+        "name": "Too Much of a Good Swing",
+        "overview": "When Uncle Joe hogs the new swing set, Mort invents a ride that the villagers can all use together. They find the best kind of fun is the type you have with your friends.",
+        "air_date": "2022-10-13",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/qzhxd38J8FD62RK7lyy9eWFlPo5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028542,
+        "name": "The Beauty of Nature",
+        "overview": "Beep and Mort want to go camping so they can experience the beauty of nature. But as a storm rolls in, the pair are forced inside, disrupting their plans.",
+        "air_date": "2022-10-14",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/jMXDSRkC35CxSA9wk1re7NHHP4L.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028543,
+        "name": "Mollymelonade",
+        "overview": "On a steamy hot day in Mollyvale, Pop enlists Beep and Mort to set up a mollymelonade stand to help everyone cool off. But Pop's plan comes unstuck and Beep and Mort step in to make sure no one in Mollyvale goes thirsty.",
+        "air_date": "2022-10-17",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/pA0is88qnRudpeHcrtkbF81F3U6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028544,
+        "name": "Goodbye Leafy",
+        "overview": "One day, Mort's leaf suddenly starts to turn brown. As he and Beep try to change is back, they realise that change is full of new possibilities.",
+        "air_date": "2022-10-18",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/ipXXTEgyjdC1gRFWYpByovefdGn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028545,
+        "name": "The Dream",
+        "overview": "When Pop tells Beep and Mort about the amazing, magical dream she had the night before, Beep is sad that robots can't dream. Mort, Mae, Uncle Joe and Pop join forces to create a real-life dreamland for Beep.",
+        "air_date": "2022-10-19",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/7ffl6r9MMFJBHjyqdwRfOSudJMi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028546,
+        "name": "The Big Wind",
+        "overview": "A big wind comes to Mollyvale and it's time for the annual kite-flying festival. The villagers take their kites to the skies which Pop takes a little too literally ending up stuck in a tree. Luckily it is Beep to the rescue.",
+        "air_date": "2022-10-20",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/8Cz68JutWD53xDiFBynvxmyin7x.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028547,
+        "name": "Beep's Home",
+        "overview": "Beep learns about missing something and introduces the villagers to Planet Beep, shedding light on her life before she landed in Mollyvale.",
+        "air_date": "2022-10-21",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/wXWwh0AXP2a8VbRyFrOjwhUAShu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028548,
+        "name": "Pop Gets Shrunk",
+        "overview": "When Pop gets in the way of Beep's experiment, she finds herself on an exciting adventure involving fuzzles, flying and a swim in cake batter.",
+        "air_date": "2022-10-24",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/nxOnm0Q1zbDzJ70fJvghP3N31dY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028549,
+        "name": "The Magic Button",
+        "overview": "A button with magic abilities causes mayhem for Mort, who struggles to keep control of his strange and exciting new powers.",
+        "air_date": "2022-10-25",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/5iL9fxnqBQ5Zd44XNSNHEarQk3V.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028551,
+        "name": "Nothing To Do Day",
+        "overview": "After searching high and low for something to do, Beep and Mort realise that, sometimes, having nothing to do can be a lot of fun.",
+        "air_date": "2022-10-26",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/tPZekAM7K3bDGsYWXLCRvWCGdWX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028552,
+        "name": "Beep and Mort Make a Movie",
+        "overview": "After seeing Beep's filming abilities, Mort and Pop are inspired to make a movie. Mort discovers that showbiz is tougher than he thought.",
+        "air_date": "2022-10-27",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/kOeL0gvOSxerJMeQ1Wp4tvWjzsV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4028558,
+        "name": "Birthday Surprise",
+        "overview": "After forgetting Mae's birthday, the villagers join forces to throw her a surprise party for the ages with some help from a very unreliable Russell.",
+        "air_date": "2022-10-28",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/tXHHGhbgPdwUQLDf5UJbuiiOvwf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4036212,
+        "name": "The I Don't Know",
+        "overview": "Mort creates a mysterious invention that no one knows quite what to do with. As they all play with it Beep learns about winning and the power of imagination.",
+        "air_date": "2022-10-31",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/mWQj3Ek7ed7l4wqyxjQGOUmMGHU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4036213,
+        "name": "Mollymelon Mayhem",
+        "overview": "It's mollymelon harvest time. The delicious mollymelons are ripe and ready to eat. As Beep 'tastes' her first mollymelon, the villagers discover she has a new and exciting skill.",
+        "air_date": "2022-11-01",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/dIufSuLJM9QZ3D18GoZG7RQEdcf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4036214,
+        "name": "Hunt for the Mollywockle",
+        "overview": "Uncle Joe tells a spooky bedtime story that leads Beep and Mort on an epic search for the Mollywockle, a mysterious creature with purple fur and stomping feet that lives near the billabong.",
+        "air_date": "2022-11-02",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/sXUb3q3sC0lartww0zJZc0gZTNf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4036215,
+        "name": "My Pet Fuzzle",
+        "overview": "When Beep finds a lonely fuzzle, she decides to take it in as a pet. To take good care of her new friend, Beep and Mort start fuzzle watching to learn more about Mollyvale's smallest inhabitants.",
+        "air_date": "2022-11-03",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/jakQQeZcfPg3omGoDDZcwOcR7Xm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4036216,
+        "name": "Talent Show",
+        "overview": "The Mollyvale talent show sees the villagers strut their stuff on stage. While Mort waits in the wings, he and Beep work to discover their talents and together they wow the crowd.",
+        "air_date": "2022-11-04",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/bNqGTqegfqyr8sCeFfHDr152E1I.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4970735,
+        "name": "Spotlight",
+        "overview": "Time for a game of Spotlight! When Beep's lights make her too easy to find in the dark, Mort switches partners. But winning is no fun without Beep, so he devises a nifty plan to use her radiance to win the game, together.",
+        "air_date": "2023-11-27",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/f94jPkzDGFqTPNtqi6cKkOozlUY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4970736,
+        "name": "Today! The Musical",
+        "overview": "Pop wakes up with a great idea. Today she'll write her very own musical. But as she gets started, Uncle Joe calls her in for breakfast. Then, she must help with heaps of boring jobs. Will Pop get time to write her musical?",
+        "air_date": "2023-11-28",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/yyTigr8BEotYt9jOYdxTeCD82RE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4970743,
+        "name": "Customer Service",
+        "overview": "When Glenda sprains her ankle, Beep, Mort and Pop offer to look after her store. They have lots of new ideas, including home delivery. But it's boring when no one visits. That is, until everyone returns with the wrong orders!",
+        "air_date": "2023-11-29",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/gFmzFGIt04wlcKoDf5ee5Pwcfzy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4970744,
+        "name": "The Mysterious Honk in the Fog",
+        "overview": "Beep and Mort go for a fun day out on Clem's boat. It's a foggy day so they need the lighthouse to help find the way home. Bump! What was that? Looks like someone else is lost! Could it be a cute baby fog creature?",
+        "air_date": "2023-11-30",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/ujiaaQ1jtltJuq43a8xoHC79pAj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4970746,
+        "name": "Beep the Dog",
+        "overview": "Raf's trying to say something important, so Beep updates her system to 'dog' to understand. But oh no! Now Beep can only speak dog! Raf and Beep visit the mysterious land of the lost things to try to find Beep's robot voice.",
+        "air_date": "2023-12-01",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/j8dMTy79gE6CXKrPof3guiwD9wE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4971280,
+        "name": "Mollypop Mystery",
+        "overview": "Mort's delicious, icy, mollypop is missing. Dun dun dun! Who in Mollyvale ate it? Detective Pop and Beep are on the case to uncover what happened. Is there a thief on the loose? Will they get their just desserts?",
+        "air_date": "2023-12-04",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/b03B7xA6ryWc6ZvlhrlaXmxZ6wG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4971314,
+        "name": "A Day at the Beach",
+        "overview": "Sun's out and surfs up! Beep is excited for her first day at the beach, but sand, water and pesky seagulls? Hmm what can a robot do at the beach? Dustin shows her there's something fun for everyone.",
+        "air_date": "2023-12-05",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/fIt8WHRun9wSfvUKVchqT9duQWd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4988289,
+        "name": "Friend at First Snow",
+        "overview": "It's snowing in Mollyvale sending everyone inside. Everyone except Russell. Soon, a chilly new chum, Freezy appears, and they become best friends. When Freezy has to leave, Beep and Mort make a special keepsake.",
+        "air_date": "2023-12-06",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/3uYPejoQWK88a0Ekuop7sIss4pn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4988293,
+        "name": "Wheelie Good Race",
+        "overview": "Uncle Joe tells the kids about the 'best day of his life' when he raced his famous billy cart, The Lightning Bolt. Determined to help him relive his glory, Beep and Mort rebuild the old cart so he can race it once more!",
+        "air_date": "2023-12-07",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/ltIl5b9t8Xamtm2akHufr0AEQKp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4988295,
+        "name": "The Story of Mollyvale",
+        "overview": "Beep and Mort accidentally shred the only story book in Mollyvale. Ooops! When they try to recreate the story from everyone's memories, they find there's more than one hero in the village and plenty of stories to share.",
+        "air_date": "2023-12-08",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/98Bi3U4Tx295IIBd7sHbMUXYopZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4988297,
+        "name": "Fuzzleflies Glow Home",
+        "overview": "Beep unwittingly disrupts a fuzzlefly family while gathering specimens. When the fuzzleflies make their new home in her spaceship it sets of a loud alarm, causing mayhem in Mollyvale! How will she fix her home sweet home?",
+        "air_date": "2023-12-11",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/9TYmK14YMvM4V93bZFC9CYy7ZeD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4988298,
+        "name": "Mort Goes to Space",
+        "overview": "Mort can't wait to look after Beep's spaceship. But he's so busy daydreaming he forgets to listen to Beep's instructions. Left to his own devices, he presses the wrong button which sends him hurtling into space! Or does it?",
+        "air_date": "2023-12-12",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/yLxuccxgP5LzspuJPZHv2L4NeaY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4988299,
+        "name": "Leggy Eggy",
+        "overview": "Olive wants to try ice skating, but Clem says it's not safe while holding her blankie. But blankie goes with her everywhere! So Mort tells Olive the story of the mollybird who didn't want to hatch from her egg.",
+        "air_date": "2023-12-13",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/wvuiLwxyJtexD5705CM8FAzbVTZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5005538,
+        "name": "What's the Big Idea?",
+        "overview": "Everyone has an idea for building sandy sculptures at the beach. Except for Mort, who can't think of anything! When he discovers magical fossil shapes in the cave, he uses his imagination to create the perfect idea.",
+        "air_date": "2023-12-14",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/gIfBXEh2y2P70rHdVYlMlB5Bd9X.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5005556,
+        "name": "Soggyvale",
+        "overview": "Mama Cloud's big rain comes early leaving Beep alone in her spaceship. Oh no! Water is no good for robots. So, Mort invents a clever contraption to send messages and toys to Beep. Now it's rainy day fun for everyone!",
+        "air_date": "2023-12-15",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/ac4PlDtQFpqlkA713WLo1kNrHFN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5005594,
+        "name": "Free Melly",
+        "overview": "Beep's laser turns a seed into a giant mollymelon that Pop names Melly. But, everyone worried in Mollyvale wants to turn Melly into jelly, the trusty crew head off with Clem on a wild seafaring adventure!",
+        "air_date": "2023-12-18",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/4FJyrLduJ3AG5IS3NnVHqL0sYjs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5005613,
+        "name": "Banjo Banjosen",
+        "overview": "Superstar Banjo Banjosen has arrived in Mollyvale for a concert. Mort is so excited he accidentally drops the golden banjo. Buying time to fix it, he asks Uncle Joe to keep Banjo busy. Hmm this could be tricky.",
+        "air_date": "2023-12-19",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/dyJarbddZusMbBAmVBOAdnn1uuv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5005623,
+        "name": "The Best Club in the Absolute Universe",
+        "overview": "Beep, Mort and Pop can't decide which club to join. There are too many options! They decide to start their own club called the best club in the absolute universe! But, what does their new club do?",
+        "air_date": "2023-12-20",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/1oj9TFM0lS7EtdOrN8vu5EVUbM1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5005632,
+        "name": "Grown Ups Grown Downs",
+        "overview": "Who's got it easier, kids or grown-ups? Beep and Mort swap places with Mae and Joe to settle it once and for all. But things get tricky when there's jobs to be done, and the switching business is not so fun.",
+        "air_date": "2023-12-21",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/hjwevB1VWme3tXD3OhkRzAn1aig.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5005640,
+        "name": "The Mort Fort",
+        "overview": "Mort's hiding under a pillow. He's got 'the worry feeling'. Keen to help, Beep and Pop find as many pillows as they can and soon a magnificent pillow fort takes shape while the villagers search for their missing pillows.",
+        "air_date": "2023-12-22",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/o8GUxRdc66FQU9Y385mQfgEuDl2.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt21848892:1:1",
         "title": "Birdsong",
+        "released": "2022-10-10",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-10T00:00:00.000Z",
         "overview": "Beep and Mort come across a bird singing a beautiful song in the forest. They work with the villagers to create a gift for the bird so that the bird might gift them with its song once again.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/1/w780.jpg",
-        "moviedb_id": 4028537
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AgCR4mxMIFSp00KbBzXrTOv5SGo.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:2",
         "title": "Mort Gets the Grumps",
+        "released": "2022-10-11",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-11T00:00:00.000Z",
         "overview": "Mort wakes up with a case of the grumps that begin to spread throughout Mollyvale! Beep, Mort and Pop work together to turn the situation around and save Mollyvale from this unhappy affliction.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/2/w780.jpg",
-        "moviedb_id": 4028539
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xAA3naLBapYsj4Jcd565U9owkPd.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:3",
         "title": "My Best Friend",
+        "released": "2022-10-12",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-12T00:00:00.000Z",
         "overview": "On the way to a picnic with Mort, Beep becomes mesmerised by her own reflection and thinks she has found her new best friend. But as the sun sets, Beep realises that Mort is the best friend she could ask for.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/3/w780.jpg",
-        "moviedb_id": 4028540
+        "thumbnail": "https://image.tmdb.org/t/p/w500/197noIm1N4wi0v4hYLuk54sydfF.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:4",
         "title": "Too Much of a Good Swing",
+        "released": "2022-10-13",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-10-13T00:00:00.000Z",
         "overview": "When Uncle Joe hogs the new swing set, Mort invents a ride that the villagers can all use together. They find the best kind of fun is the type you have with your friends.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/4/w780.jpg",
-        "moviedb_id": 4028541
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qzhxd38J8FD62RK7lyy9eWFlPo5.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:5",
         "title": "The Beauty of Nature",
+        "released": "2022-10-14",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-10-14T00:00:00.000Z",
         "overview": "Beep and Mort want to go camping so they can experience the beauty of nature. But as a storm rolls in, the pair are forced inside, disrupting their plans.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/5/w780.jpg",
-        "moviedb_id": 4028542
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jMXDSRkC35CxSA9wk1re7NHHP4L.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:6",
         "title": "Mollymelonade",
+        "released": "2022-10-17",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-10-17T00:00:00.000Z",
         "overview": "On a steamy hot day in Mollyvale, Pop enlists Beep and Mort to set up a mollymelonade stand to help everyone cool off. But Pop's plan comes unstuck and Beep and Mort step in to make sure no one in Mollyvale goes thirsty.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/6/w780.jpg",
-        "moviedb_id": 4028543
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pA0is88qnRudpeHcrtkbF81F3U6.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:7",
         "title": "Goodbye Leafy",
+        "released": "2022-10-18",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-10-18T00:00:00.000Z",
         "overview": "One day, Mort's leaf suddenly starts to turn brown. As he and Beep try to change is back, they realise that change is full of new possibilities.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/7/w780.jpg",
-        "moviedb_id": 4028544
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ipXXTEgyjdC1gRFWYpByovefdGn.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:8",
         "title": "The Dream",
+        "released": "2022-10-19",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-10-19T00:00:00.000Z",
         "overview": "When Pop tells Beep and Mort about the amazing, magical dream she had the night before, Beep is sad that robots can't dream. Mort, Mae, Uncle Joe and Pop join forces to create a real-life dreamland for Beep.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/8/w780.jpg",
-        "moviedb_id": 4028545
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7ffl6r9MMFJBHjyqdwRfOSudJMi.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:9",
         "title": "The Big Wind",
+        "released": "2022-10-20",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-10-20T00:00:00.000Z",
         "overview": "A big wind comes to Mollyvale and it's time for the annual kite-flying festival. The villagers take their kites to the skies which Pop takes a little too literally ending up stuck in a tree. Luckily it is Beep to the rescue.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/9/w780.jpg",
-        "moviedb_id": 4028546
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8Cz68JutWD53xDiFBynvxmyin7x.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:10",
         "title": "Beep's Home",
+        "released": "2022-10-21",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-10-21T00:00:00.000Z",
         "overview": "Beep learns about missing something and introduces the villagers to Planet Beep, shedding light on her life before she landed in Mollyvale.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/10/w780.jpg",
-        "moviedb_id": 4028547
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wXWwh0AXP2a8VbRyFrOjwhUAShu.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:11",
         "title": "Pop Gets Shrunk",
+        "released": "2022-10-24",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2022-10-24T00:00:00.000Z",
         "overview": "When Pop gets in the way of Beep's experiment, she finds herself on an exciting adventure involving fuzzles, flying and a swim in cake batter.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/11/w780.jpg",
-        "moviedb_id": 4028548
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nxOnm0Q1zbDzJ70fJvghP3N31dY.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:12",
         "title": "The Magic Button",
+        "released": "2022-10-25",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2022-10-25T00:00:00.000Z",
         "overview": "A button with magic abilities causes mayhem for Mort, who struggles to keep control of his strange and exciting new powers.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/12/w780.jpg",
-        "moviedb_id": 4028549
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5iL9fxnqBQ5Zd44XNSNHEarQk3V.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:13",
         "title": "Nothing To Do Day",
+        "released": "2022-10-26",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2022-10-26T00:00:00.000Z",
         "overview": "After searching high and low for something to do, Beep and Mort realise that, sometimes, having nothing to do can be a lot of fun.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/13/w780.jpg",
-        "moviedb_id": 4028551
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tPZekAM7K3bDGsYWXLCRvWCGdWX.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:14",
         "title": "Beep and Mort Make a Movie",
+        "released": "2022-10-27",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2022-10-27T00:00:00.000Z",
         "overview": "After seeing Beep's filming abilities, Mort and Pop are inspired to make a movie. Mort discovers that showbiz is tougher than he thought.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/14/w780.jpg",
-        "moviedb_id": 4028552
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kOeL0gvOSxerJMeQ1Wp4tvWjzsV.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:15",
         "title": "Birthday Surprise",
+        "released": "2022-10-28",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2022-10-28T00:00:00.000Z",
         "overview": "After forgetting Mae's birthday, the villagers join forces to throw her a surprise party for the ages with some help from a very unreliable Russell.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/15/w780.jpg",
-        "moviedb_id": 4028558
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tXHHGhbgPdwUQLDf5UJbuiiOvwf.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:16",
         "title": "The I Don't Know",
+        "released": "2022-10-31",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2022-10-31T00:00:00.000Z",
         "overview": "Mort creates a mysterious invention that no one knows quite what to do with. As they all play with it Beep learns about winning and the power of imagination.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/16/w780.jpg",
-        "moviedb_id": 4036212
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mWQj3Ek7ed7l4wqyxjQGOUmMGHU.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:17",
         "title": "Mollymelon Mayhem",
+        "released": "2022-11-01",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2022-11-01T00:00:00.000Z",
         "overview": "It's mollymelon harvest time. The delicious mollymelons are ripe and ready to eat. As Beep 'tastes' her first mollymelon, the villagers discover she has a new and exciting skill.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/17/w780.jpg",
-        "moviedb_id": 4036213
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dIufSuLJM9QZ3D18GoZG7RQEdcf.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:18",
         "title": "Hunt for the Mollywockle",
+        "released": "2022-11-02",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2022-11-02T00:00:00.000Z",
         "overview": "Uncle Joe tells a spooky bedtime story that leads Beep and Mort on an epic search for the Mollywockle, a mysterious creature with purple fur and stomping feet that lives near the billabong.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/18/w780.jpg",
-        "moviedb_id": 4036214
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sXUb3q3sC0lartww0zJZc0gZTNf.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:19",
         "title": "My Pet Fuzzle",
+        "released": "2022-11-03",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2022-11-03T00:00:00.000Z",
         "overview": "When Beep finds a lonely fuzzle, she decides to take it in as a pet. To take good care of her new friend, Beep and Mort start fuzzle watching to learn more about Mollyvale's smallest inhabitants.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/19/w780.jpg",
-        "moviedb_id": 4036215
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jakQQeZcfPg3omGoDDZcwOcR7Xm.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:1:20",
         "title": "Talent Show",
+        "released": "2022-11-04",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2022-11-04T00:00:00.000Z",
         "overview": "The Mollyvale talent show sees the villagers strut their stuff on stage. While Mort waits in the wings, he and Beep work to discover their talents and together they wow the crowd.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/1/20/w780.jpg",
-        "moviedb_id": 4036216
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bNqGTqegfqyr8sCeFfHDr152E1I.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:1",
         "title": "Spotlight",
+        "released": "2023-11-27",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-11-27T00:00:00.000Z",
         "overview": "Time for a game of Spotlight! When Beep's lights make her too easy to find in the dark, Mort switches partners. But winning is no fun without Beep, so he devises a nifty plan to use her radiance to win the game, together.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/1/w780.jpg",
-        "moviedb_id": 4970735
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f94jPkzDGFqTPNtqi6cKkOozlUY.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:2",
         "title": "Today! The Musical",
+        "released": "2023-11-28",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-11-28T00:00:00.000Z",
         "overview": "Pop wakes up with a great idea. Today she'll write her very own musical. But as she gets started, Uncle Joe calls her in for breakfast. Then, she must help with heaps of boring jobs. Will Pop get time to write her musical?",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/2/w780.jpg",
-        "moviedb_id": 4970736
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yyTigr8BEotYt9jOYdxTeCD82RE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:3",
         "title": "Customer Service",
+        "released": "2023-11-29",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-11-29T00:00:00.000Z",
         "overview": "When Glenda sprains her ankle, Beep, Mort and Pop offer to look after her store. They have lots of new ideas, including home delivery. But it's boring when no one visits. That is, until everyone returns with the wrong orders!",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/3/w780.jpg",
-        "moviedb_id": 4970743
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gFmzFGIt04wlcKoDf5ee5Pwcfzy.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:4",
         "title": "The Mysterious Honk in the Fog",
+        "released": "2023-11-30",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-11-30T00:00:00.000Z",
         "overview": "Beep and Mort go for a fun day out on Clem's boat. It's a foggy day so they need the lighthouse to help find the way home. Bump! What was that? Looks like someone else is lost! Could it be a cute baby fog creature?",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/4/w780.jpg",
-        "moviedb_id": 4970744
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ujiaaQ1jtltJuq43a8xoHC79pAj.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:5",
         "title": "Beep the Dog",
+        "released": "2023-12-01",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-12-01T00:00:00.000Z",
         "overview": "Raf's trying to say something important, so Beep updates her system to 'dog' to understand. But oh no! Now Beep can only speak dog! Raf and Beep visit the mysterious land of the lost things to try to find Beep's robot voice.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/5/w780.jpg",
-        "moviedb_id": 4970746
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j8dMTy79gE6CXKrPof3guiwD9wE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:6",
         "title": "Mollypop Mystery",
+        "released": "2023-12-04",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-12-04T00:00:00.000Z",
         "overview": "Mort's delicious, icy, mollypop is missing. Dun dun dun! Who in Mollyvale ate it? Detective Pop and Beep are on the case to uncover what happened. Is there a thief on the loose? Will they get their just desserts?",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/6/w780.jpg",
-        "moviedb_id": 4971280
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b03B7xA6ryWc6ZvlhrlaXmxZ6wG.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:7",
         "title": "A Day at the Beach",
+        "released": "2023-12-05",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-12-05T00:00:00.000Z",
         "overview": "Sun's out and surfs up! Beep is excited for her first day at the beach, but sand, water and pesky seagulls? Hmm what can a robot do at the beach? Dustin shows her there's something fun for everyone.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/7/w780.jpg",
-        "moviedb_id": 4971314
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fIt8WHRun9wSfvUKVchqT9duQWd.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:8",
         "title": "Friend at First Snow",
+        "released": "2023-12-06",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-12-06T00:00:00.000Z",
         "overview": "It's snowing in Mollyvale sending everyone inside. Everyone except Russell. Soon, a chilly new chum, Freezy appears, and they become best friends. When Freezy has to leave, Beep and Mort make a special keepsake.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/8/w780.jpg",
-        "moviedb_id": 4988289
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3uYPejoQWK88a0Ekuop7sIss4pn.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:9",
         "title": "Wheelie Good Race",
+        "released": "2023-12-07",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2023-12-07T00:00:00.000Z",
         "overview": "Uncle Joe tells the kids about the 'best day of his life' when he raced his famous billy cart, The Lightning Bolt. Determined to help him relive his glory, Beep and Mort rebuild the old cart so he can race it once more!",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/9/w780.jpg",
-        "moviedb_id": 4988293
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ltIl5b9t8Xamtm2akHufr0AEQKp.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:10",
         "title": "The Story of Mollyvale",
+        "released": "2023-12-08",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2023-12-08T00:00:00.000Z",
         "overview": "Beep and Mort accidentally shred the only story book in Mollyvale. Ooops! When they try to recreate the story from everyone's memories, they find there's more than one hero in the village and plenty of stories to share.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/10/w780.jpg",
-        "moviedb_id": 4988295
+        "thumbnail": "https://image.tmdb.org/t/p/w500/98Bi3U4Tx295IIBd7sHbMUXYopZ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:11",
         "title": "Fuzzleflies Glow Home",
+        "released": "2023-12-11",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2023-12-11T00:00:00.000Z",
         "overview": "Beep unwittingly disrupts a fuzzlefly family while gathering specimens. When the fuzzleflies make their new home in her spaceship it sets of a loud alarm, causing mayhem in Mollyvale! How will she fix her home sweet home?",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/11/w780.jpg",
-        "moviedb_id": 4988297
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9TYmK14YMvM4V93bZFC9CYy7ZeD.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:12",
         "title": "Mort Goes to Space",
+        "released": "2023-12-12",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2023-12-12T00:00:00.000Z",
         "overview": "Mort can't wait to look after Beep's spaceship. But he's so busy daydreaming he forgets to listen to Beep's instructions. Left to his own devices, he presses the wrong button which sends him hurtling into space! Or does it?",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/12/w780.jpg",
-        "moviedb_id": 4988298
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yLxuccxgP5LzspuJPZHv2L4NeaY.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:13",
         "title": "Leggy Eggy",
+        "released": "2023-12-13",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2023-12-13T00:00:00.000Z",
         "overview": "Olive wants to try ice skating, but Clem says it's not safe while holding her blankie. But blankie goes with her everywhere! So Mort tells Olive the story of the mollybird who didn't want to hatch from her egg.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/13/w780.jpg",
-        "moviedb_id": 4988299
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wvuiLwxyJtexD5705CM8FAzbVTZ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:14",
         "title": "What's the Big Idea?",
+        "released": "2023-12-14",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2023-12-14T00:00:00.000Z",
         "overview": "Everyone has an idea for building sandy sculptures at the beach. Except for Mort, who can't think of anything! When he discovers magical fossil shapes in the cave, he uses his imagination to create the perfect idea.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/14/w780.jpg",
-        "moviedb_id": 5005538
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gIfBXEh2y2P70rHdVYlMlB5Bd9X.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:15",
         "title": "Soggyvale",
+        "released": "2023-12-15",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2023-12-15T00:00:00.000Z",
         "overview": "Mama Cloud's big rain comes early leaving Beep alone in her spaceship. Oh no! Water is no good for robots. So, Mort invents a clever contraption to send messages and toys to Beep. Now it's rainy day fun for everyone!",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/15/w780.jpg",
-        "moviedb_id": 5005556
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ac4PlDtQFpqlkA713WLo1kNrHFN.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:16",
         "title": "Free Melly",
+        "released": "2023-12-18",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2023-12-18T00:00:00.000Z",
         "overview": "Beep's laser turns a seed into a giant mollymelon that Pop names Melly. But, everyone worried in Mollyvale wants to turn Melly into jelly, the trusty crew head off with Clem on a wild seafaring adventure!",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/16/w780.jpg",
-        "moviedb_id": 5005594
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4FJyrLduJ3AG5IS3NnVHqL0sYjs.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:17",
         "title": "Banjo Banjosen",
+        "released": "2023-12-19",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2023-12-19T00:00:00.000Z",
         "overview": "Superstar Banjo Banjosen has arrived in Mollyvale for a concert. Mort is so excited he accidentally drops the golden banjo. Buying time to fix it, he asks Uncle Joe to keep Banjo busy. Hmm this could be tricky.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/17/w780.jpg",
-        "moviedb_id": 5005613
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dyJarbddZusMbBAmVBOAdnn1uuv.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:18",
         "title": "The Best Club in the Absolute Universe",
+        "released": "2023-12-20",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2023-12-20T00:00:00.000Z",
         "overview": "Beep, Mort and Pop can't decide which club to join. There are too many options! They decide to start their own club called the best club in the absolute universe! But, what does their new club do?",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/18/w780.jpg",
-        "moviedb_id": 5005623
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1oj9TFM0lS7EtdOrN8vu5EVUbM1.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:19",
         "title": "Grown Ups Grown Downs",
+        "released": "2023-12-21",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2023-12-21T00:00:00.000Z",
         "overview": "Who's got it easier, kids or grown-ups? Beep and Mort swap places with Mae and Joe to settle it once and for all. But things get tricky when there's jobs to be done, and the switching business is not so fun.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/19/w780.jpg",
-        "moviedb_id": 5005632
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hjwevB1VWme3tXD3OhkRzAn1aig.jpg",
+        "runtime": 11
       },
       {
         "id": "tt21848892:2:20",
         "title": "The Mort Fort",
+        "released": "2023-12-22",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2023-12-22T00:00:00.000Z",
         "overview": "Mort's hiding under a pillow. He's got 'the worry feeling'. Keen to help, Beep and Pop find as many pillows as they can and soon a magnificent pillow fort takes shape while the villagers search for their missing pillows.",
-        "thumbnail": "https://episodes.metahub.space/tt21848892/2/20/w780.jpg",
-        "moviedb_id": 5005640
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o8GUxRdc66FQU9Y385mQfgEuDl2.jpg",
+        "runtime": 11
       }
     ]
   }

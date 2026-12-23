@@ -19,875 +19,1685 @@
     "imdb": "tt14118188",
     "tmdb_id": "131532",
     "tvdb_id": "425348",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Teenager Clawdeen Wolf never felt like she fit in, until her instincts led her to Monster High, where she discovered she’s a werewolf and a human, and now feels at home in both worlds. She is befriended by Draculaura, Frankie Stein and Deuce Gorgon. These young monsters are learning who they are, defying expectations, disrupting the norm, and embracing their differences to make a difference. Together, they’ll learn to be fierce and fearless at the one place they all belong: Monster High.",
+        "air_date": "2022-10-06",
+        "episode_count": 45,
+        "poster_path": "/lvBqNK9QYDwQyo6PGR3SGh75Ifg.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "It’s a new semester! The boo crew find themselves navigating a variety of monstrous situations, including a vacation at Scare-adise Resort that takes a mysterious turn, a mythological showdown during a music festival, a magic-powered competitive game night, and more. Throughout the all-new season, monster mayhem is always on the menu at Monster High. With each pop quiz the undead life throws their way, the fan-favorite monsters learn that they have what it takes to change the world.",
+        "air_date": "2024-03-11",
+        "episode_count": 34,
+        "poster_path": "/cKSK2qQ5NOe3lLiLThsTEerLtrh.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3975660,
+        "name": "Food Fight",
+        "overview": "Draculaura practices witchcraft, and Clawdeen and Frankie must help her subdue the tater tot she brought to life!",
+        "air_date": "2022-10-06",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/3nVO47MTwgwl3zWx29QJKhg8q4l.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 3993771,
+        "name": "Unfinished Brain-ness",
+        "overview": "Frankie, \"cursed\" from their brain's past life, gets help from Clawdeen and Draculaura to break it.",
+        "air_date": "2022-10-06",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/7p5BPfixoR2neUY9cejltDZkLgg.jpg",
+        "vote_average": 9.3
+      },
+      {
+        "id": 4365399,
+        "name": "The Monstering",
+        "overview": "On her birthday, monster expert Clawdeen receives her mother's necklace from her father. It guides her to a hidden school called Monster High.",
+        "air_date": "2022-10-28",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": "/p9Pbd4nJfJoFlA8Ni6Vicfov7Fv.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4365400,
+        "name": "Case of the Moondays",
+        "overview": "To evade monster hunters, Clawdeen must embrace her human side to save herself and Cleo.",
+        "air_date": "2022-11-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/zowN6cuNahBNONOFkUMJSD2Zt1o.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4365401,
+        "name": "Portrait of a Monster",
+        "overview": "Frankie's picture day panic causes them to ZAP the school camera into a soul-sucking menace.",
+        "air_date": "2022-11-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/rbPcubws1k9ghwV9triVJFALiqR.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4365418,
+        "name": "Witch Hitch",
+        "overview": "Toralei and Lagoona threaten to expose Draculaura as a witch, sabotaging her campaign to be Head Fearleader.",
+        "air_date": "2022-11-28",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/gLZ9zZCpmeSv5ubjPfb0wqkW9Rf.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4365425,
+        "name": "Part of the Pack",
+        "overview": "Clawdeen's friendship with Frankie and Draculaura is tested when she's invited to join Monster High's werewolf pack.",
+        "air_date": "2022-11-28",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/3CSq8nOR6LDsf0EcStc0lRUt1Hg.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4365432,
+        "name": "That Thing You Deuce",
+        "overview": "Deuce overworks himself to win a fundraiser, accidentally turning other students into rock candy treats.",
+        "air_date": "2022-11-29",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/wnXZHPh4McJk6Sz79d4IXjFkXCe.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4365439,
+        "name": "Werewolf Weekend",
+        "overview": "Clawdeen opens up to her dad and learns they have a lot in common, while Cleo seeks followers in the human world.",
+        "air_date": "2022-11-30",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/cc6J7YheDbUfu0rWvpb1sBK0Xnj.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4329755,
+        "name": "Paw-zzle Pieces",
+        "overview": "To discover the cause of her mother's disappearance, Clawdeen opens a portal in the catacombs and releases her brother Clawd.",
+        "air_date": "2022-12-01",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": "/77bN8pUhF7ZguBbAFG4VoAOKGHJ.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4368931,
+        "name": "Nightmare Nightmore",
+        "overview": "Draculaura is set on hosting the perfect holiday party. But someone unexpected shows up and things don't go as planned, she struggles to cope with unmet expectations and sharing the spotlight.",
+        "air_date": "2022-12-19",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": "/owlf5qurXFiQWDjd6RNQSmgDzjr.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4368932,
+        "name": "Out of Step",
+        "overview": "Afraid to be embarrassed at a dance-off, Draculaura gives her partner, Clawd, enchanted dancing shoes.",
+        "air_date": "2023-03-10",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/6ba7vlcqTpWBq3yWHX1ZdFykJ3V.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4368933,
+        "name": "Pyramid Scheme",
+        "overview": "Cleo wants the lead role for the school play and raids her family's ancient tomb for a perfect, superior costume.",
+        "air_date": "2023-03-10",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/yO8WokztB84vBPhF922bQ8xH7vO.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4368934,
+        "name": "What's Up, Watzie?",
+        "overview": "Frankie doesn't want Watzie to leave for dragon migration, so they amp up the fun to try to convince him to stay.",
+        "air_date": "2023-03-10",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/gGTH6snMfbjKCzvN9p5sAeQjv4Q.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4368937,
+        "name": "So Familiar",
+        "overview": "Draculaura must discover her familiar to open a Witchcraft Codex and hone her powers.",
+        "air_date": "2023-03-10",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/keXWEvyohaa4SYwCvCAJf1llRh0.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4368940,
+        "name": "Crushed",
+        "overview": "Frankie bottles up their feelings after not making the fearleading team and causes unintended electrical outbursts.",
+        "air_date": "2023-03-17",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/iVI5CZBPu8AalCikYVkMq37eUOe.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4368942,
+        "name": "Over Bro-tective",
+        "overview": "After misguided efforts, Clawd learns that being a good, older brother means more than just protecting his sister.",
+        "air_date": "2023-03-17",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/p4vXKincgclzFW0wAW6ExKhHAS3.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4368943,
+        "name": "Horoscare",
+        "overview": "Conflicting predictions from a new app say a visit from Cleo's favorite influencer will either be amazing or a disaster.",
+        "air_date": "2023-03-24",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/sPQ9fhJYV5JfP4DlKUk40SgWTwF.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4368944,
+        "name": "Flaunt Your Skeleton",
+        "overview": "Ghoulia's dream is about to come true when she must perform for a superstar alum.",
+        "air_date": "2023-03-24",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/n8OC9ufQQO5MzRvGCA6NRWh789m.jpg",
+        "vote_average": 5.5
+      },
+      {
+        "id": 4368945,
+        "name": "Creepover Party",
+        "overview": "Draculaura, Clawdeen and Frankie meet Twyla, a boogey monster, while having a sleepover in the library.",
+        "air_date": "2023-03-31",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/h2Cjix90zbkYXCcbp16hSXAufkm.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4368956,
+        "name": "Creature Clash",
+        "overview": "Frankie, fascinated by Kuma's scare-itage, does a ritual unsupervised causing trouble for all Monster High's undead students!",
+        "air_date": "2023-03-31",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/9V6NlmAr0G6yW61yvncPvKeYOn0.jpg",
+        "vote_average": 5.5
+      },
+      {
+        "id": 4368963,
+        "name": "Monster Movie",
+        "overview": "Lagoona's creative vision is ignored by other monsters as they make a movie for the Film Festival.",
+        "air_date": "2023-04-07",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/sPngZxVuZnTi36meIbjKU3fkmZ0.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4368992,
+        "name": "Earworm",
+        "overview": "Frustrated at her classmates, Toralei and her band release earworms that controls everyone's thoughts.",
+        "air_date": "2023-04-07",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": "/vVMtg076T2JQ653T9NwhSo09j0Y.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4761107,
+        "name": "Spell the Beans",
+        "overview": "Dracula investigates a witch rumor at Monster High, leaving Draculaura to debate whether to share her secret or get caught.",
+        "air_date": "2023-10-02",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 22,
+        "still_path": "/8jSwlek8zn5DunP7VncfIDrL9U7.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4761108,
+        "name": "Growing Ghoulia",
+        "overview": "Ghoulia tries to get the top spot on Monster High's Horror Roll but unleashes a zombie invasion.",
+        "air_date": "2023-10-03",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": "/ytRH9we24WoCY2FF8Gm64hN50qV.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4761109,
+        "name": "Casketball Jinx",
+        "overview": "Clawdeen jinxes the casketball team and almost quits, but realizes why the sport is important to her.",
+        "air_date": "2023-10-03",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 11,
+        "still_path": "/x9WTEoMEwvJn5S5EqHHqkayPjND.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4761110,
+        "name": "Cleo in the Kitchen",
+        "overview": "Cleo tries to make a homecooked meal to raise Clawdeen's spirits and cure her homesickness.",
+        "air_date": "2023-10-04",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 11,
+        "still_path": "/aeCRkWghzuBb16Fjqeq6fztdnKI.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4761112,
+        "name": "The Case of the Missing Squeak",
+        "overview": "Ghoulia helps Lagoona find her precious, secret toy, inspecting all of their classmates for the culprit.",
+        "air_date": "2023-10-04",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 11,
+        "still_path": "/9OfMtOnwIRVhf79M9Ht5bcwpu0U.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4761113,
+        "name": "Pet Problems",
+        "overview": "Cleo gets a new pet, Hissette, and asks Deuce, snake expert, for advice which makes Frankie uneasy.",
+        "air_date": "2023-10-10",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 11,
+        "still_path": "/sIHDtrp7QKjkiorU0qL4oXw11Jd.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4761114,
+        "name": "License to Rock",
+        "overview": "Finnegan battles his own self-doubt and a giant kraken in order to become the next bandleader.",
+        "air_date": "2023-10-10",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 11,
+        "still_path": "/jFAeaCoAn2zt9np2tLzUoH3747v.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4781315,
+        "name": "Power Heist",
+        "overview": "When Catarina Stripe (Toralei's mom) visits Monster High, Clawdeen is stunned when Catarina proposes a monstrous trade: Clawdeen's Moon Claw for Selena Wolf's old diary.",
+        "air_date": "2023-10-11",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 22,
+        "still_path": "/l1g90D4UTJkf5cja9ITBXMaPvbr.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4781318,
+        "name": "Monster Midterms",
+        "overview": "It's time for midterms at Monster High. When Clawdeen is stuck on an impossible mission with the Were-pack, she must learn from her mom's legacy to lead very different monsters.",
+        "air_date": "2023-10-12",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 22,
+        "still_path": "/mVsGv3zN9SZ2UiCDh3bk24dbvcT.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4781321,
+        "name": "Fur-mergency",
+        "overview": "Watzie and Count Fabulous accidentally stumble into the human world and must work together to make it home undiscovered",
+        "air_date": "2023-10-16",
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 11,
+        "still_path": "/eTJAZ60k6EWFFcPyD6CV6umaBHb.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4781324,
+        "name": "Boogey Nightmare",
+        "overview": "Twyla must complete a rite of passage by pursuing a Night Terror through her friends' dreams.",
+        "air_date": "2023-10-16",
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 11,
+        "still_path": "/c65a0Yx5Vh2rOcpjb9qeafiPWpv.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4781326,
+        "name": "Best Fiends",
+        "overview": "Draculaura and Toralei are magically stuck together on Ghoul Spirit Day while Clawdeen and Frankie track down a Codex for help.",
+        "air_date": "2023-10-17",
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 11,
+        "still_path": "/eHd0W9NlAYRcqFCp4drVmV4dPB7.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4781329,
+        "name": "Scareer Day",
+        "overview": "On Scareer Day, Heath and his dad Hades must work together to save the school from a swarm of vicious pixies.",
+        "air_date": "2023-10-17",
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 11,
+        "still_path": "/uFO5PvBiOBQBJhcxuZhlgA8vvqb.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4781330,
+        "name": "Stone Alone",
+        "overview": "Deuce prepares for a trip, but his twin sisters try to scare him out of the idea, thinking he can't be independent.",
+        "air_date": "2023-10-18",
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 11,
+        "still_path": "/bUBVsw9YcDOQG6kM32PTvTtANU9.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4781333,
+        "name": "Horsin' Around",
+        "overview": "Clawd must evade Bloodgood's horse, Nightmare, to catch the Blood Thirsty Bandit who's been stealing talismans.",
+        "air_date": "2023-10-18",
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 11,
+        "still_path": "/1g31DCebWz5LnnPeFJyIdNYoLEx.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4781336,
+        "name": "Moonlit Fieldtrip",
+        "overview": "When Barkimedes and Howleen ask Clawdeen to show them the human world, Clawdeen battles her insecurity that humanity is boring.",
+        "air_date": "2023-10-19",
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 11,
+        "still_path": "/jL8LMlUKpVOJHyoNjPjoVksmX6t.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4781340,
+        "name": "A Little Boost",
+        "overview": "Lagoona tries to impress Gil by getting help from Frankie, but quickly turns into an out-of-control whirlwind.",
+        "air_date": "2023-10-19",
+        "season_number": 1,
+        "episode_number": 40,
+        "runtime": 11,
+        "still_path": "/xOTBPaG5pYBKkqFs3JZg6ULYpJu.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4800527,
+        "name": "Fresh Waters Run Deep",
+        "overview": "As Gil trains for the Deep Waters Challenge, he realizes that Lagoona is actually the right monster for the job.",
+        "air_date": "2023-10-23",
+        "season_number": 1,
+        "episode_number": 41,
+        "runtime": 11,
+        "still_path": "/42TlMwEJL7gyH2oMk2MZ9kiGfOE.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4800528,
+        "name": "Sew Fierce",
+        "overview": "Skelita learns to honor her abuela her own way for a fashion competition.",
+        "air_date": "2023-10-24",
+        "season_number": 1,
+        "episode_number": 42,
+        "runtime": 11,
+        "still_path": "/7Xaqrg9AQyoXz7r6WnO6rXKljjf.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4800529,
+        "name": "Witchful Thinking",
+        "overview": "Draculaura desperately searches for her \"unique witchy power\" in order to attend a special witchcraft camp",
+        "air_date": "2023-10-25",
+        "season_number": 1,
+        "episode_number": 43,
+        "runtime": 11,
+        "still_path": "/pGQXlrbf2Q8yyZzS590OleBtoSv.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4800530,
+        "name": "Monster Match",
+        "overview": "Frankie needs to find a cool way to ask Cleo to the Monster Ball before Deuce asks her first.",
+        "air_date": "2023-10-26",
+        "season_number": 1,
+        "episode_number": 44,
+        "runtime": 11,
+        "still_path": "/fMQy72nWxaDLuThjQQaSOdt2F3D.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 4800531,
+        "name": "The Monster Way",
+        "overview": "Clawdeen leads the monster representatives in the Blood Moon Eclipse ceremony to bring her mom back. It's up to her, Draculaura, Frankie and the rest of the boo crew to save the Monster Ball - and the world.",
+        "air_date": "2023-12-08",
+        "season_number": 1,
+        "episode_number": 45,
+        "runtime": 22,
+        "still_path": "/uZjfpjtDL5KprM8IFkFo7vPbTTT.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5176859,
+        "name": "Rule School",
+        "overview": "Clawdeen finds that balancing school with her new role as Were-Ruler is way more challenging than she thought, as she faces her first big task as Were-Ruler, Clawdeen makes a decision that will shake up the were-world.",
+        "air_date": "2024-03-11",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": "/uLnlQx7ONLQDyyhKfmWWT8TB4ey.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5188407,
+        "name": "New Witch in Town",
+        "overview": "When Draculaura learns that Skelita is also practicing witchcraft, she eagerly shows Skelita the \"right way\" to be a witch.",
+        "air_date": "2024-03-12",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/cxxyz6XFD6USUleuRb4WrptGjIy.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5188409,
+        "name": "Play It Again, Clawd",
+        "overview": "Clawd wants to spend a monster holiday, Friday the 13th, with Selena, but a time loop interferes with his plans.",
+        "air_date": "2024-03-12",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/zjjxOl1QOTDioHoojJKz14RYG2z.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5207466,
+        "name": "Mummy in the Mirror",
+        "overview": "Wanting to gain more followers, Cleo makes a deal with an ancient mirror that tries to take over her life.",
+        "air_date": "2024-03-13",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/nx0nhEZhbseug0p8oO5uEIVJpID.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5207467,
+        "name": "How to Scare a Banshee",
+        "overview": "Clawd and Draculaura fiercely compete to see who can scare Mrs. O'Shriek first and restore her lost banshee scream.",
+        "air_date": "2024-03-13",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/1PCkjA09Jr1bXZIz3ROTane611B.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5207469,
+        "name": "So Chill",
+        "overview": "Determined to stay \"chill\", Abbey bottles up her feelings and accidentally freezes her friends.",
+        "air_date": "2024-03-14",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/mkgNTlcI2olTC1v7jKz1fUtc2g7.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 5207470,
+        "name": "Mixed Up Meowlody",
+        "overview": "As Meowlody and Purrsephone prepare to play a Hissfits show, Meowlody must learn that her unique skills are a strength, not a weakness.",
+        "air_date": "2024-03-18",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/qELeb3G841kzN8Q6CXBFOytN5ed.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209967,
+        "name": "The Haunted Sand Castle Caper",
+        "overview": "The Boo Crew vacations to the Bermuda Triangle while Dracula considers which Were-Ruler to endorse. Clawdeen investigates a destroyed sandcastle that could change the course of the election and discovers surprises on the island.",
+        "air_date": "2024-03-19",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": "/5k6cNqFbiRyAZAXG0YLetvv6NyL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209968,
+        "name": "Fangs for the Memories",
+        "overview": "When Draculaura and Heath find themselves in an alternate dimension where they're seven years old, Draculaura must confort her past.",
+        "air_date": "2024-03-20",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/vSIsM9S6tFtHMwM4slhEGxm4Tg4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209969,
+        "name": "Two-riffic",
+        "overview": "Torn between spending time with the Boo Crew or her new friend Venus, Clawdeen decides to magically split into two.",
+        "air_date": "2024-03-21",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/oKiu31XGLFkezzobiypYyLuomvw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209970,
+        "name": "Monster High-jinks",
+        "overview": "Toralei struggles without her mom on Family Day at Monster High, so the school itself devises a way to protect her.",
+        "air_date": "2024-03-25",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/4ED1SuyC0g2GPrHFIajEq8aU0uV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209971,
+        "name": "Vamps Just Wanna Have Fun",
+        "overview": "Draculaura and her mom suppress their competitive nature during game night, but holding back causes its own problems.",
+        "air_date": "2024-03-26",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/peI9ovgAlBXASxcFFzzK9gU7yfi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209972,
+        "name": "The Babysitters Crypt",
+        "overview": "When Cleo and Nefera babysit unruly werewolf twins, Nefera must accept that she can learn from her younger sister.",
+        "air_date": "2024-10-01",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/rJ0gnbwr8B1TnYxKOKI11Jrt4p1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209973,
+        "name": "Humans in High School",
+        "overview": "When Barkimedes includes Buddy in a human-themed game at Monster High, Buddy realizes the game is entirely wrong about humans.",
+        "air_date": "2024-10-01",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/jnWfoeb0r4lmkL6VymX3yC7EPf8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209974,
+        "name": "Dawn of the Dread",
+        "overview": "When Ghoulia's anxiety manifests as a monster, she hurries to get rid of it before and appointment with the school counselor.",
+        "air_date": "2024-10-02",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/iiZw5rxqrzZNZDgbw8diMxjPDoy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209975,
+        "name": "Frankie Patrol",
+        "overview": "Victor and Mary, worried for Frankie's safety, secretly reprogram their teenage child's latest robot invention for protection at all costs.",
+        "air_date": "2024-10-02",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/2gwRaCmJCMTtDZyYXXIbRMoCsKX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209976,
+        "name": "The Deuce Date",
+        "overview": "Convinced that Deuce is lonely, Lagoona and Heath set him up for an ultra-romantic Heartbeast Night to lift his spirits.",
+        "air_date": "2024-10-03",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/jOTqZ46M3ZiRjH4H2qro0sv4dKK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209977,
+        "name": "Big Paw, Little Paw",
+        "overview": "Toralei attempts to mentor a rowdy young werecat, but she soon realizes that she may be teaching her Little Paw the wrong lesson.",
+        "air_date": "2024-10-03",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/feHUEV67snWdYM2N4V4992n4YyQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209978,
+        "name": "Ghoulishly Ghoulma",
+        "overview": "When Spectra's Ghoulma announces that she's retiring to Sarasotaaagh, Spectra sabotages their family haunt to get her to stay.",
+        "air_date": "2024-10-07",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/hjxMw6l3VD5o177O6ZHY6IKWNFs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209979,
+        "name": "Gil to the Rescue",
+        "overview": "Inspired by his comic books, Gil takes on a superhero persona at school, but the power quickly goes to his head.",
+        "air_date": "2024-10-07",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/fKwsxp17HeAAoafbdAyH9XElsFe.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209980,
+        "name": "Oh Rats",
+        "overview": "Deuce wants to show off his pet rat, Perseus, at the Pet Scare, but when Perseus won't participate, Deuce finds a destructive replacement.",
+        "air_date": "2024-10-08",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/chhNIBKxexgGv6damILkInoVArt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209981,
+        "name": "Fired Up",
+        "overview": "Jealous of Jinafire, Heath tries to outdo her climate activism with a superior Climate Science project.",
+        "air_date": "2024-10-08",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/mzIqyOyiRM24hrakxCfRxe83RBE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5209982,
+        "name": "The Shapeshiftian Candidate",
+        "overview": "Clawdeen organizes a \"Get Out to Vote\" concert with Catty Noir, but a shapeshifter threatens to ruin the event. Stuck in an alternate dimension, Clawdeen and Romulus must work together to get back to Monster High before the concert.",
+        "air_date": "2024-10-09",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 22,
+        "still_path": "/eYZxR7YFyZ5QavhSQeTe3z3GxvL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5533569,
+        "name": "Codex Come Back",
+        "overview": "After offending the Codex by mistake and causing him to run away, Draculaura resorts to witchcraft to fix their friendship.",
+        "air_date": "2024-10-10",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": "/752nqRIgNM44Q4pjHNCsiWwMWg3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5533574,
+        "name": "Officially Complicated",
+        "overview": "Lagoona must work up the courage to be honest with her ghostly ex-boyfriend when he comes back into her life to haunt her.",
+        "air_date": "2024-10-10",
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": "/bDPf95LQBVOGHMvfURx2o8cAOdU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5533578,
+        "name": "Little Smoothie Shop of Horrors",
+        "overview": "Wanting to be more of a \"boss monster\" like Nefera, Venus overworks herself and gets in over her head by refusing help.",
+        "air_date": "2024-10-15",
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 11,
+        "still_path": "/yQgaKGeaDgGydDjKxpInudEuUBi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5533585,
+        "name": "The Great Bat Detective",
+        "overview": "Bunny Earickson searches for a special pollinating bat in order to locate a companion plant for a wilting Venus.",
+        "air_date": "2024-10-15",
+        "season_number": 2,
+        "episode_number": 27,
+        "runtime": 11,
+        "still_path": "/orkgPNLcmSTlGp5DUatwzoCAcwq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5533592,
+        "name": "You've Got Meow",
+        "overview": "When an anonymous monster praises Toralei's poetry online, she's determined to find out who's behind the account.",
+        "air_date": "2024-10-16",
+        "season_number": 2,
+        "episode_number": 28,
+        "runtime": 11,
+        "still_path": "/27mgPI4Weo7NSW58I1xyW5iF2Ji.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5533598,
+        "name": "Finnegan Faces the Music",
+        "overview": "Finnegan's excited to earn a magical trident upgrade, but he scrambles to fix things when his trident breaks instead.",
+        "air_date": "2024-10-17",
+        "season_number": 2,
+        "episode_number": 29,
+        "runtime": 11,
+        "still_path": "/iobkcoiq6parpa6kw79g02SYUDa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5533621,
+        "name": "The Monster Fest - Part 1",
+        "overview": "As Head Haunter of the Monster Fest, Frankie frets over the best way to run the festival and considers handing the reins over to Hades. Monsters start to disappear, leading Frankie to investigate when Hades sponsors the festival.",
+        "air_date": "2024-10-21",
+        "season_number": 2,
+        "episode_number": 30,
+        "runtime": 22,
+        "still_path": "/WouSHYCdfzDoUTATfIxPLWAzuF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5533625,
+        "name": "The Monster Fest - Part 2",
+        "overview": "Frankie, Phoenix, and Heath search Hades' Underworld factory for their missing friends and discover a surprising culprit. The Boo Crew must \"weave their own webs\" and battle a foe to save the festival.",
+        "air_date": "2024-10-21",
+        "season_number": 2,
+        "episode_number": 31,
+        "runtime": 22,
+        "still_path": "/dLSP1nakczWCQVeXNTlfs6hd39Z.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5533607,
+        "name": "Attack of the Besties",
+        "overview": "When kaiju besties Modirah and Gakaiju have a falling out, Deuce is determined to play peacemaker and fix their friendship.",
+        "air_date": "2024-10-22",
+        "season_number": 2,
+        "episode_number": 32,
+        "runtime": 11,
+        "still_path": "/mXwcQ2Iltc1yJAvFd0RTtvUvVrI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5533613,
+        "name": "Night of the Unliving Frog",
+        "overview": "Manny grows attached to an adorable undead frog during a class project and is unwilling to de-animate it.",
+        "air_date": "2024-10-23",
+        "season_number": 2,
+        "episode_number": 33,
+        "runtime": 11,
+        "still_path": "/n1Xx9ioE2tMQdqHJdh34bbxHsSm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5638661,
+        "name": "One Were to Rule Them All",
+        "overview": "On the night before the election, Clawdeen confronts the shapeshifter and realizes that Headmistress Bloodgood is in danger. The Boo Crew must unite to expose the shapeshifter's true identity and ensure that the election goes off without a hitch!",
+        "air_date": "2024-10-24",
+        "season_number": 2,
+        "episode_number": 34,
+        "runtime": 22,
+        "still_path": "/gyoWLaV8xo0lecVLqnD1a6BQXlx.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt14118188:1:1",
         "title": "Food Fight",
+        "released": "2022-10-06",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-06T00:00:00.000Z",
         "overview": "Draculaura practices witchcraft, and Clawdeen and Frankie must help her subdue the tater tot she brought to life!",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/1/w780.jpg",
-        "moviedb_id": 3975660
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3nVO47MTwgwl3zWx29QJKhg8q4l.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:2",
         "title": "Unfinished Brain-ness",
+        "released": "2022-10-06",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-06T00:00:01.000Z",
         "overview": "Frankie, \"cursed\" from their brain's past life, gets help from Clawdeen and Draculaura to break it.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/2/w780.jpg",
-        "moviedb_id": 3993771
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7p5BPfixoR2neUY9cejltDZkLgg.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:3",
         "title": "The Monstering",
+        "released": "2022-10-28",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-28T00:00:00.000Z",
         "overview": "On her birthday, monster expert Clawdeen receives her mother's necklace from her father. It guides her to a hidden school called Monster High.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/3/w780.jpg",
-        "moviedb_id": 4365399
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p9Pbd4nJfJoFlA8Ni6Vicfov7Fv.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:1:4",
         "title": "Case of the Moondays",
+        "released": "2022-11-04",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-11-04T00:00:00.000Z",
         "overview": "To evade monster hunters, Clawdeen must embrace her human side to save herself and Cleo.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/4/w780.jpg",
-        "moviedb_id": 4365400
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zowN6cuNahBNONOFkUMJSD2Zt1o.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:5",
         "title": "Portrait of a Monster",
+        "released": "2022-11-04",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-11-04T00:00:01.000Z",
         "overview": "Frankie's picture day panic causes them to ZAP the school camera into a soul-sucking menace.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/5/w780.jpg",
-        "moviedb_id": 4365401
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rbPcubws1k9ghwV9triVJFALiqR.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:6",
         "title": "Witch Hitch",
+        "released": "2022-11-28",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-11-28T00:00:00.000Z",
         "overview": "Toralei and Lagoona threaten to expose Draculaura as a witch, sabotaging her campaign to be Head Fearleader.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/6/w780.jpg",
-        "moviedb_id": 4365418
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gLZ9zZCpmeSv5ubjPfb0wqkW9Rf.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:7",
         "title": "Part of the Pack",
+        "released": "2022-11-28",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-11-28T00:00:01.000Z",
         "overview": "Clawdeen's friendship with Frankie and Draculaura is tested when she's invited to join Monster High's werewolf pack.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/7/w780.jpg",
-        "moviedb_id": 4365425
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3CSq8nOR6LDsf0EcStc0lRUt1Hg.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:8",
         "title": "That Thing You Deuce",
+        "released": "2022-11-29",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-11-29T00:00:00.000Z",
         "overview": "Deuce overworks himself to win a fundraiser, accidentally turning other students into rock candy treats.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/8/w780.jpg",
-        "moviedb_id": 4365432
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wnXZHPh4McJk6Sz79d4IXjFkXCe.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:9",
         "title": "Werewolf Weekend",
+        "released": "2022-11-30",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-11-30T00:00:00.000Z",
         "overview": "Clawdeen opens up to her dad and learns they have a lot in common, while Cleo seeks followers in the human world.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/9/w780.jpg",
-        "moviedb_id": 4365439
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cc6J7YheDbUfu0rWvpb1sBK0Xnj.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:10",
         "title": "Paw-zzle Pieces",
+        "released": "2022-12-01",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-12-01T00:00:00.000Z",
         "overview": "To discover the cause of her mother's disappearance, Clawdeen opens a portal in the catacombs and releases her brother Clawd.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/10/w780.jpg",
-        "moviedb_id": 4329755
+        "thumbnail": "https://image.tmdb.org/t/p/w500/77bN8pUhF7ZguBbAFG4VoAOKGHJ.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:1:11",
         "title": "Nightmare Nightmore",
+        "released": "2022-12-19",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2022-12-19T00:00:00.000Z",
         "overview": "Draculaura is set on hosting the perfect holiday party. But someone unexpected shows up and things don't go as planned, she struggles to cope with unmet expectations and sharing the spotlight.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/11/w780.jpg",
-        "moviedb_id": 4368931
+        "thumbnail": "https://image.tmdb.org/t/p/w500/owlf5qurXFiQWDjd6RNQSmgDzjr.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:1:12",
         "title": "Out of Step",
+        "released": "2023-03-10",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2023-03-10T00:00:00.000Z",
         "overview": "Afraid to be embarrassed at a dance-off, Draculaura gives her partner, Clawd, enchanted dancing shoes.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/12/w780.jpg",
-        "moviedb_id": 4368932
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6ba7vlcqTpWBq3yWHX1ZdFykJ3V.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:13",
         "title": "Pyramid Scheme",
+        "released": "2023-03-10",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2023-03-10T00:00:01.000Z",
         "overview": "Cleo wants the lead role for the school play and raids her family's ancient tomb for a perfect, superior costume.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/13/w780.jpg",
-        "moviedb_id": 4368933
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yO8WokztB84vBPhF922bQ8xH7vO.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:14",
         "title": "What's Up, Watzie?",
+        "released": "2023-03-10",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2023-03-10T00:00:02.000Z",
         "overview": "Frankie doesn't want Watzie to leave for dragon migration, so they amp up the fun to try to convince him to stay.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/14/w780.jpg",
-        "moviedb_id": 4368934
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gGTH6snMfbjKCzvN9p5sAeQjv4Q.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:15",
         "title": "So Familiar",
+        "released": "2023-03-10",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2023-03-10T00:00:03.000Z",
         "overview": "Draculaura must discover her familiar to open a Witchcraft Codex and hone her powers.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/15/w780.jpg",
-        "moviedb_id": 4368937
+        "thumbnail": "https://image.tmdb.org/t/p/w500/keXWEvyohaa4SYwCvCAJf1llRh0.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:16",
         "title": "Crushed",
+        "released": "2023-03-17",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2023-03-17T00:00:00.000Z",
         "overview": "Frankie bottles up their feelings after not making the fearleading team and causes unintended electrical outbursts.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/16/w780.jpg",
-        "moviedb_id": 4368940
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iVI5CZBPu8AalCikYVkMq37eUOe.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:17",
         "title": "Over Bro-tective",
+        "released": "2023-03-17",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2023-03-17T00:00:01.000Z",
         "overview": "After misguided efforts, Clawd learns that being a good, older brother means more than just protecting his sister.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/17/w780.jpg",
-        "moviedb_id": 4368942
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p4vXKincgclzFW0wAW6ExKhHAS3.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:18",
         "title": "Horoscare",
+        "released": "2023-03-24",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2023-03-24T00:00:00.000Z",
         "overview": "Conflicting predictions from a new app say a visit from Cleo's favorite influencer will either be amazing or a disaster.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/18/w780.jpg",
-        "moviedb_id": 4368943
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sPQ9fhJYV5JfP4DlKUk40SgWTwF.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:19",
         "title": "Flaunt Your Skeleton",
+        "released": "2023-03-24",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2023-03-24T00:00:01.000Z",
         "overview": "Ghoulia's dream is about to come true when she must perform for a superstar alum.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/19/w780.jpg",
-        "moviedb_id": 4368944
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n8OC9ufQQO5MzRvGCA6NRWh789m.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:20",
         "title": "Creepover Party",
+        "released": "2023-03-31",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2023-03-31T00:00:00.000Z",
         "overview": "Draculaura, Clawdeen and Frankie meet Twyla, a boogey monster, while having a sleepover in the library.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/20/w780.jpg",
-        "moviedb_id": 4368945
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h2Cjix90zbkYXCcbp16hSXAufkm.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:21",
         "title": "Creature Clash",
+        "released": "2023-03-31",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2023-03-31T00:00:01.000Z",
         "overview": "Frankie, fascinated by Kuma's scare-itage, does a ritual unsupervised causing trouble for all Monster High's undead students!",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/21/w780.jpg",
-        "moviedb_id": 4368956
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9V6NlmAr0G6yW61yvncPvKeYOn0.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:22",
         "title": "Monster Movie",
+        "released": "2023-04-07",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2023-04-07T00:00:00.000Z",
         "overview": "Lagoona's creative vision is ignored by other monsters as they make a movie for the Film Festival.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/22/w780.jpg",
-        "moviedb_id": 4368963
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sPngZxVuZnTi36meIbjKU3fkmZ0.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:23",
         "title": "Earworm",
+        "released": "2023-04-07",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2023-04-07T00:00:01.000Z",
         "overview": "Frustrated at her classmates, Toralei and her band release earworms that controls everyone's thoughts.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/23/w780.jpg",
-        "moviedb_id": 4368992
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vVMtg076T2JQ653T9NwhSo09j0Y.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:24",
         "title": "Spell the Beans",
+        "released": "2023-10-02",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2023-10-02T00:00:00.000Z",
         "overview": "Dracula investigates a witch rumor at Monster High, leaving Draculaura to debate whether to share her secret or get caught.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/24/w780.jpg",
-        "moviedb_id": 4761107
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8jSwlek8zn5DunP7VncfIDrL9U7.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:1:25",
         "title": "Growing Ghoulia",
+        "released": "2023-10-03",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2023-10-03T00:00:00.000Z",
         "overview": "Ghoulia tries to get the top spot on Monster High's Horror Roll but unleashes a zombie invasion.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/25/w780.jpg",
-        "moviedb_id": 4761108
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ytRH9we24WoCY2FF8Gm64hN50qV.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:26",
         "title": "Casketball Jinx",
+        "released": "2023-10-03",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2023-10-03T00:00:01.000Z",
         "overview": "Clawdeen jinxes the casketball team and almost quits, but realizes why the sport is important to her.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/26/w780.jpg",
-        "moviedb_id": 4761109
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x9WTEoMEwvJn5S5EqHHqkayPjND.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:27",
         "title": "Cleo in the Kitchen",
+        "released": "2023-10-04",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2023-10-04T00:00:00.000Z",
         "overview": "Cleo tries to make a homecooked meal to raise Clawdeen's spirits and cure her homesickness.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/27/w780.jpg",
-        "moviedb_id": 4761110
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aeCRkWghzuBb16Fjqeq6fztdnKI.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:28",
         "title": "The Case of the Missing Squeak",
+        "released": "2023-10-04",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2023-10-04T00:00:01.000Z",
         "overview": "Ghoulia helps Lagoona find her precious, secret toy, inspecting all of their classmates for the culprit.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/28/w780.jpg",
-        "moviedb_id": 4761112
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9OfMtOnwIRVhf79M9Ht5bcwpu0U.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:29",
         "title": "Pet Problems",
+        "released": "2023-10-10",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "2023-10-10T00:00:00.000Z",
         "overview": "Cleo gets a new pet, Hissette, and asks Deuce, snake expert, for advice which makes Frankie uneasy.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/29/w780.jpg",
-        "moviedb_id": 4761113
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sIHDtrp7QKjkiorU0qL4oXw11Jd.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:30",
         "title": "License to Rock",
+        "released": "2023-10-10",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "2023-10-10T00:00:01.000Z",
         "overview": "Finnegan battles his own self-doubt and a giant kraken in order to become the next bandleader.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/30/w780.jpg",
-        "moviedb_id": 4761114
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jFAeaCoAn2zt9np2tLzUoH3747v.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:31",
         "title": "Power Heist",
+        "released": "2023-10-11",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "2023-10-11T00:00:00.000Z",
         "overview": "When Catarina Stripe (Toralei's mom) visits Monster High, Clawdeen is stunned when Catarina proposes a monstrous trade: Clawdeen's Moon Claw for Selena Wolf's old diary.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/31/w780.jpg",
-        "moviedb_id": 4781315
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l1g90D4UTJkf5cja9ITBXMaPvbr.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:1:32",
         "title": "Monster Midterms",
+        "released": "2023-10-12",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "2023-10-12T00:00:00.000Z",
         "overview": "It's time for midterms at Monster High. When Clawdeen is stuck on an impossible mission with the Were-pack, she must learn from her mom's legacy to lead very different monsters.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/32/w780.jpg",
-        "moviedb_id": 4781318
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mVsGv3zN9SZ2UiCDh3bk24dbvcT.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:1:33",
         "title": "Fur-mergency",
+        "released": "2023-10-16",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "2023-10-16T00:00:00.000Z",
         "overview": "Watzie and Count Fabulous accidentally stumble into the human world and must work together to make it home undiscovered",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/33/w780.jpg",
-        "moviedb_id": 4781321
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eTJAZ60k6EWFFcPyD6CV6umaBHb.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:34",
         "title": "Boogey Nightmare",
+        "released": "2023-10-16",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "2023-10-16T00:00:01.000Z",
         "overview": "Twyla must complete a rite of passage by pursuing a Night Terror through her friends' dreams.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/34/w780.jpg",
-        "moviedb_id": 4781324
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c65a0Yx5Vh2rOcpjb9qeafiPWpv.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:35",
         "title": "Best Fiends",
+        "released": "2023-10-17",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "2023-10-17T00:00:00.000Z",
         "overview": "Draculaura and Toralei are magically stuck together on Ghoul Spirit Day while Clawdeen and Frankie track down a Codex for help.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/35/w780.jpg",
-        "moviedb_id": 4781326
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eHd0W9NlAYRcqFCp4drVmV4dPB7.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:36",
         "title": "Scareer Day",
+        "released": "2023-10-17",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "2023-10-17T00:00:01.000Z",
         "overview": "On Scareer Day, Heath and his dad Hades must work together to save the school from a swarm of vicious pixies.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/36/w780.jpg",
-        "moviedb_id": 4781329
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uFO5PvBiOBQBJhcxuZhlgA8vvqb.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:37",
         "title": "Stone Alone",
+        "released": "2023-10-18",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "2023-10-18T00:00:00.000Z",
         "overview": "Deuce prepares for a trip, but his twin sisters try to scare him out of the idea, thinking he can't be independent.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/37/w780.jpg",
-        "moviedb_id": 4781330
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bUBVsw9YcDOQG6kM32PTvTtANU9.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:38",
         "title": "Horsin' Around",
+        "released": "2023-10-18",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "2023-10-18T00:00:01.000Z",
         "overview": "Clawd must evade Bloodgood's horse, Nightmare, to catch the Blood Thirsty Bandit who's been stealing talismans.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/38/w780.jpg",
-        "moviedb_id": 4781333
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1g31DCebWz5LnnPeFJyIdNYoLEx.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:39",
         "title": "Moonlit Fieldtrip",
+        "released": "2023-10-19",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "2023-10-19T00:00:00.000Z",
         "overview": "When Barkimedes and Howleen ask Clawdeen to show them the human world, Clawdeen battles her insecurity that humanity is boring.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/39/w780.jpg",
-        "moviedb_id": 4781336
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jL8LMlUKpVOJHyoNjPjoVksmX6t.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:40",
         "title": "A Little Boost",
+        "released": "2023-10-19",
         "season": 1,
         "episode": 40,
-        "number": 40,
-        "released": "2023-10-19T00:00:01.000Z",
         "overview": "Lagoona tries to impress Gil by getting help from Frankie, but quickly turns into an out-of-control whirlwind.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/40/w780.jpg",
-        "moviedb_id": 4781340
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xOTBPaG5pYBKkqFs3JZg6ULYpJu.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:41",
         "title": "Fresh Waters Run Deep",
+        "released": "2023-10-23",
         "season": 1,
         "episode": 41,
-        "number": 41,
-        "released": "2023-10-23T00:00:00.000Z",
         "overview": "As Gil trains for the Deep Waters Challenge, he realizes that Lagoona is actually the right monster for the job.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/41/w780.jpg",
-        "moviedb_id": 4800527
+        "thumbnail": "https://image.tmdb.org/t/p/w500/42TlMwEJL7gyH2oMk2MZ9kiGfOE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:42",
         "title": "Sew Fierce",
+        "released": "2023-10-24",
         "season": 1,
         "episode": 42,
-        "number": 42,
-        "released": "2023-10-24T00:00:00.000Z",
         "overview": "Skelita learns to honor her abuela her own way for a fashion competition.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/42/w780.jpg",
-        "moviedb_id": 4800528
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7Xaqrg9AQyoXz7r6WnO6rXKljjf.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:43",
         "title": "Witchful Thinking",
+        "released": "2023-10-25",
         "season": 1,
         "episode": 43,
-        "number": 43,
-        "released": "2023-10-25T00:00:00.000Z",
         "overview": "Draculaura desperately searches for her \"unique witchy power\" in order to attend a special witchcraft camp",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/43/w780.jpg",
-        "moviedb_id": 4800529
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pGQXlrbf2Q8yyZzS590OleBtoSv.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:44",
         "title": "Monster Match",
+        "released": "2023-10-26",
         "season": 1,
         "episode": 44,
-        "number": 44,
-        "released": "2023-10-26T00:00:00.000Z",
         "overview": "Frankie needs to find a cool way to ask Cleo to the Monster Ball before Deuce asks her first.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/44/w780.jpg",
-        "moviedb_id": 4800530
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fMQy72nWxaDLuThjQQaSOdt2F3D.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:1:45",
         "title": "The Monster Way",
+        "released": "2023-12-08",
         "season": 1,
         "episode": 45,
-        "number": 45,
-        "released": "2023-12-08T00:00:00.000Z",
         "overview": "Clawdeen leads the monster representatives in the Blood Moon Eclipse ceremony to bring her mom back. It's up to her, Draculaura, Frankie and the rest of the boo crew to save the Monster Ball - and the world.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/1/45/w780.jpg",
-        "moviedb_id": 4800531
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uZjfpjtDL5KprM8IFkFo7vPbTTT.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:2:1",
         "title": "Rule School",
+        "released": "2024-03-11",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-03-11T00:00:00.000Z",
         "overview": "Clawdeen finds that balancing school with her new role as Were-Ruler is way more challenging than she thought, as she faces her first big task as Were-Ruler, Clawdeen makes a decision that will shake up the were-world.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/1/w780.jpg",
-        "moviedb_id": 5176859
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uLnlQx7ONLQDyyhKfmWWT8TB4ey.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:2:2",
         "title": "New Witch in Town",
+        "released": "2024-03-12",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2024-03-12T00:00:00.000Z",
         "overview": "When Draculaura learns that Skelita is also practicing witchcraft, she eagerly shows Skelita the \"right way\" to be a witch.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/2/w780.jpg",
-        "moviedb_id": 5188407
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cxxyz6XFD6USUleuRb4WrptGjIy.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:3",
         "title": "Play It Again, Clawd",
+        "released": "2024-03-12",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2024-03-12T00:00:01.000Z",
         "overview": "Clawd wants to spend a monster holiday, Friday the 13th, with Selena, but a time loop interferes with his plans.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/3/w780.jpg",
-        "moviedb_id": 5188409
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zjjxOl1QOTDioHoojJKz14RYG2z.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:4",
         "title": "Mummy in the Mirror",
+        "released": "2024-03-13",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2024-03-13T00:00:00.000Z",
         "overview": "Wanting to gain more followers, Cleo makes a deal with an ancient mirror that tries to take over her life.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/4/w780.jpg",
-        "moviedb_id": 5207466
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nx0nhEZhbseug0p8oO5uEIVJpID.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:5",
         "title": "How to Scare a Banshee",
+        "released": "2024-03-13",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2024-03-13T00:00:01.000Z",
         "overview": "Clawd and Draculaura fiercely compete to see who can scare Mrs. O'Shriek first and restore her lost banshee scream.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/5/w780.jpg",
-        "moviedb_id": 5207467
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1PCkjA09Jr1bXZIz3ROTane611B.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:6",
         "title": "So Chill",
+        "released": "2024-03-14",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2024-03-14T00:00:00.000Z",
         "overview": "Determined to stay \"chill\", Abbey bottles up her feelings and accidentally freezes her friends.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/6/w780.jpg",
-        "moviedb_id": 5207469
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mkgNTlcI2olTC1v7jKz1fUtc2g7.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:7",
         "title": "Mixed Up Meowlody",
+        "released": "2024-03-18",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2024-03-18T00:00:00.000Z",
         "overview": "As Meowlody and Purrsephone prepare to play a Hissfits show, Meowlody must learn that her unique skills are a strength, not a weakness.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/7/w780.jpg",
-        "moviedb_id": 5207470
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qELeb3G841kzN8Q6CXBFOytN5ed.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:8",
         "title": "The Haunted Sand Castle Caper",
+        "released": "2024-03-19",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2024-03-19T00:00:00.000Z",
         "overview": "The Boo Crew vacations to the Bermuda Triangle while Dracula considers which Were-Ruler to endorse. Clawdeen investigates a destroyed sandcastle that could change the course of the election and discovers surprises on the island.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/8/w780.jpg",
-        "moviedb_id": 5209967
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5k6cNqFbiRyAZAXG0YLetvv6NyL.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:2:9",
         "title": "Fangs for the Memories",
+        "released": "2024-03-20",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2024-03-20T00:00:00.000Z",
         "overview": "When Draculaura and Heath find themselves in an alternate dimension where they're seven years old, Draculaura must confort her past.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/9/w780.jpg",
-        "moviedb_id": 5209968
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vSIsM9S6tFtHMwM4slhEGxm4Tg4.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:10",
         "title": "Two-riffic",
+        "released": "2024-03-21",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2024-03-21T00:00:00.000Z",
         "overview": "Torn between spending time with the Boo Crew or her new friend Venus, Clawdeen decides to magically split into two.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/10/w780.jpg",
-        "moviedb_id": 5209969
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oKiu31XGLFkezzobiypYyLuomvw.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:11",
         "title": "Monster High-jinks",
+        "released": "2024-03-25",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2024-03-25T00:00:00.000Z",
         "overview": "Toralei struggles without her mom on Family Day at Monster High, so the school itself devises a way to protect her.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/11/w780.jpg",
-        "moviedb_id": 5209970
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4ED1SuyC0g2GPrHFIajEq8aU0uV.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:12",
         "title": "Vamps Just Wanna Have Fun",
+        "released": "2024-03-26",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2024-03-26T00:00:00.000Z",
         "overview": "Draculaura and her mom suppress their competitive nature during game night, but holding back causes its own problems.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/12/w780.jpg",
-        "moviedb_id": 5209971
+        "thumbnail": "https://image.tmdb.org/t/p/w500/peI9ovgAlBXASxcFFzzK9gU7yfi.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:13",
         "title": "The Babysitters Crypt",
+        "released": "2024-10-01",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2024-10-01T00:00:00.000Z",
         "overview": "When Cleo and Nefera babysit unruly werewolf twins, Nefera must accept that she can learn from her younger sister.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/13/w780.jpg",
-        "moviedb_id": 5209972
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rJ0gnbwr8B1TnYxKOKI11Jrt4p1.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:14",
         "title": "Humans in High School",
+        "released": "2024-10-01",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2024-10-01T00:00:01.000Z",
         "overview": "When Barkimedes includes Buddy in a human-themed game at Monster High, Buddy realizes the game is entirely wrong about humans.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/14/w780.jpg",
-        "moviedb_id": 5209973
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jnWfoeb0r4lmkL6VymX3yC7EPf8.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:15",
         "title": "Dawn of the Dread",
+        "released": "2024-10-02",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2024-10-02T00:00:00.000Z",
         "overview": "When Ghoulia's anxiety manifests as a monster, she hurries to get rid of it before and appointment with the school counselor.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/15/w780.jpg",
-        "moviedb_id": 5209974
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iiZw5rxqrzZNZDgbw8diMxjPDoy.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:16",
         "title": "Frankie Patrol",
+        "released": "2024-10-02",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2024-10-02T00:00:01.000Z",
         "overview": "Victor and Mary, worried for Frankie's safety, secretly reprogram their teenage child's latest robot invention for protection at all costs.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/16/w780.jpg",
-        "moviedb_id": 5209975
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2gwRaCmJCMTtDZyYXXIbRMoCsKX.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:17",
         "title": "The Deuce Date",
+        "released": "2024-10-03",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2024-10-03T00:00:00.000Z",
         "overview": "Convinced that Deuce is lonely, Lagoona and Heath set him up for an ultra-romantic Heartbeast Night to lift his spirits.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/17/w780.jpg",
-        "moviedb_id": 5209976
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jOTqZ46M3ZiRjH4H2qro0sv4dKK.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:18",
         "title": "Big Paw, Little Paw",
+        "released": "2024-10-03",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2024-10-03T00:00:01.000Z",
         "overview": "Toralei attempts to mentor a rowdy young werecat, but she soon realizes that she may be teaching her Little Paw the wrong lesson.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/18/w780.jpg",
-        "moviedb_id": 5209977
+        "thumbnail": "https://image.tmdb.org/t/p/w500/feHUEV67snWdYM2N4V4992n4YyQ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:19",
         "title": "Ghoulishly Ghoulma",
+        "released": "2024-10-07",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2024-10-07T00:00:00.000Z",
         "overview": "When Spectra's Ghoulma announces that she's retiring to Sarasotaaagh, Spectra sabotages their family haunt to get her to stay.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/19/w780.jpg",
-        "moviedb_id": 5209978
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hjxMw6l3VD5o177O6ZHY6IKWNFs.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:20",
         "title": "Gil to the Rescue",
+        "released": "2024-10-07",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2024-10-07T00:00:01.000Z",
         "overview": "Inspired by his comic books, Gil takes on a superhero persona at school, but the power quickly goes to his head.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/20/w780.jpg",
-        "moviedb_id": 5209979
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fKwsxp17HeAAoafbdAyH9XElsFe.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:21",
         "title": "Oh Rats",
+        "released": "2024-10-08",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2024-10-08T00:00:00.000Z",
         "overview": "Deuce wants to show off his pet rat, Perseus, at the Pet Scare, but when Perseus won't participate, Deuce finds a destructive replacement.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/21/w780.jpg",
-        "moviedb_id": 5209980
+        "thumbnail": "https://image.tmdb.org/t/p/w500/chhNIBKxexgGv6damILkInoVArt.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:22",
         "title": "Fired Up",
+        "released": "2024-10-08",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2024-10-08T00:00:01.000Z",
         "overview": "Jealous of Jinafire, Heath tries to outdo her climate activism with a superior Climate Science project.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/22/w780.jpg",
-        "moviedb_id": 5209981
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mzIqyOyiRM24hrakxCfRxe83RBE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:23",
         "title": "The Shapeshiftian Candidate",
+        "released": "2024-10-09",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2024-10-09T00:00:00.000Z",
         "overview": "Clawdeen organizes a \"Get Out to Vote\" concert with Catty Noir, but a shapeshifter threatens to ruin the event. Stuck in an alternate dimension, Clawdeen and Romulus must work together to get back to Monster High before the concert.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/23/w780.jpg",
-        "moviedb_id": 5209982
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eYZxR7YFyZ5QavhSQeTe3z3GxvL.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:2:24",
         "title": "Codex Come Back",
+        "released": "2024-10-10",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2024-10-10T00:00:00.000Z",
         "overview": "After offending the Codex by mistake and causing him to run away, Draculaura resorts to witchcraft to fix their friendship.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/24/w780.jpg",
-        "moviedb_id": 5533569
+        "thumbnail": "https://image.tmdb.org/t/p/w500/752nqRIgNM44Q4pjHNCsiWwMWg3.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:25",
         "title": "Officially Complicated",
+        "released": "2024-10-10",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2024-10-10T00:00:01.000Z",
         "overview": "Lagoona must work up the courage to be honest with her ghostly ex-boyfriend when he comes back into her life to haunt her.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/25/w780.jpg",
-        "moviedb_id": 5533574
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bDPf95LQBVOGHMvfURx2o8cAOdU.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:26",
         "title": "Little Smoothie Shop of Horrors",
+        "released": "2024-10-15",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2024-10-15T00:00:00.000Z",
         "overview": "Wanting to be more of a \"boss monster\" like Nefera, Venus overworks herself and gets in over her head by refusing help.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/26/w780.jpg",
-        "moviedb_id": 5533578
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yQgaKGeaDgGydDjKxpInudEuUBi.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:27",
         "title": "The Great Bat Detective",
+        "released": "2024-10-15",
         "season": 2,
         "episode": 27,
-        "number": 27,
-        "released": "2024-10-15T00:00:01.000Z",
         "overview": "Bunny Earickson searches for a special pollinating bat in order to locate a companion plant for a wilting Venus.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/27/w780.jpg",
-        "moviedb_id": 5533585
+        "thumbnail": "https://image.tmdb.org/t/p/w500/orkgPNLcmSTlGp5DUatwzoCAcwq.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:28",
         "title": "You've Got Meow",
+        "released": "2024-10-16",
         "season": 2,
         "episode": 28,
-        "number": 28,
-        "released": "2024-10-16T00:00:00.000Z",
         "overview": "When an anonymous monster praises Toralei's poetry online, she's determined to find out who's behind the account.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/28/w780.jpg",
-        "moviedb_id": 5533592
+        "thumbnail": "https://image.tmdb.org/t/p/w500/27mgPI4Weo7NSW58I1xyW5iF2Ji.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:29",
         "title": "Finnegan Faces the Music",
+        "released": "2024-10-17",
         "season": 2,
         "episode": 29,
-        "number": 29,
-        "released": "2024-10-17T00:00:00.000Z",
         "overview": "Finnegan's excited to earn a magical trident upgrade, but he scrambles to fix things when his trident breaks instead.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/29/w780.jpg",
-        "moviedb_id": 5533598
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iobkcoiq6parpa6kw79g02SYUDa.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:30",
         "title": "The Monster Fest - Part 1",
+        "released": "2024-10-21",
         "season": 2,
         "episode": 30,
-        "number": 30,
-        "released": "2024-10-21T00:00:00.000Z",
         "overview": "As Head Haunter of the Monster Fest, Frankie frets over the best way to run the festival and considers handing the reins over to Hades. Monsters start to disappear, leading Frankie to investigate when Hades sponsors the festival.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/30/w780.jpg",
-        "moviedb_id": 5533621
+        "thumbnail": "https://image.tmdb.org/t/p/w500/WouSHYCdfzDoUTATfIxPLWAzuF.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:2:31",
         "title": "The Monster Fest - Part 2",
+        "released": "2024-10-21",
         "season": 2,
         "episode": 31,
-        "number": 31,
-        "released": "2024-10-21T00:00:01.000Z",
         "overview": "Frankie, Phoenix, and Heath search Hades' Underworld factory for their missing friends and discover a surprising culprit. The Boo Crew must \"weave their own webs\" and battle a foe to save the festival.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/31/w780.jpg",
-        "moviedb_id": 5533625
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dLSP1nakczWCQVeXNTlfs6hd39Z.jpg",
+        "runtime": 22
       },
       {
         "id": "tt14118188:2:32",
         "title": "Attack of the Besties",
+        "released": "2024-10-22",
         "season": 2,
         "episode": 32,
-        "number": 32,
-        "released": "2024-10-22T00:00:00.000Z",
         "overview": "When kaiju besties Modirah and Gakaiju have a falling out, Deuce is determined to play peacemaker and fix their friendship.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/32/w780.jpg",
-        "moviedb_id": 5533607
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mXwcQ2Iltc1yJAvFd0RTtvUvVrI.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:33",
         "title": "Night of the Unliving Frog",
+        "released": "2024-10-23",
         "season": 2,
         "episode": 33,
-        "number": 33,
-        "released": "2024-10-23T00:00:00.000Z",
         "overview": "Manny grows attached to an adorable undead frog during a class project and is unwilling to de-animate it.",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/33/w780.jpg",
-        "moviedb_id": 5533613
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n1Xx9ioE2tMQdqHJdh34bbxHsSm.jpg",
+        "runtime": 11
       },
       {
         "id": "tt14118188:2:34",
         "title": "One Were to Rule Them All",
+        "released": "2024-10-24",
         "season": 2,
         "episode": 34,
-        "number": 34,
-        "released": "2024-10-24T00:00:00.000Z",
         "overview": "On the night before the election, Clawdeen confronts the shapeshifter and realizes that Headmistress Bloodgood is in danger. The Boo Crew must unite to expose the shapeshifter's true identity and ensure that the election goes off without a hitch!",
-        "thumbnail": "https://episodes.metahub.space/tt14118188/2/34/w780.jpg",
-        "moviedb_id": 5638661
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gyoWLaV8xo0lecVLqnD1a6BQXlx.jpg",
+        "runtime": 22
       }
     ]
   }

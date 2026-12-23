@@ -18,116 +18,199 @@
     "imdb": "tt13574872",
     "tmdb_id": "126284",
     "tvdb_id": "392889",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-12-03",
+        "episode_count": 10,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2974206,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2020-12-03",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 8,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5045283,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2020-12-10",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5045284,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2020-12-17",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5045285,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2020-12-24",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5045286,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2020-12-31",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5045287,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2021-01-07",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5045288,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2021-01-14",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5045289,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2021-01-21",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5045290,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "2021-01-28",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5045291,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": "2021-02-04",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt13574872:1:1",
         "title": "Episode 1",
+        "released": "2020-12-03",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-12-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13574872/1/1/w780.jpg",
-        "moviedb_id": 2974206
+        "runtime": 8
       },
       {
         "id": "tt13574872:1:2",
         "title": "Episode 2",
+        "released": "2020-12-10",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "2020-12-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13574872/1/2/w780.jpg",
-        "moviedb_id": 5045283
+        "episode": 2
       },
       {
         "id": "tt13574872:1:3",
         "title": "Episode 3",
+        "released": "2020-12-17",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "2020-12-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13574872/1/3/w780.jpg",
-        "moviedb_id": 5045284
+        "episode": 3
       },
       {
         "id": "tt13574872:1:4",
         "title": "Episode 4",
+        "released": "2020-12-24",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "2020-12-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13574872/1/4/w780.jpg",
-        "moviedb_id": 5045285
+        "episode": 4
       },
       {
         "id": "tt13574872:1:5",
         "title": "Episode 5",
+        "released": "2020-12-31",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "2020-12-31T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13574872/1/5/w780.jpg",
-        "moviedb_id": 5045286
+        "episode": 5
       },
       {
         "id": "tt13574872:1:6",
         "title": "Episode 6",
+        "released": "2021-01-07",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "2021-01-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13574872/1/6/w780.jpg",
-        "moviedb_id": 5045287
+        "episode": 6
       },
       {
         "id": "tt13574872:1:7",
         "title": "Episode 7",
+        "released": "2021-01-14",
         "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "2021-01-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13574872/1/7/w780.jpg",
-        "moviedb_id": 5045288
+        "episode": 7
       },
       {
         "id": "tt13574872:1:8",
         "title": "Episode 8",
+        "released": "2021-01-21",
         "season": 1,
-        "episode": 8,
-        "number": 8,
-        "released": "2021-01-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13574872/1/8/w780.jpg",
-        "moviedb_id": 5045289
+        "episode": 8
       },
       {
         "id": "tt13574872:1:9",
         "title": "Episode 9",
+        "released": "2021-01-28",
         "season": 1,
-        "episode": 9,
-        "number": 9,
-        "released": "2021-01-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13574872/1/9/w780.jpg",
-        "moviedb_id": 5045290
+        "episode": 9
       },
       {
         "id": "tt13574872:1:10",
         "title": "Episode 10",
+        "released": "2021-02-04",
         "season": 1,
-        "episode": 10,
-        "number": 10,
-        "released": "2021-02-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt13574872/1/10/w780.jpg",
-        "moviedb_id": 5045291
+        "episode": 10
       }
     ]
   }

@@ -15,688 +15,1252 @@
     "imdb": "tt9897038",
     "tmdb_id": "89504",
     "tvdb_id": "359850",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2018-10-15",
+        "episode_count": 40,
+        "poster_path": "/p0iROwNdb3aX2di1oCNQCWwCyOw.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "episode_count": 11,
+        "poster_path": "/mENvhl21yThec9VZGntT5vD317F.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "episode_count": 11,
+        "poster_path": "/9IQpTYV1fW8LL8Ag3Q41FYVNHaD.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1792724,
+        "name": "Morning Potato!",
+        "overview": "On Chip's first day of Kindergarten, she wants to show that she's able to get ready for school all by herself, just like her big brother Spud.",
+        "air_date": "2018-10-15",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1792725,
+        "name": "Chip Starts Kindergarten",
+        "overview": "On Chip's very first day at school, she wants to be first to see and do everything, but she'll have to learn to wait her turn.",
+        "air_date": "2018-10-16",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 7.5
+      },
+      {
+        "id": 1792726,
+        "name": "Chip Gets Lost",
+        "overview": "Chip volunteers to take the class attendance to the school office, but the school is a pretty big place for a little pug to navigate all on her own.",
+        "air_date": "2018-10-17",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 7.8
+      },
+      {
+        "id": 1792727,
+        "name": "Car Wash Chip",
+        "overview": "Chip volunteers for her first ever chore: washing her neighbors' RV; the RV is huge compared to little Chip, but she's determined to finish the job.",
+        "air_date": "2018-10-18",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1792728,
+        "name": "Chip Goes Rollerskating",
+        "overview": "Chip learns to roller-skate but gets scared that she'll hurt herself.",
+        "air_date": "2018-10-19",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1792729,
+        "name": "Chip n Grandma Day",
+        "overview": "Chip and Potato have a fun day out with Grandma in her snazzy new car.",
+        "air_date": "2018-10-20",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1792730,
+        "name": "Nico's First Day",
+        "overview": "Chip promises to help Nico on his first day of school -- but gets jealous when he makes a new friend.",
+        "air_date": "2018-10-21",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1792731,
+        "name": "Sporty Chip",
+        "overview": "Chip has a tough time in gym class.",
+        "air_date": "2018-10-22",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1792732,
+        "name": "Stomp and Stamp's Slide",
+        "overview": "Everyone on Welcome Walk can't wait to try out Stomp and Stamp's new slide.",
+        "air_date": "2018-10-23",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1792733,
+        "name": "Show and Tell Chip",
+        "overview": "Potato helps Chip when her show-and-tell object is ruined.",
+        "air_date": "2018-10-24",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793702,
+        "name": "Chip and Deely Bear",
+        "overview": "Chip and Potato sneak outside at night to rescue Deely, the class's stuffed bear, after leaving him under a tree.",
+        "air_date": "2018-10-25",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793703,
+        "name": "Chip's Piano Lesson",
+        "overview": "It's Chip's first piano lesson with her teacher Corella Cockatoo; Chip wants to play a tune just like Momma, but first she has to learn just one note.",
+        "air_date": "2018-12-03",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793704,
+        "name": "A Playdate at Nico's",
+        "overview": "On Chip's playdate with Nico, Potato makes friends with baby Bodi.",
+        "air_date": "2018-12-10",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793705,
+        "name": "Roxy the Babysitter",
+        "overview": "Chip worries that the new babysitter won't be able to sing her usual bedtime song.",
+        "air_date": "2018-12-17",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793706,
+        "name": "Chip's Class Show",
+        "overview": "Chip helps Nico, who's nervous about acting in the class show.",
+        "air_date": "2019-01-07",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793707,
+        "name": "Double Playdate Chip!",
+        "overview": "Later, she learns more about the baby her mom is having. Chip and Spud have friends over.",
+        "air_date": "2019-01-14",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793708,
+        "name": "Chip's First Sleepover",
+        "overview": "Chip's first sleepover at Nico's house is fun, but she gets sad when it's time for bed.",
+        "air_date": "2019-01-21",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793709,
+        "name": "Doctor Chip",
+        "overview": "Potato is sick for Family Fun Day, so Dr. Chip helps her out.",
+        "air_date": "2019-01-28",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793710,
+        "name": "Chip's Swimming Lesson",
+        "overview": "Chip has her first swimming lesson",
+        "air_date": "2019-02-04",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793711,
+        "name": "Spud's Homework",
+        "overview": "Chip gets in trouble for messing up Spud's homework and taking a cookie without permission.",
+        "air_date": "2019-02-11",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793712,
+        "name": "Police Pug Chip",
+        "overview": "Chip joins her Poppa for Bring Your Child to Work Day; Potato goes missing at the Happyton Police Station.",
+        "air_date": "2019-03-04",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793713,
+        "name": "Pumpkin Picking Chip",
+        "overview": "During the annual pumpkin picking competition, Chip and Potato find the biggest pumpkin ever; they need to get it home to win the competition.",
+        "air_date": "2019-03-11",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793714,
+        "name": "Chip's School Trip",
+        "overview": "Happy Hoppers go on their first school trip to the museum; nothing goes according to plan for Chip.",
+        "air_date": "2019-03-18",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 1793715,
+        "name": "Big Sister Chip",
+        "overview": "The new Pug baby is about to be born; while she waits for news from Momma and Poppa, Chip has a sleepover with the Pandas next door.",
+        "air_date": "2019-03-25",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 3588540,
+        "name": "Chip's Baby Sister",
+        "overview": "Chip's new baby sister has come home, and Chip wants to hold her for the first time. But the baby puglet cries every time Chip tries.",
+        "air_date": "2019-04-01",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588541,
+        "name": "After School Chip",
+        "overview": "Chip attends the After School Club for the first time and is completely overwhelmed by all of the new faces, sounds and activities.",
+        "air_date": "2019-04-08",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588543,
+        "name": "Grandma Pug's Birthday",
+        "overview": "Chip has planned the best birthday party ever for Grandma Pug, but when Grandma brings an unexpected friend to the party, nothing goes as planned.",
+        "air_date": "2019-04-15",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588544,
+        "name": "Puggy House Guest",
+        "overview": "Momma's friend Fernanda introduces the family to foosball. Chip struggles to win, even with expert advice from Fernanda.",
+        "air_date": "2019-04-22",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588545,
+        "name": "Puggy Butterfly",
+        "overview": "Chip doesn't feel well at school, but she doesn't want to miss the class butterfly emerging from is chrysalis, so she tries to hide how she feels.",
+        "air_date": "2019-04-29",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588546,
+        "name": "Itchy Chip",
+        "overview": "Chip has the itchy puggy spots, but she isn't allowed to scratch. She'll need to get creative to stay busy and forget about her itchy spots.",
+        "air_date": "2019-05-06",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588547,
+        "name": "Back to School Chip",
+        "overview": "Chip's Puggy Spots are healing so she returns to school, but it seems like everything changed while she was away.",
+        "air_date": "2019-05-13",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588548,
+        "name": "Chip's Big Bike Ride",
+        "overview": "Chip wants to go on a bike ride to Happyton Park with Momma and baby Tot. But first she'll have to learn to ride Spud's old big pug bike!",
+        "air_date": "2019-05-20",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588549,
+        "name": "Bye Bye Dazzles",
+        "overview": "Chip's neighbors, the Dazzles, are moving away. She's sad to see her beloved neighbors leave, and wants them to know how much she'll miss them!",
+        "air_date": "2019-05-27",
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588550,
+        "name": "Puggy Parent-Teacher Day",
+        "overview": "It's Parent-Teacher Day, and Chip has been a perfect student all year. But then she gets in trouble for talking too much, ruining her perfect record!",
+        "air_date": "2019-06-03",
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588551,
+        "name": "Chip's First Piano Exam",
+        "overview": "It's time for Chip to take her first piano exam. But every time Chip thinks about the exam, she gets scared and her paws go wobbly.",
+        "air_date": "2019-06-10",
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588552,
+        "name": "Chip's Homework Project",
+        "overview": "Chip is having trouble with a homework project; she can't fit all her family and friends in one drawing.",
+        "air_date": "2019-06-17",
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588553,
+        "name": "Hospital Trip Chip",
+        "overview": "Chip's friend Nico must stay overnight at the hospital with a broken arm and a bump on his head. It's up to Chip and Potato to help him feel better!",
+        "air_date": "2019-06-24",
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588554,
+        "name": "Chip Without Potato",
+        "overview": "It's Chip's first time without Potato. Chip misses having her friend to talk to, and she worries she won't be able to sleep without a Potato snuggle.",
+        "air_date": "2019-07-01",
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588555,
+        "name": "Chip's Birthday",
+        "overview": "It's Chip's fifth birthday but she is worried her most special friends Nico and Potato won't be home in time for her birthday party.",
+        "air_date": "2019-07-08",
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588560,
+        "name": "Snow School Chip",
+        "overview": "During a snowy school day, Chip and Nico share the job of looking after Potato.",
+        "air_date": "2019-07-15",
+        "season_number": 1,
+        "episode_number": 40,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2010190,
+        "name": "Fairground Chip",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 2010191,
+        "name": "Chip, Meet Mrs. Whale",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 2010192,
+        "name": "Chip and Glenda",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 2010193,
+        "name": "Chip, the Picninc Entertainer",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 2010194,
+        "name": "Chip's Haircut",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 2010195,
+        "name": "Chip's Sleepaway T-shirt",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2010196,
+        "name": "Tot's New Bed",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2010197,
+        "name": "Chip's Cake Bake",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 2010198,
+        "name": "Kevin Comes to Stay",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2010199,
+        "name": "Tot's First Birthday",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3588624,
+        "name": "Chip and Potato: Flying Chip",
+        "overview": "",
+        "air_date": "2022-03-08",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4212205,
+        "name": "Bridespup Chip",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4212207,
+        "name": "Chip and Nico's Fun Day",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 1
+      },
+      {
+        "id": 4212208,
+        "name": "Chip is Sorry",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 10
+      },
+      {
+        "id": 4212210,
+        "name": "Grandma and Gordie's Taqueria",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4212211,
+        "name": "Flingo's Show",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4212212,
+        "name": "Boo-bam's School Visit",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4212213,
+        "name": "Tot and Potato",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4212214,
+        "name": "Howie Has Heart",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4212215,
+        "name": "Wedding Rehearsal Chip",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4212216,
+        "name": "Grandma and Gordie's Big Puggy Wedding",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4212217,
+        "name": "Chip's Thanksgiving",
+        "overview": "",
+        "air_date": "2022-10-03",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt9897038:1:1",
         "title": "Morning Potato!",
+        "released": "2018-10-15",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2018-10-15T00:00:00.000Z",
         "overview": "On Chip's first day of Kindergarten, she wants to show that she's able to get ready for school all by herself, just like her big brother Spud.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/1/w780.jpg",
-        "moviedb_id": 1792724
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:2",
         "title": "Chip Starts Kindergarten",
+        "released": "2018-10-16",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2018-10-16T00:00:00.000Z",
         "overview": "On Chip's very first day at school, she wants to be first to see and do everything, but she'll have to learn to wait her turn.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/2/w780.jpg",
-        "moviedb_id": 1792725
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:3",
         "title": "Chip Gets Lost",
+        "released": "2018-10-17",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2018-10-17T00:00:00.000Z",
         "overview": "Chip volunteers to take the class attendance to the school office, but the school is a pretty big place for a little pug to navigate all on her own.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/3/w780.jpg",
-        "moviedb_id": 1792726
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:4",
         "title": "Car Wash Chip",
+        "released": "2018-10-18",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2018-10-18T00:00:00.000Z",
         "overview": "Chip volunteers for her first ever chore: washing her neighbors' RV; the RV is huge compared to little Chip, but she's determined to finish the job.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/4/w780.jpg",
-        "moviedb_id": 1792727
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:5",
         "title": "Chip Goes Rollerskating",
+        "released": "2018-10-19",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2018-10-19T00:00:00.000Z",
         "overview": "Chip learns to roller-skate but gets scared that she'll hurt herself.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/5/w780.jpg",
-        "moviedb_id": 1792728
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:6",
         "title": "Chip n Grandma Day",
+        "released": "2018-10-20",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2018-10-20T00:00:00.000Z",
         "overview": "Chip and Potato have a fun day out with Grandma in her snazzy new car.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/6/w780.jpg",
-        "moviedb_id": 1792729
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:7",
         "title": "Nico's First Day",
+        "released": "2018-10-21",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2018-10-21T00:00:00.000Z",
         "overview": "Chip promises to help Nico on his first day of school -- but gets jealous when he makes a new friend.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/7/w780.jpg",
-        "moviedb_id": 1792730
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:8",
         "title": "Sporty Chip",
+        "released": "2018-10-22",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2018-10-22T00:00:00.000Z",
         "overview": "Chip has a tough time in gym class.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/8/w780.jpg",
-        "moviedb_id": 1792731
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:9",
         "title": "Stomp and Stamp's Slide",
+        "released": "2018-10-23",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2018-10-23T00:00:00.000Z",
         "overview": "Everyone on Welcome Walk can't wait to try out Stomp and Stamp's new slide.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/9/w780.jpg",
-        "moviedb_id": 1792732
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:10",
         "title": "Show and Tell Chip",
+        "released": "2018-10-24",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2018-10-24T00:00:00.000Z",
         "overview": "Potato helps Chip when her show-and-tell object is ruined.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/10/w780.jpg",
-        "moviedb_id": 1792733
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:11",
         "title": "Chip and Deely Bear",
+        "released": "2018-10-25",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2018-10-25T00:00:00.000Z",
         "overview": "Chip and Potato sneak outside at night to rescue Deely, the class's stuffed bear, after leaving him under a tree.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/11/w780.jpg",
-        "moviedb_id": 1793702
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:12",
         "title": "Chip's Piano Lesson",
+        "released": "2018-12-03",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2018-12-03T00:00:00.000Z",
         "overview": "It's Chip's first piano lesson with her teacher Corella Cockatoo; Chip wants to play a tune just like Momma, but first she has to learn just one note.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/12/w780.jpg",
-        "moviedb_id": 1793703
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:13",
         "title": "A Playdate at Nico's",
+        "released": "2018-12-10",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2018-12-10T00:00:00.000Z",
         "overview": "On Chip's playdate with Nico, Potato makes friends with baby Bodi.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/13/w780.jpg",
-        "moviedb_id": 1793704
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:14",
         "title": "Roxy the Babysitter",
+        "released": "2018-12-17",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2018-12-17T00:00:00.000Z",
         "overview": "Chip worries that the new babysitter won't be able to sing her usual bedtime song.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/14/w780.jpg",
-        "moviedb_id": 1793705
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:15",
         "title": "Chip's Class Show",
+        "released": "2019-01-07",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2019-01-07T00:00:00.000Z",
         "overview": "Chip helps Nico, who's nervous about acting in the class show.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/15/w780.jpg",
-        "moviedb_id": 1793706
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:16",
         "title": "Double Playdate Chip!",
+        "released": "2019-01-14",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2019-01-14T00:00:00.000Z",
         "overview": "Later, she learns more about the baby her mom is having. Chip and Spud have friends over.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/16/w780.jpg",
-        "moviedb_id": 1793707
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:17",
         "title": "Chip's First Sleepover",
+        "released": "2019-01-21",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2019-01-21T00:00:00.000Z",
         "overview": "Chip's first sleepover at Nico's house is fun, but she gets sad when it's time for bed.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/17/w780.jpg",
-        "moviedb_id": 1793708
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:18",
         "title": "Doctor Chip",
+        "released": "2019-01-28",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2019-01-28T00:00:00.000Z",
         "overview": "Potato is sick for Family Fun Day, so Dr. Chip helps her out.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/18/w780.jpg",
-        "moviedb_id": 1793709
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:19",
         "title": "Chip's Swimming Lesson",
+        "released": "2019-02-04",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2019-02-04T00:00:00.000Z",
         "overview": "Chip has her first swimming lesson",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/19/w780.jpg",
-        "moviedb_id": 1793710
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:20",
         "title": "Spud's Homework",
+        "released": "2019-02-11",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2019-02-11T00:00:00.000Z",
         "overview": "Chip gets in trouble for messing up Spud's homework and taking a cookie without permission.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/20/w780.jpg",
-        "moviedb_id": 1793711
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:21",
         "title": "Police Pug Chip",
+        "released": "2019-03-04",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2019-03-04T00:00:00.000Z",
         "overview": "Chip joins her Poppa for Bring Your Child to Work Day; Potato goes missing at the Happyton Police Station.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/21/w780.jpg",
-        "moviedb_id": 1793712
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:22",
         "title": "Pumpkin Picking Chip",
+        "released": "2019-03-11",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2019-03-11T00:00:00.000Z",
         "overview": "During the annual pumpkin picking competition, Chip and Potato find the biggest pumpkin ever; they need to get it home to win the competition.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/22/w780.jpg",
-        "moviedb_id": 1793713
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:23",
         "title": "Chip's School Trip",
+        "released": "2019-03-18",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2019-03-18T00:00:00.000Z",
         "overview": "Happy Hoppers go on their first school trip to the museum; nothing goes according to plan for Chip.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/23/w780.jpg",
-        "moviedb_id": 1793714
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:24",
         "title": "Big Sister Chip",
+        "released": "2019-03-25",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2019-03-25T00:00:00.000Z",
         "overview": "The new Pug baby is about to be born; while she waits for news from Momma and Poppa, Chip has a sleepover with the Pandas next door.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/24/w780.jpg",
-        "moviedb_id": 1793715
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:25",
         "title": "Chip's Baby Sister",
+        "released": "2019-04-01",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2019-04-01T00:00:00.000Z",
         "overview": "Chip's new baby sister has come home, and Chip wants to hold her for the first time. But the baby puglet cries every time Chip tries.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/25/w780.jpg",
-        "moviedb_id": 3588540
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:26",
         "title": "After School Chip",
+        "released": "2019-04-08",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2019-04-08T00:00:00.000Z",
         "overview": "Chip attends the After School Club for the first time and is completely overwhelmed by all of the new faces, sounds and activities.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/26/w780.jpg",
-        "moviedb_id": 3588541
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:27",
         "title": "Grandma Pug's Birthday",
+        "released": "2019-04-15",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2019-04-15T00:00:00.000Z",
         "overview": "Chip has planned the best birthday party ever for Grandma Pug, but when Grandma brings an unexpected friend to the party, nothing goes as planned.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/27/w780.jpg",
-        "moviedb_id": 3588543
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:28",
         "title": "Puggy House Guest",
+        "released": "2019-04-22",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2019-04-22T00:00:00.000Z",
         "overview": "Momma's friend Fernanda introduces the family to foosball. Chip struggles to win, even with expert advice from Fernanda.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/28/w780.jpg",
-        "moviedb_id": 3588544
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:29",
         "title": "Puggy Butterfly",
+        "released": "2019-04-29",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "2019-04-29T00:00:00.000Z",
         "overview": "Chip doesn't feel well at school, but she doesn't want to miss the class butterfly emerging from is chrysalis, so she tries to hide how she feels.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/29/w780.jpg",
-        "moviedb_id": 3588545
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:30",
         "title": "Itchy Chip",
+        "released": "2019-05-06",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "2019-05-06T00:00:00.000Z",
         "overview": "Chip has the itchy puggy spots, but she isn't allowed to scratch. She'll need to get creative to stay busy and forget about her itchy spots.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/30/w780.jpg",
-        "moviedb_id": 3588546
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:31",
         "title": "Back to School Chip",
+        "released": "2019-05-13",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "2019-05-13T00:00:00.000Z",
         "overview": "Chip's Puggy Spots are healing so she returns to school, but it seems like everything changed while she was away.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/31/w780.jpg",
-        "moviedb_id": 3588547
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:32",
         "title": "Chip's Big Bike Ride",
+        "released": "2019-05-20",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "2019-05-20T00:00:00.000Z",
         "overview": "Chip wants to go on a bike ride to Happyton Park with Momma and baby Tot. But first she'll have to learn to ride Spud's old big pug bike!",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/32/w780.jpg",
-        "moviedb_id": 3588548
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:33",
         "title": "Bye Bye Dazzles",
+        "released": "2019-05-27",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "2019-05-27T00:00:00.000Z",
         "overview": "Chip's neighbors, the Dazzles, are moving away. She's sad to see her beloved neighbors leave, and wants them to know how much she'll miss them!",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/33/w780.jpg",
-        "moviedb_id": 3588549
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:34",
         "title": "Puggy Parent-Teacher Day",
+        "released": "2019-06-03",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "2019-06-03T00:00:00.000Z",
         "overview": "It's Parent-Teacher Day, and Chip has been a perfect student all year. But then she gets in trouble for talking too much, ruining her perfect record!",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/34/w780.jpg",
-        "moviedb_id": 3588550
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:35",
         "title": "Chip's First Piano Exam",
+        "released": "2019-06-10",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "2019-06-10T00:00:00.000Z",
         "overview": "It's time for Chip to take her first piano exam. But every time Chip thinks about the exam, she gets scared and her paws go wobbly.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/35/w780.jpg",
-        "moviedb_id": 3588551
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:36",
         "title": "Chip's Homework Project",
+        "released": "2019-06-17",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "2019-06-17T00:00:00.000Z",
         "overview": "Chip is having trouble with a homework project; she can't fit all her family and friends in one drawing.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/36/w780.jpg",
-        "moviedb_id": 3588552
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:37",
         "title": "Hospital Trip Chip",
+        "released": "2019-06-24",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "2019-06-24T00:00:00.000Z",
         "overview": "Chip's friend Nico must stay overnight at the hospital with a broken arm and a bump on his head. It's up to Chip and Potato to help him feel better!",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/37/w780.jpg",
-        "moviedb_id": 3588553
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:38",
         "title": "Chip Without Potato",
+        "released": "2019-07-01",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "2019-07-01T00:00:00.000Z",
         "overview": "It's Chip's first time without Potato. Chip misses having her friend to talk to, and she worries she won't be able to sleep without a Potato snuggle.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/38/w780.jpg",
-        "moviedb_id": 3588554
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:39",
         "title": "Chip's Birthday",
+        "released": "2019-07-08",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "2019-07-08T00:00:00.000Z",
         "overview": "It's Chip's fifth birthday but she is worried her most special friends Nico and Potato won't be home in time for her birthday party.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/39/w780.jpg",
-        "moviedb_id": 3588555
+        "runtime": 11
       },
       {
         "id": "tt9897038:1:40",
         "title": "Snow School Chip",
+        "released": "2019-07-15",
         "season": 1,
         "episode": 40,
-        "number": 40,
-        "released": "2019-07-15T00:00:00.000Z",
         "overview": "During a snowy school day, Chip and Nico share the job of looking after Potato.",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/1/40/w780.jpg",
-        "moviedb_id": 3588560
+        "runtime": 11
       },
       {
         "id": "tt9897038:2:1",
         "title": "Fairground Chip",
+        "released": "2022-03-08",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-03-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/2/1/w780.jpg",
-        "moviedb_id": 2010190
+        "runtime": 11
       },
       {
         "id": "tt9897038:2:2",
         "title": "Chip, Meet Mrs. Whale",
+        "released": "2022-03-08",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-03-08T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/2/2/w780.jpg",
-        "moviedb_id": 2010191
+        "runtime": 11
       },
       {
         "id": "tt9897038:2:3",
         "title": "Chip and Glenda",
+        "released": "2022-03-08",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-03-08T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/2/3/w780.jpg",
-        "moviedb_id": 2010192
+        "runtime": 11
       },
       {
         "id": "tt9897038:2:4",
         "title": "Chip, the Picninc Entertainer",
+        "released": "2022-03-08",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-03-08T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/2/4/w780.jpg",
-        "moviedb_id": 2010193
+        "runtime": 11
       },
       {
         "id": "tt9897038:2:5",
         "title": "Chip's Haircut",
+        "released": "2022-03-08",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-03-08T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/2/5/w780.jpg",
-        "moviedb_id": 2010194
+        "runtime": 11
       },
       {
         "id": "tt9897038:2:6",
         "title": "Chip's Sleepaway T-shirt",
+        "released": "2022-03-08",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-03-08T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/2/6/w780.jpg",
-        "moviedb_id": 2010195
+        "runtime": 11
       },
       {
         "id": "tt9897038:2:7",
         "title": "Tot's New Bed",
+        "released": "2022-03-08",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-03-08T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/2/7/w780.jpg",
-        "moviedb_id": 2010196
+        "runtime": 11
       },
       {
         "id": "tt9897038:2:8",
         "title": "Chip's Cake Bake",
+        "released": "2022-03-08",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2022-03-08T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/2/8/w780.jpg",
-        "moviedb_id": 2010197
+        "runtime": 11
       },
       {
         "id": "tt9897038:2:9",
         "title": "Kevin Comes to Stay",
+        "released": "2022-03-08",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2022-03-08T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/2/9/w780.jpg",
-        "moviedb_id": 2010198
+        "runtime": 11
       },
       {
         "id": "tt9897038:2:10",
         "title": "Tot's First Birthday",
+        "released": "2022-03-08",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2022-03-08T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/2/10/w780.jpg",
-        "moviedb_id": 2010199
+        "runtime": 11
       },
       {
         "id": "tt9897038:2:11",
         "title": "Chip and Potato: Flying Chip",
+        "released": "2022-03-08",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2022-03-08T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/2/11/w780.jpg",
-        "moviedb_id": 3588624
+        "runtime": 24
       },
       {
         "id": "tt9897038:3:1",
         "title": "Bridespup Chip",
+        "released": "2022-10-03",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/3/1/w780.jpg",
-        "moviedb_id": 4212205
+        "runtime": 11
       },
       {
         "id": "tt9897038:3:2",
         "title": "Chip and Nico's Fun Day",
+        "released": "2022-10-03",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2022-10-03T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/3/2/w780.jpg",
-        "moviedb_id": 4212207
+        "runtime": 11
       },
       {
         "id": "tt9897038:3:3",
         "title": "Chip is Sorry",
+        "released": "2022-10-03",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2022-10-03T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/3/3/w780.jpg",
-        "moviedb_id": 4212208
+        "runtime": 11
       },
       {
         "id": "tt9897038:3:4",
         "title": "Grandma and Gordie's Taqueria",
+        "released": "2022-10-03",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2022-10-03T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/3/4/w780.jpg",
-        "moviedb_id": 4212210
+        "runtime": 11
       },
       {
         "id": "tt9897038:3:5",
         "title": "Flingo's Show",
+        "released": "2022-10-03",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2022-10-03T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/3/5/w780.jpg",
-        "moviedb_id": 4212211
+        "runtime": 11
       },
       {
         "id": "tt9897038:3:6",
         "title": "Boo-bam's School Visit",
+        "released": "2022-10-03",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2022-10-03T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/3/6/w780.jpg",
-        "moviedb_id": 4212212
+        "runtime": 11
       },
       {
         "id": "tt9897038:3:7",
         "title": "Tot and Potato",
+        "released": "2022-10-03",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2022-10-03T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/3/7/w780.jpg",
-        "moviedb_id": 4212213
+        "runtime": 11
       },
       {
         "id": "tt9897038:3:8",
         "title": "Howie Has Heart",
+        "released": "2022-10-03",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2022-10-03T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/3/8/w780.jpg",
-        "moviedb_id": 4212214
+        "runtime": 11
       },
       {
         "id": "tt9897038:3:9",
         "title": "Wedding Rehearsal Chip",
+        "released": "2022-10-03",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2022-10-03T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/3/9/w780.jpg",
-        "moviedb_id": 4212215
+        "runtime": 11
       },
       {
         "id": "tt9897038:3:10",
         "title": "Grandma and Gordie's Big Puggy Wedding",
+        "released": "2022-10-03",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2022-10-03T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/3/10/w780.jpg",
-        "moviedb_id": 4212216
+        "runtime": 11
       },
       {
         "id": "tt9897038:3:11",
         "title": "Chip's Thanksgiving",
+        "released": "2022-10-03",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2022-10-03T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt9897038/3/11/w780.jpg",
-        "moviedb_id": 4212217
+        "runtime": 24
       }
     ]
   }

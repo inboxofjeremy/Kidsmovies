@@ -14,149 +14,247 @@
     "imdb": "tt13449684",
     "tmdb_id": "15351",
     "tvdb_id": "414112",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1999-01-01",
+        "episode_count": 12,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5055092,
+        "name": "Bill Gates",
+        "overview": "God & the Devil interview Bill Gates.",
+        "air_date": "1999-01-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5057600,
+        "name": "Eminem",
+        "overview": "God & the Devil interview Eminem.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5057603,
+        "name": "Arnold Schwarzenegger",
+        "overview": "God & the Devil interviews Arnold Schwarzenegger.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 4,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5061458,
+        "name": "Britney Spears",
+        "overview": "God & the devil interview Britney Spears",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 6,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5061499,
+        "name": "Marilyn Manson",
+        "overview": "God & the Devil interview Marilyn Manson.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 6,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5055033,
+        "name": "Robert Downey Jr.",
+        "overview": "God & the Devil interview Robert Downey Jr.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 5,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5064269,
+        "name": "Bruce Willis",
+        "overview": "God & the devil interview Bruce Willis.\n\nYou decide if Bruce Willis goes to heaven or hell.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 4,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5064300,
+        "name": "Madonna",
+        "overview": "God & the devil interview Madonna\n\nYou decide if Madonna goes to Heaven or Hell.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5067955,
+        "name": "Angelina Jolie",
+        "overview": "God & the devil interview Angelina Jolie. You decide if Angelina Jolie. Goes to Heaven or Hell.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 4,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5067956,
+        "name": "Pamela Anderson",
+        "overview": "God & devil interview Pamela Anderson",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5069988,
+        "name": "Jennifer Lopez",
+        "overview": "God & the devil interview Jennifer Lopez.\n\nYou decide if Jennifer Lopez goes to Heaven or Hell",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 4,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5069991,
+        "name": "Spike Lee",
+        "overview": "God & the devil interview Spike Lee.\n\nYou decide if Spike Lee goes to Heaven or Hell.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt13449684:1:1",
-        "title": "Pilot!",
+        "title": "Bill Gates",
+        "released": "1999-01-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-01-20T00:00:00.000Z",
-        "overview": "Milo, the beloved head geek at a popular strip-mall comic-book shop finds his world disrupted when the boss hires a new employee: the quirky and excitable Ruby.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/1/w780.jpg",
-        "moviedb_id": 3457063
+        "overview": "God & the Devil interview Bill Gates.",
+        "runtime": 5
       },
       {
         "id": "tt13449684:1:2",
-        "title": "Challenged!",
+        "title": "Eminem",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-01-20T00:00:01.000Z",
-        "overview": "When Milo's world record gets beaten by his nemesis, he and Ruby team up to try and reclaim it.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/2/w780.jpg",
-        "moviedb_id": 3461392
+        "overview": "God & the Devil interview Eminem.",
+        "runtime": 3
       },
       {
         "id": "tt13449684:1:3",
-        "title": "Duped!",
+        "title": "Arnold Schwarzenegger",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-01-27T00:00:00.000Z",
-        "overview": "Milo buys a rare comic to impress the new owner, but when Ruby points out that it is a fake, they have to work together to catch the counterfeiter.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/3/w780.jpg",
-        "moviedb_id": 3461393
+        "overview": "God & the Devil interviews Arnold Schwarzenegger.",
+        "runtime": 4
       },
       {
         "id": "tt13449684:1:4",
-        "title": "Space-Conflicted!",
+        "title": "Britney Spears",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-02-03T00:00:00.000Z",
-        "overview": "When the gang learns that a sequel to the popular sci-fi franchise \"Space Conflicts\" is shooting nearby, they sneak onto set as extras. Once inside, they end up causing chaos and almost derail the production.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/4/w780.jpg",
-        "moviedb_id": 3461394
+        "overview": "God & the devil interview Britney Spears",
+        "runtime": 6
       },
       {
         "id": "tt13449684:1:5",
-        "title": "Sandwiched!",
+        "title": "Marilyn Manson",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-02-10T00:00:00.000Z",
-        "overview": "Milo and Ruby plan to show off the design for the characters of their graphic novel, but when Milo hates one of the drawings, he has to figure out how to tell Ruby without ruining his new partnership.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/5/w780.jpg",
-        "moviedb_id": 3499624
+        "overview": "God & the Devil interview Marilyn Manson.",
+        "runtime": 6
       },
       {
         "id": "tt13449684:1:6",
-        "title": "Plagiarized!",
+        "title": "Robert Downey Jr.",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-02-17T00:00:00.000Z",
-        "overview": "Ruby and Milo meet Kevin Smith and pitch a movie idea to him. When he makes the announcement of what his next movie will be, Milo and Ruby think he stole their idea, and plan their revenge.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/6/w780.jpg",
-        "moviedb_id": 3499625
+        "overview": "God & the Devil interview Robert Downey Jr.",
+        "runtime": 5
       },
       {
         "id": "tt13449684:1:7",
-        "title": "Creeped!",
+        "title": "Bruce Willis",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-02-24T00:00:00.000Z",
-        "overview": "Milo and Ruby are concerned when a creepy doll from a horror movie is delivered to the store despite no one having ordered it. The entire gang gets freaked out when they try to get rid of it, but it keeps coming back.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/7/w780.jpg",
-        "moviedb_id": 3499626
+        "overview": "God & the devil interview Bruce Willis.\n\nYou decide if Bruce Willis goes to heaven or hell.",
+        "runtime": 4
       },
       {
         "id": "tt13449684:1:8",
-        "title": "Recorded!",
+        "title": "Madonna",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-03-03T00:00:00.000Z",
-        "overview": "Milo unknowingly records an embarrassing message about a girl he has a crush on, then mistakenly gives her the toy. Now, he and the gang must pull off an impossible heist to retrieve it before she hears the message.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/8/w780.jpg",
-        "moviedb_id": 3578032
+        "overview": "God & the devil interview Madonna\n\nYou decide if Madonna goes to Heaven or Hell.",
+        "runtime": 3
       },
       {
         "id": "tt13449684:1:9",
-        "title": "Limited!",
+        "title": "Angelina Jolie",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-03-10T00:00:00.000Z",
-        "overview": "Milo and Ruby find out that Warped is getting the new video game console to sell, and begin promising them to people. When they find out Ruby misread the order, they scramble to get more consoles.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/9/w780.jpg",
-        "moviedb_id": 3605661
+        "overview": "God & the devil interview Angelina Jolie. You decide if Angelina Jolie. Goes to Heaven or Hell.",
+        "runtime": 4
       },
       {
         "id": "tt13449684:1:10",
-        "title": "Raccooned!",
+        "title": "Pamela Anderson",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-03-17T00:00:00.000Z",
-        "overview": "When Wilson goes out of town, Ruby and Milo clash over who is in charge at Warped. Meanwhile, things around the mall start to go missing, and the gang tries to figure out who is responsible.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/10/w780.jpg",
-        "moviedb_id": 3605662
+        "overview": "God & devil interview Pamela Anderson",
+        "runtime": 3
       },
       {
         "id": "tt13449684:1:11",
-        "title": "Hired!",
+        "title": "Jennifer Lopez",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2022-03-24T00:00:00.000Z",
-        "overview": "Milo helps get Olivia a job at Warped!, but soon finds out that working together is not what he thought it would be. Darby gets a job at the frozen yogurt shop after learning the employees get to sing.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/11/w780.jpg",
-        "moviedb_id": 3605663
+        "overview": "God & the devil interview Jennifer Lopez.\n\nYou decide if Jennifer Lopez goes to Heaven or Hell",
+        "runtime": 4
       },
       {
         "id": "tt13449684:1:12",
-        "title": "Talented!",
+        "title": "Spike Lee",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2022-03-31T00:00:00.000Z",
-        "overview": "After Darby's theater troupe gets their auditorium destroyed, everyone participates in a talent show fundraiser, where Ruby signs Milo up for an incredibly dangerous performance.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/12/w780.jpg",
-        "moviedb_id": 3605664
-      },
-      {
-        "id": "tt13449684:1:13",
-        "title": "Finished!",
-        "season": 1,
-        "episode": 13,
-        "number": 13,
-        "released": "2022-04-07T00:00:00.000Z",
-        "overview": "Ruby and Milo finish the work on their graphic novel, but when they lose the only copy, they scramble to find it in time for their big release party.",
-        "thumbnail": "https://episodes.metahub.space/tt13449684/1/13/w780.jpg",
-        "moviedb_id": 3605665
+        "overview": "God & the devil interview Spike Lee.\n\nYou decide if Spike Lee goes to Heaven or Hell.",
+        "runtime": 3
       }
     ]
   }

@@ -20,435 +20,832 @@
     "imdb": "tt10687170",
     "tmdb_id": "95071",
     "tvdb_id": "371315",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2019-11-01",
+        "episode_count": 10,
+        "poster_path": "/k9juApu2jug5h8583i7mk4qKavq.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2020-05-24",
+        "episode_count": 10,
+        "poster_path": "/e3egwy4McUYF41YhLEi7ZMibOSM.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2020-07-10",
+        "episode_count": 9,
+        "poster_path": "/sYZjopFq8DyJOikczkTf45Cw1l1.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2021-01-19",
+        "episode_count": 10,
+        "poster_path": "/x09oy5OFCKWUGSoJ23McPc6IJ8l.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1972660,
+        "name": "Cottontail Ninja",
+        "overview": "When a bunny that Wesley's parents are babysitting escapes into the backyard, it's up to the helpful ninja trio to catch it.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/oKYBJKqXId1NjGIcI0igyWLVPEN.jpg",
+        "vote_average": 6.8
+      },
+      {
+        "id": 1972665,
+        "name": "Lava Leap",
+        "overview": "Wesley and Georgie must work together to retrieve their new friend Ryan's prized flying disc. But to get it back, they'll have to jump over hot lava!",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": "/ug4DRJckDNGPM41S3f7kJdLbMAd.jpg",
+        "vote_average": 5.5
+      },
+      {
+        "id": 1972666,
+        "name": "Where Eagles Dare",
+        "overview": "After watching Wesley and Georgie dunk the basketball with ease, Baa-chan decides to challenge them by raising the rim even higher.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": "/ubq7sjx1jJ9HTBhZ7T7ge2xITqr.jpg",
+        "vote_average": 4
+      },
+      {
+        "id": 1972667,
+        "name": "Temple of Bingo",
+        "overview": "A fun night of bingo comes to a halt when a ball goes missing under the table. The ninjas are up to the task to find it, but they need a plan first!",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": "/eXvDwIfXItOdXBB6ad4MGO4Yc3d.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1972668,
+        "name": "Shadow Ninja",
+        "overview": "While camping in the backyard, Wesley and Georgie suit up as ninjas to find out what's making strange, spooky noises outside.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": "/ylA6CziSUVMAJdRddAamUBVT7AX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1972669,
+        "name": "Proof Is in the Pretzel",
+        "overview": "Pretzel gets blamed for wrecking Mr. Mori's studio, but he didn't do it! Can Wesley and Georgie work together to clear his name?",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": "/8jdfF6PkG9hNFXocCKzrOGrO69B.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1972670,
+        "name": "Hound of Ninjaville",
+        "overview": "Wesley and Georgie power up to protect Pretzel when a new neighbor brings his big, hairy dog over for a backyard barbecue.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 12,
+        "still_path": "/qjvfyKDchanLmJdBDdDZRpnoY4M.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 1972671,
+        "name": "The Kitchen Mission",
+        "overview": "Wesley wants to bake his mom's favorite cheesecake for her birthday, but following a recipe exactly as it's written is easier said than done.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": "/7uaMADrztObcIwv7hjCX3ZsQaDn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1972672,
+        "name": "Coming Clean",
+        "overview": "Wesley and Georgie drop a can of jelly onto the kitchen floor. They try to get rid of the mess ... but the oozy goo is too slippery to clean up!",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 13,
+        "still_path": "/l0dnKNjmacGwhOFWvuty5RzBR6W.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1972673,
+        "name": "Bonsai Surprise",
+        "overview": "When a caterpillar goes missing inside Baa-chan's special bonsai tree, Wesley and Georgie must find the critter before it can do any damage.",
+        "air_date": "2019-11-01",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": "/l34EPEy7QG994AK3N1lmvLVa1F9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2257969,
+        "name": "Market of Doom",
+        "overview": "When Wesley's mom forgets to pick up milk at the grocery store, it's up to the ninjas to grab a carton without stopping in the aisles for yummy treats.",
+        "air_date": "2020-05-24",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2257970,
+        "name": "Treasure Split",
+        "overview": "Baa-chan offers to buy Georgie and Wesley a single item at the Treasure Mart, but they'll have to search together to find something they'll both enjoy.",
+        "air_date": "2020-05-24",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2257971,
+        "name": "Under the Couch",
+        "overview": "When Wesley accidentally loses his Jii-chan's prized baseball, the ninjas must face a pirate deep inside the \"Cave of Couchiness\" to get it back.",
+        "air_date": "2020-05-24",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2257972,
+        "name": "Wild, Wild Wesley",
+        "overview": "Sheriff Major Marsha needs to catch up to a train in danger. But with her trusty pony missing, the ninjas set out on a Wild West adventure to find him.",
+        "air_date": "2020-05-24",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2257973,
+        "name": "Jungle's End",
+        "overview": "It's burger night! But before they can eat, Wesley and Georgie must first escape the thick vines of their homemade jungle!",
+        "air_date": "2020-05-24",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2257974,
+        "name": "The Way to Dreamland",
+        "overview": "Wesley and Georgie are too excited to sleep! But if they don't rest up and reach Dreamland, they'll be too tired to visit the county fair the next day.",
+        "air_date": "2020-05-24",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2257975,
+        "name": "Lemonade Stand",
+        "overview": "Wesley and Georgie decide to help Ryan set up his lemonade stand during the local parade — but their sneaky neighbor Zeke has taken all the lemons!",
+        "air_date": "2020-05-24",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2257976,
+        "name": "Beat the Heat",
+        "overview": "A day of swimming is canceled when the pool isn't delivered on time. Now the ninjas want to build a waterpark, but a greedy wizard stands in their way.",
+        "air_date": "2020-05-24",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2257977,
+        "name": "Stick to It",
+        "overview": "The gang wants to save Max the dinosaur with the chopper Wesley got from his Great Aunt, but they must use their ninja skills to build it first.",
+        "air_date": "2020-05-24",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2257978,
+        "name": "Ninja vs. Ninja",
+        "overview": "To find out who the greatest ninja is, Wesley and Georgie race to the top of a mountain! But Baa-chan warns that winning isn't everything.",
+        "air_date": "2020-05-24",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2345019,
+        "name": "Welcome to Japan",
+        "overview": "Hello, Japan! With Baa-chan as their guide, the ninjas arrive in her hometown of Osaka. But she forgot to bring the directions to her sister’s house!",
+        "air_date": "2020-07-10",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2423512,
+        "name": "Hotaru No Hikari",
+        "overview": "The ninjas plan to release a lantern into the sky, but Wesley’s cousin, Gen, accidentally lets it go before they can put their personal messages inside.",
+        "air_date": "2020-07-10",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2423514,
+        "name": "Heart of the Dragon",
+        "overview": "The gang visits a mountaintop shrine. When Gen takes a sparkly rock from the forest, the upset spirit Kodama shows up to get it back.",
+        "air_date": "2020-07-10",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2423517,
+        "name": "Pretzel Goes to Sea",
+        "overview": "Oh, no! Pretzel has fleas! Wesley and Georgie want to give him a bath, but the itchy kitty would rather sail away with Greedybeard and become a pirate.",
+        "air_date": "2020-07-10",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2423518,
+        "name": "Valley of the Giants",
+        "overview": "It’s up to the ninjas to prove they can do big things when Zeke asks the gang if they’re up for racing older kids on an inflatable obstacle course.",
+        "air_date": "2020-07-10",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2423520,
+        "name": "Be the Leaves",
+        "overview": "Wesley’s dad offers Wesley and Georgie a silver dollar each from his collection if they rake up all the leaves in the yard. It's their first real job!",
+        "air_date": "2020-07-10",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2423521,
+        "name": "Sno Fun",
+        "overview": "Wesley’s mom and Baa-chan are ready to make pizza. But first, the ninjas must brave the snow to pick up the pizza stone that was just delivered outside.",
+        "air_date": "2020-07-10",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2423522,
+        "name": "In Cold Pursuit",
+        "overview": "The ninjas want to get in one last run on their toboggan. They make their way up Snowman Hill, but Gen takes off alone sledding the wrong way!",
+        "air_date": "2020-07-10",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2423523,
+        "name": "Sneaky Seed Snatcher",
+        "overview": "A squirrel keeps taking nuts from the bird feeder. But Baa-chan thinks there’s a good reason, urging the ninjas to see the whole picture before they act.",
+        "air_date": "2020-07-10",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2625250,
+        "name": "A Bike Story",
+        "overview": "The ninjas are tasked with a mission to pick up a surprise package for Baa-chan, but they’ve never ridden their bikes all the way around the block!",
+        "air_date": "2021-01-19",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2659349,
+        "name": "No Cat Left Behind",
+        "overview": "They're coming, Pretzel! Wesley and Georgie must brave the rain as ninjas to rescue their fuzzy feline friend who's trapped in the backyard treehouse.",
+        "air_date": "2021-01-19",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2659350,
+        "name": "Dance, Dance Ninja",
+        "overview": "The ninjas aim for the top spot on a dance arcade game, but they’ll have to bust some moves as a team if they want to beat Baa-chan’s high score.",
+        "air_date": "2021-01-19",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2659351,
+        "name": "The Great Ninja Train",
+        "overview": "The gang plans to take the ninja dragon train to deliver a tuna sandwich to Wesley's busy father, but the devious Wizard has ideas of his own.",
+        "air_date": "2021-01-19",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2659352,
+        "name": "The Ballad of Gen",
+        "overview": "Gen is too excited to take his afternoon nap, so it’s up to Georgie and Wesley to find their ninja calm to help get him to sleep.",
+        "air_date": "2021-01-19",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2659353,
+        "name": "Let's Talk Space",
+        "overview": "Astro-ninjas!? Wesley and Georgie set out on a rescue mission through space when Major Marsha flies through a window... into Coach Morgan’s attic.",
+        "air_date": "2021-01-19",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2659354,
+        "name": "Quiet Game",
+        "overview": "Shhh! Wesley and Georgie must figure out a way to prevent Gen from playing his recorder before he wakes up a resting Coach Morgan.",
+        "air_date": "2021-01-19",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2659355,
+        "name": "Golfball Ninjas",
+        "overview": "A round of mini-golf turns into a ninja mission to dislodge Zeke’s ball that's blocking everyone’s game. But it’ll take the perfect shot!",
+        "air_date": "2021-01-19",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2659356,
+        "name": "Treasure Hunt",
+        "overview": "The ninjas embark on a treasure hunt to find the missing half of Baa-chan’s favorite pair of earrings, but now Greedybeard wants it for himself!",
+        "air_date": "2021-01-19",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": 14,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2659357,
+        "name": "Enter the Kitten",
+        "overview": "The ninjas need to keep an eye on a lost kitten until its owner comes to pick it up. But they soon realize they have a wild Kittyzilla on their hands!",
+        "air_date": "2021-01-19",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": 13,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10687170:1:1",
         "title": "Cottontail Ninja",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-11-01T00:00:00.000Z",
         "overview": "When a bunny that Wesley's parents are babysitting escapes into the backyard, it's up to the helpful ninja trio to catch it.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/1/1/w780.jpg",
-        "moviedb_id": 1972660
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oKYBJKqXId1NjGIcI0igyWLVPEN.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687170:1:2",
         "title": "Lava Leap",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2019-11-01T00:00:01.000Z",
         "overview": "Wesley and Georgie must work together to retrieve their new friend Ryan's prized flying disc. But to get it back, they'll have to jump over hot lava!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/1/2/w780.jpg",
-        "moviedb_id": 1972665
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ug4DRJckDNGPM41S3f7kJdLbMAd.jpg",
+        "runtime": 12
       },
       {
         "id": "tt10687170:1:3",
         "title": "Where Eagles Dare",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2019-11-01T00:00:02.000Z",
         "overview": "After watching Wesley and Georgie dunk the basketball with ease, Baa-chan decides to challenge them by raising the rim even higher.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/1/3/w780.jpg",
-        "moviedb_id": 1972666
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ubq7sjx1jJ9HTBhZ7T7ge2xITqr.jpg",
+        "runtime": 12
       },
       {
         "id": "tt10687170:1:4",
         "title": "Temple of Bingo",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2019-11-01T00:00:03.000Z",
         "overview": "A fun night of bingo comes to a halt when a ball goes missing under the table. The ninjas are up to the task to find it, but they need a plan first!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/1/4/w780.jpg",
-        "moviedb_id": 1972667
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eXvDwIfXItOdXBB6ad4MGO4Yc3d.jpg",
+        "runtime": 12
       },
       {
         "id": "tt10687170:1:5",
         "title": "Shadow Ninja",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2019-11-01T00:00:04.000Z",
         "overview": "While camping in the backyard, Wesley and Georgie suit up as ninjas to find out what's making strange, spooky noises outside.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/1/5/w780.jpg",
-        "moviedb_id": 1972668
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ylA6CziSUVMAJdRddAamUBVT7AX.jpg",
+        "runtime": 12
       },
       {
         "id": "tt10687170:1:6",
         "title": "Proof Is in the Pretzel",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2019-11-01T00:00:05.000Z",
         "overview": "Pretzel gets blamed for wrecking Mr. Mori's studio, but he didn't do it! Can Wesley and Georgie work together to clear his name?",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/1/6/w780.jpg",
-        "moviedb_id": 1972669
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8jdfF6PkG9hNFXocCKzrOGrO69B.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687170:1:7",
         "title": "Hound of Ninjaville",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2019-11-01T00:00:06.000Z",
         "overview": "Wesley and Georgie power up to protect Pretzel when a new neighbor brings his big, hairy dog over for a backyard barbecue.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/1/7/w780.jpg",
-        "moviedb_id": 1972670
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qjvfyKDchanLmJdBDdDZRpnoY4M.jpg",
+        "runtime": 12
       },
       {
         "id": "tt10687170:1:8",
         "title": "The Kitchen Mission",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2019-11-01T00:00:07.000Z",
         "overview": "Wesley wants to bake his mom's favorite cheesecake for her birthday, but following a recipe exactly as it's written is easier said than done.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/1/8/w780.jpg",
-        "moviedb_id": 1972671
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7uaMADrztObcIwv7hjCX3ZsQaDn.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687170:1:9",
         "title": "Coming Clean",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2019-11-01T00:00:08.000Z",
         "overview": "Wesley and Georgie drop a can of jelly onto the kitchen floor. They try to get rid of the mess ... but the oozy goo is too slippery to clean up!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/1/9/w780.jpg",
-        "moviedb_id": 1972672
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l0dnKNjmacGwhOFWvuty5RzBR6W.jpg",
+        "runtime": 13
       },
       {
         "id": "tt10687170:1:10",
         "title": "Bonsai Surprise",
+        "released": "2019-11-01",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2019-11-01T00:00:09.000Z",
         "overview": "When a caterpillar goes missing inside Baa-chan's special bonsai tree, Wesley and Georgie must find the critter before it can do any damage.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/1/10/w780.jpg",
-        "moviedb_id": 1972673
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l34EPEy7QG994AK3N1lmvLVa1F9.jpg",
+        "runtime": 12
       },
       {
         "id": "tt10687170:2:1",
         "title": "Market of Doom",
+        "released": "2020-05-24",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2020-05-24T00:00:00.000Z",
         "overview": "When Wesley's mom forgets to pick up milk at the grocery store, it's up to the ninjas to grab a carton without stopping in the aisles for yummy treats.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/2/1/w780.jpg",
-        "moviedb_id": 2257969
+        "runtime": 13
       },
       {
         "id": "tt10687170:2:2",
         "title": "Treasure Split",
+        "released": "2020-05-24",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2020-05-24T00:00:01.000Z",
         "overview": "Baa-chan offers to buy Georgie and Wesley a single item at the Treasure Mart, but they'll have to search together to find something they'll both enjoy.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/2/2/w780.jpg",
-        "moviedb_id": 2257970
+        "runtime": 13
       },
       {
         "id": "tt10687170:2:3",
         "title": "Under the Couch",
+        "released": "2020-05-24",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2020-05-24T00:00:02.000Z",
         "overview": "When Wesley accidentally loses his Jii-chan's prized baseball, the ninjas must face a pirate deep inside the \"Cave of Couchiness\" to get it back.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/2/3/w780.jpg",
-        "moviedb_id": 2257971
+        "runtime": 13
       },
       {
         "id": "tt10687170:2:4",
         "title": "Wild, Wild Wesley",
+        "released": "2020-05-24",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2020-05-24T00:00:03.000Z",
         "overview": "Sheriff Major Marsha needs to catch up to a train in danger. But with her trusty pony missing, the ninjas set out on a Wild West adventure to find him.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/2/4/w780.jpg",
-        "moviedb_id": 2257972
+        "runtime": 13
       },
       {
         "id": "tt10687170:2:5",
         "title": "Jungle's End",
+        "released": "2020-05-24",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2020-05-24T00:00:04.000Z",
         "overview": "It's burger night! But before they can eat, Wesley and Georgie must first escape the thick vines of their homemade jungle!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/2/5/w780.jpg",
-        "moviedb_id": 2257973
+        "runtime": 13
       },
       {
         "id": "tt10687170:2:6",
         "title": "The Way to Dreamland",
+        "released": "2020-05-24",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2020-05-24T00:00:05.000Z",
         "overview": "Wesley and Georgie are too excited to sleep! But if they don't rest up and reach Dreamland, they'll be too tired to visit the county fair the next day.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/2/6/w780.jpg",
-        "moviedb_id": 2257974
+        "runtime": 13
       },
       {
         "id": "tt10687170:2:7",
         "title": "Lemonade Stand",
+        "released": "2020-05-24",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2020-05-24T00:00:06.000Z",
         "overview": "Wesley and Georgie decide to help Ryan set up his lemonade stand during the local parade — but their sneaky neighbor Zeke has taken all the lemons!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/2/7/w780.jpg",
-        "moviedb_id": 2257975
+        "runtime": 13
       },
       {
         "id": "tt10687170:2:8",
         "title": "Beat the Heat",
+        "released": "2020-05-24",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2020-05-24T00:00:07.000Z",
         "overview": "A day of swimming is canceled when the pool isn't delivered on time. Now the ninjas want to build a waterpark, but a greedy wizard stands in their way.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/2/8/w780.jpg",
-        "moviedb_id": 2257976
+        "runtime": 13
       },
       {
         "id": "tt10687170:2:9",
         "title": "Stick to It",
+        "released": "2020-05-24",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2020-05-24T00:00:08.000Z",
         "overview": "The gang wants to save Max the dinosaur with the chopper Wesley got from his Great Aunt, but they must use their ninja skills to build it first.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/2/9/w780.jpg",
-        "moviedb_id": 2257977
+        "runtime": 13
       },
       {
         "id": "tt10687170:2:10",
         "title": "Ninja vs. Ninja",
+        "released": "2020-05-24",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2020-05-24T00:00:09.000Z",
         "overview": "To find out who the greatest ninja is, Wesley and Georgie race to the top of a mountain! But Baa-chan warns that winning isn't everything.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/2/10/w780.jpg",
-        "moviedb_id": 2257978
+        "runtime": 13
       },
       {
         "id": "tt10687170:3:1",
         "title": "Welcome to Japan",
+        "released": "2020-07-10",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2020-07-10T00:00:00.000Z",
         "overview": "Hello, Japan! With Baa-chan as their guide, the ninjas arrive in her hometown of Osaka. But she forgot to bring the directions to her sister’s house!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/3/1/w780.jpg",
-        "moviedb_id": 2345019
+        "runtime": 14
       },
       {
         "id": "tt10687170:3:2",
         "title": "Hotaru No Hikari",
+        "released": "2020-07-10",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2020-07-10T00:00:01.000Z",
         "overview": "The ninjas plan to release a lantern into the sky, but Wesley’s cousin, Gen, accidentally lets it go before they can put their personal messages inside.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/3/2/w780.jpg",
-        "moviedb_id": 2423512
+        "runtime": 13
       },
       {
         "id": "tt10687170:3:3",
         "title": "Heart of the Dragon",
+        "released": "2020-07-10",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2020-07-10T00:00:02.000Z",
         "overview": "The gang visits a mountaintop shrine. When Gen takes a sparkly rock from the forest, the upset spirit Kodama shows up to get it back.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/3/3/w780.jpg",
-        "moviedb_id": 2423514
+        "runtime": 23
       },
       {
         "id": "tt10687170:3:4",
         "title": "Pretzel Goes to Sea",
+        "released": "2020-07-10",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2020-07-10T00:00:03.000Z",
         "overview": "Oh, no! Pretzel has fleas! Wesley and Georgie want to give him a bath, but the itchy kitty would rather sail away with Greedybeard and become a pirate.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/3/4/w780.jpg",
-        "moviedb_id": 2423517
+        "runtime": 14
       },
       {
         "id": "tt10687170:3:5",
         "title": "Valley of the Giants",
+        "released": "2020-07-10",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2020-07-10T00:00:04.000Z",
         "overview": "It’s up to the ninjas to prove they can do big things when Zeke asks the gang if they’re up for racing older kids on an inflatable obstacle course.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/3/5/w780.jpg",
-        "moviedb_id": 2423518
+        "runtime": 13
       },
       {
         "id": "tt10687170:3:6",
         "title": "Be the Leaves",
+        "released": "2020-07-10",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2020-07-10T00:00:05.000Z",
         "overview": "Wesley’s dad offers Wesley and Georgie a silver dollar each from his collection if they rake up all the leaves in the yard. It's their first real job!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/3/6/w780.jpg",
-        "moviedb_id": 2423520
+        "runtime": 14
       },
       {
         "id": "tt10687170:3:7",
         "title": "Sno Fun",
+        "released": "2020-07-10",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2020-07-10T00:00:06.000Z",
         "overview": "Wesley’s mom and Baa-chan are ready to make pizza. But first, the ninjas must brave the snow to pick up the pizza stone that was just delivered outside.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/3/7/w780.jpg",
-        "moviedb_id": 2423521
+        "runtime": 13
       },
       {
         "id": "tt10687170:3:8",
         "title": "In Cold Pursuit",
+        "released": "2020-07-10",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2020-07-10T00:00:07.000Z",
         "overview": "The ninjas want to get in one last run on their toboggan. They make their way up Snowman Hill, but Gen takes off alone sledding the wrong way!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/3/8/w780.jpg",
-        "moviedb_id": 2423522
+        "runtime": 13
       },
       {
         "id": "tt10687170:3:9",
         "title": "Sneaky Seed Snatcher",
+        "released": "2020-07-10",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2020-07-10T00:00:08.000Z",
         "overview": "A squirrel keeps taking nuts from the bird feeder. But Baa-chan thinks there’s a good reason, urging the ninjas to see the whole picture before they act.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/3/9/w780.jpg",
-        "moviedb_id": 2423523
+        "runtime": 13
       },
       {
         "id": "tt10687170:4:1",
         "title": "A Bike Story",
+        "released": "2021-01-19",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2021-01-19T00:00:00.000Z",
         "overview": "The ninjas are tasked with a mission to pick up a surprise package for Baa-chan, but they’ve never ridden their bikes all the way around the block!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/4/1/w780.jpg",
-        "moviedb_id": 2625250
+        "runtime": 14
       },
       {
         "id": "tt10687170:4:2",
         "title": "No Cat Left Behind",
+        "released": "2021-01-19",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2021-01-19T00:00:01.000Z",
         "overview": "They're coming, Pretzel! Wesley and Georgie must brave the rain as ninjas to rescue their fuzzy feline friend who's trapped in the backyard treehouse.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/4/2/w780.jpg",
-        "moviedb_id": 2659349
+        "runtime": 13
       },
       {
         "id": "tt10687170:4:3",
         "title": "Dance, Dance Ninja",
+        "released": "2021-01-19",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2021-01-19T00:00:02.000Z",
         "overview": "The ninjas aim for the top spot on a dance arcade game, but they’ll have to bust some moves as a team if they want to beat Baa-chan’s high score.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/4/3/w780.jpg",
-        "moviedb_id": 2659350
+        "runtime": 14
       },
       {
         "id": "tt10687170:4:4",
         "title": "The Great Ninja Train",
+        "released": "2021-01-19",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2021-01-19T00:00:03.000Z",
         "overview": "The gang plans to take the ninja dragon train to deliver a tuna sandwich to Wesley's busy father, but the devious Wizard has ideas of his own.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/4/4/w780.jpg",
-        "moviedb_id": 2659351
+        "runtime": 14
       },
       {
         "id": "tt10687170:4:5",
         "title": "The Ballad of Gen",
+        "released": "2021-01-19",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2021-01-19T00:00:04.000Z",
         "overview": "Gen is too excited to take his afternoon nap, so it’s up to Georgie and Wesley to find their ninja calm to help get him to sleep.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/4/5/w780.jpg",
-        "moviedb_id": 2659352
+        "runtime": 13
       },
       {
         "id": "tt10687170:4:6",
         "title": "Let's Talk Space",
+        "released": "2021-01-19",
         "season": 4,
         "episode": 6,
-        "number": 6,
-        "released": "2021-01-19T00:00:05.000Z",
         "overview": "Astro-ninjas!? Wesley and Georgie set out on a rescue mission through space when Major Marsha flies through a window... into Coach Morgan’s attic.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/4/6/w780.jpg",
-        "moviedb_id": 2659353
+        "runtime": 13
       },
       {
         "id": "tt10687170:4:7",
         "title": "Quiet Game",
+        "released": "2021-01-19",
         "season": 4,
         "episode": 7,
-        "number": 7,
-        "released": "2021-01-19T00:00:06.000Z",
         "overview": "Shhh! Wesley and Georgie must figure out a way to prevent Gen from playing his recorder before he wakes up a resting Coach Morgan.",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/4/7/w780.jpg",
-        "moviedb_id": 2659354
+        "runtime": 14
       },
       {
         "id": "tt10687170:4:8",
         "title": "Golfball Ninjas",
+        "released": "2021-01-19",
         "season": 4,
         "episode": 8,
-        "number": 8,
-        "released": "2021-01-19T00:00:07.000Z",
         "overview": "A round of mini-golf turns into a ninja mission to dislodge Zeke’s ball that's blocking everyone’s game. But it’ll take the perfect shot!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/4/8/w780.jpg",
-        "moviedb_id": 2659355
+        "runtime": 14
       },
       {
         "id": "tt10687170:4:9",
         "title": "Treasure Hunt",
+        "released": "2021-01-19",
         "season": 4,
         "episode": 9,
-        "number": 9,
-        "released": "2021-01-19T00:00:08.000Z",
         "overview": "The ninjas embark on a treasure hunt to find the missing half of Baa-chan’s favorite pair of earrings, but now Greedybeard wants it for himself!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/4/9/w780.jpg",
-        "moviedb_id": 2659356
+        "runtime": 14
       },
       {
         "id": "tt10687170:4:10",
         "title": "Enter the Kitten",
+        "released": "2021-01-19",
         "season": 4,
         "episode": 10,
-        "number": 10,
-        "released": "2021-01-19T00:00:09.000Z",
         "overview": "The ninjas need to keep an eye on a lost kitten until its owner comes to pick it up. But they soon realize they have a wild Kittyzilla on their hands!",
-        "thumbnail": "https://episodes.metahub.space/tt10687170/4/10/w780.jpg",
-        "moviedb_id": 2659357
+        "runtime": 13
       }
     ]
   }

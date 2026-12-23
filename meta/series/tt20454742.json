@@ -14,886 +14,1602 @@
     "imdb": "tt20454742",
     "tmdb_id": "158699",
     "tvdb_id": "420796",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-05-23",
+        "episode_count": 20,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2023-05-29",
+        "episode_count": 20,
+        "poster_path": "/teoontC8qDyX0wkIpYdEA39LYpx.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2024-06-10",
+        "episode_count": 20,
+        "poster_path": null
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2025-06-16",
+        "episode_count": 20,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3530322,
+        "name": "Meet Ginger",
+        "overview": "After narrowly escaping a pod of hungry Pea-Rexes, Ginger discovers some unexpected guests hiding in her tail - three baby Pea Rexes, Minty, Wasabi and Split.",
+        "air_date": "2022-05-23",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 5,
+        "still_path": "/jWPrPYOocsg4iMXETE24GMccH9d.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755618,
+        "name": "Fly Bok, Fly",
+        "overview": "Ginger and the baby Pea-Rexes must teach a lost baby BokChoydactyl how to fly so it can return to it's parents. Unfortunately baby Bokchoydactyls are terrible flyers.",
+        "air_date": "2022-05-24",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 5,
+        "still_path": "/7AnPHZyUSwWtUA08CVb4h6OooVr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755620,
+        "name": "Wobbly Tooth",
+        "overview": "Wasabi cracks his tooth on a Lava Nut so Ginger comes up with some creative but unsuccessful ways to extract it, until Wasabi accidentally solves his own problem.",
+        "air_date": "2022-05-25",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 5,
+        "still_path": "/uVPSeI1LP7AaLH6DFCgno44RGyM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755622,
+        "name": "Roller Coaster Brocs",
+        "overview": "The baby Pea-Rexes love to slide down the necks of giant Broccolisaurus, except for Split who is terrified and has to learn to overcome his fears.",
+        "air_date": "2022-05-26",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 5,
+        "still_path": "/h7vXG5WYZ6zL5Iv5zDzo0qizkFv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755623,
+        "name": "Dinner Time",
+        "overview": "Ginger joins the baby Pea-Rexes on their expedition to find dinner and ends up eating something too hot to handle which alerts the Bananaraptors!",
+        "air_date": "2022-05-27",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 5,
+        "still_path": "/y8txmObxwFiGjB9ZTMNXtafaICg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755625,
+        "name": "Frozen Peas",
+        "overview": "It's so cold in the Valley that the Pea-Rexes risk becoming frozen! Ginger needs to keep them warm and skating around the frozen lake might just help!",
+        "air_date": "2022-05-28",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 5,
+        "still_path": "/e4YrOYzFW4ECl6CKyQmIfUs2npi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755627,
+        "name": "Tummy Ache",
+        "overview": "When Ginger gets a nasty tummy ache, the Pea-Rexes have to find a special soothing herb which unfortunately is in the middle of Bananaraptor island!",
+        "air_date": "2022-05-29",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 5,
+        "still_path": "/2a3VoMaOtVcyNETGd55iEplwVSc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755629,
+        "name": "Mamma Pea",
+        "overview": "Ginger encounters an injured Mamma Pea-Rex who quickly befriends the baby Pea-Rexes. Ginger goes off to play alone and lands herself in trouble but is rescued by some unexpected friends.",
+        "air_date": "2022-05-30",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 5,
+        "still_path": "/zM9gIxrFitkqpS24vUSwBijAsvb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755630,
+        "name": "Hot Potatodon",
+        "overview": "Ginger's baby Broccolisaurus friend kicks their ball into Potatodon territory. Now they have challenge the the Potatodons to a game to win it back.",
+        "air_date": "2022-05-31",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 5,
+        "still_path": "/agkZvQUmEHvqPa1fEH1neeQHNyF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755632,
+        "name": "Bed Time",
+        "overview": "Ginger can't get a wink of sleep when the baby Pea-Rexes start snoring loudly. But the real problems begin when they start sleepwalking...right into harm's way!",
+        "air_date": "2022-06-01",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 5,
+        "still_path": "/sljQCL0DimncWa7ZjrkJOrSpT4I.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755634,
+        "name": "The Nest",
+        "overview": "Minty tries to fly and is mistaken for a Baby Bokchoydacty by its mother who takes Minty back to their nest. Ginger needs a rescue plan and fast!",
+        "air_date": "2022-06-02",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 5,
+        "still_path": "/jF6hUbOiYb14qaYJrtXtgInCRFw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755635,
+        "name": "Hide and Seek",
+        "overview": "Ginger teaches the baby Pea-Rexes a new survival skill through a game of hide and seek but things get out of hand when Split goes missing!.",
+        "air_date": "2022-06-03",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 5,
+        "still_path": "/gLI9lGUadmTLaIzegLS9Yz578h7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755646,
+        "name": "Pea Rex Pinball",
+        "overview": "Ginger and the baby Pea-Rexes discover a new game - Pea-Rex Pinball! It's all fun and games until they suddenly find themselves cornered by a horde of super irritated Vegesaurs.",
+        "air_date": "2022-06-04",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 5,
+        "still_path": "/lnbyEicHXsoaJKHugFZCHdoWNCx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3755647,
+        "name": "Lost",
+        "overview": "Ginger and the baby Pea-Rexes search for honeysuckles, leaving behind a trail of berries to help find their way back. But when Wasabi eats the trail, they're stranded in the dark!",
+        "air_date": "2022-06-05",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 5,
+        "still_path": "/wuDtyTF9x5pr76StjEYnVLclhBq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3768329,
+        "name": "Sunday Roast",
+        "overview": "It's the great 'Sunday Roast', the day when the Potatodons' hides are extra hot, crispy and delicious!",
+        "air_date": "2022-06-06",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 5,
+        "still_path": "/555tCfscKczCwyV8n7qRB5Gn9qY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3768353,
+        "name": "Pea Shooter",
+        "overview": "The volcano is active which means the baby Pea-Rexes get to play Pea Shooter. Ginger manages to find her own way to join in.",
+        "air_date": "2022-06-07",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 5,
+        "still_path": "/uUI4AL4b6Yz5SOU7hpKeDZy9BTZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3768360,
+        "name": "Fossil",
+        "overview": "Fossilised honeysuckle is extremely yummy and extremely difficult to crack open. Ginger and the baby Pea-rexes must use all their clever thinking to open their prized meal.",
+        "air_date": "2022-06-08",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 5,
+        "still_path": "/77YKY4S10iPeUWksoCX8F8I2p4A.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3768369,
+        "name": "Apple Tales",
+        "overview": "When Ginger gets stung by an Appleflyus it leaves a painful and incredibly itchy sore but, the only way to cure it is with the tail of an Appleflyus!",
+        "air_date": "2022-06-09",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 5,
+        "still_path": "/kMFgkKgVKympLABOuJC722wsYel.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3768379,
+        "name": "Popcorn",
+        "overview": "When a young Cornasaurolophus strays from its herd and befriends Ginger and the Peas, all is fine until it starts popping which draws attention of the Bananaraptors!",
+        "air_date": "2022-06-10",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 5,
+        "still_path": "/mrkdQUZoFZBuPzOrqnZ1pL5AunI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3768391,
+        "name": "Roar Off",
+        "overview": "Ginger and the baby Pea-Rexes inadvertently start a massive roar off with all the other Vegesaurs.",
+        "air_date": "2022-06-11",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 5,
+        "still_path": "/sU3nC6f2xqFx4QwWnK4bph8YZ2T.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4467621,
+        "name": "Minty in the Sky",
+        "overview": "Go back through the mists of time to a rich and colourful prehistory you never knew existed. An era dominated by the juiciest and crunchiest creatures ever to rule the planet - the mighty Vegesaurs!",
+        "air_date": "2023-05-29",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 5,
+        "still_path": "/mQVDrhXF0Q3A7T7l06sYjulEtWh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4467622,
+        "name": "Hatchling",
+        "overview": "Go back through the mists of time to a rich and colourful prehistory you never knew existed. An era dominated by the juiciest and crunchiest creatures ever to rule the planet - the mighty Vegesaurs!",
+        "air_date": "2023-05-30",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 5,
+        "still_path": "/b51Ht3m4ahHxYeSBMlUjEMaFhkU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4467623,
+        "name": "Dance Off",
+        "overview": "Go back through the mists of time to a rich and colourful prehistory you never knew existed. An era dominated by the juiciest and crunchiest creatures ever to rule the planet - the mighty Vegesaurs!",
+        "air_date": "2023-05-31",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 5,
+        "still_path": "/zDMMJDqQirbjyraEz74godjUz9A.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4467627,
+        "name": "Beached",
+        "overview": "Go back through the mists of time to a rich and colourful prehistory you never knew existed. An era dominated by the juiciest and crunchiest creatures ever to rule the planet - the mighty Vegesaurs!",
+        "air_date": "2023-06-01",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 5,
+        "still_path": "/aYs2bS1RYIhqfdAFMT3tmOhKvPy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4467628,
+        "name": "Chillipede Chase",
+        "overview": "Go back through the mists of time to a rich and colourful prehistory you never knew existed. An era dominated by the juiciest and crunchiest creatures ever to rule the planet - the mighty Vegesaurs!",
+        "air_date": "2023-06-02",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 5,
+        "still_path": "/bN1c9Ih1jEmoKH6M6q9F6seqo6Y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4488658,
+        "name": "Bubble Trouble",
+        "overview": "Ginger and the baby Pea-Rexes go on an underwater adventure inside a rubbery bubble made by a young and friendly Watermelonsuchus, but things take a turn when the Bananaraptors get involved.",
+        "air_date": "2023-06-05",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 5,
+        "still_path": "/6dgwfvGyXqsKoxw1EoVvA7XPkiK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4488668,
+        "name": "Hibernation",
+        "overview": "During a snowball fight, Ginger and the Pea-Rexes accidentally wake up a Kiwimammuthus from its hibernation and have to tire out the furry beast to get it back to sleep.",
+        "air_date": "2023-06-06",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 5,
+        "still_path": "/pSLCfGZfSyYdSUfen1zKF2FxiNY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4488674,
+        "name": "Top of the Pops",
+        "overview": "Ginger and the Baby Pea-Rexes help a young Cornasaurolophus reach the top of a hot volcano where the heat will make its kernels pop and allow a fresh new coat.",
+        "air_date": "2023-06-07",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 5,
+        "still_path": "/k0NBRcoORsEH2yQROj9ChLqFmJ5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4488676,
+        "name": "Just Dig It",
+        "overview": "A Mandarinteryx has moved into homebase and is causing a big mess. In order to move it along, they have to find it a partner, and quickly.",
+        "air_date": "2023-06-08",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 5,
+        "still_path": "/coGuOFVRqLDTOfKvqJQQtitYS4j.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4488680,
+        "name": "Coconut Roll",
+        "overview": "Ginger and the Baby Pea-Rexes get caught in the middle of out of control rolling Coconutdons and tail swatting Pineapplesaurus.",
+        "air_date": "2023-06-09",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 5,
+        "still_path": "/fMnKGeHf6ERpDcrCdKlgyuURUkJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4560856,
+        "name": "Pea in the Middle",
+        "overview": "When Ginger and the Baby Pea-Rexes' yummy drops get snatched by a group of Beetrootsaurus, so begins a game of Pea-in-the-Middle to get them back.",
+        "air_date": "2023-06-12",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 5,
+        "still_path": "/yt4sLWwf8CZWmAbNbbY99Nta4hk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4560857,
+        "name": "The Hole Banana",
+        "overview": "The Bananaraptors fall into a deep hole and Ginger and the Baby Pea-Rexes must think of a clever and creative way to get them out safely.",
+        "air_date": "2023-06-13",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 5,
+        "still_path": "/2D9mK5O6JeBRznw9WCwQ4Le6EIv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4560859,
+        "name": "Slee-Pea Heads",
+        "overview": "Ginger is leading the Baby Pea-Rexes home through a shortcut and gets lost, refusing to admit defeat, she suggests they find an even better bed to spend the night!",
+        "air_date": "2023-06-14",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 5,
+        "still_path": "/6gzFxzCzboAkqNxlsqpI1SqbxAe.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4560860,
+        "name": "Bloom Feast",
+        "overview": "A young Broccoliosaurus isn't tall enough to reach the delicious blooming flowers high in the trees until Ginger and the Baby Pea-Rexes come up with an ingenious way to get to them.",
+        "air_date": "2023-06-15",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 5,
+        "still_path": "/yb5dXJKxwZVwDFbd4dBk6x7075r.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4560861,
+        "name": "The Great Race",
+        "overview": "Ginger challenges the Baby Pea-Rexes to a race around Vegesaur Valley with no rules! First one in the water hole wins!",
+        "air_date": "2023-06-16",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 5,
+        "still_path": "/b0HNDO8Ie3MbLE3sJfCSh0z55lW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4560862,
+        "name": "Baby Quke",
+        "overview": "Ginger and the Baby Pea-Rexes help a lost Baby Cuke back to its herd, but the teething Cuke's incessant need to suck makes the process more difficult than expected.",
+        "air_date": "2023-06-19",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 5,
+        "still_path": "/fz7tODfXp02c3TkgRQ8vWJrTxlu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4560863,
+        "name": "Ouchy Feet",
+        "overview": "A Baby Kiwimammathus gets stuck on a small patch of fast-melting snow. Its soft feet means it can't move across hard surfaces, so Ginger and the Baby Pea-Rexes must come up with a clever plan to get her back home.",
+        "air_date": "2023-06-20",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 5,
+        "still_path": "/zzKZDmrgPA7af343V6ybNL6Lm7H.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4560865,
+        "name": "Hiccups",
+        "overview": "When one of the Baby Pea-Rexes gets the hiccups, Ginger and the other two try all manner of cures to get rid of them.",
+        "air_date": "2023-06-21",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 5,
+        "still_path": "/8o7uQzvFXEcFYMrGOEH2RxMwyZR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4560867,
+        "name": "Coconut Chaos",
+        "overview": "Ginger releases a cage of Baby Coconutdons into the jungle but quickly learns that they've been contained for their own good! Ginger and the Baby Pea-Rexes must think of clever ways to get them back.",
+        "air_date": "2023-06-22",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 5,
+        "still_path": "/fGbF7NPrY1hoRrrXvRSb3CaW348.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4560868,
+        "name": "Hot Bubble Bath",
+        "overview": "To plug an air vent at the bottom of the lake, Ginger and the Baby Pea-Rexes must seek the help of the mighty Watermelonsuchus!",
+        "air_date": "2023-06-23",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 5,
+        "still_path": "/AiDNIuivHtDgzjjYUSFXgPT3SVJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7243738,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2024-06-10",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243739,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2024-06-17",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243740,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2024-06-24",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243741,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2024-07-01",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243742,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2024-07-08",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243743,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2024-07-15",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243744,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2024-07-22",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243745,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2024-07-29",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243746,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "2024-08-05",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243747,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": "2024-08-12",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243748,
+        "name": "Episode 11",
+        "overview": "",
+        "air_date": "2024-08-19",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243749,
+        "name": "Episode 12",
+        "overview": "",
+        "air_date": "2024-08-26",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243750,
+        "name": "Episode 13",
+        "overview": "",
+        "air_date": "2024-09-02",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243751,
+        "name": "Episode 14",
+        "overview": "",
+        "air_date": "2024-09-09",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243752,
+        "name": "Episode 15",
+        "overview": "",
+        "air_date": "2024-09-16",
+        "season_number": 3,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243753,
+        "name": "Episode 16",
+        "overview": "",
+        "air_date": "2024-09-23",
+        "season_number": 3,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243754,
+        "name": "Episode 17",
+        "overview": "",
+        "air_date": "2024-09-30",
+        "season_number": 3,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243755,
+        "name": "Episode 18",
+        "overview": "",
+        "air_date": "2024-10-07",
+        "season_number": 3,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243756,
+        "name": "Episode 19",
+        "overview": "",
+        "air_date": "2024-10-14",
+        "season_number": 3,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243757,
+        "name": "Episode 20",
+        "overview": "",
+        "air_date": "2024-10-21",
+        "season_number": 3,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243758,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2025-06-16",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243759,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2025-06-23",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243760,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2025-06-30",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243761,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2025-07-07",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243762,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2025-07-14",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243763,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2025-07-21",
+        "season_number": 4,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243764,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2025-07-28",
+        "season_number": 4,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243765,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2025-08-04",
+        "season_number": 4,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243766,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "2025-08-11",
+        "season_number": 4,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243767,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": "2025-08-18",
+        "season_number": 4,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243768,
+        "name": "Episode 11",
+        "overview": "",
+        "air_date": "2025-08-25",
+        "season_number": 4,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243769,
+        "name": "Episode 12",
+        "overview": "",
+        "air_date": "2025-09-01",
+        "season_number": 4,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243770,
+        "name": "Episode 13",
+        "overview": "",
+        "air_date": "2025-09-08",
+        "season_number": 4,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243771,
+        "name": "Episode 14",
+        "overview": "",
+        "air_date": "2025-09-15",
+        "season_number": 4,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243772,
+        "name": "Episode 15",
+        "overview": "",
+        "air_date": "2025-09-22",
+        "season_number": 4,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243773,
+        "name": "Episode 16",
+        "overview": "",
+        "air_date": "2025-09-29",
+        "season_number": 4,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243774,
+        "name": "Episode 17",
+        "overview": "",
+        "air_date": "2025-10-06",
+        "season_number": 4,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243775,
+        "name": "Episode 18",
+        "overview": "",
+        "air_date": "2025-10-13",
+        "season_number": 4,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243776,
+        "name": "Episode 19",
+        "overview": "",
+        "air_date": "2025-10-20",
+        "season_number": 4,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7243777,
+        "name": "Episode 20",
+        "overview": "",
+        "air_date": "2025-10-27",
+        "season_number": 4,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt20454742:1:1",
         "title": "Meet Ginger",
+        "released": "2022-05-23",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-05-23T00:00:00.000Z",
         "overview": "After narrowly escaping a pod of hungry Pea-Rexes, Ginger discovers some unexpected guests hiding in her tail - three baby Pea Rexes, Minty, Wasabi and Split.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/1/w780.jpg",
-        "moviedb_id": 3530322
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jWPrPYOocsg4iMXETE24GMccH9d.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:2",
         "title": "Fly Bok, Fly",
+        "released": "2022-05-24",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-05-24T00:00:00.000Z",
         "overview": "Ginger and the baby Pea-Rexes must teach a lost baby BokChoydactyl how to fly so it can return to it's parents. Unfortunately baby Bokchoydactyls are terrible flyers.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/2/w780.jpg",
-        "moviedb_id": 3755618
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7AnPHZyUSwWtUA08CVb4h6OooVr.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:3",
         "title": "Wobbly Tooth",
+        "released": "2022-05-25",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-05-25T00:00:00.000Z",
         "overview": "Wasabi cracks his tooth on a Lava Nut so Ginger comes up with some creative but unsuccessful ways to extract it, until Wasabi accidentally solves his own problem.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/3/w780.jpg",
-        "moviedb_id": 3755620
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uVPSeI1LP7AaLH6DFCgno44RGyM.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:4",
         "title": "Roller Coaster Brocs",
+        "released": "2022-05-26",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2022-05-26T00:00:00.000Z",
         "overview": "The baby Pea-Rexes love to slide down the necks of giant Broccolisaurus, except for Split who is terrified and has to learn to overcome his fears.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/4/w780.jpg",
-        "moviedb_id": 3755622
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h7vXG5WYZ6zL5Iv5zDzo0qizkFv.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:5",
         "title": "Dinner Time",
+        "released": "2022-05-27",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2022-05-27T00:00:00.000Z",
         "overview": "Ginger joins the baby Pea-Rexes on their expedition to find dinner and ends up eating something too hot to handle which alerts the Bananaraptors!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/5/w780.jpg",
-        "moviedb_id": 3755623
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y8txmObxwFiGjB9ZTMNXtafaICg.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:6",
         "title": "Frozen Peas",
+        "released": "2022-05-28",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2022-05-28T00:00:00.000Z",
         "overview": "It's so cold in the Valley that the Pea-Rexes risk becoming frozen! Ginger needs to keep them warm and skating around the frozen lake might just help!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/6/w780.jpg",
-        "moviedb_id": 3755625
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e4YrOYzFW4ECl6CKyQmIfUs2npi.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:7",
         "title": "Tummy Ache",
+        "released": "2022-05-29",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2022-05-29T00:00:00.000Z",
         "overview": "When Ginger gets a nasty tummy ache, the Pea-Rexes have to find a special soothing herb which unfortunately is in the middle of Bananaraptor island!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/7/w780.jpg",
-        "moviedb_id": 3755627
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2a3VoMaOtVcyNETGd55iEplwVSc.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:8",
         "title": "Mamma Pea",
+        "released": "2022-05-30",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2022-05-30T00:00:00.000Z",
         "overview": "Ginger encounters an injured Mamma Pea-Rex who quickly befriends the baby Pea-Rexes. Ginger goes off to play alone and lands herself in trouble but is rescued by some unexpected friends.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/8/w780.jpg",
-        "moviedb_id": 3755629
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zM9gIxrFitkqpS24vUSwBijAsvb.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:9",
         "title": "Hot Potatodon",
+        "released": "2022-05-31",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2022-05-31T00:00:00.000Z",
         "overview": "Ginger's baby Broccolisaurus friend kicks their ball into Potatodon territory. Now they have challenge the the Potatodons to a game to win it back.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/9/w780.jpg",
-        "moviedb_id": 3755630
+        "thumbnail": "https://image.tmdb.org/t/p/w500/agkZvQUmEHvqPa1fEH1neeQHNyF.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:10",
         "title": "Bed Time",
+        "released": "2022-06-01",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2022-06-01T00:00:00.000Z",
         "overview": "Ginger can't get a wink of sleep when the baby Pea-Rexes start snoring loudly. But the real problems begin when they start sleepwalking...right into harm's way!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/10/w780.jpg",
-        "moviedb_id": 3755632
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sljQCL0DimncWa7ZjrkJOrSpT4I.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:11",
         "title": "The Nest",
+        "released": "2022-06-02",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2022-06-02T00:00:00.000Z",
         "overview": "Minty tries to fly and is mistaken for a Baby Bokchoydacty by its mother who takes Minty back to their nest. Ginger needs a rescue plan and fast!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/11/w780.jpg",
-        "moviedb_id": 3755634
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jF6hUbOiYb14qaYJrtXtgInCRFw.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:12",
         "title": "Hide and Seek",
+        "released": "2022-06-03",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2022-06-03T00:00:00.000Z",
         "overview": "Ginger teaches the baby Pea-Rexes a new survival skill through a game of hide and seek but things get out of hand when Split goes missing!.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/12/w780.jpg",
-        "moviedb_id": 3755635
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gLI9lGUadmTLaIzegLS9Yz578h7.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:13",
         "title": "Pea Rex Pinball",
+        "released": "2022-06-04",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2022-06-04T00:00:00.000Z",
         "overview": "Ginger and the baby Pea-Rexes discover a new game - Pea-Rex Pinball! It's all fun and games until they suddenly find themselves cornered by a horde of super irritated Vegesaurs.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/13/w780.jpg",
-        "moviedb_id": 3755646
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lnbyEicHXsoaJKHugFZCHdoWNCx.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:14",
         "title": "Lost",
+        "released": "2022-06-05",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2022-06-05T00:00:00.000Z",
         "overview": "Ginger and the baby Pea-Rexes search for honeysuckles, leaving behind a trail of berries to help find their way back. But when Wasabi eats the trail, they're stranded in the dark!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/14/w780.jpg",
-        "moviedb_id": 3755647
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wuDtyTF9x5pr76StjEYnVLclhBq.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:15",
         "title": "Sunday Roast",
+        "released": "2022-06-06",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2022-06-06T00:00:00.000Z",
         "overview": "It's the great 'Sunday Roast', the day when the Potatodons' hides are extra hot, crispy and delicious!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/15/w780.jpg",
-        "moviedb_id": 3768329
+        "thumbnail": "https://image.tmdb.org/t/p/w500/555tCfscKczCwyV8n7qRB5Gn9qY.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:16",
         "title": "Pea Shooter",
+        "released": "2022-06-07",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2022-06-07T00:00:00.000Z",
         "overview": "The volcano is active which means the baby Pea-Rexes get to play Pea Shooter. Ginger manages to find her own way to join in.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/16/w780.jpg",
-        "moviedb_id": 3768353
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uUI4AL4b6Yz5SOU7hpKeDZy9BTZ.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:17",
         "title": "Fossil",
+        "released": "2022-06-08",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2022-06-08T00:00:00.000Z",
         "overview": "Fossilised honeysuckle is extremely yummy and extremely difficult to crack open. Ginger and the baby Pea-rexes must use all their clever thinking to open their prized meal.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/17/w780.jpg",
-        "moviedb_id": 3768360
+        "thumbnail": "https://image.tmdb.org/t/p/w500/77YKY4S10iPeUWksoCX8F8I2p4A.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:18",
         "title": "Apple Tales",
+        "released": "2022-06-09",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2022-06-09T00:00:00.000Z",
         "overview": "When Ginger gets stung by an Appleflyus it leaves a painful and incredibly itchy sore but, the only way to cure it is with the tail of an Appleflyus!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/18/w780.jpg",
-        "moviedb_id": 3768369
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kMFgkKgVKympLABOuJC722wsYel.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:19",
         "title": "Popcorn",
+        "released": "2022-06-10",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2022-06-10T00:00:00.000Z",
         "overview": "When a young Cornasaurolophus strays from its herd and befriends Ginger and the Peas, all is fine until it starts popping which draws attention of the Bananaraptors!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/19/w780.jpg",
-        "moviedb_id": 3768379
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mrkdQUZoFZBuPzOrqnZ1pL5AunI.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:1:20",
         "title": "Roar Off",
+        "released": "2022-06-11",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2022-06-11T00:00:00.000Z",
         "overview": "Ginger and the baby Pea-Rexes inadvertently start a massive roar off with all the other Vegesaurs.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/1/20/w780.jpg",
-        "moviedb_id": 3768391
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sU3nC6f2xqFx4QwWnK4bph8YZ2T.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:1",
         "title": "Minty in the Sky",
+        "released": "2023-05-29",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2023-05-29T00:00:00.000Z",
         "overview": "Go back through the mists of time to a rich and colourful prehistory you never knew existed. An era dominated by the juiciest and crunchiest creatures ever to rule the planet - the mighty Vegesaurs!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/1/w780.jpg",
-        "moviedb_id": 4467621
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mQVDrhXF0Q3A7T7l06sYjulEtWh.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:2",
         "title": "Hatchling",
+        "released": "2023-05-30",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-05-30T00:00:00.000Z",
         "overview": "Go back through the mists of time to a rich and colourful prehistory you never knew existed. An era dominated by the juiciest and crunchiest creatures ever to rule the planet - the mighty Vegesaurs!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/2/w780.jpg",
-        "moviedb_id": 4467622
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b51Ht3m4ahHxYeSBMlUjEMaFhkU.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:3",
         "title": "Dance Off",
+        "released": "2023-05-31",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-05-31T00:00:00.000Z",
         "overview": "Go back through the mists of time to a rich and colourful prehistory you never knew existed. An era dominated by the juiciest and crunchiest creatures ever to rule the planet - the mighty Vegesaurs!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/3/w780.jpg",
-        "moviedb_id": 4467623
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zDMMJDqQirbjyraEz74godjUz9A.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:4",
         "title": "Beached",
+        "released": "2023-06-01",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-06-01T00:00:00.000Z",
         "overview": "Go back through the mists of time to a rich and colourful prehistory you never knew existed. An era dominated by the juiciest and crunchiest creatures ever to rule the planet - the mighty Vegesaurs!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/4/w780.jpg",
-        "moviedb_id": 4467627
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aYs2bS1RYIhqfdAFMT3tmOhKvPy.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:5",
         "title": "Chillipede Chase",
+        "released": "2023-06-02",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-06-02T00:00:00.000Z",
         "overview": "Go back through the mists of time to a rich and colourful prehistory you never knew existed. An era dominated by the juiciest and crunchiest creatures ever to rule the planet - the mighty Vegesaurs!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/5/w780.jpg",
-        "moviedb_id": 4467628
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bN1c9Ih1jEmoKH6M6q9F6seqo6Y.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:6",
         "title": "Bubble Trouble",
+        "released": "2023-06-05",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-06-05T00:00:00.000Z",
         "overview": "Ginger and the baby Pea-Rexes go on an underwater adventure inside a rubbery bubble made by a young and friendly Watermelonsuchus, but things take a turn when the Bananaraptors get involved.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/6/w780.jpg",
-        "moviedb_id": 4488658
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6dgwfvGyXqsKoxw1EoVvA7XPkiK.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:7",
         "title": "Hibernation",
+        "released": "2023-06-06",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-06-06T00:00:00.000Z",
         "overview": "During a snowball fight, Ginger and the Pea-Rexes accidentally wake up a Kiwimammuthus from its hibernation and have to tire out the furry beast to get it back to sleep.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/7/w780.jpg",
-        "moviedb_id": 4488668
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pSLCfGZfSyYdSUfen1zKF2FxiNY.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:8",
         "title": "Top of the Pops",
+        "released": "2023-06-07",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-06-07T00:00:00.000Z",
         "overview": "Ginger and the Baby Pea-Rexes help a young Cornasaurolophus reach the top of a hot volcano where the heat will make its kernels pop and allow a fresh new coat.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/8/w780.jpg",
-        "moviedb_id": 4488674
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k0NBRcoORsEH2yQROj9ChLqFmJ5.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:9",
         "title": "Just Dig It",
+        "released": "2023-06-08",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2023-06-08T00:00:00.000Z",
         "overview": "A Mandarinteryx has moved into homebase and is causing a big mess. In order to move it along, they have to find it a partner, and quickly.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/9/w780.jpg",
-        "moviedb_id": 4488676
+        "thumbnail": "https://image.tmdb.org/t/p/w500/coGuOFVRqLDTOfKvqJQQtitYS4j.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:10",
         "title": "Coconut Roll",
+        "released": "2023-06-09",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2023-06-09T00:00:00.000Z",
         "overview": "Ginger and the Baby Pea-Rexes get caught in the middle of out of control rolling Coconutdons and tail swatting Pineapplesaurus.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/10/w780.jpg",
-        "moviedb_id": 4488680
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fMnKGeHf6ERpDcrCdKlgyuURUkJ.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:11",
         "title": "Pea in the Middle",
+        "released": "2023-06-12",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2023-06-12T00:00:00.000Z",
         "overview": "When Ginger and the Baby Pea-Rexes' yummy drops get snatched by a group of Beetrootsaurus, so begins a game of Pea-in-the-Middle to get them back.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/11/w780.jpg",
-        "moviedb_id": 4560856
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yt4sLWwf8CZWmAbNbbY99Nta4hk.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:12",
         "title": "The Hole Banana",
+        "released": "2023-06-13",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2023-06-13T00:00:00.000Z",
         "overview": "The Bananaraptors fall into a deep hole and Ginger and the Baby Pea-Rexes must think of a clever and creative way to get them out safely.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/12/w780.jpg",
-        "moviedb_id": 4560857
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2D9mK5O6JeBRznw9WCwQ4Le6EIv.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:13",
         "title": "Slee-Pea Heads",
+        "released": "2023-06-14",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2023-06-14T00:00:00.000Z",
         "overview": "Ginger is leading the Baby Pea-Rexes home through a shortcut and gets lost, refusing to admit defeat, she suggests they find an even better bed to spend the night!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/13/w780.jpg",
-        "moviedb_id": 4560859
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6gzFxzCzboAkqNxlsqpI1SqbxAe.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:14",
         "title": "Bloom Feast",
+        "released": "2023-06-15",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2023-06-15T00:00:00.000Z",
         "overview": "A young Broccoliosaurus isn't tall enough to reach the delicious blooming flowers high in the trees until Ginger and the Baby Pea-Rexes come up with an ingenious way to get to them.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/14/w780.jpg",
-        "moviedb_id": 4560860
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yb5dXJKxwZVwDFbd4dBk6x7075r.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:15",
         "title": "The Great Race",
+        "released": "2023-06-16",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2023-06-16T00:00:00.000Z",
         "overview": "Ginger challenges the Baby Pea-Rexes to a race around Vegesaur Valley with no rules! First one in the water hole wins!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/15/w780.jpg",
-        "moviedb_id": 4560861
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b0HNDO8Ie3MbLE3sJfCSh0z55lW.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:16",
         "title": "Baby Quke",
+        "released": "2023-06-19",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2023-06-19T00:00:00.000Z",
         "overview": "Ginger and the Baby Pea-Rexes help a lost Baby Cuke back to its herd, but the teething Cuke's incessant need to suck makes the process more difficult than expected.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/16/w780.jpg",
-        "moviedb_id": 4560862
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fz7tODfXp02c3TkgRQ8vWJrTxlu.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:17",
         "title": "Ouchy Feet",
+        "released": "2023-06-20",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2023-06-20T00:00:00.000Z",
         "overview": "A Baby Kiwimammathus gets stuck on a small patch of fast-melting snow. Its soft feet means it can't move across hard surfaces, so Ginger and the Baby Pea-Rexes must come up with a clever plan to get her back home.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/17/w780.jpg",
-        "moviedb_id": 4560863
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zzKZDmrgPA7af343V6ybNL6Lm7H.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:18",
         "title": "Hiccups",
+        "released": "2023-06-21",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2023-06-21T00:00:00.000Z",
         "overview": "When one of the Baby Pea-Rexes gets the hiccups, Ginger and the other two try all manner of cures to get rid of them.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/18/w780.jpg",
-        "moviedb_id": 4560865
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8o7uQzvFXEcFYMrGOEH2RxMwyZR.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:19",
         "title": "Coconut Chaos",
+        "released": "2023-06-22",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2023-06-22T00:00:00.000Z",
         "overview": "Ginger releases a cage of Baby Coconutdons into the jungle but quickly learns that they've been contained for their own good! Ginger and the Baby Pea-Rexes must think of clever ways to get them back.",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/19/w780.jpg",
-        "moviedb_id": 4560867
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fGbF7NPrY1hoRrrXvRSb3CaW348.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:2:20",
         "title": "Hot Bubble Bath",
+        "released": "2023-06-23",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2023-06-23T00:00:00.000Z",
         "overview": "To plug an air vent at the bottom of the lake, Ginger and the Baby Pea-Rexes must seek the help of the mighty Watermelonsuchus!",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/2/20/w780.jpg",
-        "moviedb_id": 4560868
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AiDNIuivHtDgzjjYUSFXgPT3SVJ.jpg",
+        "runtime": 5
       },
       {
         "id": "tt20454742:3:1",
         "title": "Episode 1",
+        "released": "2024-06-10",
         "season": 3,
-        "episode": 1,
-        "number": 1,
-        "released": "2024-06-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/1/w780.jpg",
-        "moviedb_id": 7243738
+        "episode": 1
       },
       {
         "id": "tt20454742:3:2",
         "title": "Episode 2",
+        "released": "2024-06-17",
         "season": 3,
-        "episode": 2,
-        "number": 2,
-        "released": "2024-06-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/2/w780.jpg",
-        "moviedb_id": 7243739
+        "episode": 2
       },
       {
         "id": "tt20454742:3:3",
         "title": "Episode 3",
+        "released": "2024-06-24",
         "season": 3,
-        "episode": 3,
-        "number": 3,
-        "released": "2024-06-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/3/w780.jpg",
-        "moviedb_id": 7243740
+        "episode": 3
       },
       {
         "id": "tt20454742:3:4",
         "title": "Episode 4",
+        "released": "2024-07-01",
         "season": 3,
-        "episode": 4,
-        "number": 4,
-        "released": "2024-07-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/4/w780.jpg",
-        "moviedb_id": 7243741
+        "episode": 4
       },
       {
         "id": "tt20454742:3:5",
         "title": "Episode 5",
+        "released": "2024-07-08",
         "season": 3,
-        "episode": 5,
-        "number": 5,
-        "released": "2024-07-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/5/w780.jpg",
-        "moviedb_id": 7243742
+        "episode": 5
       },
       {
         "id": "tt20454742:3:6",
         "title": "Episode 6",
+        "released": "2024-07-15",
         "season": 3,
-        "episode": 6,
-        "number": 6,
-        "released": "2024-07-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/6/w780.jpg",
-        "moviedb_id": 7243743
+        "episode": 6
       },
       {
         "id": "tt20454742:3:7",
         "title": "Episode 7",
+        "released": "2024-07-22",
         "season": 3,
-        "episode": 7,
-        "number": 7,
-        "released": "2024-07-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/7/w780.jpg",
-        "moviedb_id": 7243744
+        "episode": 7
       },
       {
         "id": "tt20454742:3:8",
         "title": "Episode 8",
+        "released": "2024-07-29",
         "season": 3,
-        "episode": 8,
-        "number": 8,
-        "released": "2024-07-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/8/w780.jpg",
-        "moviedb_id": 7243745
+        "episode": 8
       },
       {
         "id": "tt20454742:3:9",
         "title": "Episode 9",
+        "released": "2024-08-05",
         "season": 3,
-        "episode": 9,
-        "number": 9,
-        "released": "2024-08-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/9/w780.jpg",
-        "moviedb_id": 7243746
+        "episode": 9
       },
       {
         "id": "tt20454742:3:10",
         "title": "Episode 10",
+        "released": "2024-08-12",
         "season": 3,
-        "episode": 10,
-        "number": 10,
-        "released": "2024-08-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/10/w780.jpg",
-        "moviedb_id": 7243747
+        "episode": 10
       },
       {
         "id": "tt20454742:3:11",
         "title": "Episode 11",
+        "released": "2024-08-19",
         "season": 3,
-        "episode": 11,
-        "number": 11,
-        "released": "2024-08-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/11/w780.jpg",
-        "moviedb_id": 7243748
+        "episode": 11
       },
       {
         "id": "tt20454742:3:12",
         "title": "Episode 12",
+        "released": "2024-08-26",
         "season": 3,
-        "episode": 12,
-        "number": 12,
-        "released": "2024-08-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/12/w780.jpg",
-        "moviedb_id": 7243749
+        "episode": 12
       },
       {
         "id": "tt20454742:3:13",
         "title": "Episode 13",
+        "released": "2024-09-02",
         "season": 3,
-        "episode": 13,
-        "number": 13,
-        "released": "2024-09-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/13/w780.jpg",
-        "moviedb_id": 7243750
+        "episode": 13
       },
       {
         "id": "tt20454742:3:14",
         "title": "Episode 14",
+        "released": "2024-09-09",
         "season": 3,
-        "episode": 14,
-        "number": 14,
-        "released": "2024-09-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/14/w780.jpg",
-        "moviedb_id": 7243751
+        "episode": 14
       },
       {
         "id": "tt20454742:3:15",
         "title": "Episode 15",
+        "released": "2024-09-16",
         "season": 3,
-        "episode": 15,
-        "number": 15,
-        "released": "2024-09-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/15/w780.jpg",
-        "moviedb_id": 7243752
+        "episode": 15
       },
       {
         "id": "tt20454742:3:16",
         "title": "Episode 16",
+        "released": "2024-09-23",
         "season": 3,
-        "episode": 16,
-        "number": 16,
-        "released": "2024-09-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/16/w780.jpg",
-        "moviedb_id": 7243753
+        "episode": 16
       },
       {
         "id": "tt20454742:3:17",
         "title": "Episode 17",
+        "released": "2024-09-30",
         "season": 3,
-        "episode": 17,
-        "number": 17,
-        "released": "2024-09-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/17/w780.jpg",
-        "moviedb_id": 7243754
+        "episode": 17
       },
       {
         "id": "tt20454742:3:18",
         "title": "Episode 18",
+        "released": "2024-10-07",
         "season": 3,
-        "episode": 18,
-        "number": 18,
-        "released": "2024-10-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/18/w780.jpg",
-        "moviedb_id": 7243755
+        "episode": 18
       },
       {
         "id": "tt20454742:3:19",
         "title": "Episode 19",
+        "released": "2024-10-14",
         "season": 3,
-        "episode": 19,
-        "number": 19,
-        "released": "2024-10-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/19/w780.jpg",
-        "moviedb_id": 7243756
+        "episode": 19
       },
       {
         "id": "tt20454742:3:20",
         "title": "Episode 20",
+        "released": "2024-10-21",
         "season": 3,
-        "episode": 20,
-        "number": 20,
-        "released": "2024-10-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/3/20/w780.jpg",
-        "moviedb_id": 7243757
+        "episode": 20
       },
       {
         "id": "tt20454742:4:1",
         "title": "Episode 1",
+        "released": "2025-06-16",
         "season": 4,
-        "episode": 1,
-        "number": 1,
-        "released": "2025-06-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/1/w780.jpg",
-        "moviedb_id": 7243758
+        "episode": 1
       },
       {
         "id": "tt20454742:4:2",
         "title": "Episode 2",
+        "released": "2025-06-23",
         "season": 4,
-        "episode": 2,
-        "number": 2,
-        "released": "2025-06-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/2/w780.jpg",
-        "moviedb_id": 7243759
+        "episode": 2
       },
       {
         "id": "tt20454742:4:3",
         "title": "Episode 3",
+        "released": "2025-06-30",
         "season": 4,
-        "episode": 3,
-        "number": 3,
-        "released": "2025-06-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/3/w780.jpg",
-        "moviedb_id": 7243760
+        "episode": 3
       },
       {
         "id": "tt20454742:4:4",
         "title": "Episode 4",
+        "released": "2025-07-07",
         "season": 4,
-        "episode": 4,
-        "number": 4,
-        "released": "2025-07-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/4/w780.jpg",
-        "moviedb_id": 7243761
+        "episode": 4
       },
       {
         "id": "tt20454742:4:5",
         "title": "Episode 5",
+        "released": "2025-07-14",
         "season": 4,
-        "episode": 5,
-        "number": 5,
-        "released": "2025-07-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/5/w780.jpg",
-        "moviedb_id": 7243762
+        "episode": 5
       },
       {
         "id": "tt20454742:4:6",
         "title": "Episode 6",
+        "released": "2025-07-21",
         "season": 4,
-        "episode": 6,
-        "number": 6,
-        "released": "2025-07-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/6/w780.jpg",
-        "moviedb_id": 7243763
+        "episode": 6
       },
       {
         "id": "tt20454742:4:7",
         "title": "Episode 7",
+        "released": "2025-07-28",
         "season": 4,
-        "episode": 7,
-        "number": 7,
-        "released": "2025-07-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/7/w780.jpg",
-        "moviedb_id": 7243764
+        "episode": 7
       },
       {
         "id": "tt20454742:4:8",
         "title": "Episode 8",
+        "released": "2025-08-04",
         "season": 4,
-        "episode": 8,
-        "number": 8,
-        "released": "2025-08-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/8/w780.jpg",
-        "moviedb_id": 7243765
+        "episode": 8
       },
       {
         "id": "tt20454742:4:9",
         "title": "Episode 9",
+        "released": "2025-08-11",
         "season": 4,
-        "episode": 9,
-        "number": 9,
-        "released": "2025-08-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/9/w780.jpg",
-        "moviedb_id": 7243766
+        "episode": 9
       },
       {
         "id": "tt20454742:4:10",
         "title": "Episode 10",
+        "released": "2025-08-18",
         "season": 4,
-        "episode": 10,
-        "number": 10,
-        "released": "2025-08-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/10/w780.jpg",
-        "moviedb_id": 7243767
+        "episode": 10
       },
       {
         "id": "tt20454742:4:11",
         "title": "Episode 11",
+        "released": "2025-08-25",
         "season": 4,
-        "episode": 11,
-        "number": 11,
-        "released": "2025-08-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/11/w780.jpg",
-        "moviedb_id": 7243768
+        "episode": 11
       },
       {
         "id": "tt20454742:4:12",
         "title": "Episode 12",
+        "released": "2025-09-01",
         "season": 4,
-        "episode": 12,
-        "number": 12,
-        "released": "2025-09-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/12/w780.jpg",
-        "moviedb_id": 7243769
+        "episode": 12
       },
       {
         "id": "tt20454742:4:13",
         "title": "Episode 13",
+        "released": "2025-09-08",
         "season": 4,
-        "episode": 13,
-        "number": 13,
-        "released": "2025-09-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/13/w780.jpg",
-        "moviedb_id": 7243770
+        "episode": 13
       },
       {
         "id": "tt20454742:4:14",
         "title": "Episode 14",
+        "released": "2025-09-15",
         "season": 4,
-        "episode": 14,
-        "number": 14,
-        "released": "2025-09-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/14/w780.jpg",
-        "moviedb_id": 7243771
+        "episode": 14
       },
       {
         "id": "tt20454742:4:15",
         "title": "Episode 15",
+        "released": "2025-09-22",
         "season": 4,
-        "episode": 15,
-        "number": 15,
-        "released": "2025-09-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/15/w780.jpg",
-        "moviedb_id": 7243772
+        "episode": 15
       },
       {
         "id": "tt20454742:4:16",
         "title": "Episode 16",
+        "released": "2025-09-29",
         "season": 4,
-        "episode": 16,
-        "number": 16,
-        "released": "2025-09-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/16/w780.jpg",
-        "moviedb_id": 7243773
+        "episode": 16
       },
       {
         "id": "tt20454742:4:17",
         "title": "Episode 17",
+        "released": "2025-10-06",
         "season": 4,
-        "episode": 17,
-        "number": 17,
-        "released": "2025-10-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/17/w780.jpg",
-        "moviedb_id": 7243774
+        "episode": 17
       },
       {
         "id": "tt20454742:4:18",
         "title": "Episode 18",
+        "released": "2025-10-13",
         "season": 4,
-        "episode": 18,
-        "number": 18,
-        "released": "2025-10-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/18/w780.jpg",
-        "moviedb_id": 7243775
+        "episode": 18
       },
       {
         "id": "tt20454742:4:19",
         "title": "Episode 19",
+        "released": "2025-10-20",
         "season": 4,
-        "episode": 19,
-        "number": 19,
-        "released": "2025-10-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/19/w780.jpg",
-        "moviedb_id": 7243776
+        "episode": 19
       },
       {
         "id": "tt20454742:4:20",
         "title": "Episode 20",
+        "released": "2025-10-27",
         "season": 4,
-        "episode": 20,
-        "number": 20,
-        "released": "2025-10-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20454742/4/20/w780.jpg",
-        "moviedb_id": 7243777
+        "episode": 20
       }
     ]
   }

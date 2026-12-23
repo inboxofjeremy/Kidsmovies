@@ -17,589 +17,1073 @@
     "imdb": "tt9054228",
     "tmdb_id": "93588",
     "tvdb_id": "344364",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "Three compilation shorts were released between episode s01e24 and s01e25.",
+        "air_date": "2021-03-05",
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2017-11-06",
+        "episode_count": 32,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2018-03-30",
+        "episode_count": 11,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2019-07-06",
+        "episode_count": 7,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 7757893,
+        "name": "All the Songs",
+        "overview": "A delightful musical collection featuring Lucas singing his viral \"Don't Squish Me\" song alongside his funniest instrument-playing shorts.",
+        "air_date": "2021-03-05",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7757906,
+        "name": "Boop",
+        "overview": "Lucas enthusiastically boops various objects and friends while cutely uttering his famous trademark catchphrase.",
+        "air_date": "2021-03-12",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7757909,
+        "name": "How to be a Friend Like Lucas",
+        "overview": "Lucas shares his best tips on how to be a great companion, such as giving thoughtful gifts, sharing your delicious food (like butter toast), and politely asking others not to eat you.",
+        "air_date": "2021-05-21",
+        "season_number": 0,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1929651,
+        "name": "Lucas the Spider",
+        "overview": "Do you love animals? Meet Lucas the Spider! A cute surprise might be in store for you.",
+        "air_date": "2017-11-06",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998839,
+        "name": "It's Cold Outside!",
+        "overview": "Aw, poor Lucas the Spider! He might look cute, but it’s cold outside – won’t you let him in? Even funny animals can dream big too!",
+        "air_date": "2017-12-01",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998840,
+        "name": "Playtime",
+        "overview": "Lucas the Spider is one funny animal with big dreams. One child's bathroom sink is another one's cute, little playground!",
+        "air_date": "2017-12-24",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998841,
+        "name": "Captured",
+        "overview": "Oh no, Lucas the Spider may or may not know that he is in danger! What will happen? This spider will have to dream big to get out of this one!",
+        "air_date": "2018-01-20",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2702732,
+        "name": "Musical Spider",
+        "overview": "Did you hear that – is Lucas the Spider trying to play an instrument? I didn’t know animals could play music!",
+        "air_date": "2018-02-10",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3293679,
+        "name": "Polar Bear",
+        "overview": "Who is that big and furry animal? Lucas the Spider would love to make a new friend, so let’s hope he solves this mystery!",
+        "air_date": "2018-03-04",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5360939,
+        "name": "Encore",
+        "overview": "Lucas the Spider plays his harp for you.",
+        "air_date": "2018-03-30",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5360941,
+        "name": "Giant Spider",
+        "overview": "Lucas the Spider enters a village with wooden people.",
+        "air_date": "2018-05-19",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5360943,
+        "name": "Naptime",
+        "overview": "Lucas the Spider finds a perfect spot for his naptime.",
+        "air_date": "2018-06-18",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5360945,
+        "name": "One Man Band",
+        "overview": "Lucas the Spider plays multiple instruments for his one man band.",
+        "air_date": "2018-08-30",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668696,
+        "name": "Spinning Webs",
+        "overview": "Lucas the Spider spins a web.",
+        "air_date": "2018-11-21",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668697,
+        "name": "Scary Stories",
+        "overview": "Lucas the Spider tells a scary story.",
+        "air_date": "2018-10-12",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668698,
+        "name": "New Friend",
+        "overview": "Lucas the Spider meets a new friend.",
+        "air_date": "2018-11-10",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668699,
+        "name": "Don't Eat Me",
+        "overview": "Lucas the Spider charms a fly to be his friend.",
+        "air_date": "2018-12-19",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668700,
+        "name": "I'm Starving",
+        "overview": "Lucas the Spider and his new friend find something to eat.",
+        "air_date": "2019-02-13",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668701,
+        "name": "What Is This?",
+        "overview": "Lucas the Spider finds multiple eggs and encounter an odd looking one.",
+        "air_date": "2019-04-20",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668702,
+        "name": "Where Did It Go?",
+        "overview": "Lucas the Spider and his friend meet a strange creature.",
+        "air_date": "2019-06-03",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668703,
+        "name": "It Slipped",
+        "overview": "Lucas the Spider and his friend find a strange object to play with.",
+        "air_date": "2019-07-06",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668704,
+        "name": "It's Hot",
+        "overview": "Lucas the Spider finds a place to cool off during summertime.",
+        "air_date": "2019-08-02",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668705,
+        "name": "Anybody Home?",
+        "overview": "Lucas the Spider meets a bird that lives in its house.",
+        "air_date": "2019-08-30",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668706,
+        "name": "The Sky is Falling",
+        "overview": "Lucas the Spider enjoys autumn.",
+        "air_date": "2019-10-04",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668707,
+        "name": "The Imposter",
+        "overview": "Lucas the Spider wants to know who made the sparkly web.",
+        "air_date": "2019-10-25",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668708,
+        "name": "The Jumping Spider",
+        "overview": "Lucas the Spider shows his friend what type of spider he is.",
+        "air_date": "2019-11-28",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668709,
+        "name": "Drawn Together",
+        "overview": "Lucas the Spider learns about art.",
+        "air_date": "2019-12-20",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668710,
+        "name": "Fun with Findley",
+        "overview": "Lucas the Spider tells about his friend, Findley the Fly.",
+        "air_date": "2021-07-29",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6668711,
+        "name": "Arlo's Lullaby",
+        "overview": "When Arlo the Owl can't sleep, Lucas is always on hand to sing him a lullaby.",
+        "air_date": "2001-08-13",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7757864,
+        "name": "Extreme Bodhi",
+        "overview": "Lucas introduces Bodhi the Chameleon who's all for extreme sports, dude!",
+        "air_date": "2001-08-27",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7757867,
+        "name": "Stand Up Dimples",
+        "overview": "Dimples the Goldfish treats Lucas to a stand-up comedy routine.",
+        "air_date": "2001-09-12",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7757869,
+        "name": "Marvelous Maizie",
+        "overview": "Lucas meets Maizie the Bee, who's going to make the perfect landing… some day.",
+        "air_date": "2001-09-24",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7757872,
+        "name": "Hey Avocado",
+        "overview": "Lucas rescues Avocado the puppy's kibble from her water dish.",
+        "air_date": "2001-10-08",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7757875,
+        "name": "The Altogether Song",
+        "overview": "Lucas sings a song about togetherness with all his friends.",
+        "air_date": "2001-10-23",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 7757879,
+        "name": "Web Practice",
+        "overview": "Lucas learns that spinning webs takes time and patience.",
+        "air_date": "2001-11-19",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998844,
+        "name": "Encore",
+        "overview": "Lucas the Spider is the world’s most musical animal! But it takes a lot of hard work, dedication, practice and you have to dream big!",
+        "air_date": "2018-03-30",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 3,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998845,
+        "name": "Giant Spider",
+        "overview": "Lucas the Spider might be a tiny and cute animal to some… but to others, he’s a giant!",
+        "air_date": "2018-05-19",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998851,
+        "name": "Naptime",
+        "overview": "Zzzz… Lucas the Spider is a very sleepy animal! I hope he finds a cozy spot to rest his big eyes. Sweet dreams!",
+        "air_date": "2018-06-19",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998858,
+        "name": "One Man Band",
+        "overview": "What animal do you know can play multiple instruments? Lucas the Spider, that’s who! Anything is possible if you dream big!",
+        "air_date": "2018-08-31",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998861,
+        "name": "Spinnning Webs",
+        "overview": "Lucas the Spider isn’t just cute and funny animal, he’s smart too! He isn't about to let a little adversity keep him down. Anything is possible for this animal because he dreams big!",
+        "air_date": "2018-09-21",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998889,
+        "name": "Scary Stories",
+        "overview": "Lucas the Spider has been waiting all day and night for a new friend to fly into his web. No sign of anyone yet. He’s found book of scary stories to keep him entertained while he waits. Happy Halloween – BOO!",
+        "air_date": "2018-10-12",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998890,
+        "name": "New Friend",
+        "overview": "Just as Lucas the Spider had started to lose all hope for a new friend, his bell started ringing! Who could it be?! Follow Lucas's exciting new adventure to find out!",
+        "air_date": "2018-11-10",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998891,
+        "name": "Don't Eat Me",
+        "overview": "Lucas the Spider has a hard time making friends but that doesn't stop him from trying!",
+        "air_date": "2018-12-20",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998892,
+        "name": "I'm Starving",
+        "overview": "What's a spider gotta do to get some food around here?! Wait...what does Lucas eat??",
+        "air_date": "2019-02-14",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998893,
+        "name": "What Is This?",
+        "overview": "Lucas and his friend are finding the strangest eggs… Happy Easter!",
+        "air_date": "2019-04-20",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998894,
+        "name": "Where Did It Go?",
+        "overview": "Where could the egg have possibly gone? I'm sure Lucas and his friend will get to the bottom of it!",
+        "air_date": "2019-06-03",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998895,
+        "name": "It Slipped",
+        "overview": "Summer is here! Lucas and his friend found a new toy to play with - if only they could get it to stay still!",
+        "air_date": "2019-07-06",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998896,
+        "name": "It's Hot",
+        "overview": "Oh boy, it sure is hot outside! How does a spider keep cool in the summer?",
+        "air_date": "2019-08-02",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998897,
+        "name": "Anybody Home?",
+        "overview": "Knock Knock... who's there? Is it a new friend for Lucas the Spider?",
+        "air_date": "2019-08-30",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998898,
+        "name": "The Sky is Falling",
+        "overview": "Change is in the air... it's Fall! Lucas the Spider and his friend love all the beautiful leaves!",
+        "air_date": "2019-10-04",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998902,
+        "name": "The Impostor",
+        "overview": "Lucas, don't be scared! Halloween is fun for everyone...even spiders!",
+        "air_date": "2019-10-25",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998903,
+        "name": "Jumping Spider",
+        "overview": "Happy Thanksgiving! We’re thankful for Lucas the Spider and all of you who love him! What are you thankful for?",
+        "air_date": "2019-11-28",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1998899,
+        "name": "Drawn Together",
+        "overview": "Lucas the Spider is the most musical spider in the world and is an artist too? Wow, what can't he do?",
+        "air_date": "2019-12-20",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 1,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt9054228:0:1",
         "title": "All the Songs",
+        "released": "2021-03-05",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2021-03-05T00:00:00.000Z",
-        "overview": "A delightful musical collection featuring Lucas singing his viral \"Don't Squish Me\" song alongside his funniest instrument-playing shorts.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/0/1/w780.jpg",
-        "moviedb_id": 7757893
+        "overview": "A delightful musical collection featuring Lucas singing his viral \"Don't Squish Me\" song alongside his funniest instrument-playing shorts."
       },
       {
         "id": "tt9054228:0:2",
         "title": "Boop",
+        "released": "2021-03-12",
         "season": 0,
         "episode": 2,
-        "number": 2,
-        "released": "2021-03-12T00:00:00.000Z",
-        "overview": "Lucas enthusiastically boops various objects and friends while cutely uttering his famous trademark catchphrase.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/0/2/w780.jpg",
-        "moviedb_id": 7757906
+        "overview": "Lucas enthusiastically boops various objects and friends while cutely uttering his famous trademark catchphrase."
       },
       {
         "id": "tt9054228:0:3",
         "title": "How to be a Friend Like Lucas",
+        "released": "2021-05-21",
         "season": 0,
         "episode": 3,
-        "number": 3,
-        "released": "2021-05-21T00:00:00.000Z",
-        "overview": "Lucas shares his best tips on how to be a great companion, such as giving thoughtful gifts, sharing your delicious food (like butter toast), and politely asking others not to eat you.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/0/3/w780.jpg",
-        "moviedb_id": 7757909
+        "overview": "Lucas shares his best tips on how to be a great companion, such as giving thoughtful gifts, sharing your delicious food (like butter toast), and politely asking others not to eat you."
       },
       {
         "id": "tt9054228:1:1",
         "title": "Lucas the Spider",
+        "released": "2017-11-06",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2017-11-06T00:00:00.000Z",
         "overview": "Do you love animals? Meet Lucas the Spider! A cute surprise might be in store for you.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/1/w780.jpg",
-        "moviedb_id": 1929651
+        "runtime": 1
       },
       {
         "id": "tt9054228:1:2",
         "title": "It's Cold Outside!",
+        "released": "2017-12-01",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2017-12-01T00:00:00.000Z",
         "overview": "Aw, poor Lucas the Spider! He might look cute, but it’s cold outside – won’t you let him in? Even funny animals can dream big too!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/2/w780.jpg",
-        "moviedb_id": 1998839
+        "runtime": 1
       },
       {
         "id": "tt9054228:1:3",
         "title": "Playtime",
+        "released": "2017-12-24",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2017-12-24T00:00:00.000Z",
         "overview": "Lucas the Spider is one funny animal with big dreams. One child's bathroom sink is another one's cute, little playground!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/3/w780.jpg",
-        "moviedb_id": 1998840
+        "runtime": 1
       },
       {
         "id": "tt9054228:1:4",
         "title": "Captured",
+        "released": "2018-01-20",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2018-01-20T00:00:00.000Z",
         "overview": "Oh no, Lucas the Spider may or may not know that he is in danger! What will happen? This spider will have to dream big to get out of this one!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/4/w780.jpg",
-        "moviedb_id": 1998841
+        "runtime": 1
       },
       {
         "id": "tt9054228:1:5",
         "title": "Musical Spider",
+        "released": "2018-02-10",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2018-02-10T00:00:00.000Z",
         "overview": "Did you hear that – is Lucas the Spider trying to play an instrument? I didn’t know animals could play music!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/5/w780.jpg",
-        "moviedb_id": 2702732
+        "runtime": 1
       },
       {
         "id": "tt9054228:1:6",
         "title": "Polar Bear",
+        "released": "2018-03-04",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2018-03-04T00:00:00.000Z",
         "overview": "Who is that big and furry animal? Lucas the Spider would love to make a new friend, so let’s hope he solves this mystery!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/6/w780.jpg",
-        "moviedb_id": 3293679
+        "runtime": 1
       },
       {
         "id": "tt9054228:1:7",
         "title": "Encore",
+        "released": "2018-03-30",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2018-03-30T00:00:00.000Z",
-        "overview": "Lucas the Spider plays his harp for you.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/7/w780.jpg",
-        "moviedb_id": 5360939
+        "overview": "Lucas the Spider plays his harp for you."
       },
       {
         "id": "tt9054228:1:8",
         "title": "Giant Spider",
+        "released": "2018-05-19",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2018-05-19T00:00:00.000Z",
-        "overview": "Lucas the Spider enters a village with wooden people.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/8/w780.jpg",
-        "moviedb_id": 5360941
+        "overview": "Lucas the Spider enters a village with wooden people."
       },
       {
         "id": "tt9054228:1:9",
         "title": "Naptime",
+        "released": "2018-06-18",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2018-06-18T00:00:00.000Z",
-        "overview": "Lucas the Spider finds a perfect spot for his naptime.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/9/w780.jpg",
-        "moviedb_id": 5360943
+        "overview": "Lucas the Spider finds a perfect spot for his naptime."
       },
       {
         "id": "tt9054228:1:10",
         "title": "One Man Band",
+        "released": "2018-08-30",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2018-08-30T00:00:00.000Z",
-        "overview": "Lucas the Spider plays multiple instruments for his one man band.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/10/w780.jpg",
-        "moviedb_id": 5360945
+        "overview": "Lucas the Spider plays multiple instruments for his one man band."
       },
       {
         "id": "tt9054228:1:11",
         "title": "Spinning Webs",
+        "released": "2018-11-21",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2018-11-21T00:00:00.000Z",
-        "overview": "Lucas the Spider spins a web.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/11/w780.jpg",
-        "moviedb_id": 6668696
+        "overview": "Lucas the Spider spins a web."
       },
       {
         "id": "tt9054228:1:12",
         "title": "Scary Stories",
+        "released": "2018-10-12",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2018-11-21T00:00:01.000Z",
-        "overview": "Lucas the Spider tells a scary story.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/12/w780.jpg",
-        "moviedb_id": 6668697
+        "overview": "Lucas the Spider tells a scary story."
       },
       {
         "id": "tt9054228:1:13",
         "title": "New Friend",
+        "released": "2018-11-10",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2018-11-21T00:00:02.000Z",
-        "overview": "Lucas the Spider meets a new friend.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/13/w780.jpg",
-        "moviedb_id": 6668698
+        "overview": "Lucas the Spider meets a new friend."
       },
       {
         "id": "tt9054228:1:14",
         "title": "Don't Eat Me",
+        "released": "2018-12-19",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2018-12-19T00:00:00.000Z",
-        "overview": "Lucas the Spider charms a fly to be his friend.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/14/w780.jpg",
-        "moviedb_id": 6668699
+        "overview": "Lucas the Spider charms a fly to be his friend."
       },
       {
         "id": "tt9054228:1:15",
         "title": "I'm Starving",
+        "released": "2019-02-13",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2019-02-13T00:00:00.000Z",
-        "overview": "Lucas the Spider and his new friend find something to eat.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/15/w780.jpg",
-        "moviedb_id": 6668700
+        "overview": "Lucas the Spider and his new friend find something to eat."
       },
       {
         "id": "tt9054228:1:16",
         "title": "What Is This?",
+        "released": "2019-04-20",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2019-04-20T00:00:00.000Z",
-        "overview": "Lucas the Spider finds multiple eggs and encounter an odd looking one.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/16/w780.jpg",
-        "moviedb_id": 6668701
+        "overview": "Lucas the Spider finds multiple eggs and encounter an odd looking one."
       },
       {
         "id": "tt9054228:1:17",
         "title": "Where Did It Go?",
+        "released": "2019-06-03",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2019-06-03T00:00:00.000Z",
-        "overview": "Lucas the Spider and his friend meet a strange creature.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/17/w780.jpg",
-        "moviedb_id": 6668702
+        "overview": "Lucas the Spider and his friend meet a strange creature."
       },
       {
         "id": "tt9054228:1:18",
         "title": "It Slipped",
+        "released": "2019-07-06",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2019-07-06T00:00:00.000Z",
-        "overview": "Lucas the Spider and his friend find a strange object to play with.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/18/w780.jpg",
-        "moviedb_id": 6668703
+        "overview": "Lucas the Spider and his friend find a strange object to play with."
       },
       {
         "id": "tt9054228:1:19",
         "title": "It's Hot",
+        "released": "2019-08-02",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2019-08-02T00:00:00.000Z",
-        "overview": "Lucas the Spider finds a place to cool off during summertime.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/19/w780.jpg",
-        "moviedb_id": 6668704
+        "overview": "Lucas the Spider finds a place to cool off during summertime."
       },
       {
         "id": "tt9054228:1:20",
         "title": "Anybody Home?",
+        "released": "2019-08-30",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2019-08-30T00:00:00.000Z",
-        "overview": "Lucas the Spider meets a bird that lives in its house.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/20/w780.jpg",
-        "moviedb_id": 6668705
+        "overview": "Lucas the Spider meets a bird that lives in its house."
       },
       {
         "id": "tt9054228:1:21",
         "title": "The Sky is Falling",
+        "released": "2019-10-04",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2019-10-04T00:00:00.000Z",
-        "overview": "Lucas the Spider enjoys autumn.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/21/w780.jpg",
-        "moviedb_id": 6668706
+        "overview": "Lucas the Spider enjoys autumn."
       },
       {
         "id": "tt9054228:1:22",
         "title": "The Imposter",
+        "released": "2019-10-25",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2019-10-25T00:00:00.000Z",
-        "overview": "Lucas the Spider wants to know who made the sparkly web.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/22/w780.jpg",
-        "moviedb_id": 6668707
+        "overview": "Lucas the Spider wants to know who made the sparkly web."
       },
       {
         "id": "tt9054228:1:23",
         "title": "The Jumping Spider",
+        "released": "2019-11-28",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2019-11-28T00:00:00.000Z",
-        "overview": "Lucas the Spider shows his friend what type of spider he is.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/23/w780.jpg",
-        "moviedb_id": 6668708
+        "overview": "Lucas the Spider shows his friend what type of spider he is."
       },
       {
         "id": "tt9054228:1:24",
         "title": "Drawn Together",
+        "released": "2019-12-20",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2019-12-20T00:00:00.000Z",
-        "overview": "Lucas the Spider learns about art.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/24/w780.jpg",
-        "moviedb_id": 6668709
+        "overview": "Lucas the Spider learns about art."
       },
       {
         "id": "tt9054228:1:25",
         "title": "Fun with Findley",
+        "released": "2021-07-29",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2021-07-29T00:00:00.000Z",
-        "overview": "Lucas the Spider tells about his friend, Findley the Fly.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/25/w780.jpg",
-        "moviedb_id": 6668710
+        "overview": "Lucas the Spider tells about his friend, Findley the Fly."
       },
       {
         "id": "tt9054228:1:26",
         "title": "Arlo's Lullaby",
+        "released": "2001-08-13",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2021-07-29T00:00:01.000Z",
-        "overview": "When Arlo the Owl can't sleep, Lucas is always on hand to sing him a lullaby.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/26/w780.jpg",
-        "moviedb_id": 6668711
+        "overview": "When Arlo the Owl can't sleep, Lucas is always on hand to sing him a lullaby."
       },
       {
         "id": "tt9054228:1:27",
         "title": "Extreme Bodhi",
+        "released": "2001-08-27",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2021-07-29T00:00:02.000Z",
-        "overview": "Lucas introduces Bodhi the Chameleon who's all for extreme sports, dude!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/27/w780.jpg",
-        "moviedb_id": 7757864
+        "overview": "Lucas introduces Bodhi the Chameleon who's all for extreme sports, dude!"
       },
       {
         "id": "tt9054228:1:28",
         "title": "Stand Up Dimples",
+        "released": "2001-09-12",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2021-07-29T00:00:03.000Z",
-        "overview": "Dimples the Goldfish treats Lucas to a stand-up comedy routine.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/28/w780.jpg",
-        "moviedb_id": 7757867
+        "overview": "Dimples the Goldfish treats Lucas to a stand-up comedy routine."
       },
       {
         "id": "tt9054228:1:29",
         "title": "Marvelous Maizie",
+        "released": "2001-09-24",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "2021-07-29T00:00:04.000Z",
-        "overview": "Lucas meets Maizie the Bee, who's going to make the perfect landing… some day.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/29/w780.jpg",
-        "moviedb_id": 7757869
+        "overview": "Lucas meets Maizie the Bee, who's going to make the perfect landing… some day."
       },
       {
         "id": "tt9054228:1:30",
         "title": "Hey Avocado",
+        "released": "2001-10-08",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "2021-07-29T00:00:05.000Z",
-        "overview": "Lucas rescues Avocado the puppy's kibble from her water dish.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/30/w780.jpg",
-        "moviedb_id": 7757872
+        "overview": "Lucas rescues Avocado the puppy's kibble from her water dish."
       },
       {
         "id": "tt9054228:1:31",
         "title": "The Altogether Song",
+        "released": "2001-10-23",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "2021-07-29T00:00:06.000Z",
-        "overview": "Lucas sings a song about togetherness with all his friends.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/31/w780.jpg",
-        "moviedb_id": 7757875
+        "overview": "Lucas sings a song about togetherness with all his friends."
       },
       {
         "id": "tt9054228:1:32",
         "title": "Web Practice",
+        "released": "2001-11-19",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "2021-07-29T00:00:07.000Z",
-        "overview": "Lucas learns that spinning webs takes time and patience.",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/1/32/w780.jpg",
-        "moviedb_id": 7757879
+        "overview": "Lucas learns that spinning webs takes time and patience."
       },
       {
         "id": "tt9054228:2:1",
         "title": "Encore",
+        "released": "2018-03-30",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2021-07-29T00:00:08.000Z",
         "overview": "Lucas the Spider is the world’s most musical animal! But it takes a lot of hard work, dedication, practice and you have to dream big!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/2/1/w780.jpg",
-        "moviedb_id": 1998844
+        "runtime": 3
       },
       {
         "id": "tt9054228:2:2",
         "title": "Giant Spider",
+        "released": "2018-05-19",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2021-07-29T00:00:09.000Z",
         "overview": "Lucas the Spider might be a tiny and cute animal to some… but to others, he’s a giant!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/2/2/w780.jpg",
-        "moviedb_id": 1998845
+        "runtime": 1
       },
       {
         "id": "tt9054228:2:3",
         "title": "Naptime",
+        "released": "2018-06-19",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2021-07-29T00:00:10.000Z",
         "overview": "Zzzz… Lucas the Spider is a very sleepy animal! I hope he finds a cozy spot to rest his big eyes. Sweet dreams!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/2/3/w780.jpg",
-        "moviedb_id": 1998851
+        "runtime": 1
       },
       {
         "id": "tt9054228:2:4",
         "title": "One Man Band",
+        "released": "2018-08-31",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2021-07-29T00:00:11.000Z",
         "overview": "What animal do you know can play multiple instruments? Lucas the Spider, that’s who! Anything is possible if you dream big!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/2/4/w780.jpg",
-        "moviedb_id": 1998858
+        "runtime": 1
       },
       {
         "id": "tt9054228:2:5",
         "title": "Spinnning Webs",
+        "released": "2018-09-21",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2021-07-29T00:00:12.000Z",
         "overview": "Lucas the Spider isn’t just cute and funny animal, he’s smart too! He isn't about to let a little adversity keep him down. Anything is possible for this animal because he dreams big!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/2/5/w780.jpg",
-        "moviedb_id": 1998861
+        "runtime": 1
       },
       {
         "id": "tt9054228:2:6",
         "title": "Scary Stories",
+        "released": "2018-10-12",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2021-07-29T00:00:13.000Z",
         "overview": "Lucas the Spider has been waiting all day and night for a new friend to fly into his web. No sign of anyone yet. He’s found book of scary stories to keep him entertained while he waits. Happy Halloween – BOO!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/2/6/w780.jpg",
-        "moviedb_id": 1998889
+        "runtime": 1
       },
       {
         "id": "tt9054228:2:7",
         "title": "New Friend",
+        "released": "2018-11-10",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2021-07-29T00:00:14.000Z",
         "overview": "Just as Lucas the Spider had started to lose all hope for a new friend, his bell started ringing! Who could it be?! Follow Lucas's exciting new adventure to find out!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/2/7/w780.jpg",
-        "moviedb_id": 1998890
+        "runtime": 1
       },
       {
         "id": "tt9054228:2:8",
         "title": "Don't Eat Me",
+        "released": "2018-12-20",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2021-07-29T00:00:15.000Z",
         "overview": "Lucas the Spider has a hard time making friends but that doesn't stop him from trying!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/2/8/w780.jpg",
-        "moviedb_id": 1998891
+        "runtime": 1
       },
       {
         "id": "tt9054228:2:9",
         "title": "I'm Starving",
+        "released": "2019-02-14",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2021-07-29T00:00:16.000Z",
         "overview": "What's a spider gotta do to get some food around here?! Wait...what does Lucas eat??",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/2/9/w780.jpg",
-        "moviedb_id": 1998892
+        "runtime": 1
       },
       {
         "id": "tt9054228:2:10",
         "title": "What Is This?",
+        "released": "2019-04-20",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2021-07-29T00:00:17.000Z",
         "overview": "Lucas and his friend are finding the strangest eggs… Happy Easter!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/2/10/w780.jpg",
-        "moviedb_id": 1998893
+        "runtime": 1
       },
       {
         "id": "tt9054228:2:11",
         "title": "Where Did It Go?",
+        "released": "2019-06-03",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2021-07-29T00:00:18.000Z",
         "overview": "Where could the egg have possibly gone? I'm sure Lucas and his friend will get to the bottom of it!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/2/11/w780.jpg",
-        "moviedb_id": 1998894
+        "runtime": 1
       },
       {
         "id": "tt9054228:3:1",
         "title": "It Slipped",
+        "released": "2019-07-06",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2021-07-29T00:00:19.000Z",
         "overview": "Summer is here! Lucas and his friend found a new toy to play with - if only they could get it to stay still!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/3/1/w780.jpg",
-        "moviedb_id": 1998895
+        "runtime": 1
       },
       {
         "id": "tt9054228:3:2",
         "title": "It's Hot",
+        "released": "2019-08-02",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2021-07-29T00:00:20.000Z",
         "overview": "Oh boy, it sure is hot outside! How does a spider keep cool in the summer?",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/3/2/w780.jpg",
-        "moviedb_id": 1998896
+        "runtime": 1
       },
       {
         "id": "tt9054228:3:3",
         "title": "Anybody Home?",
+        "released": "2019-08-30",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2021-07-29T00:00:21.000Z",
         "overview": "Knock Knock... who's there? Is it a new friend for Lucas the Spider?",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/3/3/w780.jpg",
-        "moviedb_id": 1998897
+        "runtime": 1
       },
       {
         "id": "tt9054228:3:4",
         "title": "The Sky is Falling",
+        "released": "2019-10-04",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2021-07-29T00:00:22.000Z",
         "overview": "Change is in the air... it's Fall! Lucas the Spider and his friend love all the beautiful leaves!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/3/4/w780.jpg",
-        "moviedb_id": 1998898
+        "runtime": 1
       },
       {
         "id": "tt9054228:3:5",
         "title": "The Impostor",
+        "released": "2019-10-25",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2021-07-29T00:00:23.000Z",
         "overview": "Lucas, don't be scared! Halloween is fun for everyone...even spiders!",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/3/5/w780.jpg",
-        "moviedb_id": 1998902
+        "runtime": 1
       },
       {
         "id": "tt9054228:3:6",
         "title": "Jumping Spider",
+        "released": "2019-11-28",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2021-07-29T00:00:24.000Z",
         "overview": "Happy Thanksgiving! We’re thankful for Lucas the Spider and all of you who love him! What are you thankful for?",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/3/6/w780.jpg",
-        "moviedb_id": 1998903
+        "runtime": 1
       },
       {
         "id": "tt9054228:3:7",
         "title": "Drawn Together",
+        "released": "2019-12-20",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2021-07-29T00:00:25.000Z",
         "overview": "Lucas the Spider is the most musical spider in the world and is an artist too? Wow, what can't he do?",
-        "thumbnail": "https://episodes.metahub.space/tt9054228/3/7/w780.jpg",
-        "moviedb_id": 1998899
+        "runtime": 1
       }
     ]
   }

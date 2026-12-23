@@ -15,259 +15,509 @@
     "imdb": "tt11429020",
     "tmdb_id": "96546",
     "tvdb_id": "255216",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "The show features a hillbilly cat called Punkin' Puss who lives in a house in the woods of the southern US. Punkin' is preoccupied with a hillbilly mouse called Mushmouse who lives there too, and Punkin' frequently tries to shoot him with his rifle. In many cartoons, one of Mushmouse's cousins visits and gives Punkin' Puss a hard time.",
+        "air_date": "1964-01-14",
+        "episode_count": 15,
+        "poster_path": "/pFvCGYwvvaVFF61vdXfjijM9z3m.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1965-09-11",
+        "episode_count": 8,
+        "poster_path": "/lhbcd5GhoohhrA9PajsUWVwzLTp.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2017845,
+        "name": "Calling All Kin",
+        "overview": "Tired of Punkin's constant attempts to nail him, Mushmouse summons his family, who confuse Punkin' because of their lookalike appearances.",
+        "air_date": "1964-01-14",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/kaPZ0hJ78aNaJOjy51kb9fGy0s9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219709,
+        "name": "Small Change",
+        "overview": "Mushmouse mixes an enlarging draught which does the opposite of its intended purpose. Punkin' accidentally drinks the draught and faces a difficult fight with Mushmouse, followed by a shrunken hound dog.",
+        "air_date": "1964-01-21",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/y6xYimNvkhZBJl9Rw4O6L12wozi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219710,
+        "name": "Hornswoggled",
+        "overview": "Mushmouse helps a hound dog from a sticky situation and in return he offers to come and help Mushmouse with Punkin'. In response, Punkin' gets his own ally, a skunk called Stanky.",
+        "air_date": "1964-01-28",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": "/qp15FDJ8Vzv9P9KMUkfhmFbjG7t.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219711,
+        "name": "Muscle Tussle",
+        "overview": "Mushmouse is in despair when his cousin Megaton Mouse comes by. Megaton drives Punkin' mad with a lookalike appearance to Mushmouse but unbelievable strength.",
+        "air_date": "1964-02-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": "/q15d2Y9DEE86RiRcqcbwPoVvpdA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219712,
+        "name": "Cat Nipped",
+        "overview": "A stranded Lion is invited by Mushmouse to stay with him and Mushmouse keeps him out of Punkin' and Harmony Sue's sight. The Lion beats Punkin' eventually forcing him out of the house.",
+        "air_date": "1964-02-11",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": "/x41gkOlPbpaR4l5lBMyBc8rta1f.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219713,
+        "name": "Army-Nervy Game",
+        "overview": "After several close shaves from Punkin', Mushmouse leads the US Army to intimidate Punkin' to the point of surrendering.",
+        "air_date": "1964-02-18",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/mnxsLjKIYtKvn8EMRbWCfs3ej4V.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219714,
+        "name": "Seein' Is Believin'",
+        "overview": "Punkin' takes Mushmouse to the Hog Wallow Research Institute for some cash. An experiment turns Mushmouse invisible, giving him a tremendous advantage over Punkin' until it wears off.",
+        "air_date": "1964-02-25",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": "/iIgtM3HFC69up6Gb8kOnC3X4eVc.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2219715,
+        "name": "Courtin' Disaster",
+        "overview": "Mushmouse is going courting. Mushmouse, determined to please Hunnybun, confronts Punkin'. All that keeps Mushmouse going is Hunnybun's incentive kiss until Mushmouse finds his girlfriend after his favours.",
+        "air_date": "1964-03-03",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": "/2p5HWVNAd6FSym4E2hfDGcHQfzk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219716,
+        "name": "A Tale of Two Kitties",
+        "overview": "Punkin' and his new neighbour Tennessee Tabby fight over who gets to pin down Mushmouse. Mushmouse sneakily tips the two cats with methods on getting at each other until they find out they've been duped.",
+        "air_date": "1964-03-10",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": "/nkHTdm1pNEjQFVuLkaOEfFjc5pM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219717,
+        "name": "Chomp Romp",
+        "overview": "Mushmouse receives a package containing a remote controlled mechanical watchdog. After assembling it, Mushmouse names it Chomper. Punkin's efforts against the Chomper are futile even when he blows it up.",
+        "air_date": "1964-03-17",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 7,
+        "still_path": "/6ufEote9Uf593smDKNqqf7DoEe6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219718,
+        "name": "Catch As Cat Can Day",
+        "overview": "Today is the day a gal catches a guy. Susie McStomp goes after Punkin' while Mushmouse gives away Punkin's every hiding place to Susie. Mushmouse gets into a similar chase with Hunnybun.",
+        "air_date": "1964-03-24",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 7,
+        "still_path": "/pWuZWqFhVdwLYq95gNwHDjJpFvx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219719,
+        "name": "Jump Bumps",
+        "overview": "Mushmouses' attempts to beat Punkin' with fitness don't work, so he orders a boxing kangaroo named Hunka Hunka. Punkin' mistakes Hunka Hunka for a very fit Mushmouse and fails every time to beat him.",
+        "air_date": "1964-03-31",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 7,
+        "still_path": "/jfdbnChwi4vSdV2ZHeaLEyCz2PC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219720,
+        "name": "Nowhere Bear",
+        "overview": "Mushmouse gets chased by Punkin' to a sleeping bear who doesn't like to be disturbed. Mushmouse gets Punkin' repeatedly in a punch up with the bear, until he gets annoyed and keeps Punkin' tied up.",
+        "air_date": "1964-04-07",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 7,
+        "still_path": "/zcuNGDfzZNgRtbZe31WZNos9qG2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219721,
+        "name": "Legend of Bat Mouseterson",
+        "overview": "Mushmouse's cousin Bat Mouseterson arrives for a visit. Mouseterson hits Punkin' for every rude action he resorts to. When Mouseterson has to leave, Mushmouse has to fend for himself.",
+        "air_date": "1964-04-14",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 7,
+        "still_path": "/q57ozRRbNRUDrpYMXeZGxyyjr3p.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2219722,
+        "name": "Super Drooper",
+        "overview": "Mushmouse tries to contact Super Duper Duper Duper Duper Duper Cat (or Super Duper Duper Etcetera Cat) in hope he'll save him from Punkin'. Punkin' impersonates the superhero until the real one comes to Mushmouses' rescue, but has to leave for Hollywood.",
+        "air_date": "1964-04-21",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 7,
+        "still_path": "/ugdJVzvBLLdPXjNxTLa1DgkL6AX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4577161,
+        "name": "Pep Hep",
+        "overview": "Mushmouse is about to give up his life of feuding, when a package containing Speedo pills arrives. Those give Mushmouse a great advantage over Punkin'. When Punkin' discovers them, he takes an overdose and becomes completely airborne. Note: This episode was eventually removed from circulation, as it showed drug abuse.",
+        "air_date": "1965-09-11",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/aC1wbhZo3srns9UdjNdd5TczVyf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4577163,
+        "name": "Shot at and Missed",
+        "overview": "Unable to take more of Punkin's chases, Mushmouse heads off to town to apply for a job, involving Mouse-O-matics. Finding himself worse off without Mushmouse, Punkin' sets off to reclaim him.",
+        "air_date": "1965-09-18",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/hL7AD0t0eEVbVGC8zXoITbiMrGT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4577166,
+        "name": "The Mouse from S.O.M.P.",
+        "overview": "Mushmouse orders a Mouse From S.O.M.P. Kit, so he can defend himself from Punkin'. Punkin' gets a similar kit to counter Mushmouse getting them evenly matched.",
+        "air_date": "1965-09-25",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": "/6Y2S2kdrzIJy8PZmsUNTShPnrLg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4577168,
+        "name": "Host of a Ghost",
+        "overview": "After Mushmouse gets Punkin' knocked out in a feud, he tricks him into thinking he's become a ghost. Mushmouse proceeds to get Punkin' to spoil him, until Punkin' sees through his trick.",
+        "air_date": "1965-10-02",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": "/yEHOtNUDeM8rkbQlSRgCXC9jgDA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4577170,
+        "name": "Feudal Feud",
+        "overview": "Punkin' Puss gets a knockout, dreaming of the Feudal Age with Saxon mice and their king Mushmouse. Punkin' is faced with Meany Mouse and eventually wakes up from this dream and resumes feuding with Mushmouse.",
+        "air_date": "1966-01-01",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": "/zF1P5iYj0KvMKr7aWLDGObJtcO8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4577172,
+        "name": "Heir Conditioning",
+        "overview": "Mushmouse inherits from his late uncle £1000. Punkin' treats Mushmouse better in hope of getting a share. To their surprise the inheritance is one thousand pounds of cheese.",
+        "air_date": "1966-01-08",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/ucGJH6zrwEUYoXCiGgRvwh3H43x.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4577175,
+        "name": "Hyde and Shriek",
+        "overview": "Mushmouse mixes a potion similar to Dr. Jekyll's formula, which turns him into a monstrous mouse. When Punkin' tries it, he unleashes a mean doppelganger of himself.",
+        "air_date": "1966-01-15",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": "/nZm8rl4zpH6Q8TObVJHBKjwuLFy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4577182,
+        "name": "Misfortune Cookie",
+        "overview": "According to Mushmouse's horoscope book, today is Punkin's unlucky day. Sure enough Punkin' encounters many misfortunes until the next day, which is Mushmouse's turn to face misfortune.",
+        "air_date": "1966-01-22",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": "/bG2TlZE9Q0fiQzpQ0OnvjSHXijl.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt11429020:1:1",
         "title": "Calling All Kin",
+        "released": "1964-01-14",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1964-01-14T00:00:00.000Z",
         "overview": "Tired of Punkin's constant attempts to nail him, Mushmouse summons his family, who confuse Punkin' because of their lookalike appearances.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/1/w780.jpg",
-        "moviedb_id": 2017845
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kaPZ0hJ78aNaJOjy51kb9fGy0s9.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:2",
         "title": "Small Change",
+        "released": "1964-01-21",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1964-01-21T00:00:00.000Z",
         "overview": "Mushmouse mixes an enlarging draught which does the opposite of its intended purpose. Punkin' accidentally drinks the draught and faces a difficult fight with Mushmouse, followed by a shrunken hound dog.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/2/w780.jpg",
-        "moviedb_id": 2219709
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y6xYimNvkhZBJl9Rw4O6L12wozi.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:3",
         "title": "Hornswoggled",
+        "released": "1964-01-28",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1964-01-28T00:00:00.000Z",
         "overview": "Mushmouse helps a hound dog from a sticky situation and in return he offers to come and help Mushmouse with Punkin'. In response, Punkin' gets his own ally, a skunk called Stanky.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/3/w780.jpg",
-        "moviedb_id": 2219710
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qp15FDJ8Vzv9P9KMUkfhmFbjG7t.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:4",
         "title": "Muscle Tussle",
+        "released": "1964-02-04",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1964-02-04T00:00:00.000Z",
         "overview": "Mushmouse is in despair when his cousin Megaton Mouse comes by. Megaton drives Punkin' mad with a lookalike appearance to Mushmouse but unbelievable strength.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/4/w780.jpg",
-        "moviedb_id": 2219711
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q15d2Y9DEE86RiRcqcbwPoVvpdA.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:5",
         "title": "Cat Nipped",
+        "released": "1964-02-11",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1964-02-11T00:00:00.000Z",
         "overview": "A stranded Lion is invited by Mushmouse to stay with him and Mushmouse keeps him out of Punkin' and Harmony Sue's sight. The Lion beats Punkin' eventually forcing him out of the house.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/5/w780.jpg",
-        "moviedb_id": 2219712
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x41gkOlPbpaR4l5lBMyBc8rta1f.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:6",
         "title": "Army-Nervy Game",
+        "released": "1964-02-18",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1964-02-18T00:00:00.000Z",
         "overview": "After several close shaves from Punkin', Mushmouse leads the US Army to intimidate Punkin' to the point of surrendering.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/6/w780.jpg",
-        "moviedb_id": 2219713
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mnxsLjKIYtKvn8EMRbWCfs3ej4V.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:7",
         "title": "Seein' Is Believin'",
+        "released": "1964-02-25",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1964-02-25T00:00:00.000Z",
         "overview": "Punkin' takes Mushmouse to the Hog Wallow Research Institute for some cash. An experiment turns Mushmouse invisible, giving him a tremendous advantage over Punkin' until it wears off.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/7/w780.jpg",
-        "moviedb_id": 2219714
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iIgtM3HFC69up6Gb8kOnC3X4eVc.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:8",
         "title": "Courtin' Disaster",
+        "released": "1964-03-03",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1964-03-03T00:00:00.000Z",
         "overview": "Mushmouse is going courting. Mushmouse, determined to please Hunnybun, confronts Punkin'. All that keeps Mushmouse going is Hunnybun's incentive kiss until Mushmouse finds his girlfriend after his favours.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/8/w780.jpg",
-        "moviedb_id": 2219715
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2p5HWVNAd6FSym4E2hfDGcHQfzk.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:9",
         "title": "A Tale of Two Kitties",
+        "released": "1964-03-10",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1964-03-10T00:00:00.000Z",
         "overview": "Punkin' and his new neighbour Tennessee Tabby fight over who gets to pin down Mushmouse. Mushmouse sneakily tips the two cats with methods on getting at each other until they find out they've been duped.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/9/w780.jpg",
-        "moviedb_id": 2219716
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nkHTdm1pNEjQFVuLkaOEfFjc5pM.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:10",
         "title": "Chomp Romp",
+        "released": "1964-03-17",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1964-03-17T00:00:00.000Z",
         "overview": "Mushmouse receives a package containing a remote controlled mechanical watchdog. After assembling it, Mushmouse names it Chomper. Punkin's efforts against the Chomper are futile even when he blows it up.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/10/w780.jpg",
-        "moviedb_id": 2219717
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6ufEote9Uf593smDKNqqf7DoEe6.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:11",
         "title": "Catch As Cat Can Day",
+        "released": "1964-03-24",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1964-03-24T00:00:00.000Z",
         "overview": "Today is the day a gal catches a guy. Susie McStomp goes after Punkin' while Mushmouse gives away Punkin's every hiding place to Susie. Mushmouse gets into a similar chase with Hunnybun.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/11/w780.jpg",
-        "moviedb_id": 2219718
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pWuZWqFhVdwLYq95gNwHDjJpFvx.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:12",
         "title": "Jump Bumps",
+        "released": "1964-03-31",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1964-03-31T00:00:00.000Z",
         "overview": "Mushmouses' attempts to beat Punkin' with fitness don't work, so he orders a boxing kangaroo named Hunka Hunka. Punkin' mistakes Hunka Hunka for a very fit Mushmouse and fails every time to beat him.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/12/w780.jpg",
-        "moviedb_id": 2219719
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jfdbnChwi4vSdV2ZHeaLEyCz2PC.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:13",
         "title": "Nowhere Bear",
+        "released": "1964-04-07",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1964-04-07T00:00:00.000Z",
         "overview": "Mushmouse gets chased by Punkin' to a sleeping bear who doesn't like to be disturbed. Mushmouse gets Punkin' repeatedly in a punch up with the bear, until he gets annoyed and keeps Punkin' tied up.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/13/w780.jpg",
-        "moviedb_id": 2219720
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zcuNGDfzZNgRtbZe31WZNos9qG2.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:14",
         "title": "Legend of Bat Mouseterson",
+        "released": "1964-04-14",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1964-04-14T00:00:00.000Z",
         "overview": "Mushmouse's cousin Bat Mouseterson arrives for a visit. Mouseterson hits Punkin' for every rude action he resorts to. When Mouseterson has to leave, Mushmouse has to fend for himself.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/14/w780.jpg",
-        "moviedb_id": 2219721
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q57ozRRbNRUDrpYMXeZGxyyjr3p.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:1:15",
         "title": "Super Drooper",
+        "released": "1964-04-21",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1964-04-21T00:00:00.000Z",
         "overview": "Mushmouse tries to contact Super Duper Duper Duper Duper Duper Cat (or Super Duper Duper Etcetera Cat) in hope he'll save him from Punkin'. Punkin' impersonates the superhero until the real one comes to Mushmouses' rescue, but has to leave for Hollywood.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/1/15/w780.jpg",
-        "moviedb_id": 2219722
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ugdJVzvBLLdPXjNxTLa1DgkL6AX.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:2:1",
         "title": "Pep Hep",
+        "released": "1965-09-11",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1965-09-11T00:00:00.000Z",
         "overview": "Mushmouse is about to give up his life of feuding, when a package containing Speedo pills arrives. Those give Mushmouse a great advantage over Punkin'. When Punkin' discovers them, he takes an overdose and becomes completely airborne. Note: This episode was eventually removed from circulation, as it showed drug abuse.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/2/1/w780.jpg",
-        "moviedb_id": 4577161
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aC1wbhZo3srns9UdjNdd5TczVyf.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:2:2",
         "title": "Shot at and Missed",
+        "released": "1965-09-18",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1965-09-18T00:00:00.000Z",
         "overview": "Unable to take more of Punkin's chases, Mushmouse heads off to town to apply for a job, involving Mouse-O-matics. Finding himself worse off without Mushmouse, Punkin' sets off to reclaim him.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/2/2/w780.jpg",
-        "moviedb_id": 4577163
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hL7AD0t0eEVbVGC8zXoITbiMrGT.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:2:3",
         "title": "The Mouse from S.O.M.P.",
+        "released": "1965-09-25",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1965-09-25T00:00:00.000Z",
         "overview": "Mushmouse orders a Mouse From S.O.M.P. Kit, so he can defend himself from Punkin'. Punkin' gets a similar kit to counter Mushmouse getting them evenly matched.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/2/3/w780.jpg",
-        "moviedb_id": 4577166
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6Y2S2kdrzIJy8PZmsUNTShPnrLg.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:2:4",
         "title": "Host of a Ghost",
+        "released": "1965-10-02",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1965-10-02T00:00:00.000Z",
         "overview": "After Mushmouse gets Punkin' knocked out in a feud, he tricks him into thinking he's become a ghost. Mushmouse proceeds to get Punkin' to spoil him, until Punkin' sees through his trick.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/2/4/w780.jpg",
-        "moviedb_id": 4577168
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yEHOtNUDeM8rkbQlSRgCXC9jgDA.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:2:5",
         "title": "Feudal Feud",
+        "released": "1966-01-01",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1966-01-01T00:00:00.000Z",
         "overview": "Punkin' Puss gets a knockout, dreaming of the Feudal Age with Saxon mice and their king Mushmouse. Punkin' is faced with Meany Mouse and eventually wakes up from this dream and resumes feuding with Mushmouse.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/2/5/w780.jpg",
-        "moviedb_id": 4577170
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zF1P5iYj0KvMKr7aWLDGObJtcO8.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:2:6",
         "title": "Heir Conditioning",
+        "released": "1966-01-08",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1966-01-08T00:00:00.000Z",
         "overview": "Mushmouse inherits from his late uncle £1000. Punkin' treats Mushmouse better in hope of getting a share. To their surprise the inheritance is one thousand pounds of cheese.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/2/6/w780.jpg",
-        "moviedb_id": 4577172
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ucGJH6zrwEUYoXCiGgRvwh3H43x.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:2:7",
         "title": "Hyde and Shriek",
+        "released": "1966-01-15",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1966-01-15T00:00:00.000Z",
         "overview": "Mushmouse mixes a potion similar to Dr. Jekyll's formula, which turns him into a monstrous mouse. When Punkin' tries it, he unleashes a mean doppelganger of himself.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/2/7/w780.jpg",
-        "moviedb_id": 4577175
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nZm8rl4zpH6Q8TObVJHBKjwuLFy.jpg",
+        "runtime": 7
       },
       {
         "id": "tt11429020:2:8",
         "title": "Misfortune Cookie",
+        "released": "1966-01-22",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1966-01-22T00:00:00.000Z",
         "overview": "According to Mushmouse's horoscope book, today is Punkin's unlucky day. Sure enough Punkin' encounters many misfortunes until the next day, which is Mushmouse's turn to face misfortune.",
-        "thumbnail": "https://episodes.metahub.space/tt11429020/2/8/w780.jpg",
-        "moviedb_id": 4577182
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bG2TlZE9Q0fiQzpQ0OnvjSHXijl.jpg",
+        "runtime": 7
       }
     ]
   }

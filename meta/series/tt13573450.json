@@ -18,215 +18,417 @@
     "imdb": "tt13573450",
     "tmdb_id": "123594",
     "tvdb_id": "401347",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2021-08-27",
+        "episode_count": 19,
+        "poster_path": "/1AdEAUTyrUEEwlr6I9EWjfznVNT.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2884959,
+        "name": "Friendship Couch",
+        "overview": "Living by himself may be more than lonely Arlo can handle — not to mention his neighbor Bertie, who could really use some time for herself.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 16,
+        "still_path": "/hy7g3coKhQVEoWKBFUAnYfnKVey.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2884960,
+        "name": "A Memory of Pizza",
+        "overview": "The mayor of New York City is coming to Seaside by the Seashore! Now it's up to Arlo and friends to make sure their new hometown doesn't get shut down.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 15,
+        "still_path": "/lCJMONkBdf6FJonvPkX1nc9iZP5.jpg",
+        "vote_average": 8.5
+      },
+      {
+        "id": 2884961,
+        "name": "Be the Turtle",
+        "overview": "Arlo gives Alia an important job. But the others aren't convinced that the easily distracted tiger can find her focus.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 15,
+        "still_path": "/y8F12kVI8kBulFoueMhzrJwOgOZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884962,
+        "name": "The Shedding",
+        "overview": "After Arlo sheds his skin, his friends mistake it for a ghost — and the embarrassed alligator boy tries to hide the truth from them.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 15,
+        "still_path": "/ssWm2cs9VeTQirR7NFvZ0r6U10x.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884963,
+        "name": "Community Garden",
+        "overview": "Bertie finds a quiet place to be by herself... until Arlo spreads the word and it becomes a community garden.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 15,
+        "still_path": "/wlX4VZ9qwHspoCXcBjATLP6y1gx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884964,
+        "name": "Blow Out",
+        "overview": "Feeling burned out from too much business, Furlecia asks Arlo to step into a new role as an assistant at the salon.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 15,
+        "still_path": "/i5vFue1lm1bH6nRsUrTewml5OUa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884965,
+        "name": "In the Blue with You",
+        "overview": "Arlo is feeling down when his dad doesn't seem excited to spend time together on their father-son fishing trip.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 15,
+        "still_path": "/3miYXnSztCldcO9tox6POeddLMS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884966,
+        "name": "Jeromio, Jeromio",
+        "overview": "When Jeromio runs off to the city, Arlo searches for a way to help his friend feel at home while he's away from the swamp.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 14,
+        "still_path": "/afvWuSd8v7rOIHzHVGAR3Mj3FR9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884967,
+        "name": "Make a Fish",
+        "overview": "After secretly granting Bertie's wish at a coin fountain, Marcellus sees the sudden influx of wish-makers as a business opportunity.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 15,
+        "still_path": "/w2pZ0vvwPIvE2Jk2ak478VRWqo5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884968,
+        "name": "Frogday the 13th",
+        "overview": "A vacation-bound Arlo asks Bertie to look after Jeromio, a chore that's far more challenging than Bertie expected.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 15,
+        "still_path": "/dlWXs7sMbhm8ZIUezNfy5dMawYl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884970,
+        "name": "Swamp Itch",
+        "overview": "After Arlo comes down with a bad case of swamp itch, Ansel decides to nurse his son back to health.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 15,
+        "still_path": "/idBL0ncY0fjNzTO6Wl6hb7ve1qD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884971,
+        "name": "Moody Tuesday",
+        "overview": "When her ice cream cone falls to the ground, Bertie's good mood quickly turns sour — enough to infect her normally happy friends.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 14,
+        "still_path": "/3aTIUa3Jy23Z2ESFXlj7C2ODnHl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884972,
+        "name": "Lily Lost and Found",
+        "overview": "A part-human, part-lobster named Lily who has a habit of taking things that aren't hers moves to town. Can Arlo help her change her ways?",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 15,
+        "still_path": "/1wnIRAXQ5SW35JzZ673SGsDVY8P.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884973,
+        "name": "Stay Cool",
+        "overview": "As a heatwave hits Seaside by the Seashore, Arlo's friends convince him to take his dad's yacht out for a refreshing ride.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 15,
+        "still_path": "/lijOc6uD7vdtMURslk4eSewFcp9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884974,
+        "name": "Tony Baloney",
+        "overview": "Worried his visiting parents will be disappointed that he isn’t a criminal, Tony gets the gang to go along with a lie designed to impress them.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 14,
+        "still_path": "/akiVoVZM8nkCFUKZE4KJkGR4qBh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884975,
+        "name": "Get Lost",
+        "overview": "Bertie searches for the inspiration she needs to finish a song for Seaside by the Seashore's upcoming un-condemning party.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 15,
+        "still_path": "/xxZi7W9kogJHyLjN3SS81RAqMQK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884976,
+        "name": "Goin' it Arlone",
+        "overview": "With everyone working hard to get Seaside by the Seashore looking spiffy, Arlo elects to go the extra mile and fix up the old Ferris Wheel.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 14,
+        "still_path": "/9YQsf8u2ytip4nUJmgjDmLHo0Ju.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884977,
+        "name": "Alro",
+        "overview": "Arlo and Bertie investigate the case of the missing package, not knowing that a much larger mystery is about to command their attention.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 15,
+        "still_path": "/zrfJIwsRISp3FAw6vFmC525GVLw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2884978,
+        "name": "The Uncondemning",
+        "overview": "Desperate to rescue Edmee, Arlo and his friends travel to the swamp, where they must battle a formidable foe known as the Bog Lady.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 25,
+        "still_path": "/gjgroOrDbs5bsLbXLXfDKj4QRNF.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt13573450:1:1",
         "title": "Friendship Couch",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-08-27T00:00:00.000Z",
         "overview": "Living by himself may be more than lonely Arlo can handle — not to mention his neighbor Bertie, who could really use some time for herself.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/1/w780.jpg",
-        "moviedb_id": 2884959
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hy7g3coKhQVEoWKBFUAnYfnKVey.jpg",
+        "runtime": 16
       },
       {
         "id": "tt13573450:1:2",
         "title": "A Memory of Pizza",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-08-27T00:00:01.000Z",
         "overview": "The mayor of New York City is coming to Seaside by the Seashore! Now it's up to Arlo and friends to make sure their new hometown doesn't get shut down.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/2/w780.jpg",
-        "moviedb_id": 2884960
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lCJMONkBdf6FJonvPkX1nc9iZP5.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:3",
         "title": "Be the Turtle",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2021-08-27T00:00:02.000Z",
         "overview": "Arlo gives Alia an important job. But the others aren't convinced that the easily distracted tiger can find her focus.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/3/w780.jpg",
-        "moviedb_id": 2884961
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y8F12kVI8kBulFoueMhzrJwOgOZ.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:4",
         "title": "The Shedding",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2021-08-27T00:00:03.000Z",
         "overview": "After Arlo sheds his skin, his friends mistake it for a ghost — and the embarrassed alligator boy tries to hide the truth from them.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/4/w780.jpg",
-        "moviedb_id": 2884962
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ssWm2cs9VeTQirR7NFvZ0r6U10x.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:5",
         "title": "Community Garden",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2021-08-27T00:00:04.000Z",
         "overview": "Bertie finds a quiet place to be by herself... until Arlo spreads the word and it becomes a community garden.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/5/w780.jpg",
-        "moviedb_id": 2884963
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wlX4VZ9qwHspoCXcBjATLP6y1gx.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:6",
         "title": "Blow Out",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2021-08-27T00:00:05.000Z",
         "overview": "Feeling burned out from too much business, Furlecia asks Arlo to step into a new role as an assistant at the salon.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/6/w780.jpg",
-        "moviedb_id": 2884964
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i5vFue1lm1bH6nRsUrTewml5OUa.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:7",
         "title": "In the Blue with You",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2021-08-27T00:00:06.000Z",
         "overview": "Arlo is feeling down when his dad doesn't seem excited to spend time together on their father-son fishing trip.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/7/w780.jpg",
-        "moviedb_id": 2884965
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3miYXnSztCldcO9tox6POeddLMS.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:8",
         "title": "Jeromio, Jeromio",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2021-08-27T00:00:07.000Z",
         "overview": "When Jeromio runs off to the city, Arlo searches for a way to help his friend feel at home while he's away from the swamp.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/8/w780.jpg",
-        "moviedb_id": 2884966
+        "thumbnail": "https://image.tmdb.org/t/p/w500/afvWuSd8v7rOIHzHVGAR3Mj3FR9.jpg",
+        "runtime": 14
       },
       {
         "id": "tt13573450:1:9",
         "title": "Make a Fish",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2021-08-27T00:00:08.000Z",
         "overview": "After secretly granting Bertie's wish at a coin fountain, Marcellus sees the sudden influx of wish-makers as a business opportunity.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/9/w780.jpg",
-        "moviedb_id": 2884967
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w2pZ0vvwPIvE2Jk2ak478VRWqo5.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:10",
         "title": "Frogday the 13th",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2021-08-27T00:00:09.000Z",
         "overview": "A vacation-bound Arlo asks Bertie to look after Jeromio, a chore that's far more challenging than Bertie expected.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/10/w780.jpg",
-        "moviedb_id": 2884968
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dlWXs7sMbhm8ZIUezNfy5dMawYl.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:11",
         "title": "Swamp Itch",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2021-08-27T00:00:10.000Z",
         "overview": "After Arlo comes down with a bad case of swamp itch, Ansel decides to nurse his son back to health.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/11/w780.jpg",
-        "moviedb_id": 2884970
+        "thumbnail": "https://image.tmdb.org/t/p/w500/idBL0ncY0fjNzTO6Wl6hb7ve1qD.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:12",
         "title": "Moody Tuesday",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2021-08-27T00:00:11.000Z",
         "overview": "When her ice cream cone falls to the ground, Bertie's good mood quickly turns sour — enough to infect her normally happy friends.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/12/w780.jpg",
-        "moviedb_id": 2884971
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3aTIUa3Jy23Z2ESFXlj7C2ODnHl.jpg",
+        "runtime": 14
       },
       {
         "id": "tt13573450:1:13",
         "title": "Lily Lost and Found",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2021-08-27T00:00:12.000Z",
         "overview": "A part-human, part-lobster named Lily who has a habit of taking things that aren't hers moves to town. Can Arlo help her change her ways?",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/13/w780.jpg",
-        "moviedb_id": 2884972
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1wnIRAXQ5SW35JzZ673SGsDVY8P.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:14",
         "title": "Stay Cool",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2021-08-27T00:00:13.000Z",
         "overview": "As a heatwave hits Seaside by the Seashore, Arlo's friends convince him to take his dad's yacht out for a refreshing ride.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/14/w780.jpg",
-        "moviedb_id": 2884973
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lijOc6uD7vdtMURslk4eSewFcp9.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:15",
         "title": "Tony Baloney",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2021-08-27T00:00:14.000Z",
         "overview": "Worried his visiting parents will be disappointed that he isn’t a criminal, Tony gets the gang to go along with a lie designed to impress them.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/15/w780.jpg",
-        "moviedb_id": 2884974
+        "thumbnail": "https://image.tmdb.org/t/p/w500/akiVoVZM8nkCFUKZE4KJkGR4qBh.jpg",
+        "runtime": 14
       },
       {
         "id": "tt13573450:1:16",
         "title": "Get Lost",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2021-08-27T00:00:15.000Z",
         "overview": "Bertie searches for the inspiration she needs to finish a song for Seaside by the Seashore's upcoming un-condemning party.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/16/w780.jpg",
-        "moviedb_id": 2884975
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xxZi7W9kogJHyLjN3SS81RAqMQK.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:17",
         "title": "Goin' it Arlone",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2021-08-27T00:00:16.000Z",
         "overview": "With everyone working hard to get Seaside by the Seashore looking spiffy, Arlo elects to go the extra mile and fix up the old Ferris Wheel.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/17/w780.jpg",
-        "moviedb_id": 2884976
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9YQsf8u2ytip4nUJmgjDmLHo0Ju.jpg",
+        "runtime": 14
       },
       {
         "id": "tt13573450:1:18",
         "title": "Alro",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2021-08-27T00:00:17.000Z",
         "overview": "Arlo and Bertie investigate the case of the missing package, not knowing that a much larger mystery is about to command their attention.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/18/w780.jpg",
-        "moviedb_id": 2884977
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zrfJIwsRISp3FAw6vFmC525GVLw.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13573450:1:19",
         "title": "The Uncondemning",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2021-08-27T00:00:18.000Z",
         "overview": "Desperate to rescue Edmee, Arlo and his friends travel to the swamp, where they must battle a formidable foe known as the Bog Lady.",
-        "thumbnail": "https://episodes.metahub.space/tt13573450/1/19/w780.jpg",
-        "moviedb_id": 2884978
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gjgroOrDbs5bsLbXLXfDKj4QRNF.jpg",
+        "runtime": 25
       }
     ]
   }

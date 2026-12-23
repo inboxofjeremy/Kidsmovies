@@ -17,72 +17,144 @@
     "imdb": "tt11715250",
     "tmdb_id": "104987",
     "tvdb_id": "384123",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Darwin's Yearbook",
+        "overview": "",
+        "air_date": "2019-12-02",
+        "episode_count": 6,
+        "poster_path": "/1qfIq30THrdW46Bo2XoumJyyapc.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2312897,
+        "name": "Banana Joe",
+        "overview": "When Principal Brown sets Darwin the task of making the school yearbook, Darwin starts by asking class clown Banana Joe for a simple selfie to put on the cover. But with Banana Joe, things are never that simple. Featuring hilarious clips from the first six seasons of 'The Amazing World of Gumball'.",
+        "air_date": "2019-12-02",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": "/yw4DSKGatqODWvjqEcq3LfBLyIr.jpg",
+        "vote_average": 6
+      },
+      {
+        "id": 2312899,
+        "name": "Clayton",
+        "overview": "Darwin needs to find a photo of Clayton to put on the cover of the school yearbook – but he makes the mistake of seeking help from Tobias, who has his eye on the cover spot himself!",
+        "air_date": "2019-12-02",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": "/1pu4BIRT3uvUGPjRAr4r52gjWL3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2312901,
+        "name": "Carrie",
+        "overview": "Darwin sets out to find a photo of Carrie for the cover of the school yearbook – but they end up reminiscing about all their past spooky shenanigans.",
+        "air_date": "2019-12-03",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": "/xVxFc5ALnDkarqLzELApqOj0z9B.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2312902,
+        "name": "Alan",
+        "overview": "Darwin wants to put Alan on the cover of the school yearbook – but Alan’s apparent modesty gets in the way.",
+        "air_date": "2019-12-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": "/o3UcptyLihi6aguQOAI8UCmtKNq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2312903,
+        "name": "Sarah",
+        "overview": "Darwin asks Sarah for a photo to put on the cover of the school yearbook. But when Sarah tries to help, things get a little sticky.",
+        "air_date": "2019-12-05",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": "/iILNRPWTeku6A0sw4DP94URkRA6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2312904,
+        "name": "Teachers",
+        "overview": "When Darwin asks his friends which teacher deserves to be on the yearbook cover, they struggle to find a single worthy candidate!",
+        "air_date": "2019-12-06",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": "/bekC4g3oi6ZkTq2Hzzsq5A9jYao.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt11715250:1:1",
         "title": "Banana Joe",
+        "released": "2019-12-02",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2019-12-02T00:00:00.000Z",
         "overview": "When Principal Brown sets Darwin the task of making the school yearbook, Darwin starts by asking class clown Banana Joe for a simple selfie to put on the cover. But with Banana Joe, things are never that simple. Featuring hilarious clips from the first six seasons of 'The Amazing World of Gumball'.",
-        "thumbnail": "https://episodes.metahub.space/tt11715250/1/1/w780.jpg",
-        "moviedb_id": 2312897
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yw4DSKGatqODWvjqEcq3LfBLyIr.jpg",
+        "runtime": 12
       },
       {
         "id": "tt11715250:1:2",
         "title": "Clayton",
+        "released": "2019-12-02",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2019-12-02T00:00:01.000Z",
         "overview": "Darwin needs to find a photo of Clayton to put on the cover of the school yearbook – but he makes the mistake of seeking help from Tobias, who has his eye on the cover spot himself!",
-        "thumbnail": "https://episodes.metahub.space/tt11715250/1/2/w780.jpg",
-        "moviedb_id": 2312899
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1pu4BIRT3uvUGPjRAr4r52gjWL3.jpg",
+        "runtime": 12
       },
       {
         "id": "tt11715250:1:3",
         "title": "Carrie",
+        "released": "2019-12-03",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2019-12-03T00:00:00.000Z",
         "overview": "Darwin sets out to find a photo of Carrie for the cover of the school yearbook – but they end up reminiscing about all their past spooky shenanigans.",
-        "thumbnail": "https://episodes.metahub.space/tt11715250/1/3/w780.jpg",
-        "moviedb_id": 2312901
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xVxFc5ALnDkarqLzELApqOj0z9B.jpg",
+        "runtime": 12
       },
       {
         "id": "tt11715250:1:4",
         "title": "Alan",
+        "released": "2019-12-04",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2019-12-04T00:00:00.000Z",
         "overview": "Darwin wants to put Alan on the cover of the school yearbook – but Alan’s apparent modesty gets in the way.",
-        "thumbnail": "https://episodes.metahub.space/tt11715250/1/4/w780.jpg",
-        "moviedb_id": 2312902
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o3UcptyLihi6aguQOAI8UCmtKNq.jpg",
+        "runtime": 12
       },
       {
         "id": "tt11715250:1:5",
         "title": "Sarah",
+        "released": "2019-12-05",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2019-12-05T00:00:00.000Z",
         "overview": "Darwin asks Sarah for a photo to put on the cover of the school yearbook. But when Sarah tries to help, things get a little sticky.",
-        "thumbnail": "https://episodes.metahub.space/tt11715250/1/5/w780.jpg",
-        "moviedb_id": 2312903
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iILNRPWTeku6A0sw4DP94URkRA6.jpg",
+        "runtime": 12
       },
       {
         "id": "tt11715250:1:6",
         "title": "Teachers",
+        "released": "2019-12-06",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2019-12-06T00:00:00.000Z",
         "overview": "When Darwin asks his friends which teacher deserves to be on the yearbook cover, they struggle to find a single worthy candidate!",
-        "thumbnail": "https://episodes.metahub.space/tt11715250/1/6/w780.jpg",
-        "moviedb_id": 2312904
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bekC4g3oi6ZkTq2Hzzsq5A9jYao.jpg",
+        "runtime": 12
       }
     ]
   }

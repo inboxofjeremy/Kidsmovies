@@ -16,292 +16,572 @@
     "imdb": "tt33999695",
     "tmdb_id": "274382",
     "tvdb_id": "455524",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2024-12-12",
+        "episode_count": 13,
+        "poster_path": "/mrur9Zn6PM5f4hd97CgNO8Gzako.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Season 2 sees the return of the heroic trio as these classroom pets live in a kindergarten in New York City and travel all around the globe in their amazing \"Jetcar\" to rescue animals in musical, mini-opera-themed adventures. When the going gets tough, Izzy, Tate and Zuri always remember to combine their talents and abilities and work together to save the day — because together, there's nothing they can't do!",
+        "air_date": "2026-03-19",
+        "episode_count": 13,
+        "poster_path": "/pOFsZqvekR6rHrHi7IaiIyxzMvp.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5678241,
+        "name": "Save the Porcupine! / Save the Runaway Egg!",
+        "overview": "A porcupine gets stuck in a tight spot, and a mama chicken's precious egg rolls away.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/cFU3rQBD4m4y1RJl6lyHOFE79nx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774632,
+        "name": "Save the Mountain Lion! / Save the Baby Chick!",
+        "overview": "A mountain lion aims a little too high for his size, and a hungry chick struggles to be seen and heard.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/6zEmmRWzcAIVOC4tDcJnNtEJ5Vm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774633,
+        "name": "Save the Woodpecker! / Save the Salmon!",
+        "overview": "A woodpecker can't shake free from a tree, and a young salmon needs some uplifting words to make it upstream.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/tqydM9MqGAmxYTlrmFlKRB3a0vd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774634,
+        "name": "Save the Hedgehog! / Save the Hippo!",
+        "overview": "A hedgehog becomes a \"wedged-hog,\" and a hippo's cooldown turns into a muddy mess.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/joftAHRGI7DnE1SJCy3NE5qJPzy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774635,
+        "name": "Help the Peacock! / Save the Woolly Mammoth!",
+        "overview": "A peacock questions his dancing abilities, and a woolly mammoth gets trapped on a chunk of ice.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/yStZM9SJMWc2yHJiFJJryPd0KHi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774636,
+        "name": "Save Tate? / Save the Song Birds!",
+        "overview": "A search for a souvenir lands Tate inside a sidewalk grate, and two song birds need to find their rhythm.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/i08yBpG2KS0rOttsmHtqRKZk3yB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774637,
+        "name": "Help the Bear Cub! / Save the Sad Sumi-e Frog!",
+        "overview": "A bear cub would rather play all day than go to bed, and a painted frog could use some cheering up.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/3wBrE0ZdgbUPaGAxMCZpivr3M2c.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774638,
+        "name": "Save the Roly Poly! / Save Jack (and the Giant, Too)!",
+        "overview": "A lonely pill bug looks for a pal, and Jack goes on the run from a much (much) bigger kid.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": "/lP1J5jQmvm4hKOoG0IxpoXWlIS2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774639,
+        "name": "Save the Elephant! / Help the Little Hawk!",
+        "overview": "A thirsty elephant who's blind needs to find the watering hole, and a young hawk tries tackling an impressive move.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": "/1uCq7EMvEiEriYGPFZPsWh4VBKV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774640,
+        "name": "Save the Screaming Goat! / Help the Wild Culpeo!",
+        "overview": "A dwarf goat has a serious case of the yelps, and an energetic fox is eager to play with a delicate butterfly.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": "/w8IOfZYk96fAG7boPcJSiprsrDE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774641,
+        "name": "Save the Chinchilla! / Help the Golden Spider?",
+        "overview": "A chinchilla needs rescuing from a tricky spot, and a spider wants to spin a web that'll wow.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": "/5NcklK54F6vHCTDKBjKEv5jAJF2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774642,
+        "name": "Help the Caribbean Crab! / Save the Bighorn Sheep!",
+        "overview": "A crab's colorful castle risks getting washed away, and two sibling sheep fight over who goes first.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": "/mR4sJeNAFJvYlaSpIqM3kc7MX6n.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5774643,
+        "name": "Help the Red Squirrel! / Help the Dung Beetle!",
+        "overview": "A squirrel loses track of a buried treat, and a beetle battles a blowfly over a ball of dung.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": "/gJEIZBPKiFDDukIUHlFG2w624JD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6978605,
+        "name": "Help the Theater Mouse! / Save the Origami Bunny!",
+        "overview": "A mouse learns there are no small parts in the play—even for small critters—and the trio constructs an origami boat for a paper bunny.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": "/qU6zY3cXawS5cqJ3t3KLZIOlfXI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062342,
+        "name": "Help Pizza Kitty! / Save the Tropical Fishie!",
+        "overview": "The team learns that the perfect pizza is the one made with friends, and a little fish needs help getting to school on time.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": "/9Nv2oIjXEfvVHs32utVymMyckH1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062343,
+        "name": "Save the Sleeping Cutie! / Help the Dress-Up Bear!",
+        "overview": "The Wonder Pets must get a koala to bed before he sleepwalks into trouble, and the gang comes together to help a bear find the perfect outfit.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": "/yOWSgBNyoYJlnik7Rj4JDFn1DhH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062344,
+        "name": "Help the Wallabies! / Help the Slimy Slug!",
+        "overview": "A baby kangaroo would rather stay in mama's pouch than venture outside, and a slimy slug seeks a game he can play with his friends.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": "/f0eD0PpLglESBCifHHaaK4hGr0G.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062345,
+        "name": "Here Comes Cousin Luca! / Help the Emperor Penguin... Fly!",
+        "overview": "The trio becomes a quartet for the day when Zuri's cousin pays a visit, and an emperor penguin tries to conquer flying.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": "/xfnBUSrK28vZGdcq7Kucy2QAL9B.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062346,
+        "name": "Help the Blue Whale! / Help the Baby Meerkat!",
+        "overview": "A blue whale deals with some bubble trouble, and the pets search the savanna to reunite a meerkat with his mom.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": "/kOjIarikvg9PDFTwqVw48XX1l5Z.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062347,
+        "name": "Save the Fennec Fox! / Save the Giant Tortoise!",
+        "overview": "A fennec fox is flustered by a noisy road, and the trio aids a tortoise whose world got flipped upside down—literally!",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 25,
+        "still_path": "/aD1dPAzSvcz7timaa8268zkc3s1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062348,
+        "name": "Save the Coral! / Help the Queen Bee!",
+        "overview": "It's all paws to the rescue when a coral reef is covered in garbage, and a newly crowned queen bee gives the team a buzz for some honey help.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 25,
+        "still_path": "/2NI6AUDmqHlr3wNmRjN3T9BpL3S.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062349,
+        "name": "A Day at the Beach! / Save the Savanna Friends!",
+        "overview": "The pets need help when a beach day goes awry, and a baby hippo faces a tough goodbye when her friend moves away.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 25,
+        "still_path": "/2hgdrOiwUXPzb5Jqx6UBV9kuth5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062350,
+        "name": "Help the Red Panda! / Help the Songbirds... Write a Song!",
+        "overview": "Friends come together when a red panda's paper lantern rips, and songbirds look to the trio for musical inspiration.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 25,
+        "still_path": "/9lkZI2qJzVZ9sg5xHb1ysLTYWDJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062351,
+        "name": "Help the Dancing Fishies! / Save the Red Balloon!",
+        "overview": "The Wonder Pets bring harmony to an underwater dance battle, and a runaway balloon races through the city.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 25,
+        "still_path": "/3GFsGMINURl96YU2cxhjTHgwar2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062352,
+        "name": "Save the Scarecrow!",
+        "overview": "When a scarecrow isn't scary enough to fend off pumpkin-eating crows, the Wonder Pets have to save Halloween.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": "/pbw0eF5mlG2bc42mWThXXTfGJb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7062353,
+        "name": "Help the Holiday Hamster! / Save the Snowman!",
+        "overview": "A hamster is too excited to sleep on Christmas Eve, and the trio smells trouble when a snowman's carrot nose goes missing.",
+        "air_date": "2026-03-19",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 25,
+        "still_path": "/b7M73Ygweuu5OaGURhLAls3ZnX8.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt33999695:1:1",
         "title": "Save the Porcupine! / Save the Runaway Egg!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2024-12-12T00:00:00.000Z",
         "overview": "A porcupine gets stuck in a tight spot, and a mama chicken's precious egg rolls away.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/1/w780.jpg",
-        "moviedb_id": 5678241
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cFU3rQBD4m4y1RJl6lyHOFE79nx.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:2",
         "title": "Save the Mountain Lion! / Save the Baby Chick!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-12-12T00:00:01.000Z",
         "overview": "A mountain lion aims a little too high for his size, and a hungry chick struggles to be seen and heard.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/2/w780.jpg",
-        "moviedb_id": 5774632
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6zEmmRWzcAIVOC4tDcJnNtEJ5Vm.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:3",
         "title": "Save the Woodpecker! / Save the Salmon!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-12-12T00:00:02.000Z",
         "overview": "A woodpecker can't shake free from a tree, and a young salmon needs some uplifting words to make it upstream.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/3/w780.jpg",
-        "moviedb_id": 5774633
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tqydM9MqGAmxYTlrmFlKRB3a0vd.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:4",
         "title": "Save the Hedgehog! / Save the Hippo!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2024-12-12T00:00:03.000Z",
         "overview": "A hedgehog becomes a \"wedged-hog,\" and a hippo's cooldown turns into a muddy mess.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/4/w780.jpg",
-        "moviedb_id": 5774634
+        "thumbnail": "https://image.tmdb.org/t/p/w500/joftAHRGI7DnE1SJCy3NE5qJPzy.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:5",
         "title": "Help the Peacock! / Save the Woolly Mammoth!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2024-12-12T00:00:04.000Z",
         "overview": "A peacock questions his dancing abilities, and a woolly mammoth gets trapped on a chunk of ice.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/5/w780.jpg",
-        "moviedb_id": 5774635
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yStZM9SJMWc2yHJiFJJryPd0KHi.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:6",
         "title": "Save Tate? / Save the Song Birds!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2024-12-12T00:00:05.000Z",
         "overview": "A search for a souvenir lands Tate inside a sidewalk grate, and two song birds need to find their rhythm.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/6/w780.jpg",
-        "moviedb_id": 5774636
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i08yBpG2KS0rOttsmHtqRKZk3yB.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:7",
         "title": "Help the Bear Cub! / Save the Sad Sumi-e Frog!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2024-12-12T00:00:06.000Z",
         "overview": "A bear cub would rather play all day than go to bed, and a painted frog could use some cheering up.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/7/w780.jpg",
-        "moviedb_id": 5774637
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3wBrE0ZdgbUPaGAxMCZpivr3M2c.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:8",
         "title": "Save the Roly Poly! / Save Jack (and the Giant, Too)!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2024-12-12T00:00:07.000Z",
         "overview": "A lonely pill bug looks for a pal, and Jack goes on the run from a much (much) bigger kid.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/8/w780.jpg",
-        "moviedb_id": 5774638
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lP1J5jQmvm4hKOoG0IxpoXWlIS2.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:9",
         "title": "Save the Elephant! / Help the Little Hawk!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2024-12-12T00:00:08.000Z",
         "overview": "A thirsty elephant who's blind needs to find the watering hole, and a young hawk tries tackling an impressive move.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/9/w780.jpg",
-        "moviedb_id": 5774639
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1uCq7EMvEiEriYGPFZPsWh4VBKV.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:10",
         "title": "Save the Screaming Goat! / Help the Wild Culpeo!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2024-12-12T00:00:09.000Z",
         "overview": "A dwarf goat has a serious case of the yelps, and an energetic fox is eager to play with a delicate butterfly.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/10/w780.jpg",
-        "moviedb_id": 5774640
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w8IOfZYk96fAG7boPcJSiprsrDE.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:11",
         "title": "Save the Chinchilla! / Help the Golden Spider?",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2024-12-12T00:00:10.000Z",
         "overview": "A chinchilla needs rescuing from a tricky spot, and a spider wants to spin a web that'll wow.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/11/w780.jpg",
-        "moviedb_id": 5774641
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5NcklK54F6vHCTDKBjKEv5jAJF2.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:12",
         "title": "Help the Caribbean Crab! / Save the Bighorn Sheep!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2024-12-12T00:00:11.000Z",
         "overview": "A crab's colorful castle risks getting washed away, and two sibling sheep fight over who goes first.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/12/w780.jpg",
-        "moviedb_id": 5774642
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mR4sJeNAFJvYlaSpIqM3kc7MX6n.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:1:13",
         "title": "Help the Red Squirrel! / Help the Dung Beetle!",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2024-12-12T00:00:12.000Z",
         "overview": "A squirrel loses track of a buried treat, and a beetle battles a blowfly over a ball of dung.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/1/13/w780.jpg",
-        "moviedb_id": 5774643
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gJEIZBPKiFDDukIUHlFG2w624JD.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:2:1",
         "title": "Help the Theater Mouse! / Save the Origami Bunny!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2026-03-19T00:00:00.000Z",
         "overview": "A mouse learns there are no small parts in the play—even for small critters—and the trio constructs an origami boat for a paper bunny.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/1/w780.jpg",
-        "moviedb_id": 6978605
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qU6zY3cXawS5cqJ3t3KLZIOlfXI.jpg",
+        "runtime": 25
       },
       {
         "id": "tt33999695:2:2",
         "title": "Help Pizza Kitty! / Save the Tropical Fishie!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2026-03-19T00:00:01.000Z",
         "overview": "The team learns that the perfect pizza is the one made with friends, and a little fish needs help getting to school on time.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/2/w780.jpg",
-        "moviedb_id": 7062342
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9Nv2oIjXEfvVHs32utVymMyckH1.jpg",
+        "runtime": 25
       },
       {
         "id": "tt33999695:2:3",
         "title": "Save the Sleeping Cutie! / Help the Dress-Up Bear!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2026-03-19T00:00:02.000Z",
         "overview": "The Wonder Pets must get a koala to bed before he sleepwalks into trouble, and the gang comes together to help a bear find the perfect outfit.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/3/w780.jpg",
-        "moviedb_id": 7062343
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yOWSgBNyoYJlnik7Rj4JDFn1DhH.jpg",
+        "runtime": 25
       },
       {
         "id": "tt33999695:2:4",
         "title": "Help the Wallabies! / Help the Slimy Slug!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2026-03-19T00:00:03.000Z",
         "overview": "A baby kangaroo would rather stay in mama's pouch than venture outside, and a slimy slug seeks a game he can play with his friends.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/4/w780.jpg",
-        "moviedb_id": 7062344
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f0eD0PpLglESBCifHHaaK4hGr0G.jpg",
+        "runtime": 25
       },
       {
         "id": "tt33999695:2:5",
         "title": "Here Comes Cousin Luca! / Help the Emperor Penguin... Fly!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2026-03-19T00:00:04.000Z",
         "overview": "The trio becomes a quartet for the day when Zuri's cousin pays a visit, and an emperor penguin tries to conquer flying.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/5/w780.jpg",
-        "moviedb_id": 7062345
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xfnBUSrK28vZGdcq7Kucy2QAL9B.jpg",
+        "runtime": 25
       },
       {
         "id": "tt33999695:2:6",
         "title": "Help the Blue Whale! / Help the Baby Meerkat!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2026-03-19T00:00:05.000Z",
         "overview": "A blue whale deals with some bubble trouble, and the pets search the savanna to reunite a meerkat with his mom.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/6/w780.jpg",
-        "moviedb_id": 7062346
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kOjIarikvg9PDFTwqVw48XX1l5Z.jpg",
+        "runtime": 25
       },
       {
         "id": "tt33999695:2:7",
         "title": "Save the Fennec Fox! / Save the Giant Tortoise!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2026-03-19T00:00:06.000Z",
         "overview": "A fennec fox is flustered by a noisy road, and the trio aids a tortoise whose world got flipped upside down—literally!",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/7/w780.jpg",
-        "moviedb_id": 7062347
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aD1dPAzSvcz7timaa8268zkc3s1.jpg",
+        "runtime": 25
       },
       {
         "id": "tt33999695:2:8",
         "title": "Save the Coral! / Help the Queen Bee!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2026-03-19T00:00:07.000Z",
         "overview": "It's all paws to the rescue when a coral reef is covered in garbage, and a newly crowned queen bee gives the team a buzz for some honey help.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/8/w780.jpg",
-        "moviedb_id": 7062348
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2NI6AUDmqHlr3wNmRjN3T9BpL3S.jpg",
+        "runtime": 25
       },
       {
         "id": "tt33999695:2:9",
         "title": "A Day at the Beach! / Save the Savanna Friends!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2026-03-19T00:00:08.000Z",
         "overview": "The pets need help when a beach day goes awry, and a baby hippo faces a tough goodbye when her friend moves away.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/9/w780.jpg",
-        "moviedb_id": 7062349
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2hgdrOiwUXPzb5Jqx6UBV9kuth5.jpg",
+        "runtime": 25
       },
       {
         "id": "tt33999695:2:10",
         "title": "Help the Red Panda! / Help the Songbirds... Write a Song!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2026-03-19T00:00:09.000Z",
         "overview": "Friends come together when a red panda's paper lantern rips, and songbirds look to the trio for musical inspiration.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/10/w780.jpg",
-        "moviedb_id": 7062350
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9lkZI2qJzVZ9sg5xHb1ysLTYWDJ.jpg",
+        "runtime": 25
       },
       {
         "id": "tt33999695:2:11",
         "title": "Help the Dancing Fishies! / Save the Red Balloon!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2026-03-19T00:00:10.000Z",
         "overview": "The Wonder Pets bring harmony to an underwater dance battle, and a runaway balloon races through the city.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/11/w780.jpg",
-        "moviedb_id": 7062351
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3GFsGMINURl96YU2cxhjTHgwar2.jpg",
+        "runtime": 25
       },
       {
         "id": "tt33999695:2:12",
         "title": "Save the Scarecrow!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2026-03-19T00:00:11.000Z",
         "overview": "When a scarecrow isn't scary enough to fend off pumpkin-eating crows, the Wonder Pets have to save Halloween.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/12/w780.jpg",
-        "moviedb_id": 7062352
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pbw0eF5mlG2bc42mWThXXTfGJb.jpg",
+        "runtime": 24
       },
       {
         "id": "tt33999695:2:13",
         "title": "Help the Holiday Hamster! / Save the Snowman!",
+        "released": "2026-03-19",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2026-03-19T00:00:12.000Z",
         "overview": "A hamster is too excited to sleep on Christmas Eve, and the trio smells trouble when a snowman's carrot nose goes missing.",
-        "thumbnail": "https://episodes.metahub.space/tt33999695/2/13/w780.jpg",
-        "moviedb_id": 7062353
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b7M73Ygweuu5OaGURhLAls3ZnX8.jpg",
+        "runtime": 25
       }
     ]
   }

@@ -16,292 +16,546 @@
     "imdb": "tt15338196",
     "tmdb_id": "135362",
     "tvdb_id": "410975",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "Get stuck into the funniest art show around. Whether it's creative solutions for smelly feet or ideas on puppet building, Bec Hill brings her top tips for crafty first aid.",
+        "air_date": "2021-09-06",
+        "episode_count": 13,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Get stuck into the funniest art show around. Whether it's creative solutions for smelly feet or ideas on puppet building, Bec Hill brings her top tips for crafty first aid.",
+        "air_date": "2022-10-31",
+        "episode_count": 13,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3253143,
+        "name": "Lost and Found",
+        "overview": "Bec spends the day going through the Takeaway's lost property box.",
+        "air_date": "2021-09-06",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3253145,
+        "name": "Wacky Records",
+        "overview": "Bec aims to get the Takeaway into the Big Book of Wacky Records.",
+        "air_date": "2021-09-07",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3253146,
+        "name": "Employee of the Month",
+        "overview": "Bec wants to prove that she is Employee of the Month.",
+        "air_date": "2021-09-08",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3253147,
+        "name": "Going Viral",
+        "overview": "Bec wants to help Makeaway Takeaway go viral on the Internet.",
+        "air_date": "2021-09-09",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3253148,
+        "name": "Mystery",
+        "overview": "Bec tries to solve the mystery of her missing last doughnut.",
+        "air_date": "2021-09-10",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3253149,
+        "name": "Sports Day",
+        "overview": "Bec decides to have her very own sports day at the Takeaway.",
+        "air_date": "2021-09-13",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3253150,
+        "name": "Spiders",
+        "overview": "Bec gets surprising help with a bug problem in the Takeaway.",
+        "air_date": "2021-09-14",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3253151,
+        "name": "The Box",
+        "overview": "The Takeaway is in chaos and Bec needs help with paperwork.",
+        "air_date": "2021-09-15",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3253152,
+        "name": "Grandma",
+        "overview": "Bec is expecting a very special visitor - her Grandma!",
+        "air_date": "2021-09-16",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3253153,
+        "name": "Baking",
+        "overview": "Perfect Penny prompts Bec to enter a baking competition.",
+        "air_date": "2021-09-17",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3253154,
+        "name": "Holiday",
+        "overview": "Bec brings her holiday to the Takeaway.",
+        "air_date": "2021-09-20",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3253155,
+        "name": "Concert",
+        "overview": "Bec is really excited about going to see her favourite band.",
+        "air_date": "2021-09-21",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864236,
+        "name": "Christmas",
+        "overview": "Bec has been drafted in to help Santa out at Christmas.",
+        "air_date": "2021-12-13",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864217,
+        "name": "The Advert",
+        "overview": "Bec is filming an advert to promote the Takeaway.",
+        "air_date": "2022-10-31",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864218,
+        "name": "Prankski",
+        "overview": "Bec is getting tricked by Prankski, a joker of the art world.",
+        "air_date": "2022-11-01",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864219,
+        "name": "The Invite",
+        "overview": "Bec gets invited to a fancy party and does 'fancy' training.",
+        "air_date": "2022-11-02",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864220,
+        "name": "Artvengers",
+        "overview": "Bec tries to find out if she has superpowers.",
+        "air_date": "2022-11-03",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864221,
+        "name": "Family Tree",
+        "overview": "Bec can't believe who she's related to in her Family Tree.",
+        "air_date": "2022-11-04",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864222,
+        "name": "Unbe-Leaf-Able",
+        "overview": "Bec feeds her pot plant 'paintbrush water' by mistake.",
+        "air_date": "2022-11-07",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864223,
+        "name": "The Snoozefest",
+        "overview": "Bec is tired on her shift and is trying to stay awake.",
+        "air_date": "2022-11-08",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864224,
+        "name": "Bec Bot",
+        "overview": "Bec has bought a Bec Bot, but it's not working as she hoped.",
+        "air_date": "2022-11-09",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864225,
+        "name": "New Pants",
+        "overview": "Bec gets a package from her Aunty that brings her bad luck.",
+        "air_date": "2022-11-10",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864226,
+        "name": "Makeaway Dateaway",
+        "overview": "Bec has a date and spends time getting ready to impress them.",
+        "air_date": "2022-11-11",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864227,
+        "name": "Come Here Chameleon",
+        "overview": "Bec has been asked by her neighbour to look after a pet.",
+        "air_date": "2022-11-14",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864228,
+        "name": "Secret Squeaker",
+        "overview": "Bec tries to work out what is squeaking in the Takeaway.",
+        "air_date": "2022-11-15",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5864229,
+        "name": "Things That Go Bump",
+        "overview": "Bec is convinced that a ghost is haunting the Takeaway.",
+        "air_date": "2022-11-16",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt15338196:1:1",
         "title": "Lost and Found",
+        "released": "2021-09-06",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-09-06T00:00:00.000Z",
         "overview": "Bec spends the day going through the Takeaway's lost property box.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/1/w780.jpg",
-        "moviedb_id": 3253143
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:2",
         "title": "Wacky Records",
+        "released": "2021-09-07",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-09-07T00:00:00.000Z",
         "overview": "Bec aims to get the Takeaway into the Big Book of Wacky Records.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/2/w780.jpg",
-        "moviedb_id": 3253145
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:3",
         "title": "Employee of the Month",
+        "released": "2021-09-08",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2021-09-08T00:00:00.000Z",
         "overview": "Bec wants to prove that she is Employee of the Month.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/3/w780.jpg",
-        "moviedb_id": 3253146
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:4",
         "title": "Going Viral",
+        "released": "2021-09-09",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2021-09-09T00:00:00.000Z",
         "overview": "Bec wants to help Makeaway Takeaway go viral on the Internet.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/4/w780.jpg",
-        "moviedb_id": 3253147
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:5",
         "title": "Mystery",
+        "released": "2021-09-10",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2021-09-10T00:00:00.000Z",
         "overview": "Bec tries to solve the mystery of her missing last doughnut.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/5/w780.jpg",
-        "moviedb_id": 3253148
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:6",
         "title": "Sports Day",
+        "released": "2021-09-13",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2021-09-13T00:00:00.000Z",
         "overview": "Bec decides to have her very own sports day at the Takeaway.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/6/w780.jpg",
-        "moviedb_id": 3253149
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:7",
         "title": "Spiders",
+        "released": "2021-09-14",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2021-09-14T00:00:00.000Z",
         "overview": "Bec gets surprising help with a bug problem in the Takeaway.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/7/w780.jpg",
-        "moviedb_id": 3253150
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:8",
         "title": "The Box",
+        "released": "2021-09-15",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2021-09-15T00:00:00.000Z",
         "overview": "The Takeaway is in chaos and Bec needs help with paperwork.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/8/w780.jpg",
-        "moviedb_id": 3253151
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:9",
         "title": "Grandma",
+        "released": "2021-09-16",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2021-09-16T00:00:00.000Z",
         "overview": "Bec is expecting a very special visitor - her Grandma!",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/9/w780.jpg",
-        "moviedb_id": 3253152
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:10",
         "title": "Baking",
+        "released": "2021-09-17",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2021-09-17T00:00:00.000Z",
         "overview": "Perfect Penny prompts Bec to enter a baking competition.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/10/w780.jpg",
-        "moviedb_id": 3253153
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:11",
         "title": "Holiday",
+        "released": "2021-09-20",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2021-09-20T00:00:00.000Z",
         "overview": "Bec brings her holiday to the Takeaway.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/11/w780.jpg",
-        "moviedb_id": 3253154
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:12",
         "title": "Concert",
+        "released": "2021-09-21",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2021-09-21T00:00:00.000Z",
         "overview": "Bec is really excited about going to see her favourite band.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/12/w780.jpg",
-        "moviedb_id": 3253155
+        "runtime": 24
       },
       {
         "id": "tt15338196:1:13",
         "title": "Christmas",
+        "released": "2021-12-13",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2021-12-13T00:00:00.000Z",
         "overview": "Bec has been drafted in to help Santa out at Christmas.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/1/13/w780.jpg",
-        "moviedb_id": 5864236
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:1",
         "title": "The Advert",
+        "released": "2022-10-31",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-10-31T00:00:00.000Z",
         "overview": "Bec is filming an advert to promote the Takeaway.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/1/w780.jpg",
-        "moviedb_id": 5864217
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:2",
         "title": "Prankski",
+        "released": "2022-11-01",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-11-01T00:00:00.000Z",
         "overview": "Bec is getting tricked by Prankski, a joker of the art world.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/2/w780.jpg",
-        "moviedb_id": 5864218
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:3",
         "title": "The Invite",
+        "released": "2022-11-02",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-11-02T00:00:00.000Z",
         "overview": "Bec gets invited to a fancy party and does 'fancy' training.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/3/w780.jpg",
-        "moviedb_id": 5864219
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:4",
         "title": "Artvengers",
+        "released": "2022-11-03",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-11-03T00:00:00.000Z",
         "overview": "Bec tries to find out if she has superpowers.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/4/w780.jpg",
-        "moviedb_id": 5864220
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:5",
         "title": "Family Tree",
+        "released": "2022-11-04",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-11-04T00:00:00.000Z",
         "overview": "Bec can't believe who she's related to in her Family Tree.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/5/w780.jpg",
-        "moviedb_id": 5864221
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:6",
         "title": "Unbe-Leaf-Able",
+        "released": "2022-11-07",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-11-07T00:00:00.000Z",
         "overview": "Bec feeds her pot plant 'paintbrush water' by mistake.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/6/w780.jpg",
-        "moviedb_id": 5864222
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:7",
         "title": "The Snoozefest",
+        "released": "2022-11-08",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-11-08T00:00:00.000Z",
         "overview": "Bec is tired on her shift and is trying to stay awake.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/7/w780.jpg",
-        "moviedb_id": 5864223
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:8",
         "title": "Bec Bot",
+        "released": "2022-11-09",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2022-11-09T00:00:00.000Z",
         "overview": "Bec has bought a Bec Bot, but it's not working as she hoped.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/8/w780.jpg",
-        "moviedb_id": 5864224
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:9",
         "title": "New Pants",
+        "released": "2022-11-10",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2022-11-10T00:00:00.000Z",
         "overview": "Bec gets a package from her Aunty that brings her bad luck.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/9/w780.jpg",
-        "moviedb_id": 5864225
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:10",
         "title": "Makeaway Dateaway",
+        "released": "2022-11-11",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2022-11-11T00:00:00.000Z",
         "overview": "Bec has a date and spends time getting ready to impress them.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/10/w780.jpg",
-        "moviedb_id": 5864226
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:11",
         "title": "Come Here Chameleon",
+        "released": "2022-11-14",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2022-11-14T00:00:00.000Z",
         "overview": "Bec has been asked by her neighbour to look after a pet.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/11/w780.jpg",
-        "moviedb_id": 5864227
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:12",
         "title": "Secret Squeaker",
+        "released": "2022-11-15",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2022-11-15T00:00:00.000Z",
         "overview": "Bec tries to work out what is squeaking in the Takeaway.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/12/w780.jpg",
-        "moviedb_id": 5864228
+        "runtime": 24
       },
       {
         "id": "tt15338196:2:13",
         "title": "Things That Go Bump",
+        "released": "2022-11-16",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2022-11-16T00:00:00.000Z",
         "overview": "Bec is convinced that a ghost is haunting the Takeaway.",
-        "thumbnail": "https://episodes.metahub.space/tt15338196/2/13/w780.jpg",
-        "moviedb_id": 5864229
+        "runtime": 24
       }
     ]
   }

@@ -17,292 +17,571 @@
     "imdb": "tt0303512",
     "tmdb_id": 303388,
     "tvdb_id": "255213",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1965-10-02",
+        "episode_count": 20,
+        "poster_path": "/e0VBlgjDSOIuvAB3jiVutnaWrz5.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1966-09-10",
+        "episode_count": 6,
+        "poster_path": "/nv9mA2CcBKnoPWmrQLwtyqdVzUF.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 6613538,
+        "name": "Precious Jewels",
+        "overview": "Precious protects Granny Sweet's pearls while she's away for the day.",
+        "air_date": "1965-10-02",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": "/oHFWkueeIpc4j5O0LoGsdkuwipw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614737,
+        "name": "Doggone Dognapper",
+        "overview": "Precious Pupp gives a load of trouble to the local dogcatcher.",
+        "air_date": "1965-10-09",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/1hhaC3hYzrilNTPU3rCiNhExOrS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614738,
+        "name": "Bites and Gripes",
+        "overview": "Precious Pupp is dognapped and held for ransom.",
+        "air_date": "1965-10-16",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": "/e9p72z3gH8fH36pO6pyLyaTjpo7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614739,
+        "name": "Queen of the Road",
+        "overview": "Granny is crowned \"Queen of the Road\" despite some cheating competition. Granny and Pupp are building a fast car to race with. They need the prize money. Two crooks want to win the money, too, and they're willing to do anything crooked to win. Granny has a trick up her sleeve: an eight-barrel carburetor. Her car is so fast that it knocks two minutes off the world record.",
+        "air_date": "1965-10-23",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": "/uOaNhxAknQTBAQ8WDYSIiJdkaoM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614745,
+        "name": "Crook Out Cook Out",
+        "overview": "Granny and Precious are on a picnic. Granny is cooking the pancakes and Precious is eating. Granny accidentally snares a thief with her butterfly net. Believing that he is homeless, she calls the police. The crook, who is running from the law, threatens them till Precious leads the crook into a hiding place... filled with dynamite...",
+        "air_date": "1965-10-30",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": "/a5HW2UaT1u9w9CMWiPpbPsfBvLh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614747,
+        "name": "Next of Kin",
+        "overview": "Granny gets a letter in the mail with a big box. Her aunt has left her everything in a will, including a big bulldog. Granny must humor the bulldog and have perfect harmony, or else she will lose everything in the will. The bulldog takes an immediate dislike for Precious Pupp.",
+        "air_date": "1965-11-06",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/faR0rg07NNbVLzPErTtdFEQ8Lrk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614749,
+        "name": "Bowling Pinned",
+        "overview": "Precious helps Granny become a bowling champion.",
+        "air_date": "1965-11-13",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 7,
+        "still_path": "/dTo5e1svCGoNOkzrsWNFN3xO6VI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614751,
+        "name": "Poodle Pandemonium",
+        "overview": "Precious Pupp and the Bulldog next door both fall in love with the French Poodle that moves into the neighborhood. They both do their best to win the heart of their new neighbor.",
+        "air_date": "1965-11-20",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 7,
+        "still_path": "/570HFACLusg4hyd22eVOkIQ7czA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614753,
+        "name": "Dog Tracks",
+        "overview": "Granny buys Precious Pupp a new dog license so the dogcatcher won’t bother him anymore.",
+        "air_date": "1965-11-27",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 7,
+        "still_path": "/xtvnPD9AE8quXV6pm1Uyp2U6fmF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614755,
+        "name": "Sub-Marooned",
+        "overview": "Granny Sweet and Precious Pupp head for the beach to go surfing. A Russian submarine under the control of Captain Kook spots her antics and decides to steal her surfboard thinking it's a secret weapon.",
+        "air_date": "1965-12-04",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 7,
+        "still_path": "/8aDdAbHTIoV7VtMGgmgi1z0KZTx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614756,
+        "name": "Lady Bugged",
+        "overview": "Granny Sweet wins a $50,000 sweepstakes and a criminal decides to try and separate her from her cash.",
+        "air_date": "1965-12-11",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 7,
+        "still_path": "/cbQxjwXppGd0DHmYCTETG8Y8PEe.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614757,
+        "name": "Test in the West",
+        "overview": "Granny and Precious are out west when they stop in a deserted little town for a tutti-frutti ice cream. The sheriff warns them to turn back, as Big Chief Flip Top is on the loose.",
+        "air_date": "1965-12-18",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 7,
+        "still_path": "/6sFG6wUdzh4Dku1Bv6pCdAwLF67.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614758,
+        "name": "Bones and Groans",
+        "overview": "Granny Sweet goes shopping and gives Precious Pupp a big bone to keep him happy and busy while she is gone. Brutus the Bulldog decides he wants the bone and the battle is on.",
+        "air_date": "1965-12-25",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 7,
+        "still_path": "/7CpAgbh65XoLH8Om3U7Dyf5JWDE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614759,
+        "name": "Butterfly Nut",
+        "overview": "Granny Sweet and Precious Pupp find $50,000 in stolen money while collecting butterflies. The criminals return while Granny is contacting the police and Precious Pup has to try and keep the money from the crooks.",
+        "air_date": "1966-01-01",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 7,
+        "still_path": "/g26oCUOWGGlwyn3A0Qw9A3VvEsx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614765,
+        "name": "Precious' Bone",
+        "overview": "Granny Sweet calls the butcher to get a bone for Precious Pupp. Precious has to go pick it up and on the way back Brutus the bulldog steals it and the battle for the bone is on.",
+        "air_date": "1966-01-08",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 7,
+        "still_path": "/4J5MIULwZEoV2rpmMyhB71SOgmG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614774,
+        "name": "The Bird Watcher",
+        "overview": "Granny Sweet agrees to watch a pet bird for her friend Mrs. Brown while she is out of town. While Granny takes Mrs. Brown to the train, Precious Pupp is put in charge of the bird and has to protect it from an overzealous and very hungry cat.",
+        "air_date": "1966-01-15",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 7,
+        "still_path": "/2rj1Of3K2atK3Kx3mT3HjA9ySC3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614775,
+        "name": "Dog Trained",
+        "overview": "Granny and Precious have boarded a train for Juniper Junction for a day of camping fun, but the conductor takes Precious away from Granny to be placed in another car where all the animals board. The conductor tries his best to make life bad for our Precious, but he's in for a real surprise when Precious has a plan of his own and outsmarts him with hilarious results.",
+        "air_date": "1966-01-22",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 7,
+        "still_path": "/8LszVYUzjbzBNyoW0t2sT5unpR8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614780,
+        "name": "Oliver Twisted",
+        "overview": "Precious and Granny Sweet are in London where Granny Sweet snaps pictures of the sights to send the pictures to family members while Precious gets lost chasing a cat and meets a pickpocket and his group of dog pickpockets.",
+        "air_date": "1966-01-29",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 7,
+        "still_path": "/psDR5sM9L0JBhi2L06u1bVAGCZ6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614783,
+        "name": "Pup, Skip and Jump",
+        "overview": "Granny Sweet and Precious Pupp are inside keeping warm on a cold winter night when a stray puppy knocks on the door looking for a warm place to sleep.",
+        "air_date": "1966-02-05",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 7,
+        "still_path": "/bsYo1h9CB7SFFhASxEDcNySTU62.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6614787,
+        "name": "A Grapple for the Teacher",
+        "overview": "Granny Sweet is forced to enroll Precious Pupp in an obedience school to avoid being sued by the postman.",
+        "air_date": "1966-02-12",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 7,
+        "still_path": "/run2ATt8I0EFmlXwKqTQGKNzErl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6615289,
+        "name": "Pot-Time Work",
+        "overview": "Granny Sweet and Precious Pupp run into a cannibal while on an island vacation.",
+        "air_date": "1966-09-10",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 7,
+        "still_path": "/bx9MbjfHnxURvzDmozLifCipKV6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6615290,
+        "name": "A Fiend in Need",
+        "overview": "Dr. Frightenstein needs a brain for his new monstrous creation. His faithful servant thinks that Precious Pupp's brain is the perfect candidate.",
+        "air_date": "1966-09-17",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 7,
+        "still_path": "/zENHg0kLJZGKthL2HflFbaAW33z.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6615291,
+        "name": "Ski Sickness",
+        "overview": "Granny Sweet enters a ski race.",
+        "air_date": "1966-09-24",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 7,
+        "still_path": "/jvXnnFspjFLlRiRc9jUq9DBG6zM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6615292,
+        "name": "Mascot Massacre",
+        "overview": "The local baseball team is advertising for a new mascot. Granny urges Precious Pupp to try out. He ends up playing ball instead and saves the team.",
+        "air_date": "1966-10-01",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 7,
+        "still_path": "/phcIDoIAc5h51onB8nMiRFnjbDq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6615293,
+        "name": "A.M. Mayhem",
+        "overview": "Granny is watching an old Dracula movie on TV. Precious Pupp is hiding in the wastebasket. Granny sleepwalks.",
+        "air_date": "1966-10-08",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 7,
+        "still_path": "/phcIDoIAc5h51onB8nMiRFnjbDq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6615294,
+        "name": "Girl Whirl",
+        "overview": "Both Precious and Bruiser vie for the attention for the same female poodle dog by posing as superheroes because she appears to have a crush on Marvel Mutt, a canine superhero on T.V.",
+        "air_date": "1966-10-15",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 7,
+        "still_path": "/rZCxbzb3pybUWN53P29DEDDLpw1.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0303512:1:1",
         "title": "Precious Jewels",
+        "released": "1965-10-02",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1965-10-02T00:00:00.000Z",
         "overview": "Precious protects Granny Sweet's pearls while she's away for the day.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/1/w780.jpg",
-        "moviedb_id": 6613538
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oHFWkueeIpc4j5O0LoGsdkuwipw.jpg"
       },
       {
         "id": "tt0303512:1:2",
         "title": "Doggone Dognapper",
+        "released": "1965-10-09",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1965-10-09T00:00:00.000Z",
         "overview": "Precious Pupp gives a load of trouble to the local dogcatcher.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/2/w780.jpg",
-        "moviedb_id": 6614737
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1hhaC3hYzrilNTPU3rCiNhExOrS.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:3",
         "title": "Bites and Gripes",
+        "released": "1965-10-16",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1965-10-16T00:00:00.000Z",
         "overview": "Precious Pupp is dognapped and held for ransom.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/3/w780.jpg",
-        "moviedb_id": 6614738
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e9p72z3gH8fH36pO6pyLyaTjpo7.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:4",
         "title": "Queen of the Road",
+        "released": "1965-10-23",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1965-10-23T00:00:00.000Z",
         "overview": "Granny is crowned \"Queen of the Road\" despite some cheating competition. Granny and Pupp are building a fast car to race with. They need the prize money. Two crooks want to win the money, too, and they're willing to do anything crooked to win. Granny has a trick up her sleeve: an eight-barrel carburetor. Her car is so fast that it knocks two minutes off the world record.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/4/w780.jpg",
-        "moviedb_id": 6614739
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uOaNhxAknQTBAQ8WDYSIiJdkaoM.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:5",
         "title": "Crook Out Cook Out",
+        "released": "1965-10-30",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1965-10-30T00:00:00.000Z",
         "overview": "Granny and Precious are on a picnic. Granny is cooking the pancakes and Precious is eating. Granny accidentally snares a thief with her butterfly net. Believing that he is homeless, she calls the police. The crook, who is running from the law, threatens them till Precious leads the crook into a hiding place... filled with dynamite...",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/5/w780.jpg",
-        "moviedb_id": 6614745
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a5HW2UaT1u9w9CMWiPpbPsfBvLh.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:6",
         "title": "Next of Kin",
+        "released": "1965-11-06",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1965-11-06T00:00:00.000Z",
         "overview": "Granny gets a letter in the mail with a big box. Her aunt has left her everything in a will, including a big bulldog. Granny must humor the bulldog and have perfect harmony, or else she will lose everything in the will. The bulldog takes an immediate dislike for Precious Pupp.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/6/w780.jpg",
-        "moviedb_id": 6614747
+        "thumbnail": "https://image.tmdb.org/t/p/w500/faR0rg07NNbVLzPErTtdFEQ8Lrk.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:7",
         "title": "Bowling Pinned",
+        "released": "1965-11-13",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1965-11-13T00:00:00.000Z",
         "overview": "Precious helps Granny become a bowling champion.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/7/w780.jpg",
-        "moviedb_id": 6614749
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dTo5e1svCGoNOkzrsWNFN3xO6VI.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:8",
         "title": "Poodle Pandemonium",
+        "released": "1965-11-20",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1965-11-20T00:00:00.000Z",
         "overview": "Precious Pupp and the Bulldog next door both fall in love with the French Poodle that moves into the neighborhood. They both do their best to win the heart of their new neighbor.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/8/w780.jpg",
-        "moviedb_id": 6614751
+        "thumbnail": "https://image.tmdb.org/t/p/w500/570HFACLusg4hyd22eVOkIQ7czA.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:9",
         "title": "Dog Tracks",
+        "released": "1965-11-27",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1965-11-27T00:00:00.000Z",
         "overview": "Granny buys Precious Pupp a new dog license so the dogcatcher won’t bother him anymore.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/9/w780.jpg",
-        "moviedb_id": 6614753
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xtvnPD9AE8quXV6pm1Uyp2U6fmF.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:10",
         "title": "Sub-Marooned",
+        "released": "1965-12-04",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1965-12-04T00:00:00.000Z",
         "overview": "Granny Sweet and Precious Pupp head for the beach to go surfing. A Russian submarine under the control of Captain Kook spots her antics and decides to steal her surfboard thinking it's a secret weapon.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/10/w780.jpg",
-        "moviedb_id": 6614755
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8aDdAbHTIoV7VtMGgmgi1z0KZTx.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:11",
         "title": "Lady Bugged",
+        "released": "1965-12-11",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1965-12-11T00:00:00.000Z",
         "overview": "Granny Sweet wins a $50,000 sweepstakes and a criminal decides to try and separate her from her cash.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/11/w780.jpg",
-        "moviedb_id": 6614756
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cbQxjwXppGd0DHmYCTETG8Y8PEe.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:12",
         "title": "Test in the West",
+        "released": "1965-12-18",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1965-12-18T00:00:00.000Z",
         "overview": "Granny and Precious are out west when they stop in a deserted little town for a tutti-frutti ice cream. The sheriff warns them to turn back, as Big Chief Flip Top is on the loose.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/12/w780.jpg",
-        "moviedb_id": 6614757
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6sFG6wUdzh4Dku1Bv6pCdAwLF67.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:13",
         "title": "Bones and Groans",
+        "released": "1965-12-25",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1965-12-25T00:00:00.000Z",
         "overview": "Granny Sweet goes shopping and gives Precious Pupp a big bone to keep him happy and busy while she is gone. Brutus the Bulldog decides he wants the bone and the battle is on.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/13/w780.jpg",
-        "moviedb_id": 6614758
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7CpAgbh65XoLH8Om3U7Dyf5JWDE.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:14",
         "title": "Butterfly Nut",
+        "released": "1966-01-01",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1966-01-01T00:00:00.000Z",
         "overview": "Granny Sweet and Precious Pupp find $50,000 in stolen money while collecting butterflies. The criminals return while Granny is contacting the police and Precious Pup has to try and keep the money from the crooks.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/14/w780.jpg",
-        "moviedb_id": 6614759
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g26oCUOWGGlwyn3A0Qw9A3VvEsx.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:15",
         "title": "Precious' Bone",
+        "released": "1966-01-08",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1966-01-08T00:00:00.000Z",
         "overview": "Granny Sweet calls the butcher to get a bone for Precious Pupp. Precious has to go pick it up and on the way back Brutus the bulldog steals it and the battle for the bone is on.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/15/w780.jpg",
-        "moviedb_id": 6614765
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4J5MIULwZEoV2rpmMyhB71SOgmG.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:16",
         "title": "The Bird Watcher",
+        "released": "1966-01-15",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1966-01-15T00:00:00.000Z",
         "overview": "Granny Sweet agrees to watch a pet bird for her friend Mrs. Brown while she is out of town. While Granny takes Mrs. Brown to the train, Precious Pupp is put in charge of the bird and has to protect it from an overzealous and very hungry cat.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/16/w780.jpg",
-        "moviedb_id": 6614774
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2rj1Of3K2atK3Kx3mT3HjA9ySC3.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:17",
         "title": "Dog Trained",
+        "released": "1966-01-22",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1966-01-22T00:00:00.000Z",
         "overview": "Granny and Precious have boarded a train for Juniper Junction for a day of camping fun, but the conductor takes Precious away from Granny to be placed in another car where all the animals board. The conductor tries his best to make life bad for our Precious, but he's in for a real surprise when Precious has a plan of his own and outsmarts him with hilarious results.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/17/w780.jpg",
-        "moviedb_id": 6614775
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8LszVYUzjbzBNyoW0t2sT5unpR8.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:18",
         "title": "Oliver Twisted",
+        "released": "1966-01-29",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "1966-01-29T00:00:00.000Z",
         "overview": "Precious and Granny Sweet are in London where Granny Sweet snaps pictures of the sights to send the pictures to family members while Precious gets lost chasing a cat and meets a pickpocket and his group of dog pickpockets.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/18/w780.jpg",
-        "moviedb_id": 6614780
+        "thumbnail": "https://image.tmdb.org/t/p/w500/psDR5sM9L0JBhi2L06u1bVAGCZ6.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:19",
         "title": "Pup, Skip and Jump",
+        "released": "1966-02-05",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "1966-02-05T00:00:00.000Z",
         "overview": "Granny Sweet and Precious Pupp are inside keeping warm on a cold winter night when a stray puppy knocks on the door looking for a warm place to sleep.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/19/w780.jpg",
-        "moviedb_id": 6614783
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bsYo1h9CB7SFFhASxEDcNySTU62.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:1:20",
         "title": "A Grapple for the Teacher",
+        "released": "1966-02-12",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "1966-02-12T00:00:00.000Z",
         "overview": "Granny Sweet is forced to enroll Precious Pupp in an obedience school to avoid being sued by the postman.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/1/20/w780.jpg",
-        "moviedb_id": 6614787
+        "thumbnail": "https://image.tmdb.org/t/p/w500/run2ATt8I0EFmlXwKqTQGKNzErl.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:2:1",
         "title": "Pot-Time Work",
+        "released": "1966-09-10",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1966-09-10T00:00:00.000Z",
         "overview": "Granny Sweet and Precious Pupp run into a cannibal while on an island vacation.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/2/1/w780.jpg",
-        "moviedb_id": 6615289
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bx9MbjfHnxURvzDmozLifCipKV6.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:2:2",
         "title": "A Fiend in Need",
+        "released": "1966-09-17",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1966-09-17T00:00:00.000Z",
         "overview": "Dr. Frightenstein needs a brain for his new monstrous creation. His faithful servant thinks that Precious Pupp's brain is the perfect candidate.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/2/2/w780.jpg",
-        "moviedb_id": 6615290
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zENHg0kLJZGKthL2HflFbaAW33z.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:2:3",
         "title": "Ski Sickness",
+        "released": "1966-09-24",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1966-09-24T00:00:00.000Z",
         "overview": "Granny Sweet enters a ski race.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/2/3/w780.jpg",
-        "moviedb_id": 6615291
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jvXnnFspjFLlRiRc9jUq9DBG6zM.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:2:4",
         "title": "Mascot Massacre",
+        "released": "1966-10-01",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1966-10-01T00:00:00.000Z",
         "overview": "The local baseball team is advertising for a new mascot. Granny urges Precious Pupp to try out. He ends up playing ball instead and saves the team.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/2/4/w780.jpg",
-        "moviedb_id": 6615292
+        "thumbnail": "https://image.tmdb.org/t/p/w500/phcIDoIAc5h51onB8nMiRFnjbDq.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:2:5",
         "title": "A.M. Mayhem",
+        "released": "1966-10-08",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1966-10-08T00:00:00.000Z",
         "overview": "Granny is watching an old Dracula movie on TV. Precious Pupp is hiding in the wastebasket. Granny sleepwalks.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/2/5/w780.jpg",
-        "moviedb_id": 6615293
+        "thumbnail": "https://image.tmdb.org/t/p/w500/phcIDoIAc5h51onB8nMiRFnjbDq.jpg",
+        "runtime": 7
       },
       {
         "id": "tt0303512:2:6",
         "title": "Girl Whirl",
+        "released": "1966-10-15",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1966-10-15T00:00:00.000Z",
         "overview": "Both Precious and Bruiser vie for the attention for the same female poodle dog by posing as superheroes because she appears to have a crush on Marvel Mutt, a canine superhero on T.V.",
-        "thumbnail": "https://episodes.metahub.space/tt0303512/2/6/w780.jpg",
-        "moviedb_id": 6615294
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rZCxbzb3pybUWN53P29DEDDLpw1.jpg",
+        "runtime": 7
       }
     ]
   }

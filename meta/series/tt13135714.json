@@ -16,446 +16,890 @@
     "imdb": "tt13135714",
     "tmdb_id": "111834",
     "tvdb_id": "388611",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-12-04",
+        "episode_count": 13,
+        "poster_path": "/hFvYDuR1lzm8HFMb12NWZ1ZvPEU.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2022-03-17",
+        "episode_count": 7,
+        "poster_path": "/t6tcFn0LiyKRqR76XwNfErK81cw.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2023-05-19",
+        "episode_count": 10,
+        "poster_path": "/w2ZuT3hUSLvmAuY08koM44Kkhld.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "",
+        "air_date": "2025-07-30",
+        "episode_count": 5,
+        "poster_path": "/pCYYfDoF9FW4alydnDTE7bZa4xN.jpg"
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2026-08-20",
+        "episode_count": 5,
+        "poster_path": "/3EtKZWwmeDzAggyOlQDUM7CAt8E.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2471602,
+        "name": "The Impossible Dream / Stuck in the Rain",
+        "overview": "Karl builds a spaceship but no one thinks it will fly. An unwelcome summer rain gives Michael a new perspective on fun.",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/4ZmT9eOjHXaEdQkpVTxAzbf5oyl.jpg",
+        "vote_average": 9
+      },
+      {
+        "id": 2543744,
+        "name": "Gift of Compassion / Larger Than Life",
+        "overview": "Addy gets frustrated with Karl for not sharing a game. Karl receives a toy robot that isn't what he expected.",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/yyP40GU8fPMO4tCn7TYx44uZc86.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2543746,
+        "name": "Soaked / A Perfect Fit",
+        "overview": "Karl and Michael feel badly after accidentally soaking Addy with water balloons. When Michael and Addy build a go-kart, Karl feels left out.",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/jC23z6NDZ9YvT4WTSVO2Wu7Aj92.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2543748,
+        "name": "Downward Dog / The Sleeping Moon",
+        "overview": "Michael is hired to pet-sit a neighbor's dog for the weekend. Things don't go as planned when the kids try to watch a lunar eclipse.",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/n3x860sjXh8o1wIoUiCjyKCrmeZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2543750,
+        "name": "The Race / Dressed Up",
+        "overview": "Addy feels sad after losing a cross-country race. Karl is unwilling to give up his favorite shirt, even though he's outgrown it.",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/7B2D60jS0r9WwVpUtHPZDMAtWNj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2543752,
+        "name": "The Haircut / Paper Wings",
+        "overview": "Karl is afraid to visit a barber for the first time. Michael becomes determined to make the perfect paper airplane.",
+        "air_date": "2020-12-04",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/zvpJznvl5FXC2U8RvcclB2Eh3cJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3160462,
+        "name": "Loud Colors / Tied up in Knots",
+        "overview": "Addy looks forward to a peaceful painting session with Stillwater. Karl finally ties his shoes by himself but worries he won't be able to do it again.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/6cp28ZzeBccsByTNwQDMwSKMnKl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3160464,
+        "name": "Crossing Over / Kind of Blue",
+        "overview": "Karl faces his fear of crossing a creek in the woods. Michael sees that Addy looks sad and wants to cheer her up.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/iAZpB1RqskUpRVVIeFRRAQooMY9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3160471,
+        "name": "Out on a Limb / Sandcastles",
+        "overview": "Karl accidentally breaks a branch on Stillwater's cherry tree. The kids try to protect their sandcastle from being washed away.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": "/qlTWbfI7v76ydN50WPNKJRqsNzu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3160473,
+        "name": "The Unexpected Gift / Celebration Song",
+        "overview": "The kids think it's Stillwater's birthday and plan a surprise party. Addy is disappointed about not getting a lead role in the school play.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 23,
+        "still_path": "/ozijK1Gld2KWW8RYDHxRCHImQfj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3160475,
+        "name": "The Trade / Winter Wonder",
+        "overview": "Michael is upset when Karl trades a rare game card. A homemade snow scooter leaves Michael feeling frustrated.",
+        "air_date": "2021-08-27",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 23,
+        "still_path": "/aptSWokLp1h2TxfGMQSfsG8XI9I.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375693,
+        "name": "Ghost Story",
+        "overview": "Michael feels abandoned on Halloween when Addy gets invited to a friend's party, and Karl decides to stay in because he's afraid of ghosts.",
+        "air_date": "2021-10-01",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": "/6DP65EXET9Uz4t6ssntllHnTFUc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3375694,
+        "name": "The Way Home",
+        "overview": "While helping Stillwater make treats for the Winter Solstice Festival, the kids learn he plans to share some with a neighbor they're wary of.",
+        "air_date": "2021-12-02",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 25,
+        "still_path": "/6cp28ZzeBccsByTNwQDMwSKMnKl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3585633,
+        "name": "The Visit / Showtime",
+        "overview": "The arrival of Stillwater's niece Koo has Karl feeling a bit unseen. Addy puts on a show with her brothers but needs to learn to collaborate.",
+        "air_date": "2022-03-17",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/bntDT70fqVYbQvpOimvVz5pf0JH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3585635,
+        "name": "Karl's Museum / The Helper",
+        "overview": "Karl is disappointed his gem museum doesn't attract more visitors. Addy's time with her classmates gets disrupted by Karl's antics.",
+        "air_date": "2022-03-17",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/vDaPcCwNWQxn5JfGV75PVZT3mVa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3585637,
+        "name": "Band Aid / The Good Morning",
+        "overview": "Addy forms a band with her friends and discovers playing together is harder than she expected. Michael's day gets off to a rough start.",
+        "air_date": "2022-03-17",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/ccNIgRF5WdBARuAl8We5ZRi0149.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3585646,
+        "name": "Building Big / Falling Leaves",
+        "overview": "Michael feels overwhelmed by how long it'll take to build his dream treehouse. Karl copes with the loss of his favorite climbing tree.",
+        "air_date": "2022-03-17",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/8UJz7ho8mF4arYIHP3vV1banKUi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3602975,
+        "name": "Stitch Marks / Friends Forever",
+        "overview": "Karl is upset that MuMu, his favorite stuffed toy, is “broken.” Addy feels betrayed when her best friend spends time with someone else.",
+        "air_date": "2022-03-17",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/zrCDQGGazDcYFDWwnoulgD2Ssng.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3602977,
+        "name": "Hide and Seek / The Trip",
+        "overview": "Karl and Koo think of ways to make their playdate last forever. Stillwater is anxious about everything he has to do before his trip.",
+        "air_date": "2022-03-17",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/uaq1y1m33sNfghr7wxaKO76xD9Y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3602979,
+        "name": "One Drop Makes an Ocean",
+        "overview": "Stillwater shows the kids his worm farm and other things he does to live green, which inspires them to come up with more ways to help Earth.",
+        "air_date": "2022-04-15",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/qRKH8ZSVRs5xOdPXBzaof01pHWz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4190688,
+        "name": "Waiting / Bake Sale",
+        "overview": "Karl's excitement for Stillwater's return makes the wait that much harder. Addy takes on too many requests for the school's bake sale.",
+        "air_date": "2023-05-19",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/9nNLHJLavuGxFzTTGeRqGc70XQN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4454357,
+        "name": "Captain Koo / Digging Deeper",
+        "overview": "Koo is caught off guard when Karl introduces her to his friends. Maya and Addy show Tommy kindness as he deals with the loss of a loved one.",
+        "air_date": "2023-05-19",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/sdxftaUDwniAr1THhkrbwKF25Tq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4454359,
+        "name": "Tons of Fun / Apologies",
+        "overview": "Michael plans a fun day for Karl and Koo, but he wants them to play his way. Karl and Koo lose Michael's autographed baseball.",
+        "air_date": "2023-05-19",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/zNZccHOTXuYH6nVLsexlfAADSzy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4454361,
+        "name": "Sounds Like Poetry / Birdwatching",
+        "overview": "Addy is offended when Michael doesn't like her poem. Michael buries his nose in a book during a group hike with Stillwater.",
+        "air_date": "2023-05-19",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/kg2zuC3rK3MbT4uvb5p8dC71xFW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4454363,
+        "name": "New Neighbors / Koo's Gift",
+        "overview": "Michael is nervous about meeting the new kids across the street. Koo attends her first birthday party and is concerned about her gift.",
+        "air_date": "2023-05-19",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/zMCmVPzrmj14fa1kEVqbRsH45D7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4462038,
+        "name": "Friendly Wishes / Growing Together",
+        "overview": "With Addy home sick, Michael finds it difficult to enjoy a beach trip with Stillwater. A critter causes trouble in Addy and Maya's garden.",
+        "air_date": "2023-05-19",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/fnpitlNxVC0bMasIeEjs0NDrXyS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4462047,
+        "name": "The Catio / Campout",
+        "overview": "Michael, Molly, and Leo build Jasper a hideout, but he doesn't seem interested in it. Karl and Koo set off on a daring overnight adventure.",
+        "air_date": "2023-05-19",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/mqpc9UwYOTp0NADFaUtX4k0vUvm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4462051,
+        "name": "Book Club / Treasure Hunt",
+        "overview": "Addy worries her new book club will find her favorite book too childish. Karl spends a day at the beach looking for buried treasure.",
+        "air_date": "2023-05-19",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": "/4wonItpAntR8l4d8qEseTMZNUEa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4462054,
+        "name": "The Catch / Missing Out",
+        "overview": "Michael gives himself a hard time for missing the game-winning catch. Addy feels left out when she isn't invited to a birthday dinner.",
+        "air_date": "2023-05-19",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": "/1wRHpLtargcEak9zOZjmJWBTJye.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4462059,
+        "name": "I'm Bored / Art Fair",
+        "overview": "A bored Karl takes out his frustrations on everyone around him. Michael struggles to finish an art project for an upcoming fair.",
+        "air_date": "2023-05-19",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": "/xu8dZ4lyUTZLBq3sXNEjTWLVCvo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6335635,
+        "name": "Good, Better, Best / Raking Leaves",
+        "overview": "Karl and Koo's competitive games start to ruin their fun. The kids rake Mr. Morgan's leaves, but a gust of wind undoes their hard work.",
+        "air_date": "2025-07-31",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/tyrI0BwJ047wy9djwmUzk4kC6Ic.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6411763,
+        "name": "Finders Keepers / Good Advice",
+        "overview": "Addy wonders how to handle a surprise find in her yard-sale purchase. Michael can't stop giving Addy “helpful” advice.",
+        "air_date": "2025-07-31",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/eVyZHy0902AXkke3Dpms92Wo2M8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6411764,
+        "name": "Story Time / Ring the Bell",
+        "overview": "Karl gets upset when he reaches the end of his favorite book series. Addy sets an ambitious goal to get to the top of a climbing wall.",
+        "air_date": "2025-07-31",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": "/95fbhFLdsNi6UdH5cLMeLg2qMPf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6411765,
+        "name": "Stage Fright / The Cast",
+        "overview": "Leo deals with stage fright on a project he's presenting with Michael. Karl envies the attention Emma gets from the cast on her arm.",
+        "air_date": "2025-07-31",
+        "season_number": 4,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/9tQO7OOYE74MK32g3yiKJ7uYazP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6411766,
+        "name": "The Sleepover / Snow Day",
+        "overview": "Addy and her friends unknowingly make Lexi feel left out at a sleepover. Michael's complaints put a damper on Molly and Leo's first snowfall.",
+        "air_date": "2025-07-31",
+        "season_number": 4,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": "/jsCBGYT5Te24HBJkqvzdGnU132A.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7539682,
+        "name": "Addy's Break / Puzzled",
+        "overview": "When Addy needs alone time, Karl and Koo don't take it well. A puzzle makes Addy second-guess herself.",
+        "air_date": "2026-08-20",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 26,
+        "still_path": "/yVqPeiyBUactHsUcwp92RaijLkj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7539683,
+        "name": "Bento Lunch / Michael's Island",
+        "overview": "Karl's special lunch doesn't get the reaction he wanted. Michael must spend the day home alone.",
+        "air_date": "2026-08-20",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": 26,
+        "still_path": "/eLycmQJ05ewVUgCuJ9PMle7vz3N.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7539685,
+        "name": "Can't Sleep / Missing Mumu",
+        "overview": "Addy has trouble quieting her mind at night. Karl is devastated after his beloved stuffed rabbit goes missing.",
+        "air_date": "2026-08-20",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": 26,
+        "still_path": "/ym7TuSU8th07kTxzLE3csV4hCwq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7539686,
+        "name": "Not Fair / Big for a Day",
+        "overview": "Koo is upset when nothing seems to go right. Karl tries spending a day keeping up with the big kids.",
+        "air_date": "2026-08-20",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": 26,
+        "still_path": "/rDDJrWmbUZiwxdpH31vrgrmlX54.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7539687,
+        "name": "The New Friend / Panda Scouts",
+        "overview": "Michael befriends a new kid from school. The group finds a bird that has died and discusses loss.",
+        "air_date": "2026-08-20",
+        "season_number": 5,
+        "episode_number": 5,
+        "runtime": 27,
+        "still_path": "/vHODM8yEsSyUIBXrujkUqrWv7Eh.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt13135714:1:1",
         "title": "The Impossible Dream / Stuck in the Rain",
+        "released": "2020-12-04",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-12-04T00:00:00.000Z",
         "overview": "Karl builds a spaceship but no one thinks it will fly. An unwelcome summer rain gives Michael a new perspective on fun.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/1/w780.jpg",
-        "moviedb_id": 2471602
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4ZmT9eOjHXaEdQkpVTxAzbf5oyl.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:1:2",
         "title": "Gift of Compassion / Larger Than Life",
+        "released": "2020-12-04",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-12-04T00:00:01.000Z",
         "overview": "Addy gets frustrated with Karl for not sharing a game. Karl receives a toy robot that isn't what he expected.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/2/w780.jpg",
-        "moviedb_id": 2543744
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yyP40GU8fPMO4tCn7TYx44uZc86.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:1:3",
         "title": "Soaked / A Perfect Fit",
+        "released": "2020-12-04",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-12-04T00:00:02.000Z",
         "overview": "Karl and Michael feel badly after accidentally soaking Addy with water balloons. When Michael and Addy build a go-kart, Karl feels left out.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/3/w780.jpg",
-        "moviedb_id": 2543746
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jC23z6NDZ9YvT4WTSVO2Wu7Aj92.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:1:4",
         "title": "Downward Dog / The Sleeping Moon",
+        "released": "2020-12-04",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-12-04T00:00:03.000Z",
         "overview": "Michael is hired to pet-sit a neighbor's dog for the weekend. Things don't go as planned when the kids try to watch a lunar eclipse.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/4/w780.jpg",
-        "moviedb_id": 2543748
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n3x860sjXh8o1wIoUiCjyKCrmeZ.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:1:5",
         "title": "The Race / Dressed Up",
+        "released": "2020-12-04",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-12-04T00:00:04.000Z",
         "overview": "Addy feels sad after losing a cross-country race. Karl is unwilling to give up his favorite shirt, even though he's outgrown it.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/5/w780.jpg",
-        "moviedb_id": 2543750
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7B2D60jS0r9WwVpUtHPZDMAtWNj.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:1:6",
         "title": "The Haircut / Paper Wings",
+        "released": "2020-12-04",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-12-04T00:00:05.000Z",
         "overview": "Karl is afraid to visit a barber for the first time. Michael becomes determined to make the perfect paper airplane.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/6/w780.jpg",
-        "moviedb_id": 2543752
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zvpJznvl5FXC2U8RvcclB2Eh3cJ.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:1:7",
         "title": "Loud Colors / Tied up in Knots",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2021-08-27T00:00:00.000Z",
         "overview": "Addy looks forward to a peaceful painting session with Stillwater. Karl finally ties his shoes by himself but worries he won't be able to do it again.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/7/w780.jpg",
-        "moviedb_id": 3160462
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6cp28ZzeBccsByTNwQDMwSKMnKl.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:1:8",
         "title": "Crossing Over / Kind of Blue",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2021-08-27T00:00:01.000Z",
         "overview": "Karl faces his fear of crossing a creek in the woods. Michael sees that Addy looks sad and wants to cheer her up.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/8/w780.jpg",
-        "moviedb_id": 3160464
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iAZpB1RqskUpRVVIeFRRAQooMY9.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:1:9",
         "title": "Out on a Limb / Sandcastles",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2021-08-27T00:00:02.000Z",
         "overview": "Karl accidentally breaks a branch on Stillwater's cherry tree. The kids try to protect their sandcastle from being washed away.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/9/w780.jpg",
-        "moviedb_id": 3160471
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qlTWbfI7v76ydN50WPNKJRqsNzu.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:1:10",
         "title": "The Unexpected Gift / Celebration Song",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2021-08-27T00:00:03.000Z",
         "overview": "The kids think it's Stillwater's birthday and plan a surprise party. Addy is disappointed about not getting a lead role in the school play.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/10/w780.jpg",
-        "moviedb_id": 3160473
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ozijK1Gld2KWW8RYDHxRCHImQfj.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:1:11",
         "title": "The Trade / Winter Wonder",
+        "released": "2021-08-27",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2021-08-27T00:00:04.000Z",
         "overview": "Michael is upset when Karl trades a rare game card. A homemade snow scooter leaves Michael feeling frustrated.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/11/w780.jpg",
-        "moviedb_id": 3160475
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aptSWokLp1h2TxfGMQSfsG8XI9I.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:1:12",
         "title": "Ghost Story",
+        "released": "2021-10-01",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2021-10-01T00:00:00.000Z",
         "overview": "Michael feels abandoned on Halloween when Addy gets invited to a friend's party, and Karl decides to stay in because he's afraid of ghosts.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/12/w780.jpg",
-        "moviedb_id": 3375693
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6DP65EXET9Uz4t6ssntllHnTFUc.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:1:13",
         "title": "The Way Home",
+        "released": "2021-12-02",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2021-12-02T00:00:00.000Z",
         "overview": "While helping Stillwater make treats for the Winter Solstice Festival, the kids learn he plans to share some with a neighbor they're wary of.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/1/13/w780.jpg",
-        "moviedb_id": 3375694
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6cp28ZzeBccsByTNwQDMwSKMnKl.jpg",
+        "runtime": 25
       },
       {
         "id": "tt13135714:2:1",
         "title": "The Visit / Showtime",
+        "released": "2022-03-17",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-03-17T00:00:00.000Z",
         "overview": "The arrival of Stillwater's niece Koo has Karl feeling a bit unseen. Addy puts on a show with her brothers but needs to learn to collaborate.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/2/1/w780.jpg",
-        "moviedb_id": 3585633
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bntDT70fqVYbQvpOimvVz5pf0JH.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:2:2",
         "title": "Karl's Museum / The Helper",
+        "released": "2022-03-17",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-03-17T00:00:01.000Z",
         "overview": "Karl is disappointed his gem museum doesn't attract more visitors. Addy's time with her classmates gets disrupted by Karl's antics.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/2/2/w780.jpg",
-        "moviedb_id": 3585635
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vDaPcCwNWQxn5JfGV75PVZT3mVa.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:2:3",
         "title": "Band Aid / The Good Morning",
+        "released": "2022-03-17",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-03-17T00:00:02.000Z",
         "overview": "Addy forms a band with her friends and discovers playing together is harder than she expected. Michael's day gets off to a rough start.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/2/3/w780.jpg",
-        "moviedb_id": 3585637
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ccNIgRF5WdBARuAl8We5ZRi0149.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:2:4",
         "title": "Building Big / Falling Leaves",
+        "released": "2022-03-17",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-03-17T00:00:03.000Z",
         "overview": "Michael feels overwhelmed by how long it'll take to build his dream treehouse. Karl copes with the loss of his favorite climbing tree.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/2/4/w780.jpg",
-        "moviedb_id": 3585646
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8UJz7ho8mF4arYIHP3vV1banKUi.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:2:5",
         "title": "Stitch Marks / Friends Forever",
+        "released": "2022-03-17",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-03-17T00:00:04.000Z",
         "overview": "Karl is upset that MuMu, his favorite stuffed toy, is “broken.” Addy feels betrayed when her best friend spends time with someone else.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/2/5/w780.jpg",
-        "moviedb_id": 3602975
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zrCDQGGazDcYFDWwnoulgD2Ssng.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:2:6",
         "title": "Hide and Seek / The Trip",
+        "released": "2022-03-17",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-03-17T00:00:05.000Z",
         "overview": "Karl and Koo think of ways to make their playdate last forever. Stillwater is anxious about everything he has to do before his trip.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/2/6/w780.jpg",
-        "moviedb_id": 3602977
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uaq1y1m33sNfghr7wxaKO76xD9Y.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:2:7",
         "title": "One Drop Makes an Ocean",
+        "released": "2022-04-15",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-04-15T00:00:00.000Z",
         "overview": "Stillwater shows the kids his worm farm and other things he does to live green, which inspires them to come up with more ways to help Earth.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/2/7/w780.jpg",
-        "moviedb_id": 3602979
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qRKH8ZSVRs5xOdPXBzaof01pHWz.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:3:1",
         "title": "Waiting / Bake Sale",
+        "released": "2023-05-19",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2023-05-19T00:00:00.000Z",
         "overview": "Karl's excitement for Stillwater's return makes the wait that much harder. Addy takes on too many requests for the school's bake sale.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/3/1/w780.jpg",
-        "moviedb_id": 4190688
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9nNLHJLavuGxFzTTGeRqGc70XQN.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:3:2",
         "title": "Captain Koo / Digging Deeper",
+        "released": "2023-05-19",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2023-05-19T00:00:01.000Z",
         "overview": "Koo is caught off guard when Karl introduces her to his friends. Maya and Addy show Tommy kindness as he deals with the loss of a loved one.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/3/2/w780.jpg",
-        "moviedb_id": 4454357
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sdxftaUDwniAr1THhkrbwKF25Tq.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:3:3",
         "title": "Tons of Fun / Apologies",
+        "released": "2023-05-19",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2023-05-19T00:00:02.000Z",
         "overview": "Michael plans a fun day for Karl and Koo, but he wants them to play his way. Karl and Koo lose Michael's autographed baseball.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/3/3/w780.jpg",
-        "moviedb_id": 4454359
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zNZccHOTXuYH6nVLsexlfAADSzy.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:3:4",
         "title": "Sounds Like Poetry / Birdwatching",
+        "released": "2023-05-19",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2023-05-19T00:00:03.000Z",
         "overview": "Addy is offended when Michael doesn't like her poem. Michael buries his nose in a book during a group hike with Stillwater.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/3/4/w780.jpg",
-        "moviedb_id": 4454361
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kg2zuC3rK3MbT4uvb5p8dC71xFW.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:3:5",
         "title": "New Neighbors / Koo's Gift",
+        "released": "2023-05-19",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2023-05-19T00:00:04.000Z",
         "overview": "Michael is nervous about meeting the new kids across the street. Koo attends her first birthday party and is concerned about her gift.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/3/5/w780.jpg",
-        "moviedb_id": 4454363
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zMCmVPzrmj14fa1kEVqbRsH45D7.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:3:6",
         "title": "Friendly Wishes / Growing Together",
+        "released": "2023-05-19",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2023-05-19T00:00:05.000Z",
         "overview": "With Addy home sick, Michael finds it difficult to enjoy a beach trip with Stillwater. A critter causes trouble in Addy and Maya's garden.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/3/6/w780.jpg",
-        "moviedb_id": 4462038
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fnpitlNxVC0bMasIeEjs0NDrXyS.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:3:7",
         "title": "The Catio / Campout",
+        "released": "2023-05-19",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2023-05-19T00:00:06.000Z",
         "overview": "Michael, Molly, and Leo build Jasper a hideout, but he doesn't seem interested in it. Karl and Koo set off on a daring overnight adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/3/7/w780.jpg",
-        "moviedb_id": 4462047
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mqpc9UwYOTp0NADFaUtX4k0vUvm.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:3:8",
         "title": "Book Club / Treasure Hunt",
+        "released": "2023-05-19",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2023-05-19T00:00:07.000Z",
         "overview": "Addy worries her new book club will find her favorite book too childish. Karl spends a day at the beach looking for buried treasure.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/3/8/w780.jpg",
-        "moviedb_id": 4462051
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4wonItpAntR8l4d8qEseTMZNUEa.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:3:9",
         "title": "The Catch / Missing Out",
+        "released": "2023-05-19",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2023-05-19T00:00:08.000Z",
         "overview": "Michael gives himself a hard time for missing the game-winning catch. Addy feels left out when she isn't invited to a birthday dinner.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/3/9/w780.jpg",
-        "moviedb_id": 4462054
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1wRHpLtargcEak9zOZjmJWBTJye.jpg",
+        "runtime": 23
       },
       {
         "id": "tt13135714:3:10",
         "title": "I'm Bored / Art Fair",
+        "released": "2023-05-19",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2023-05-19T00:00:09.000Z",
         "overview": "A bored Karl takes out his frustrations on everyone around him. Michael struggles to finish an art project for an upcoming fair.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/3/10/w780.jpg",
-        "moviedb_id": 4462059
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xu8dZ4lyUTZLBq3sXNEjTWLVCvo.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:4:1",
         "title": "Good, Better, Best / Raking Leaves",
+        "released": "2025-07-31",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2025-07-31T00:00:00.000Z",
         "overview": "Karl and Koo's competitive games start to ruin their fun. The kids rake Mr. Morgan's leaves, but a gust of wind undoes their hard work.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/4/1/w780.jpg",
-        "moviedb_id": 6335635
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tyrI0BwJ047wy9djwmUzk4kC6Ic.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:4:2",
         "title": "Finders Keepers / Good Advice",
+        "released": "2025-07-31",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2025-07-31T00:00:01.000Z",
         "overview": "Addy wonders how to handle a surprise find in her yard-sale purchase. Michael can't stop giving Addy “helpful” advice.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/4/2/w780.jpg",
-        "moviedb_id": 6411763
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eVyZHy0902AXkke3Dpms92Wo2M8.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:4:3",
         "title": "Story Time / Ring the Bell",
+        "released": "2025-07-31",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2025-07-31T00:00:02.000Z",
         "overview": "Karl gets upset when he reaches the end of his favorite book series. Addy sets an ambitious goal to get to the top of a climbing wall.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/4/3/w780.jpg",
-        "moviedb_id": 6411764
+        "thumbnail": "https://image.tmdb.org/t/p/w500/95fbhFLdsNi6UdH5cLMeLg2qMPf.jpg",
+        "runtime": 25
       },
       {
         "id": "tt13135714:4:4",
         "title": "Stage Fright / The Cast",
+        "released": "2025-07-31",
         "season": 4,
         "episode": 4,
-        "number": 4,
-        "released": "2025-07-31T00:00:03.000Z",
         "overview": "Leo deals with stage fright on a project he's presenting with Michael. Karl envies the attention Emma gets from the cast on her arm.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/4/4/w780.jpg",
-        "moviedb_id": 6411765
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9tQO7OOYE74MK32g3yiKJ7uYazP.jpg",
+        "runtime": 24
       },
       {
         "id": "tt13135714:4:5",
         "title": "The Sleepover / Snow Day",
+        "released": "2025-07-31",
         "season": 4,
         "episode": 5,
-        "number": 5,
-        "released": "2025-07-31T00:00:04.000Z",
         "overview": "Addy and her friends unknowingly make Lexi feel left out at a sleepover. Michael's complaints put a damper on Molly and Leo's first snowfall.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/4/5/w780.jpg",
-        "moviedb_id": 6411766
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jsCBGYT5Te24HBJkqvzdGnU132A.jpg",
+        "runtime": 25
       },
       {
         "id": "tt13135714:5:1",
         "title": "Addy's Break / Puzzled",
+        "released": "2026-08-20",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2026-08-20T00:00:00.000Z",
         "overview": "When Addy needs alone time, Karl and Koo don't take it well. A puzzle makes Addy second-guess herself.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/5/1/w780.jpg",
-        "moviedb_id": 7539682
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yVqPeiyBUactHsUcwp92RaijLkj.jpg",
+        "runtime": 26
       },
       {
         "id": "tt13135714:5:2",
         "title": "Bento Lunch / Michael's Island",
+        "released": "2026-08-20",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "2026-08-20T00:00:01.000Z",
         "overview": "Karl's special lunch doesn't get the reaction he wanted. Michael must spend the day home alone.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/5/2/w780.jpg",
-        "moviedb_id": 7539683
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eLycmQJ05ewVUgCuJ9PMle7vz3N.jpg",
+        "runtime": 26
       },
       {
         "id": "tt13135714:5:3",
         "title": "Can't Sleep / Missing Mumu",
+        "released": "2026-08-20",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "2026-08-20T00:00:02.000Z",
         "overview": "Addy has trouble quieting her mind at night. Karl is devastated after his beloved stuffed rabbit goes missing.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/5/3/w780.jpg",
-        "moviedb_id": 7539685
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ym7TuSU8th07kTxzLE3csV4hCwq.jpg",
+        "runtime": 26
       },
       {
         "id": "tt13135714:5:4",
         "title": "Not Fair / Big for a Day",
+        "released": "2026-08-20",
         "season": 5,
         "episode": 4,
-        "number": 4,
-        "released": "2026-08-20T00:00:03.000Z",
         "overview": "Koo is upset when nothing seems to go right. Karl tries spending a day keeping up with the big kids.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/5/4/w780.jpg",
-        "moviedb_id": 7539686
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rDDJrWmbUZiwxdpH31vrgrmlX54.jpg",
+        "runtime": 26
       },
       {
         "id": "tt13135714:5:5",
         "title": "The New Friend / Panda Scouts",
+        "released": "2026-08-20",
         "season": 5,
         "episode": 5,
-        "number": 5,
-        "released": "2026-08-20T00:00:04.000Z",
         "overview": "Michael befriends a new kid from school. The group finds a bird that has died and discusses loss.",
-        "thumbnail": "https://episodes.metahub.space/tt13135714/5/5/w780.jpg",
-        "moviedb_id": 7539687
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vHODM8yEsSyUIBXrujkUqrWv7Eh.jpg",
+        "runtime": 27
       }
     ]
   }

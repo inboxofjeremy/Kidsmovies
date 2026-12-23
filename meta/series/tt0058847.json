@@ -21,864 +21,1656 @@
     "imdb": "tt0058847",
     "tmdb_id": "4752",
     "tvdb_id": "77046",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1965-10-02",
+        "episode_count": 78,
+        "poster_path": "/5kysPF4tNIWlgkWIyLH5qpGq5j1.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 342752,
+        "name": "Sub Swiper",
+        "overview": "Secret and Morocco are assigned to locate a vanished atomic submarine in the hands of Captain Ahab.",
+        "air_date": "1965-10-02",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 6,
+        "still_path": "/A45AZYySkizuHMwhY61M3Iuy8FM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447556,
+        "name": "Way Out Squiddly",
+        "overview": "A spaceship lands outside Bubbleland and aliens kidnap Squiddly to run tests on a typical \"Earth Man.\" Needless to say, Squiddly ruins their plans to invade Earth.",
+        "air_date": "1965-10-02",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 6,
+        "still_path": "/wZz9Jho2fyAi1qGd25TfulkBDN.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447589,
+        "name": "Have Broom Will Travel",
+        "overview": "Winnie gets a job babysitting some terrible twins. The twins' shenanigans are no match for Winnie's witchcraft. Much to the parents' surprise, the twins think that Winnie was the best babysitter ever.",
+        "air_date": "1965-10-02",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 6,
+        "still_path": "/uX3sJpYZSm37Cd1Bx7T1vlrEFQC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342761,
+        "name": "Masked Granny",
+        "overview": "Secret and Morocco have a mission to secure the Bombay Bomb in the Pentagon, whilst the Masked Granny undergoes a heist to steal it.",
+        "air_date": "1965-10-09",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 6,
+        "still_path": "/ck1tZU2Ze50mu2VrRX42rQjJV29.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447557,
+        "name": "Show Biz Squid",
+        "overview": "Squiddly is jealous of the new dolphins attracting crowds at Bubbleland. He runs away and shows off his surfing skills, landing himself in trouble with a hotel detective. In his quest to be a star, Squiddly also causes quite a commotion among visiting tourists.",
+        "air_date": "1965-10-09",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 6,
+        "still_path": "/dbWN0PTktfscB1xsF1eIPjQlSQU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447590,
+        "name": "Prince of a Pup",
+        "overview": "The queen enlists Winnie's help to get rid of Snow White. Winnie puts her to sleep with a magic apple. Winnie accidentally eats some of the apple and is also put to sleep. Only a prince's kiss can wake them. A dog named Prince comes by and licks Winnie as a real prince is walking by. Winnie thinks the real prince woke her and chases after him. The real prince wakes Snow White and Prince, the dog, chases after Winnie.",
+        "air_date": "1965-10-09",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 6,
+        "still_path": "/zoUUup3qBolt2RL9oSZ2cYNXq5n.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342762,
+        "name": "Scotland Yard Caper",
+        "overview": "Secret receives orders from Scotland Yard to recover the stolen crown jewels. He does, but is accused of being the thief himself by the police.",
+        "air_date": "1965-10-16",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 6,
+        "still_path": "/4WUyer7U1OeCxNjrqlqjZe5k1qb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447558,
+        "name": "The Canvas Back Squid",
+        "overview": "Squiddly Diddly enters the squared circle when a promoter sets him up to wrestle the powerful Crusher.",
+        "air_date": "1965-10-16",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 6,
+        "still_path": "/g4rctWg14DRPXaWVKwADrzPyrUj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447591,
+        "name": "Operation Broom Switch",
+        "overview": "Two spies steal Winnie's broom and replace it with a regular broom. They can't get the broom to fly so they return it to Winnie and demand to know the secret words. Winnie gives them a painful broom flying lesson, chases them away and turns them into frogs.",
+        "air_date": "1965-10-16",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 6,
+        "still_path": "/4I9BRIuBnjowQN1hCsLZk3m0AUr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342753,
+        "name": "Robin Hood & His Merry Muggs",
+        "overview": "Secret and Morocco try to track down some thieves who are using a Robin Hood television show to cover their thefts.",
+        "air_date": "1965-10-23",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 6,
+        "still_path": "/rulIRiBkdDGubYLVBl77lRd2EX1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447559,
+        "name": "Nervous Service",
+        "overview": "Squiddly escapes Bubbleland and unknowingly signs up for the Navy.",
+        "air_date": "1965-10-23",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 6,
+        "still_path": "/b2AofjGVb8PzRTh7KHQ61k3yMYc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447592,
+        "name": "The Hansel and Gretel Case",
+        "overview": "Two kids are lost in the woods. They meet Winnie at her house and pretend to be Hansel and Gretel. Without Winnie's permission, the kids take off on Winnie's broom and eventually land back in their own yard. When they tell their mother what happened, she doesn't believe them. When they try to prove their adventure by showing their mother the broom, it's gone. Winnie had retrieved it. The mother punishes the kids for telling fibs.",
+        "air_date": "1965-10-23",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 6,
+        "still_path": "/yie7o0b9mq4HoCxA1UhnasdNY1L.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342754,
+        "name": "Wolf in Cheap Cheap Clothing",
+        "overview": "Secret and Morocco are sent to stop Wily Wolf from smuggling sheep. Secret lures him into a trap with a Little Red Riding Hood scenario.",
+        "air_date": "1965-10-30",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 6,
+        "still_path": "/jjIdEjJOhRAqs1gKcXS9mgNkSfZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447560,
+        "name": "Westward Ha!",
+        "overview": "The Chief won't let Squiddly watch his favorite Western TV show, so our squid hero heads West for some genuine rootin'- tootin' action.",
+        "air_date": "1965-10-30",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 6,
+        "still_path": "/lusDPcRRcgNy1j7E0oOKGFKiV5p.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447593,
+        "name": "The Little Big League",
+        "overview": "A pitcher on a kid's baseball team is too sick to play. Winnie volunteers to pitch for them. Her witchcraft baseball is amazing and is witnessed by some major league scouts. The scouts want to sign her up and she goes with them in their car. When she realizes the scouts only want her, not the whole team, she disappears and goes back to the kids.",
+        "air_date": "1965-10-30",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 6,
+        "still_path": "/7arwqWNZkjrDcKbZe9DM3ylNznU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342755,
+        "name": "Royal Run Around",
+        "overview": "Secret and Morocco are assigned to safeguard Pasha Panchabaggie, but Pasha rides away on his flying carpet and proves difficult to catch.",
+        "air_date": "1965-11-06",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 6,
+        "still_path": "/c2VOmYgKvO1G6cfbbEwnutcknor.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447561,
+        "name": "Sea Grunt",
+        "overview": "In this spoof of the series \"Sea Hunt,\" Squiddly gets an unexpected surprise when he's cast in an underwater TV show.",
+        "air_date": "1965-11-06",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 6,
+        "still_path": "/t8IWu6u7y09VU4ABHmJxpgxCgmr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447594,
+        "name": "Schoolteacher Winnie",
+        "overview": "Winnie gets a job sweeping at a school. The kids are so unruly that the teacher runs away. Winnie meets the teacher outside and the teacher gives Winnie her teaching job too. Winnie uses her witchcraft and broom to discipline and teach the class. The teacher returns to well-behaved pupils now eager to learn.",
+        "air_date": "1965-11-06",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 6,
+        "still_path": "/5uo9y8eO7ABhibPuSC97JWBdPh0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342763,
+        "name": "Yellow Pinkie",
+        "overview": "Secret and Morocco are sent to catch an enemy agent called Yellow Pinkie, who seems to be too smart for them.",
+        "air_date": "1965-11-13",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 6,
+        "still_path": "/3sB3fxKh5Ix0zVTuUtcEZvO1UsG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447564,
+        "name": "Chief Cook and Bottle Washer",
+        "overview": "Squiddly gets the title job when he's picked up by a pirate ship.",
+        "air_date": "1965-11-13",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 6,
+        "still_path": "/izmmnXKp7Z3o1Ut9SERrgDWBMj5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447595,
+        "name": "Good Red Riding Hood",
+        "overview": "Red Riding Hood visits Winnie on her way to Granny's house. When Red leaves, Winnie warns her about a bad wolf. A wolf is mad about Red's detour and tells Winnie he'll meet Red at Granny's house. Winnie flies ahead and changes places with Granny. Winnie uses her witchcraft and broom on the wolf when he tries to get her. When Red Riding Hood finally arrives, the wolf is recuperating in Granny's bed from Winnie's painful lesson.",
+        "air_date": "1965-11-13",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 6,
+        "still_path": "/8yglLl9iUIL3PJkIzzWLtPqECxf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342756,
+        "name": "Five Is A Crowd",
+        "overview": "Dr. Dangit creates five robot duplicates of Secret Squirrel to commit crimes and frame the real one for them. Secret follows the duplicates to Dangit's hideout and turns them against him.",
+        "air_date": "1965-11-20",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 6,
+        "still_path": "/hiskBTwVKuVFesAqLUIR0bcCby.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447566,
+        "name": "Squid on the Skids",
+        "overview": "Up in arms over a deep-sea beauty, Squiddly Diddly competes for the affections of the pretty squidess.",
+        "air_date": "1965-11-20",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 6,
+        "still_path": "/xszxNAFp7Cf28eu77n5RcN6b2h3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447596,
+        "name": "Winnie’s Baby",
+        "overview": "A stork delivers a baby with no address to Winnie. Winnie names the baby Spooky and takes care of it with the help of her witchcraft.",
+        "air_date": "1965-11-20",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 6,
+        "still_path": "/mOFvrbigqmkTEc1TTm4ChjjHtJ5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342757,
+        "name": "It Stopped Training",
+        "overview": "Secret and Morocco are put on a case to recover the Silver Streak Express train, which is stolen by Yellow Pinkie with a shrinking ray gun.",
+        "air_date": "1965-11-27",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 6,
+        "still_path": "/b4MR9a1OZv15QmLZOPPloagEnwB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447569,
+        "name": "Double Trouble",
+        "overview": "When Chief Winchley gets disappointed at Squiddly after he fails an act, he tells Squiddly to leave. Due to the similarity of their costumes, Squiddly gets mistaken by people at a masquerade party for a guy named Louie. Back at Bubbleland, Chief Winchley brings back Louie instead of Squiddly.",
+        "air_date": "1965-11-27",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 6,
+        "still_path": "/kpJ082uPEcN4ACOuBt9DwStowJ1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447597,
+        "name": "How Now Cinderella",
+        "overview": "Two kids return Winnie's cat and have to stay at her house until a storm passes. While they are waiting, Winnie tells a story of how she helped Cinderella by filling in for her missing fairy godmother.",
+        "air_date": "1965-11-27",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 6,
+        "still_path": "/uGQ1VThOMa8BxrqEpKNdp8QDmAJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342758,
+        "name": "Wacky Secret Weapon",
+        "overview": "Secret and Morocco are assigned to protect a secret weapon only to lose it to Yellow Pinkie, but they pin him down at the seaport.",
+        "air_date": "1965-12-04",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 6,
+        "still_path": "/k37xRqE785KLGaFPsxIo61F7tpO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447570,
+        "name": "Squid Kid",
+        "overview": "A kid comes to the aquarium and wants to take Squiddly home. All is fine until his dad becomes aware.",
+        "air_date": "1966-12-04",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 6,
+        "still_path": "/rIfn6MdL0ol7dkSppcBS851SyVv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447598,
+        "name": "Have Broom Will Zoom",
+        "overview": "Aliens from Planet X abduct Winnie and take her back to their planet. The leader wants her broom so he can make more and use them to attack Earth. Winnie plays various tricks on the leader and then decides to go home.",
+        "air_date": "1965-12-04",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 6,
+        "still_path": "/wRTpNnUi3XLfwqdYqEnAjcffWe7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342759,
+        "name": "Cuckoo Clock Cuckoo",
+        "overview": "Secret receives a mission from England to retrieve Big Ben, stolen by a giant who wants to make a cuckoo clock out of it.",
+        "air_date": "1965-12-11",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 6,
+        "still_path": "/oTUNGkz5yVWzPaA6pRHJuT097hG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447571,
+        "name": "Booty and the Beast",
+        "overview": "Tired of swabbing the poop deck, Squiddly goes on a treasure hunt.",
+        "air_date": "1965-12-11",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 6,
+        "still_path": "/iYUx7MQ3qvVpopv5NOpCCzq3IoX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447599,
+        "name": "Winnie the Sheriff",
+        "overview": "Winnie, on vacation in the U.S.A., visits the old western town of Crooked Gulch. The men in the town are happy to see a woman, despite her being a witch, since there are no women in the town. Dreadful Dalton attacks the town and the cowardly men leave and make Winnie the sheriff. Winnie teaches the Dalton gang a lesson using her witchcraft. The men return and before taking her leave, Winnie sends a stagecoach full of women to the town.",
+        "air_date": "1965-12-11",
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 6,
+        "still_path": "/zGWJo6DbFrmv7Hwdpa5WbOrjtb1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342760,
+        "name": "Catty Cornered",
+        "overview": "Upon being called in by a scientist, Secret and Morocco attempt to catch what seems to be a cat containing explosive atoms inside. Unfortunately, a cat-chasing dog makes their task difficult.",
+        "air_date": "1965-12-18",
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 6,
+        "still_path": "/42O8mnc6pz210FPvNs5aQKo7O7Q.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447572,
+        "name": "Clowning Around",
+        "overview": "Squiddly runs away to the circus to seek fun and excitement and disguises himself as a clown.",
+        "air_date": "1965-12-18",
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 6,
+        "still_path": "/zBDdjsSr7YMJjEZ0HAyNkuGkXvm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447600,
+        "name": "Welcome Wagging",
+        "overview": "Winnie, feeling sorry for the one remaining little dog in an animal shelter, searches for a good home for the pet. None of the three places she picked works out for the dog and the dog runs back to Winnie's house. Winnie names the dog Spooky and decides to keep it for herself.",
+        "air_date": "1965-12-18",
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 6,
+        "still_path": "/29869UO1VkLyhruAtG6Ee6725ZP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342746,
+        "name": "Leave Wheel Enough Alone",
+        "overview": "Secret and Morocco try to catch Yellow Pinkie, who stole all the gold from the mint, but will have to chase him in a car race first.",
+        "air_date": "1965-12-25",
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 6,
+        "still_path": "/vk8bzO1TQqeqxbmP89tWAJFIoZG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447573,
+        "name": "Surprise Prize",
+        "overview": "When Chief Winchley wins a trip to Tahiti, Squiddly gets accidentally locked in Chief Winchley's luggage trunk.",
+        "air_date": "1966-12-25",
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 6,
+        "still_path": "/3ii3i7VEC7gC940s5RWo21x22Ix.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447601,
+        "name": "Shoo-Spy",
+        "overview": "A Pentagon general enlists Winnie to capture the evil Dr. Zero. Winnie finds the doctor and uses her witchcraft to repel his attempts to destroy her. Winnie convinces the doctor to give up his evil ways.",
+        "air_date": "1965-12-25",
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 6,
+        "still_path": "/4RGvyrE00vUnV91fGhadQRA1VC9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1860797,
+        "name": "Jester Minute",
+        "overview": "Secret and Morocco are sent to safeguard the king's crown, only for it to be stolen by Yellow Pinkie. Secret thwarts every one of his enemy's traps in order to recover the king's crown.",
+        "air_date": "1966-01-01",
+        "season_number": 1,
+        "episode_number": 40,
+        "runtime": 6,
+        "still_path": "/iIMlymozmprFNYwUqG5BW2WBHkd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447574,
+        "name": "Naughty Astronaut",
+        "overview": "When The Chief is planning to send a balloon up to the sky with fireworks attached to it that reads \"Come to Bubbleland\" for a publicity scheme, Squiddly floats out of Bubbleland onto it and when he hits the ground out in a desert, a Flying Saucers Members Society group think that he is a visitor from outer space.",
+        "air_date": "1966-01-01",
+        "season_number": 1,
+        "episode_number": 41,
+        "runtime": 6,
+        "still_path": "/qfsppBfsqMkQ5IBw65dxwE9Tbfb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447602,
+        "name": "Wolfcraft vs. Witchcraft",
+        "overview": "The Three Little Pigs ask for Winnie's help with the Big Bad Wolf. Winnie uses her witchcraft to protect the pigs. The wolf tries to learn sorcery but it backfires. Winnie helps the wolf and the grateful wolf is now the Big Good Wolf.",
+        "air_date": "1966-01-01",
+        "season_number": 1,
+        "episode_number": 42,
+        "runtime": 6,
+        "still_path": "/quSRlHRtRAfB2URKoCu0g8mS85l.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342747,
+        "name": "Not So Idle Idol",
+        "overview": "Yellow Pinkie steals a golden idol and only Secret can locate its whereabouts.",
+        "air_date": "1966-01-08",
+        "season_number": 1,
+        "episode_number": 43,
+        "runtime": 6,
+        "still_path": "/kpk9CptGuUOCI6Btlp1yCVYvUKK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447575,
+        "name": "The Ghost is Clear",
+        "overview": "Wilbur, a little ghost, is alone, and it's his birthday. His parents are out house-haunting. He invites Squiddly to a birthday party, and Squiddly shows up... not knowing that Wilbur's a ghost.",
+        "air_date": "1966-01-08",
+        "season_number": 1,
+        "episode_number": 44,
+        "runtime": 6,
+        "still_path": "/p6vH3rYkClwY1CXfCvD25RB1UEL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447603,
+        "name": "Tallyho the Hunter",
+        "overview": "Hunting season has started so Winnie decides to protect the animals by using her witchcraft and changing into various animals.",
+        "air_date": "1966-01-08",
+        "season_number": 1,
+        "episode_number": 45,
+        "runtime": 6,
+        "still_path": "/1uVs2g2xZVuCZHFb0xrK9djUfT1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342748,
+        "name": "Gold Rushed",
+        "overview": "While vacationing in Washington D.C., Secret and Morocco chase after Yellow Pinkie, who stole gold bullion from the Granbovian embassy.",
+        "air_date": "1966-01-15",
+        "season_number": 1,
+        "episode_number": 46,
+        "runtime": 6,
+        "still_path": "/jpjnNhRHxf22nLw3OmWWU60sQO8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447576,
+        "name": "Lucky Ducky",
+        "overview": "Squiddly Diddly is pestered by a duck who wants to make Bubbleland his winter home.",
+        "air_date": "1966-01-15",
+        "season_number": 1,
+        "episode_number": 47,
+        "runtime": 6,
+        "still_path": "/hDBR3hMWnQyq5rs5SIzSw5jWLgQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447604,
+        "name": "Witch Hitch",
+        "overview": "Winnie hears that a UFO is over the White House. Winnie flies to Washington and finds an alien threatening to destroy the world. The alien tries to prove its superiority over humans but it is no match for Winnie's witchcraft. Winnie eventually sends the alien back to its planet.",
+        "air_date": "1966-01-15",
+        "season_number": 1,
+        "episode_number": 48,
+        "runtime": 6,
+        "still_path": "/6d4jwtqizcHFyQ7hRbwdEmD897b.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342749,
+        "name": "Double Ex-Double Cross",
+        "overview": "Secret and Morocco investigate the petrified population of Okey Dokey Isle, where they encounter the responsible perpetrator, Double-Ex.",
+        "air_date": "1966-01-22",
+        "season_number": 1,
+        "episode_number": 49,
+        "runtime": 6,
+        "still_path": "/zlDWA7znO8O6VyhYA4qSZ9i1M7d.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447577,
+        "name": "Foxy Seal",
+        "overview": "When Chief Winchley orders Squiddly to keep busy when he steps out, Squiddly meets a seal who sends him out of Bubbleland by using bubbles and Squiddly pops out of his bubble and lands in the woods and meets a fox who is being pursued by a not-so-bright dog, so Squiddly helps him out by pretending he's the fox himself.",
+        "air_date": "1966-01-22",
+        "season_number": 1,
+        "episode_number": 50,
+        "runtime": 6,
+        "still_path": "/zRYgqyb4IPlUQn0qcLnTb2KdFtJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447605,
+        "name": "Ugly Duckling Trouble",
+        "overview": "Winnie saves an ugly duckling from jumping over a cliff. Granting the duck's request not to be a duck anymore, Winnie changes it into several different types of animals. The duck gets into trouble being those other animals and is grateful when it is finally changed back into a duck.",
+        "air_date": "1966-01-22",
+        "season_number": 1,
+        "episode_number": 51,
+        "runtime": 6,
+        "still_path": "/6VEBuhZhfvFq6buaIapXSvZhAYe.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342750,
+        "name": "Captain Kidd's Not Kidding",
+        "overview": "Secret and Morocco go aboard a Spanish galleon to investigate the ghost of Captain Kidd, who is actually Yellow Pinkie seeking gold.",
+        "air_date": "1966-01-29",
+        "season_number": 1,
+        "episode_number": 52,
+        "runtime": 6,
+        "still_path": "/ayzb3bL6Kzre3bht5MJvsFOy7qp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447578,
+        "name": "Squiddly Double Diddly",
+        "overview": "A spy disguises himself as Squiddly Diddly which causes confusion for the Chief.",
+        "air_date": "1966-01-29",
+        "season_number": 1,
+        "episode_number": 53,
+        "runtime": 6,
+        "still_path": "/is4sI3DKeAunCK3MbEdL3zsDnX3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447606,
+        "name": "Witch Witch is Witch",
+        "overview": "Winnie is asked to baby sit for two boys. After putting the kids to bed, she falls asleep. The kids then take her magic wand and perform various tricks. After they change themselves into gorillas they can't remember the magic words to change them back. Winnie's broom wakes Winnie and then Winnie changes everything back to normal as the boys' parents are coming home.",
+        "air_date": "1966-01-29",
+        "season_number": 1,
+        "episode_number": 54,
+        "runtime": 6,
+        "still_path": "/2FUmTbRb3hDPpOVPiA2gljPMJ2d.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1860798,
+        "name": "Bold Rush",
+        "overview": "Morocco takes the liberty of locating a gold shipment, stolen by Yellow Pinkie all by himself. Secret discreetly assists during his vacation.",
+        "air_date": "1966-02-05",
+        "season_number": 1,
+        "episode_number": 55,
+        "runtime": 6,
+        "still_path": "/yAOMoowLu3gJI523mZuC2ijBGqq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447580,
+        "name": "Hollywood Folly",
+        "overview": "Inspired to be an actor by one of his favorite actors, Waverly Walrus, Squiddly leaves Bubbleland to go to Hollywood to meet him and do acting.",
+        "air_date": "1966-02-05",
+        "season_number": 1,
+        "episode_number": 56,
+        "runtime": 6,
+        "still_path": "/9rN7rQsHnUVeJaa4nL7WJ9pI198.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447607,
+        "name": "Good Little Scout",
+        "overview": "Tom Thumb is sad. The other boy scouts won't let him camp with them because he's too small. Winnie decides to take Tom camping herself. With a little clandestine help from Winnie, Tom rescues the other scouts from a raft about to go over waterfalls. Tom is then named leader of their troop.",
+        "air_date": "1966-02-05",
+        "season_number": 1,
+        "episode_number": 57,
+        "runtime": 6,
+        "still_path": "/uoO2PpzIz7KuLDhFWJXD3ORc3z9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 342751,
+        "name": "Tusk-Tusk",
+        "overview": "Secret and Morocco try to find a missing elephant that was taken prisoner by the Grand Wazir to overthrow the Rajah.",
+        "air_date": "1966-02-12",
+        "season_number": 1,
+        "episode_number": 58,
+        "runtime": 6,
+        "still_path": "/8YMzk6CR90wLgv08t65EKWsLSfd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447581,
+        "name": "One Black Knight",
+        "overview": "Squiddly inherits a castle in Luxuryberg. He's suddenly rich. It's in the will: it's all his... except that if something happens to him, it goes to the evil Black Knight.",
+        "air_date": "1966-02-12",
+        "season_number": 1,
+        "episode_number": 59,
+        "runtime": 6,
+        "still_path": "/2PPmJgs9PFPEbxzDVsGwAwbeAli.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447608,
+        "name": "Potluck",
+        "overview": "Winnie takes a job as a waitress at a cafe. She mixes up a brew of soup made of dinosaur bones and spider's web, and she scares away all the customers.",
+        "air_date": "1966-02-12",
+        "season_number": 1,
+        "episode_number": 60,
+        "runtime": 6,
+        "still_path": "/raWLfbMNig3ufQq2xnaM9kxZFfz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447550,
+        "name": "Robot Rout",
+        "overview": "Yellow Pinkie is promoted to President, due to a mass robotic brainwashing of the citizens. Secret and Morocco head to Yellow Pinkie's lab to confront him, but he turns Morocco against Secret.",
+        "air_date": "1966-09-10",
+        "season_number": 1,
+        "episode_number": 61,
+        "runtime": 6,
+        "still_path": "/86xmy4WEgYK2T4BXCPz6EQqrR4n.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447582,
+        "name": "Yo Ho Ho",
+        "overview": "Squiddly finds a time machine out in the desert, gets in it, and starts playing with the controls. He finds himself back in time and on a ship being attacked by Blackbeard the pirate.",
+        "air_date": "1966-09-10",
+        "season_number": 1,
+        "episode_number": 62,
+        "runtime": 6,
+        "still_path": "/2XZ2ph1PItzz9oMZoSZQgpP9dki.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447609,
+        "name": "Pussycat Man",
+        "overview": "The cops call on Pussycat Man to stop the two-headed villain, the Thinker. Winnie, a big fan of Pussycat Man, hears about it over the radio and decides to go meet him. She accidentally makes him faint and decides to take his place to stop the Thinker from robbing a bank. Winnie, as Pussycat Man, foils the robbery attempt using her witchcraft. Afterwards, she convinces the real Pussycat Man that he stopped the robbers.",
+        "air_date": "1966-09-10",
+        "season_number": 1,
+        "episode_number": 63,
+        "runtime": 6,
+        "still_path": "/1aDbfziUa7W3d6c8iwL8H7Es8Wt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447551,
+        "name": "The Pink Sky Mobile",
+        "overview": "Secret and Morocco battle Yellow Pinkie in his new Pink Sky Mobile against their Spy Car. Both of them end up with scooting vehicles.",
+        "air_date": "1966-09-17",
+        "season_number": 1,
+        "episode_number": 64,
+        "runtime": 6,
+        "still_path": "/vUdhonWwQLn18FeAM7Qb7rJVAiw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447584,
+        "name": "Phoney Fish",
+        "overview": "A pair of crooks disguise themselves as snorkel fish to rob the box-office money from Squiddly and the Chief.",
+        "air_date": "1966-09-17",
+        "season_number": 1,
+        "episode_number": 65,
+        "runtime": 6,
+        "still_path": "/hl2MnwQBfGGz1JEI4EeORmtxsAY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447610,
+        "name": "Sheriff Winnie",
+        "overview": "Winnie crash lands into a western town and falls on the mayor. The mayor appoints Winnie as sheriff to take care of the infamous Brushface Burns. Winnie stops the crook from robbing a bank by using her witchcraft. Winnie also stops Brushface from robbing a train, rustling cattle, and robbing a stagecoach. In the end, Brushface decides to give up his evil ways and chases after Winnie in courtship.",
+        "air_date": "1966-09-17",
+        "season_number": 1,
+        "episode_number": 66,
+        "runtime": 6,
+        "still_path": "/9y551y5A1Nx74qEWOvknUEkQ9OD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447552,
+        "name": "Scuba-Duba Duba",
+        "overview": "Secret and Morocco are assigned to recover a missile stolen by the spy Scuba Duba before he can destroy the city, which is being held for ransom.",
+        "air_date": "1966-09-24",
+        "season_number": 1,
+        "episode_number": 67,
+        "runtime": 6,
+        "still_path": "/r1QV5nNpc451gVsaHtSlEHEFyu5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447585,
+        "name": "Gnatman",
+        "overview": "Squiddly wants to escape Bubbleland in search of his dreams of being a crime fighter.",
+        "air_date": "1966-09-24",
+        "season_number": 1,
+        "episode_number": 68,
+        "runtime": 6,
+        "still_path": "/fdVyYpJKkD7vLUWj0PinRdPjoU0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447611,
+        "name": "Wee Winnie Witch",
+        "overview": "Wee Winnie, Winnie's niece, stops by for a visit. Winnie has her hands full undoing Wee Winnie's mischievous magic. Her niece refuses to go to bed, prompting Winnie to apply some corporal punishment.",
+        "air_date": "1966-09-24",
+        "season_number": 1,
+        "episode_number": 69,
+        "runtime": 6,
+        "still_path": "/mNI7UX8qSrDy2oXMqLfx4Hx2g0V.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447553,
+        "name": "Hi-Spy",
+        "overview": "Secret is sent to confront the evil scientific criminology master Hi-Spy face-to-face in France, but Secret cannot outsmart him.",
+        "air_date": "1966-10-01",
+        "season_number": 1,
+        "episode_number": 70,
+        "runtime": 6,
+        "still_path": "/cn05HxNt708RLIxfM6mt8WjHQYq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447586,
+        "name": "Robot Squid",
+        "overview": "Chief Winchley replaces Squiddly with a robot squid. But when the robot malfunctions, it's up to Squiddly to save everybody in Bubbleland.",
+        "air_date": "1966-10-01",
+        "season_number": 1,
+        "episode_number": 71,
+        "runtime": 6,
+        "still_path": "/A0SDkUCNe21YzBA3PXaDzXHhv11.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447612,
+        "name": "Sea Dogged",
+        "overview": "An evil ship captain shanghais Winnie into being the ship's cook. The captain's attempts to enforce his rule over Winnie are no match for Winnie's witchcraft. Winnie eventually sinks the ship and brings the captain to justice.",
+        "air_date": "1966-10-01",
+        "season_number": 1,
+        "episode_number": 72,
+        "runtime": 6,
+        "still_path": "/zQHjJULO61cbRbtIF5BVrLIXUX1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447554,
+        "name": "Spy in the Sky",
+        "overview": "Hi-Spy is intent on causing destruction on the globe with his armed satellite. Secret and Morocco head to the satellite to halt his plans.",
+        "air_date": "1966-10-08",
+        "season_number": 1,
+        "episode_number": 73,
+        "runtime": 6,
+        "still_path": "/ndPFLcETPdfuEP3xRkQcK9bcUl4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447587,
+        "name": "Jewel Finger",
+        "overview": "A crook named Jewel Finger tries to get his diamond back from Squiddly.",
+        "air_date": "1966-10-08",
+        "season_number": 1,
+        "episode_number": 74,
+        "runtime": 6,
+        "still_path": "/sYxPyCHEOwvPCaLTfNDG2v9FkDu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447613,
+        "name": "Wild Wild Witch",
+        "overview": "A tornado carries Winnie away to Wizardland, home of the Wild Wizard. She follows a path and arrives at the wizard's castle. It turns out the mighty wizard is just a small man on stilts who can't get his magic to work correctly. Winnie gets the wizard a job on television as the world's funniest magician.",
+        "air_date": "1966-10-08",
+        "season_number": 1,
+        "episode_number": 75,
+        "runtime": 6,
+        "still_path": "/8VgmgJ3AUOScDwAesbEgKKD6Nuy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447555,
+        "name": "Ship of Spies",
+        "overview": "Secret and Morocco are assigned to locate Hi-Spy's invisible ship and put his plan out of action.",
+        "air_date": "1966-10-15",
+        "season_number": 1,
+        "episode_number": 76,
+        "runtime": 6,
+        "still_path": "/jcDnXfZX3E7xjcAVKi0KQO9KEJT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447588,
+        "name": "Baby Squidder",
+        "overview": "A baby gets lost inside Bubbleland and it is up to Squiddly to protect him from all the other more dangerous attractions.",
+        "air_date": "1966-10-15",
+        "season_number": 1,
+        "episode_number": 77,
+        "runtime": 6,
+        "still_path": "/cbLZV7arKv82DAqZvyODrfHhvqT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3447615,
+        "name": "Hollywood or Busted",
+        "overview": "A Roger Moore spoof. Winnie wins a free trip to Hollywood and a date with actor Roger Glamour from the Acme soap contest. Winnie lands a job playing a witch in Roger's latest monster picture. Winnie sets up a stewardess with her date with Roger and goes out with Frankenstein instead.",
+        "air_date": "1966-10-15",
+        "season_number": 1,
+        "episode_number": 78,
+        "runtime": 6,
+        "still_path": "/j9z2awFI7MpgR3MFMELMRdGjZTP.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0058847:1:1",
         "title": "Sub Swiper",
+        "released": "1965-10-02",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1965-10-02T00:00:00.000Z",
         "overview": "Secret and Morocco are assigned to locate a vanished atomic submarine in the hands of Captain Ahab.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/1/w780.jpg",
-        "moviedb_id": 342752
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A45AZYySkizuHMwhY61M3Iuy8FM.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:2",
         "title": "Way Out Squiddly",
+        "released": "1965-10-02",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1965-10-02T00:00:01.000Z",
         "overview": "A spaceship lands outside Bubbleland and aliens kidnap Squiddly to run tests on a typical \"Earth Man.\" Needless to say, Squiddly ruins their plans to invade Earth.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/2/w780.jpg",
-        "moviedb_id": 3447556
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wZz9Jho2fyAi1qGd25TfulkBDN.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:3",
         "title": "Have Broom Will Travel",
+        "released": "1965-10-02",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1965-10-02T00:00:02.000Z",
         "overview": "Winnie gets a job babysitting some terrible twins. The twins' shenanigans are no match for Winnie's witchcraft. Much to the parents' surprise, the twins think that Winnie was the best babysitter ever.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/3/w780.jpg",
-        "moviedb_id": 3447589
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uX3sJpYZSm37Cd1Bx7T1vlrEFQC.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:4",
         "title": "Masked Granny",
+        "released": "1965-10-09",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1965-10-09T00:00:00.000Z",
         "overview": "Secret and Morocco have a mission to secure the Bombay Bomb in the Pentagon, whilst the Masked Granny undergoes a heist to steal it.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/4/w780.jpg",
-        "moviedb_id": 342761
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ck1tZU2Ze50mu2VrRX42rQjJV29.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:5",
         "title": "Show Biz Squid",
+        "released": "1965-10-09",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1965-10-09T00:00:01.000Z",
         "overview": "Squiddly is jealous of the new dolphins attracting crowds at Bubbleland. He runs away and shows off his surfing skills, landing himself in trouble with a hotel detective. In his quest to be a star, Squiddly also causes quite a commotion among visiting tourists.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/5/w780.jpg",
-        "moviedb_id": 3447557
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dbWN0PTktfscB1xsF1eIPjQlSQU.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:6",
         "title": "Prince of a Pup",
+        "released": "1965-10-09",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1965-10-09T00:00:02.000Z",
         "overview": "The queen enlists Winnie's help to get rid of Snow White. Winnie puts her to sleep with a magic apple. Winnie accidentally eats some of the apple and is also put to sleep. Only a prince's kiss can wake them. A dog named Prince comes by and licks Winnie as a real prince is walking by. Winnie thinks the real prince woke her and chases after him. The real prince wakes Snow White and Prince, the dog, chases after Winnie.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/6/w780.jpg",
-        "moviedb_id": 3447590
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zoUUup3qBolt2RL9oSZ2cYNXq5n.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:7",
         "title": "Scotland Yard Caper",
+        "released": "1965-10-16",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1965-10-16T00:00:00.000Z",
         "overview": "Secret receives orders from Scotland Yard to recover the stolen crown jewels. He does, but is accused of being the thief himself by the police.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/7/w780.jpg",
-        "moviedb_id": 342762
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4WUyer7U1OeCxNjrqlqjZe5k1qb.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:8",
         "title": "The Canvas Back Squid",
+        "released": "1965-10-16",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1965-10-16T00:00:01.000Z",
         "overview": "Squiddly Diddly enters the squared circle when a promoter sets him up to wrestle the powerful Crusher.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/8/w780.jpg",
-        "moviedb_id": 3447558
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g4rctWg14DRPXaWVKwADrzPyrUj.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:9",
         "title": "Operation Broom Switch",
+        "released": "1965-10-16",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1965-10-16T00:00:02.000Z",
         "overview": "Two spies steal Winnie's broom and replace it with a regular broom. They can't get the broom to fly so they return it to Winnie and demand to know the secret words. Winnie gives them a painful broom flying lesson, chases them away and turns them into frogs.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/9/w780.jpg",
-        "moviedb_id": 3447591
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4I9BRIuBnjowQN1hCsLZk3m0AUr.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:10",
         "title": "Robin Hood & His Merry Muggs",
+        "released": "1965-10-23",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1965-10-23T00:00:00.000Z",
         "overview": "Secret and Morocco try to track down some thieves who are using a Robin Hood television show to cover their thefts.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/10/w780.jpg",
-        "moviedb_id": 342753
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rulIRiBkdDGubYLVBl77lRd2EX1.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:11",
         "title": "Nervous Service",
+        "released": "1965-10-23",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1965-10-23T00:00:01.000Z",
         "overview": "Squiddly escapes Bubbleland and unknowingly signs up for the Navy.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/11/w780.jpg",
-        "moviedb_id": 3447559
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b2AofjGVb8PzRTh7KHQ61k3yMYc.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:12",
         "title": "The Hansel and Gretel Case",
+        "released": "1965-10-23",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1965-10-23T00:00:02.000Z",
         "overview": "Two kids are lost in the woods. They meet Winnie at her house and pretend to be Hansel and Gretel. Without Winnie's permission, the kids take off on Winnie's broom and eventually land back in their own yard. When they tell their mother what happened, she doesn't believe them. When they try to prove their adventure by showing their mother the broom, it's gone. Winnie had retrieved it. The mother punishes the kids for telling fibs.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/12/w780.jpg",
-        "moviedb_id": 3447592
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yie7o0b9mq4HoCxA1UhnasdNY1L.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:13",
         "title": "Wolf in Cheap Cheap Clothing",
+        "released": "1965-10-30",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1965-10-30T00:00:00.000Z",
         "overview": "Secret and Morocco are sent to stop Wily Wolf from smuggling sheep. Secret lures him into a trap with a Little Red Riding Hood scenario.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/13/w780.jpg",
-        "moviedb_id": 342754
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jjIdEjJOhRAqs1gKcXS9mgNkSfZ.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:14",
         "title": "Westward Ha!",
+        "released": "1965-10-30",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1965-10-30T00:00:01.000Z",
         "overview": "The Chief won't let Squiddly watch his favorite Western TV show, so our squid hero heads West for some genuine rootin'- tootin' action.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/14/w780.jpg",
-        "moviedb_id": 3447560
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lusDPcRRcgNy1j7E0oOKGFKiV5p.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:15",
         "title": "The Little Big League",
+        "released": "1965-10-30",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1965-10-30T00:00:02.000Z",
         "overview": "A pitcher on a kid's baseball team is too sick to play. Winnie volunteers to pitch for them. Her witchcraft baseball is amazing and is witnessed by some major league scouts. The scouts want to sign her up and she goes with them in their car. When she realizes the scouts only want her, not the whole team, she disappears and goes back to the kids.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/15/w780.jpg",
-        "moviedb_id": 3447593
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7arwqWNZkjrDcKbZe9DM3ylNznU.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:16",
         "title": "Royal Run Around",
+        "released": "1965-11-06",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1965-11-06T00:00:00.000Z",
         "overview": "Secret and Morocco are assigned to safeguard Pasha Panchabaggie, but Pasha rides away on his flying carpet and proves difficult to catch.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/16/w780.jpg",
-        "moviedb_id": 342755
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c2VOmYgKvO1G6cfbbEwnutcknor.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:17",
         "title": "Sea Grunt",
+        "released": "1965-11-06",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1965-11-06T00:00:01.000Z",
         "overview": "In this spoof of the series \"Sea Hunt,\" Squiddly gets an unexpected surprise when he's cast in an underwater TV show.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/17/w780.jpg",
-        "moviedb_id": 3447561
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t8IWu6u7y09VU4ABHmJxpgxCgmr.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:18",
         "title": "Schoolteacher Winnie",
+        "released": "1965-11-06",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "1965-11-06T00:00:02.000Z",
         "overview": "Winnie gets a job sweeping at a school. The kids are so unruly that the teacher runs away. Winnie meets the teacher outside and the teacher gives Winnie her teaching job too. Winnie uses her witchcraft and broom to discipline and teach the class. The teacher returns to well-behaved pupils now eager to learn.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/18/w780.jpg",
-        "moviedb_id": 3447594
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5uo9y8eO7ABhibPuSC97JWBdPh0.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:19",
         "title": "Yellow Pinkie",
+        "released": "1965-11-13",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "1965-11-13T00:00:00.000Z",
         "overview": "Secret and Morocco are sent to catch an enemy agent called Yellow Pinkie, who seems to be too smart for them.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/19/w780.jpg",
-        "moviedb_id": 342763
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3sB3fxKh5Ix0zVTuUtcEZvO1UsG.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:20",
         "title": "Chief Cook and Bottle Washer",
+        "released": "1965-11-13",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "1965-11-13T00:00:01.000Z",
         "overview": "Squiddly gets the title job when he's picked up by a pirate ship.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/20/w780.jpg",
-        "moviedb_id": 3447564
+        "thumbnail": "https://image.tmdb.org/t/p/w500/izmmnXKp7Z3o1Ut9SERrgDWBMj5.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:21",
         "title": "Good Red Riding Hood",
+        "released": "1965-11-13",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "1965-11-13T00:00:02.000Z",
         "overview": "Red Riding Hood visits Winnie on her way to Granny's house. When Red leaves, Winnie warns her about a bad wolf. A wolf is mad about Red's detour and tells Winnie he'll meet Red at Granny's house. Winnie flies ahead and changes places with Granny. Winnie uses her witchcraft and broom on the wolf when he tries to get her. When Red Riding Hood finally arrives, the wolf is recuperating in Granny's bed from Winnie's painful lesson.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/21/w780.jpg",
-        "moviedb_id": 3447595
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8yglLl9iUIL3PJkIzzWLtPqECxf.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:22",
         "title": "Five Is A Crowd",
+        "released": "1965-11-20",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "1965-11-20T00:00:00.000Z",
         "overview": "Dr. Dangit creates five robot duplicates of Secret Squirrel to commit crimes and frame the real one for them. Secret follows the duplicates to Dangit's hideout and turns them against him.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/22/w780.jpg",
-        "moviedb_id": 342756
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hiskBTwVKuVFesAqLUIR0bcCby.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:23",
         "title": "Squid on the Skids",
+        "released": "1965-11-20",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "1965-11-20T00:00:01.000Z",
         "overview": "Up in arms over a deep-sea beauty, Squiddly Diddly competes for the affections of the pretty squidess.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/23/w780.jpg",
-        "moviedb_id": 3447566
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xszxNAFp7Cf28eu77n5RcN6b2h3.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:24",
         "title": "Winnie’s Baby",
+        "released": "1965-11-20",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "1965-11-20T00:00:02.000Z",
         "overview": "A stork delivers a baby with no address to Winnie. Winnie names the baby Spooky and takes care of it with the help of her witchcraft.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/24/w780.jpg",
-        "moviedb_id": 3447596
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mOFvrbigqmkTEc1TTm4ChjjHtJ5.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:25",
         "title": "It Stopped Training",
+        "released": "1965-11-27",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "1965-11-27T00:00:00.000Z",
         "overview": "Secret and Morocco are put on a case to recover the Silver Streak Express train, which is stolen by Yellow Pinkie with a shrinking ray gun.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/25/w780.jpg",
-        "moviedb_id": 342757
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b4MR9a1OZv15QmLZOPPloagEnwB.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:26",
         "title": "Double Trouble",
+        "released": "1965-11-27",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "1965-11-27T00:00:01.000Z",
         "overview": "When Chief Winchley gets disappointed at Squiddly after he fails an act, he tells Squiddly to leave. Due to the similarity of their costumes, Squiddly gets mistaken by people at a masquerade party for a guy named Louie. Back at Bubbleland, Chief Winchley brings back Louie instead of Squiddly.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/26/w780.jpg",
-        "moviedb_id": 3447569
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kpJ082uPEcN4ACOuBt9DwStowJ1.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:27",
         "title": "How Now Cinderella",
+        "released": "1965-11-27",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "1965-11-27T00:00:02.000Z",
         "overview": "Two kids return Winnie's cat and have to stay at her house until a storm passes. While they are waiting, Winnie tells a story of how she helped Cinderella by filling in for her missing fairy godmother.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/27/w780.jpg",
-        "moviedb_id": 3447597
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uGQ1VThOMa8BxrqEpKNdp8QDmAJ.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:28",
         "title": "Wacky Secret Weapon",
+        "released": "1965-12-04",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "1965-12-04T00:00:00.000Z",
         "overview": "Secret and Morocco are assigned to protect a secret weapon only to lose it to Yellow Pinkie, but they pin him down at the seaport.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/28/w780.jpg",
-        "moviedb_id": 342758
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k37xRqE785KLGaFPsxIo61F7tpO.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:29",
         "title": "Squid Kid",
+        "released": "1966-12-04",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "1966-12-04T00:00:00.000Z",
         "overview": "A kid comes to the aquarium and wants to take Squiddly home. All is fine until his dad becomes aware.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/29/w780.jpg",
-        "moviedb_id": 3447570
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rIfn6MdL0ol7dkSppcBS851SyVv.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:30",
         "title": "Have Broom Will Zoom",
+        "released": "1965-12-04",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "1966-12-04T00:00:01.000Z",
         "overview": "Aliens from Planet X abduct Winnie and take her back to their planet. The leader wants her broom so he can make more and use them to attack Earth. Winnie plays various tricks on the leader and then decides to go home.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/30/w780.jpg",
-        "moviedb_id": 3447598
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wRTpNnUi3XLfwqdYqEnAjcffWe7.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:31",
         "title": "Cuckoo Clock Cuckoo",
+        "released": "1965-12-11",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "1966-12-04T00:00:02.000Z",
         "overview": "Secret receives a mission from England to retrieve Big Ben, stolen by a giant who wants to make a cuckoo clock out of it.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/31/w780.jpg",
-        "moviedb_id": 342759
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oTUNGkz5yVWzPaA6pRHJuT097hG.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:32",
         "title": "Booty and the Beast",
+        "released": "1965-12-11",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "1966-12-04T00:00:03.000Z",
         "overview": "Tired of swabbing the poop deck, Squiddly goes on a treasure hunt.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/32/w780.jpg",
-        "moviedb_id": 3447571
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iYUx7MQ3qvVpopv5NOpCCzq3IoX.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:33",
         "title": "Winnie the Sheriff",
+        "released": "1965-12-11",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "1966-12-04T00:00:04.000Z",
         "overview": "Winnie, on vacation in the U.S.A., visits the old western town of Crooked Gulch. The men in the town are happy to see a woman, despite her being a witch, since there are no women in the town. Dreadful Dalton attacks the town and the cowardly men leave and make Winnie the sheriff. Winnie teaches the Dalton gang a lesson using her witchcraft. The men return and before taking her leave, Winnie sends a stagecoach full of women to the town.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/33/w780.jpg",
-        "moviedb_id": 3447599
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zGWJo6DbFrmv7Hwdpa5WbOrjtb1.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:34",
         "title": "Catty Cornered",
+        "released": "1965-12-18",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "1966-12-04T00:00:05.000Z",
         "overview": "Upon being called in by a scientist, Secret and Morocco attempt to catch what seems to be a cat containing explosive atoms inside. Unfortunately, a cat-chasing dog makes their task difficult.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/34/w780.jpg",
-        "moviedb_id": 342760
+        "thumbnail": "https://image.tmdb.org/t/p/w500/42O8mnc6pz210FPvNs5aQKo7O7Q.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:35",
         "title": "Clowning Around",
+        "released": "1965-12-18",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "1966-12-04T00:00:06.000Z",
         "overview": "Squiddly runs away to the circus to seek fun and excitement and disguises himself as a clown.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/35/w780.jpg",
-        "moviedb_id": 3447572
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zBDdjsSr7YMJjEZ0HAyNkuGkXvm.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:36",
         "title": "Welcome Wagging",
+        "released": "1965-12-18",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "1966-12-04T00:00:07.000Z",
         "overview": "Winnie, feeling sorry for the one remaining little dog in an animal shelter, searches for a good home for the pet. None of the three places she picked works out for the dog and the dog runs back to Winnie's house. Winnie names the dog Spooky and decides to keep it for herself.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/36/w780.jpg",
-        "moviedb_id": 3447600
+        "thumbnail": "https://image.tmdb.org/t/p/w500/29869UO1VkLyhruAtG6Ee6725ZP.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:37",
         "title": "Leave Wheel Enough Alone",
+        "released": "1965-12-25",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "1966-12-04T00:00:08.000Z",
         "overview": "Secret and Morocco try to catch Yellow Pinkie, who stole all the gold from the mint, but will have to chase him in a car race first.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/37/w780.jpg",
-        "moviedb_id": 342746
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vk8bzO1TQqeqxbmP89tWAJFIoZG.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:38",
         "title": "Surprise Prize",
+        "released": "1966-12-25",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "1966-12-25T00:00:00.000Z",
         "overview": "When Chief Winchley wins a trip to Tahiti, Squiddly gets accidentally locked in Chief Winchley's luggage trunk.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/38/w780.jpg",
-        "moviedb_id": 3447573
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3ii3i7VEC7gC940s5RWo21x22Ix.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:39",
         "title": "Shoo-Spy",
+        "released": "1965-12-25",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "1966-12-25T00:00:01.000Z",
         "overview": "A Pentagon general enlists Winnie to capture the evil Dr. Zero. Winnie finds the doctor and uses her witchcraft to repel his attempts to destroy her. Winnie convinces the doctor to give up his evil ways.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/39/w780.jpg",
-        "moviedb_id": 3447601
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4RGvyrE00vUnV91fGhadQRA1VC9.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:40",
         "title": "Jester Minute",
+        "released": "1966-01-01",
         "season": 1,
         "episode": 40,
-        "number": 40,
-        "released": "1966-12-25T00:00:02.000Z",
         "overview": "Secret and Morocco are sent to safeguard the king's crown, only for it to be stolen by Yellow Pinkie. Secret thwarts every one of his enemy's traps in order to recover the king's crown.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/40/w780.jpg",
-        "moviedb_id": 1860797
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iIMlymozmprFNYwUqG5BW2WBHkd.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:41",
         "title": "Naughty Astronaut",
+        "released": "1966-01-01",
         "season": 1,
         "episode": 41,
-        "number": 41,
-        "released": "1966-12-25T00:00:03.000Z",
         "overview": "When The Chief is planning to send a balloon up to the sky with fireworks attached to it that reads \"Come to Bubbleland\" for a publicity scheme, Squiddly floats out of Bubbleland onto it and when he hits the ground out in a desert, a Flying Saucers Members Society group think that he is a visitor from outer space.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/41/w780.jpg",
-        "moviedb_id": 3447574
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qfsppBfsqMkQ5IBw65dxwE9Tbfb.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:42",
         "title": "Wolfcraft vs. Witchcraft",
+        "released": "1966-01-01",
         "season": 1,
         "episode": 42,
-        "number": 42,
-        "released": "1966-12-25T00:00:04.000Z",
         "overview": "The Three Little Pigs ask for Winnie's help with the Big Bad Wolf. Winnie uses her witchcraft to protect the pigs. The wolf tries to learn sorcery but it backfires. Winnie helps the wolf and the grateful wolf is now the Big Good Wolf.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/42/w780.jpg",
-        "moviedb_id": 3447602
+        "thumbnail": "https://image.tmdb.org/t/p/w500/quSRlHRtRAfB2URKoCu0g8mS85l.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:43",
         "title": "Not So Idle Idol",
+        "released": "1966-01-08",
         "season": 1,
         "episode": 43,
-        "number": 43,
-        "released": "1966-12-25T00:00:05.000Z",
         "overview": "Yellow Pinkie steals a golden idol and only Secret can locate its whereabouts.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/43/w780.jpg",
-        "moviedb_id": 342747
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kpk9CptGuUOCI6Btlp1yCVYvUKK.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:44",
         "title": "The Ghost is Clear",
+        "released": "1966-01-08",
         "season": 1,
         "episode": 44,
-        "number": 44,
-        "released": "1966-12-25T00:00:06.000Z",
         "overview": "Wilbur, a little ghost, is alone, and it's his birthday. His parents are out house-haunting. He invites Squiddly to a birthday party, and Squiddly shows up... not knowing that Wilbur's a ghost.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/44/w780.jpg",
-        "moviedb_id": 3447575
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p6vH3rYkClwY1CXfCvD25RB1UEL.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:45",
         "title": "Tallyho the Hunter",
+        "released": "1966-01-08",
         "season": 1,
         "episode": 45,
-        "number": 45,
-        "released": "1966-12-25T00:00:07.000Z",
         "overview": "Hunting season has started so Winnie decides to protect the animals by using her witchcraft and changing into various animals.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/45/w780.jpg",
-        "moviedb_id": 3447603
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1uVs2g2xZVuCZHFb0xrK9djUfT1.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:46",
         "title": "Gold Rushed",
+        "released": "1966-01-15",
         "season": 1,
         "episode": 46,
-        "number": 46,
-        "released": "1966-12-25T00:00:08.000Z",
         "overview": "While vacationing in Washington D.C., Secret and Morocco chase after Yellow Pinkie, who stole gold bullion from the Granbovian embassy.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/46/w780.jpg",
-        "moviedb_id": 342748
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jpjnNhRHxf22nLw3OmWWU60sQO8.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:47",
         "title": "Lucky Ducky",
+        "released": "1966-01-15",
         "season": 1,
         "episode": 47,
-        "number": 47,
-        "released": "1966-12-25T00:00:09.000Z",
         "overview": "Squiddly Diddly is pestered by a duck who wants to make Bubbleland his winter home.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/47/w780.jpg",
-        "moviedb_id": 3447576
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hDBR3hMWnQyq5rs5SIzSw5jWLgQ.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:48",
         "title": "Witch Hitch",
+        "released": "1966-01-15",
         "season": 1,
         "episode": 48,
-        "number": 48,
-        "released": "1966-12-25T00:00:10.000Z",
         "overview": "Winnie hears that a UFO is over the White House. Winnie flies to Washington and finds an alien threatening to destroy the world. The alien tries to prove its superiority over humans but it is no match for Winnie's witchcraft. Winnie eventually sends the alien back to its planet.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/48/w780.jpg",
-        "moviedb_id": 3447604
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6d4jwtqizcHFyQ7hRbwdEmD897b.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:49",
         "title": "Double Ex-Double Cross",
+        "released": "1966-01-22",
         "season": 1,
         "episode": 49,
-        "number": 49,
-        "released": "1966-12-25T00:00:11.000Z",
         "overview": "Secret and Morocco investigate the petrified population of Okey Dokey Isle, where they encounter the responsible perpetrator, Double-Ex.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/49/w780.jpg",
-        "moviedb_id": 342749
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zlDWA7znO8O6VyhYA4qSZ9i1M7d.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:50",
         "title": "Foxy Seal",
+        "released": "1966-01-22",
         "season": 1,
         "episode": 50,
-        "number": 50,
-        "released": "1966-12-25T00:00:12.000Z",
         "overview": "When Chief Winchley orders Squiddly to keep busy when he steps out, Squiddly meets a seal who sends him out of Bubbleland by using bubbles and Squiddly pops out of his bubble and lands in the woods and meets a fox who is being pursued by a not-so-bright dog, so Squiddly helps him out by pretending he's the fox himself.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/50/w780.jpg",
-        "moviedb_id": 3447577
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zRYgqyb4IPlUQn0qcLnTb2KdFtJ.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:51",
         "title": "Ugly Duckling Trouble",
+        "released": "1966-01-22",
         "season": 1,
         "episode": 51,
-        "number": 51,
-        "released": "1966-12-25T00:00:13.000Z",
         "overview": "Winnie saves an ugly duckling from jumping over a cliff. Granting the duck's request not to be a duck anymore, Winnie changes it into several different types of animals. The duck gets into trouble being those other animals and is grateful when it is finally changed back into a duck.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/51/w780.jpg",
-        "moviedb_id": 3447605
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6VEBuhZhfvFq6buaIapXSvZhAYe.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:52",
         "title": "Captain Kidd's Not Kidding",
+        "released": "1966-01-29",
         "season": 1,
         "episode": 52,
-        "number": 52,
-        "released": "1966-12-25T00:00:14.000Z",
         "overview": "Secret and Morocco go aboard a Spanish galleon to investigate the ghost of Captain Kidd, who is actually Yellow Pinkie seeking gold.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/52/w780.jpg",
-        "moviedb_id": 342750
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ayzb3bL6Kzre3bht5MJvsFOy7qp.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:53",
         "title": "Squiddly Double Diddly",
+        "released": "1966-01-29",
         "season": 1,
         "episode": 53,
-        "number": 53,
-        "released": "1966-12-25T00:00:15.000Z",
         "overview": "A spy disguises himself as Squiddly Diddly which causes confusion for the Chief.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/53/w780.jpg",
-        "moviedb_id": 3447578
+        "thumbnail": "https://image.tmdb.org/t/p/w500/is4sI3DKeAunCK3MbEdL3zsDnX3.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:54",
         "title": "Witch Witch is Witch",
+        "released": "1966-01-29",
         "season": 1,
         "episode": 54,
-        "number": 54,
-        "released": "1966-12-25T00:00:16.000Z",
         "overview": "Winnie is asked to baby sit for two boys. After putting the kids to bed, she falls asleep. The kids then take her magic wand and perform various tricks. After they change themselves into gorillas they can't remember the magic words to change them back. Winnie's broom wakes Winnie and then Winnie changes everything back to normal as the boys' parents are coming home.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/54/w780.jpg",
-        "moviedb_id": 3447606
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2FUmTbRb3hDPpOVPiA2gljPMJ2d.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:55",
         "title": "Bold Rush",
+        "released": "1966-02-05",
         "season": 1,
         "episode": 55,
-        "number": 55,
-        "released": "1966-12-25T00:00:17.000Z",
         "overview": "Morocco takes the liberty of locating a gold shipment, stolen by Yellow Pinkie all by himself. Secret discreetly assists during his vacation.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/55/w780.jpg",
-        "moviedb_id": 1860798
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yAOMoowLu3gJI523mZuC2ijBGqq.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:56",
         "title": "Hollywood Folly",
+        "released": "1966-02-05",
         "season": 1,
         "episode": 56,
-        "number": 56,
-        "released": "1966-12-25T00:00:18.000Z",
         "overview": "Inspired to be an actor by one of his favorite actors, Waverly Walrus, Squiddly leaves Bubbleland to go to Hollywood to meet him and do acting.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/56/w780.jpg",
-        "moviedb_id": 3447580
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9rN7rQsHnUVeJaa4nL7WJ9pI198.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:57",
         "title": "Good Little Scout",
+        "released": "1966-02-05",
         "season": 1,
         "episode": 57,
-        "number": 57,
-        "released": "1966-12-25T00:00:19.000Z",
         "overview": "Tom Thumb is sad. The other boy scouts won't let him camp with them because he's too small. Winnie decides to take Tom camping herself. With a little clandestine help from Winnie, Tom rescues the other scouts from a raft about to go over waterfalls. Tom is then named leader of their troop.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/57/w780.jpg",
-        "moviedb_id": 3447607
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uoO2PpzIz7KuLDhFWJXD3ORc3z9.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:58",
         "title": "Tusk-Tusk",
+        "released": "1966-02-12",
         "season": 1,
         "episode": 58,
-        "number": 58,
-        "released": "1966-12-25T00:00:20.000Z",
         "overview": "Secret and Morocco try to find a missing elephant that was taken prisoner by the Grand Wazir to overthrow the Rajah.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/58/w780.jpg",
-        "moviedb_id": 342751
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8YMzk6CR90wLgv08t65EKWsLSfd.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:59",
         "title": "One Black Knight",
+        "released": "1966-02-12",
         "season": 1,
         "episode": 59,
-        "number": 59,
-        "released": "1966-12-25T00:00:21.000Z",
         "overview": "Squiddly inherits a castle in Luxuryberg. He's suddenly rich. It's in the will: it's all his... except that if something happens to him, it goes to the evil Black Knight.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/59/w780.jpg",
-        "moviedb_id": 3447581
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2PPmJgs9PFPEbxzDVsGwAwbeAli.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:60",
         "title": "Potluck",
+        "released": "1966-02-12",
         "season": 1,
         "episode": 60,
-        "number": 60,
-        "released": "1966-12-25T00:00:22.000Z",
         "overview": "Winnie takes a job as a waitress at a cafe. She mixes up a brew of soup made of dinosaur bones and spider's web, and she scares away all the customers.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/60/w780.jpg",
-        "moviedb_id": 3447608
+        "thumbnail": "https://image.tmdb.org/t/p/w500/raWLfbMNig3ufQq2xnaM9kxZFfz.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:61",
         "title": "Robot Rout",
+        "released": "1966-09-10",
         "season": 1,
         "episode": 61,
-        "number": 61,
-        "released": "1966-12-25T00:00:23.000Z",
         "overview": "Yellow Pinkie is promoted to President, due to a mass robotic brainwashing of the citizens. Secret and Morocco head to Yellow Pinkie's lab to confront him, but he turns Morocco against Secret.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/61/w780.jpg",
-        "moviedb_id": 3447550
+        "thumbnail": "https://image.tmdb.org/t/p/w500/86xmy4WEgYK2T4BXCPz6EQqrR4n.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:62",
         "title": "Yo Ho Ho",
+        "released": "1966-09-10",
         "season": 1,
         "episode": 62,
-        "number": 62,
-        "released": "1966-12-25T00:00:24.000Z",
         "overview": "Squiddly finds a time machine out in the desert, gets in it, and starts playing with the controls. He finds himself back in time and on a ship being attacked by Blackbeard the pirate.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/62/w780.jpg",
-        "moviedb_id": 3447582
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2XZ2ph1PItzz9oMZoSZQgpP9dki.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:63",
         "title": "Pussycat Man",
+        "released": "1966-09-10",
         "season": 1,
         "episode": 63,
-        "number": 63,
-        "released": "1966-12-25T00:00:25.000Z",
         "overview": "The cops call on Pussycat Man to stop the two-headed villain, the Thinker. Winnie, a big fan of Pussycat Man, hears about it over the radio and decides to go meet him. She accidentally makes him faint and decides to take his place to stop the Thinker from robbing a bank. Winnie, as Pussycat Man, foils the robbery attempt using her witchcraft. Afterwards, she convinces the real Pussycat Man that he stopped the robbers.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/63/w780.jpg",
-        "moviedb_id": 3447609
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1aDbfziUa7W3d6c8iwL8H7Es8Wt.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:64",
         "title": "The Pink Sky Mobile",
+        "released": "1966-09-17",
         "season": 1,
         "episode": 64,
-        "number": 64,
-        "released": "1966-12-25T00:00:26.000Z",
         "overview": "Secret and Morocco battle Yellow Pinkie in his new Pink Sky Mobile against their Spy Car. Both of them end up with scooting vehicles.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/64/w780.jpg",
-        "moviedb_id": 3447551
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vUdhonWwQLn18FeAM7Qb7rJVAiw.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:65",
         "title": "Phoney Fish",
+        "released": "1966-09-17",
         "season": 1,
         "episode": 65,
-        "number": 65,
-        "released": "1966-12-25T00:00:27.000Z",
         "overview": "A pair of crooks disguise themselves as snorkel fish to rob the box-office money from Squiddly and the Chief.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/65/w780.jpg",
-        "moviedb_id": 3447584
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hl2MnwQBfGGz1JEI4EeORmtxsAY.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:66",
         "title": "Sheriff Winnie",
+        "released": "1966-09-17",
         "season": 1,
         "episode": 66,
-        "number": 66,
-        "released": "1966-12-25T00:00:28.000Z",
         "overview": "Winnie crash lands into a western town and falls on the mayor. The mayor appoints Winnie as sheriff to take care of the infamous Brushface Burns. Winnie stops the crook from robbing a bank by using her witchcraft. Winnie also stops Brushface from robbing a train, rustling cattle, and robbing a stagecoach. In the end, Brushface decides to give up his evil ways and chases after Winnie in courtship.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/66/w780.jpg",
-        "moviedb_id": 3447610
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9y551y5A1Nx74qEWOvknUEkQ9OD.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:67",
         "title": "Scuba-Duba Duba",
+        "released": "1966-09-24",
         "season": 1,
         "episode": 67,
-        "number": 67,
-        "released": "1966-12-25T00:00:29.000Z",
         "overview": "Secret and Morocco are assigned to recover a missile stolen by the spy Scuba Duba before he can destroy the city, which is being held for ransom.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/67/w780.jpg",
-        "moviedb_id": 3447552
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r1QV5nNpc451gVsaHtSlEHEFyu5.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:68",
         "title": "Gnatman",
+        "released": "1966-09-24",
         "season": 1,
         "episode": 68,
-        "number": 68,
-        "released": "1966-12-25T00:00:30.000Z",
         "overview": "Squiddly wants to escape Bubbleland in search of his dreams of being a crime fighter.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/68/w780.jpg",
-        "moviedb_id": 3447585
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fdVyYpJKkD7vLUWj0PinRdPjoU0.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:69",
         "title": "Wee Winnie Witch",
+        "released": "1966-09-24",
         "season": 1,
         "episode": 69,
-        "number": 69,
-        "released": "1966-12-25T00:00:31.000Z",
         "overview": "Wee Winnie, Winnie's niece, stops by for a visit. Winnie has her hands full undoing Wee Winnie's mischievous magic. Her niece refuses to go to bed, prompting Winnie to apply some corporal punishment.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/69/w780.jpg",
-        "moviedb_id": 3447611
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mNI7UX8qSrDy2oXMqLfx4Hx2g0V.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:70",
         "title": "Hi-Spy",
+        "released": "1966-10-01",
         "season": 1,
         "episode": 70,
-        "number": 70,
-        "released": "1966-12-25T00:00:32.000Z",
         "overview": "Secret is sent to confront the evil scientific criminology master Hi-Spy face-to-face in France, but Secret cannot outsmart him.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/70/w780.jpg",
-        "moviedb_id": 3447553
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cn05HxNt708RLIxfM6mt8WjHQYq.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:71",
         "title": "Robot Squid",
+        "released": "1966-10-01",
         "season": 1,
         "episode": 71,
-        "number": 71,
-        "released": "1966-12-25T00:00:33.000Z",
         "overview": "Chief Winchley replaces Squiddly with a robot squid. But when the robot malfunctions, it's up to Squiddly to save everybody in Bubbleland.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/71/w780.jpg",
-        "moviedb_id": 3447586
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A0SDkUCNe21YzBA3PXaDzXHhv11.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:72",
         "title": "Sea Dogged",
+        "released": "1966-10-01",
         "season": 1,
         "episode": 72,
-        "number": 72,
-        "released": "1966-12-25T00:00:34.000Z",
         "overview": "An evil ship captain shanghais Winnie into being the ship's cook. The captain's attempts to enforce his rule over Winnie are no match for Winnie's witchcraft. Winnie eventually sinks the ship and brings the captain to justice.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/72/w780.jpg",
-        "moviedb_id": 3447612
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zQHjJULO61cbRbtIF5BVrLIXUX1.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:73",
         "title": "Spy in the Sky",
+        "released": "1966-10-08",
         "season": 1,
         "episode": 73,
-        "number": 73,
-        "released": "1966-12-25T00:00:35.000Z",
         "overview": "Hi-Spy is intent on causing destruction on the globe with his armed satellite. Secret and Morocco head to the satellite to halt his plans.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/73/w780.jpg",
-        "moviedb_id": 3447554
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ndPFLcETPdfuEP3xRkQcK9bcUl4.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:74",
         "title": "Jewel Finger",
+        "released": "1966-10-08",
         "season": 1,
         "episode": 74,
-        "number": 74,
-        "released": "1966-12-25T00:00:36.000Z",
         "overview": "A crook named Jewel Finger tries to get his diamond back from Squiddly.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/74/w780.jpg",
-        "moviedb_id": 3447587
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sYxPyCHEOwvPCaLTfNDG2v9FkDu.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:75",
         "title": "Wild Wild Witch",
+        "released": "1966-10-08",
         "season": 1,
         "episode": 75,
-        "number": 75,
-        "released": "1966-12-25T00:00:37.000Z",
         "overview": "A tornado carries Winnie away to Wizardland, home of the Wild Wizard. She follows a path and arrives at the wizard's castle. It turns out the mighty wizard is just a small man on stilts who can't get his magic to work correctly. Winnie gets the wizard a job on television as the world's funniest magician.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/75/w780.jpg",
-        "moviedb_id": 3447613
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8VgmgJ3AUOScDwAesbEgKKD6Nuy.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:76",
         "title": "Ship of Spies",
+        "released": "1966-10-15",
         "season": 1,
         "episode": 76,
-        "number": 76,
-        "released": "1966-12-25T00:00:38.000Z",
         "overview": "Secret and Morocco are assigned to locate Hi-Spy's invisible ship and put his plan out of action.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/76/w780.jpg",
-        "moviedb_id": 3447555
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jcDnXfZX3E7xjcAVKi0KQO9KEJT.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:77",
         "title": "Baby Squidder",
+        "released": "1966-10-15",
         "season": 1,
         "episode": 77,
-        "number": 77,
-        "released": "1966-12-25T00:00:39.000Z",
         "overview": "A baby gets lost inside Bubbleland and it is up to Squiddly to protect him from all the other more dangerous attractions.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/77/w780.jpg",
-        "moviedb_id": 3447588
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cbLZV7arKv82DAqZvyODrfHhvqT.jpg",
+        "runtime": 6
       },
       {
         "id": "tt0058847:1:78",
         "title": "Hollywood or Busted",
+        "released": "1966-10-15",
         "season": 1,
         "episode": 78,
-        "number": 78,
-        "released": "1966-12-25T00:00:40.000Z",
         "overview": "A Roger Moore spoof. Winnie wins a free trip to Hollywood and a date with actor Roger Glamour from the Acme soap contest. Winnie lands a job playing a witch in Roger's latest monster picture. Winnie sets up a stewardess with her date with Roger and goes out with Frankenstein instead.",
-        "thumbnail": "https://episodes.metahub.space/tt0058847/1/78/w780.jpg",
-        "moviedb_id": 3447615
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j9z2awFI7MpgR3MFMELMRdGjZTP.jpg",
+        "runtime": 6
       }
     ]
   }

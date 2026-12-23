@@ -19,589 +19,1084 @@
     "imdb": "tt0296416",
     "tmdb_id": "44377",
     "tvdb_id": "270222",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1994-04-06",
+        "episode_count": 52,
+        "poster_path": "/9wIpp5q2yCYsv5aNcBYxuq6fvm1.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2503526,
+        "name": "The Forest Is Suffocating!",
+        "overview": "",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 1353717,
+        "name": "Beautiful As Snow",
+        "overview": "",
+        "air_date": "1994-04-06",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": "/uwINPLOFZyDLp0C2DXhcgUzFDJ9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1353718,
+        "name": "A Wild Ambition",
+        "overview": "",
+        "air_date": "1994-04-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": "/dXNsVf0hELX71vE3AmUdnoOT5HZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480253,
+        "name": "A Meeting On A Sunny Day",
+        "overview": "",
+        "air_date": "1994-04-20",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": "/gPcD3besTbILweXvBfz44PG3zfV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480254,
+        "name": "The Promise Was Kept",
+        "overview": "",
+        "air_date": "1994-04-27",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": "/z3Y8bXng1DmPm96VLlU5Vc8x2B2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480255,
+        "name": "A Chance For Love And Hope",
+        "overview": "",
+        "air_date": "1994-05-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": "/A1IHZwCZuXGZ2V8kz3WkPEX5cqH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480256,
+        "name": "The Seven Dwarfs",
+        "overview": "",
+        "air_date": "1994-05-11",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": "/kQczYJhHJeUrVWNyCynGX1DF0Yt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480257,
+        "name": "A New Family",
+        "overview": "",
+        "air_date": "1994-05-18",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 25,
+        "still_path": "/fgDCCrE380eLOBOO7tMYvZrff7w.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480258,
+        "name": "The Jolly Prince And The Magic Flowers",
+        "overview": "",
+        "air_date": "1994-05-25",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 25,
+        "still_path": "/iH32foWD2uABcsdzVBhXfCbiyOX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480259,
+        "name": "The Meeting Under The Stairs",
+        "overview": "",
+        "air_date": "1994-06-01",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 25,
+        "still_path": "/lWx780sVwx0RCGTJi9ynQDf0ZVt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480260,
+        "name": "A Letter From Richard",
+        "overview": "",
+        "air_date": "1994-06-08",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 25,
+        "still_path": "/vhUKbTT8ocppaf0ratzGeHrq985.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480261,
+        "name": "A Dangerous Adventure At The Castle",
+        "overview": "",
+        "air_date": "1994-06-15",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 25,
+        "still_path": "/w0BYFFz80fnx0u77LKjSYmtzIns.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480264,
+        "name": "The Smile Of A Friend",
+        "overview": "",
+        "air_date": "1994-06-22",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 25,
+        "still_path": "/ighCcx0pzoRqNMazHFMRXrxM3Zu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480265,
+        "name": "A Green-Blue Devil",
+        "overview": "",
+        "air_date": "1994-06-29",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 25,
+        "still_path": "/61pjOcwXc7Gl1snXrrUeccjFYUl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480266,
+        "name": "The Lost White Flower",
+        "overview": "",
+        "air_date": "1994-07-06",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 25,
+        "still_path": "/ytzGWxDx4IUr6MYDo0YQVKK9wi4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480267,
+        "name": "A Rainbow-Coloured Frog",
+        "overview": "",
+        "air_date": "1994-07-13",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 25,
+        "still_path": "/mwEIpFKxKrgOClD9uCry28hvx4v.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480268,
+        "name": "The Butterflies",
+        "overview": "",
+        "air_date": "1994-07-20",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 25,
+        "still_path": "/u3KzCRflcurTY8DYHDC5rKpI4Wf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480269,
+        "name": "A Spell In The Moonlit Night",
+        "overview": "",
+        "air_date": "1994-07-27",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 25,
+        "still_path": "/wXE3QoRzao7sDUXG0RErK517kpE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480270,
+        "name": "The Ice Country",
+        "overview": "",
+        "air_date": "1994-08-03",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 25,
+        "still_path": "/c2mQ7kCCgZxyiI4xeRwahXkXnya.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480271,
+        "name": "A Little Child",
+        "overview": "",
+        "air_date": "1994-08-10",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 25,
+        "still_path": "/xSx8rVRm7TF3KMCGfIJM7w9yuYj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480272,
+        "name": "Goodness Of Heart",
+        "overview": "",
+        "air_date": "1994-08-17",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 25,
+        "still_path": "/5EzzW5ecVukje2d7imSYH8epGjV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480273,
+        "name": "Good-Bye Jolly",
+        "overview": "",
+        "air_date": "1994-08-24",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 25,
+        "still_path": "/ox0D9R3Clb4opNzs0z5boJpeXXV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480274,
+        "name": "A Strange Egg",
+        "overview": "",
+        "air_date": "1994-08-31",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 25,
+        "still_path": "/bJ6FHMYxY9B7IF2Cat6FWb1o7Fj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480275,
+        "name": "The Legendary Mountain",
+        "overview": "",
+        "air_date": "1994-09-07",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 25,
+        "still_path": "/djmSr78AmAhp0qraPgngC2ApBvW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480276,
+        "name": "A Little Fairy",
+        "overview": "",
+        "air_date": "1994-09-14",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 25,
+        "still_path": "/NerfzltHK2YtmqVt5ztQNKyJBT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480277,
+        "name": "A Voice From Long Ago",
+        "overview": "",
+        "air_date": "1994-09-21",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 25,
+        "still_path": "/uigOhRFS15YsUKqTlfkATBCkc3s.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480278,
+        "name": "A Timeless Love",
+        "overview": "",
+        "air_date": "1994-09-28",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 25,
+        "still_path": "/7EAAsU1RFuU9jsEXSWBudg3S8BY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480279,
+        "name": "A Pleasant Surprise",
+        "overview": "",
+        "air_date": "1994-10-05",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 25,
+        "still_path": "/fVDuUy3eqCLQbnpKgi9eJo7jJj4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480280,
+        "name": "A Lovely Girl",
+        "overview": "",
+        "air_date": "1994-10-12",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 25,
+        "still_path": "/jk6r08Zh2z7wayLNEIgslCLatoD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480282,
+        "name": "A Boy From Woods",
+        "overview": "",
+        "air_date": "1994-10-19",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 25,
+        "still_path": "/cwmaWFB86svmULns4oFxnr60Slk.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480283,
+        "name": "Looking For The Flower Of Hope",
+        "overview": "",
+        "air_date": "1994-10-26",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 25,
+        "still_path": "/wF440ngFyMDuK93zQdABsWsqlFq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480284,
+        "name": "A Gift From Mary",
+        "overview": "",
+        "air_date": "1994-11-02",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 25,
+        "still_path": "/zNh0Ucl80oMGLawHfONGPh6qSvE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480285,
+        "name": "Snow White's Awaking",
+        "overview": "",
+        "air_date": "1994-11-09",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 25,
+        "still_path": "/sgmKzZACQxlBF2jrPYG1PbummTM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480286,
+        "name": "The Evil Fog",
+        "overview": "",
+        "air_date": "1994-11-16",
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 25,
+        "still_path": "/jjk5oAGeL1gmlrhuugkIJb4iyIu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480287,
+        "name": "Ronny's Stratagem",
+        "overview": "",
+        "air_date": "1994-11-23",
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 25,
+        "still_path": "/sH9b611yPvt2PGJu0O2O9u354HR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480288,
+        "name": "The Pendant Of Love",
+        "overview": "",
+        "air_date": "1994-11-30",
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 25,
+        "still_path": "/vhBWs6Xkx5yifeyhbykiRpi84aM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480289,
+        "name": "The Miracle",
+        "overview": "",
+        "air_date": "1994-12-07",
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 25,
+        "still_path": "/9oK3v6xBsAmHusc93LXfYXNh3pR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480290,
+        "name": "The Departure",
+        "overview": "",
+        "air_date": "1994-12-14",
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 25,
+        "still_path": "/tamFxGvfZZnL3eXORFvI5O6qoEP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480291,
+        "name": "The Flight",
+        "overview": "",
+        "air_date": "1994-12-21",
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 25,
+        "still_path": "/xqWPPujxWnvwMhTWW8hp7JidSpl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480292,
+        "name": "A Hope For The Future",
+        "overview": "",
+        "air_date": "1994-12-28",
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 25,
+        "still_path": "/rdyrDErBlZJphATpvghbHSAFLV2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480293,
+        "name": "The Memory",
+        "overview": "",
+        "air_date": "1995-01-04",
+        "season_number": 1,
+        "episode_number": 40,
+        "runtime": 25,
+        "still_path": "/3HqKSp5KLJKgF8MSpnVMvaFwfjy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480294,
+        "name": "The Flower Cries",
+        "overview": "",
+        "air_date": "1995-01-11",
+        "season_number": 1,
+        "episode_number": 41,
+        "runtime": 25,
+        "still_path": "/bM9IPncdqWd1VSxy7kGcyWzfvV3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480295,
+        "name": "A World Of Illusions",
+        "overview": "",
+        "air_date": "1995-01-25",
+        "season_number": 1,
+        "episode_number": 42,
+        "runtime": 25,
+        "still_path": "/vesDHAgDyNquk2DbfyGCcJ9SKlx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480296,
+        "name": "Girl's Tears",
+        "overview": "",
+        "air_date": "1995-02-01",
+        "season_number": 1,
+        "episode_number": 43,
+        "runtime": 25,
+        "still_path": "/tNJSwhj4PnUaR42ZQ5WjqGiELwj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480297,
+        "name": "Admirable Courage",
+        "overview": "",
+        "air_date": "1995-02-08",
+        "season_number": 1,
+        "episode_number": 44,
+        "runtime": 25,
+        "still_path": "/up7OSUfmGTdkLKc52nEozV0CRfn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480298,
+        "name": "A Prayer To The Moon",
+        "overview": "",
+        "air_date": "1995-02-15",
+        "season_number": 1,
+        "episode_number": 45,
+        "runtime": 25,
+        "still_path": "/vyDDQWI1a7O2RQHcRNKSYfjk63T.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480299,
+        "name": "The Mirror's Mystery",
+        "overview": "",
+        "air_date": "1995-02-22",
+        "season_number": 1,
+        "episode_number": 46,
+        "runtime": 25,
+        "still_path": "/vbzS54GSUFJNWApX2NAVqhTZuxX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480300,
+        "name": "Jonas The Great Magician",
+        "overview": "",
+        "air_date": "1995-03-01",
+        "season_number": 1,
+        "episode_number": 47,
+        "runtime": 25,
+        "still_path": "/236e98tMcAjg3PWMOS8dZr1aZzJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480301,
+        "name": "The Strength Of Mother Earth",
+        "overview": "",
+        "air_date": "1995-03-08",
+        "season_number": 1,
+        "episode_number": 48,
+        "runtime": 25,
+        "still_path": "/n1zhUcbuSC1YTGb4yxA7DHfIMBt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480303,
+        "name": "The Poisoned Apple",
+        "overview": "",
+        "air_date": "1995-03-15",
+        "season_number": 1,
+        "episode_number": 49,
+        "runtime": 25,
+        "still_path": "/qXHpTz9qvIH2ja9wQgaXeN51Z8W.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480304,
+        "name": "The Blue Hawk Has Arrived",
+        "overview": "",
+        "air_date": "1995-03-22",
+        "season_number": 1,
+        "episode_number": 50,
+        "runtime": 25,
+        "still_path": "/53uEF3viKKbmDwKOxgXXbf4Jpvd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1480305,
+        "name": "The Kiss",
+        "overview": "",
+        "air_date": "1995-03-29",
+        "season_number": 1,
+        "episode_number": 51,
+        "runtime": 25,
+        "still_path": "/4gfYTzuOw22hI9McVHLilYEMHMn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2559173,
+        "name": "Episode 52",
+        "overview": "",
+        "air_date": "1995-04-05",
+        "season_number": 1,
+        "episode_number": 52,
+        "runtime": 25,
+        "still_path": "/qYrGoTge8ZFFAt5KFiSJipLlkJr.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0296416:0:1",
         "title": "The Forest Is Suffocating!",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "1970-01-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/0/1/w780.jpg",
-        "moviedb_id": 2503526
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:1",
         "title": "Beautiful As Snow",
+        "released": "1994-04-06",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1994-04-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/1/w780.jpg",
-        "moviedb_id": 1353717
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uwINPLOFZyDLp0C2DXhcgUzFDJ9.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:2",
         "title": "A Wild Ambition",
+        "released": "1994-04-13",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1994-04-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/2/w780.jpg",
-        "moviedb_id": 1353718
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dXNsVf0hELX71vE3AmUdnoOT5HZ.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:3",
         "title": "A Meeting On A Sunny Day",
+        "released": "1994-04-20",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1994-04-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/3/w780.jpg",
-        "moviedb_id": 1480253
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gPcD3besTbILweXvBfz44PG3zfV.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:4",
         "title": "The Promise Was Kept",
+        "released": "1994-04-27",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1994-04-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/4/w780.jpg",
-        "moviedb_id": 1480254
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z3Y8bXng1DmPm96VLlU5Vc8x2B2.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:5",
         "title": "A Chance For Love And Hope",
+        "released": "1994-05-04",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1994-05-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/5/w780.jpg",
-        "moviedb_id": 1480255
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A1IHZwCZuXGZ2V8kz3WkPEX5cqH.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:6",
         "title": "The Seven Dwarfs",
+        "released": "1994-05-11",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1994-05-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/6/w780.jpg",
-        "moviedb_id": 1480256
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kQczYJhHJeUrVWNyCynGX1DF0Yt.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:7",
         "title": "A New Family",
+        "released": "1994-05-18",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1994-05-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/7/w780.jpg",
-        "moviedb_id": 1480257
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fgDCCrE380eLOBOO7tMYvZrff7w.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:8",
         "title": "The Jolly Prince And The Magic Flowers",
+        "released": "1994-05-25",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1994-05-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/8/w780.jpg",
-        "moviedb_id": 1480258
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iH32foWD2uABcsdzVBhXfCbiyOX.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:9",
         "title": "The Meeting Under The Stairs",
+        "released": "1994-06-01",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1994-06-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/9/w780.jpg",
-        "moviedb_id": 1480259
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lWx780sVwx0RCGTJi9ynQDf0ZVt.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:10",
         "title": "A Letter From Richard",
+        "released": "1994-06-08",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1994-06-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/10/w780.jpg",
-        "moviedb_id": 1480260
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vhUKbTT8ocppaf0ratzGeHrq985.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:11",
         "title": "A Dangerous Adventure At The Castle",
+        "released": "1994-06-15",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1994-06-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/11/w780.jpg",
-        "moviedb_id": 1480261
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w0BYFFz80fnx0u77LKjSYmtzIns.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:12",
         "title": "The Smile Of A Friend",
+        "released": "1994-06-22",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1994-06-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/12/w780.jpg",
-        "moviedb_id": 1480264
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ighCcx0pzoRqNMazHFMRXrxM3Zu.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:13",
         "title": "A Green-Blue Devil",
+        "released": "1994-06-29",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1994-06-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/13/w780.jpg",
-        "moviedb_id": 1480265
+        "thumbnail": "https://image.tmdb.org/t/p/w500/61pjOcwXc7Gl1snXrrUeccjFYUl.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:14",
         "title": "The Lost White Flower",
+        "released": "1994-07-06",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1994-07-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/14/w780.jpg",
-        "moviedb_id": 1480266
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ytzGWxDx4IUr6MYDo0YQVKK9wi4.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:15",
         "title": "A Rainbow-Coloured Frog",
+        "released": "1994-07-13",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1994-07-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/15/w780.jpg",
-        "moviedb_id": 1480267
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mwEIpFKxKrgOClD9uCry28hvx4v.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:16",
         "title": "The Butterflies",
+        "released": "1994-07-20",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1994-07-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/16/w780.jpg",
-        "moviedb_id": 1480268
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u3KzCRflcurTY8DYHDC5rKpI4Wf.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:17",
         "title": "A Spell In The Moonlit Night",
+        "released": "1994-07-27",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1994-07-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/17/w780.jpg",
-        "moviedb_id": 1480269
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wXE3QoRzao7sDUXG0RErK517kpE.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:18",
         "title": "The Ice Country",
+        "released": "1994-08-03",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "1994-08-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/18/w780.jpg",
-        "moviedb_id": 1480270
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c2mQ7kCCgZxyiI4xeRwahXkXnya.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:19",
         "title": "A Little Child",
+        "released": "1994-08-10",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "1994-08-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/19/w780.jpg",
-        "moviedb_id": 1480271
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xSx8rVRm7TF3KMCGfIJM7w9yuYj.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:20",
         "title": "Goodness Of Heart",
+        "released": "1994-08-17",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "1994-08-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/20/w780.jpg",
-        "moviedb_id": 1480272
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5EzzW5ecVukje2d7imSYH8epGjV.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:21",
         "title": "Good-Bye Jolly",
+        "released": "1994-08-24",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "1994-08-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/21/w780.jpg",
-        "moviedb_id": 1480273
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ox0D9R3Clb4opNzs0z5boJpeXXV.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:22",
         "title": "A Strange Egg",
+        "released": "1994-08-31",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "1994-08-31T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/22/w780.jpg",
-        "moviedb_id": 1480274
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bJ6FHMYxY9B7IF2Cat6FWb1o7Fj.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:23",
         "title": "The Legendary Mountain",
+        "released": "1994-09-07",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "1994-09-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/23/w780.jpg",
-        "moviedb_id": 1480275
+        "thumbnail": "https://image.tmdb.org/t/p/w500/djmSr78AmAhp0qraPgngC2ApBvW.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:24",
         "title": "A Little Fairy",
+        "released": "1994-09-14",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "1994-09-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/24/w780.jpg",
-        "moviedb_id": 1480276
+        "thumbnail": "https://image.tmdb.org/t/p/w500/NerfzltHK2YtmqVt5ztQNKyJBT.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:25",
         "title": "A Voice From Long Ago",
+        "released": "1994-09-21",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "1994-09-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/25/w780.jpg",
-        "moviedb_id": 1480277
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uigOhRFS15YsUKqTlfkATBCkc3s.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:26",
         "title": "A Timeless Love",
+        "released": "1994-09-28",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "1994-09-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/26/w780.jpg",
-        "moviedb_id": 1480278
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7EAAsU1RFuU9jsEXSWBudg3S8BY.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:27",
         "title": "A Pleasant Surprise",
+        "released": "1994-10-05",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "1994-10-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/27/w780.jpg",
-        "moviedb_id": 1480279
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fVDuUy3eqCLQbnpKgi9eJo7jJj4.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:28",
         "title": "A Lovely Girl",
+        "released": "1994-10-12",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "1994-10-12T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/28/w780.jpg",
-        "moviedb_id": 1480280
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jk6r08Zh2z7wayLNEIgslCLatoD.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:29",
         "title": "A Boy From Woods",
+        "released": "1994-10-19",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "1994-10-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/29/w780.jpg",
-        "moviedb_id": 1480282
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cwmaWFB86svmULns4oFxnr60Slk.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:30",
         "title": "Looking For The Flower Of Hope",
+        "released": "1994-10-26",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "1994-10-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/30/w780.jpg",
-        "moviedb_id": 1480283
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wF440ngFyMDuK93zQdABsWsqlFq.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:31",
         "title": "A Gift From Mary",
+        "released": "1994-11-02",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "1994-11-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/31/w780.jpg",
-        "moviedb_id": 1480284
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zNh0Ucl80oMGLawHfONGPh6qSvE.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:32",
         "title": "Snow White's Awaking",
+        "released": "1994-11-09",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "1994-11-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/32/w780.jpg",
-        "moviedb_id": 1480285
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sgmKzZACQxlBF2jrPYG1PbummTM.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:33",
         "title": "The Evil Fog",
+        "released": "1994-11-16",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "1994-11-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/33/w780.jpg",
-        "moviedb_id": 1480286
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jjk5oAGeL1gmlrhuugkIJb4iyIu.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:34",
         "title": "Ronny's Stratagem",
+        "released": "1994-11-23",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "1994-11-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/34/w780.jpg",
-        "moviedb_id": 1480287
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sH9b611yPvt2PGJu0O2O9u354HR.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:35",
         "title": "The Pendant Of Love",
+        "released": "1994-11-30",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "1994-11-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/35/w780.jpg",
-        "moviedb_id": 1480288
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vhBWs6Xkx5yifeyhbykiRpi84aM.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:36",
         "title": "The Miracle",
+        "released": "1994-12-07",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "1994-12-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/36/w780.jpg",
-        "moviedb_id": 1480289
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9oK3v6xBsAmHusc93LXfYXNh3pR.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:37",
         "title": "The Departure",
+        "released": "1994-12-14",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "1994-12-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/37/w780.jpg",
-        "moviedb_id": 1480290
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tamFxGvfZZnL3eXORFvI5O6qoEP.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:38",
         "title": "The Flight",
+        "released": "1994-12-21",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "1994-12-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/38/w780.jpg",
-        "moviedb_id": 1480291
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xqWPPujxWnvwMhTWW8hp7JidSpl.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:39",
         "title": "A Hope For The Future",
+        "released": "1994-12-28",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "1994-12-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/39/w780.jpg",
-        "moviedb_id": 1480292
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rdyrDErBlZJphATpvghbHSAFLV2.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:40",
         "title": "The Memory",
+        "released": "1995-01-04",
         "season": 1,
         "episode": 40,
-        "number": 40,
-        "released": "1995-01-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/40/w780.jpg",
-        "moviedb_id": 1480293
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3HqKSp5KLJKgF8MSpnVMvaFwfjy.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:41",
         "title": "The Flower Cries",
+        "released": "1995-01-11",
         "season": 1,
         "episode": 41,
-        "number": 41,
-        "released": "1995-01-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/41/w780.jpg",
-        "moviedb_id": 1480294
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bM9IPncdqWd1VSxy7kGcyWzfvV3.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:42",
         "title": "A World Of Illusions",
+        "released": "1995-01-25",
         "season": 1,
         "episode": 42,
-        "number": 42,
-        "released": "1995-01-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/42/w780.jpg",
-        "moviedb_id": 1480295
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vesDHAgDyNquk2DbfyGCcJ9SKlx.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:43",
         "title": "Girl's Tears",
+        "released": "1995-02-01",
         "season": 1,
         "episode": 43,
-        "number": 43,
-        "released": "1995-02-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/43/w780.jpg",
-        "moviedb_id": 1480296
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tNJSwhj4PnUaR42ZQ5WjqGiELwj.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:44",
         "title": "Admirable Courage",
+        "released": "1995-02-08",
         "season": 1,
         "episode": 44,
-        "number": 44,
-        "released": "1995-02-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/44/w780.jpg",
-        "moviedb_id": 1480297
+        "thumbnail": "https://image.tmdb.org/t/p/w500/up7OSUfmGTdkLKc52nEozV0CRfn.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:45",
         "title": "A Prayer To The Moon",
+        "released": "1995-02-15",
         "season": 1,
         "episode": 45,
-        "number": 45,
-        "released": "1995-02-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/45/w780.jpg",
-        "moviedb_id": 1480298
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vyDDQWI1a7O2RQHcRNKSYfjk63T.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:46",
         "title": "The Mirror's Mystery",
+        "released": "1995-02-22",
         "season": 1,
         "episode": 46,
-        "number": 46,
-        "released": "1995-02-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/46/w780.jpg",
-        "moviedb_id": 1480299
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vbzS54GSUFJNWApX2NAVqhTZuxX.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:47",
         "title": "Jonas The Great Magician",
+        "released": "1995-03-01",
         "season": 1,
         "episode": 47,
-        "number": 47,
-        "released": "1995-03-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/47/w780.jpg",
-        "moviedb_id": 1480300
+        "thumbnail": "https://image.tmdb.org/t/p/w500/236e98tMcAjg3PWMOS8dZr1aZzJ.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:48",
         "title": "The Strength Of Mother Earth",
+        "released": "1995-03-08",
         "season": 1,
         "episode": 48,
-        "number": 48,
-        "released": "1995-03-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/48/w780.jpg",
-        "moviedb_id": 1480301
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n1zhUcbuSC1YTGb4yxA7DHfIMBt.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:49",
         "title": "The Poisoned Apple",
+        "released": "1995-03-15",
         "season": 1,
         "episode": 49,
-        "number": 49,
-        "released": "1995-03-15T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/49/w780.jpg",
-        "moviedb_id": 1480303
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qXHpTz9qvIH2ja9wQgaXeN51Z8W.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:50",
         "title": "The Blue Hawk Has Arrived",
+        "released": "1995-03-22",
         "season": 1,
         "episode": 50,
-        "number": 50,
-        "released": "1995-03-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/50/w780.jpg",
-        "moviedb_id": 1480304
+        "thumbnail": "https://image.tmdb.org/t/p/w500/53uEF3viKKbmDwKOxgXXbf4Jpvd.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:51",
         "title": "The Kiss",
+        "released": "1995-03-29",
         "season": 1,
         "episode": 51,
-        "number": 51,
-        "released": "1995-03-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/51/w780.jpg",
-        "moviedb_id": 1480305
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4gfYTzuOw22hI9McVHLilYEMHMn.jpg",
+        "runtime": 25
       },
       {
         "id": "tt0296416:1:52",
         "title": "Episode 52",
+        "released": "1995-04-05",
         "season": 1,
         "episode": 52,
-        "number": 52,
-        "released": "1995-04-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0296416/1/52/w780.jpg",
-        "moviedb_id": 2559173
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qYrGoTge8ZFFAt5KFiSJipLlkJr.jpg",
+        "runtime": 25
       }
     ]
   }

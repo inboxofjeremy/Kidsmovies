@@ -15,226 +15,416 @@
     "imdb": "tt10687992",
     "tmdb_id": "100006",
     "tvdb_id": "378085",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-03-13",
+        "episode_count": 10,
+        "poster_path": "/woIeT6Ruusx4W2GkGY9aOdGv8Gd.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2021-01-22",
+        "episode_count": 10,
+        "poster_path": "/kv2C0NIdGsVYJeHmc59pl5F9XMg.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2179511,
+        "name": "Why Is It So Windy Today? Where Can We Find Quiet?",
+        "overview": "Nessy has found a red ribbon, when, uh-oh, the ribbon blows away! Poor Nessy! Jessy is Curious - Why is it so windy today? Maybe if they find out, they'll find Nessy's ribbon? Jessy's trying to write a song but there are too many distractions. Together with Nessy, she goes in search of Quiet. Jessy is Curious - Where is Quiet? And if she finds it, will she be able to finish her song in time?",
+        "air_date": "2020-03-13",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": "/hg27mMv5S6LTQGbDCs9Tm4Pmz5L.jpg",
+        "vote_average": 10
+      },
+      {
+        "id": 2188084,
+        "name": "How Can I Help You So You're Not Afraid of Thunder and Lightning? Why Is the Moon Out During the Day?",
+        "overview": "Nessy is running his first ever race! But when he realises a storm is coming, he gets too scared to run. Jessy is Curious - How can she help her friend not be scared? And what exactly is Thunder and Lightning? Jessy thinks it's Day, but Nessy thinks it's Night. Which is it? Jessy and Nessy are Curious - Why are both the Sun and Moon in the sky? If only they could talk to the Moon to find out!",
+        "air_date": "2020-03-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": "/rQGIOg6jsj03IhtbsB4GP2SfK3D.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 2188085,
+        "name": "How Did My Hair Get Like This? How Can We Make Fog Go Away?",
+        "overview": "It's the day of the Cara Park Picnic, but Jessy has woken up with Helmet Hair! Jessy is Curious - How can she get her hair back to its usual messiness for the Picnic Picture? Jessy and Nessy and their friends are playing soccer in the park. But when the fog rolls in, their ball gets lost. Jessy is Curious - How can they get rid of the fog and discover if Nessy really did score a goal?",
+        "air_date": "2020-03-13",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": "/AbJdSPOm44fBt7wQ7nvmHb2YVNS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2188086,
+        "name": "How Do We Cheer Our Friends Up? How Do Airplanes Stay Up in the Sky?",
+        "overview": "Dotty and the Dotlets are upset when they can't play basketball anymore. Jessy is Curious - How can they cheer their friends up? What could be wrong and how can they help them feel better? Jessy and Nessy are going on holidays to visit Jessy's Granny. They're so excited to be flying in an airplane! But Jessy is Curious - How do airplanes stay up in the sky? Is there any way for them to find out?",
+        "air_date": "2020-03-13",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": "/fFgW8BhAZK2KD6hFbyFByC42xzC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2188087,
+        "name": "Where Could Squiggles' Blankie Have Gone? Where Else Can We Find Echoes?",
+        "overview": "Squiggles' favourite Blankie has gone missing and she's upset. Jessy is Curious - Where could her Blankie have gone? And is there anything else that is as warm and soft and cuddly? Nessy waits at the train station for his Great Granny Grand Monster to visit for Great Grand Monster Day. Jessy is fascinated by the echoes she hears in the station. Jessy is Curious - Where else can they find echoes?",
+        "air_date": "2020-03-13",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": "/g649LED8ISEPm3Sojp8uSfnYwFz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2470034,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2020-03-20",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2470035,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2020-03-27",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2470036,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2020-04-03",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2470037,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "2020-04-10",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2470038,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": "2020-04-17",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5100210,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2021-01-22",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5100216,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2021-01-22",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5100222,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2021-01-22",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5100223,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2021-01-22",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5100224,
+        "name": "Episode 5",
+        "overview": "",
+        "air_date": "2021-01-22",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5100225,
+        "name": "Episode 6",
+        "overview": "",
+        "air_date": "2021-10-08",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5100226,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2021-10-08",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5100227,
+        "name": "Episode 8",
+        "overview": "",
+        "air_date": "2021-10-08",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5100228,
+        "name": "Episode 9",
+        "overview": "",
+        "air_date": "2021-10-08",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5100229,
+        "name": "Episode 10",
+        "overview": "",
+        "air_date": "2021-10-08",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt10687992:1:1",
         "title": "Why Is It So Windy Today? Where Can We Find Quiet?",
+        "released": "2020-03-13",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-03-13T00:00:00.000Z",
         "overview": "Nessy has found a red ribbon, when, uh-oh, the ribbon blows away! Poor Nessy! Jessy is Curious - Why is it so windy today? Maybe if they find out, they'll find Nessy's ribbon? Jessy's trying to write a song but there are too many distractions. Together with Nessy, she goes in search of Quiet. Jessy is Curious - Where is Quiet? And if she finds it, will she be able to finish her song in time?",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/1/1/w780.jpg",
-        "moviedb_id": 2179511
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hg27mMv5S6LTQGbDCs9Tm4Pmz5L.jpg",
+        "runtime": 22
       },
       {
         "id": "tt10687992:1:2",
         "title": "How Can I Help You So You're Not Afraid of Thunder and Lightning? Why Is the Moon Out During the Day?",
+        "released": "2020-03-13",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-03-13T00:00:01.000Z",
         "overview": "Nessy is running his first ever race! But when he realises a storm is coming, he gets too scared to run. Jessy is Curious - How can she help her friend not be scared? And what exactly is Thunder and Lightning? Jessy thinks it's Day, but Nessy thinks it's Night. Which is it? Jessy and Nessy are Curious - Why are both the Sun and Moon in the sky? If only they could talk to the Moon to find out!",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/1/2/w780.jpg",
-        "moviedb_id": 2188084
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rQGIOg6jsj03IhtbsB4GP2SfK3D.jpg",
+        "runtime": 22
       },
       {
         "id": "tt10687992:1:3",
         "title": "How Did My Hair Get Like This? How Can We Make Fog Go Away?",
+        "released": "2020-03-13",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-03-13T00:00:02.000Z",
         "overview": "It's the day of the Cara Park Picnic, but Jessy has woken up with Helmet Hair! Jessy is Curious - How can she get her hair back to its usual messiness for the Picnic Picture? Jessy and Nessy and their friends are playing soccer in the park. But when the fog rolls in, their ball gets lost. Jessy is Curious - How can they get rid of the fog and discover if Nessy really did score a goal?",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/1/3/w780.jpg",
-        "moviedb_id": 2188085
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AbJdSPOm44fBt7wQ7nvmHb2YVNS.jpg",
+        "runtime": 22
       },
       {
         "id": "tt10687992:1:4",
         "title": "How Do We Cheer Our Friends Up? How Do Airplanes Stay Up in the Sky?",
+        "released": "2020-03-13",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-03-13T00:00:03.000Z",
         "overview": "Dotty and the Dotlets are upset when they can't play basketball anymore. Jessy is Curious - How can they cheer their friends up? What could be wrong and how can they help them feel better? Jessy and Nessy are going on holidays to visit Jessy's Granny. They're so excited to be flying in an airplane! But Jessy is Curious - How do airplanes stay up in the sky? Is there any way for them to find out?",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/1/4/w780.jpg",
-        "moviedb_id": 2188086
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fFgW8BhAZK2KD6hFbyFByC42xzC.jpg",
+        "runtime": 22
       },
       {
         "id": "tt10687992:1:5",
         "title": "Where Could Squiggles' Blankie Have Gone? Where Else Can We Find Echoes?",
+        "released": "2020-03-13",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-03-13T00:00:04.000Z",
         "overview": "Squiggles' favourite Blankie has gone missing and she's upset. Jessy is Curious - Where could her Blankie have gone? And is there anything else that is as warm and soft and cuddly? Nessy waits at the train station for his Great Granny Grand Monster to visit for Great Grand Monster Day. Jessy is fascinated by the echoes she hears in the station. Jessy is Curious - Where else can they find echoes?",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/1/5/w780.jpg",
-        "moviedb_id": 2188087
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g649LED8ISEPm3Sojp8uSfnYwFz.jpg",
+        "runtime": 22
       },
       {
         "id": "tt10687992:1:6",
         "title": "Episode 6",
+        "released": "2020-03-20",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-03-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/1/6/w780.jpg",
-        "moviedb_id": 2470034
+        "runtime": 22
       },
       {
         "id": "tt10687992:1:7",
         "title": "Episode 7",
+        "released": "2020-03-27",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-03-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/1/7/w780.jpg",
-        "moviedb_id": 2470035
+        "runtime": 22
       },
       {
         "id": "tt10687992:1:8",
         "title": "Episode 8",
+        "released": "2020-04-03",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-04-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/1/8/w780.jpg",
-        "moviedb_id": 2470036
+        "runtime": 22
       },
       {
         "id": "tt10687992:1:9",
         "title": "Episode 9",
+        "released": "2020-04-10",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2020-04-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/1/9/w780.jpg",
-        "moviedb_id": 2470037
+        "runtime": 22
       },
       {
         "id": "tt10687992:1:10",
         "title": "Episode 10",
+        "released": "2020-04-17",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2020-04-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/1/10/w780.jpg",
-        "moviedb_id": 2470038
+        "runtime": 22
       },
       {
         "id": "tt10687992:2:1",
         "title": "Episode 1",
+        "released": "2021-01-22",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2021-01-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/2/1/w780.jpg",
-        "moviedb_id": 5100210
+        "runtime": 22
       },
       {
         "id": "tt10687992:2:2",
         "title": "Episode 2",
+        "released": "2021-01-22",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2021-01-22T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/2/2/w780.jpg",
-        "moviedb_id": 5100216
+        "runtime": 22
       },
       {
         "id": "tt10687992:2:3",
         "title": "Episode 3",
+        "released": "2021-01-22",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2021-01-22T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/2/3/w780.jpg",
-        "moviedb_id": 5100222
+        "runtime": 22
       },
       {
         "id": "tt10687992:2:4",
         "title": "Episode 4",
+        "released": "2021-01-22",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2021-01-22T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/2/4/w780.jpg",
-        "moviedb_id": 5100223
+        "runtime": 22
       },
       {
         "id": "tt10687992:2:5",
         "title": "Episode 5",
+        "released": "2021-01-22",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2021-01-22T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/2/5/w780.jpg",
-        "moviedb_id": 5100224
+        "runtime": 22
       },
       {
         "id": "tt10687992:2:6",
         "title": "Episode 6",
+        "released": "2021-10-08",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2021-10-08T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/2/6/w780.jpg",
-        "moviedb_id": 5100225
+        "runtime": 22
       },
       {
         "id": "tt10687992:2:7",
         "title": "Episode 7",
+        "released": "2021-10-08",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2021-10-08T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/2/7/w780.jpg",
-        "moviedb_id": 5100226
+        "runtime": 22
       },
       {
         "id": "tt10687992:2:8",
         "title": "Episode 8",
+        "released": "2021-10-08",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2021-10-08T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/2/8/w780.jpg",
-        "moviedb_id": 5100227
+        "runtime": 22
       },
       {
         "id": "tt10687992:2:9",
         "title": "Episode 9",
+        "released": "2021-10-08",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2021-10-08T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/2/9/w780.jpg",
-        "moviedb_id": 5100228
+        "runtime": 22
       },
       {
         "id": "tt10687992:2:10",
         "title": "Episode 10",
+        "released": "2021-10-08",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2021-10-08T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt10687992/2/10/w780.jpg",
-        "moviedb_id": 5100229
+        "runtime": 22
       }
     ]
   }

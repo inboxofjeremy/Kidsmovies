@@ -16,578 +16,912 @@
     "imdb": "tt1621350",
     "tmdb_id": "34535",
     "tvdb_id": "252098",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2010-01-09",
+        "episode_count": 52,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 787904,
+        "name": "The Forest Attacks!",
+        "overview": "Milo refuses to run a race because he thinks he was attacked by something in the forest. It turns out it's the Gorse bush which pops and ejects seeds in hot weather.",
+        "air_date": "2010-01-09",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787903,
+        "name": "The Sleepless Night",
+        "overview": "",
+        "air_date": "2010-01-09",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787905,
+        "name": "The Eyes of a Thief",
+        "overview": "",
+        "air_date": "2010-01-16",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787906,
+        "name": "Stranger Among Us",
+        "overview": "",
+        "air_date": "2010-01-16",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787907,
+        "name": "The Phantom Footprints",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787908,
+        "name": "Casting Call",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787909,
+        "name": "The Glowing Eyes",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787910,
+        "name": "The No Treasure Treasure Hunt",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787911,
+        "name": "A Flash of Silver",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787912,
+        "name": "Buggy Summer",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787913,
+        "name": "The Case of the Space Invader",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787915,
+        "name": "The Fur Growing Tree",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787916,
+        "name": "The Mystery of Old Gnarly",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787914,
+        "name": "Trouble at Turtle Pond",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787917,
+        "name": "Who Knocked Out Grizz?",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787918,
+        "name": "The Mysterious Vandal",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787919,
+        "name": "Cabana Drama",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787920,
+        "name": "The Great Flower Mystery",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787922,
+        "name": "Boo Radley's House",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787923,
+        "name": "The Case of the Invisible Visitor",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787921,
+        "name": "The Mysterious Red Spots",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787925,
+        "name": "The Mystery of the Big Stink",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787924,
+        "name": "The Ghastly Ghost Beetles",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787926,
+        "name": "A Three Star Mystery",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787927,
+        "name": "The Baffling Bubbles Mystery",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787928,
+        "name": "It's Raining Fish!",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787929,
+        "name": "The Mysterious Fog",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787930,
+        "name": "The Maple Syrup Mystery",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787933,
+        "name": "The Malfunctioning Magical Beans",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787932,
+        "name": "The Mystery of the Heavy Feet",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787931,
+        "name": "The Mysterious Fern",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787935,
+        "name": "The Go Kart Mystery",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787934,
+        "name": "The Mysterious Snow Rolls",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787937,
+        "name": "The Mysterious Itch",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787936,
+        "name": "The Night of Stars",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787939,
+        "name": "Ol' Fingerbone's Revenge!",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787940,
+        "name": "The Blue Mystery",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787938,
+        "name": "Bubble Trouble",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787943,
+        "name": "The Mysterious Falling Forest!",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787941,
+        "name": "The Magician's Wand",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 40,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787942,
+        "name": "The Mystery of Ricardo's Missing Head",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 41,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787946,
+        "name": "Who, What, When and How?",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 42,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787944,
+        "name": "The Mysterious Gold Rush",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 43,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787945,
+        "name": "The Mystery of the 99 Fish",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 44,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787947,
+        "name": "False Notes in Gnarly Woods",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 45,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787950,
+        "name": "The Artful Art Thief!",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 46,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787949,
+        "name": "The Case of the Disappearing Painting",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 47,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787948,
+        "name": "The Spirited Pearls",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 48,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787953,
+        "name": "The Haunting Sound",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 49,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787951,
+        "name": "The Marsh Mistery",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 50,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787954,
+        "name": "The Mysterious Sneeze",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 51,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 787952,
+        "name": "Long Live the Queen",
+        "overview": "",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 52,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt1621350:1:1",
         "title": "The Forest Attacks!",
+        "released": "2010-01-09",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2010-01-09T00:00:00.000Z",
         "overview": "Milo refuses to run a race because he thinks he was attacked by something in the forest. It turns out it's the Gorse bush which pops and ejects seeds in hot weather.",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/1/w780.jpg",
-        "moviedb_id": 787904
+        "runtime": 11
       },
       {
         "id": "tt1621350:1:2",
         "title": "The Sleepless Night",
+        "released": "2010-01-09",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2010-01-09T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/2/w780.jpg",
-        "moviedb_id": 787903
+        "runtime": 11
       },
       {
         "id": "tt1621350:1:3",
         "title": "The Eyes of a Thief",
+        "released": "2010-01-16",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2010-01-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/3/w780.jpg",
-        "moviedb_id": 787905
+        "runtime": 11
       },
       {
         "id": "tt1621350:1:4",
         "title": "Stranger Among Us",
+        "released": "2010-01-16",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2010-01-16T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/4/w780.jpg",
-        "moviedb_id": 787906
+        "runtime": 11
       },
       {
         "id": "tt1621350:1:5",
         "title": "The Phantom Footprints",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "2010-01-16T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/5/w780.jpg",
-        "moviedb_id": 787907
+        "episode": 5
       },
       {
         "id": "tt1621350:1:6",
         "title": "Casting Call",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "2010-01-16T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/6/w780.jpg",
-        "moviedb_id": 787908
+        "episode": 6
       },
       {
         "id": "tt1621350:1:7",
         "title": "The Glowing Eyes",
         "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "2010-01-16T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/7/w780.jpg",
-        "moviedb_id": 787909
+        "episode": 7
       },
       {
         "id": "tt1621350:1:8",
         "title": "The No Treasure Treasure Hunt",
         "season": 1,
-        "episode": 8,
-        "number": 8,
-        "released": "2010-01-16T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/8/w780.jpg",
-        "moviedb_id": 787910
+        "episode": 8
       },
       {
         "id": "tt1621350:1:9",
         "title": "A Flash of Silver",
         "season": 1,
-        "episode": 9,
-        "number": 9,
-        "released": "2010-01-16T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/9/w780.jpg",
-        "moviedb_id": 787911
+        "episode": 9
       },
       {
         "id": "tt1621350:1:10",
         "title": "Buggy Summer",
         "season": 1,
-        "episode": 10,
-        "number": 10,
-        "released": "2010-01-16T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/10/w780.jpg",
-        "moviedb_id": 787912
+        "episode": 10
       },
       {
         "id": "tt1621350:1:11",
         "title": "The Case of the Space Invader",
         "season": 1,
-        "episode": 11,
-        "number": 11,
-        "released": "2010-01-16T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/11/w780.jpg",
-        "moviedb_id": 787913
+        "episode": 11
       },
       {
         "id": "tt1621350:1:12",
         "title": "The Fur Growing Tree",
         "season": 1,
-        "episode": 12,
-        "number": 12,
-        "released": "2010-01-16T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/12/w780.jpg",
-        "moviedb_id": 787915
+        "episode": 12
       },
       {
         "id": "tt1621350:1:13",
         "title": "The Mystery of Old Gnarly",
         "season": 1,
-        "episode": 13,
-        "number": 13,
-        "released": "2010-01-16T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/13/w780.jpg",
-        "moviedb_id": 787916
+        "episode": 13
       },
       {
         "id": "tt1621350:1:14",
         "title": "Trouble at Turtle Pond",
         "season": 1,
-        "episode": 14,
-        "number": 14,
-        "released": "2010-01-16T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/14/w780.jpg",
-        "moviedb_id": 787914
+        "episode": 14
       },
       {
         "id": "tt1621350:1:15",
         "title": "Who Knocked Out Grizz?",
         "season": 1,
-        "episode": 15,
-        "number": 15,
-        "released": "2010-01-16T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/15/w780.jpg",
-        "moviedb_id": 787917
+        "episode": 15
       },
       {
         "id": "tt1621350:1:16",
         "title": "The Mysterious Vandal",
         "season": 1,
-        "episode": 16,
-        "number": 16,
-        "released": "2010-01-16T00:00:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/16/w780.jpg",
-        "moviedb_id": 787918
+        "episode": 16
       },
       {
         "id": "tt1621350:1:17",
         "title": "Cabana Drama",
         "season": 1,
-        "episode": 17,
-        "number": 17,
-        "released": "2010-01-16T00:00:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/17/w780.jpg",
-        "moviedb_id": 787919
+        "episode": 17
       },
       {
         "id": "tt1621350:1:18",
         "title": "The Great Flower Mystery",
         "season": 1,
-        "episode": 18,
-        "number": 18,
-        "released": "2010-01-16T00:00:15.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/18/w780.jpg",
-        "moviedb_id": 787920
+        "episode": 18
       },
       {
         "id": "tt1621350:1:19",
         "title": "Boo Radley's House",
         "season": 1,
-        "episode": 19,
-        "number": 19,
-        "released": "2010-01-16T00:00:16.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/19/w780.jpg",
-        "moviedb_id": 787922
+        "episode": 19
       },
       {
         "id": "tt1621350:1:20",
         "title": "The Case of the Invisible Visitor",
         "season": 1,
-        "episode": 20,
-        "number": 20,
-        "released": "2010-01-16T00:00:17.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/20/w780.jpg",
-        "moviedb_id": 787923
+        "episode": 20
       },
       {
         "id": "tt1621350:1:21",
         "title": "The Mysterious Red Spots",
         "season": 1,
-        "episode": 21,
-        "number": 21,
-        "released": "2010-01-16T00:00:18.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/21/w780.jpg",
-        "moviedb_id": 787921
+        "episode": 21
       },
       {
         "id": "tt1621350:1:22",
         "title": "The Mystery of the Big Stink",
         "season": 1,
-        "episode": 22,
-        "number": 22,
-        "released": "2010-01-16T00:00:19.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/22/w780.jpg",
-        "moviedb_id": 787925
+        "episode": 22
       },
       {
         "id": "tt1621350:1:23",
         "title": "The Ghastly Ghost Beetles",
         "season": 1,
-        "episode": 23,
-        "number": 23,
-        "released": "2010-01-16T00:00:20.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/23/w780.jpg",
-        "moviedb_id": 787924
+        "episode": 23
       },
       {
         "id": "tt1621350:1:24",
         "title": "A Three Star Mystery",
         "season": 1,
-        "episode": 24,
-        "number": 24,
-        "released": "2010-01-16T00:00:21.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/24/w780.jpg",
-        "moviedb_id": 787926
+        "episode": 24
       },
       {
         "id": "tt1621350:1:25",
         "title": "The Baffling Bubbles Mystery",
         "season": 1,
-        "episode": 25,
-        "number": 25,
-        "released": "2010-01-16T00:00:22.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/25/w780.jpg",
-        "moviedb_id": 787927
+        "episode": 25
       },
       {
         "id": "tt1621350:1:26",
         "title": "It's Raining Fish!",
         "season": 1,
-        "episode": 26,
-        "number": 26,
-        "released": "2010-01-16T00:00:23.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/26/w780.jpg",
-        "moviedb_id": 787928
+        "episode": 26
       },
       {
         "id": "tt1621350:1:27",
         "title": "The Mysterious Fog",
         "season": 1,
-        "episode": 27,
-        "number": 27,
-        "released": "2010-01-16T00:00:24.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/27/w780.jpg",
-        "moviedb_id": 787929
+        "episode": 27
       },
       {
         "id": "tt1621350:1:28",
         "title": "The Maple Syrup Mystery",
         "season": 1,
-        "episode": 28,
-        "number": 28,
-        "released": "2010-01-16T00:00:25.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/28/w780.jpg",
-        "moviedb_id": 787930
+        "episode": 28
       },
       {
         "id": "tt1621350:1:29",
         "title": "The Malfunctioning Magical Beans",
         "season": 1,
-        "episode": 29,
-        "number": 29,
-        "released": "2010-01-16T00:00:26.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/29/w780.jpg",
-        "moviedb_id": 787933
+        "episode": 29
       },
       {
         "id": "tt1621350:1:30",
         "title": "The Mystery of the Heavy Feet",
         "season": 1,
-        "episode": 30,
-        "number": 30,
-        "released": "2010-01-16T00:00:27.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/30/w780.jpg",
-        "moviedb_id": 787932
+        "episode": 30
       },
       {
         "id": "tt1621350:1:31",
         "title": "The Mysterious Fern",
         "season": 1,
-        "episode": 31,
-        "number": 31,
-        "released": "2010-01-16T00:00:28.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/31/w780.jpg",
-        "moviedb_id": 787931
+        "episode": 31
       },
       {
         "id": "tt1621350:1:32",
         "title": "The Go Kart Mystery",
         "season": 1,
-        "episode": 32,
-        "number": 32,
-        "released": "2010-01-16T00:00:29.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/32/w780.jpg",
-        "moviedb_id": 787935
+        "episode": 32
       },
       {
         "id": "tt1621350:1:33",
         "title": "The Mysterious Snow Rolls",
         "season": 1,
-        "episode": 33,
-        "number": 33,
-        "released": "2010-01-16T00:00:30.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/33/w780.jpg",
-        "moviedb_id": 787934
+        "episode": 33
       },
       {
         "id": "tt1621350:1:34",
         "title": "The Mysterious Itch",
         "season": 1,
-        "episode": 34,
-        "number": 34,
-        "released": "2010-01-16T00:00:31.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/34/w780.jpg",
-        "moviedb_id": 787937
+        "episode": 34
       },
       {
         "id": "tt1621350:1:35",
         "title": "The Night of Stars",
         "season": 1,
-        "episode": 35,
-        "number": 35,
-        "released": "2010-01-16T00:00:32.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/35/w780.jpg",
-        "moviedb_id": 787936
+        "episode": 35
       },
       {
         "id": "tt1621350:1:36",
         "title": "Ol' Fingerbone's Revenge!",
         "season": 1,
-        "episode": 36,
-        "number": 36,
-        "released": "2010-01-16T00:00:33.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/36/w780.jpg",
-        "moviedb_id": 787939
+        "episode": 36
       },
       {
         "id": "tt1621350:1:37",
         "title": "The Blue Mystery",
         "season": 1,
-        "episode": 37,
-        "number": 37,
-        "released": "2010-01-16T00:00:34.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/37/w780.jpg",
-        "moviedb_id": 787940
+        "episode": 37
       },
       {
         "id": "tt1621350:1:38",
         "title": "Bubble Trouble",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "2010-01-16T00:00:35.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/38/w780.jpg",
-        "moviedb_id": 787938
+        "runtime": 30
       },
       {
         "id": "tt1621350:1:39",
         "title": "The Mysterious Falling Forest!",
         "season": 1,
-        "episode": 39,
-        "number": 39,
-        "released": "2010-01-16T00:00:36.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/39/w780.jpg",
-        "moviedb_id": 787943
+        "episode": 39
       },
       {
         "id": "tt1621350:1:40",
         "title": "The Magician's Wand",
         "season": 1,
-        "episode": 40,
-        "number": 40,
-        "released": "2010-01-16T00:00:37.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/40/w780.jpg",
-        "moviedb_id": 787941
+        "episode": 40
       },
       {
         "id": "tt1621350:1:41",
         "title": "The Mystery of Ricardo's Missing Head",
         "season": 1,
-        "episode": 41,
-        "number": 41,
-        "released": "2010-01-16T00:00:38.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/41/w780.jpg",
-        "moviedb_id": 787942
+        "episode": 41
       },
       {
         "id": "tt1621350:1:42",
         "title": "Who, What, When and How?",
         "season": 1,
-        "episode": 42,
-        "number": 42,
-        "released": "2010-01-16T00:00:39.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/42/w780.jpg",
-        "moviedb_id": 787946
+        "episode": 42
       },
       {
         "id": "tt1621350:1:43",
         "title": "The Mysterious Gold Rush",
         "season": 1,
-        "episode": 43,
-        "number": 43,
-        "released": "2010-01-16T00:00:40.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/43/w780.jpg",
-        "moviedb_id": 787944
+        "episode": 43
       },
       {
         "id": "tt1621350:1:44",
         "title": "The Mystery of the 99 Fish",
         "season": 1,
-        "episode": 44,
-        "number": 44,
-        "released": "2010-01-16T00:00:41.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/44/w780.jpg",
-        "moviedb_id": 787945
+        "episode": 44
       },
       {
         "id": "tt1621350:1:45",
         "title": "False Notes in Gnarly Woods",
         "season": 1,
-        "episode": 45,
-        "number": 45,
-        "released": "2010-01-16T00:00:42.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/45/w780.jpg",
-        "moviedb_id": 787947
+        "episode": 45
       },
       {
         "id": "tt1621350:1:46",
         "title": "The Artful Art Thief!",
         "season": 1,
-        "episode": 46,
-        "number": 46,
-        "released": "2010-01-16T00:00:43.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/46/w780.jpg",
-        "moviedb_id": 787950
+        "episode": 46
       },
       {
         "id": "tt1621350:1:47",
         "title": "The Case of the Disappearing Painting",
         "season": 1,
-        "episode": 47,
-        "number": 47,
-        "released": "2010-01-16T00:00:44.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/47/w780.jpg",
-        "moviedb_id": 787949
+        "episode": 47
       },
       {
         "id": "tt1621350:1:48",
         "title": "The Spirited Pearls",
         "season": 1,
-        "episode": 48,
-        "number": 48,
-        "released": "2010-01-16T00:00:45.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/48/w780.jpg",
-        "moviedb_id": 787948
+        "episode": 48
       },
       {
         "id": "tt1621350:1:49",
         "title": "The Haunting Sound",
         "season": 1,
-        "episode": 49,
-        "number": 49,
-        "released": "2010-01-16T00:00:46.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/49/w780.jpg",
-        "moviedb_id": 787953
+        "episode": 49
       },
       {
         "id": "tt1621350:1:50",
         "title": "The Marsh Mistery",
         "season": 1,
-        "episode": 50,
-        "number": 50,
-        "released": "2010-01-16T00:00:47.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/50/w780.jpg",
-        "moviedb_id": 787951
+        "episode": 50
       },
       {
         "id": "tt1621350:1:51",
         "title": "The Mysterious Sneeze",
         "season": 1,
-        "episode": 51,
-        "number": 51,
-        "released": "2010-01-16T00:00:48.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/51/w780.jpg",
-        "moviedb_id": 787954
+        "episode": 51
       },
       {
         "id": "tt1621350:1:52",
         "title": "Long Live the Queen",
         "season": 1,
-        "episode": 52,
-        "number": 52,
-        "released": "2010-01-16T00:00:49.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt1621350/1/52/w780.jpg",
-        "moviedb_id": 787952
+        "episode": 52
       }
     ]
   }

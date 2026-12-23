@@ -16,39 +16,81 @@
     "imdb": "tt37232828",
     "tmdb_id": "302768",
     "tvdb_id": "466702",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2025-09-29",
+        "episode_count": 3,
+        "poster_path": "/5S29KvRPWoebERt6qLGnLutwlUp.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 6594746,
+        "name": "Monster Boogie",
+        "overview": "Mickey and Minnie teach everyone the 'Monster Boogie' at Witch Hazel's party.",
+        "air_date": "2025-09-29",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 2,
+        "still_path": "/olzvo069U6V84FaDJtLWaNUaBgq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6594772,
+        "name": "This is Halloween",
+        "overview": "Mickey and his pals go trick-or-treating at Witch Hazel's house and enjoy a sweet Halloween surprise.",
+        "air_date": "2025-09-29",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 2,
+        "still_path": "/kW3TIWx7GhwlrxEv8zZKXOGoVzc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6594774,
+        "name": "Hot Dog! Halloween",
+        "overview": "Mickey and his pals wander into a dance-off against skeletons on their way back to the Clubhouse after a night of trick-or-treating.",
+        "air_date": "2025-09-29",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 2,
+        "still_path": "/1mOtJR9cf2eOmvSK7KUueKOTctN.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt37232828:1:1",
         "title": "Monster Boogie",
+        "released": "2025-09-29",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2025-09-29T00:00:00.000Z",
         "overview": "Mickey and Minnie teach everyone the 'Monster Boogie' at Witch Hazel's party.",
-        "thumbnail": "https://episodes.metahub.space/tt37232828/1/1/w780.jpg",
-        "moviedb_id": 6594746
+        "thumbnail": "https://image.tmdb.org/t/p/w500/olzvo069U6V84FaDJtLWaNUaBgq.jpg",
+        "runtime": 2
       },
       {
         "id": "tt37232828:1:2",
         "title": "This is Halloween",
+        "released": "2025-09-29",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2025-09-29T00:00:01.000Z",
         "overview": "Mickey and his pals go trick-or-treating at Witch Hazel's house and enjoy a sweet Halloween surprise.",
-        "thumbnail": "https://episodes.metahub.space/tt37232828/1/2/w780.jpg",
-        "moviedb_id": 6594772
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kW3TIWx7GhwlrxEv8zZKXOGoVzc.jpg",
+        "runtime": 2
       },
       {
         "id": "tt37232828:1:3",
         "title": "Hot Dog! Halloween",
+        "released": "2025-09-29",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2025-09-29T00:00:02.000Z",
         "overview": "Mickey and his pals wander into a dance-off against skeletons on their way back to the Clubhouse after a night of trick-or-treating.",
-        "thumbnail": "https://episodes.metahub.space/tt37232828/1/3/w780.jpg",
-        "moviedb_id": 6594774
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1mOtJR9cf2eOmvSK7KUueKOTctN.jpg",
+        "runtime": 2
       }
     ]
   }

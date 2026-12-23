@@ -15,204 +15,406 @@
     "imdb": "tt23901812",
     "tmdb_id": "216769",
     "tvdb_id": "441399",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2020-06-24",
+        "episode_count": 1,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-12-11",
+        "episode_count": 6,
+        "poster_path": "/lBowTkwX4VzPA7WPoSc38uQLyuD.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2024-10-10",
+        "episode_count": 7,
+        "poster_path": "/tnwmBG4TZpsktiqwSRA5Lna91G5.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "The third and final season of the American horror drama television series Hello Neighbor: Welcome to Raven Brooks premiered on October 17, 2026 with episode 1: Hello Engineer, episode 2: No More Mercy released on October 31, 2026 and episode 3: Safe and Sound was released on November 14, 2026. Episode 4: Be Our Guest is set to release on November 28, 2026, episode 5 is expected to release December 12, 2026 and the series finale is expected to premiere on December 26, 2026.",
+        "air_date": null,
+        "episode_count": 4,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5090969,
+        "name": "Pilot: Breaking & Entering",
+        "overview": "New girl Trinity, moves across the street from creepy neighbor, Mr. Peterson. She joins Nicky & their less courageous friends on terrifying stealth missions to find out what horrific secrets are hiding in Peterson's horror house basement.",
+        "air_date": "2020-06-24",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 21,
+        "still_path": "/4l0clTKmiNvf67wuAa82pcyevDF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4114202,
+        "name": "New Neighbors",
+        "overview": "Trinity moves into the mysterious town of Raven Brooks, realizing her next door Neighbor is probably hiding something terrible. She teams up with Nicky and the kids from the Inventor's Club to find out the truth.",
+        "air_date": "2022-12-11",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/47w12z5h2mOhky8bzGpAZ6NUgpR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4114203,
+        "name": "The Gang Is Alright",
+        "overview": "Trinity and Nicky get the gang together to investigate Mr. Peterson who is definitely not a killer.",
+        "air_date": "2022-12-18",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/hQkig7NeCRGg6lNtz3p3x4zTbng.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5090977,
+        "name": "The Pieces",
+        "overview": "The gang share their findings on Mr. Perterson's whereabouts.",
+        "air_date": "2023-10-07",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": "/9kCFNnUmr0wVw58Wdcpk9YrlWlc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5090978,
+        "name": "Is it Kidnapping, if the Kid isn't Napping?",
+        "overview": "The gang get torn apart before they can infiltrate Mr. Peterson's house, who has been busy reinforcing his it. Bad things happen when you're not with your friends.",
+        "air_date": "2023-10-14",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 9,
+        "still_path": "/nuKiBLxSFKiQMYV2NXvbsZGLCqZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5090979,
+        "name": "No More Nicky",
+        "overview": "Nicky is gone. As the kids plan their next steps, Trinity gets an unexpected guest. Enzo proves he is brave.",
+        "air_date": "2023-10-21",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": "/eAT57kt7eChUk0uMzb7lLXYnVB3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5090981,
+        "name": "Search & Rescue",
+        "overview": "The kids overcome differences to save their friend.",
+        "air_date": "2023-10-28",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 14,
+        "still_path": "/x3QOLqQWB1JPuak2S5eXoELZWNy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668910,
+        "name": "Crowface, Shmoeface",
+        "overview": "Welcome back to the town of Raven Brooks! Learn the history of the Neighbor and his brother, Franklin and how Nicky is dealing with his trauma.",
+        "air_date": "2024-10-10",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 13,
+        "still_path": "/ejmZZB3XfZUryA6IsN12G5KcoRF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668911,
+        "name": "Coin Flip",
+        "overview": "The Rescue Squad is finally starting to piece together what the Coins do.",
+        "air_date": "2024-10-10",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 13,
+        "still_path": "/q51EqPHeaKlKNCci62WVda8e0th.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668912,
+        "name": "Dark Echoes",
+        "overview": "Trinity and Nicky return to 910 Friendly Court, What ever could go wrong.",
+        "air_date": "2024-10-17",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 15,
+        "still_path": "/8epuzhnXUxbKnetbjHyi2JL5hpq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5668913,
+        "name": "What Do That Clue Do?",
+        "overview": "The Rescue Squad investigate who Crowface is, while Nicky defends himself.",
+        "air_date": "2024-10-25",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/p0Ui8XeQF4tRJyfChKvvQ5JmTBY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5738293,
+        "name": "Deal With The Devil",
+        "overview": "Trinity is tempted to make a Deal with the Devil, meanwhile the gang make a terrifying discovery regarding Crowface.",
+        "air_date": "2024-10-31",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/iAq5HbxKae0uBKMddbw4V6efjEL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5738294,
+        "name": "Secret Neighbor",
+        "overview": "Trinity is suspicious of a traitor among their ranks and springs a trap to catch them, what could possibly go wrong!",
+        "air_date": "2024-11-07",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": "/cgjd45A75OWiQOnsP6Li2Ni5bw0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5760677,
+        "name": "Episode 7",
+        "overview": "",
+        "air_date": "2024-11-11",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 12,
+        "still_path": "/wwiAYIUQK8WyZsWzKk6VquimquC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 8152648,
+        "name": "Hello Engineer",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 9,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152654,
+        "name": "No More Mercy",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152662,
+        "name": "Safe And Sound",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8152668,
+        "name": "Be Our Guest",
+        "overview": "",
+        "air_date": null,
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt23901812:0:1",
         "title": "Pilot: Breaking & Entering",
+        "released": "2020-06-24",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2020-06-24T00:00:00.000Z",
         "overview": "New girl Trinity, moves across the street from creepy neighbor, Mr. Peterson. She joins Nicky & their less courageous friends on terrifying stealth missions to find out what horrific secrets are hiding in Peterson's horror house basement.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/0/1/w780.jpg",
-        "moviedb_id": 5090969
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4l0clTKmiNvf67wuAa82pcyevDF.jpg",
+        "runtime": 21
       },
       {
         "id": "tt23901812:1:1",
         "title": "New Neighbors",
+        "released": "2022-12-11",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-12-11T00:00:00.000Z",
         "overview": "Trinity moves into the mysterious town of Raven Brooks, realizing her next door Neighbor is probably hiding something terrible. She teams up with Nicky and the kids from the Inventor's Club to find out the truth.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/1/1/w780.jpg",
-        "moviedb_id": 4114202
+        "thumbnail": "https://image.tmdb.org/t/p/w500/47w12z5h2mOhky8bzGpAZ6NUgpR.jpg",
+        "runtime": 13
       },
       {
         "id": "tt23901812:1:2",
         "title": "The Gang Is Alright",
+        "released": "2022-12-18",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-12-18T00:00:00.000Z",
         "overview": "Trinity and Nicky get the gang together to investigate Mr. Peterson who is definitely not a killer.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/1/2/w780.jpg",
-        "moviedb_id": 4114203
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hQkig7NeCRGg6lNtz3p3x4zTbng.jpg",
+        "runtime": 11
       },
       {
         "id": "tt23901812:1:3",
         "title": "The Pieces",
+        "released": "2023-10-07",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2023-10-07T00:00:00.000Z",
         "overview": "The gang share their findings on Mr. Perterson's whereabouts.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/1/3/w780.jpg",
-        "moviedb_id": 5090977
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9kCFNnUmr0wVw58Wdcpk9YrlWlc.jpg",
+        "runtime": 12
       },
       {
         "id": "tt23901812:1:4",
         "title": "Is it Kidnapping, if the Kid isn't Napping?",
+        "released": "2023-10-14",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2023-10-14T00:00:00.000Z",
         "overview": "The gang get torn apart before they can infiltrate Mr. Peterson's house, who has been busy reinforcing his it. Bad things happen when you're not with your friends.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/1/4/w780.jpg",
-        "moviedb_id": 5090978
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nuKiBLxSFKiQMYV2NXvbsZGLCqZ.jpg",
+        "runtime": 9
       },
       {
         "id": "tt23901812:1:5",
         "title": "No More Nicky",
+        "released": "2023-10-21",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2023-10-21T00:00:00.000Z",
         "overview": "Nicky is gone. As the kids plan their next steps, Trinity gets an unexpected guest. Enzo proves he is brave.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/1/5/w780.jpg",
-        "moviedb_id": 5090979
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eAT57kt7eChUk0uMzb7lLXYnVB3.jpg",
+        "runtime": 12
       },
       {
         "id": "tt23901812:1:6",
         "title": "Search & Rescue",
+        "released": "2023-10-28",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2023-10-28T00:00:00.000Z",
         "overview": "The kids overcome differences to save their friend.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/1/6/w780.jpg",
-        "moviedb_id": 5090981
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x3QOLqQWB1JPuak2S5eXoELZWNy.jpg",
+        "runtime": 14
       },
       {
         "id": "tt23901812:2:1",
         "title": "Crowface, Shmoeface",
+        "released": "2024-10-10",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-10-10T00:00:00.000Z",
         "overview": "Welcome back to the town of Raven Brooks! Learn the history of the Neighbor and his brother, Franklin and how Nicky is dealing with his trauma.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/2/1/w780.jpg",
-        "moviedb_id": 5668910
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ejmZZB3XfZUryA6IsN12G5KcoRF.jpg",
+        "runtime": 13
       },
       {
         "id": "tt23901812:2:2",
         "title": "Coin Flip",
+        "released": "2024-10-10",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2024-10-10T00:00:01.000Z",
         "overview": "The Rescue Squad is finally starting to piece together what the Coins do.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/2/2/w780.jpg",
-        "moviedb_id": 5668911
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q51EqPHeaKlKNCci62WVda8e0th.jpg",
+        "runtime": 13
       },
       {
         "id": "tt23901812:2:3",
         "title": "Dark Echoes",
+        "released": "2024-10-17",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2024-10-17T00:00:00.000Z",
         "overview": "Trinity and Nicky return to 910 Friendly Court, What ever could go wrong.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/2/3/w780.jpg",
-        "moviedb_id": 5668912
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8epuzhnXUxbKnetbjHyi2JL5hpq.jpg",
+        "runtime": 15
       },
       {
         "id": "tt23901812:2:4",
         "title": "What Do That Clue Do?",
+        "released": "2024-10-25",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2024-10-25T00:00:00.000Z",
         "overview": "The Rescue Squad investigate who Crowface is, while Nicky defends himself.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/2/4/w780.jpg",
-        "moviedb_id": 5668913
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p0Ui8XeQF4tRJyfChKvvQ5JmTBY.jpg",
+        "runtime": 11
       },
       {
         "id": "tt23901812:2:5",
         "title": "Deal With The Devil",
+        "released": "2024-10-31",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2024-10-31T00:00:00.000Z",
         "overview": "Trinity is tempted to make a Deal with the Devil, meanwhile the gang make a terrifying discovery regarding Crowface.",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/2/5/w780.jpg",
-        "moviedb_id": 5738293
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iAq5HbxKae0uBKMddbw4V6efjEL.jpg",
+        "runtime": 11
       },
       {
         "id": "tt23901812:2:6",
         "title": "Secret Neighbor",
+        "released": "2024-11-07",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2024-11-07T00:00:00.000Z",
         "overview": "Trinity is suspicious of a traitor among their ranks and springs a trap to catch them, what could possibly go wrong!",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/2/6/w780.jpg",
-        "moviedb_id": 5738294
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cgjd45A75OWiQOnsP6Li2Ni5bw0.jpg",
+        "runtime": 12
       },
       {
         "id": "tt23901812:2:7",
         "title": "Episode 7",
+        "released": "2024-11-11",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2024-11-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/2/7/w780.jpg",
-        "moviedb_id": 5760677
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wwiAYIUQK8WyZsWzKk6VquimquC.jpg",
+        "runtime": 12
       },
       {
         "id": "tt23901812:3:1",
         "title": "Hello Engineer",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2024-11-11T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/3/1/w780.jpg",
-        "moviedb_id": 8152648
+        "runtime": 9
       },
       {
         "id": "tt23901812:3:2",
         "title": "No More Mercy",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2024-11-11T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/3/2/w780.jpg",
-        "moviedb_id": 8152654
+        "runtime": 12
       },
       {
         "id": "tt23901812:3:3",
         "title": "Safe And Sound",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2024-11-11T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/3/3/w780.jpg",
-        "moviedb_id": 8152662
+        "runtime": 12
       },
       {
         "id": "tt23901812:3:4",
         "title": "Be Our Guest",
         "season": 3,
-        "episode": 4,
-        "number": 4,
-        "released": "2024-11-11T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt23901812/3/4/w780.jpg",
-        "moviedb_id": 8152668
+        "episode": 4
       }
     ]
   }

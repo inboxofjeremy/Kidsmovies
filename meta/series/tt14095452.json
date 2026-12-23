@@ -18,28 +18,60 @@
     "imdb": "tt14095452",
     "tmdb_id": "320884",
     "tvdb_id": "397194",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2021-02-20",
+        "episode_count": 2,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 7194459,
+        "name": "On a Roll",
+        "overview": "When a sushi chef sees Jerry scurrying around his restaurant, he tells Tom to earn his keep by catching that sushi-stealing mouse",
+        "air_date": "2021-02-20",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 4,
+        "still_path": "/9GRksT6jfNx0L5AITQJVO3H0DAv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 7194460,
+        "name": "The House That Cat Built",
+        "overview": "When Jerry invades Tom's new extra-deluxe, extra-large cat castle, Tom is determined to get Jerry out",
+        "air_date": "2021-02-20",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 5,
+        "still_path": "/cqAUZsPkX1ZZSDrVSnCsfp9tV18.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt14095452:1:1",
         "title": "On a Roll",
+        "released": "2021-02-20",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-02-20T00:00:00.000Z",
         "overview": "When a sushi chef sees Jerry scurrying around his restaurant, he tells Tom to earn his keep by catching that sushi-stealing mouse",
-        "thumbnail": "https://episodes.metahub.space/tt14095452/1/1/w780.jpg",
-        "moviedb_id": 7194459
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9GRksT6jfNx0L5AITQJVO3H0DAv.jpg",
+        "runtime": 4
       },
       {
         "id": "tt14095452:1:2",
         "title": "The House That Cat Built",
+        "released": "2021-02-20",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-02-20T00:00:01.000Z",
         "overview": "When Jerry invades Tom's new extra-deluxe, extra-large cat castle, Tom is determined to get Jerry out",
-        "thumbnail": "https://episodes.metahub.space/tt14095452/1/2/w780.jpg",
-        "moviedb_id": 7194460
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cqAUZsPkX1ZZSDrVSnCsfp9tV18.jpg",
+        "runtime": 5
       }
     ]
   }

@@ -17,853 +17,1635 @@
     "imdb": "tt12769178",
     "tmdb_id": "121613",
     "tvdb_id": "394708",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2022-01-01",
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-12-26",
+        "episode_count": 26,
+        "poster_path": "/QEnxXEmXQYfwAbGcqFIfQ47lT6.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Four young animal friends spend an action-packed summer at the spectacular Kangaroo Beach, training as junior cadets with their lifeguard heroes. When an emergency breaks out, the cadets step up to help keep the water safe.",
+        "air_date": "2022-12-05",
+        "episode_count": 24,
+        "poster_path": "/luIlHeGU0lITee8XPRrTfY0KwW6.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "Pounce, Gemma, Neville, and Frizzy are back for another high-energy summer, training as junior lifeguard cadets. This season, they're joined by Spyke, a daring echidna from the bush who's ready to shake things up as the newest recruit.",
+        "air_date": "2025-01-20",
+        "episode_count": 24,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3858456,
+        "name": "Summer Special",
+        "overview": "The cadets become stranded on a deserted beach and all seems lost. But Neville recalls another time they almost gave up, and we flashback to the first day of summer at Kangaroo Beach.",
+        "air_date": "2022-01-01",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": "/ovJYmDsLP4r8wz4M2kKSYJqBJOJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4428511,
+        "name": "Family Day Special",
+        "overview": "It's Family Day and the young animal cadets are excited to welcome their parents for a day of fun-filled seaside activities on Kangaroo Beach.",
+        "air_date": "2023-05-14",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": "/cB1fkPks9KbToN4gWKFfRdoimz.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5939661,
+        "name": "Mountain Mystery Special",
+        "overview": "The cadets head into the mountains for a daring rescue mission to save rescue dummy Dotty, but along the way, they make a surprising new friend and stumble upon a hunt for pirate treasure!",
+        "air_date": "2024-12-26",
+        "season_number": 0,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": "/uYIQ8y2xj9fHA5uRLiKc4BaM2aH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342413,
+        "name": "Pounce On Patrol",
+        "overview": "Wearing Bondi's cap, Pounce thinks he's chief lifeguard - but when Gemma and Neville need rescuing from a whale encounter, should he jump in, or alert a real lifeguard?",
+        "air_date": "2020-12-26",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/y1Azip5frOKbUSvDzz9E0iQEBS0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 2819912,
+        "name": "The Beach Race",
+        "overview": "The cadets are competing in an epic beach race and Gemma is determined to beat Pounce to the finish - until an emergency breaks out in the last leg.",
+        "air_date": "2021-01-25",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": "/1wnDh5uE4TCT3oQVUsoDoaZx64V.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342421,
+        "name": "Neville's Shark Drone",
+        "overview": "When Neville builds a drone to help make sure local great white shark Charlene doesn't come too close to the beach, it proves to be better than the lifeguards... almost.",
+        "air_date": "2021-01-26",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": "/aUc5EYI4ZkoE83RrQafesApjjZM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342424,
+        "name": "Rescue Roo",
+        "overview": "When Pounce sprains his thumper in the sand dunes, he's devastated to miss out on an exciting Rescue Day - but discovers that not every rescue is action-packed.",
+        "air_date": "2021-01-27",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": "/hQrooPnAhZj1kCU0UWo4FQX8CVP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342425,
+        "name": "Lighthouse Storm",
+        "overview": "Frizzy leads Bondi and the cadets on a dangerous journey into the hills to replace the lighthouse bulb during a storm.",
+        "air_date": "2021-01-28",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": "/wsBAWDhNIsdSRGc8ahDruVwNaGd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342427,
+        "name": "Frizzy's Big Show!",
+        "overview": "When a TV crew shows up to film real life rescues on Kangaroo Beach, Frizzy vows to become world famous by being rescued.",
+        "air_date": "2021-01-29",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": "/U7Loep5JfGzr8cFjPsCj6LXDPp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342428,
+        "name": "The Trophy Mystery",
+        "overview": "The cadets are tasked with babysitting toddler penguin Phillipa, but become distracted when a cheeky crab scurries off with a lifeguard trophy.",
+        "air_date": "2021-01-30",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": "/o6STZWnUPOPcOXX4b3UNeLGLN8w.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342429,
+        "name": "Island Rescue",
+        "overview": "The cadets become stranded on Boomerang Island, but Neville vows to save the day with his backpack of supplies and emergency underpants.",
+        "air_date": "2021-01-31",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": "/rnoAn1vtw9cUTbMQfPkX2yWqvSb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342430,
+        "name": "Ready Cadet Go!",
+        "overview": "The cadets compete in a series of lifeguard challenges, but Frizzy is distracted by the promise of shiny gold medals.",
+        "air_date": "2021-02-01",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": "/zmjIXx5Ig1UNzSx1EEvxnWMFEa1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342431,
+        "name": "The Big Swim",
+        "overview": "The cadets help Neville overcome a bad case of the wobblies before competing in the Battle of the Boards swimming challenge.",
+        "air_date": "2021-02-02",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": "/5I51Fop1MSaeGbnL8N5O9oEOJkG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342432,
+        "name": "King Tide's Castle",
+        "overview": "Neville pretends to be royalty and builds himself a life-size sandcastle, but forgets Kangaroo Beach is due for a king tide.",
+        "air_date": "2021-02-03",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": "/roktX8xwlitkyq8WSFsSh2yDW6w.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342433,
+        "name": "Wild Waterslide",
+        "overview": "A giant inflatable waterslide is erected on the lagoon, but before they can ride, the cadets must teach the younger kids how to float. When the waterslide blows out to sea, Wei's brand new floating skills come in handy.",
+        "air_date": "2021-02-04",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": "/xQpxoIoZGjymVGTL3QdJHF0g4wQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342434,
+        "name": "Stay Calm & Snorkel",
+        "overview": "Gemma can't wait to explore on Snorkelling Day, but her snorkel gets in the way. Frizzy is being distracting while the cadets learn how to stay calm in the water, but in the end, it's Frizzy who teaches Gemma how to relax.",
+        "air_date": "2021-02-05",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": "/6XtfSBvK0e1mZaR79HHR8odRTjw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342435,
+        "name": "Dream Team",
+        "overview": "Pounce, Frizzy and Gemma each have their own personal superstar lifeguard hero. But during an action-packed ride-along day, they discover that it's not about the individual, but the team.",
+        "air_date": "2021-02-06",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": "/6huwksYRlBYLo5RkfjGrNxgUWBJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342436,
+        "name": "Coach Koala",
+        "overview": "Big Trev is worried about passing his annual lifeguard fitness test, so Frizzy offers to help with an early morning boot camp.",
+        "air_date": "2021-02-07",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": "/hdB3oQp4HGwYunuKcOpMLE18uyO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342437,
+        "name": "The Shark Prank",
+        "overview": "When Reef and Roadie are rejected from the cadets' safety film, they disrupt the production with a set of pranks, but end up learning a valuable lesson about pretending to be in trouble when you're not.",
+        "air_date": "2021-02-08",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": "/6UFSD7GwP4k9I7KgMceJrNDoxxE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342438,
+        "name": "Heatwave",
+        "overview": "It's the hottest day of summer and while Gemma leads a dolphin rescue, Pounce is determined to prove kangaroos can beat the heat.",
+        "air_date": "2021-02-09",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": "/5jGX19BU1XCMbdKmEc8aQ2szyJw.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342439,
+        "name": "Cadets vs Champs",
+        "overview": "It's Carnival Day at Kangaroo Beach, with two teams competing in lifeguard games. But it's the young cadets versus the lifeguards - how can they possibly win against a stellar team of grown-up champions?",
+        "air_date": "2021-02-10",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": "/6Nbtjyv2xsDu8gg4uX10hZPTGI4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342441,
+        "name": "Trash Pets",
+        "overview": "When the cadets create animals out of rubbish they've cleaned from the beach, they dub them 'trash pets' and inspire other beachgoers to make their own, but things get out of hand and their treasure becomes trash once more.",
+        "air_date": "2021-02-11",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": "/7GvCHYl7FtRDHd1eTL0DKTVYrjT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342442,
+        "name": "The Lagoon Monster",
+        "overview": "When Pounce falls in the lagoon and gets covered in seaweed, the other cadets mistake him for a swamp monster, and decide they have to capture it.",
+        "air_date": "2021-02-12",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": "/uNSUl5YH8SlZCXamDQEexnnuyvh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342443,
+        "name": "Turtle Toddlers",
+        "overview": "It's the day of the big Kangaroo Beach beach cricket match, but when Gemma and the cadets find a nest of turtle eggs, they play 'parents', vowing to protect the eggs from seagulls, crabs and flying cricket balls.",
+        "air_date": "2021-02-13",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": "/3Wfh3nEyTnypbHic9AOq451eqGf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342446,
+        "name": "Cadets In Charge",
+        "overview": "When the cadets are put in charge of running the lifeguard club all by themselves, it proves to be the toughest - and most rewarding - day of their lives.",
+        "air_date": "2021-02-14",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": "/xgQ6h2WG20ROV9G7G4pIXWR8oSl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342449,
+        "name": "Frizzy's Treasure Hunt",
+        "overview": "While scuba diving over the reef, Frizzy swims off from her buddy Big Trev in search of hidden treasure and becomes lost underwater.",
+        "air_date": "2021-02-16",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": "/y1zwmOVayWBUlfv5cipZk3cTQFt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342450,
+        "name": "Island Campout",
+        "overview": "Camping out overnight on Boomerang Island with the cadets, Frizzy goes on a late night hunt for an alien koala.",
+        "air_date": "2021-02-17",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": "/h3gaitdypK5GbIz2Ksx7pvky2in.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342452,
+        "name": "Sandy's Surf School",
+        "overview": "When Neville fails to learn how to surf as well as his friends, he builds a self-surfing surfboard - but it quickly lands him in hot water.",
+        "air_date": "2021-02-18",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 11,
+        "still_path": "/8naeYohpIhftDlFAvNCrSTRzMh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3342453,
+        "name": "Brave in the Waves",
+        "overview": "When Pounce pretends he's an expert at diving under big waves, his friends ask him to teach them how - and he soon finds himself in deep trouble.",
+        "air_date": "2021-02-19",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 11,
+        "still_path": "/yZwPGxZosePU5Rx2xv6PsUuYIcD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4115672,
+        "name": "Hoppy Christmas",
+        "overview": "The cadets prepare for another exciting Christmas at Kangaroo Beach, but a homesick Gherkinn misses the winter Christmas' he is used to, which just will not do!",
+        "air_date": "2022-12-05",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": "/1nzPCJ4cEgygMcaBiqGNAXrnei.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4115674,
+        "name": "Wallaby Waters",
+        "overview": "A celebrity quokka visits Kangaroo Beach to film an episode of the smash hit TV series Wallaby Waters.",
+        "air_date": "2023-01-23",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": "/kAPlzL06HAOjBPVVySbMnBbEloM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314931,
+        "name": "Shipwrecked",
+        "overview": "Frizzy and Gemma investigate the mysterious disappearance of several boats in Kangaroo Beach's 'Barramundi Triangle'.",
+        "air_date": "2023-01-24",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": "/jbmCZ1CQeWjet9PMOaS2NL1idU6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314934,
+        "name": "Captain Frizzy",
+        "overview": "Frizzy sets sail around Boomerang Island in an effort to break Big Trev's record.",
+        "air_date": "2023-01-25",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": "/z8PrHIRqd9lpj5JXgiBoMNjnNQ3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314935,
+        "name": "Junior Junior Cadets",
+        "overview": "The cadets attempt to train four young kids as 'Junior Junior Cadets' - but their first lesson is a disaster!",
+        "air_date": "2023-01-26",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": "/onZcOZRlJpA6X8h5DWk8WqxZ8sv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314936,
+        "name": "Philippa's Pool Party",
+        "overview": "The cadets are planning an epic surprise pool party for Phillipa's birthday but when things get out of hand, they forget the golden pool rule: keep the gate shut.",
+        "air_date": "2023-01-27",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": "/oFFHfcew1Rz5UUWsUwi6zjdpIta.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314939,
+        "name": "The Grand Crabby Hotel",
+        "overview": "The cadets build the Grand Crabby Hotel to protect rock pool sea creatures from the seagulls, but soon learn that despite being tough they shouldn't be moved.",
+        "air_date": "2023-01-30",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 12,
+        "still_path": "/ip7HMzaHMB3lBQyCUEYSZUpzvLA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314940,
+        "name": "King Kanga",
+        "overview": "Kangaroo Beach legend, King Kanga, is back and ready to rule the beach. But the cadets soon learn that he has a very different lifeguarding approach.",
+        "air_date": "2023-01-31",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 12,
+        "still_path": "/jE6d12xfnURVsI03FjEA3wB9Fm2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314941,
+        "name": "Gemma's Whale Rescue",
+        "overview": "Gemma's obsession with a pair of passing whales distracts her from her duties. Meanwhile, one of the whales does some 'wombat watching' and becomes beached.",
+        "air_date": "2023-02-01",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 12,
+        "still_path": "/etfUIIa3O8Mpe8mi5trQT75Gaex.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314952,
+        "name": "Bondi vs Sandy",
+        "overview": "The cadets train Bondi and Sandy for their annual Iron Roo carnival - but how far are they willing to go to win?",
+        "air_date": "2023-02-02",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": "/khzYl4SC8rU6RB7Awx0DqnpPJnW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314955,
+        "name": "Really Real Rescues",
+        "overview": "Really Real Rescues visits Kangaroo Beach to film a TV special about the cadets, but trying to look cool on camera lands them in hot water.",
+        "air_date": "2023-02-03",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 12,
+        "still_path": "/re41sUcVDmLGPRjxRWdkARZqLnV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314957,
+        "name": "Night Dive",
+        "overview": "Worried about scuba diving for the first time, Neville runs off in the middle of the night.",
+        "air_date": "2023-02-06",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 12,
+        "still_path": "/fl2Z83INV6SrOCO8VxhBqzG40iP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314959,
+        "name": "Doctor Wombat",
+        "overview": "When multiple emergencies break out on a windy day at Kangaroo Beach, Neville offer help as an assistant medic. Meanwhile, Pounce learns how to kite surf.",
+        "air_date": "2023-02-07",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 12,
+        "still_path": "/hhflRll7ijNZSY2Ys9immuNMJ96.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314960,
+        "name": "Master of the Waves",
+        "overview": "Four young animal friends spend an action-packed summer at the spectacular Kangaroo Beach, training as junior cadets with their lifeguard heroes. When an emergency breaks out, the cadets step up to help keep the water safe.",
+        "air_date": "2023-02-08",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 12,
+        "still_path": "/sYKFuY8Ei5QbUdfBAU4hnYtKps7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314962,
+        "name": "Super Roo",
+        "overview": "Four young animal friends spend an action-packed summer at the spectacular Kangaroo Beach, training as junior cadets with their lifeguard heroes. When an emergency breaks out, the cadets step up to help keep the water safe.",
+        "air_date": "2023-02-09",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 12,
+        "still_path": "/xlgnApWviGyYpR08OuGkjYBUgVL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314963,
+        "name": "Surf Club Sleepover",
+        "overview": "Four young animal friends spend an action-packed summer at the spectacular Kangaroo Beach, training as junior cadets with their lifeguard heroes. When an emergency breaks out, the cadets step up to help keep the water safe.",
+        "air_date": "2023-02-10",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 12,
+        "still_path": "/nblh74rHaeCDSSh7lEESRbKjmCO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314966,
+        "name": "Girl Who Cried Jellyfish",
+        "overview": "Frizzy gets herself in trouble when she cries 'shark'. Then when she spots real danger headed for Kangaroo Beach, no one believes her.",
+        "air_date": "2023-02-13",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 12,
+        "still_path": "/ku7DcGmRrb0jPj2DspC2UUQvZ1N.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314972,
+        "name": "Canoe Adventure",
+        "overview": "The cadets hit the river with their canoes for a picnic day. But while Frizzy and Gemma cannot paddle in sync, Neville and Pounce find themselves in hot water.",
+        "air_date": "2023-02-14",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 12,
+        "still_path": "/l851ztyILHF7mce0Kg97fCY0HD7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314988,
+        "name": "The Cave",
+        "overview": "Pounce leads an adventure into a cave, but the cadets become trapped by the rising tide. Meanwhile, Frizzy goes in search of a volcano.",
+        "air_date": "2023-02-15",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 12,
+        "still_path": "/9F3GCXY5kCxnRKyaYZdhapy6u4R.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314991,
+        "name": "Splashdance",
+        "overview": "Gemma is inspired by Wanda and Big Trev's synchronised swimming routines and pushes herself to learn it.",
+        "air_date": "2023-02-16",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 12,
+        "still_path": "/haiesFS1OLxlaRU8takzOs139WZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314992,
+        "name": "Neville and the Mermaid",
+        "overview": "When Neville thinks he sees a mermaid in the lagoon, he sets out to find her.",
+        "air_date": "2023-02-17",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 12,
+        "still_path": "/9D7kFmY6fSb9fmSvS1VwIKFVp9m.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314994,
+        "name": "The Fun Float",
+        "overview": "Things get out of hand when Neville's plan for a peaceful day of floating on the river turns into a wild race.",
+        "air_date": "2023-02-20",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 12,
+        "still_path": "/mn24CTaUfXrR78usqA3uiGabGKD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4314998,
+        "name": "Jumping Joey",
+        "overview": "When Pounce competes against Reef & Roadie in a jumping contest, his friends worry he's putting himself in danger.",
+        "air_date": "2023-02-21",
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 12,
+        "still_path": "/fRCGG5Ih7ywWlxeTBFWfuAJi53i.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4315015,
+        "name": "Jurassic Beach",
+        "overview": "Gemma tries to impress her zoologist hero when dinosaur bones are discovered on Kangaroo Beach. But what sort of dinosaur do they belong to?",
+        "air_date": "2023-02-22",
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 12,
+        "still_path": "/n2RsxyLg8IpLTGjy5TnbGAAjuZm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5925802,
+        "name": "Spyke The Cadet",
+        "overview": "It's Spyke's first day of training with the cadets on Kangaroo Beach and she's so excited to jump into all the action that she forgets to pay attention in class - learning the hard way that safety always comes first!",
+        "air_date": "2025-01-20",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5925805,
+        "name": "Meet The Gherkinns",
+        "overview": "Gherkinn's family visits Kangaroo Beach, eager to see their heroic lifeguard son in action! But when they arrive, they discover Ghërkinn hasn't been entirely truthful with them...",
+        "air_date": "2025-01-21",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5925807,
+        "name": "Robo Dotty",
+        "overview": "Neville convinces the lifeguards to purchase a new Robo-Dummy 3000, which they lovingly name 'Robo-Dotty'. But when 'Robo-Dotty' goes rogue, enforcing extreme rules, it's up to the cadets to get things back under control.",
+        "air_date": "2025-01-22",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5925808,
+        "name": "The Big Mum Swim",
+        "overview": "Inspired by Gemma and her mum smashing their personal best in the ocean, Neville takes on a challenge of his own - teaching his mum, Narelle, how to swim!",
+        "air_date": "2025-01-23",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5925809,
+        "name": "Ooky Spooky Story",
+        "overview": "On a moonlit campout by the lake, the cadets challenge each other to see who can tell the ookiest, spookiest story.",
+        "air_date": "2025-01-24",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5925810,
+        "name": "Charlene's Dream",
+        "overview": "Gemma talks Big Trev into letting the cadets stay overnight in the submarine for the annual coral spawning, but their dreamy adventure gets derailed when they nearly crash into a sleep-swimming Charlene!",
+        "air_date": "2025-01-27",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5925811,
+        "name": "Big Baby Cadet Challenge",
+        "overview": "The cadets create a fun obstacle course for the Junior Junior Cadets, but when Reef and Roadie discover there's a prize at stake, they hilariously disguise themselves as babies to steal the spotlight!",
+        "air_date": "2025-01-28",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5925812,
+        "name": "Monster Toad",
+        "overview": "A day at the lake turns into chaos when Frizzy and Spyke become convinced there's a monster toad prowling the lake, the Cadets must uncover the truth behind the mysterious phantom frog.",
+        "air_date": "2025-01-29",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926279,
+        "name": "Buddy Day",
+        "overview": "The cadets pair up with a Junior Junior Cadet to show the importance of always swimming with a buddy, but Frizzy gets carried away with the theatrics of it all and forgets what it takes to be a good buddy.",
+        "air_date": "2025-01-30",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926280,
+        "name": "Koala Kraken",
+        "overview": "While Gemma tests out her new underwater camera, Frizzy and Pounce dive headfirst into an investigation of a mysterious sea monster sighting!",
+        "air_date": "2025-01-31",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926282,
+        "name": "Dive Quest",
+        "overview": "The cadets buddy up for their first underwater orienteering adventure, ticking off sea creatures in an epic game of ocean bingo along the way.",
+        "air_date": "2025-02-03",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926283,
+        "name": "Dad Rescue",
+        "overview": "When Frizzy's dad gets into trouble in the mountains, Frizzy steps up to lead the rescue mission and save the day!",
+        "air_date": "2025-02-04",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926284,
+        "name": "Little Trev's Turtle",
+        "overview": "Big Trev tells Pounce and Gemma a tale from his childhood as they wait for his elderly turtle friend, Salty, to arrive.",
+        "air_date": "2025-02-05",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926285,
+        "name": "Castaway Cadets",
+        "overview": "On a paddle board expedition, the cadets get 'stranded' on a desert island. Meanwhile, Neville goes on a journey to become the ultimate balance master.",
+        "air_date": "2025-02-06",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926286,
+        "name": "Spyke's Splash Bash",
+        "overview": "When Spyke introduces Neville to his alter ego Daredevil Neville, her fun-filled Splash Bash take a dangerous turn.",
+        "air_date": "2025-02-07",
+        "season_number": 3,
+        "episode_number": 15,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926287,
+        "name": "Snap",
+        "overview": "Mysterious moving objects and strange sand patterns have Frizzy convinced that Alien Koalas are invading Kangaroo Beach! But Gemma uncovers a much crabbier culprit!",
+        "air_date": "2025-02-10",
+        "season_number": 3,
+        "episode_number": 16,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926288,
+        "name": "The Curse of Boomerang Island",
+        "overview": "What starts as a leisurely sailing trip for Frizzy, Spyke, Big Trev, and Aunty Bev takes a dangerous turn when their boat gets caught on the reef, and they find themselves racing against time!",
+        "air_date": "2025-02-11",
+        "season_number": 3,
+        "episode_number": 17,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926289,
+        "name": "Whale Song Spectacular",
+        "overview": "Gemma dreams of seeing a baby whale and the cadets help her throw a whale concert to attract their attention.",
+        "air_date": "2025-02-12",
+        "season_number": 3,
+        "episode_number": 18,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926290,
+        "name": "Beach N Bush",
+        "overview": "In an attempt to prove which is best - the beach or the bush - Gemma and Spyke take the Junior Junior Cadets on a fun day of adventure that almost ends in disaster.",
+        "air_date": "2025-02-13",
+        "season_number": 3,
+        "episode_number": 19,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926291,
+        "name": "Hungry The Seagull",
+        "overview": "Spyke befriends a seagull named Hungry, but things get out of hand when his flock begin disrupting things on Kangaroo Beach.",
+        "air_date": "2025-02-14",
+        "season_number": 3,
+        "episode_number": 20,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926292,
+        "name": "The Snack Shack Comeback",
+        "overview": "When Ferdinand's beloved Snack Shack is damaged in a storm, Neville organises a fundraiser to buy him a new one.",
+        "air_date": "2025-02-17",
+        "season_number": 3,
+        "episode_number": 21,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926293,
+        "name": "The Everything Day",
+        "overview": "When Pounce's dad Hoppa visits Kangaroo Beach for the day, Pounce tries to cram everything into one day and forgets to heed basic safety principles.",
+        "air_date": "2025-02-18",
+        "season_number": 3,
+        "episode_number": 22,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926294,
+        "name": "Landcastle",
+        "overview": "On Spyke's last day at Kangaroo Beach, the cadets build an epic landcastle by the lake to give her a send-off she'll never forget.",
+        "air_date": "2025-02-19",
+        "season_number": 3,
+        "episode_number": 23,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5926295,
+        "name": "The Bestest Beach",
+        "overview": "The cadets pull out all the stops to impress a beach inspector and win the prestigious Bestest Beach Award, all in honour of their dedicated lifeguard heroes.",
+        "air_date": "2025-02-20",
+        "season_number": 3,
+        "episode_number": 24,
+        "runtime": 11,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt12769178:0:1",
         "title": "Summer Special",
+        "released": "2022-01-01",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2022-01-01T00:00:00.000Z",
         "overview": "The cadets become stranded on a deserted beach and all seems lost. But Neville recalls another time they almost gave up, and we flashback to the first day of summer at Kangaroo Beach.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/0/1/w780.jpg",
-        "moviedb_id": 3858456
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ovJYmDsLP4r8wz4M2kKSYJqBJOJ.jpg",
+        "runtime": 22
       },
       {
         "id": "tt12769178:0:2",
         "title": "Family Day Special",
+        "released": "2023-05-14",
         "season": 0,
         "episode": 2,
-        "number": 2,
-        "released": "2023-05-14T00:00:00.000Z",
         "overview": "It's Family Day and the young animal cadets are excited to welcome their parents for a day of fun-filled seaside activities on Kangaroo Beach.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/0/2/w780.jpg",
-        "moviedb_id": 4428511
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cB1fkPks9KbToN4gWKFfRdoimz.jpg",
+        "runtime": 22
       },
       {
         "id": "tt12769178:0:3",
         "title": "Mountain Mystery Special",
+        "released": "2024-12-26",
         "season": 0,
         "episode": 3,
-        "number": 3,
-        "released": "2024-12-26T00:00:00.000Z",
         "overview": "The cadets head into the mountains for a daring rescue mission to save rescue dummy Dotty, but along the way, they make a surprising new friend and stumble upon a hunt for pirate treasure!",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/0/3/w780.jpg",
-        "moviedb_id": 5939661
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uYIQ8y2xj9fHA5uRLiKc4BaM2aH.jpg",
+        "runtime": 22
       },
       {
         "id": "tt12769178:1:1",
         "title": "Pounce On Patrol",
+        "released": "2020-12-26",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-12-26T00:00:00.000Z",
         "overview": "Wearing Bondi's cap, Pounce thinks he's chief lifeguard - but when Gemma and Neville need rescuing from a whale encounter, should he jump in, or alert a real lifeguard?",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/1/w780.jpg",
-        "moviedb_id": 3342413
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y1Azip5frOKbUSvDzz9E0iQEBS0.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:2",
         "title": "The Beach Race",
+        "released": "2021-01-25",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-01-25T00:00:00.000Z",
         "overview": "The cadets are competing in an epic beach race and Gemma is determined to beat Pounce to the finish - until an emergency breaks out in the last leg.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/2/w780.jpg",
-        "moviedb_id": 2819912
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1wnDh5uE4TCT3oQVUsoDoaZx64V.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:3",
         "title": "Neville's Shark Drone",
+        "released": "2021-01-26",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2021-01-26T00:00:00.000Z",
         "overview": "When Neville builds a drone to help make sure local great white shark Charlene doesn't come too close to the beach, it proves to be better than the lifeguards... almost.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/3/w780.jpg",
-        "moviedb_id": 3342421
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aUc5EYI4ZkoE83RrQafesApjjZM.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:4",
         "title": "Rescue Roo",
+        "released": "2021-01-27",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2021-01-27T00:00:00.000Z",
         "overview": "When Pounce sprains his thumper in the sand dunes, he's devastated to miss out on an exciting Rescue Day - but discovers that not every rescue is action-packed.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/4/w780.jpg",
-        "moviedb_id": 3342424
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hQrooPnAhZj1kCU0UWo4FQX8CVP.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:5",
         "title": "Lighthouse Storm",
+        "released": "2021-01-28",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2021-01-28T00:00:00.000Z",
         "overview": "Frizzy leads Bondi and the cadets on a dangerous journey into the hills to replace the lighthouse bulb during a storm.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/5/w780.jpg",
-        "moviedb_id": 3342425
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wsBAWDhNIsdSRGc8ahDruVwNaGd.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:6",
         "title": "Frizzy's Big Show!",
+        "released": "2021-01-29",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2021-01-29T00:00:00.000Z",
         "overview": "When a TV crew shows up to film real life rescues on Kangaroo Beach, Frizzy vows to become world famous by being rescued.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/6/w780.jpg",
-        "moviedb_id": 3342427
+        "thumbnail": "https://image.tmdb.org/t/p/w500/U7Loep5JfGzr8cFjPsCj6LXDPp.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:7",
         "title": "The Trophy Mystery",
+        "released": "2021-01-30",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2021-01-30T00:00:00.000Z",
         "overview": "The cadets are tasked with babysitting toddler penguin Phillipa, but become distracted when a cheeky crab scurries off with a lifeguard trophy.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/7/w780.jpg",
-        "moviedb_id": 3342428
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o6STZWnUPOPcOXX4b3UNeLGLN8w.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:8",
         "title": "Island Rescue",
+        "released": "2021-01-31",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2021-01-31T00:00:00.000Z",
         "overview": "The cadets become stranded on Boomerang Island, but Neville vows to save the day with his backpack of supplies and emergency underpants.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/8/w780.jpg",
-        "moviedb_id": 3342429
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rnoAn1vtw9cUTbMQfPkX2yWqvSb.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:9",
         "title": "Ready Cadet Go!",
+        "released": "2021-02-01",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2021-02-01T00:00:00.000Z",
         "overview": "The cadets compete in a series of lifeguard challenges, but Frizzy is distracted by the promise of shiny gold medals.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/9/w780.jpg",
-        "moviedb_id": 3342430
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zmjIXx5Ig1UNzSx1EEvxnWMFEa1.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:10",
         "title": "The Big Swim",
+        "released": "2021-02-02",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2021-02-02T00:00:00.000Z",
         "overview": "The cadets help Neville overcome a bad case of the wobblies before competing in the Battle of the Boards swimming challenge.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/10/w780.jpg",
-        "moviedb_id": 3342431
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5I51Fop1MSaeGbnL8N5O9oEOJkG.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:11",
         "title": "King Tide's Castle",
+        "released": "2021-02-03",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2021-02-03T00:00:00.000Z",
         "overview": "Neville pretends to be royalty and builds himself a life-size sandcastle, but forgets Kangaroo Beach is due for a king tide.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/11/w780.jpg",
-        "moviedb_id": 3342432
+        "thumbnail": "https://image.tmdb.org/t/p/w500/roktX8xwlitkyq8WSFsSh2yDW6w.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:12",
         "title": "Wild Waterslide",
+        "released": "2021-02-04",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2021-02-04T00:00:00.000Z",
         "overview": "A giant inflatable waterslide is erected on the lagoon, but before they can ride, the cadets must teach the younger kids how to float. When the waterslide blows out to sea, Wei's brand new floating skills come in handy.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/12/w780.jpg",
-        "moviedb_id": 3342433
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xQpxoIoZGjymVGTL3QdJHF0g4wQ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:13",
         "title": "Stay Calm & Snorkel",
+        "released": "2021-02-05",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2021-02-05T00:00:00.000Z",
         "overview": "Gemma can't wait to explore on Snorkelling Day, but her snorkel gets in the way. Frizzy is being distracting while the cadets learn how to stay calm in the water, but in the end, it's Frizzy who teaches Gemma how to relax.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/13/w780.jpg",
-        "moviedb_id": 3342434
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6XtfSBvK0e1mZaR79HHR8odRTjw.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:14",
         "title": "Dream Team",
+        "released": "2021-02-06",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2021-02-06T00:00:00.000Z",
         "overview": "Pounce, Frizzy and Gemma each have their own personal superstar lifeguard hero. But during an action-packed ride-along day, they discover that it's not about the individual, but the team.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/14/w780.jpg",
-        "moviedb_id": 3342435
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6huwksYRlBYLo5RkfjGrNxgUWBJ.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:15",
         "title": "Coach Koala",
+        "released": "2021-02-07",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2021-02-07T00:00:00.000Z",
         "overview": "Big Trev is worried about passing his annual lifeguard fitness test, so Frizzy offers to help with an early morning boot camp.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/15/w780.jpg",
-        "moviedb_id": 3342436
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hdB3oQp4HGwYunuKcOpMLE18uyO.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:16",
         "title": "The Shark Prank",
+        "released": "2021-02-08",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2021-02-08T00:00:00.000Z",
         "overview": "When Reef and Roadie are rejected from the cadets' safety film, they disrupt the production with a set of pranks, but end up learning a valuable lesson about pretending to be in trouble when you're not.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/16/w780.jpg",
-        "moviedb_id": 3342437
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6UFSD7GwP4k9I7KgMceJrNDoxxE.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:17",
         "title": "Heatwave",
+        "released": "2021-02-09",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2021-02-09T00:00:00.000Z",
         "overview": "It's the hottest day of summer and while Gemma leads a dolphin rescue, Pounce is determined to prove kangaroos can beat the heat.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/17/w780.jpg",
-        "moviedb_id": 3342438
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5jGX19BU1XCMbdKmEc8aQ2szyJw.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:18",
         "title": "Cadets vs Champs",
+        "released": "2021-02-10",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2021-02-10T00:00:00.000Z",
         "overview": "It's Carnival Day at Kangaroo Beach, with two teams competing in lifeguard games. But it's the young cadets versus the lifeguards - how can they possibly win against a stellar team of grown-up champions?",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/18/w780.jpg",
-        "moviedb_id": 3342439
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6Nbtjyv2xsDu8gg4uX10hZPTGI4.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:19",
         "title": "Trash Pets",
+        "released": "2021-02-11",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2021-02-11T00:00:00.000Z",
         "overview": "When the cadets create animals out of rubbish they've cleaned from the beach, they dub them 'trash pets' and inspire other beachgoers to make their own, but things get out of hand and their treasure becomes trash once more.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/19/w780.jpg",
-        "moviedb_id": 3342441
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7GvCHYl7FtRDHd1eTL0DKTVYrjT.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:20",
         "title": "The Lagoon Monster",
+        "released": "2021-02-12",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2021-02-12T00:00:00.000Z",
         "overview": "When Pounce falls in the lagoon and gets covered in seaweed, the other cadets mistake him for a swamp monster, and decide they have to capture it.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/20/w780.jpg",
-        "moviedb_id": 3342442
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uNSUl5YH8SlZCXamDQEexnnuyvh.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:21",
         "title": "Turtle Toddlers",
+        "released": "2021-02-13",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2021-02-13T00:00:00.000Z",
         "overview": "It's the day of the big Kangaroo Beach beach cricket match, but when Gemma and the cadets find a nest of turtle eggs, they play 'parents', vowing to protect the eggs from seagulls, crabs and flying cricket balls.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/21/w780.jpg",
-        "moviedb_id": 3342443
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3Wfh3nEyTnypbHic9AOq451eqGf.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:22",
         "title": "Cadets In Charge",
+        "released": "2021-02-14",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2021-02-14T00:00:00.000Z",
         "overview": "When the cadets are put in charge of running the lifeguard club all by themselves, it proves to be the toughest - and most rewarding - day of their lives.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/22/w780.jpg",
-        "moviedb_id": 3342446
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xgQ6h2WG20ROV9G7G4pIXWR8oSl.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:23",
         "title": "Frizzy's Treasure Hunt",
+        "released": "2021-02-16",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2021-02-16T00:00:00.000Z",
         "overview": "While scuba diving over the reef, Frizzy swims off from her buddy Big Trev in search of hidden treasure and becomes lost underwater.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/23/w780.jpg",
-        "moviedb_id": 3342449
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y1zwmOVayWBUlfv5cipZk3cTQFt.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:24",
         "title": "Island Campout",
+        "released": "2021-02-17",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2021-02-17T00:00:00.000Z",
         "overview": "Camping out overnight on Boomerang Island with the cadets, Frizzy goes on a late night hunt for an alien koala.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/24/w780.jpg",
-        "moviedb_id": 3342450
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h3gaitdypK5GbIz2Ksx7pvky2in.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:25",
         "title": "Sandy's Surf School",
+        "released": "2021-02-18",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2021-02-18T00:00:00.000Z",
         "overview": "When Neville fails to learn how to surf as well as his friends, he builds a self-surfing surfboard - but it quickly lands him in hot water.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/25/w780.jpg",
-        "moviedb_id": 3342452
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8naeYohpIhftDlFAvNCrSTRzMh.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:1:26",
         "title": "Brave in the Waves",
+        "released": "2021-02-19",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2021-02-19T00:00:00.000Z",
         "overview": "When Pounce pretends he's an expert at diving under big waves, his friends ask him to teach them how - and he soon finds himself in deep trouble.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/1/26/w780.jpg",
-        "moviedb_id": 3342453
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yZwPGxZosePU5Rx2xv6PsUuYIcD.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:2:1",
         "title": "Hoppy Christmas",
+        "released": "2022-12-05",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-12-05T00:00:00.000Z",
         "overview": "The cadets prepare for another exciting Christmas at Kangaroo Beach, but a homesick Gherkinn misses the winter Christmas' he is used to, which just will not do!",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/1/w780.jpg",
-        "moviedb_id": 4115672
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1nzPCJ4cEgygMcaBiqGNAXrnei.jpg",
+        "runtime": 11
       },
       {
         "id": "tt12769178:2:2",
         "title": "Wallaby Waters",
+        "released": "2023-01-23",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2023-01-23T00:00:00.000Z",
         "overview": "A celebrity quokka visits Kangaroo Beach to film an episode of the smash hit TV series Wallaby Waters.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/2/w780.jpg",
-        "moviedb_id": 4115674
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kAPlzL06HAOjBPVVySbMnBbEloM.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:3",
         "title": "Shipwrecked",
+        "released": "2023-01-24",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2023-01-24T00:00:00.000Z",
         "overview": "Frizzy and Gemma investigate the mysterious disappearance of several boats in Kangaroo Beach's 'Barramundi Triangle'.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/3/w780.jpg",
-        "moviedb_id": 4314931
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jbmCZ1CQeWjet9PMOaS2NL1idU6.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:4",
         "title": "Captain Frizzy",
+        "released": "2023-01-25",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2023-01-25T00:00:00.000Z",
         "overview": "Frizzy sets sail around Boomerang Island in an effort to break Big Trev's record.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/4/w780.jpg",
-        "moviedb_id": 4314934
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z8PrHIRqd9lpj5JXgiBoMNjnNQ3.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:5",
         "title": "Junior Junior Cadets",
+        "released": "2023-01-26",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2023-01-26T00:00:00.000Z",
         "overview": "The cadets attempt to train four young kids as 'Junior Junior Cadets' - but their first lesson is a disaster!",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/5/w780.jpg",
-        "moviedb_id": 4314935
+        "thumbnail": "https://image.tmdb.org/t/p/w500/onZcOZRlJpA6X8h5DWk8WqxZ8sv.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:6",
         "title": "Philippa's Pool Party",
+        "released": "2023-01-27",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2023-01-27T00:00:00.000Z",
         "overview": "The cadets are planning an epic surprise pool party for Phillipa's birthday but when things get out of hand, they forget the golden pool rule: keep the gate shut.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/6/w780.jpg",
-        "moviedb_id": 4314936
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oFFHfcew1Rz5UUWsUwi6zjdpIta.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:7",
         "title": "The Grand Crabby Hotel",
+        "released": "2023-01-30",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2023-01-30T00:00:00.000Z",
         "overview": "The cadets build the Grand Crabby Hotel to protect rock pool sea creatures from the seagulls, but soon learn that despite being tough they shouldn't be moved.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/7/w780.jpg",
-        "moviedb_id": 4314939
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ip7HMzaHMB3lBQyCUEYSZUpzvLA.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:8",
         "title": "King Kanga",
+        "released": "2023-01-31",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2023-01-31T00:00:00.000Z",
         "overview": "Kangaroo Beach legend, King Kanga, is back and ready to rule the beach. But the cadets soon learn that he has a very different lifeguarding approach.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/8/w780.jpg",
-        "moviedb_id": 4314940
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jE6d12xfnURVsI03FjEA3wB9Fm2.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:9",
         "title": "Gemma's Whale Rescue",
+        "released": "2023-02-01",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2023-02-01T00:00:00.000Z",
         "overview": "Gemma's obsession with a pair of passing whales distracts her from her duties. Meanwhile, one of the whales does some 'wombat watching' and becomes beached.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/9/w780.jpg",
-        "moviedb_id": 4314941
+        "thumbnail": "https://image.tmdb.org/t/p/w500/etfUIIa3O8Mpe8mi5trQT75Gaex.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:10",
         "title": "Bondi vs Sandy",
+        "released": "2023-02-02",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2023-02-02T00:00:00.000Z",
         "overview": "The cadets train Bondi and Sandy for their annual Iron Roo carnival - but how far are they willing to go to win?",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/10/w780.jpg",
-        "moviedb_id": 4314952
+        "thumbnail": "https://image.tmdb.org/t/p/w500/khzYl4SC8rU6RB7Awx0DqnpPJnW.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:11",
         "title": "Really Real Rescues",
+        "released": "2023-02-03",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2023-02-03T00:00:00.000Z",
         "overview": "Really Real Rescues visits Kangaroo Beach to film a TV special about the cadets, but trying to look cool on camera lands them in hot water.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/11/w780.jpg",
-        "moviedb_id": 4314955
+        "thumbnail": "https://image.tmdb.org/t/p/w500/re41sUcVDmLGPRjxRWdkARZqLnV.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:12",
         "title": "Night Dive",
+        "released": "2023-02-06",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2023-02-06T00:00:00.000Z",
         "overview": "Worried about scuba diving for the first time, Neville runs off in the middle of the night.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/12/w780.jpg",
-        "moviedb_id": 4314957
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fl2Z83INV6SrOCO8VxhBqzG40iP.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:13",
         "title": "Doctor Wombat",
+        "released": "2023-02-07",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2023-02-07T00:00:00.000Z",
         "overview": "When multiple emergencies break out on a windy day at Kangaroo Beach, Neville offer help as an assistant medic. Meanwhile, Pounce learns how to kite surf.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/13/w780.jpg",
-        "moviedb_id": 4314959
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hhflRll7ijNZSY2Ys9immuNMJ96.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:14",
         "title": "Master of the Waves",
+        "released": "2023-02-08",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2023-02-08T00:00:00.000Z",
         "overview": "Four young animal friends spend an action-packed summer at the spectacular Kangaroo Beach, training as junior cadets with their lifeguard heroes. When an emergency breaks out, the cadets step up to help keep the water safe.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/14/w780.jpg",
-        "moviedb_id": 4314960
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sYKFuY8Ei5QbUdfBAU4hnYtKps7.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:15",
         "title": "Super Roo",
+        "released": "2023-02-09",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2023-02-09T00:00:00.000Z",
         "overview": "Four young animal friends spend an action-packed summer at the spectacular Kangaroo Beach, training as junior cadets with their lifeguard heroes. When an emergency breaks out, the cadets step up to help keep the water safe.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/15/w780.jpg",
-        "moviedb_id": 4314962
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xlgnApWviGyYpR08OuGkjYBUgVL.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:16",
         "title": "Surf Club Sleepover",
+        "released": "2023-02-10",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2023-02-10T00:00:00.000Z",
         "overview": "Four young animal friends spend an action-packed summer at the spectacular Kangaroo Beach, training as junior cadets with their lifeguard heroes. When an emergency breaks out, the cadets step up to help keep the water safe.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/16/w780.jpg",
-        "moviedb_id": 4314963
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nblh74rHaeCDSSh7lEESRbKjmCO.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:17",
         "title": "Girl Who Cried Jellyfish",
+        "released": "2023-02-13",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2023-02-13T00:00:00.000Z",
         "overview": "Frizzy gets herself in trouble when she cries 'shark'. Then when she spots real danger headed for Kangaroo Beach, no one believes her.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/17/w780.jpg",
-        "moviedb_id": 4314966
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ku7DcGmRrb0jPj2DspC2UUQvZ1N.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:18",
         "title": "Canoe Adventure",
+        "released": "2023-02-14",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2023-02-14T00:00:00.000Z",
         "overview": "The cadets hit the river with their canoes for a picnic day. But while Frizzy and Gemma cannot paddle in sync, Neville and Pounce find themselves in hot water.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/18/w780.jpg",
-        "moviedb_id": 4314972
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l851ztyILHF7mce0Kg97fCY0HD7.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:19",
         "title": "The Cave",
+        "released": "2023-02-15",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2023-02-15T00:00:00.000Z",
         "overview": "Pounce leads an adventure into a cave, but the cadets become trapped by the rising tide. Meanwhile, Frizzy goes in search of a volcano.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/19/w780.jpg",
-        "moviedb_id": 4314988
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9F3GCXY5kCxnRKyaYZdhapy6u4R.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:20",
         "title": "Splashdance",
+        "released": "2023-02-16",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2023-02-16T00:00:00.000Z",
         "overview": "Gemma is inspired by Wanda and Big Trev's synchronised swimming routines and pushes herself to learn it.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/20/w780.jpg",
-        "moviedb_id": 4314991
+        "thumbnail": "https://image.tmdb.org/t/p/w500/haiesFS1OLxlaRU8takzOs139WZ.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:21",
         "title": "Neville and the Mermaid",
+        "released": "2023-02-17",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2023-02-17T00:00:00.000Z",
         "overview": "When Neville thinks he sees a mermaid in the lagoon, he sets out to find her.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/21/w780.jpg",
-        "moviedb_id": 4314992
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9D7kFmY6fSb9fmSvS1VwIKFVp9m.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:22",
         "title": "The Fun Float",
+        "released": "2023-02-20",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2023-02-20T00:00:00.000Z",
         "overview": "Things get out of hand when Neville's plan for a peaceful day of floating on the river turns into a wild race.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/22/w780.jpg",
-        "moviedb_id": 4314994
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mn24CTaUfXrR78usqA3uiGabGKD.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:23",
         "title": "Jumping Joey",
+        "released": "2023-02-21",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2023-02-21T00:00:00.000Z",
         "overview": "When Pounce competes against Reef & Roadie in a jumping contest, his friends worry he's putting himself in danger.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/23/w780.jpg",
-        "moviedb_id": 4314998
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fRCGG5Ih7ywWlxeTBFWfuAJi53i.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:2:24",
         "title": "Jurassic Beach",
+        "released": "2023-02-22",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2023-02-22T00:00:00.000Z",
         "overview": "Gemma tries to impress her zoologist hero when dinosaur bones are discovered on Kangaroo Beach. But what sort of dinosaur do they belong to?",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/2/24/w780.jpg",
-        "moviedb_id": 4315015
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n2RsxyLg8IpLTGjy5TnbGAAjuZm.jpg",
+        "runtime": 12
       },
       {
         "id": "tt12769178:3:1",
         "title": "Spyke The Cadet",
+        "released": "2025-01-20",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2025-01-20T00:00:00.000Z",
         "overview": "It's Spyke's first day of training with the cadets on Kangaroo Beach and she's so excited to jump into all the action that she forgets to pay attention in class - learning the hard way that safety always comes first!",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/1/w780.jpg",
-        "moviedb_id": 5925802
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:2",
         "title": "Meet The Gherkinns",
+        "released": "2025-01-21",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2025-01-21T00:00:00.000Z",
         "overview": "Gherkinn's family visits Kangaroo Beach, eager to see their heroic lifeguard son in action! But when they arrive, they discover Ghërkinn hasn't been entirely truthful with them...",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/2/w780.jpg",
-        "moviedb_id": 5925805
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:3",
         "title": "Robo Dotty",
+        "released": "2025-01-22",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2025-01-22T00:00:00.000Z",
         "overview": "Neville convinces the lifeguards to purchase a new Robo-Dummy 3000, which they lovingly name 'Robo-Dotty'. But when 'Robo-Dotty' goes rogue, enforcing extreme rules, it's up to the cadets to get things back under control.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/3/w780.jpg",
-        "moviedb_id": 5925807
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:4",
         "title": "The Big Mum Swim",
+        "released": "2025-01-23",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2025-01-23T00:00:00.000Z",
         "overview": "Inspired by Gemma and her mum smashing their personal best in the ocean, Neville takes on a challenge of his own - teaching his mum, Narelle, how to swim!",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/4/w780.jpg",
-        "moviedb_id": 5925808
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:5",
         "title": "Ooky Spooky Story",
+        "released": "2025-01-24",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2025-01-24T00:00:00.000Z",
         "overview": "On a moonlit campout by the lake, the cadets challenge each other to see who can tell the ookiest, spookiest story.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/5/w780.jpg",
-        "moviedb_id": 5925809
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:6",
         "title": "Charlene's Dream",
+        "released": "2025-01-27",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2025-01-27T00:00:00.000Z",
         "overview": "Gemma talks Big Trev into letting the cadets stay overnight in the submarine for the annual coral spawning, but their dreamy adventure gets derailed when they nearly crash into a sleep-swimming Charlene!",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/6/w780.jpg",
-        "moviedb_id": 5925810
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:7",
         "title": "Big Baby Cadet Challenge",
+        "released": "2025-01-28",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2025-01-28T00:00:00.000Z",
         "overview": "The cadets create a fun obstacle course for the Junior Junior Cadets, but when Reef and Roadie discover there's a prize at stake, they hilariously disguise themselves as babies to steal the spotlight!",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/7/w780.jpg",
-        "moviedb_id": 5925811
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:8",
         "title": "Monster Toad",
+        "released": "2025-01-29",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2025-01-29T00:00:00.000Z",
         "overview": "A day at the lake turns into chaos when Frizzy and Spyke become convinced there's a monster toad prowling the lake, the Cadets must uncover the truth behind the mysterious phantom frog.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/8/w780.jpg",
-        "moviedb_id": 5925812
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:9",
         "title": "Buddy Day",
+        "released": "2025-01-30",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2025-01-30T00:00:00.000Z",
         "overview": "The cadets pair up with a Junior Junior Cadet to show the importance of always swimming with a buddy, but Frizzy gets carried away with the theatrics of it all and forgets what it takes to be a good buddy.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/9/w780.jpg",
-        "moviedb_id": 5926279
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:10",
         "title": "Koala Kraken",
+        "released": "2025-01-31",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2025-01-31T00:00:00.000Z",
         "overview": "While Gemma tests out her new underwater camera, Frizzy and Pounce dive headfirst into an investigation of a mysterious sea monster sighting!",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/10/w780.jpg",
-        "moviedb_id": 5926280
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:11",
         "title": "Dive Quest",
+        "released": "2025-02-03",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2025-02-03T00:00:00.000Z",
         "overview": "The cadets buddy up for their first underwater orienteering adventure, ticking off sea creatures in an epic game of ocean bingo along the way.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/11/w780.jpg",
-        "moviedb_id": 5926282
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:12",
         "title": "Dad Rescue",
+        "released": "2025-02-04",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2025-02-04T00:00:00.000Z",
         "overview": "When Frizzy's dad gets into trouble in the mountains, Frizzy steps up to lead the rescue mission and save the day!",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/12/w780.jpg",
-        "moviedb_id": 5926283
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:13",
         "title": "Little Trev's Turtle",
+        "released": "2025-02-05",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2025-02-05T00:00:00.000Z",
         "overview": "Big Trev tells Pounce and Gemma a tale from his childhood as they wait for his elderly turtle friend, Salty, to arrive.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/13/w780.jpg",
-        "moviedb_id": 5926284
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:14",
         "title": "Castaway Cadets",
+        "released": "2025-02-06",
         "season": 3,
         "episode": 14,
-        "number": 14,
-        "released": "2025-02-06T00:00:00.000Z",
         "overview": "On a paddle board expedition, the cadets get 'stranded' on a desert island. Meanwhile, Neville goes on a journey to become the ultimate balance master.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/14/w780.jpg",
-        "moviedb_id": 5926285
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:15",
         "title": "Spyke's Splash Bash",
+        "released": "2025-02-07",
         "season": 3,
         "episode": 15,
-        "number": 15,
-        "released": "2025-02-07T00:00:00.000Z",
         "overview": "When Spyke introduces Neville to his alter ego Daredevil Neville, her fun-filled Splash Bash take a dangerous turn.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/15/w780.jpg",
-        "moviedb_id": 5926286
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:16",
         "title": "Snap",
+        "released": "2025-02-10",
         "season": 3,
         "episode": 16,
-        "number": 16,
-        "released": "2025-02-10T00:00:00.000Z",
         "overview": "Mysterious moving objects and strange sand patterns have Frizzy convinced that Alien Koalas are invading Kangaroo Beach! But Gemma uncovers a much crabbier culprit!",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/16/w780.jpg",
-        "moviedb_id": 5926287
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:17",
         "title": "The Curse of Boomerang Island",
+        "released": "2025-02-11",
         "season": 3,
         "episode": 17,
-        "number": 17,
-        "released": "2025-02-11T00:00:00.000Z",
         "overview": "What starts as a leisurely sailing trip for Frizzy, Spyke, Big Trev, and Aunty Bev takes a dangerous turn when their boat gets caught on the reef, and they find themselves racing against time!",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/17/w780.jpg",
-        "moviedb_id": 5926288
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:18",
         "title": "Whale Song Spectacular",
+        "released": "2025-02-12",
         "season": 3,
         "episode": 18,
-        "number": 18,
-        "released": "2025-02-12T00:00:00.000Z",
         "overview": "Gemma dreams of seeing a baby whale and the cadets help her throw a whale concert to attract their attention.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/18/w780.jpg",
-        "moviedb_id": 5926289
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:19",
         "title": "Beach N Bush",
+        "released": "2025-02-13",
         "season": 3,
         "episode": 19,
-        "number": 19,
-        "released": "2025-02-13T00:00:00.000Z",
         "overview": "In an attempt to prove which is best - the beach or the bush - Gemma and Spyke take the Junior Junior Cadets on a fun day of adventure that almost ends in disaster.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/19/w780.jpg",
-        "moviedb_id": 5926290
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:20",
         "title": "Hungry The Seagull",
+        "released": "2025-02-14",
         "season": 3,
         "episode": 20,
-        "number": 20,
-        "released": "2025-02-14T00:00:00.000Z",
         "overview": "Spyke befriends a seagull named Hungry, but things get out of hand when his flock begin disrupting things on Kangaroo Beach.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/20/w780.jpg",
-        "moviedb_id": 5926291
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:21",
         "title": "The Snack Shack Comeback",
+        "released": "2025-02-17",
         "season": 3,
         "episode": 21,
-        "number": 21,
-        "released": "2025-02-17T00:00:00.000Z",
         "overview": "When Ferdinand's beloved Snack Shack is damaged in a storm, Neville organises a fundraiser to buy him a new one.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/21/w780.jpg",
-        "moviedb_id": 5926292
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:22",
         "title": "The Everything Day",
+        "released": "2025-02-18",
         "season": 3,
         "episode": 22,
-        "number": 22,
-        "released": "2025-02-18T00:00:00.000Z",
         "overview": "When Pounce's dad Hoppa visits Kangaroo Beach for the day, Pounce tries to cram everything into one day and forgets to heed basic safety principles.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/22/w780.jpg",
-        "moviedb_id": 5926293
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:23",
         "title": "Landcastle",
+        "released": "2025-02-19",
         "season": 3,
         "episode": 23,
-        "number": 23,
-        "released": "2025-02-19T00:00:00.000Z",
         "overview": "On Spyke's last day at Kangaroo Beach, the cadets build an epic landcastle by the lake to give her a send-off she'll never forget.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/23/w780.jpg",
-        "moviedb_id": 5926294
+        "runtime": 11
       },
       {
         "id": "tt12769178:3:24",
         "title": "The Bestest Beach",
+        "released": "2025-02-20",
         "season": 3,
         "episode": 24,
-        "number": 24,
-        "released": "2025-02-20T00:00:00.000Z",
         "overview": "The cadets pull out all the stops to impress a beach inspector and win the prestigious Bestest Beach Award, all in honour of their dedicated lifeguard heroes.",
-        "thumbnail": "https://episodes.metahub.space/tt12769178/3/24/w780.jpg",
-        "moviedb_id": 5926295
+        "runtime": 11
       }
     ]
   }

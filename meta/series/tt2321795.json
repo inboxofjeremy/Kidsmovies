@@ -16,171 +16,297 @@
     "imdb": "tt2321795",
     "tmdb_id": "297744",
     "tvdb_id": "276409",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2012-03-19",
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2013-12-19",
+        "episode_count": 5,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 6434414,
+        "name": "Disaster Strikes",
+        "overview": "Diddy Dick and Dom take on Hollywood Diddy style. Will their mini movies be box office smashes or diddy disasters?",
+        "air_date": "2012-03-19",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434415,
+        "name": "Beast of Black Island",
+        "overview": "",
+        "air_date": "2012-03-20",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434416,
+        "name": "Space",
+        "overview": "",
+        "air_date": "2012-03-21",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434417,
+        "name": "Hollywood High",
+        "overview": "",
+        "air_date": "2012-03-22",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434418,
+        "name": "Fight!",
+        "overview": "",
+        "air_date": "2012-03-23",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434419,
+        "name": "Draculaaaaa",
+        "overview": "",
+        "air_date": "2012-03-26",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434420,
+        "name": "BumblyPoo Farm",
+        "overview": "",
+        "air_date": "2012-03-27",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434421,
+        "name": "Murder on the Norwich Express",
+        "overview": "",
+        "air_date": "2012-03-28",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434422,
+        "name": "Humanman",
+        "overview": "",
+        "air_date": "2012-03-29",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434424,
+        "name": "That's Diddytainment!",
+        "overview": "",
+        "air_date": "2012-03-30",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434426,
+        "name": "High Broom & a Christmas, Christmas Movie",
+        "overview": "",
+        "air_date": "2013-12-19",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434427,
+        "name": "Chewrassic Park & My Husband Stinks",
+        "overview": "",
+        "air_date": "2014-03-04",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434428,
+        "name": "Zombie Grannies & Krakowski and Da Pooch",
+        "overview": "",
+        "air_date": "2014-03-05",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434429,
+        "name": "A Rockumentary & Invasion",
+        "overview": "",
+        "air_date": "2014-03-06",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6434430,
+        "name": "The Golden Diddies & That's Diddytainment!",
+        "overview": "",
+        "air_date": "2014-03-07",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt2321795:1:1",
         "title": "Disaster Strikes",
+        "released": "2012-03-19",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2012-03-19T00:00:00.000Z",
-        "overview": "Diddy Dick and Dom take on Hollywood Diddy style. Will their mini movies be box office smashes or diddy disasters?",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/1/1/w780.jpg",
-        "moviedb_id": 6434414
+        "overview": "Diddy Dick and Dom take on Hollywood Diddy style. Will their mini movies be box office smashes or diddy disasters?"
       },
       {
         "id": "tt2321795:1:2",
         "title": "Beast of Black Island",
+        "released": "2012-03-20",
         "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "2012-03-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/1/2/w780.jpg",
-        "moviedb_id": 6434415
+        "episode": 2
       },
       {
         "id": "tt2321795:1:3",
         "title": "Space",
+        "released": "2012-03-21",
         "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "2012-03-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/1/3/w780.jpg",
-        "moviedb_id": 6434416
+        "episode": 3
       },
       {
         "id": "tt2321795:1:4",
         "title": "Hollywood High",
+        "released": "2012-03-22",
         "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "2012-03-22T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/1/4/w780.jpg",
-        "moviedb_id": 6434417
+        "episode": 4
       },
       {
         "id": "tt2321795:1:5",
         "title": "Fight!",
+        "released": "2012-03-23",
         "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "2012-03-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/1/5/w780.jpg",
-        "moviedb_id": 6434418
+        "episode": 5
       },
       {
         "id": "tt2321795:1:6",
         "title": "Draculaaaaa",
+        "released": "2012-03-26",
         "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "2012-03-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/1/6/w780.jpg",
-        "moviedb_id": 6434419
+        "episode": 6
       },
       {
         "id": "tt2321795:1:7",
         "title": "BumblyPoo Farm",
+        "released": "2012-03-27",
         "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "2012-03-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/1/7/w780.jpg",
-        "moviedb_id": 6434420
+        "episode": 7
       },
       {
         "id": "tt2321795:1:8",
         "title": "Murder on the Norwich Express",
+        "released": "2012-03-28",
         "season": 1,
-        "episode": 8,
-        "number": 8,
-        "released": "2012-03-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/1/8/w780.jpg",
-        "moviedb_id": 6434421
+        "episode": 8
       },
       {
         "id": "tt2321795:1:9",
         "title": "Humanman",
+        "released": "2012-03-29",
         "season": 1,
-        "episode": 9,
-        "number": 9,
-        "released": "2012-03-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/1/9/w780.jpg",
-        "moviedb_id": 6434422
+        "episode": 9
       },
       {
         "id": "tt2321795:1:10",
         "title": "That's Diddytainment!",
+        "released": "2012-03-30",
         "season": 1,
-        "episode": 10,
-        "number": 10,
-        "released": "2012-03-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/1/10/w780.jpg",
-        "moviedb_id": 6434424
+        "episode": 10
       },
       {
         "id": "tt2321795:2:1",
         "title": "High Broom & a Christmas, Christmas Movie",
+        "released": "2013-12-19",
         "season": 2,
-        "episode": 1,
-        "number": 1,
-        "released": "2013-12-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/2/1/w780.jpg",
-        "moviedb_id": 6434426
+        "episode": 1
       },
       {
         "id": "tt2321795:2:2",
         "title": "Chewrassic Park & My Husband Stinks",
+        "released": "2014-03-04",
         "season": 2,
-        "episode": 2,
-        "number": 2,
-        "released": "2014-03-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/2/2/w780.jpg",
-        "moviedb_id": 6434427
+        "episode": 2
       },
       {
         "id": "tt2321795:2:3",
         "title": "Zombie Grannies & Krakowski and Da Pooch",
+        "released": "2014-03-05",
         "season": 2,
-        "episode": 3,
-        "number": 3,
-        "released": "2014-03-05T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/2/3/w780.jpg",
-        "moviedb_id": 6434428
+        "episode": 3
       },
       {
         "id": "tt2321795:2:4",
         "title": "A Rockumentary & Invasion",
+        "released": "2014-03-06",
         "season": 2,
-        "episode": 4,
-        "number": 4,
-        "released": "2014-03-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/2/4/w780.jpg",
-        "moviedb_id": 6434429
+        "episode": 4
       },
       {
         "id": "tt2321795:2:5",
         "title": "The Golden Diddies & That's Diddytainment!",
+        "released": "2014-03-07",
         "season": 2,
-        "episode": 5,
-        "number": 5,
-        "released": "2014-03-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt2321795/2/5/w780.jpg",
-        "moviedb_id": 6434430
+        "episode": 5
       }
     ]
   }

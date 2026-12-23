@@ -17,39 +17,81 @@
     "imdb": "tt16432198",
     "tmdb_id": "153571",
     "tvdb_id": "413544",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-01-06",
+        "episode_count": 3,
+        "poster_path": "/uVlojXidNz6CHpkEXuj0rt4ealz.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3395437,
+        "name": "Part 1: Everybody Sounds So Weird",
+        "overview": "After a sudden illness leaves Cece with hearing loss, her powerful new hearing aid inspires the creation of a superhero alter ego.",
+        "air_date": "2022-01-06",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 28,
+        "still_path": "/3vhlc40fw1ZNoLkiFifBJSYDoI5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3395465,
+        "name": "Part 2: Sidekick Wanted",
+        "overview": "Cece finds a true friend in the bubbly and boisterous Martha, but an innocent mishap could break their amazing bond for good.",
+        "air_date": "2022-01-06",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/rcKpZjb9vaO0c73ormXe3yavtgX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3395466,
+        "name": "Part 3: I Am El Deafo",
+        "overview": "Cece's friendship with Martha isn't the only thing that needs repairing after gym teacher Mr. Potts accidentally breaks Cece's Phonic Ear.",
+        "air_date": "2022-01-06",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 27,
+        "still_path": "/mfCknAZ5wNJtvFtg3xwFEIWkeib.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt16432198:1:1",
         "title": "Part 1: Everybody Sounds So Weird",
+        "released": "2022-01-06",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-01-06T00:00:00.000Z",
         "overview": "After a sudden illness leaves Cece with hearing loss, her powerful new hearing aid inspires the creation of a superhero alter ego.",
-        "thumbnail": "https://episodes.metahub.space/tt16432198/1/1/w780.jpg",
-        "moviedb_id": 3395437
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3vhlc40fw1ZNoLkiFifBJSYDoI5.jpg",
+        "runtime": 28
       },
       {
         "id": "tt16432198:1:2",
         "title": "Part 2: Sidekick Wanted",
+        "released": "2022-01-06",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2022-01-06T00:00:01.000Z",
         "overview": "Cece finds a true friend in the bubbly and boisterous Martha, but an innocent mishap could break their amazing bond for good.",
-        "thumbnail": "https://episodes.metahub.space/tt16432198/1/2/w780.jpg",
-        "moviedb_id": 3395465
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rcKpZjb9vaO0c73ormXe3yavtgX.jpg",
+        "runtime": 24
       },
       {
         "id": "tt16432198:1:3",
         "title": "Part 3: I Am El Deafo",
+        "released": "2022-01-06",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2022-01-06T00:00:02.000Z",
         "overview": "Cece's friendship with Martha isn't the only thing that needs repairing after gym teacher Mr. Potts accidentally breaks Cece's Phonic Ear.",
-        "thumbnail": "https://episodes.metahub.space/tt16432198/1/3/w780.jpg",
-        "moviedb_id": 3395466
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mfCknAZ5wNJtvFtg3xwFEIWkeib.jpg",
+        "runtime": 27
       }
     ]
   }

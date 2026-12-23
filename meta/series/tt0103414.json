@@ -20,90 +20,138 @@
     "imdb": "tt0103414",
     "tmdb_id": "13670",
     "tvdb_id": "72214",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1992-02-28",
+        "episode_count": 6,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 503650,
+        "name": "The Shell Game",
+        "overview": "Angel is accused of murder and Inspector Gil tries to clear her name.",
+        "air_date": "1992-02-28",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 503651,
+        "name": "A Fish Out of Water",
+        "overview": "Inspector Gil thinks his new partner is too perfect.",
+        "air_date": "1992-03-06",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 503652,
+        "name": "Beauty's Only Fin Deep",
+        "overview": "A terrorist is trying to sabotage the Miss Fish City beauty pageant.",
+        "air_date": "1992-03-13",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 503653,
+        "name": "The Codfather",
+        "overview": "Gil thinks that he has finally caught his nemesis Calamari, when the Codfather is murdered and all fins point to Calamari. However, the Codfather's funeral reveals that the Codfather staged his own murder in an attempt to throw off the federal agents. Gil has no choice but to let Calamari off the hook.",
+        "air_date": "1992-04-04",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 503654,
+        "name": "The Two Gils",
+        "overview": "Unknown to Inspector Gil, Calamari's newest plot is a Gil impersonator who stirs up a sea of confusion throughout Fish City.",
+        "air_date": "1992-05-05",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 503655,
+        "name": "No Way to Treat a Fillet-dy",
+        "overview": "When the Fish Police Charity Ball money is stolen, Gil suspects Calamari's three slimy nephews. However, Gil is under accusation as well, by Angel and Pearl, after he invites both of them to the Ball.",
+        "air_date": "1992-06-16",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
-        "name": "The Shell Game",
-        "season": 1,
-        "number": 1,
-        "firstAired": "1992-02-28T08:00:00.000Z",
-        "tvdb_id": 77754,
-        "rating": "",
-        "overview": "Angel is accused of murder and Inspector Gil tries to clear her name.",
-        "thumbnail": "https://episodes.metahub.space/tt0103414/1/1/w780.jpg",
         "id": "tt0103414:1:1",
-        "released": "1992-02-28T08:00:00.000Z",
+        "title": "The Shell Game",
+        "released": "1992-02-28",
+        "season": 1,
         "episode": 1,
-        "description": "Angel is accused of murder and Inspector Gil tries to clear her name."
+        "overview": "Angel is accused of murder and Inspector Gil tries to clear her name.",
+        "runtime": 30
       },
       {
-        "name": "A Fish Out of Water",
-        "season": 1,
-        "number": 2,
-        "firstAired": "1992-03-06T08:00:00.000Z",
-        "tvdb_id": 77755,
-        "rating": "",
-        "overview": "Inspector Gil thinks his new partner is too perfect.",
-        "thumbnail": "https://episodes.metahub.space/tt0103414/1/2/w780.jpg",
         "id": "tt0103414:1:2",
-        "released": "1992-03-06T08:00:00.000Z",
+        "title": "A Fish Out of Water",
+        "released": "1992-03-06",
+        "season": 1,
         "episode": 2,
-        "description": "Inspector Gil thinks his new partner is too perfect."
+        "overview": "Inspector Gil thinks his new partner is too perfect.",
+        "runtime": 30
       },
       {
-        "name": "Beauty's Only Fin Deep",
-        "season": 1,
-        "number": 3,
-        "firstAired": "1992-03-13T08:00:00.000Z",
-        "tvdb_id": 77756,
-        "rating": "",
-        "overview": "A terrorist is trying to sabotage the Miss Fish City beauty pageant.",
-        "thumbnail": "https://episodes.metahub.space/tt0103414/1/3/w780.jpg",
         "id": "tt0103414:1:3",
-        "released": "1992-03-13T08:00:00.000Z",
+        "title": "Beauty's Only Fin Deep",
+        "released": "1992-03-13",
+        "season": 1,
         "episode": 3,
-        "description": "A terrorist is trying to sabotage the Miss Fish City beauty pageant."
+        "overview": "A terrorist is trying to sabotage the Miss Fish City beauty pageant.",
+        "runtime": 30
       },
       {
-        "name": "The Codfather",
-        "season": 1,
-        "number": 4,
-        "firstAired": "1992-04-02T08:00:00.000Z",
-        "tvdb_id": 77757,
-        "rating": "",
-        "overview": "Gil thinks that he has finally caught his nemesis Calamari, when the Codfather is murdered and all fins point to Calamari. However, the Codfather's funeral reveals that the Codfather staged his own murder in an attempt to throw off the federal agents. Gil has no choice but to let Calamari off the hook.",
-        "thumbnail": "https://episodes.metahub.space/tt0103414/1/4/w780.jpg",
         "id": "tt0103414:1:4",
-        "released": "1992-04-02T08:00:00.000Z",
+        "title": "The Codfather",
+        "released": "1992-04-04",
+        "season": 1,
         "episode": 4,
-        "description": "Gil thinks that he has finally caught his nemesis Calamari, when the Codfather is murdered and all fins point to Calamari. However, the Codfather's funeral reveals that the Codfather staged his own murder in an attempt to throw off the federal agents. Gil has no choice but to let Calamari off the hook."
+        "overview": "Gil thinks that he has finally caught his nemesis Calamari, when the Codfather is murdered and all fins point to Calamari. However, the Codfather's funeral reveals that the Codfather staged his own murder in an attempt to throw off the federal agents. Gil has no choice but to let Calamari off the hook.",
+        "runtime": 30
       },
       {
-        "name": "The Two Gils",
-        "season": 1,
-        "number": 5,
-        "firstAired": "1992-05-02T08:00:00.000Z",
-        "tvdb_id": 77758,
-        "rating": "",
-        "overview": "Unknown to Inspector Gil, Calamari's newest plot is a Gil impersonator who stirs up a sea of confusion throughout Fish City.",
-        "thumbnail": "https://episodes.metahub.space/tt0103414/1/5/w780.jpg",
         "id": "tt0103414:1:5",
-        "released": "1992-05-02T08:00:00.000Z",
+        "title": "The Two Gils",
+        "released": "1992-05-05",
+        "season": 1,
         "episode": 5,
-        "description": "Unknown to Inspector Gil, Calamari's newest plot is a Gil impersonator who stirs up a sea of confusion throughout Fish City."
+        "overview": "Unknown to Inspector Gil, Calamari's newest plot is a Gil impersonator who stirs up a sea of confusion throughout Fish City.",
+        "runtime": 30
       },
       {
-        "name": "No Way to Treat a Fillet-dy",
-        "season": 1,
-        "number": 6,
-        "firstAired": "1992-06-16T08:00:00.000Z",
-        "tvdb_id": 77759,
-        "rating": "",
-        "overview": "When the Fish Police Charity Ball money is stolen, Gil suspects Calamari's three slimy nephews. However, Gil is under accusation as well, by Angel and Pearl, after he invites both of them to the Ball.",
-        "thumbnail": "https://episodes.metahub.space/tt0103414/1/6/w780.jpg",
         "id": "tt0103414:1:6",
-        "released": "1992-06-16T08:00:00.000Z",
+        "title": "No Way to Treat a Fillet-dy",
+        "released": "1992-06-16",
+        "season": 1,
         "episode": 6,
-        "description": "When the Fish Police Charity Ball money is stolen, Gil suspects Calamari's three slimy nephews. However, Gil is under accusation as well, by Angel and Pearl, after he invites both of them to the Ball."
+        "overview": "When the Fish Police Charity Ball money is stolen, Gil suspects Calamari's three slimy nephews. However, Gil is under accusation as well, by Angel and Pearl, after he invites both of them to the Ball.",
+        "runtime": 30
       }
     ]
   }

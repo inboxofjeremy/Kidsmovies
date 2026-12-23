@@ -14,17 +14,37 @@
     "imdb": "tt22865820",
     "tmdb_id": "275534",
     "tvdb_id": "430136",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2022-12-26",
+        "episode_count": 1,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 5714938,
+        "name": "President Watt",
+        "overview": "Watt thinks he can do everything by himself as class president, but comes to understand that good leaders are inclusive and collaborative in that they perform some duties and allow other people to perform other duties.",
+        "air_date": "2022-12-26",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt22865820:1:1",
         "title": "President Watt",
+        "released": "2022-12-26",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2022-12-26T00:00:00.000Z",
-        "overview": "Watt thinks he can do everything by himself as class president, but comes to understand that good leaders are inclusive and collaborative in that they perform some duties and allow other people to perform other duties.",
-        "thumbnail": "https://episodes.metahub.space/tt22865820/1/1/w780.jpg",
-        "moviedb_id": 5714938
+        "overview": "Watt thinks he can do everything by himself as class president, but comes to understand that good leaders are inclusive and collaborative in that they perform some duties and allow other people to perform other duties."
       }
     ]
   }

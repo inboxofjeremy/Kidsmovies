@@ -16,292 +16,572 @@
     "imdb": "tt0112216",
     "tmdb_id": "90690",
     "tvdb_id": "71318",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1995-01-01",
+        "episode_count": 13,
+        "poster_path": "/wRRN0ukMlAv4EXgl2LOFniLwTIV.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1996-02-01",
+        "episode_count": 13,
+        "poster_path": "/wRRN0ukMlAv4EXgl2LOFniLwTIV.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1838041,
+        "name": "Meet the Masters",
+        "overview": "Tsunami learns how the various Masters got their nicknames but the Machine refuses to answer. The Machine eventually reveals that when he was younger, his pride made him go into an all-out fight where he broke his leg, forcing him to change his attitude.",
+        "air_date": "1995-01-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 21,
+        "still_path": "/izQbC5FJESM6PQmC7ujCB8X1Gfa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838042,
+        "name": "Brothers in Arms",
+        "overview": "When a match between Superstar and Star Warrior ends oddly, the Machine explains the unique bond the brothers have. Also, Olympus (who is one ki-symbol away from full Dragon Belt status) faces Tsunami in the latter's first match since being promoted to the academy.",
+        "air_date": "1995-02-01",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 21,
+        "still_path": "/gFnOGD5MbwdlJECnZDp0xhPzCn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838043,
+        "name": "Going for Gold",
+        "overview": "Olympus challenges Turbo for the Dragon Star and shares how he once helped a troubled youth.",
+        "air_date": "1995-03-01",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 21,
+        "still_path": "/zwFzgsgznRcCH4mmNufTr8Cd97x.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838044,
+        "name": "Broken Promise",
+        "overview": "After being knocked out by a move Great Wolf promised never to use on him, Tiger Claw feels anger toward his friend.",
+        "air_date": "1995-04-01",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 21,
+        "still_path": "/pQD8zEduuZA6yFoAkZbCTOi3Mi1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838045,
+        "name": "A Man Can Dream",
+        "overview": "Tsunami has a crush on Shannon Lee and Red Dragon shares a story of his own feelings for a female astronaut.",
+        "air_date": "1995-05-01",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 21,
+        "still_path": "/wsIQPuU3WSZb1JFpApCW1L3mCjp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838046,
+        "name": "Ninja Challenge",
+        "overview": "With the first-ever Ninja Challenge offering a chance to win three ki symbols, Tsunami makes a bet with Superstar over his chances with the loser doing a hundred push-ups for each of the other's symbols.",
+        "air_date": "1995-06-01",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 21,
+        "still_path": "/mMcuXVhsDcbElNbDYTtrmkEXR01.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838047,
+        "name": "Quest For The Dragon Star",
+        "overview": "As Kid Carmichael makes his debut, Olympus tells the others of how his quest for advice against Turbo led to a unique lesson.",
+        "air_date": "1995-07-01",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 21,
+        "still_path": "/hA3rWMy3YEm8kF3bNwbemMiiXJS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838048,
+        "name": "The Jokes On You",
+        "overview": "Tired of Warlock's practical jokes, Great Wolf and Baby Doll put itching powder in his glove...only to have an unsuspecting Red Dragon use it for an important match against Superstar, who is seeking full Dragon Belt status.",
+        "air_date": "1995-08-01",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 21,
+        "still_path": "/xVa1xTny4bWaSK0dGHjIbvlAyMx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838049,
+        "name": "Double Dragon Star Match",
+        "overview": "As Superstar defeats Olympus for the Dragon Star, Baby Doll is set to face Lady Lightning but her worries about her past with her father threaten to make her back out.",
+        "air_date": "1995-09-01",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 21,
+        "still_path": "/5DXL4dCdJaW9KPScP6DOM5mzRWJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838050,
+        "name": "Blindsided",
+        "overview": "In a preliminary match, Tsunami uses an illegal move on Yin Yang Man. As the bout is reviewed, the other Masters learn Yin Yang is blind in one eye and he shares how it happened.",
+        "air_date": "1995-10-01",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 21,
+        "still_path": "/w2k1G4FRw1Q7td3iRsbjcRtsbhf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838051,
+        "name": "Icebreaker",
+        "overview": "As a storm rages outside, Tiger Claw and Great Wolf face each other for the first time since the breaking of their friendship and are perhaps able to put it back together.",
+        "air_date": "1995-11-01",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 21,
+        "still_path": "/tidtQk7CvSRpEWkj4Rlsp1fxic0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838052,
+        "name": "Reaching the Top",
+        "overview": "The Machine worries over having to face Olympus to reach full Dragon Belt status. Meanwhile, Great Wolf prepares to break a long-standing record on shattering ice.",
+        "air_date": "1995-12-01",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 21,
+        "still_path": "/uLTfHRyMig3SuDiuT2f12PFIxmZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838053,
+        "name": "Showdown: Part 1",
+        "overview": "The Machine and Superstar go at it for the Dragon Star but the match ends with both defeated by a mysterious masked ninja.",
+        "air_date": "1996-01-01",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 21,
+        "still_path": "/cHWrZBGxD5nam8dAYYGowiAFIS1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838054,
+        "name": "Showdown: Part 2",
+        "overview": "The masked ninja escapes before his identity is discovered. As a new Super Challenge is fought, accusations are thrown at Star Warrior. The ending reveals that Warlock and the newest Master, Tracer, are secretly working together to destroy WMAC.",
+        "air_date": "1996-02-01",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 21,
+        "still_path": "/nb2iXgv1xlvQCaphNE2sIYTQvuG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838055,
+        "name": "Dragon Star Rematch",
+        "overview": "Superstar and the Machine's rematch is marred by an earthquake. Meanwhile, the Masters put Star Warrior on trial as the masked ninja.",
+        "air_date": "1996-03-01",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 21,
+        "still_path": "/51O8Yhc7xtW4qoZPAUUVe0N6a19.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838056,
+        "name": "Ladies Night",
+        "overview": "Lady Lightning hopes a new outfit gets her confidence back after losing the Dragon Star. Meanwhile, Star Warrior feels resentment towards his brother, Superstar, for doubting him during the masked ninja controversy.",
+        "air_date": "1996-04-01",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 21,
+        "still_path": "/knnMLZoKbTcV8CXR18ECq9VFwTm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838057,
+        "name": "Fired Up",
+        "overview": "Red Dragon prepares to go for full Dragon Belt status as Olympus shows off a unique weapon.",
+        "air_date": "1996-05-01",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 21,
+        "still_path": "/ojfBAOWlFQCLvfXOi2iAElpiKY9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838058,
+        "name": "Wizard and Warlock",
+        "overview": "A new Master called Wizard arrives with Warlock revealing him as his estranged brother, whom he tells the Masters is part of an evil martial arts organization known as Jukido; however, Wizard tells the Masters that it's the other way around and that Warlock has been lying to them all. Red Dragon defeats The Machine for the Dragon Star. At the end of the episode, Warlock has Wizard ambushed by ninjas.",
+        "air_date": "1996-06-01",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 21,
+        "still_path": "/xYvv0DpU9IbpPZVncfjK86wLLgj.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838059,
+        "name": "Battle of the Brothers",
+        "overview": "Tiger Claw saves Wizard from his attackers, the man sharing a clue before passing out. Meanwhile, Star Warrior and Superstar overcome their mistrust issues as the other Masters investigate the attackers.",
+        "air_date": "1996-07-01",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 21,
+        "still_path": "/teL1vUH1OER2E5wgfLRlGwNo5UL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838060,
+        "name": "Bad Blood",
+        "overview": "The issues of the attacks and mistrust cause tension between the Masters, especially during their preliminary matches.",
+        "air_date": "1996-08-01",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 21,
+        "still_path": "/mLnSxe1WWhDiTrkbJ1hNd68VLhy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838061,
+        "name": "Super Challenge 3",
+        "overview": "Another Super Challenge gives Warlock the chance to attain full Dragon Belt status. Turbo and Star Warrior embark on a series of strange challenges against each other following Turbo's Battledome loss to Star Warrior in the previous episode.",
+        "air_date": "1996-09-01",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 21,
+        "still_path": "/dhRUiktAeDFnXufsYXNlrDpIjKt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838062,
+        "name": "Mixed Doubles",
+        "overview": "A special match of male/female Masters is made while Warlock challenges Red Dragon for the Dragon Star. Meanwhile, Wizard returns to the WMAC following his brutal Battledome beating at the hands of the Jukido warriors a few weeks ago.",
+        "air_date": "1996-10-01",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 21,
+        "still_path": "/9Tk8DklB49NZ9hFBsRS2VvVws71.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838063,
+        "name": "Name of the Game",
+        "overview": "The Masters play with a program that creates anagrams of names. Star Warrior and Turbo settle their feud while Black Widow reveals she is retiring as Dragon Star champion, perhaps giving Jukido the opening they have been looking for.",
+        "air_date": "1996-11-01",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 21,
+        "still_path": "/vsPoYTaRl0b59oBsb1LSBWypi19.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838064,
+        "name": "Vision of Evil: Part 1",
+        "overview": "Great Wolf shares a nightmare he had of the Dragon Star being stolen and fears the day's match-ups will prove it true.",
+        "air_date": "1996-12-01",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 21,
+        "still_path": "/AnVwywn21uJSsfqPWDaFtGDuW8C.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838065,
+        "name": "Vision of Evil: Part 2",
+        "overview": "In a special 3-way match, Chameleon wins the Dragon Star but a bizarre statue shows up instead, thus confirming Great Wolf's fears. The Masters finally realize who is behind the plot unfolding all this time, as Wizard finally exposes his brother's true intentions to the Masters.",
+        "air_date": "1997-01-01",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 21,
+        "still_path": "/ryu5w6xnKZzGTW8CYh1ZUnxOLXW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1838066,
+        "name": "The Turning Points of the Masters",
+        "overview": "A recap of the personal flashbacks of the Masters.",
+        "air_date": "1997-02-01",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 21,
+        "still_path": "/qQ2xFslLdjRsPmHfziNVDbWVm85.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0112216:1:1",
         "title": "Meet the Masters",
+        "released": "1995-01-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1995-01-01T00:00:00.000Z",
         "overview": "Tsunami learns how the various Masters got their nicknames but the Machine refuses to answer. The Machine eventually reveals that when he was younger, his pride made him go into an all-out fight where he broke his leg, forcing him to change his attitude.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/1/w780.jpg",
-        "moviedb_id": 1838041
+        "thumbnail": "https://image.tmdb.org/t/p/w500/izQbC5FJESM6PQmC7ujCB8X1Gfa.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:2",
         "title": "Brothers in Arms",
+        "released": "1995-02-01",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1995-02-01T00:00:00.000Z",
         "overview": "When a match between Superstar and Star Warrior ends oddly, the Machine explains the unique bond the brothers have. Also, Olympus (who is one ki-symbol away from full Dragon Belt status) faces Tsunami in the latter's first match since being promoted to the academy.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/2/w780.jpg",
-        "moviedb_id": 1838042
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gFnOGD5MbwdlJECnZDp0xhPzCn.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:3",
         "title": "Going for Gold",
+        "released": "1995-03-01",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1995-03-01T00:00:00.000Z",
         "overview": "Olympus challenges Turbo for the Dragon Star and shares how he once helped a troubled youth.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/3/w780.jpg",
-        "moviedb_id": 1838043
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zwFzgsgznRcCH4mmNufTr8Cd97x.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:4",
         "title": "Broken Promise",
+        "released": "1995-04-01",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1995-04-01T00:00:00.000Z",
         "overview": "After being knocked out by a move Great Wolf promised never to use on him, Tiger Claw feels anger toward his friend.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/4/w780.jpg",
-        "moviedb_id": 1838044
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pQD8zEduuZA6yFoAkZbCTOi3Mi1.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:5",
         "title": "A Man Can Dream",
+        "released": "1995-05-01",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1995-05-01T00:00:00.000Z",
         "overview": "Tsunami has a crush on Shannon Lee and Red Dragon shares a story of his own feelings for a female astronaut.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/5/w780.jpg",
-        "moviedb_id": 1838045
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wsIQPuU3WSZb1JFpApCW1L3mCjp.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:6",
         "title": "Ninja Challenge",
+        "released": "1995-06-01",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1995-06-01T00:00:00.000Z",
         "overview": "With the first-ever Ninja Challenge offering a chance to win three ki symbols, Tsunami makes a bet with Superstar over his chances with the loser doing a hundred push-ups for each of the other's symbols.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/6/w780.jpg",
-        "moviedb_id": 1838046
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mMcuXVhsDcbElNbDYTtrmkEXR01.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:7",
         "title": "Quest For The Dragon Star",
+        "released": "1995-07-01",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1995-07-01T00:00:00.000Z",
         "overview": "As Kid Carmichael makes his debut, Olympus tells the others of how his quest for advice against Turbo led to a unique lesson.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/7/w780.jpg",
-        "moviedb_id": 1838047
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hA3rWMy3YEm8kF3bNwbemMiiXJS.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:8",
         "title": "The Jokes On You",
+        "released": "1995-08-01",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1995-08-01T00:00:00.000Z",
         "overview": "Tired of Warlock's practical jokes, Great Wolf and Baby Doll put itching powder in his glove...only to have an unsuspecting Red Dragon use it for an important match against Superstar, who is seeking full Dragon Belt status.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/8/w780.jpg",
-        "moviedb_id": 1838048
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xVa1xTny4bWaSK0dGHjIbvlAyMx.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:9",
         "title": "Double Dragon Star Match",
+        "released": "1995-09-01",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1995-09-01T00:00:00.000Z",
         "overview": "As Superstar defeats Olympus for the Dragon Star, Baby Doll is set to face Lady Lightning but her worries about her past with her father threaten to make her back out.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/9/w780.jpg",
-        "moviedb_id": 1838049
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5DXL4dCdJaW9KPScP6DOM5mzRWJ.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:10",
         "title": "Blindsided",
+        "released": "1995-10-01",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1995-10-01T00:00:00.000Z",
         "overview": "In a preliminary match, Tsunami uses an illegal move on Yin Yang Man. As the bout is reviewed, the other Masters learn Yin Yang is blind in one eye and he shares how it happened.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/10/w780.jpg",
-        "moviedb_id": 1838050
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w2k1G4FRw1Q7td3iRsbjcRtsbhf.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:11",
         "title": "Icebreaker",
+        "released": "1995-11-01",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1995-11-01T00:00:00.000Z",
         "overview": "As a storm rages outside, Tiger Claw and Great Wolf face each other for the first time since the breaking of their friendship and are perhaps able to put it back together.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/11/w780.jpg",
-        "moviedb_id": 1838051
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tidtQk7CvSRpEWkj4Rlsp1fxic0.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:12",
         "title": "Reaching the Top",
+        "released": "1995-12-01",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1995-12-01T00:00:00.000Z",
         "overview": "The Machine worries over having to face Olympus to reach full Dragon Belt status. Meanwhile, Great Wolf prepares to break a long-standing record on shattering ice.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/12/w780.jpg",
-        "moviedb_id": 1838052
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uLTfHRyMig3SuDiuT2f12PFIxmZ.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:1:13",
         "title": "Showdown: Part 1",
+        "released": "1996-01-01",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1996-01-01T00:00:00.000Z",
         "overview": "The Machine and Superstar go at it for the Dragon Star but the match ends with both defeated by a mysterious masked ninja.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/1/13/w780.jpg",
-        "moviedb_id": 1838053
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cHWrZBGxD5nam8dAYYGowiAFIS1.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:1",
         "title": "Showdown: Part 2",
+        "released": "1996-02-01",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1996-02-01T00:00:00.000Z",
         "overview": "The masked ninja escapes before his identity is discovered. As a new Super Challenge is fought, accusations are thrown at Star Warrior. The ending reveals that Warlock and the newest Master, Tracer, are secretly working together to destroy WMAC.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/1/w780.jpg",
-        "moviedb_id": 1838054
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nb2iXgv1xlvQCaphNE2sIYTQvuG.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:2",
         "title": "Dragon Star Rematch",
+        "released": "1996-03-01",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1996-03-01T00:00:00.000Z",
         "overview": "Superstar and the Machine's rematch is marred by an earthquake. Meanwhile, the Masters put Star Warrior on trial as the masked ninja.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/2/w780.jpg",
-        "moviedb_id": 1838055
+        "thumbnail": "https://image.tmdb.org/t/p/w500/51O8Yhc7xtW4qoZPAUUVe0N6a19.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:3",
         "title": "Ladies Night",
+        "released": "1996-04-01",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1996-04-01T00:00:00.000Z",
         "overview": "Lady Lightning hopes a new outfit gets her confidence back after losing the Dragon Star. Meanwhile, Star Warrior feels resentment towards his brother, Superstar, for doubting him during the masked ninja controversy.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/3/w780.jpg",
-        "moviedb_id": 1838056
+        "thumbnail": "https://image.tmdb.org/t/p/w500/knnMLZoKbTcV8CXR18ECq9VFwTm.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:4",
         "title": "Fired Up",
+        "released": "1996-05-01",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1996-05-01T00:00:00.000Z",
         "overview": "Red Dragon prepares to go for full Dragon Belt status as Olympus shows off a unique weapon.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/4/w780.jpg",
-        "moviedb_id": 1838057
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ojfBAOWlFQCLvfXOi2iAElpiKY9.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:5",
         "title": "Wizard and Warlock",
+        "released": "1996-06-01",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1996-06-01T00:00:00.000Z",
         "overview": "A new Master called Wizard arrives with Warlock revealing him as his estranged brother, whom he tells the Masters is part of an evil martial arts organization known as Jukido; however, Wizard tells the Masters that it's the other way around and that Warlock has been lying to them all. Red Dragon defeats The Machine for the Dragon Star. At the end of the episode, Warlock has Wizard ambushed by ninjas.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/5/w780.jpg",
-        "moviedb_id": 1838058
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xYvv0DpU9IbpPZVncfjK86wLLgj.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:6",
         "title": "Battle of the Brothers",
+        "released": "1996-07-01",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1996-07-01T00:00:00.000Z",
         "overview": "Tiger Claw saves Wizard from his attackers, the man sharing a clue before passing out. Meanwhile, Star Warrior and Superstar overcome their mistrust issues as the other Masters investigate the attackers.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/6/w780.jpg",
-        "moviedb_id": 1838059
+        "thumbnail": "https://image.tmdb.org/t/p/w500/teL1vUH1OER2E5wgfLRlGwNo5UL.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:7",
         "title": "Bad Blood",
+        "released": "1996-08-01",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1996-08-01T00:00:00.000Z",
         "overview": "The issues of the attacks and mistrust cause tension between the Masters, especially during their preliminary matches.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/7/w780.jpg",
-        "moviedb_id": 1838060
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mLnSxe1WWhDiTrkbJ1hNd68VLhy.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:8",
         "title": "Super Challenge 3",
+        "released": "1996-09-01",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1996-09-01T00:00:00.000Z",
         "overview": "Another Super Challenge gives Warlock the chance to attain full Dragon Belt status. Turbo and Star Warrior embark on a series of strange challenges against each other following Turbo's Battledome loss to Star Warrior in the previous episode.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/8/w780.jpg",
-        "moviedb_id": 1838061
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dhRUiktAeDFnXufsYXNlrDpIjKt.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:9",
         "title": "Mixed Doubles",
+        "released": "1996-10-01",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1996-10-01T00:00:00.000Z",
         "overview": "A special match of male/female Masters is made while Warlock challenges Red Dragon for the Dragon Star. Meanwhile, Wizard returns to the WMAC following his brutal Battledome beating at the hands of the Jukido warriors a few weeks ago.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/9/w780.jpg",
-        "moviedb_id": 1838062
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9Tk8DklB49NZ9hFBsRS2VvVws71.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:10",
         "title": "Name of the Game",
+        "released": "1996-11-01",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1996-11-01T00:00:00.000Z",
         "overview": "The Masters play with a program that creates anagrams of names. Star Warrior and Turbo settle their feud while Black Widow reveals she is retiring as Dragon Star champion, perhaps giving Jukido the opening they have been looking for.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/10/w780.jpg",
-        "moviedb_id": 1838063
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vsPoYTaRl0b59oBsb1LSBWypi19.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:11",
         "title": "Vision of Evil: Part 1",
+        "released": "1996-12-01",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "1996-12-01T00:00:00.000Z",
         "overview": "Great Wolf shares a nightmare he had of the Dragon Star being stolen and fears the day's match-ups will prove it true.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/11/w780.jpg",
-        "moviedb_id": 1838064
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AnVwywn21uJSsfqPWDaFtGDuW8C.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:12",
         "title": "Vision of Evil: Part 2",
+        "released": "1997-01-01",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "1997-01-01T00:00:00.000Z",
         "overview": "In a special 3-way match, Chameleon wins the Dragon Star but a bizarre statue shows up instead, thus confirming Great Wolf's fears. The Masters finally realize who is behind the plot unfolding all this time, as Wizard finally exposes his brother's true intentions to the Masters.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/12/w780.jpg",
-        "moviedb_id": 1838065
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ryu5w6xnKZzGTW8CYh1ZUnxOLXW.jpg",
+        "runtime": 21
       },
       {
         "id": "tt0112216:2:13",
         "title": "The Turning Points of the Masters",
+        "released": "1997-02-01",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "1997-02-01T00:00:00.000Z",
         "overview": "A recap of the personal flashbacks of the Masters.",
-        "thumbnail": "https://episodes.metahub.space/tt0112216/2/13/w780.jpg",
-        "moviedb_id": 1838066
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qQ2xFslLdjRsPmHfziNVDbWVm85.jpg",
+        "runtime": 21
       }
     ]
   }

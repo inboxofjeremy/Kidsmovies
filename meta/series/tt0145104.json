@@ -17,28 +17,56 @@
     "imdb": "tt0145104",
     "tmdb_id": "29955",
     "tvdb_id": "270563",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1996-05-21",
+        "episode_count": 2,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3441538,
+        "name": "The Great Crisis of the Super Turtles! The Saint Appears!",
+        "overview": "",
+        "air_date": "1996-05-21",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3441539,
+        "name": "The Coming of the Guardian Beasts – The Metal Turtles Appear!",
+        "overview": "",
+        "air_date": "1996-05-21",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0145104:1:1",
         "title": "The Great Crisis of the Super Turtles! The Saint Appears!",
+        "released": "1996-05-21",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1996-05-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0145104/1/1/w780.jpg",
-        "moviedb_id": 3441538
+        "runtime": 30
       },
       {
         "id": "tt0145104:1:2",
         "title": "The Coming of the Guardian Beasts – The Metal Turtles Appear!",
+        "released": "1996-05-21",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1996-05-21T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0145104/1/2/w780.jpg",
-        "moviedb_id": 3441539
+        "runtime": 30
       }
     ]
   }

@@ -14,281 +14,505 @@
     "imdb": "tt0111971",
     "tmdb_id": "11098",
     "tvdb_id": "72365",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1995-01-07",
+        "episode_count": 10,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1995-08-19",
+        "episode_count": 15,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 444838,
+        "name": "Fudge-a-mania",
+        "overview": "",
+        "air_date": "1995-01-07",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444840,
+        "name": "How Turtle Got His Name",
+        "overview": "",
+        "air_date": "1995-01-14",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444846,
+        "name": "Saving up is Hard to Do",
+        "overview": "",
+        "air_date": "1995-01-21",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444839,
+        "name": "Fudge Meets Ratface",
+        "overview": "",
+        "air_date": "1995-01-28",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444845,
+        "name": "The TV Star",
+        "overview": "",
+        "air_date": "1995-02-04",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444843,
+        "name": "To Catch a Fudge",
+        "overview": "",
+        "air_date": "1995-02-11",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444844,
+        "name": "The Birthday Bash",
+        "overview": "",
+        "air_date": "1995-02-18",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444841,
+        "name": "The Flying Train Committee",
+        "overview": "",
+        "air_date": "1995-02-25",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444842,
+        "name": "Uncle Feather",
+        "overview": "",
+        "air_date": "1995-03-04",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444847,
+        "name": "Ducky Soup",
+        "overview": "",
+        "air_date": "1995-03-11",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444853,
+        "name": "The Grade Escape",
+        "overview": "",
+        "air_date": "1995-08-19",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444848,
+        "name": "The Art of Friendship",
+        "overview": "",
+        "air_date": "1995-08-26",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 30,
+        "still_path": "/22P9WOujYm9P3w5ISbBtcpluNBd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 444854,
+        "name": "No Exit",
+        "overview": "",
+        "air_date": "1995-09-02",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444855,
+        "name": "Play It Again, Dad",
+        "overview": "",
+        "air_date": "1995-09-09",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444850,
+        "name": "The Candyman Shouldn't",
+        "overview": "",
+        "air_date": "1995-09-16",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444851,
+        "name": "My Grandmother the Card",
+        "overview": "",
+        "air_date": "1995-09-23",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444852,
+        "name": "Big Little Lie",
+        "overview": "",
+        "air_date": "1995-09-30",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 30,
+        "still_path": "/6YZhFgctouof3vtUy5mKOqJrjvF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 444849,
+        "name": "Bye Anxiety",
+        "overview": "",
+        "air_date": "1995-10-07",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 30,
+        "still_path": "/93ot5puInl6UCsip78xY4H05Q2N.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 444856,
+        "name": "Bad Housekeeping",
+        "overview": "",
+        "air_date": "1995-10-14",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444862,
+        "name": "Odd Man Out",
+        "overview": "",
+        "air_date": "1995-10-21",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444860,
+        "name": "A Foreign Affair",
+        "overview": "",
+        "air_date": "1995-10-28",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444858,
+        "name": "Slam Funk",
+        "overview": "",
+        "air_date": "1995-11-04",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444861,
+        "name": "Reversal of Fortune",
+        "overview": "",
+        "air_date": "1995-11-11",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 30,
+        "still_path": "/uTHV7bxzpfSS50nEK9HZhfM7Z66.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 444857,
+        "name": "The Mouse Trappers",
+        "overview": "",
+        "air_date": "1995-11-18",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 444859,
+        "name": "Midnight Cowboys",
+        "overview": "",
+        "air_date": "1995-12-16",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 30,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0111971:1:1",
         "title": "Fudge-a-mania",
+        "released": "1995-01-07",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1995-01-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/1/1/w780.jpg",
-        "moviedb_id": 444838
+        "runtime": 30
       },
       {
         "id": "tt0111971:1:2",
         "title": "How Turtle Got His Name",
+        "released": "1995-01-14",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1995-01-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/1/2/w780.jpg",
-        "moviedb_id": 444840
+        "runtime": 30
       },
       {
         "id": "tt0111971:1:3",
         "title": "Saving up is Hard to Do",
+        "released": "1995-01-21",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1995-01-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/1/3/w780.jpg",
-        "moviedb_id": 444846
+        "runtime": 30
       },
       {
         "id": "tt0111971:1:4",
         "title": "Fudge Meets Ratface",
+        "released": "1995-01-28",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1995-01-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/1/4/w780.jpg",
-        "moviedb_id": 444839
+        "runtime": 30
       },
       {
         "id": "tt0111971:1:5",
         "title": "The TV Star",
+        "released": "1995-02-04",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1995-02-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/1/5/w780.jpg",
-        "moviedb_id": 444845
+        "runtime": 30
       },
       {
         "id": "tt0111971:1:6",
         "title": "To Catch a Fudge",
+        "released": "1995-02-11",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1995-02-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/1/6/w780.jpg",
-        "moviedb_id": 444843
+        "runtime": 30
       },
       {
         "id": "tt0111971:1:7",
         "title": "The Birthday Bash",
+        "released": "1995-02-18",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1995-02-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/1/7/w780.jpg",
-        "moviedb_id": 444844
+        "runtime": 30
       },
       {
         "id": "tt0111971:1:8",
         "title": "The Flying Train Committee",
+        "released": "1995-02-25",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1995-02-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/1/8/w780.jpg",
-        "moviedb_id": 444841
+        "runtime": 30
       },
       {
         "id": "tt0111971:1:9",
         "title": "Uncle Feather",
+        "released": "1995-03-04",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1995-03-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/1/9/w780.jpg",
-        "moviedb_id": 444842
+        "runtime": 30
       },
       {
         "id": "tt0111971:1:10",
         "title": "Ducky Soup",
+        "released": "1995-03-11",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1995-03-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/1/10/w780.jpg",
-        "moviedb_id": 444847
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:1",
         "title": "The Grade Escape",
+        "released": "1995-08-19",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1995-08-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/1/w780.jpg",
-        "moviedb_id": 444853
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:2",
         "title": "The Art of Friendship",
+        "released": "1995-08-26",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1995-08-26T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/2/w780.jpg",
-        "moviedb_id": 444848
+        "thumbnail": "https://image.tmdb.org/t/p/w500/22P9WOujYm9P3w5ISbBtcpluNBd.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:3",
         "title": "No Exit",
+        "released": "1995-09-02",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1995-09-02T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/3/w780.jpg",
-        "moviedb_id": 444854
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:4",
         "title": "Play It Again, Dad",
+        "released": "1995-09-09",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1995-09-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/4/w780.jpg",
-        "moviedb_id": 444855
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:5",
         "title": "The Candyman Shouldn't",
+        "released": "1995-09-16",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1995-09-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/5/w780.jpg",
-        "moviedb_id": 444850
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:6",
         "title": "My Grandmother the Card",
+        "released": "1995-09-23",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1995-09-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/6/w780.jpg",
-        "moviedb_id": 444851
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:7",
         "title": "Big Little Lie",
+        "released": "1995-09-30",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1995-09-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/7/w780.jpg",
-        "moviedb_id": 444852
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6YZhFgctouof3vtUy5mKOqJrjvF.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:8",
         "title": "Bye Anxiety",
+        "released": "1995-10-07",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1995-10-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/8/w780.jpg",
-        "moviedb_id": 444849
+        "thumbnail": "https://image.tmdb.org/t/p/w500/93ot5puInl6UCsip78xY4H05Q2N.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:9",
         "title": "Bad Housekeeping",
+        "released": "1995-10-14",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1995-10-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/9/w780.jpg",
-        "moviedb_id": 444856
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:10",
         "title": "Odd Man Out",
+        "released": "1995-10-21",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1995-10-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/10/w780.jpg",
-        "moviedb_id": 444862
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:11",
         "title": "A Foreign Affair",
+        "released": "1995-10-28",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "1995-10-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/11/w780.jpg",
-        "moviedb_id": 444860
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:12",
         "title": "Slam Funk",
+        "released": "1995-11-04",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "1995-11-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/12/w780.jpg",
-        "moviedb_id": 444858
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:13",
         "title": "Reversal of Fortune",
+        "released": "1995-11-11",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "1995-11-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/13/w780.jpg",
-        "moviedb_id": 444861
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uTHV7bxzpfSS50nEK9HZhfM7Z66.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:14",
         "title": "The Mouse Trappers",
+        "released": "1995-11-18",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "1995-11-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/14/w780.jpg",
-        "moviedb_id": 444857
+        "runtime": 30
       },
       {
         "id": "tt0111971:2:15",
         "title": "Midnight Cowboys",
+        "released": "1995-12-16",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "1995-12-16T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0111971/2/15/w780.jpg",
-        "moviedb_id": 444859
+        "runtime": 30
       }
     ]
   }

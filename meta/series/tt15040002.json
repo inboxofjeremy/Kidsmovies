@@ -15,270 +15,532 @@
     "imdb": "tt15040002",
     "tmdb_id": "209710",
     "tvdb_id": "440283",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2023-11-17",
+        "episode_count": 9,
+        "poster_path": "/4SEP2kO0Ai2cWbvEBSB4r70YlRp.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Welcome back to CoComelon Lane, where JJ, Bella, Cece, Cody and Nina are using their imaginations, trying new things and learning big lessons every day!",
+        "air_date": "2024-04-22",
+        "episode_count": 5,
+        "poster_path": null
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "The Melon Patch Academy kids want to surprise their teacher Ms. Appleberry with a special musical! But can the show go on when plans unexpectedly change?",
+        "air_date": "2024-08-19",
+        "episode_count": 1,
+        "poster_path": "/p55E97rhvdj2PsYH7MoKHPihYuc.jpg"
+      },
+      {
+        "season_number": 4,
+        "name": "Season 4",
+        "overview": "Follow JJ and friends on everyday adventures fueled by the power of imagination as they try new things, celebrate special moments and more!",
+        "air_date": "2025-03-17",
+        "episode_count": 3,
+        "poster_path": null
+      },
+      {
+        "season_number": 5,
+        "name": "Season 5",
+        "overview": "",
+        "air_date": "2025-08-04",
+        "episode_count": 4,
+        "poster_path": null
+      },
+      {
+        "season_number": 6,
+        "name": "Season 6",
+        "overview": "",
+        "air_date": "2025-12-01",
+        "episode_count": 2,
+        "poster_path": "/cRnHK99QlB5YwWv2LTBadeYJErI.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3940117,
+        "name": "JJ's Firetruck Car Wash / Cody's Cake for Mommy / Nina's Wheels on the Bus",
+        "overview": "The kids tackle a big mission at the fire station. Cody and his dad make a special birthday cake. Nina rides the school bus for the first time.",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 8.2
+      },
+      {
+        "id": 4927806,
+        "name": "JJ's Bear Dance / Nina Meets the Garbage Truck / Bella's Pajama Party",
+        "overview": "JJ visits an animal park with his family... but where are the bears? Nina gets to see the garbage truck up close. Bella sleeps over at Cece's house.",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4927807,
+        "name": "JJ Plants a Seed / Cece's First Haircut / Cody's Long Car Ride / Cece's Purr-Fect Pal",
+        "overview": "JJ learns how seeds grow at his grandparents' farm. Cece's nervous about getting a haircut. Cody goes on a long car ride. Cece makes a furry new friend.",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 32,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4927808,
+        "name": "JJ's Gotta Go / Nina's Nature Walk / Cody Goes to the Dentist",
+        "overview": "JJ has to go potty but doesn't want to take a break. The kids go on a nature walk to see different animals. Cody gets his teeth cleaned at the dentist.",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4927809,
+        "name": "JJ's Family Chore Games / Cody's Kiddie Coaster/ Nina's New Shoes",
+        "overview": "At JJ's house, doing chores together is a fun family game! A rainy day changes Cody's plans to go to the fair with his dad. Nina gets new sneakers.",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 5.5
+      },
+      {
+        "id": 4927810,
+        "name": "JJ's Ready For Spaghetti / Cece's Water Dance / Not Nico's Birthday Present",
+        "overview": "JJ has a \"food adventure\" at Nico's house! Cece braves the pool for her first swimming lesson. Nico learns that giving gifts to others feels great!",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 4
+      },
+      {
+        "id": 4927811,
+        "name": "Bella's Bug Adventure / Cece's Family Game Night / Nico's Flower for Papa",
+        "overview": "Bella goes on a \"bug-venture\" with her big brother. On family game night, Cece learns how to take turns. Nico and his dad pick out a gift for Papa.",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4927812,
+        "name": "Nina's Three-Legged Race / Say Cheese Nico / Nina Shares a Treat",
+        "overview": "Bella and Nina must work together to finish a race. Nico, Dad and Papa take a family picture. Nina helps her abuela make a snack for school.",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 4927813,
+        "name": "JJ Is Mommy's Helper Hero / Nina's Treasure Hunt / Nico's Magic Words Field Trip",
+        "overview": "JJ helps his mom at the farmers market. Nina and her abuela shop for colorful fruit. At a café, the kids learn the power of \"please\" and \"thank you.\"",
+        "air_date": "2023-11-17",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5192225,
+        "name": "JJ's Big Build / Cody Meets a Dinosaur / Nina's Trike Ride",
+        "overview": "JJ joins his dad at the construction site. Cody visits his favorite dino at the museum. On a bike ride with her family, Nina learns all about safety.",
+        "air_date": "2024-04-22",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5297327,
+        "name": "JJ Gets a Checkup / Cody's First Train Ride / Bella's Butterfly Goodbye",
+        "overview": "JJ's going to the doctor but isn't sure what to expect. Cody learns that trains are big — and loud! Bella's pet caterpillar turns into a butterfly.",
+        "air_date": "2024-04-22",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 5
+      },
+      {
+        "id": 5297328,
+        "name": "JJ's Bath Time for Bingo / Cece Goes Camping / Nina's Good Game",
+        "overview": "Bingo needs a bath — and JJ's going to help! Cece's afraid to sleep outside without her nightlight. Nina doesn't score a goal at her first soccer game.",
+        "air_date": "2024-04-22",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5297329,
+        "name": "Cece Visits the Library / Cody's Lullaby for Kendi / Cece Sends a Letter",
+        "overview": "Cece has to return her favorite library book. Cody helps his sister fall asleep. Cece's sending a letter to her grandma — but how will it get there?",
+        "air_date": "2024-04-22",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5297330,
+        "name": "JJ Says Sorry / Cece Learns Chopsticks / Nina's Hat Dance",
+        "overview": "JJ borrows Cody's favorite toy... but something bad happens. Cece sits down for a fancy dinner with her family. Nina rehearses for a special dance.",
+        "air_date": "2024-04-22",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5537518,
+        "name": "CoComelon Lane: The Nursery Rhyme Musical",
+        "overview": "The Melon Patch Academy kids want to surprise their teacher Ms. Appleberry with a special musical! But can the show go on when plans unexpectedly change?",
+        "air_date": "2024-08-19",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 34,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6054351,
+        "name": "JJ's Firetruck Birthday / Cody's Pet Party / Bella's Tea Party",
+        "overview": "JJ celebrates his birthday at the fire station. The kids dance and play at a pet party. Bella has her friends over for tea and yummy snacks.",
+        "air_date": "2025-03-17",
+        "season_number": 4,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6054352,
+        "name": "Cody's Show and Tell / JJ Gets a Boo Boo / Bella, The Pet Sitter",
+        "overview": "Cody picks out an item for show and tell. JJ hurts his knee while riding a scooter with TomTom and YoYo. Bella learns how to take care of Bingo.",
+        "air_date": "2025-03-17",
+        "season_number": 4,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6054353,
+        "name": "Nina Does Taekwondo / Bella's Beach Day / Cece's Daddy Daughter Dance Class",
+        "overview": "Nina takes her first Taekwondo class. Bella tries to enjoy beach day, but she feels overwhelmed! Cece shows off her dancing skills.",
+        "air_date": "2025-03-17",
+        "season_number": 4,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6321285,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2025-08-04",
+        "season_number": 5,
+        "episode_number": 1,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6465864,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2025-08-11",
+        "season_number": 5,
+        "episode_number": 2,
+        "runtime": 17,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6465865,
+        "name": "Episode 3",
+        "overview": "",
+        "air_date": "2025-08-18",
+        "season_number": 5,
+        "episode_number": 3,
+        "runtime": 17,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6465866,
+        "name": "Episode 4",
+        "overview": "",
+        "air_date": "2025-08-25",
+        "season_number": 5,
+        "episode_number": 4,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6321300,
+        "name": "Episode 1",
+        "overview": "",
+        "air_date": "2025-12-01",
+        "season_number": 6,
+        "episode_number": 1,
+        "runtime": 34,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6731982,
+        "name": "Episode 2",
+        "overview": "",
+        "air_date": "2025-12-01",
+        "season_number": 6,
+        "episode_number": 2,
+        "runtime": 25,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt15040002:1:1",
         "title": "JJ's Firetruck Car Wash / Cody's Cake for Mommy / Nina's Wheels on the Bus",
+        "released": "2023-11-17",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-11-17T00:00:00.000Z",
         "overview": "The kids tackle a big mission at the fire station. Cody and his dad make a special birthday cake. Nina rides the school bus for the first time.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/1/1/w780.jpg",
-        "moviedb_id": 3940117
+        "runtime": 25
       },
       {
         "id": "tt15040002:1:2",
         "title": "JJ's Bear Dance / Nina Meets the Garbage Truck / Bella's Pajama Party",
+        "released": "2023-11-17",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2023-11-17T00:00:01.000Z",
         "overview": "JJ visits an animal park with his family... but where are the bears? Nina gets to see the garbage truck up close. Bella sleeps over at Cece's house.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/1/2/w780.jpg",
-        "moviedb_id": 4927806
+        "runtime": 25
       },
       {
         "id": "tt15040002:1:3",
         "title": "JJ Plants a Seed / Cece's First Haircut / Cody's Long Car Ride / Cece's Purr-Fect Pal",
+        "released": "2023-11-17",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2023-11-17T00:00:02.000Z",
         "overview": "JJ learns how seeds grow at his grandparents' farm. Cece's nervous about getting a haircut. Cody goes on a long car ride. Cece makes a furry new friend.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/1/3/w780.jpg",
-        "moviedb_id": 4927807
+        "runtime": 32
       },
       {
         "id": "tt15040002:1:4",
         "title": "JJ's Gotta Go / Nina's Nature Walk / Cody Goes to the Dentist",
+        "released": "2023-11-17",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2023-11-17T00:00:03.000Z",
         "overview": "JJ has to go potty but doesn't want to take a break. The kids go on a nature walk to see different animals. Cody gets his teeth cleaned at the dentist.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/1/4/w780.jpg",
-        "moviedb_id": 4927808
+        "runtime": 25
       },
       {
         "id": "tt15040002:1:5",
         "title": "JJ's Family Chore Games / Cody's Kiddie Coaster/ Nina's New Shoes",
+        "released": "2023-11-17",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2023-11-17T00:00:04.000Z",
         "overview": "At JJ's house, doing chores together is a fun family game! A rainy day changes Cody's plans to go to the fair with his dad. Nina gets new sneakers.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/1/5/w780.jpg",
-        "moviedb_id": 4927809
+        "runtime": 25
       },
       {
         "id": "tt15040002:1:6",
         "title": "JJ's Ready For Spaghetti / Cece's Water Dance / Not Nico's Birthday Present",
+        "released": "2023-11-17",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2023-11-17T00:00:05.000Z",
         "overview": "JJ has a \"food adventure\" at Nico's house! Cece braves the pool for her first swimming lesson. Nico learns that giving gifts to others feels great!",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/1/6/w780.jpg",
-        "moviedb_id": 4927810
+        "runtime": 25
       },
       {
         "id": "tt15040002:1:7",
         "title": "Bella's Bug Adventure / Cece's Family Game Night / Nico's Flower for Papa",
+        "released": "2023-11-17",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2023-11-17T00:00:06.000Z",
         "overview": "Bella goes on a \"bug-venture\" with her big brother. On family game night, Cece learns how to take turns. Nico and his dad pick out a gift for Papa.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/1/7/w780.jpg",
-        "moviedb_id": 4927811
+        "runtime": 25
       },
       {
         "id": "tt15040002:1:8",
         "title": "Nina's Three-Legged Race / Say Cheese Nico / Nina Shares a Treat",
+        "released": "2023-11-17",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2023-11-17T00:00:07.000Z",
         "overview": "Bella and Nina must work together to finish a race. Nico, Dad and Papa take a family picture. Nina helps her abuela make a snack for school.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/1/8/w780.jpg",
-        "moviedb_id": 4927812
+        "runtime": 25
       },
       {
         "id": "tt15040002:1:9",
         "title": "JJ Is Mommy's Helper Hero / Nina's Treasure Hunt / Nico's Magic Words Field Trip",
+        "released": "2023-11-17",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2023-11-17T00:00:08.000Z",
         "overview": "JJ helps his mom at the farmers market. Nina and her abuela shop for colorful fruit. At a café, the kids learn the power of \"please\" and \"thank you.\"",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/1/9/w780.jpg",
-        "moviedb_id": 4927813
+        "runtime": 25
       },
       {
         "id": "tt15040002:2:1",
         "title": "JJ's Big Build / Cody Meets a Dinosaur / Nina's Trike Ride",
+        "released": "2024-04-22",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-04-22T00:00:00.000Z",
         "overview": "JJ joins his dad at the construction site. Cody visits his favorite dino at the museum. On a bike ride with her family, Nina learns all about safety.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/2/1/w780.jpg",
-        "moviedb_id": 5192225
+        "runtime": 25
       },
       {
         "id": "tt15040002:2:2",
         "title": "JJ Gets a Checkup / Cody's First Train Ride / Bella's Butterfly Goodbye",
+        "released": "2024-04-22",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2024-04-22T00:00:01.000Z",
         "overview": "JJ's going to the doctor but isn't sure what to expect. Cody learns that trains are big — and loud! Bella's pet caterpillar turns into a butterfly.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/2/2/w780.jpg",
-        "moviedb_id": 5297327
+        "runtime": 25
       },
       {
         "id": "tt15040002:2:3",
         "title": "JJ's Bath Time for Bingo / Cece Goes Camping / Nina's Good Game",
+        "released": "2024-04-22",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2024-04-22T00:00:02.000Z",
         "overview": "Bingo needs a bath — and JJ's going to help! Cece's afraid to sleep outside without her nightlight. Nina doesn't score a goal at her first soccer game.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/2/3/w780.jpg",
-        "moviedb_id": 5297328
+        "runtime": 25
       },
       {
         "id": "tt15040002:2:4",
         "title": "Cece Visits the Library / Cody's Lullaby for Kendi / Cece Sends a Letter",
+        "released": "2024-04-22",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2024-04-22T00:00:03.000Z",
         "overview": "Cece has to return her favorite library book. Cody helps his sister fall asleep. Cece's sending a letter to her grandma — but how will it get there?",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/2/4/w780.jpg",
-        "moviedb_id": 5297329
+        "runtime": 25
       },
       {
         "id": "tt15040002:2:5",
         "title": "JJ Says Sorry / Cece Learns Chopsticks / Nina's Hat Dance",
+        "released": "2024-04-22",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2024-04-22T00:00:04.000Z",
         "overview": "JJ borrows Cody's favorite toy... but something bad happens. Cece sits down for a fancy dinner with her family. Nina rehearses for a special dance.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/2/5/w780.jpg",
-        "moviedb_id": 5297330
+        "runtime": 25
       },
       {
         "id": "tt15040002:3:1",
         "title": "CoComelon Lane: The Nursery Rhyme Musical",
+        "released": "2024-08-19",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2024-08-19T00:00:00.000Z",
         "overview": "The Melon Patch Academy kids want to surprise their teacher Ms. Appleberry with a special musical! But can the show go on when plans unexpectedly change?",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/3/1/w780.jpg",
-        "moviedb_id": 5537518
+        "runtime": 34
       },
       {
         "id": "tt15040002:4:1",
         "title": "JJ's Firetruck Birthday / Cody's Pet Party / Bella's Tea Party",
+        "released": "2025-03-17",
         "season": 4,
         "episode": 1,
-        "number": 1,
-        "released": "2025-03-17T00:00:00.000Z",
         "overview": "JJ celebrates his birthday at the fire station. The kids dance and play at a pet party. Bella has her friends over for tea and yummy snacks.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/4/1/w780.jpg",
-        "moviedb_id": 6054351
+        "runtime": 22
       },
       {
         "id": "tt15040002:4:2",
         "title": "Cody's Show and Tell / JJ Gets a Boo Boo / Bella, The Pet Sitter",
+        "released": "2025-03-17",
         "season": 4,
         "episode": 2,
-        "number": 2,
-        "released": "2025-03-17T00:00:01.000Z",
         "overview": "Cody picks out an item for show and tell. JJ hurts his knee while riding a scooter with TomTom and YoYo. Bella learns how to take care of Bingo.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/4/2/w780.jpg",
-        "moviedb_id": 6054352
+        "runtime": 22
       },
       {
         "id": "tt15040002:4:3",
         "title": "Nina Does Taekwondo / Bella's Beach Day / Cece's Daddy Daughter Dance Class",
+        "released": "2025-03-17",
         "season": 4,
         "episode": 3,
-        "number": 3,
-        "released": "2025-03-17T00:00:02.000Z",
         "overview": "Nina takes her first Taekwondo class. Bella tries to enjoy beach day, but she feels overwhelmed! Cece shows off her dancing skills.",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/4/3/w780.jpg",
-        "moviedb_id": 6054353
+        "runtime": 22
       },
       {
         "id": "tt15040002:5:1",
         "title": "Episode 1",
+        "released": "2025-08-04",
         "season": 5,
         "episode": 1,
-        "number": 1,
-        "released": "2025-08-04T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/5/1/w780.jpg",
-        "moviedb_id": 6321285
+        "runtime": 18
       },
       {
         "id": "tt15040002:5:2",
         "title": "Episode 2",
+        "released": "2025-08-11",
         "season": 5,
         "episode": 2,
-        "number": 2,
-        "released": "2025-08-11T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/5/2/w780.jpg",
-        "moviedb_id": 6465864
+        "runtime": 17
       },
       {
         "id": "tt15040002:5:3",
         "title": "Episode 3",
+        "released": "2025-08-18",
         "season": 5,
         "episode": 3,
-        "number": 3,
-        "released": "2025-08-18T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/5/3/w780.jpg",
-        "moviedb_id": 6465865
+        "runtime": 17
       },
       {
         "id": "tt15040002:5:4",
         "title": "Episode 4",
+        "released": "2025-08-25",
         "season": 5,
         "episode": 4,
-        "number": 4,
-        "released": "2025-08-25T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/5/4/w780.jpg",
-        "moviedb_id": 6465866
+        "runtime": 18
       },
       {
         "id": "tt15040002:6:1",
         "title": "Episode 1",
+        "released": "2025-12-01",
         "season": 6,
         "episode": 1,
-        "number": 1,
-        "released": "2025-12-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/6/1/w780.jpg",
-        "moviedb_id": 6321300
+        "runtime": 34
       },
       {
         "id": "tt15040002:6:2",
         "title": "Episode 2",
+        "released": "2025-12-01",
         "season": 6,
         "episode": 2,
-        "number": 2,
-        "released": "2025-12-01T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt15040002/6/2/w780.jpg",
-        "moviedb_id": 6731982
+        "runtime": 25
       }
     ]
   }

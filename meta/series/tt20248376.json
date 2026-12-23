@@ -16,292 +16,560 @@
     "imdb": "tt20248376",
     "tmdb_id": "205164",
     "tvdb_id": "420238",
+    "seasons": [
+      {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": "2023-08-03",
+        "episode_count": 9,
+        "poster_path": null
+      },
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2023-03-30",
+        "episode_count": 9,
+        "poster_path": "/hHNtorPgkHaEklwMbZJXcmZuxWp.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2025-01-23",
+        "episode_count": 8,
+        "poster_path": "/utgaNiv5BjZI3h3OO2j9yTfj2AR.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4623451,
+        "name": "Diary, Cheer Me Up, Up, Up!",
+        "overview": "Follow Eva when she goes on a fly with Baxter to cheer herself up after breaking a pinecone she crafted.",
+        "air_date": "2023-08-03",
+        "season_number": 0,
+        "episode_number": 1,
+        "runtime": 4,
+        "still_path": "/8DmKXuejZWyBaL4g2qGm1KuY0DO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4623452,
+        "name": "All About Baby Mo",
+        "overview": "Eva tells her diary all about Baby Mo after he covers one of her pages in scribbles, but she realizes how many things she loves about him.",
+        "air_date": "2023-08-03",
+        "season_number": 0,
+        "episode_number": 2,
+        "runtime": 4,
+        "still_path": "/1QjYLBChs79zS0tBjNbH85Parf4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4623453,
+        "name": "Diary Doodles",
+        "overview": "Follow Eva as she doodles how she feels while waiting for the rain to stop.",
+        "air_date": "2023-08-03",
+        "season_number": 0,
+        "episode_number": 3,
+        "runtime": 4,
+        "still_path": "/kSzorbxhKcIfC96RADDmxWMgrbh.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4623454,
+        "name": "Diary, Cheer Lucy Up, Up, Up!",
+        "overview": "Eva helps Lucy write her own Cheer-Up List when Lucy feels sad after her favorite stuffed animal gets a hole in it.",
+        "air_date": "2023-08-03",
+        "season_number": 0,
+        "episode_number": 4,
+        "runtime": 4,
+        "still_path": "/7SR24MQjbaFfvwiqlglipuhttsr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5936284,
+        "name": "Eva's Favorite Things",
+        "overview": "",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5936285,
+        "name": "Diary, Help Me Remember",
+        "overview": "",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5936286,
+        "name": "Diary, Here's What Happened…",
+        "overview": "",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5936287,
+        "name": "Diary, What Should I Do?",
+        "overview": "",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5936290,
+        "name": "Diary, What is this Feeling?",
+        "overview": "",
+        "air_date": null,
+        "season_number": 0,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3813798,
+        "name": "Treetop Treats / Eva the Ghost Catcher",
+        "overview": "Eager to win a local bake-off, Eva gets creative in the kitchen. A spooky discovery leads to a friendly surprise.",
+        "air_date": "2023-03-30",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/7MPufILYrlZnDYdOWWoG9dnOQKy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4332794,
+        "name": "Humphrey's Helper / Flower Owlets",
+        "overview": "Eva tries to help put Baby Mo to bed. Ms. Featherbottom invites Eva and Lucy to play a special role in her wedding.",
+        "air_date": "2023-03-30",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/cDNxjTtSJZBBzNsDfh2swOZd5Sp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4332796,
+        "name": "Eva's Acorn Surprise / Treetop Swap",
+        "overview": "A story time character inspires Eva to plan a secret project. Humphrey's talent comes in handy during a Treetopington event that Eva plans.",
+        "air_date": "2023-03-30",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/kfho4goXXG8H99KnnEy1GGgr5qD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4332798,
+        "name": "Pet School / Eva's Flaptastic Photo",
+        "overview": "Kiera adopts an adorable hedgehog and leans on Eva for caretaking advice. Eva and her mom embark on a photography journey.",
+        "air_date": "2023-03-30",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/9cbvCth9IW9FFLk9SomL3oTtc4y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4332800,
+        "name": "Nest Buddies / Game Night Under the Stars",
+        "overview": "On a Hoot Troop trip, Eva works hard to impress Sue. The owlets compete in a series of games and team up to solve a sudden dilemma.",
+        "air_date": "2023-03-30",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/piNx9DQPCJqwXIlPjhCC03gKGke.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4332802,
+        "name": "Eva's Big Catch / Carlos's Juice Stand",
+        "overview": "Grandma leads Humphrey and Eva on a mushroom-catching mission. Eva shakes things up at the local juice stand.",
+        "air_date": "2023-03-30",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/zC3SdUNbfjwjSmrT6RTkxhxf2i8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4332804,
+        "name": "Slumber Owls / Lucy's Lantern",
+        "overview": "Eva hosts her first sleepover. Lucy's art making keeps getting interrupted by Eva asking her to help other owlets.",
+        "air_date": "2023-03-30",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/zSLUK6obtELaU4NGux3vSpfShfm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4332806,
+        "name": "Dad's Mail Route / Treetopington Times",
+        "overview": "Anxiously awaiting pinecone pizza night, Eva helps her dad work faster. Eva winds up on the front page of the town newspaper.",
+        "air_date": "2023-03-30",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/89SCwxPdUhCEOIVdyQn7l0gzU9P.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5829890,
+        "name": "Eva's Moon Wish",
+        "overview": "As Treetopington celebrates a special holiday, Eva helps a lost oriole look for his family—and learns the true meaning of community.",
+        "air_date": "2024-12-12",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": "/8sYSMWKHadjcLFGLKnQtEYOOW8L.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5813012,
+        "name": "Eva on Ice / Baby Mo's First Word",
+        "overview": "Kiera encourages Eva to learn how to skate, which takes lots of practice and patience. Eva plans a performance to show off Baby Mo's new trick.",
+        "air_date": "2025-01-23",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/rTtfGd76ndiPj7r33Vw1FXtquaS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5813020,
+        "name": "Wingdale Style / Adventure Night",
+        "overview": "Jacob stays at Eva's house and opens up about feeling homesick. On a Hoot Troop scavenger hunt, Eva rushes to find all the items herself.",
+        "air_date": "2025-01-23",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/8EMUSxhz0b54rEZPrWrDW4GZIr9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5813671,
+        "name": "Welcome to Treetopington / Humphrey's Song",
+        "overview": "Eva pulls out all the stops to welcome a raccoon to town. After Humphrey shares he's feeling sad, Eva works hard to cheer him up.",
+        "air_date": "2025-01-23",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/pEhpN5qBB8r1yDjEgubalkXpIPs.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5813672,
+        "name": "Hatch Night / Toby Time",
+        "overview": "Lucy's baby sibling starts hatching during Eva's party. Eva struggles to let Sue take the lead while caring for their cuddly class pet.",
+        "air_date": "2025-01-23",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/aopLabZDCgAnN4XTTqU11GwEy0x.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5813673,
+        "name": "Eva Leafdale / The Hoot Chorus",
+        "overview": "For show-and-tell, Dad lets Eva bring his special piece of art—but then disaster strikes. Eva gets nervous before her flute concert.",
+        "air_date": "2025-01-23",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/3iu8Cams1JMP3KMtdVsGuK45ojc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5813674,
+        "name": "Eva in the Middle / The Fuzztail Fan",
+        "overview": "Jacob and Lucy's fight weighs on Eva, who sets out to fix their friendship. Eva shows off when her favorite author visits Treetopington.",
+        "air_date": "2025-01-23",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/xKY8tToeHsKJazkvMmQiBstSmeR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5813675,
+        "name": "The Fun Fly / Eva Does it All",
+        "overview": "Eva and Lucy partner up for a race and discover they have different ideas of fun. Eva tries to be in two places at once on a jam-packed night.",
+        "air_date": "2025-01-23",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/d0lRau55l2QkbTQDuZE0OjFtuG3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5813676,
+        "name": "Like Mother, Like Owlet / Diary Detectives",
+        "overview": "Mom inspires Eva with her wing-credible hosting skills. When Eva's diary goes missing, her friends team up on a mission to find it.",
+        "air_date": "2025-01-23",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/fBH9iJnNNVwa0P0zFwir7jegdU1.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt20248376:0:1",
         "title": "Diary, Cheer Me Up, Up, Up!",
+        "released": "2023-08-03",
         "season": 0,
         "episode": 1,
-        "number": 1,
-        "released": "2023-08-03T00:00:00.000Z",
         "overview": "Follow Eva when she goes on a fly with Baxter to cheer herself up after breaking a pinecone she crafted.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/0/1/w780.jpg",
-        "moviedb_id": 4623451
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8DmKXuejZWyBaL4g2qGm1KuY0DO.jpg",
+        "runtime": 4
       },
       {
         "id": "tt20248376:0:2",
         "title": "All About Baby Mo",
+        "released": "2023-08-03",
         "season": 0,
         "episode": 2,
-        "number": 2,
-        "released": "2023-08-03T00:00:01.000Z",
         "overview": "Eva tells her diary all about Baby Mo after he covers one of her pages in scribbles, but she realizes how many things she loves about him.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/0/2/w780.jpg",
-        "moviedb_id": 4623452
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1QjYLBChs79zS0tBjNbH85Parf4.jpg",
+        "runtime": 4
       },
       {
         "id": "tt20248376:0:3",
         "title": "Diary Doodles",
+        "released": "2023-08-03",
         "season": 0,
         "episode": 3,
-        "number": 3,
-        "released": "2023-08-03T00:00:02.000Z",
         "overview": "Follow Eva as she doodles how she feels while waiting for the rain to stop.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/0/3/w780.jpg",
-        "moviedb_id": 4623453
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kSzorbxhKcIfC96RADDmxWMgrbh.jpg",
+        "runtime": 4
       },
       {
         "id": "tt20248376:0:4",
         "title": "Diary, Cheer Lucy Up, Up, Up!",
+        "released": "2023-08-03",
         "season": 0,
         "episode": 4,
-        "number": 4,
-        "released": "2023-08-03T00:00:03.000Z",
         "overview": "Eva helps Lucy write her own Cheer-Up List when Lucy feels sad after her favorite stuffed animal gets a hole in it.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/0/4/w780.jpg",
-        "moviedb_id": 4623454
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7SR24MQjbaFfvwiqlglipuhttsr.jpg",
+        "runtime": 4
       },
       {
         "id": "tt20248376:0:5",
         "title": "Eva's Favorite Things",
         "season": 0,
-        "episode": 5,
-        "number": 5,
-        "released": "2023-08-03T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/0/5/w780.jpg",
-        "moviedb_id": 5936284
+        "episode": 5
       },
       {
         "id": "tt20248376:0:6",
         "title": "Diary, Help Me Remember",
         "season": 0,
-        "episode": 6,
-        "number": 6,
-        "released": "2023-08-03T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/0/6/w780.jpg",
-        "moviedb_id": 5936285
+        "episode": 6
       },
       {
         "id": "tt20248376:0:7",
         "title": "Diary, Here's What Happened…",
         "season": 0,
-        "episode": 7,
-        "number": 7,
-        "released": "2023-08-03T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/0/7/w780.jpg",
-        "moviedb_id": 5936286
+        "episode": 7
       },
       {
         "id": "tt20248376:0:8",
         "title": "Diary, What Should I Do?",
         "season": 0,
-        "episode": 8,
-        "number": 8,
-        "released": "2023-08-03T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/0/8/w780.jpg",
-        "moviedb_id": 5936287
+        "episode": 8
       },
       {
         "id": "tt20248376:0:9",
         "title": "Diary, What is this Feeling?",
         "season": 0,
-        "episode": 9,
-        "number": 9,
-        "released": "2023-08-03T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/0/9/w780.jpg",
-        "moviedb_id": 5936290
+        "episode": 9
       },
       {
         "id": "tt20248376:1:1",
         "title": "Treetop Treats / Eva the Ghost Catcher",
+        "released": "2023-03-30",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-03-30T00:00:00.000Z",
         "overview": "Eager to win a local bake-off, Eva gets creative in the kitchen. A spooky discovery leads to a friendly surprise.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/1/1/w780.jpg",
-        "moviedb_id": 3813798
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7MPufILYrlZnDYdOWWoG9dnOQKy.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:1:2",
         "title": "Humphrey's Helper / Flower Owlets",
+        "released": "2023-03-30",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2023-03-30T00:00:01.000Z",
         "overview": "Eva tries to help put Baby Mo to bed. Ms. Featherbottom invites Eva and Lucy to play a special role in her wedding.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/1/2/w780.jpg",
-        "moviedb_id": 4332794
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cDNxjTtSJZBBzNsDfh2swOZd5Sp.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:1:3",
         "title": "Eva's Acorn Surprise / Treetop Swap",
+        "released": "2023-03-30",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2023-03-30T00:00:02.000Z",
         "overview": "A story time character inspires Eva to plan a secret project. Humphrey's talent comes in handy during a Treetopington event that Eva plans.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/1/3/w780.jpg",
-        "moviedb_id": 4332796
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kfho4goXXG8H99KnnEy1GGgr5qD.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:1:4",
         "title": "Pet School / Eva's Flaptastic Photo",
+        "released": "2023-03-30",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2023-03-30T00:00:03.000Z",
         "overview": "Kiera adopts an adorable hedgehog and leans on Eva for caretaking advice. Eva and her mom embark on a photography journey.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/1/4/w780.jpg",
-        "moviedb_id": 4332798
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9cbvCth9IW9FFLk9SomL3oTtc4y.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:1:5",
         "title": "Nest Buddies / Game Night Under the Stars",
+        "released": "2023-03-30",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2023-03-30T00:00:04.000Z",
         "overview": "On a Hoot Troop trip, Eva works hard to impress Sue. The owlets compete in a series of games and team up to solve a sudden dilemma.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/1/5/w780.jpg",
-        "moviedb_id": 4332800
+        "thumbnail": "https://image.tmdb.org/t/p/w500/piNx9DQPCJqwXIlPjhCC03gKGke.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:1:6",
         "title": "Eva's Big Catch / Carlos's Juice Stand",
+        "released": "2023-03-30",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2023-03-30T00:00:05.000Z",
         "overview": "Grandma leads Humphrey and Eva on a mushroom-catching mission. Eva shakes things up at the local juice stand.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/1/6/w780.jpg",
-        "moviedb_id": 4332802
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zC3SdUNbfjwjSmrT6RTkxhxf2i8.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:1:7",
         "title": "Slumber Owls / Lucy's Lantern",
+        "released": "2023-03-30",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2023-03-30T00:00:06.000Z",
         "overview": "Eva hosts her first sleepover. Lucy's art making keeps getting interrupted by Eva asking her to help other owlets.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/1/7/w780.jpg",
-        "moviedb_id": 4332804
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zSLUK6obtELaU4NGux3vSpfShfm.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:1:8",
         "title": "Dad's Mail Route / Treetopington Times",
+        "released": "2023-03-30",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2023-03-30T00:00:07.000Z",
         "overview": "Anxiously awaiting pinecone pizza night, Eva helps her dad work faster. Eva winds up on the front page of the town newspaper.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/1/8/w780.jpg",
-        "moviedb_id": 4332806
+        "thumbnail": "https://image.tmdb.org/t/p/w500/89SCwxPdUhCEOIVdyQn7l0gzU9P.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:1:9",
         "title": "Eva's Moon Wish",
+        "released": "2024-12-12",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2024-12-12T00:00:00.000Z",
         "overview": "As Treetopington celebrates a special holiday, Eva helps a lost oriole look for his family—and learns the true meaning of community.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/1/9/w780.jpg",
-        "moviedb_id": 5829890
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8sYSMWKHadjcLFGLKnQtEYOOW8L.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:2:1",
         "title": "Eva on Ice / Baby Mo's First Word",
+        "released": "2025-01-23",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2025-01-23T00:00:00.000Z",
         "overview": "Kiera encourages Eva to learn how to skate, which takes lots of practice and patience. Eva plans a performance to show off Baby Mo's new trick.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/2/1/w780.jpg",
-        "moviedb_id": 5813012
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rTtfGd76ndiPj7r33Vw1FXtquaS.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:2:2",
         "title": "Wingdale Style / Adventure Night",
+        "released": "2025-01-23",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2025-01-23T00:00:01.000Z",
         "overview": "Jacob stays at Eva's house and opens up about feeling homesick. On a Hoot Troop scavenger hunt, Eva rushes to find all the items herself.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/2/2/w780.jpg",
-        "moviedb_id": 5813020
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8EMUSxhz0b54rEZPrWrDW4GZIr9.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:2:3",
         "title": "Welcome to Treetopington / Humphrey's Song",
+        "released": "2025-01-23",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2025-01-23T00:00:02.000Z",
         "overview": "Eva pulls out all the stops to welcome a raccoon to town. After Humphrey shares he's feeling sad, Eva works hard to cheer him up.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/2/3/w780.jpg",
-        "moviedb_id": 5813671
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pEhpN5qBB8r1yDjEgubalkXpIPs.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:2:4",
         "title": "Hatch Night / Toby Time",
+        "released": "2025-01-23",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2025-01-23T00:00:03.000Z",
         "overview": "Lucy's baby sibling starts hatching during Eva's party. Eva struggles to let Sue take the lead while caring for their cuddly class pet.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/2/4/w780.jpg",
-        "moviedb_id": 5813672
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aopLabZDCgAnN4XTTqU11GwEy0x.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:2:5",
         "title": "Eva Leafdale / The Hoot Chorus",
+        "released": "2025-01-23",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2025-01-23T00:00:04.000Z",
         "overview": "For show-and-tell, Dad lets Eva bring his special piece of art—but then disaster strikes. Eva gets nervous before her flute concert.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/2/5/w780.jpg",
-        "moviedb_id": 5813673
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3iu8Cams1JMP3KMtdVsGuK45ojc.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:2:6",
         "title": "Eva in the Middle / The Fuzztail Fan",
+        "released": "2025-01-23",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2025-01-23T00:00:05.000Z",
         "overview": "Jacob and Lucy's fight weighs on Eva, who sets out to fix their friendship. Eva shows off when her favorite author visits Treetopington.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/2/6/w780.jpg",
-        "moviedb_id": 5813674
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xKY8tToeHsKJazkvMmQiBstSmeR.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:2:7",
         "title": "The Fun Fly / Eva Does it All",
+        "released": "2025-01-23",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2025-01-23T00:00:06.000Z",
         "overview": "Eva and Lucy partner up for a race and discover they have different ideas of fun. Eva tries to be in two places at once on a jam-packed night.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/2/7/w780.jpg",
-        "moviedb_id": 5813675
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d0lRau55l2QkbTQDuZE0OjFtuG3.jpg",
+        "runtime": 23
       },
       {
         "id": "tt20248376:2:8",
         "title": "Like Mother, Like Owlet / Diary Detectives",
+        "released": "2025-01-23",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2025-01-23T00:00:07.000Z",
         "overview": "Mom inspires Eva with her wing-credible hosting skills. When Eva's diary goes missing, her friends team up on a mission to find it.",
-        "thumbnail": "https://episodes.metahub.space/tt20248376/2/8/w780.jpg",
-        "moviedb_id": 5813676
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fBH9iJnNNVwa0P0zFwir7jegdU1.jpg",
+        "runtime": 23
       }
     ]
   }

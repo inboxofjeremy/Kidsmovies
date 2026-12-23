@@ -17,138 +17,278 @@
     "imdb": "tt9073722",
     "tmdb_id": "83043",
     "tvdb_id": "350537",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1 - Initiation",
+        "overview": "Teenage superhero Gwen Stacy, a.k.a. Ghost-Spider, is used to spending her time fighting for justice and playing drums in her band. But when she finds herself accused of being on the wrong side of the law — chased by her police captain father, as well as a host of young heroes including Ms. Marvel, Squirrel Girl, Quake and Patriot — Ghost-Spider must go on the run to prove her innocence.",
+        "air_date": "2018-08-13",
+        "episode_count": 6,
+        "poster_path": "/8z8Z7ZwFgatxp33fvxRKLyl2xd9.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2 - Ultimate Comic",
+        "overview": "Marvel Rising: Ultimate Comic is a Marvel HQ YouTube web series of motion comic shorts combining comic-style graphic paneling with digitally-animated motion effects. Each episode focuses on one of the main Marvel Rising characters with special appearances by Thor, Loki, Doctor Strange, Captain America, Iron Man, Hawkeye, and Hulk.",
+        "air_date": "2018-09-07",
+        "episode_count": 6,
+        "poster_path": "/6efAPIzkmIvWwHjQA6RhYst4TBb.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1592319,
+        "name": "Mission: Ghost Hunter",
+        "overview": "While pursuing the criminal responsible for her best friend's death, Ghost-Spider is mistakenly accused of the crime by both SHIELD and the NYPD.",
+        "air_date": "2018-08-13",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 4,
+        "still_path": "/r5ySs3MBwIdUSJBiunU0SrUcB5a.jpg",
+        "vote_average": 2
+      },
+      {
+        "id": 1592320,
+        "name": "Floor Toms and Spider Webs",
+        "overview": "As Ghost-Spider deals with the loss of her friend, she continues hunting for the culprit while also trying to keep up appearances with her friends and bandmates.",
+        "air_date": "2018-08-13",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 4,
+        "still_path": "/h70MPT50aUYdQWbI00FogcHZEw1.jpg",
+        "vote_average": 2
+      },
+      {
+        "id": 1592321,
+        "name": "BFHF",
+        "overview": "Best friends, Ms. Marvel and Squirrel Girl, join forces to apprehend an alleged super-hero-turned-vigilante: Ghost-Spider!",
+        "air_date": "2018-08-13",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 4,
+        "still_path": "/xlJ30MBsSX8fcOangSZYVc2iKuk.jpg",
+        "vote_average": 2
+      },
+      {
+        "id": 1592322,
+        "name": "Two On One",
+        "overview": "Finally confronting Ghost-Spider, Squirrel Girl and Ms. Marvel discover that there's more to this 'villain' than meets the eye.",
+        "air_date": "2018-08-13",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 4,
+        "still_path": "/v0kb2MvbdQ6CavWAJ4KAoOHocBE.jpg",
+        "vote_average": 2
+      },
+      {
+        "id": 1592323,
+        "name": "The Stories They Tell",
+        "overview": "Ghost-Spider finally gets the chance to tell her side of the story when she's captured by Squirrel Girl and Ms. Marvel.",
+        "air_date": "2018-08-13",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 4,
+        "still_path": "/8oolgw2dIpBa67u6QgSEQAhwccn.jpg",
+        "vote_average": 3.5
+      },
+      {
+        "id": 1592324,
+        "name": "The Secrets We Keep",
+        "overview": "Ghost-Spider's run from the law finally ends when she's caught by SHIELD agents Patriot and Quake, but everything changes when her true identity is revealed.",
+        "air_date": "2018-08-13",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 4,
+        "still_path": "/3153fxcsqkUKokQAWip0A5W66g7.jpg",
+        "vote_average": 2
+      },
+      {
+        "id": 3074533,
+        "name": "Ms. Marvel",
+        "overview": "Ms. Marvel Faces Off Against Loki!\n\nMs. Marvel's class trip gets derailed by a mischievous Asgardian who's trying to steal a fancy mystical Asgardian glove on display at the museum!",
+        "air_date": "2018-09-07",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 4,
+        "still_path": "/oM1Nk5zDjedKFDGi7d0IeYcGy7v.jpg",
+        "vote_average": 2
+      },
+      {
+        "id": 3074535,
+        "name": "Patriot",
+        "overview": "Patriot Trains with Hawkeye!\n\nPatriot trains with Hawkeye and Blur, before facing off against some real life villains and learns the importance of working together.",
+        "air_date": "2018-09-21",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 4,
+        "still_path": "/6wnkhiVZq8aVzwH2exOJITajgvd.jpg",
+        "vote_average": 2
+      },
+      {
+        "id": 3074536,
+        "name": "Squirrel Girl",
+        "overview": "Squirrel Girl Teams Up With Doctor Strange!\n\nThe Unbeatable Squirrel Girl joins the Sorcerer Supreme, Doctor Strange, by using her awesome knowledge of all things squirrel and computer science to fight Ulth-Lah-Throth, the devourer!",
+        "air_date": "2018-09-28",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 4,
+        "still_path": "/upp7x2ZlgHDyYLB3orkDbjzHO1a.jpg",
+        "vote_average": 1
+      },
+      {
+        "id": 3074538,
+        "name": "America Chavez",
+        "overview": "Cap and America Chavez!\n\nWhen America Chavez's motorcycle ride is interrupted by Attuma and a giant sea monster, she joins forces with Captain America to save the city from a watery doom!",
+        "air_date": "2018-10-10",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 4,
+        "still_path": "/c5NkPbyJrTQjAulngixXgnvbl1O.jpg",
+        "vote_average": 2
+      },
+      {
+        "id": 3074587,
+        "name": "Inferno",
+        "overview": "Inferno and Hulk Confront Monstrosity!\n\nInferno just wants to be accepted, but his friends and parents don't understand his powers. When a confrontation with Abomination leads him to team up with Hulk, Inferno realizes that no matter who may fear him, he's not a monster.",
+        "air_date": "2018-10-17",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 4,
+        "still_path": "/gqiukFuS9hexD3eQo8oTbKMtfPl.jpg",
+        "vote_average": 2
+      },
+      {
+        "id": 3074540,
+        "name": "Quake",
+        "overview": "Quake and Iron Man Team Up!\n\nQuake works undercover as the ruthless villain, Crumble, in order to take down Taskmaster. However, when Quake finds out the mission takes her into the house of Tony Stark, she’ll need to think on her feet so she doesn’t get a face full of repulsor or expose her identity.",
+        "air_date": "2018-11-08",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 4,
+        "still_path": "/zfNuFth20TehphIJ7yTh3iXR1IM.jpg",
+        "vote_average": 2
+      }
+    ],
     "videos": [
       {
         "id": "tt9073722:1:1",
         "title": "Mission: Ghost Hunter",
+        "released": "2018-08-13",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2018-08-13T00:00:00.000Z",
         "overview": "While pursuing the criminal responsible for her best friend's death, Ghost-Spider is mistakenly accused of the crime by both SHIELD and the NYPD.",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/1/1/w780.jpg",
-        "moviedb_id": 1592319
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r5ySs3MBwIdUSJBiunU0SrUcB5a.jpg",
+        "runtime": 4
       },
       {
         "id": "tt9073722:1:2",
         "title": "Floor Toms and Spider Webs",
+        "released": "2018-08-13",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2018-08-13T00:00:01.000Z",
         "overview": "As Ghost-Spider deals with the loss of her friend, she continues hunting for the culprit while also trying to keep up appearances with her friends and bandmates.",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/1/2/w780.jpg",
-        "moviedb_id": 1592320
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h70MPT50aUYdQWbI00FogcHZEw1.jpg",
+        "runtime": 4
       },
       {
         "id": "tt9073722:1:3",
         "title": "BFHF",
+        "released": "2018-08-13",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2018-08-13T00:00:02.000Z",
         "overview": "Best friends, Ms. Marvel and Squirrel Girl, join forces to apprehend an alleged super-hero-turned-vigilante: Ghost-Spider!",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/1/3/w780.jpg",
-        "moviedb_id": 1592321
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xlJ30MBsSX8fcOangSZYVc2iKuk.jpg",
+        "runtime": 4
       },
       {
         "id": "tt9073722:1:4",
         "title": "Two On One",
+        "released": "2018-08-13",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2018-08-13T00:00:03.000Z",
         "overview": "Finally confronting Ghost-Spider, Squirrel Girl and Ms. Marvel discover that there's more to this 'villain' than meets the eye.",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/1/4/w780.jpg",
-        "moviedb_id": 1592322
+        "thumbnail": "https://image.tmdb.org/t/p/w500/v0kb2MvbdQ6CavWAJ4KAoOHocBE.jpg",
+        "runtime": 4
       },
       {
         "id": "tt9073722:1:5",
         "title": "The Stories They Tell",
+        "released": "2018-08-13",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2018-08-13T00:00:04.000Z",
         "overview": "Ghost-Spider finally gets the chance to tell her side of the story when she's captured by Squirrel Girl and Ms. Marvel.",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/1/5/w780.jpg",
-        "moviedb_id": 1592323
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8oolgw2dIpBa67u6QgSEQAhwccn.jpg",
+        "runtime": 4
       },
       {
         "id": "tt9073722:1:6",
         "title": "The Secrets We Keep",
+        "released": "2018-08-13",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2018-08-13T00:00:05.000Z",
         "overview": "Ghost-Spider's run from the law finally ends when she's caught by SHIELD agents Patriot and Quake, but everything changes when her true identity is revealed.",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/1/6/w780.jpg",
-        "moviedb_id": 1592324
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3153fxcsqkUKokQAWip0A5W66g7.jpg",
+        "runtime": 4
       },
       {
         "id": "tt9073722:2:1",
         "title": "Ms. Marvel",
+        "released": "2018-09-07",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2018-09-07T00:00:00.000Z",
         "overview": "Ms. Marvel Faces Off Against Loki!\n\nMs. Marvel's class trip gets derailed by a mischievous Asgardian who's trying to steal a fancy mystical Asgardian glove on display at the museum!",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/2/1/w780.jpg",
-        "moviedb_id": 3074533
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oM1Nk5zDjedKFDGi7d0IeYcGy7v.jpg",
+        "runtime": 4
       },
       {
         "id": "tt9073722:2:2",
         "title": "Patriot",
+        "released": "2018-09-21",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2018-09-21T00:00:00.000Z",
         "overview": "Patriot Trains with Hawkeye!\n\nPatriot trains with Hawkeye and Blur, before facing off against some real life villains and learns the importance of working together.",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/2/2/w780.jpg",
-        "moviedb_id": 3074535
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6wnkhiVZq8aVzwH2exOJITajgvd.jpg",
+        "runtime": 4
       },
       {
         "id": "tt9073722:2:3",
         "title": "Squirrel Girl",
+        "released": "2018-09-28",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2018-09-28T00:00:00.000Z",
         "overview": "Squirrel Girl Teams Up With Doctor Strange!\n\nThe Unbeatable Squirrel Girl joins the Sorcerer Supreme, Doctor Strange, by using her awesome knowledge of all things squirrel and computer science to fight Ulth-Lah-Throth, the devourer!",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/2/3/w780.jpg",
-        "moviedb_id": 3074536
+        "thumbnail": "https://image.tmdb.org/t/p/w500/upp7x2ZlgHDyYLB3orkDbjzHO1a.jpg",
+        "runtime": 4
       },
       {
         "id": "tt9073722:2:4",
         "title": "America Chavez",
+        "released": "2018-10-10",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2018-10-10T00:00:00.000Z",
         "overview": "Cap and America Chavez!\n\nWhen America Chavez's motorcycle ride is interrupted by Attuma and a giant sea monster, she joins forces with Captain America to save the city from a watery doom!",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/2/4/w780.jpg",
-        "moviedb_id": 3074538
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c5NkPbyJrTQjAulngixXgnvbl1O.jpg",
+        "runtime": 4
       },
       {
         "id": "tt9073722:2:5",
         "title": "Inferno",
+        "released": "2018-10-17",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2018-10-17T00:00:00.000Z",
         "overview": "Inferno and Hulk Confront Monstrosity!\n\nInferno just wants to be accepted, but his friends and parents don't understand his powers. When a confrontation with Abomination leads him to team up with Hulk, Inferno realizes that no matter who may fear him, he's not a monster.",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/2/5/w780.jpg",
-        "moviedb_id": 3074587
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gqiukFuS9hexD3eQo8oTbKMtfPl.jpg",
+        "runtime": 4
       },
       {
         "id": "tt9073722:2:6",
         "title": "Quake",
+        "released": "2018-11-08",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2018-11-08T00:00:00.000Z",
         "overview": "Quake and Iron Man Team Up!\n\nQuake works undercover as the ruthless villain, Crumble, in order to take down Taskmaster. However, when Quake finds out the mission takes her into the house of Tony Stark, she’ll need to think on her feet so she doesn’t get a face full of repulsor or expose her identity.",
-        "thumbnail": "https://episodes.metahub.space/tt9073722/2/6/w780.jpg",
-        "moviedb_id": 3074540
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zfNuFth20TehphIJ7yTh3iXR1IM.jpg",
+        "runtime": 4
       }
     ]
   }

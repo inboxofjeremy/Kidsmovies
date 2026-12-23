@@ -16,578 +16,1068 @@
     "imdb": "tt1685313",
     "tmdb_id": "17730",
     "tvdb_id": "258526",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "As Stella and Sam explore the wonders of the natural world, they engage in creative and imaginative play that takes them to the ends of the world, the top of volcanoes and onto ice floes in Antarctica. Sam's ever-questioning nature continues to prompt Stella's whimsy and sense of adventure. She's keen to show her little brother all the magic and mystery of the universe without having to leave the backyard!",
+        "air_date": "2011-01-08",
+        "episode_count": 26,
+        "poster_path": "/cK3eLRQ3fPqMRKMBzdkGaWfX3uC.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "With wild red hair and an imagination to match, nine-year old Stella is truly a star in the eyes of her four-year-old brother Sam. He feels lucky to have a big sister like Stella, who does ninety-nine things a day and wouldn't dream of leaving Sam out of the fun!",
+        "air_date": "2013-09-17",
+        "episode_count": 26,
+        "poster_path": "/uekwrqSjw2940mt3UrD5wrKLy4x.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3204611,
+        "name": "Hand Me Down Sweater",
+        "overview": "Sam tries to make his old sweater special before passing it down to Fred.",
+        "air_date": "2011-01-09",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/ykMw2sLRR30RyfU8JopxpdU3OE4.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204612,
+        "name": "Breakfast for Two",
+        "overview": "Stella has to get Sam out of bed in time for a special breakfast.",
+        "air_date": "2011-01-09",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/hbfbyikc0McnSWKbW4z7MebXRP5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204613,
+        "name": "Sam's Scarf",
+        "overview": "Fred helps Stella and Sam track down a missing scarf.",
+        "air_date": "2011-01-10",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/4YeBecgUNHALC0LFThySChAFg6x.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204614,
+        "name": "Night Fairies",
+        "overview": "Stella helps Sam prepare for his first backyard camp-out.",
+        "air_date": "2011-01-10",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": "/7uFgam1sAYnE3gp3M0RNwmagrjy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204615,
+        "name": "Big Sam",
+        "overview": "Sam wishes he was bigger but discovers being small can be handy sometimes.",
+        "air_date": "2011-01-11",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": "/qBDhDTbwntanC854cGSxzinenre.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204616,
+        "name": "Box Builders",
+        "overview": "Sam and Owen discover different ways to have fun with boxes.",
+        "air_date": "2011-01-11",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/33qnk3IqrWH0R3wkR7S4UO2lElK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204617,
+        "name": "Super Sam",
+        "overview": "Sam pretends to be a superhero but comes to Fred's rescue for real.",
+        "air_date": "2011-01-12",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": "/AmafO0l8J1Iorn634Dofr2Rwxdl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204618,
+        "name": "Fred's Bath",
+        "overview": "Muddy Fred needs to get cleaned up but hates having a bath.",
+        "air_date": "2011-01-12",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": "/6c29Ujs3Vql1QEDLQKeOSnh9fch.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204619,
+        "name": "Sam and the Snowman",
+        "overview": "Sam learns to skate with the help of a snowman.",
+        "air_date": "2011-01-13",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": "/rym7xfnOwdPyVgjzfSg3nYn0VMi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204620,
+        "name": "To The North Pole",
+        "overview": "A heavy snowfall creates a winter wonderland for Stella and Sam to explore.",
+        "air_date": "2011-01-13",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": "/mtOMDAsigrFPR4Cf6fIRp7M53w7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204621,
+        "name": "Trip to China",
+        "overview": "Stella's school project inspires a faraway quest to see a Chinese Dragon.",
+        "air_date": "2011-01-16",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": "/eMAOH6Vi8akLR9YkAFgKrYKOyAD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204622,
+        "name": "Kite Night",
+        "overview": "Stella and Sam venture downstairs in the dead of night to search for Fred, and a missing kite.",
+        "air_date": "2011-01-16",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": "/5EOXSioMrA86w1sB9Nrkgm3eSDb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3204623,
+        "name": "Trip to Africa",
+        "overview": "Stella's make-believe animal safari leads Sam and Owen to monkey around.",
+        "air_date": "2011-01-17",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": "/jFJbpcaoD1UApjPmhyY1fDD28oY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232082,
+        "name": "Laugh a Bit Soup",
+        "overview": "Stella has a remedy for Sam's stubbed toe, silly soup with funny ingredients.",
+        "air_date": "2011-01-17",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 24,
+        "still_path": "/shUjmVMHje6OrAuuJaOkSKLaphn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232083,
+        "name": "Tree Wishes",
+        "overview": "Stella strikes a deal with a tree to get back Sam's toy airplane, stuck high in its branches.",
+        "air_date": "2011-01-18",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 24,
+        "still_path": "/x8HoMufL35mNrHyzBaJ3TcKPPVf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232084,
+        "name": "Skippy and Sam",
+        "overview": "Sam loses a treasured memento he brought back from his trip to the beach.",
+        "air_date": "2011-01-18",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 24,
+        "still_path": "/pk3Aw9cOIg9Sxwt4r9n46FxgVle.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232085,
+        "name": "Meadow Melody",
+        "overview": "Sam wants to perform in Stella's music concert, but doesn't have an instrument to play.",
+        "air_date": "2011-01-19",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 24,
+        "still_path": "/2jBXtgoFBGG77Bd6bx4oN4TgcUU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232087,
+        "name": "Sam's New Boots",
+        "overview": "Sam hopes for wet weather so he can try out his new rain boots.",
+        "air_date": "2011-01-19",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 24,
+        "still_path": "/rDr4lTioSOKJS5UNDdFQDnXsep8.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232088,
+        "name": "Stella from Planella",
+        "overview": "Stella takes Sam and Owen to an imaginary planet where kiwi fruit grows.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 24,
+        "still_path": "/nIt0yHGvNvP1ybjhZ3JPCuF0vUu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232089,
+        "name": "A Home for Cricket",
+        "overview": "Sam befriends a cricket and helps it find a new home.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 24,
+        "still_path": "/pyeKb0GwT2tWeyDAzGUmqc6YCdy.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232090,
+        "name": "Where's Pattycake ?",
+        "overview": "The neighbour's cat disappears after participating in the kids magic show.",
+        "air_date": "2011-01-20",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 24,
+        "still_path": "/zbSS7C3Z45TQuax3an8LubOKJCn.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232091,
+        "name": "Follow Me",
+        "overview": "A funny game of Follow-the-Leader helps Stella and Sam find their lost ball.",
+        "air_date": "2011-01-23",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 24,
+        "still_path": "/hSGKnaPGaXyVsL8f4aKxYyZaxXf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232092,
+        "name": "Stella's Circus",
+        "overview": "Sam hopes Fred has enough talent to join Stella's circus, but can an old dog learn new tricks?",
+        "air_date": "2011-01-23",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 24,
+        "still_path": "/7Ox4D4FuCU9EGKMtyjuAamhjj5n.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232093,
+        "name": "Stella's Storybook",
+        "overview": "Stella takes Sam on a fairy tale quest in search of a good ending for her unfinished storybook.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 24,
+        "still_path": "/8ARJ5nIcn8JUZIZWqrqbEguwZ3p.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232094,
+        "name": "Sam and the Sky Painter",
+        "overview": "After being surprised with a card and gift for Brother's Day, Sam makes plans for Sister's Day.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 24,
+        "still_path": "/c8dkkmD5JWtmM0Zps6X6oj4Hfra.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3333987,
+        "name": "Deer Friend",
+        "overview": "Stella helps Sam make friends with a fawn that he surprised in the meadow.",
+        "air_date": null,
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 24,
+        "still_path": "/7LGvZpSficurx36oTMcvE79QIlI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232095,
+        "name": "The Parrot Queen",
+        "overview": "Trying to say a long funny word leaves Sam tongue-tied.",
+        "air_date": "2013-09-18",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 24,
+        "still_path": "/uSxoy1qID2XTHnqG1JUH8AgPNrF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232096,
+        "name": "Feathered Friends",
+        "overview": "Stella, Sam and Owen become birds of a feather in search of warm weather.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 24,
+        "still_path": "/A4G2xr05GLqWT9osKNCvjLgcYfV.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232097,
+        "name": "Trip to the Moon",
+        "overview": "A backyard campout becomes a space trip to meet the man in the moon.",
+        "air_date": "2011-10-23",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 24,
+        "still_path": "/60SiR2RPD6Cg1vZLnAwEi4Ay9kc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232098,
+        "name": "Fred's Birthday",
+        "overview": "Stella and Sam organize a surprise party for their favourite dog.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232099,
+        "name": "Scarecrows and Pumpkins",
+        "overview": "Sam goes on scarecrow duty to stand guard over a pumpkin patch.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232100,
+        "name": "Fairy Garden",
+        "overview": "Sam plants some unusual items to grow a fairy garden.",
+        "air_date": "2013-01-05",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 24,
+        "still_path": "/ngmcNNxl4j1zBQyMla64M8QHW6Q.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3232101,
+        "name": "Fredland",
+        "overview": "The kids build a theme park for dogs in hopes of entertaining Fred.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232102,
+        "name": "Spider Games",
+        "overview": "Stella becomes a spider, creating a game that's bigger than the backyard.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232103,
+        "name": "Rainy Day Picnic",
+        "overview": "An unexpected thunderstorm changes the kids' picnic plans.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232104,
+        "name": "Dragonflies",
+        "overview": "Stella, Ivy and Sam grow dragon wings, to fly with the dragonflies.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232106,
+        "name": "Sam's Fort",
+        "overview": "Sam's snow fort becomes a shelter for wild animals.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232107,
+        "name": "Cave Kids",
+        "overview": "Fred hides from thunderstorms in a place that gives Sam the creeps.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232108,
+        "name": "Sally Goose",
+        "overview": "Stella, Sam and Felix reunite a lost goose with its family.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232109,
+        "name": "Sam the Sock",
+        "overview": "Sam's striped sock disappears right out from under his nose.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232110,
+        "name": "The Land Down Under",
+        "overview": "Ivy's recent trip to Australia inspires Stella and Sam to journey there too.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232111,
+        "name": "When Stella was Small",
+        "overview": "Sam learns what Stella was like before she grew up to be his big sister.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232113,
+        "name": "Invisibile",
+        "overview": "Stella shows Sam how dandelions can make you invisible.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232114,
+        "name": "Pirates",
+        "overview": "Stella and her buccaneers sail the high seas aboard a hay wagon pirate ship.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232115,
+        "name": "Signs of Spring",
+        "overview": "Sam can't wait for spring so he can plant his flower seeds.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232116,
+        "name": "River Ride",
+        "overview": "Stella and Sam help a kite that dreams of flying to the ocean.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232117,
+        "name": "How the West Was Fun",
+        "overview": "The kids become cowboys and roundup a herd of runaway chickens.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232118,
+        "name": "Sea Dragon",
+        "overview": "A sea dragon tries to squash Stella and Sam's awesome sandcastle.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232119,
+        "name": "Fred and Petunia",
+        "overview": "Owen's canine companion challenges Fred's status as top dog.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 23,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232121,
+        "name": "Lucky Treasure",
+        "overview": "A lucky Egyptian jewel turns around Sam's day of messy mishaps.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 24,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232122,
+        "name": "Shipwrecked",
+        "overview": "Stella, Sam and Owen become castaways in the middle of the meadow.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 25,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3232123,
+        "name": "Dinosaur Days",
+        "overview": "Stella, Sam and Owen travel back in time to go on a dinosaur adventure.",
+        "air_date": null,
+        "season_number": 2,
+        "episode_number": 26,
+        "runtime": 24,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt1685313:1:1",
         "title": "Hand Me Down Sweater",
+        "released": "2011-01-09",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2011-01-09T00:00:00.000Z",
         "overview": "Sam tries to make his old sweater special before passing it down to Fred.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/1/w780.jpg",
-        "moviedb_id": 3204611
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ykMw2sLRR30RyfU8JopxpdU3OE4.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:2",
         "title": "Breakfast for Two",
+        "released": "2011-01-09",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2011-01-09T00:00:01.000Z",
         "overview": "Stella has to get Sam out of bed in time for a special breakfast.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/2/w780.jpg",
-        "moviedb_id": 3204612
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hbfbyikc0McnSWKbW4z7MebXRP5.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:3",
         "title": "Sam's Scarf",
+        "released": "2011-01-10",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2011-01-10T00:00:00.000Z",
         "overview": "Fred helps Stella and Sam track down a missing scarf.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/3/w780.jpg",
-        "moviedb_id": 3204613
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4YeBecgUNHALC0LFThySChAFg6x.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:4",
         "title": "Night Fairies",
+        "released": "2011-01-10",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2011-01-10T00:00:01.000Z",
         "overview": "Stella helps Sam prepare for his first backyard camp-out.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/4/w780.jpg",
-        "moviedb_id": 3204614
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7uFgam1sAYnE3gp3M0RNwmagrjy.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:5",
         "title": "Big Sam",
+        "released": "2011-01-11",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2011-01-11T00:00:00.000Z",
         "overview": "Sam wishes he was bigger but discovers being small can be handy sometimes.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/5/w780.jpg",
-        "moviedb_id": 3204615
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qBDhDTbwntanC854cGSxzinenre.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:6",
         "title": "Box Builders",
+        "released": "2011-01-11",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2011-01-11T00:00:01.000Z",
         "overview": "Sam and Owen discover different ways to have fun with boxes.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/6/w780.jpg",
-        "moviedb_id": 3204616
+        "thumbnail": "https://image.tmdb.org/t/p/w500/33qnk3IqrWH0R3wkR7S4UO2lElK.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:7",
         "title": "Super Sam",
+        "released": "2011-01-12",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2011-01-12T00:00:00.000Z",
         "overview": "Sam pretends to be a superhero but comes to Fred's rescue for real.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/7/w780.jpg",
-        "moviedb_id": 3204617
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AmafO0l8J1Iorn634Dofr2Rwxdl.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:8",
         "title": "Fred's Bath",
+        "released": "2011-01-12",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2011-01-12T00:00:01.000Z",
         "overview": "Muddy Fred needs to get cleaned up but hates having a bath.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/8/w780.jpg",
-        "moviedb_id": 3204618
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6c29Ujs3Vql1QEDLQKeOSnh9fch.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:9",
         "title": "Sam and the Snowman",
+        "released": "2011-01-13",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2011-01-13T00:00:00.000Z",
         "overview": "Sam learns to skate with the help of a snowman.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/9/w780.jpg",
-        "moviedb_id": 3204619
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rym7xfnOwdPyVgjzfSg3nYn0VMi.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:10",
         "title": "To The North Pole",
+        "released": "2011-01-13",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2011-01-13T00:00:01.000Z",
         "overview": "A heavy snowfall creates a winter wonderland for Stella and Sam to explore.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/10/w780.jpg",
-        "moviedb_id": 3204620
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mtOMDAsigrFPR4Cf6fIRp7M53w7.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:11",
         "title": "Trip to China",
+        "released": "2011-01-16",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2011-01-16T00:00:00.000Z",
         "overview": "Stella's school project inspires a faraway quest to see a Chinese Dragon.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/11/w780.jpg",
-        "moviedb_id": 3204621
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eMAOH6Vi8akLR9YkAFgKrYKOyAD.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:12",
         "title": "Kite Night",
+        "released": "2011-01-16",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2011-01-16T00:00:01.000Z",
         "overview": "Stella and Sam venture downstairs in the dead of night to search for Fred, and a missing kite.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/12/w780.jpg",
-        "moviedb_id": 3204622
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5EOXSioMrA86w1sB9Nrkgm3eSDb.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:13",
         "title": "Trip to Africa",
+        "released": "2011-01-17",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2011-01-17T00:00:00.000Z",
         "overview": "Stella's make-believe animal safari leads Sam and Owen to monkey around.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/13/w780.jpg",
-        "moviedb_id": 3204623
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jFJbpcaoD1UApjPmhyY1fDD28oY.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:14",
         "title": "Laugh a Bit Soup",
+        "released": "2011-01-17",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2011-01-17T00:00:01.000Z",
         "overview": "Stella has a remedy for Sam's stubbed toe, silly soup with funny ingredients.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/14/w780.jpg",
-        "moviedb_id": 3232082
+        "thumbnail": "https://image.tmdb.org/t/p/w500/shUjmVMHje6OrAuuJaOkSKLaphn.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:15",
         "title": "Tree Wishes",
+        "released": "2011-01-18",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2011-01-18T00:00:00.000Z",
         "overview": "Stella strikes a deal with a tree to get back Sam's toy airplane, stuck high in its branches.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/15/w780.jpg",
-        "moviedb_id": 3232083
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x8HoMufL35mNrHyzBaJ3TcKPPVf.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:16",
         "title": "Skippy and Sam",
+        "released": "2011-01-18",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2011-01-18T00:00:01.000Z",
         "overview": "Sam loses a treasured memento he brought back from his trip to the beach.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/16/w780.jpg",
-        "moviedb_id": 3232084
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pk3Aw9cOIg9Sxwt4r9n46FxgVle.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:17",
         "title": "Meadow Melody",
+        "released": "2011-01-19",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2011-01-19T00:00:00.000Z",
         "overview": "Sam wants to perform in Stella's music concert, but doesn't have an instrument to play.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/17/w780.jpg",
-        "moviedb_id": 3232085
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2jBXtgoFBGG77Bd6bx4oN4TgcUU.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:18",
         "title": "Sam's New Boots",
+        "released": "2011-01-19",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2011-01-19T00:00:01.000Z",
         "overview": "Sam hopes for wet weather so he can try out his new rain boots.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/18/w780.jpg",
-        "moviedb_id": 3232087
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rDr4lTioSOKJS5UNDdFQDnXsep8.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:19",
         "title": "Stella from Planella",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2011-01-19T00:00:02.000Z",
         "overview": "Stella takes Sam and Owen to an imaginary planet where kiwi fruit grows.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/19/w780.jpg",
-        "moviedb_id": 3232088
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nIt0yHGvNvP1ybjhZ3JPCuF0vUu.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:20",
         "title": "A Home for Cricket",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2011-01-19T00:00:03.000Z",
         "overview": "Sam befriends a cricket and helps it find a new home.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/20/w780.jpg",
-        "moviedb_id": 3232089
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pyeKb0GwT2tWeyDAzGUmqc6YCdy.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:21",
         "title": "Where's Pattycake ?",
+        "released": "2011-01-20",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2011-01-20T00:00:00.000Z",
         "overview": "The neighbour's cat disappears after participating in the kids magic show.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/21/w780.jpg",
-        "moviedb_id": 3232090
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zbSS7C3Z45TQuax3an8LubOKJCn.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:22",
         "title": "Follow Me",
+        "released": "2011-01-23",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2011-01-23T00:00:00.000Z",
         "overview": "A funny game of Follow-the-Leader helps Stella and Sam find their lost ball.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/22/w780.jpg",
-        "moviedb_id": 3232091
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hSGKnaPGaXyVsL8f4aKxYyZaxXf.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:23",
         "title": "Stella's Circus",
+        "released": "2011-01-23",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2011-01-23T00:00:01.000Z",
         "overview": "Sam hopes Fred has enough talent to join Stella's circus, but can an old dog learn new tricks?",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/23/w780.jpg",
-        "moviedb_id": 3232092
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7Ox4D4FuCU9EGKMtyjuAamhjj5n.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:24",
         "title": "Stella's Storybook",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2011-01-23T00:00:02.000Z",
         "overview": "Stella takes Sam on a fairy tale quest in search of a good ending for her unfinished storybook.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/24/w780.jpg",
-        "moviedb_id": 3232093
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8ARJ5nIcn8JUZIZWqrqbEguwZ3p.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:25",
         "title": "Sam and the Sky Painter",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2011-01-23T00:00:03.000Z",
         "overview": "After being surprised with a card and gift for Brother's Day, Sam makes plans for Sister's Day.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/25/w780.jpg",
-        "moviedb_id": 3232094
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c8dkkmD5JWtmM0Zps6X6oj4Hfra.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:1:26",
         "title": "Deer Friend",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2011-01-23T00:00:04.000Z",
         "overview": "Stella helps Sam make friends with a fawn that he surprised in the meadow.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/1/26/w780.jpg",
-        "moviedb_id": 3333987
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7LGvZpSficurx36oTMcvE79QIlI.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:1",
         "title": "The Parrot Queen",
+        "released": "2013-09-18",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2013-09-18T00:00:00.000Z",
         "overview": "Trying to say a long funny word leaves Sam tongue-tied.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/1/w780.jpg",
-        "moviedb_id": 3232095
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uSxoy1qID2XTHnqG1JUH8AgPNrF.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:2",
         "title": "Feathered Friends",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2013-09-18T00:00:01.000Z",
         "overview": "Stella, Sam and Owen become birds of a feather in search of warm weather.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/2/w780.jpg",
-        "moviedb_id": 3232096
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A4G2xr05GLqWT9osKNCvjLgcYfV.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:3",
         "title": "Trip to the Moon",
+        "released": "2011-10-23",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2013-09-18T00:00:02.000Z",
         "overview": "A backyard campout becomes a space trip to meet the man in the moon.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/3/w780.jpg",
-        "moviedb_id": 3232097
+        "thumbnail": "https://image.tmdb.org/t/p/w500/60SiR2RPD6Cg1vZLnAwEi4Ay9kc.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:4",
         "title": "Fred's Birthday",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2013-09-18T00:00:03.000Z",
         "overview": "Stella and Sam organize a surprise party for their favourite dog.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/4/w780.jpg",
-        "moviedb_id": 3232098
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:5",
         "title": "Scarecrows and Pumpkins",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2013-09-18T00:00:04.000Z",
         "overview": "Sam goes on scarecrow duty to stand guard over a pumpkin patch.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/5/w780.jpg",
-        "moviedb_id": 3232099
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:6",
         "title": "Fairy Garden",
+        "released": "2013-01-05",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2013-09-18T00:00:05.000Z",
         "overview": "Sam plants some unusual items to grow a fairy garden.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/6/w780.jpg",
-        "moviedb_id": 3232100
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ngmcNNxl4j1zBQyMla64M8QHW6Q.jpg",
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:7",
         "title": "Fredland",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2013-09-18T00:00:06.000Z",
         "overview": "The kids build a theme park for dogs in hopes of entertaining Fred.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/7/w780.jpg",
-        "moviedb_id": 3232101
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:8",
         "title": "Spider Games",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2013-09-18T00:00:07.000Z",
         "overview": "Stella becomes a spider, creating a game that's bigger than the backyard.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/8/w780.jpg",
-        "moviedb_id": 3232102
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:9",
         "title": "Rainy Day Picnic",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2013-09-18T00:00:08.000Z",
         "overview": "An unexpected thunderstorm changes the kids' picnic plans.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/9/w780.jpg",
-        "moviedb_id": 3232103
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:10",
         "title": "Dragonflies",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2013-09-18T00:00:09.000Z",
         "overview": "Stella, Ivy and Sam grow dragon wings, to fly with the dragonflies.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/10/w780.jpg",
-        "moviedb_id": 3232104
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:11",
         "title": "Sam's Fort",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2013-09-18T00:00:10.000Z",
         "overview": "Sam's snow fort becomes a shelter for wild animals.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/11/w780.jpg",
-        "moviedb_id": 3232106
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:12",
         "title": "Cave Kids",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2013-09-18T00:00:11.000Z",
         "overview": "Fred hides from thunderstorms in a place that gives Sam the creeps.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/12/w780.jpg",
-        "moviedb_id": 3232107
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:13",
         "title": "Sally Goose",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2013-09-18T00:00:12.000Z",
         "overview": "Stella, Sam and Felix reunite a lost goose with its family.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/13/w780.jpg",
-        "moviedb_id": 3232108
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:14",
         "title": "Sam the Sock",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2013-09-18T00:00:13.000Z",
         "overview": "Sam's striped sock disappears right out from under his nose.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/14/w780.jpg",
-        "moviedb_id": 3232109
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:15",
         "title": "The Land Down Under",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2013-09-18T00:00:14.000Z",
         "overview": "Ivy's recent trip to Australia inspires Stella and Sam to journey there too.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/15/w780.jpg",
-        "moviedb_id": 3232110
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:16",
         "title": "When Stella was Small",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2013-09-18T00:00:15.000Z",
         "overview": "Sam learns what Stella was like before she grew up to be his big sister.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/16/w780.jpg",
-        "moviedb_id": 3232111
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:17",
         "title": "Invisibile",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2013-09-18T00:00:16.000Z",
         "overview": "Stella shows Sam how dandelions can make you invisible.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/17/w780.jpg",
-        "moviedb_id": 3232113
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:18",
         "title": "Pirates",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2013-09-18T00:00:17.000Z",
         "overview": "Stella and her buccaneers sail the high seas aboard a hay wagon pirate ship.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/18/w780.jpg",
-        "moviedb_id": 3232114
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:19",
         "title": "Signs of Spring",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2013-09-18T00:00:18.000Z",
         "overview": "Sam can't wait for spring so he can plant his flower seeds.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/19/w780.jpg",
-        "moviedb_id": 3232115
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:20",
         "title": "River Ride",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2013-09-18T00:00:19.000Z",
         "overview": "Stella and Sam help a kite that dreams of flying to the ocean.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/20/w780.jpg",
-        "moviedb_id": 3232116
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:21",
         "title": "How the West Was Fun",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2013-09-18T00:00:20.000Z",
         "overview": "The kids become cowboys and roundup a herd of runaway chickens.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/21/w780.jpg",
-        "moviedb_id": 3232117
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:22",
         "title": "Sea Dragon",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2013-09-18T00:00:21.000Z",
         "overview": "A sea dragon tries to squash Stella and Sam's awesome sandcastle.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/22/w780.jpg",
-        "moviedb_id": 3232118
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:23",
         "title": "Fred and Petunia",
         "season": 2,
         "episode": 23,
-        "number": 23,
-        "released": "2013-09-18T00:00:22.000Z",
         "overview": "Owen's canine companion challenges Fred's status as top dog.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/23/w780.jpg",
-        "moviedb_id": 3232119
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:24",
         "title": "Lucky Treasure",
         "season": 2,
         "episode": 24,
-        "number": 24,
-        "released": "2013-09-18T00:00:23.000Z",
         "overview": "A lucky Egyptian jewel turns around Sam's day of messy mishaps.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/24/w780.jpg",
-        "moviedb_id": 3232121
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:25",
         "title": "Shipwrecked",
         "season": 2,
         "episode": 25,
-        "number": 25,
-        "released": "2013-09-18T00:00:24.000Z",
         "overview": "Stella, Sam and Owen become castaways in the middle of the meadow.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/25/w780.jpg",
-        "moviedb_id": 3232122
+        "runtime": 24
       },
       {
         "id": "tt1685313:2:26",
         "title": "Dinosaur Days",
         "season": 2,
         "episode": 26,
-        "number": 26,
-        "released": "2013-09-18T00:00:25.000Z",
         "overview": "Stella, Sam and Owen travel back in time to go on a dinosaur adventure.",
-        "thumbnail": "https://episodes.metahub.space/tt1685313/2/26/w780.jpg",
-        "moviedb_id": 3232123
+        "runtime": 24
       }
     ]
   }

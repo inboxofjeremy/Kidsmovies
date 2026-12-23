@@ -15,435 +15,807 @@
     "imdb": "tt13353456",
     "tmdb_id": "112439",
     "tvdb_id": "392200",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2024-07-15",
+        "episode_count": 20,
+        "poster_path": "/5p1Rrv55IcqTlJJVnvuMA08v4la.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "So many firsts! The Wonderoos are back and ready to learn as they navigate everyday adventures like getting a haircut, managing new feelings and more.",
+        "air_date": "2024-11-18",
+        "episode_count": 19,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2486704,
+        "name": "First Potty Accident",
+        "overview": "It's Hazzy's turn to lead the pajama parade, but he needs to go to the potty. What should he do to avoid an accident? Stop — and listen to his body!",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": "/5cyQtB7MGl6nCDkT6GJheFR4Pa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477315,
+        "name": "First Time Making New Friends",
+        "overview": "Kiki is new to Roo City and wants to meet friends at the playground. She feels shy at first — but soon discovers that saying hello is a great start!",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 15,
+        "still_path": "/gv4xilJMUSVsP8GMZzD6a75vpxW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477316,
+        "name": "First Morning Routine",
+        "overview": "Luly wants to dance before nature class, but skipping her morning checklist will make her late. She learns that a routine keeps everything on track!",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 15,
+        "still_path": "/tnfnlzdduVArb88pwbgqDlhpcs7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477317,
+        "name": "First Time I Couldn't Fall Asleep",
+        "overview": "The Groovin' Roos concert is tomorrow, and Dewey is too excited to sleep! But if he doesn't calm down, he'll be too tired to enjoy the show.",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 15,
+        "still_path": "/qFdvPS7tV7mVLanALJ56nHvuqep.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477318,
+        "name": "First Glasses",
+        "overview": "Teshi's first trip to the eye doctor is full of new experiences. But asking questions and paying attention during the visit makes him feel less scared.",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 15,
+        "still_path": "/v5tFqwgX7MZIVFMSHZF29WqnKaR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477319,
+        "name": "First Sunburn",
+        "overview": "It's pool party time, and Kiki's ready for some fun in the sun. But when she decides to skip out on the sunscreen, she gets a painful sunburn. Ouch!",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 15,
+        "still_path": "/xnSspm5BGlL53pjC3FpD75rX1jQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477320,
+        "name": "First Snowy Day",
+        "overview": "It's snowing in Roo City, and Dewey wants to play outside with his pals! But will he take the time to put on warm winter clothes to stay safe and cozy?",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 15,
+        "still_path": "/z5fhFgM1vFdL1o4hTPhZ9Fmbhno.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477321,
+        "name": "First Time Trying a New Food",
+        "overview": "Hazzy's unsure about tasting a pickle for the first time. But with Teshi and Luly cheering him on, he might just discover a yummy new snack!",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 15,
+        "still_path": "/83V5LOxUMvhxB8LIY13b6sEw4ns.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477322,
+        "name": "First Time Losing Something Special",
+        "overview": "When Teshi can't find his favorite stuffed animal, he learns to handle the feelings of losing something important to him with the support of his friends.",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 15,
+        "still_path": "/9bzyFOMzMeWnjdM9N54CqaqWbY0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477323,
+        "name": "First Compromise",
+        "overview": "Luly and Kiki are baking cookies for their friends but can't agree on a surprise ingredient. Can they come up with a solution that makes them both happy?",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 15,
+        "still_path": "/xRI8s1A6gnpVWBvs2dKs6MTEt6M.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477324,
+        "name": "First Apology",
+        "overview": "Kiki covers Teshi's puppet, Little T, with bubbles at Hazzy's car wash, which makes Teshi upset. Can Kiki fix things up with an apology?",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 15,
+        "still_path": "/lTcSENe1xB0cIciInTIvkl6pyTQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477325,
+        "name": "First Time Getting a Shot",
+        "overview": "Hazzy's worried about getting his first shot at the doctor. Will sharing his feelings with the other Wonderoos help him feel better?",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 15,
+        "still_path": "/mDeh0al9xDqLHj21jsz57xs0eld.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477326,
+        "name": "First Time I Had to Be Calm",
+        "overview": "Dewey's excited to see dinosaur bones and other exhibits at the museum. But he has to learn how to calm down before visiting a special room about space.",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 14,
+        "still_path": "/eKVy2ekhjwDgvK31gVzbc24UbKd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477327,
+        "name": "First Time Talking About Differences",
+        "overview": "Hazzy's painting a picture of the Wonderoos! When Luly notices that Hazzy missed one of her special features, will she say something — or keep it inside?",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 15,
+        "still_path": "/5LQE4ekbYzJNRnnzs2M8YPvcTqZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477328,
+        "name": "First Long Wait",
+        "overview": "There's a long line for the magic show, and Teshi doesn't want to wait! Will he skip the show or enjoy the time with his pals?",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 15,
+        "still_path": "/nXIWfqS4nEl9bbt0qjaA1lPqcVD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477329,
+        "name": "First Time Getting Lost",
+        "overview": "Hazzy wanders away from Luly to play a game at the carnival, then realizes he's lost. It's always best to stick with a buddy — and now he knows!",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 15,
+        "still_path": "/qa5fc1sD4h33dlio478cHNzrXw2.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477330,
+        "name": "First Time at the Dentist",
+        "overview": "Kiki has her very first dentist visit, then goes home for a fun sleepover with friends. But will she do the right thing and brush her teeth before bed?",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 14,
+        "still_path": "/toI38s97xxru2Pkde2MiIOsQMBM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477331,
+        "name": "First Time I Didn't Want to Tell the Truth",
+        "overview": "As the Wonderoos set up a surprise birthday party for Hazzy, Dewey sneaks a bite of the cake. Will he tell the truth when his friends ask what happened?",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 15,
+        "still_path": "/pcHC6fXznHoZbCoYMEkhcUvr0mS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477332,
+        "name": "First Time Playing On My Own",
+        "overview": "It's raining outside, so Hazzy wants to have some fun indoors! But since the other Wonderoos are busy, he'll have to learn to play on his own.",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 14,
+        "still_path": "/bZ2dmyM5QaPuazPDiFk1SLTWJxM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5477333,
+        "name": "First Time I Had to Put My Screen Away",
+        "overview": "While Teshi is busy with his new tablet, his friends are having a blast at the park: Will he set his screen aside so he can play with them?",
+        "air_date": "2024-07-15",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 14,
+        "still_path": "/9OZmAq63rNphdZeVqnGyYCHCBTc.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 5528620,
+        "name": "First Pet",
+        "overview": "Kiki's excited to get a pet, but furry little Fifi hides from her. When Kiki learns that it's best to be calm and gentle with pets, Fifi's ready to play!",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766179,
+        "name": "First Big Mess",
+        "overview": "While making parade decorations, Luly and Teshi make a big mess. Teshi doesn't want to miss the fun, but should he leave Luly to clean it up alone?",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766180,
+        "name": "First Big Roo Bed",
+        "overview": "Hazzy misses his baby bed until Luly shows him how to make his new bigger bed feel cozy. Now he's happy to have more room to cuddle with lots of stuffies!",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766181,
+        "name": "First Haircut",
+        "overview": "Dewey's long hair gets in the way of playing, and he's afraid to get it trimmed. But asking questions makes him brave — and the haircut doesn't hurt!",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766182,
+        "name": "First Library Book",
+        "overview": "When Kiki sees a pretty picture in a library book, she really wants it! Should she tear it out or take care of the book so others can enjoy it?",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766183,
+        "name": "First Train Ride",
+        "overview": "Luly wants to join the gang for a trip to Poppy Park, but she's never been on a train before. With her friends by her side, it's fun to try new things!",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766184,
+        "name": "First Time Sharing",
+        "overview": "While Teshi's playing with all the blocks, Hazzy asks if he can use some of them, too. Should Teshi share — or should Hazzy go play with something else?",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766185,
+        "name": "First Time Feeling Mad",
+        "overview": "When Kiki drops the cookies she made, her day gets worse! Her pals show her how to make big, mad feelings go away — then share some yummy broken cookies!",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766186,
+        "name": "First Time Feeling Scared",
+        "overview": "Boom! Loud, scary sounds make Hazzy hide in his room. But when his friends help him understand what's making the noise, he isn't afraid anymore!",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766187,
+        "name": "First Time Feeling Jealous",
+        "overview": "On Switcheroo Day, Dewey wears Kiki's glasses and loves them so much that it makes him feel jealous. What can he do to feel better?",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766189,
+        "name": "First Big Goodbye",
+        "overview": "Luly's sad that Kiki's going on a trip because she'll miss her! But Luly's happy when she learns how to keep in touch with Kiki until she comes home.",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766190,
+        "name": "First Time Taking Things Slow",
+        "overview": "Kiki can't wait to build her first toy boat! Her pals follow the instructions, go slow and think it through... but Kiki's boat sinks. What went wrong?",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766191,
+        "name": "First Time Losing a Game",
+        "overview": "After Dewey invents a new game, he loses and gets frustrated. Should he quit because he isn't winning or keep playing just for fun?",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766192,
+        "name": "First Time Learning Personal Space",
+        "overview": "Mind the Roo bubble! Hazzy steps into Teshi's personal space with a hug, but Teshi doesn't like it. Should Hazzy have asked permission first?",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766193,
+        "name": "First Time a Friend Looked Sad",
+        "overview": "Everyone has fun on Silly Hat Day... but Dewey's hat is broken, and he's sad. Should Luly ask him if he's OK or keep playing with her pals?",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766194,
+        "name": "First Time I Kept Trying",
+        "overview": "Teshi has a tough time learning how to ride a pedal boat. If he gives up, he'll miss out on the fun — but if he keeps trying, he might get better at it!",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766195,
+        "name": "The First Time a Pet Died",
+        "overview": "When a friend's pet dies, Kiki struggles with her feelings. But the Wonderoos soon realize that sometimes sadness comes with a mix of happy memories.",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766196,
+        "name": "First New Baby",
+        "overview": "Hazzy is jealous when baby Hudzy gets all the attention. But he discovers taking care of little Roos is very important — especially when they're fussy!",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5766197,
+        "name": "First Big Trip (1) / First Big Trip (2)",
+        "overview": "The Wonderoos are excited — and a little nervous — about their big trip. But sharing new things they've learned helps them relax and have a good time!",
+        "air_date": "2024-11-18",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt13353456:1:1",
         "title": "First Potty Accident",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2024-07-15T00:00:00.000Z",
         "overview": "It's Hazzy's turn to lead the pajama parade, but he needs to go to the potty. What should he do to avoid an accident? Stop — and listen to his body!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/1/w780.jpg",
-        "moviedb_id": 2486704
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5cyQtB7MGl6nCDkT6GJheFR4Pa.jpg",
+        "runtime": 14
       },
       {
         "id": "tt13353456:1:2",
         "title": "First Time Making New Friends",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-07-15T00:00:01.000Z",
         "overview": "Kiki is new to Roo City and wants to meet friends at the playground. She feels shy at first — but soon discovers that saying hello is a great start!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/2/w780.jpg",
-        "moviedb_id": 5477315
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gv4xilJMUSVsP8GMZzD6a75vpxW.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:3",
         "title": "First Morning Routine",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-07-15T00:00:02.000Z",
         "overview": "Luly wants to dance before nature class, but skipping her morning checklist will make her late. She learns that a routine keeps everything on track!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/3/w780.jpg",
-        "moviedb_id": 5477316
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tnfnlzdduVArb88pwbgqDlhpcs7.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:4",
         "title": "First Time I Couldn't Fall Asleep",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2024-07-15T00:00:03.000Z",
         "overview": "The Groovin' Roos concert is tomorrow, and Dewey is too excited to sleep! But if he doesn't calm down, he'll be too tired to enjoy the show.",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/4/w780.jpg",
-        "moviedb_id": 5477317
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qFdvPS7tV7mVLanALJ56nHvuqep.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:5",
         "title": "First Glasses",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2024-07-15T00:00:04.000Z",
         "overview": "Teshi's first trip to the eye doctor is full of new experiences. But asking questions and paying attention during the visit makes him feel less scared.",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/5/w780.jpg",
-        "moviedb_id": 5477318
+        "thumbnail": "https://image.tmdb.org/t/p/w500/v5tFqwgX7MZIVFMSHZF29WqnKaR.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:6",
         "title": "First Sunburn",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2024-07-15T00:00:05.000Z",
         "overview": "It's pool party time, and Kiki's ready for some fun in the sun. But when she decides to skip out on the sunscreen, she gets a painful sunburn. Ouch!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/6/w780.jpg",
-        "moviedb_id": 5477319
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xnSspm5BGlL53pjC3FpD75rX1jQ.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:7",
         "title": "First Snowy Day",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2024-07-15T00:00:06.000Z",
         "overview": "It's snowing in Roo City, and Dewey wants to play outside with his pals! But will he take the time to put on warm winter clothes to stay safe and cozy?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/7/w780.jpg",
-        "moviedb_id": 5477320
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z5fhFgM1vFdL1o4hTPhZ9Fmbhno.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:8",
         "title": "First Time Trying a New Food",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2024-07-15T00:00:07.000Z",
         "overview": "Hazzy's unsure about tasting a pickle for the first time. But with Teshi and Luly cheering him on, he might just discover a yummy new snack!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/8/w780.jpg",
-        "moviedb_id": 5477321
+        "thumbnail": "https://image.tmdb.org/t/p/w500/83V5LOxUMvhxB8LIY13b6sEw4ns.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:9",
         "title": "First Time Losing Something Special",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2024-07-15T00:00:08.000Z",
         "overview": "When Teshi can't find his favorite stuffed animal, he learns to handle the feelings of losing something important to him with the support of his friends.",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/9/w780.jpg",
-        "moviedb_id": 5477322
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9bzyFOMzMeWnjdM9N54CqaqWbY0.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:10",
         "title": "First Compromise",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2024-07-15T00:00:09.000Z",
         "overview": "Luly and Kiki are baking cookies for their friends but can't agree on a surprise ingredient. Can they come up with a solution that makes them both happy?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/10/w780.jpg",
-        "moviedb_id": 5477323
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xRI8s1A6gnpVWBvs2dKs6MTEt6M.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:11",
         "title": "First Apology",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2024-07-15T00:00:10.000Z",
         "overview": "Kiki covers Teshi's puppet, Little T, with bubbles at Hazzy's car wash, which makes Teshi upset. Can Kiki fix things up with an apology?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/11/w780.jpg",
-        "moviedb_id": 5477324
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lTcSENe1xB0cIciInTIvkl6pyTQ.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:12",
         "title": "First Time Getting a Shot",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2024-07-15T00:00:11.000Z",
         "overview": "Hazzy's worried about getting his first shot at the doctor. Will sharing his feelings with the other Wonderoos help him feel better?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/12/w780.jpg",
-        "moviedb_id": 5477325
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mDeh0al9xDqLHj21jsz57xs0eld.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:13",
         "title": "First Time I Had to Be Calm",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2024-07-15T00:00:12.000Z",
         "overview": "Dewey's excited to see dinosaur bones and other exhibits at the museum. But he has to learn how to calm down before visiting a special room about space.",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/13/w780.jpg",
-        "moviedb_id": 5477326
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eKVy2ekhjwDgvK31gVzbc24UbKd.jpg",
+        "runtime": 14
       },
       {
         "id": "tt13353456:1:14",
         "title": "First Time Talking About Differences",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2024-07-15T00:00:13.000Z",
         "overview": "Hazzy's painting a picture of the Wonderoos! When Luly notices that Hazzy missed one of her special features, will she say something — or keep it inside?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/14/w780.jpg",
-        "moviedb_id": 5477327
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5LQE4ekbYzJNRnnzs2M8YPvcTqZ.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:15",
         "title": "First Long Wait",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2024-07-15T00:00:14.000Z",
         "overview": "There's a long line for the magic show, and Teshi doesn't want to wait! Will he skip the show or enjoy the time with his pals?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/15/w780.jpg",
-        "moviedb_id": 5477328
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nXIWfqS4nEl9bbt0qjaA1lPqcVD.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:16",
         "title": "First Time Getting Lost",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2024-07-15T00:00:15.000Z",
         "overview": "Hazzy wanders away from Luly to play a game at the carnival, then realizes he's lost. It's always best to stick with a buddy — and now he knows!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/16/w780.jpg",
-        "moviedb_id": 5477329
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qa5fc1sD4h33dlio478cHNzrXw2.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:17",
         "title": "First Time at the Dentist",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2024-07-15T00:00:16.000Z",
         "overview": "Kiki has her very first dentist visit, then goes home for a fun sleepover with friends. But will she do the right thing and brush her teeth before bed?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/17/w780.jpg",
-        "moviedb_id": 5477330
+        "thumbnail": "https://image.tmdb.org/t/p/w500/toI38s97xxru2Pkde2MiIOsQMBM.jpg",
+        "runtime": 14
       },
       {
         "id": "tt13353456:1:18",
         "title": "First Time I Didn't Want to Tell the Truth",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2024-07-15T00:00:17.000Z",
         "overview": "As the Wonderoos set up a surprise birthday party for Hazzy, Dewey sneaks a bite of the cake. Will he tell the truth when his friends ask what happened?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/18/w780.jpg",
-        "moviedb_id": 5477331
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pcHC6fXznHoZbCoYMEkhcUvr0mS.jpg",
+        "runtime": 15
       },
       {
         "id": "tt13353456:1:19",
         "title": "First Time Playing On My Own",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2024-07-15T00:00:18.000Z",
         "overview": "It's raining outside, so Hazzy wants to have some fun indoors! But since the other Wonderoos are busy, he'll have to learn to play on his own.",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/19/w780.jpg",
-        "moviedb_id": 5477332
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bZ2dmyM5QaPuazPDiFk1SLTWJxM.jpg",
+        "runtime": 14
       },
       {
         "id": "tt13353456:1:20",
         "title": "First Time I Had to Put My Screen Away",
+        "released": "2024-07-15",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2024-07-15T00:00:19.000Z",
         "overview": "While Teshi is busy with his new tablet, his friends are having a blast at the park: Will he set his screen aside so he can play with them?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/1/20/w780.jpg",
-        "moviedb_id": 5477333
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9OZmAq63rNphdZeVqnGyYCHCBTc.jpg",
+        "runtime": 14
       },
       {
         "id": "tt13353456:2:1",
         "title": "First Pet",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-11-18T00:00:00.000Z",
-        "overview": "Kiki's excited to get a pet, but furry little Fifi hides from her. When Kiki learns that it's best to be calm and gentle with pets, Fifi's ready to play!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/1/w780.jpg",
-        "moviedb_id": 5528620
+        "overview": "Kiki's excited to get a pet, but furry little Fifi hides from her. When Kiki learns that it's best to be calm and gentle with pets, Fifi's ready to play!"
       },
       {
         "id": "tt13353456:2:2",
         "title": "First Big Mess",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2024-11-18T00:00:01.000Z",
-        "overview": "While making parade decorations, Luly and Teshi make a big mess. Teshi doesn't want to miss the fun, but should he leave Luly to clean it up alone?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/2/w780.jpg",
-        "moviedb_id": 5766179
+        "overview": "While making parade decorations, Luly and Teshi make a big mess. Teshi doesn't want to miss the fun, but should he leave Luly to clean it up alone?"
       },
       {
         "id": "tt13353456:2:3",
         "title": "First Big Roo Bed",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2024-11-18T00:00:02.000Z",
-        "overview": "Hazzy misses his baby bed until Luly shows him how to make his new bigger bed feel cozy. Now he's happy to have more room to cuddle with lots of stuffies!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/3/w780.jpg",
-        "moviedb_id": 5766180
+        "overview": "Hazzy misses his baby bed until Luly shows him how to make his new bigger bed feel cozy. Now he's happy to have more room to cuddle with lots of stuffies!"
       },
       {
         "id": "tt13353456:2:4",
         "title": "First Haircut",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2024-11-18T00:00:03.000Z",
-        "overview": "Dewey's long hair gets in the way of playing, and he's afraid to get it trimmed. But asking questions makes him brave — and the haircut doesn't hurt!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/4/w780.jpg",
-        "moviedb_id": 5766181
+        "overview": "Dewey's long hair gets in the way of playing, and he's afraid to get it trimmed. But asking questions makes him brave — and the haircut doesn't hurt!"
       },
       {
         "id": "tt13353456:2:5",
         "title": "First Library Book",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2024-11-18T00:00:04.000Z",
-        "overview": "When Kiki sees a pretty picture in a library book, she really wants it! Should she tear it out or take care of the book so others can enjoy it?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/5/w780.jpg",
-        "moviedb_id": 5766182
+        "overview": "When Kiki sees a pretty picture in a library book, she really wants it! Should she tear it out or take care of the book so others can enjoy it?"
       },
       {
         "id": "tt13353456:2:6",
         "title": "First Train Ride",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2024-11-18T00:00:05.000Z",
-        "overview": "Luly wants to join the gang for a trip to Poppy Park, but she's never been on a train before. With her friends by her side, it's fun to try new things!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/6/w780.jpg",
-        "moviedb_id": 5766183
+        "overview": "Luly wants to join the gang for a trip to Poppy Park, but she's never been on a train before. With her friends by her side, it's fun to try new things!"
       },
       {
         "id": "tt13353456:2:7",
         "title": "First Time Sharing",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2024-11-18T00:00:06.000Z",
-        "overview": "While Teshi's playing with all the blocks, Hazzy asks if he can use some of them, too. Should Teshi share — or should Hazzy go play with something else?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/7/w780.jpg",
-        "moviedb_id": 5766184
+        "overview": "While Teshi's playing with all the blocks, Hazzy asks if he can use some of them, too. Should Teshi share — or should Hazzy go play with something else?"
       },
       {
         "id": "tt13353456:2:8",
         "title": "First Time Feeling Mad",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2024-11-18T00:00:07.000Z",
-        "overview": "When Kiki drops the cookies she made, her day gets worse! Her pals show her how to make big, mad feelings go away — then share some yummy broken cookies!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/8/w780.jpg",
-        "moviedb_id": 5766185
+        "overview": "When Kiki drops the cookies she made, her day gets worse! Her pals show her how to make big, mad feelings go away — then share some yummy broken cookies!"
       },
       {
         "id": "tt13353456:2:9",
         "title": "First Time Feeling Scared",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2024-11-18T00:00:08.000Z",
-        "overview": "Boom! Loud, scary sounds make Hazzy hide in his room. But when his friends help him understand what's making the noise, he isn't afraid anymore!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/9/w780.jpg",
-        "moviedb_id": 5766186
+        "overview": "Boom! Loud, scary sounds make Hazzy hide in his room. But when his friends help him understand what's making the noise, he isn't afraid anymore!"
       },
       {
         "id": "tt13353456:2:10",
         "title": "First Time Feeling Jealous",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2024-11-18T00:00:09.000Z",
-        "overview": "On Switcheroo Day, Dewey wears Kiki's glasses and loves them so much that it makes him feel jealous. What can he do to feel better?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/10/w780.jpg",
-        "moviedb_id": 5766187
+        "overview": "On Switcheroo Day, Dewey wears Kiki's glasses and loves them so much that it makes him feel jealous. What can he do to feel better?"
       },
       {
         "id": "tt13353456:2:11",
         "title": "First Big Goodbye",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2024-11-18T00:00:10.000Z",
-        "overview": "Luly's sad that Kiki's going on a trip because she'll miss her! But Luly's happy when she learns how to keep in touch with Kiki until she comes home.",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/11/w780.jpg",
-        "moviedb_id": 5766189
+        "overview": "Luly's sad that Kiki's going on a trip because she'll miss her! But Luly's happy when she learns how to keep in touch with Kiki until she comes home."
       },
       {
         "id": "tt13353456:2:12",
         "title": "First Time Taking Things Slow",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2024-11-18T00:00:11.000Z",
-        "overview": "Kiki can't wait to build her first toy boat! Her pals follow the instructions, go slow and think it through... but Kiki's boat sinks. What went wrong?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/12/w780.jpg",
-        "moviedb_id": 5766190
+        "overview": "Kiki can't wait to build her first toy boat! Her pals follow the instructions, go slow and think it through... but Kiki's boat sinks. What went wrong?"
       },
       {
         "id": "tt13353456:2:13",
         "title": "First Time Losing a Game",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2024-11-18T00:00:12.000Z",
-        "overview": "After Dewey invents a new game, he loses and gets frustrated. Should he quit because he isn't winning or keep playing just for fun?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/13/w780.jpg",
-        "moviedb_id": 5766191
+        "overview": "After Dewey invents a new game, he loses and gets frustrated. Should he quit because he isn't winning or keep playing just for fun?"
       },
       {
         "id": "tt13353456:2:14",
         "title": "First Time Learning Personal Space",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2024-11-18T00:00:13.000Z",
-        "overview": "Mind the Roo bubble! Hazzy steps into Teshi's personal space with a hug, but Teshi doesn't like it. Should Hazzy have asked permission first?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/14/w780.jpg",
-        "moviedb_id": 5766192
+        "overview": "Mind the Roo bubble! Hazzy steps into Teshi's personal space with a hug, but Teshi doesn't like it. Should Hazzy have asked permission first?"
       },
       {
         "id": "tt13353456:2:15",
         "title": "First Time a Friend Looked Sad",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2024-11-18T00:00:14.000Z",
-        "overview": "Everyone has fun on Silly Hat Day... but Dewey's hat is broken, and he's sad. Should Luly ask him if he's OK or keep playing with her pals?",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/15/w780.jpg",
-        "moviedb_id": 5766193
+        "overview": "Everyone has fun on Silly Hat Day... but Dewey's hat is broken, and he's sad. Should Luly ask him if he's OK or keep playing with her pals?"
       },
       {
         "id": "tt13353456:2:16",
         "title": "First Time I Kept Trying",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2024-11-18T00:00:15.000Z",
-        "overview": "Teshi has a tough time learning how to ride a pedal boat. If he gives up, he'll miss out on the fun — but if he keeps trying, he might get better at it!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/16/w780.jpg",
-        "moviedb_id": 5766194
+        "overview": "Teshi has a tough time learning how to ride a pedal boat. If he gives up, he'll miss out on the fun — but if he keeps trying, he might get better at it!"
       },
       {
         "id": "tt13353456:2:17",
         "title": "The First Time a Pet Died",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2024-11-18T00:00:16.000Z",
-        "overview": "When a friend's pet dies, Kiki struggles with her feelings. But the Wonderoos soon realize that sometimes sadness comes with a mix of happy memories.",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/17/w780.jpg",
-        "moviedb_id": 5766195
+        "overview": "When a friend's pet dies, Kiki struggles with her feelings. But the Wonderoos soon realize that sometimes sadness comes with a mix of happy memories."
       },
       {
         "id": "tt13353456:2:18",
         "title": "First New Baby",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2024-11-18T00:00:17.000Z",
-        "overview": "Hazzy is jealous when baby Hudzy gets all the attention. But he discovers taking care of little Roos is very important — especially when they're fussy!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/18/w780.jpg",
-        "moviedb_id": 5766196
+        "overview": "Hazzy is jealous when baby Hudzy gets all the attention. But he discovers taking care of little Roos is very important — especially when they're fussy!"
       },
       {
         "id": "tt13353456:2:19",
         "title": "First Big Trip (1) / First Big Trip (2)",
+        "released": "2024-11-18",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2024-11-18T00:00:18.000Z",
-        "overview": "The Wonderoos are excited — and a little nervous — about their big trip. But sharing new things they've learned helps them relax and have a good time!",
-        "thumbnail": "https://episodes.metahub.space/tt13353456/2/19/w780.jpg",
-        "moviedb_id": 5766197
+        "overview": "The Wonderoos are excited — and a little nervous — about their big trip. But sharing new things they've learned helps them relax and have a good time!"
       }
     ]
   }

@@ -16,61 +16,131 @@
     "imdb": "tt28223778",
     "tmdb_id": "231348",
     "tvdb_id": "442801",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Series 1",
+        "overview": "Five daring young explorers encounter treacherous, action-packed adventures, remarkable mysteries, unparalleled danger and astounding secrets that bring them closer together as friends.",
+        "air_date": "2023-12-09",
+        "episode_count": 3,
+        "poster_path": "/eRr6Auiwz8burXwcvR3eyChKlab.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "Enid Blyton's iconic children's novels are vividly re-imagined by Nicolas Winding Refn in a series packed with epic adventures. George, Julian, Dick, Anne and Timmy are young and fearless. Together the intrepid gang unlock remarkable mysteries, face down eccentric foes and unearth extraordinary treasures.",
+        "air_date": "2024-12-23",
+        "episode_count": 2,
+        "poster_path": "/1fC7OKPTjYJthKY7DyNKTXrQsxr.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 4603127,
+        "name": "The Curse of Kirrin Island",
+        "overview": "George Barnard's life is turned upside down when she and her cousins embark on a treasure hunt. Soon, they find themselves battling a merciless enemy who wants to change the world.",
+        "air_date": "2023-12-09",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 90,
+        "still_path": "/mY64K4cyikrCQ79tpKbEMLZNwpJ.jpg",
+        "vote_average": 5
+      },
+      {
+        "id": 4603171,
+        "name": "Peril on the Night Train",
+        "overview": "When Uncle Quentin's life's work is stolen from Kirrin Cottage, the Famous Five take the night train to Scotland and are drawn into a deadly game of espionage, theft and deceit.",
+        "air_date": "2024-03-29",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 87,
+        "still_path": "/yMOIQrxQ6uUlvWy3SMsPgK5NP72.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 4603172,
+        "name": "The Eye of the Sunrise",
+        "overview": "As the summer comes to an end, George sets in motion a final adventure to protect a circus magician from an unscrupulous doctor who wishes to make use of his powers in the clinic.",
+        "air_date": "2024-05-26",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 88,
+        "still_path": "/9GGicZHvGMfMzapTp0kyV8BPERA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6445398,
+        "name": "Mystery at the Prospect Hotel",
+        "overview": "The Five are reunited by mysterious letters sent by an old friend at the spooky Prospect Hotel. Their mission? To solve a murder. The twist? It hasn’t happened yet.",
+        "air_date": "2024-12-23",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 83,
+        "still_path": "/zM3k8dugG4ac4jN87eRkM3gL1pW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 6728680,
+        "name": "Big Trouble on Billycock Hill",
+        "overview": "When a Spitfire crashes near Kirrin Cottage, the Five must work together to save the injured pilot and find out the truth of what happened to him, before his enemies strike again.",
+        "air_date": "2025-12-07",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 81,
+        "still_path": "/rrD2zrXB2vzO47xj6BE81xGTdnM.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt28223778:1:1",
         "title": "The Curse of Kirrin Island",
+        "released": "2023-12-09",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2023-12-09T00:00:00.000Z",
         "overview": "George Barnard's life is turned upside down when she and her cousins embark on a treasure hunt. Soon, they find themselves battling a merciless enemy who wants to change the world.",
-        "thumbnail": "https://episodes.metahub.space/tt28223778/1/1/w780.jpg",
-        "moviedb_id": 4603127
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mY64K4cyikrCQ79tpKbEMLZNwpJ.jpg",
+        "runtime": 90
       },
       {
         "id": "tt28223778:1:2",
         "title": "Peril on the Night Train",
+        "released": "2024-03-29",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2024-03-29T00:00:00.000Z",
         "overview": "When Uncle Quentin's life's work is stolen from Kirrin Cottage, the Famous Five take the night train to Scotland and are drawn into a deadly game of espionage, theft and deceit.",
-        "thumbnail": "https://episodes.metahub.space/tt28223778/1/2/w780.jpg",
-        "moviedb_id": 4603171
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yMOIQrxQ6uUlvWy3SMsPgK5NP72.jpg",
+        "runtime": 87
       },
       {
         "id": "tt28223778:1:3",
         "title": "The Eye of the Sunrise",
+        "released": "2024-05-26",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2024-05-26T00:00:00.000Z",
         "overview": "As the summer comes to an end, George sets in motion a final adventure to protect a circus magician from an unscrupulous doctor who wishes to make use of his powers in the clinic.",
-        "thumbnail": "https://episodes.metahub.space/tt28223778/1/3/w780.jpg",
-        "moviedb_id": 4603172
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9GGicZHvGMfMzapTp0kyV8BPERA.jpg",
+        "runtime": 88
       },
       {
         "id": "tt28223778:2:1",
         "title": "Mystery at the Prospect Hotel",
+        "released": "2024-12-23",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2024-12-23T00:00:00.000Z",
         "overview": "The Five are reunited by mysterious letters sent by an old friend at the spooky Prospect Hotel. Their mission? To solve a murder. The twist? It hasn’t happened yet.",
-        "thumbnail": "https://episodes.metahub.space/tt28223778/2/1/w780.jpg",
-        "moviedb_id": 6445398
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zM3k8dugG4ac4jN87eRkM3gL1pW.jpg",
+        "runtime": 83
       },
       {
         "id": "tt28223778:2:2",
         "title": "Big Trouble on Billycock Hill",
+        "released": "2025-12-07",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2025-12-07T00:00:00.000Z",
         "overview": "When a Spitfire crashes near Kirrin Cottage, the Five must work together to save the injured pilot and find out the truth of what happened to him, before his enemies strike again.",
-        "thumbnail": "https://episodes.metahub.space/tt28223778/2/2/w780.jpg",
-        "moviedb_id": 6728680
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rrD2zrXB2vzO47xj6BE81xGTdnM.jpg",
+        "runtime": 81
       }
     ]
   }

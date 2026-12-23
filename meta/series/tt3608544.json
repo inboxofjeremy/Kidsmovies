@@ -18,446 +18,866 @@
     "imdb": "tt3608544",
     "tmdb_id": "94897",
     "tvdb_id": "256583",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2012-02-13",
+        "episode_count": 20,
+        "poster_path": null
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2012-07-02",
+        "episode_count": 20,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 1966372,
+        "name": "Emperor Penguins",
+        "overview": "Andy takes Kip on a wild adventure to see emperor penguins in Antarctica. He huddles up in a group of penguins to try and stay warm and even finds a cosy spot under one of the daddies, which ends up being a little bit too comfy.",
+        "air_date": "2012-02-13",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": "/kdMbfvsPMhJX7olwZx8xDPA9oaF.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 1966493,
+        "name": "Elephants",
+        "overview": "Andy takes Kip on a wild adventure to see elephants in Kenya. He watches as they cover themselves in dust to stay protected from the sun and manages to get himself really dirty. Andy takes a bath with elephants to get all cleaned up.",
+        "air_date": "2012-02-14",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 14,
+        "still_path": "/fCJrKSWktWqImbyAuHEci1kfLy6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315687,
+        "name": "Black Bears",
+        "overview": "Andy takes Kip on a wild adventure to see black bears in North America. Andy follows a buzzy bee that leads him to the black bears, who are eating delicious honey and climbing trees with their cubs.",
+        "air_date": "2012-02-15",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 14,
+        "still_path": "/8W1iQQy1XUD9X6xtNnl25r78O0d.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315688,
+        "name": "Meerkats",
+        "overview": "Andy takes Kip on a wild adventure to see meerkats in South Africa. Andy finds the meerkats are as sleepy as he is. He has his picture taken with them and then sets off find some insects so the babies can eat some breakfast.",
+        "air_date": "2012-02-16",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 14,
+        "still_path": "/eJMxXQnbdB3vhGeSu3ZHVMXKdvf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315689,
+        "name": "Grasscutter Ants",
+        "overview": "Andy takes Kip on a wild adventure to see grasscutter ants in Argentina. Andy marches along with millions of ants and climbs high up the grass to get a better view. He even goes into their nest to see how they make food.",
+        "air_date": "2012-02-17",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 14,
+        "still_path": "/c4ys3Ududcfs8D1HdGOEX523MQO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315690,
+        "name": "Mountain Gorillas",
+        "overview": "Andy takes Kip on a wild adventure to see mountain gorillas in Uganda. Andy watches the funny gorillas wrestle and swing from the branches. Then he climbs high up in the trees to see them build nests from delicious leaves.",
+        "air_date": "2012-02-20",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 14,
+        "still_path": "/vy6jbNqpDGZCfwpDvnTMgj4EnWf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315691,
+        "name": "Chinstrap Penguins",
+        "overview": "Andy takes Kip on a wild adventure to see chinstrap penguins in the Antarctic. Andy dives through the icy water so he can join the penguins on a fishing trip. Then he follows them up the steep cliffs to see the penguins deliver fish to their hungry chicks.",
+        "air_date": "2012-02-21",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 14,
+        "still_path": "/8m2UBvBBWqDHsiJIfebcfhey9Bb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315692,
+        "name": "Flamingos",
+        "overview": "Andy takes Kip to see flamingos in Kenya. He dances with a million pink flamingos and surfs across the mud to visit chicks in their nest.",
+        "air_date": "2012-02-22",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 14,
+        "still_path": "/pIzrt2XbuWPXyVwjaaBrW9z046y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315693,
+        "name": "Capuchin Monkey",
+        "overview": "Andy takes Kip on a wild adventure to see capuchin monkeys in Brazil. He watches the clever monkeys use rocks to crack open scrumptious nuts. Andy has a go but ends up using Kip's latest invention to split open the nut.",
+        "air_date": "2012-02-23",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 14,
+        "still_path": "/zgK5zRWmk5RCcJSFE5G6IqIzt01.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315694,
+        "name": "Sengi",
+        "overview": "Andy takes Kip on a wild adventure to see sengis in East Africa. The super-fast sengi chases after insects at top speed, so Andy decides to race it using Kip's Really Rapid Rocket Boots.",
+        "air_date": "2012-02-24",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 14,
+        "still_path": "/uW3BfVBLYNODmUy4XuwATE5cb6j.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315695,
+        "name": "Grizzly Bears",
+        "overview": "Andy and Kip embark on a wild adventure to see grizzly bears in Alaska. To get close to the bears, Andy shrinks to the size of a salmon and swims with them upstream where the bears are waiting. Andy tries a spot of fishing, just like the bears, but finds it much harder than he had expected!",
+        "air_date": "2012-03-12",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 14,
+        "still_path": "/yNhfKUiF8iNG9rjQ6y51ZIGe1VS.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315696,
+        "name": "Fruit Bats",
+        "overview": "Andy and Kip embark on a wild adventure to see fruit bats in Africa. With the help of Kip's latest invention, the big dipper upside-down flipper, Andy experiences life as a bat and goes on a truly magical flight in the Kipmobile.",
+        "air_date": "2012-03-13",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 14,
+        "still_path": "/v44wPqTQWO319p9OV3JY6PXJgx9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315697,
+        "name": "Caiman",
+        "overview": "Andy and Kip embark on a wild adventure to see caimans in South America. Andy discovers an underground nest of eggs just as they are beginning to hatch. He witnesses first-hand just how careful the mother caiman is at looking after her newborns as she carries them gently down to the river in her mouth.",
+        "air_date": "2012-03-14",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 14,
+        "still_path": "/pMg6MNcc9luq672YRtd7IcElZq9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315698,
+        "name": "Australian Adventure",
+        "overview": "Andy and Kip embark on another wild adventure. Their mission is to get up close and take photos of some of the weird and wonderful animals that live in Australia. Together they meet a platypus, an echidna, and Andy even gets to dance in the desert with a thorny devil, which is how Andy earns his nickname of Sandy Andy.",
+        "air_date": "2012-03-15",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 14,
+        "still_path": "/uxtYUeegF2c6miNC4MFP5q1OmKW.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315699,
+        "name": "Monarch Butterflies",
+        "overview": "Andy and Kip embark on another wild adventure to see monarch butterflies in Mexico. Together they witness millions of sleeping butterflies hibernating for the winter. The sun comes out and Andy watches them wake up and take to the skies. Not wishing to miss out, Andy uses Kip's latest invention, the gloriously groovy gliding gadget, and joins them for a flutter in the air!",
+        "air_date": "2012-03-16",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 14,
+        "still_path": "/ixUzhwSzn2UTAcDio35VW9xPY8V.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315700,
+        "name": "Macaques",
+        "overview": "Andy and Kip embark on another wild adventure to see Japanese macaques in the snowy mountains of Japan. Andy finds the macaques bathing in steaming hot springs and joins them for a nice warm dip. Soaking in the steaming water, he watches the monkeys groom each other and find food underwater using only their feet. Naturally, Andy tries his hand at both.",
+        "air_date": "2012-03-19",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 14,
+        "still_path": "/nt02RrROx1gwfUyMpRi5X5I9bk9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315701,
+        "name": "Ostriches",
+        "overview": "Andy and Kip embark on another wild adventure to see ostriches in Namibia. Andy gets to see inside an ostrich egg with the help of Kip's latest invention, the extra-extraordinary X-ray sunglasses. He gets to see a baby chick hatch and joins the newborns as they learn to walk. When a lion turns up, Andy makes his escape on the back of a speedy adult ostrich.",
+        "air_date": "2012-03-20",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 14,
+        "still_path": "/8KmvJhx8W1usVQCAwcXvrEWqSRf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315702,
+        "name": "Strawberry Dart Frogs",
+        "overview": "Andy and Kip embark on another wild adventure to see strawberry poison dart frogs in Central America. With the help of Kip's latest invention, the clever cat climbing rope, Andy follows a mother frog carrying her baby tadpole up a tree. Once up there, he shrinks to the size of a tadpole and goes swimming with the youngster in a miniature tree-top pond.",
+        "air_date": "2012-03-21",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 14,
+        "still_path": "/8OXXbTLdeUJo4tS9lCEONufqDqP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315703,
+        "name": "White Bark Pine Tree",
+        "overview": "Andy and Kip embark on another wild adventure to North America in search of the animals that live among Whitebark pine trees. After seeing a squirrel and catching a glimpse of a bear, Andy flies with a bird called the Clark's nutcracker, watching as it picks a pine nut and then busily buries it in readiness for the winter. Amazingly, the Clark's nutcracker can bury thousands of pine nuts in this way and remember where they all are.",
+        "air_date": "2012-03-22",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 14,
+        "still_path": "/sEF7VeVb3NYZatM5aNoZM4hQeng.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315704,
+        "name": "New Zealand Penguins",
+        "overview": "Andy and Kip embark on another wild adventure to New Zealand in search of crested penguins. Andy shrinks to the size of a penguin and follows them on their daily trek from the forest and down a cliff to the ocean where some chicks are going fishing for the first time. Unlike the penguins, Andy is struggling to climb down the cliff until he remembers to use Kip's latest invention, the completely cool kitty kite, which helps him fly down to the shore in order to witness this amazing spectacle.",
+        "air_date": "2012-03-23",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 14,
+        "still_path": "/mqyYZnkJ2IgztLuwMSwQ7CzX0SD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315713,
+        "name": "Orangutans",
+        "overview": "Andy and Kip embark on another wild adventure to the rainy jungles of Borneo, to watch orangutans making umbrellas out of leaves. Along the way, Andy tries his hand at swinging on a vine, just like the orangutans, but he discovers it's not as easy as it looks and ends up falling into a river. Luckily, a passing orangutan in a canoe comes to the rescue.",
+        "air_date": "2012-07-02",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 14,
+        "still_path": "/noTHy6bXIuStcR8XK1BbCNEqvsA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315715,
+        "name": "Giant Tortoises",
+        "overview": "Andy and Kip head to the Galapagos Islands in South America for a wild adventure in search of giant tortoises. These reptiles can live up to 150 years old, weighing as much as four Andys put together. Along the way, Andy discovers the tortoises have a special relationship with a tiny bird called a Galapagos finch, which keeps the tortoises' skin clean and bug free.",
+        "air_date": "2012-07-03",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 14,
+        "still_path": "/roNnMFQ8I99LqEID1SNDNTHBw72.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315716,
+        "name": "Marsupials",
+        "overview": "Andy and Kip embark on another wild adventure, in search of animals that live in Australia. Using his rocket pack, Andy flies up to the top of a eucalyptus tree to meet some koalas carrying their young and eating leaves. Then he finds some of Australia's infamous hoppers and has a bouncy adventure of his own when he climbs into the pouch of a kangaroo.",
+        "air_date": "2012-07-04",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 14,
+        "still_path": "/7KZ2JajecAty5paZPYdLVrtCQJp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315717,
+        "name": "Tigers",
+        "overview": "Andy and Kip travel to India on a mission to get up close to tigers. Andy ends up playing hide-and-seek with some cubs, but their characteristic orange and black stripy coats keep them well hidden in the long grass. When it's Andy's turn to hide, they easily find him up a tree. So he decides to have a game of football with them instead.",
+        "air_date": "2012-07-05",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 14,
+        "still_path": "/1Qkp1Jxda8N8hKvJueq3KWdbwRx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315718,
+        "name": "Otters",
+        "overview": "Andy and Kip embark on another wild adventure to see otters in Yellowstone National Park. With the help of Kip's super-speedy snow shoes, Andy is able to walk with ease on the snowy ground and eventually finds a family of otters fishing in a frozen lake. A nearby coyote smells the fish they have caught and Andy watches in amazement as the coyote digs down into the snow to steal it.",
+        "air_date": "2012-07-06",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 14,
+        "still_path": "/h6m3UYD4uPAoxHwE9acjI8ZNrex.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315719,
+        "name": "Chimpanzees",
+        "overview": "Andy and Kip head to the jungles of Africa in search of chimpanzees. Andy finds a family of chimps and discovers that they use tools to help them to eat. One baby chimp shows Andy that by using a stick, it is able to fish for termites in an underground nest. With the help of Kip's fast and fabulous finding device, Andy tries his hand at termite fishing.",
+        "air_date": "2012-07-09",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 14,
+        "still_path": "/umdtXzlCx4Zu8D1KrROyojPlklo.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315720,
+        "name": "Mandarin Ducks",
+        "overview": "Andy and Kip embark on another wild adventure to see mandarin ducks in Russia. These ducks nest high up in trees to stay safe from predators and when they hatch, the chicks have to jump to the ground. Andy notices one chick is too scared to jump and so, using Kip's super special self-blowing balloon, flies to its aid. The chick lands safely, but the balloon has a mind of its own and Andy flies up, up and away.",
+        "air_date": "2012-07-10",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 14,
+        "still_path": "/7XJAYsIqbvQx5byToe9RxqtYPB6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315721,
+        "name": "Chacma Baboons",
+        "overview": "Andy and Kip travel to South Africa on a mission to track down some chacma baboons. These monkeys live by the sea and have learned to eat all sorts of shellfish found on the shore. They are particularly fond of mussels, just like Andy, and so with the help of Kip's perfectly portable pressure cooker Andy cooks up a seafood treat and enjoys a picnic beside the sea with some baboons.",
+        "air_date": "2012-07-11",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 14,
+        "still_path": "/gfVh12ZL3aBUHnEDVXYR5xDWcbi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315722,
+        "name": "Chameleons",
+        "overview": "Andy and Kip visit Tanzania in Africa in search of the Jackson's chameleon. Chameleons are experts in camouflage and in order to find them, Andy has to put on a special camouflage costume of his own that Kip has made for him. The costume helps him to get really close to a chameleon and Andy watches in amazement as it catches a insect with a super-long sticky tongue.",
+        "air_date": "2012-07-12",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 14,
+        "still_path": "/d2SGp2cUL2gUu2cgD2HmO38Df0O.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315723,
+        "name": "Polar Bears",
+        "overview": "Andy and Kip embark on a wild adventure to the frozen arctic in search of polar bears. Andy finds a family of polar bears emerging from their snowy den and watches as they make their way down a slippery snowy slope for the first time to go in search of a meal. Andy hasn't got the big paws for walking on snow like the polar bears and begins to slide down and down the hill. Luckily Kip's on hand to rescue him as always.",
+        "air_date": "2012-07-13",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 14,
+        "still_path": "/qg8ZaGplVA1dDWnG1VPb5ZEqO7S.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315724,
+        "name": "Lemurs",
+        "overview": "Andy and Kip embark on a wild adventure to the island of Madagascar in search of lemurs; with the help of Kip's invention, the brilliant bouncy helpful hopper, Andy gets to hop along with the animals.",
+        "air_date": "2012-08-06",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 14,
+        "still_path": "/mjTo3BTibXGkWBUDux4rh1QkPy6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315725,
+        "name": "Gannets",
+        "overview": "Andy and Kip head to South Africa for a wild adventure in search of gannets, birds that can dive into water from a great height at incredible speeds in search of a fish.",
+        "air_date": "2012-08-07",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 14,
+        "still_path": "/hpymPymjwJ1C0zfPnuj6l8CTLVe.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315726,
+        "name": "Okavango Safari",
+        "overview": "In Africa, Kip and Andy swim alongside hippos, baboons and elephants at the Okavango Delta where animals come to drink.",
+        "air_date": "2012-08-08",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 14,
+        "still_path": "/7x7Ps3kRXx8oHpDvAsA4UtZRYIK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315727,
+        "name": "Bowerbirds",
+        "overview": "Andy and Kip go on a wild adventure to the second-largest island in the world, New Guinea; the island is home to the bowerbird, a bird which decorates its nest with bright flowers and colorful objects to attract a mate.",
+        "air_date": "2012-08-09",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 14,
+        "still_path": "/AtpFgZJTGBToIVidsQzHTw69cj6.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315728,
+        "name": "Bull Frogs",
+        "overview": "Andy and Kip are off to see giant bullfrogs in Southern Africa; these frogs live underground, only emerging when it starts to rain.",
+        "air_date": "2012-08-10",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 14,
+        "still_path": "/pN9MhDzArHvFFLAANdtvzOTMwuU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315729,
+        "name": "Prairie Dogs",
+        "overview": "Andy and Kip embark on a wild adventure to the grassy plains of North America in search of prairie dogs; these animals live in underground burrows and make different sounds to warn each other of any approaching predators.",
+        "air_date": "2012-08-13",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 14,
+        "still_path": "/kZ3QqpXKwJIhVdC07FGooEZ1uXq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315730,
+        "name": "Marine Iguanas",
+        "overview": "Andy and Kip head to the Galapagos Islands in the Pacific Ocean for a wild adventure in search of marine iguanas; these lizards eat seaweed that grows on rocks on the sea bed.",
+        "air_date": "2012-08-14",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 14,
+        "still_path": "/pMtJya54IASjBczMHohq2Pty9l.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315731,
+        "name": "Hippos",
+        "overview": "Andy and Kip embark on another wild adventure, this time to Africa in search of hippos.",
+        "air_date": "2012-08-15",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 14,
+        "still_path": "/scoHTthOg6IR5BNZX2S73xNt5TD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315732,
+        "name": "Beavers",
+        "overview": "Andy gets a chance to take an up-close look at a beaver dam this time around.",
+        "air_date": "2012-08-16",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 14,
+        "still_path": "/5Zvjb0zkMb6ZT2leyqS7o94gxMm.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3315733,
+        "name": "Cheetahs",
+        "overview": "Andy and Kip embark on another wild adventure, this time to Africa in search of the fastest land mammal in the world - the cheetah.",
+        "air_date": "2012-08-17",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 14,
+        "still_path": "/mcQeDAqAYvFgh3WjwIv3eP0HjAX.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt3608544:1:1",
         "title": "Emperor Penguins",
+        "released": "2012-02-13",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2012-02-13T00:00:00.000Z",
         "overview": "Andy takes Kip on a wild adventure to see emperor penguins in Antarctica. He huddles up in a group of penguins to try and stay warm and even finds a cosy spot under one of the daddies, which ends up being a little bit too comfy.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/1/w780.jpg",
-        "moviedb_id": 1966372
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kdMbfvsPMhJX7olwZx8xDPA9oaF.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:2",
         "title": "Elephants",
+        "released": "2012-02-14",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2012-02-14T00:00:00.000Z",
         "overview": "Andy takes Kip on a wild adventure to see elephants in Kenya. He watches as they cover themselves in dust to stay protected from the sun and manages to get himself really dirty. Andy takes a bath with elephants to get all cleaned up.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/2/w780.jpg",
-        "moviedb_id": 1966493
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fCJrKSWktWqImbyAuHEci1kfLy6.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:3",
         "title": "Black Bears",
+        "released": "2012-02-15",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2012-02-15T00:00:00.000Z",
         "overview": "Andy takes Kip on a wild adventure to see black bears in North America. Andy follows a buzzy bee that leads him to the black bears, who are eating delicious honey and climbing trees with their cubs.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/3/w780.jpg",
-        "moviedb_id": 3315687
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8W1iQQy1XUD9X6xtNnl25r78O0d.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:4",
         "title": "Meerkats",
+        "released": "2012-02-16",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2012-02-16T00:00:00.000Z",
         "overview": "Andy takes Kip on a wild adventure to see meerkats in South Africa. Andy finds the meerkats are as sleepy as he is. He has his picture taken with them and then sets off find some insects so the babies can eat some breakfast.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/4/w780.jpg",
-        "moviedb_id": 3315688
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eJMxXQnbdB3vhGeSu3ZHVMXKdvf.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:5",
         "title": "Grasscutter Ants",
+        "released": "2012-02-17",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2012-02-17T00:00:00.000Z",
         "overview": "Andy takes Kip on a wild adventure to see grasscutter ants in Argentina. Andy marches along with millions of ants and climbs high up the grass to get a better view. He even goes into their nest to see how they make food.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/5/w780.jpg",
-        "moviedb_id": 3315689
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c4ys3Ududcfs8D1HdGOEX523MQO.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:6",
         "title": "Mountain Gorillas",
+        "released": "2012-02-20",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2012-02-20T00:00:00.000Z",
         "overview": "Andy takes Kip on a wild adventure to see mountain gorillas in Uganda. Andy watches the funny gorillas wrestle and swing from the branches. Then he climbs high up in the trees to see them build nests from delicious leaves.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/6/w780.jpg",
-        "moviedb_id": 3315690
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vy6jbNqpDGZCfwpDvnTMgj4EnWf.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:7",
         "title": "Chinstrap Penguins",
+        "released": "2012-02-21",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2012-02-21T00:00:00.000Z",
         "overview": "Andy takes Kip on a wild adventure to see chinstrap penguins in the Antarctic. Andy dives through the icy water so he can join the penguins on a fishing trip. Then he follows them up the steep cliffs to see the penguins deliver fish to their hungry chicks.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/7/w780.jpg",
-        "moviedb_id": 3315691
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8m2UBvBBWqDHsiJIfebcfhey9Bb.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:8",
         "title": "Flamingos",
+        "released": "2012-02-22",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2012-02-22T00:00:00.000Z",
         "overview": "Andy takes Kip to see flamingos in Kenya. He dances with a million pink flamingos and surfs across the mud to visit chicks in their nest.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/8/w780.jpg",
-        "moviedb_id": 3315692
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pIzrt2XbuWPXyVwjaaBrW9z046y.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:9",
         "title": "Capuchin Monkey",
+        "released": "2012-02-23",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2012-02-23T00:00:00.000Z",
         "overview": "Andy takes Kip on a wild adventure to see capuchin monkeys in Brazil. He watches the clever monkeys use rocks to crack open scrumptious nuts. Andy has a go but ends up using Kip's latest invention to split open the nut.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/9/w780.jpg",
-        "moviedb_id": 3315693
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zgK5zRWmk5RCcJSFE5G6IqIzt01.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:10",
         "title": "Sengi",
+        "released": "2012-02-24",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2012-02-24T00:00:00.000Z",
         "overview": "Andy takes Kip on a wild adventure to see sengis in East Africa. The super-fast sengi chases after insects at top speed, so Andy decides to race it using Kip's Really Rapid Rocket Boots.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/10/w780.jpg",
-        "moviedb_id": 3315694
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uW3BfVBLYNODmUy4XuwATE5cb6j.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:11",
         "title": "Grizzly Bears",
+        "released": "2012-03-12",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2012-03-12T00:00:00.000Z",
         "overview": "Andy and Kip embark on a wild adventure to see grizzly bears in Alaska. To get close to the bears, Andy shrinks to the size of a salmon and swims with them upstream where the bears are waiting. Andy tries a spot of fishing, just like the bears, but finds it much harder than he had expected!",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/11/w780.jpg",
-        "moviedb_id": 3315695
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yNhfKUiF8iNG9rjQ6y51ZIGe1VS.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:12",
         "title": "Fruit Bats",
+        "released": "2012-03-13",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2012-03-13T00:00:00.000Z",
         "overview": "Andy and Kip embark on a wild adventure to see fruit bats in Africa. With the help of Kip's latest invention, the big dipper upside-down flipper, Andy experiences life as a bat and goes on a truly magical flight in the Kipmobile.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/12/w780.jpg",
-        "moviedb_id": 3315696
+        "thumbnail": "https://image.tmdb.org/t/p/w500/v44wPqTQWO319p9OV3JY6PXJgx9.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:13",
         "title": "Caiman",
+        "released": "2012-03-14",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2012-03-14T00:00:00.000Z",
         "overview": "Andy and Kip embark on a wild adventure to see caimans in South America. Andy discovers an underground nest of eggs just as they are beginning to hatch. He witnesses first-hand just how careful the mother caiman is at looking after her newborns as she carries them gently down to the river in her mouth.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/13/w780.jpg",
-        "moviedb_id": 3315697
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pMg6MNcc9luq672YRtd7IcElZq9.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:14",
         "title": "Australian Adventure",
+        "released": "2012-03-15",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2012-03-15T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure. Their mission is to get up close and take photos of some of the weird and wonderful animals that live in Australia. Together they meet a platypus, an echidna, and Andy even gets to dance in the desert with a thorny devil, which is how Andy earns his nickname of Sandy Andy.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/14/w780.jpg",
-        "moviedb_id": 3315698
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uxtYUeegF2c6miNC4MFP5q1OmKW.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:15",
         "title": "Monarch Butterflies",
+        "released": "2012-03-16",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2012-03-16T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure to see monarch butterflies in Mexico. Together they witness millions of sleeping butterflies hibernating for the winter. The sun comes out and Andy watches them wake up and take to the skies. Not wishing to miss out, Andy uses Kip's latest invention, the gloriously groovy gliding gadget, and joins them for a flutter in the air!",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/15/w780.jpg",
-        "moviedb_id": 3315699
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ixUzhwSzn2UTAcDio35VW9xPY8V.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:16",
         "title": "Macaques",
+        "released": "2012-03-19",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2012-03-19T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure to see Japanese macaques in the snowy mountains of Japan. Andy finds the macaques bathing in steaming hot springs and joins them for a nice warm dip. Soaking in the steaming water, he watches the monkeys groom each other and find food underwater using only their feet. Naturally, Andy tries his hand at both.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/16/w780.jpg",
-        "moviedb_id": 3315700
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nt02RrROx1gwfUyMpRi5X5I9bk9.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:17",
         "title": "Ostriches",
+        "released": "2012-03-20",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2012-03-20T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure to see ostriches in Namibia. Andy gets to see inside an ostrich egg with the help of Kip's latest invention, the extra-extraordinary X-ray sunglasses. He gets to see a baby chick hatch and joins the newborns as they learn to walk. When a lion turns up, Andy makes his escape on the back of a speedy adult ostrich.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/17/w780.jpg",
-        "moviedb_id": 3315701
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8KmvJhx8W1usVQCAwcXvrEWqSRf.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:18",
         "title": "Strawberry Dart Frogs",
+        "released": "2012-03-21",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2012-03-21T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure to see strawberry poison dart frogs in Central America. With the help of Kip's latest invention, the clever cat climbing rope, Andy follows a mother frog carrying her baby tadpole up a tree. Once up there, he shrinks to the size of a tadpole and goes swimming with the youngster in a miniature tree-top pond.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/18/w780.jpg",
-        "moviedb_id": 3315702
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8OXXbTLdeUJo4tS9lCEONufqDqP.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:19",
         "title": "White Bark Pine Tree",
+        "released": "2012-03-22",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2012-03-22T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure to North America in search of the animals that live among Whitebark pine trees. After seeing a squirrel and catching a glimpse of a bear, Andy flies with a bird called the Clark's nutcracker, watching as it picks a pine nut and then busily buries it in readiness for the winter. Amazingly, the Clark's nutcracker can bury thousands of pine nuts in this way and remember where they all are.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/19/w780.jpg",
-        "moviedb_id": 3315703
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sEF7VeVb3NYZatM5aNoZM4hQeng.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:1:20",
         "title": "New Zealand Penguins",
+        "released": "2012-03-23",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2012-03-23T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure to New Zealand in search of crested penguins. Andy shrinks to the size of a penguin and follows them on their daily trek from the forest and down a cliff to the ocean where some chicks are going fishing for the first time. Unlike the penguins, Andy is struggling to climb down the cliff until he remembers to use Kip's latest invention, the completely cool kitty kite, which helps him fly down to the shore in order to witness this amazing spectacle.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/1/20/w780.jpg",
-        "moviedb_id": 3315704
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mqyYZnkJ2IgztLuwMSwQ7CzX0SD.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:1",
         "title": "Orangutans",
+        "released": "2012-07-02",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2012-07-02T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure to the rainy jungles of Borneo, to watch orangutans making umbrellas out of leaves. Along the way, Andy tries his hand at swinging on a vine, just like the orangutans, but he discovers it's not as easy as it looks and ends up falling into a river. Luckily, a passing orangutan in a canoe comes to the rescue.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/1/w780.jpg",
-        "moviedb_id": 3315713
+        "thumbnail": "https://image.tmdb.org/t/p/w500/noTHy6bXIuStcR8XK1BbCNEqvsA.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:2",
         "title": "Giant Tortoises",
+        "released": "2012-07-03",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2012-07-03T00:00:00.000Z",
         "overview": "Andy and Kip head to the Galapagos Islands in South America for a wild adventure in search of giant tortoises. These reptiles can live up to 150 years old, weighing as much as four Andys put together. Along the way, Andy discovers the tortoises have a special relationship with a tiny bird called a Galapagos finch, which keeps the tortoises' skin clean and bug free.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/2/w780.jpg",
-        "moviedb_id": 3315715
+        "thumbnail": "https://image.tmdb.org/t/p/w500/roNnMFQ8I99LqEID1SNDNTHBw72.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:3",
         "title": "Marsupials",
+        "released": "2012-07-04",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2012-07-04T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure, in search of animals that live in Australia. Using his rocket pack, Andy flies up to the top of a eucalyptus tree to meet some koalas carrying their young and eating leaves. Then he finds some of Australia's infamous hoppers and has a bouncy adventure of his own when he climbs into the pouch of a kangaroo.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/3/w780.jpg",
-        "moviedb_id": 3315716
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7KZ2JajecAty5paZPYdLVrtCQJp.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:4",
         "title": "Tigers",
+        "released": "2012-07-05",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2012-07-05T00:00:00.000Z",
         "overview": "Andy and Kip travel to India on a mission to get up close to tigers. Andy ends up playing hide-and-seek with some cubs, but their characteristic orange and black stripy coats keep them well hidden in the long grass. When it's Andy's turn to hide, they easily find him up a tree. So he decides to have a game of football with them instead.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/4/w780.jpg",
-        "moviedb_id": 3315717
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1Qkp1Jxda8N8hKvJueq3KWdbwRx.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:5",
         "title": "Otters",
+        "released": "2012-07-06",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2012-07-06T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure to see otters in Yellowstone National Park. With the help of Kip's super-speedy snow shoes, Andy is able to walk with ease on the snowy ground and eventually finds a family of otters fishing in a frozen lake. A nearby coyote smells the fish they have caught and Andy watches in amazement as the coyote digs down into the snow to steal it.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/5/w780.jpg",
-        "moviedb_id": 3315718
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h6m3UYD4uPAoxHwE9acjI8ZNrex.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:6",
         "title": "Chimpanzees",
+        "released": "2012-07-09",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2012-07-09T00:00:00.000Z",
         "overview": "Andy and Kip head to the jungles of Africa in search of chimpanzees. Andy finds a family of chimps and discovers that they use tools to help them to eat. One baby chimp shows Andy that by using a stick, it is able to fish for termites in an underground nest. With the help of Kip's fast and fabulous finding device, Andy tries his hand at termite fishing.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/6/w780.jpg",
-        "moviedb_id": 3315719
+        "thumbnail": "https://image.tmdb.org/t/p/w500/umdtXzlCx4Zu8D1KrROyojPlklo.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:7",
         "title": "Mandarin Ducks",
+        "released": "2012-07-10",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2012-07-10T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure to see mandarin ducks in Russia. These ducks nest high up in trees to stay safe from predators and when they hatch, the chicks have to jump to the ground. Andy notices one chick is too scared to jump and so, using Kip's super special self-blowing balloon, flies to its aid. The chick lands safely, but the balloon has a mind of its own and Andy flies up, up and away.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/7/w780.jpg",
-        "moviedb_id": 3315720
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7XJAYsIqbvQx5byToe9RxqtYPB6.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:8",
         "title": "Chacma Baboons",
+        "released": "2012-07-11",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2012-07-11T00:00:00.000Z",
         "overview": "Andy and Kip travel to South Africa on a mission to track down some chacma baboons. These monkeys live by the sea and have learned to eat all sorts of shellfish found on the shore. They are particularly fond of mussels, just like Andy, and so with the help of Kip's perfectly portable pressure cooker Andy cooks up a seafood treat and enjoys a picnic beside the sea with some baboons.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/8/w780.jpg",
-        "moviedb_id": 3315721
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gfVh12ZL3aBUHnEDVXYR5xDWcbi.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:9",
         "title": "Chameleons",
+        "released": "2012-07-12",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2012-07-12T00:00:00.000Z",
         "overview": "Andy and Kip visit Tanzania in Africa in search of the Jackson's chameleon. Chameleons are experts in camouflage and in order to find them, Andy has to put on a special camouflage costume of his own that Kip has made for him. The costume helps him to get really close to a chameleon and Andy watches in amazement as it catches a insect with a super-long sticky tongue.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/9/w780.jpg",
-        "moviedb_id": 3315722
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d2SGp2cUL2gUu2cgD2HmO38Df0O.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:10",
         "title": "Polar Bears",
+        "released": "2012-07-13",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2012-07-13T00:00:00.000Z",
         "overview": "Andy and Kip embark on a wild adventure to the frozen arctic in search of polar bears. Andy finds a family of polar bears emerging from their snowy den and watches as they make their way down a slippery snowy slope for the first time to go in search of a meal. Andy hasn't got the big paws for walking on snow like the polar bears and begins to slide down and down the hill. Luckily Kip's on hand to rescue him as always.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/10/w780.jpg",
-        "moviedb_id": 3315723
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qg8ZaGplVA1dDWnG1VPb5ZEqO7S.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:11",
         "title": "Lemurs",
+        "released": "2012-08-06",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2012-08-06T00:00:00.000Z",
         "overview": "Andy and Kip embark on a wild adventure to the island of Madagascar in search of lemurs; with the help of Kip's invention, the brilliant bouncy helpful hopper, Andy gets to hop along with the animals.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/11/w780.jpg",
-        "moviedb_id": 3315724
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mjTo3BTibXGkWBUDux4rh1QkPy6.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:12",
         "title": "Gannets",
+        "released": "2012-08-07",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2012-08-07T00:00:00.000Z",
         "overview": "Andy and Kip head to South Africa for a wild adventure in search of gannets, birds that can dive into water from a great height at incredible speeds in search of a fish.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/12/w780.jpg",
-        "moviedb_id": 3315725
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hpymPymjwJ1C0zfPnuj6l8CTLVe.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:13",
         "title": "Okavango Safari",
+        "released": "2012-08-08",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2012-08-08T00:00:00.000Z",
         "overview": "In Africa, Kip and Andy swim alongside hippos, baboons and elephants at the Okavango Delta where animals come to drink.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/13/w780.jpg",
-        "moviedb_id": 3315726
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7x7Ps3kRXx8oHpDvAsA4UtZRYIK.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:14",
         "title": "Bowerbirds",
+        "released": "2012-08-09",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2012-08-09T00:00:00.000Z",
         "overview": "Andy and Kip go on a wild adventure to the second-largest island in the world, New Guinea; the island is home to the bowerbird, a bird which decorates its nest with bright flowers and colorful objects to attract a mate.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/14/w780.jpg",
-        "moviedb_id": 3315727
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AtpFgZJTGBToIVidsQzHTw69cj6.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:15",
         "title": "Bull Frogs",
+        "released": "2012-08-10",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2012-08-10T00:00:00.000Z",
         "overview": "Andy and Kip are off to see giant bullfrogs in Southern Africa; these frogs live underground, only emerging when it starts to rain.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/15/w780.jpg",
-        "moviedb_id": 3315728
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pN9MhDzArHvFFLAANdtvzOTMwuU.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:16",
         "title": "Prairie Dogs",
+        "released": "2012-08-13",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2012-08-13T00:00:00.000Z",
         "overview": "Andy and Kip embark on a wild adventure to the grassy plains of North America in search of prairie dogs; these animals live in underground burrows and make different sounds to warn each other of any approaching predators.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/16/w780.jpg",
-        "moviedb_id": 3315729
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kZ3QqpXKwJIhVdC07FGooEZ1uXq.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:17",
         "title": "Marine Iguanas",
+        "released": "2012-08-14",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2012-08-14T00:00:00.000Z",
         "overview": "Andy and Kip head to the Galapagos Islands in the Pacific Ocean for a wild adventure in search of marine iguanas; these lizards eat seaweed that grows on rocks on the sea bed.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/17/w780.jpg",
-        "moviedb_id": 3315730
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pMtJya54IASjBczMHohq2Pty9l.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:18",
         "title": "Hippos",
+        "released": "2012-08-15",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2012-08-15T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure, this time to Africa in search of hippos.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/18/w780.jpg",
-        "moviedb_id": 3315731
+        "thumbnail": "https://image.tmdb.org/t/p/w500/scoHTthOg6IR5BNZX2S73xNt5TD.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:19",
         "title": "Beavers",
+        "released": "2012-08-16",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2012-08-16T00:00:00.000Z",
         "overview": "Andy gets a chance to take an up-close look at a beaver dam this time around.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/19/w780.jpg",
-        "moviedb_id": 3315732
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Zvjb0zkMb6ZT2leyqS7o94gxMm.jpg",
+        "runtime": 14
       },
       {
         "id": "tt3608544:2:20",
         "title": "Cheetahs",
+        "released": "2012-08-17",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2012-08-17T00:00:00.000Z",
         "overview": "Andy and Kip embark on another wild adventure, this time to Africa in search of the fastest land mammal in the world - the cheetah.",
-        "thumbnail": "https://episodes.metahub.space/tt3608544/2/20/w780.jpg",
-        "moviedb_id": 3315733
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mcQeDAqAYvFgh3WjwIv3eP0HjAX.jpg",
+        "runtime": 14
       }
     ]
   }

@@ -17,644 +17,1137 @@
     "imdb": "tt0096553",
     "tmdb_id": "6607",
     "tvdb_id": "78520",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1989-09-09",
+        "episode_count": 19,
+        "poster_path": "/duHhi6MU6igq7vdol8Ec1haTPEL.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "1990-09-08",
+        "episode_count": 20,
+        "poster_path": "/moZd8ieQxMUy2XFzhDf3YmUkDJR.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "episode_count": 19,
+        "poster_path": "/sqCEhAz531kgaYyaZ7GiKh7c7Vr.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 378489,
+        "name": "The Forest's Prime-Evil",
+        "overview": "",
+        "air_date": "1989-09-09",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378491,
+        "name": "Small Foot - Big Trouble",
+        "overview": "Binky becomes chums with a rare species of bird, the Double-Crested Nut Warbler./When Binky and Iggy find themselves stranded near his lodge, Rex plays host in hopes of keeping them \"\"missing\"\" from Camp Candy, thereby ruining John's reputation.",
+        "air_date": "1989-09-16",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378488,
+        "name": "The Katchatoree Creature",
+        "overview": "",
+        "air_date": "1989-09-23",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3690741,
+        "name": "Tough as Nayles",
+        "overview": "",
+        "air_date": "1990-09-30",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378500,
+        "name": "Bird is the Word",
+        "overview": "",
+        "air_date": "1989-10-07",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378509,
+        "name": "Best Behavior",
+        "overview": "",
+        "air_date": "1989-10-07",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378504,
+        "name": "Fools Gold",
+        "overview": "",
+        "air_date": "1989-10-14",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378505,
+        "name": "Slight of Hand",
+        "overview": "",
+        "air_date": "1989-10-21",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378499,
+        "name": "Thanks, But No Pranks",
+        "overview": "",
+        "air_date": "1989-10-21",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378501,
+        "name": "Mind Over Matter",
+        "overview": "",
+        "air_date": "1989-11-04",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378503,
+        "name": "Brat Pact",
+        "overview": "",
+        "air_date": "1989-11-04",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378496,
+        "name": "May the Best Parents Win",
+        "overview": "",
+        "air_date": "1989-11-11",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378502,
+        "name": "Not So Brave Brave",
+        "overview": "",
+        "air_date": "1989-11-18",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378506,
+        "name": "Opposites Attract",
+        "overview": "",
+        "air_date": "1989-11-18",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378512,
+        "name": "Indian Love Call",
+        "overview": "",
+        "air_date": "1989-12-02",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378520,
+        "name": "Spoiled Sports",
+        "overview": "",
+        "air_date": "1989-12-02",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378515,
+        "name": "Rick Gets the Picture",
+        "overview": "",
+        "air_date": "1989-12-09",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3690737,
+        "name": "Poor Little Rich Girl",
+        "overview": "",
+        "air_date": "1989-12-09",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378438,
+        "name": "Christmas in July",
+        "overview": "",
+        "air_date": "1989-12-16",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378441,
+        "name": "Robo-Camp",
+        "overview": "",
+        "air_date": "1990-09-08",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378444,
+        "name": "The Glasnost Menagerie",
+        "overview": "",
+        "air_date": "1990-09-08",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378447,
+        "name": "Color War and Peace",
+        "overview": "",
+        "air_date": "1990-09-15",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378455,
+        "name": "Camp Cuisine",
+        "overview": "",
+        "air_date": "1990-09-22",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378458,
+        "name": "Take the Compass and Run",
+        "overview": "",
+        "air_date": "1990-09-22",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378462,
+        "name": "Candy Springs",
+        "overview": "",
+        "air_date": "1990-09-29",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252503,
+        "name": "Wish Upon a Fish",
+        "overview": "",
+        "air_date": "1990-10-06",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252535,
+        "name": "Taking the Bully by the Horns",
+        "overview": "",
+        "air_date": "1990-10-13",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252536,
+        "name": "Rock Candy",
+        "overview": "",
+        "air_date": "1990-10-13",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 953777,
+        "name": "Dear Mom and Dad",
+        "overview": "",
+        "air_date": "1990-10-20",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378467,
+        "name": "Stand Up and Deliver",
+        "overview": "",
+        "air_date": "1990-10-27",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252546,
+        "name": "Ruthless Campers",
+        "overview": "",
+        "air_date": "1990-10-27",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378470,
+        "name": "Camp Candy's Funniest Home Videos",
+        "overview": "",
+        "air_date": "1990-11-03",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378473,
+        "name": "Robin's Ark",
+        "overview": "",
+        "air_date": "1990-11-10",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378475,
+        "name": "Candy and the Ants",
+        "overview": "",
+        "air_date": "1990-11-17",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252571,
+        "name": "Smart Moose, Foolish Choice",
+        "overview": "",
+        "air_date": "1990-11-17",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378476,
+        "name": "One Million Years B.C.",
+        "overview": "",
+        "air_date": "1990-11-24",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378418,
+        "name": "Jokers of the Wild",
+        "overview": "",
+        "air_date": "1990-12-01",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252560,
+        "name": "Uncle Rexie",
+        "overview": "",
+        "air_date": "1990-12-01",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378477,
+        "name": "Scare Package",
+        "overview": "",
+        "air_date": "1991-01-19",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378480,
+        "name": "TV or Not TV",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378422,
+        "name": "Rock and Rest",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252615,
+        "name": "Rick Van Winkle",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378483,
+        "name": "The Last Word",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378425,
+        "name": "A Ribbeting Experience",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252616,
+        "name": "The Bamboo Woodpecker",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378484,
+        "name": "Wild, Wild Candy",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378485,
+        "name": "When It Rains...It Snows",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378486,
+        "name": "Saturday Night Polka Fever",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378487,
+        "name": "Chester's Millions",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378428,
+        "name": "Bee Prepared",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252617,
+        "name": "Signs of Silence",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378431,
+        "name": "Dr. Tongue's Amazing Adventures",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252618,
+        "name": "Lucky Dog",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378432,
+        "name": "Wild World of Camping",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 15,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252619,
+        "name": "Total Lack of Recall",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 16,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378433,
+        "name": "Battle of the Badges",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 17,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 6252620,
+        "name": "The Return of the Magnificent Three",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 18,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 378435,
+        "name": "Bobby Bittman",
+        "overview": "",
+        "air_date": "1991-02-01",
+        "season_number": 3,
+        "episode_number": 19,
+        "runtime": 18,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0096553:1:1",
         "title": "The Forest's Prime-Evil",
+        "released": "1989-09-09",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1989-09-09T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/1/w780.jpg",
-        "moviedb_id": 378489
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:2",
         "title": "Small Foot - Big Trouble",
+        "released": "1989-09-16",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1989-09-16T00:00:00.000Z",
         "overview": "Binky becomes chums with a rare species of bird, the Double-Crested Nut Warbler./When Binky and Iggy find themselves stranded near his lodge, Rex plays host in hopes of keeping them \"\"missing\"\" from Camp Candy, thereby ruining John's reputation.",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/2/w780.jpg",
-        "moviedb_id": 378491
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:3",
         "title": "The Katchatoree Creature",
+        "released": "1989-09-23",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1989-09-23T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/3/w780.jpg",
-        "moviedb_id": 378488
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:4",
         "title": "Tough as Nayles",
+        "released": "1990-09-30",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1990-09-30T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/4/w780.jpg",
-        "moviedb_id": 3690741
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:5",
         "title": "Bird is the Word",
+        "released": "1989-10-07",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1990-09-30T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/5/w780.jpg",
-        "moviedb_id": 378500
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:6",
         "title": "Best Behavior",
+        "released": "1989-10-07",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1990-09-30T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/6/w780.jpg",
-        "moviedb_id": 378509
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:7",
         "title": "Fools Gold",
+        "released": "1989-10-14",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1990-09-30T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/7/w780.jpg",
-        "moviedb_id": 378504
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:8",
         "title": "Slight of Hand",
+        "released": "1989-10-21",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1990-09-30T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/8/w780.jpg",
-        "moviedb_id": 378505
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:9",
         "title": "Thanks, But No Pranks",
+        "released": "1989-10-21",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1990-09-30T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/9/w780.jpg",
-        "moviedb_id": 378499
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:10",
         "title": "Mind Over Matter",
+        "released": "1989-11-04",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1990-09-30T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/10/w780.jpg",
-        "moviedb_id": 378501
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:11",
         "title": "Brat Pact",
+        "released": "1989-11-04",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1990-09-30T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/11/w780.jpg",
-        "moviedb_id": 378503
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:12",
         "title": "May the Best Parents Win",
+        "released": "1989-11-11",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1990-09-30T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/12/w780.jpg",
-        "moviedb_id": 378496
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:13",
         "title": "Not So Brave Brave",
+        "released": "1989-11-18",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1990-09-30T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/13/w780.jpg",
-        "moviedb_id": 378502
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:14",
         "title": "Opposites Attract",
+        "released": "1989-11-18",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1990-09-30T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/14/w780.jpg",
-        "moviedb_id": 378506
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:15",
         "title": "Indian Love Call",
+        "released": "1989-12-02",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1990-09-30T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/15/w780.jpg",
-        "moviedb_id": 378512
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:16",
         "title": "Spoiled Sports",
+        "released": "1989-12-02",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1990-09-30T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/16/w780.jpg",
-        "moviedb_id": 378520
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:17",
         "title": "Rick Gets the Picture",
+        "released": "1989-12-09",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1990-09-30T00:00:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/17/w780.jpg",
-        "moviedb_id": 378515
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:18",
         "title": "Poor Little Rich Girl",
+        "released": "1989-12-09",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "1990-09-30T00:00:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/18/w780.jpg",
-        "moviedb_id": 3690737
+        "runtime": 18
       },
       {
         "id": "tt0096553:1:19",
         "title": "Christmas in July",
+        "released": "1989-12-16",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "1990-09-30T00:00:15.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/1/19/w780.jpg",
-        "moviedb_id": 378438
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:1",
         "title": "Robo-Camp",
+        "released": "1990-09-08",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "1990-09-30T00:00:16.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/1/w780.jpg",
-        "moviedb_id": 378441
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:2",
         "title": "The Glasnost Menagerie",
+        "released": "1990-09-08",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "1990-09-30T00:00:17.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/2/w780.jpg",
-        "moviedb_id": 378444
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:3",
         "title": "Color War and Peace",
+        "released": "1990-09-15",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "1990-09-30T00:00:18.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/3/w780.jpg",
-        "moviedb_id": 378447
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:4",
         "title": "Camp Cuisine",
+        "released": "1990-09-22",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "1990-09-30T00:00:19.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/4/w780.jpg",
-        "moviedb_id": 378455
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:5",
         "title": "Take the Compass and Run",
+        "released": "1990-09-22",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "1990-09-30T00:00:20.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/5/w780.jpg",
-        "moviedb_id": 378458
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:6",
         "title": "Candy Springs",
+        "released": "1990-09-29",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "1990-09-30T00:00:21.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/6/w780.jpg",
-        "moviedb_id": 378462
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:7",
         "title": "Wish Upon a Fish",
+        "released": "1990-10-06",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "1990-10-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/7/w780.jpg",
-        "moviedb_id": 6252503
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:8",
         "title": "Taking the Bully by the Horns",
+        "released": "1990-10-13",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "1990-10-13T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/8/w780.jpg",
-        "moviedb_id": 6252535
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:9",
         "title": "Rock Candy",
+        "released": "1990-10-13",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "1990-10-13T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/9/w780.jpg",
-        "moviedb_id": 6252536
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:10",
         "title": "Dear Mom and Dad",
+        "released": "1990-10-20",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "1990-10-20T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/10/w780.jpg",
-        "moviedb_id": 953777
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:11",
         "title": "Stand Up and Deliver",
+        "released": "1990-10-27",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "1990-10-27T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/11/w780.jpg",
-        "moviedb_id": 378467
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:12",
         "title": "Ruthless Campers",
+        "released": "1990-10-27",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "1990-10-27T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/12/w780.jpg",
-        "moviedb_id": 6252546
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:13",
         "title": "Camp Candy's Funniest Home Videos",
+        "released": "1990-11-03",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "1990-11-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/13/w780.jpg",
-        "moviedb_id": 378470
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:14",
         "title": "Robin's Ark",
+        "released": "1990-11-10",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "1990-11-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/14/w780.jpg",
-        "moviedb_id": 378473
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:15",
         "title": "Candy and the Ants",
+        "released": "1990-11-17",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "1990-11-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/15/w780.jpg",
-        "moviedb_id": 378475
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:16",
         "title": "Smart Moose, Foolish Choice",
+        "released": "1990-11-17",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "1990-11-17T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/16/w780.jpg",
-        "moviedb_id": 6252571
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:17",
         "title": "One Million Years B.C.",
+        "released": "1990-11-24",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "1990-11-24T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/17/w780.jpg",
-        "moviedb_id": 378476
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:18",
         "title": "Jokers of the Wild",
+        "released": "1990-12-01",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "1990-12-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/18/w780.jpg",
-        "moviedb_id": 378418
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:19",
         "title": "Uncle Rexie",
+        "released": "1990-12-01",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "1990-12-01T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/19/w780.jpg",
-        "moviedb_id": 6252560
+        "runtime": 18
       },
       {
         "id": "tt0096553:2:20",
         "title": "Scare Package",
+        "released": "1991-01-19",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "1991-01-19T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/2/20/w780.jpg",
-        "moviedb_id": 378477
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:1",
         "title": "TV or Not TV",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "1991-02-01T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/1/w780.jpg",
-        "moviedb_id": 378480
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:2",
         "title": "Rock and Rest",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "1991-02-01T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/2/w780.jpg",
-        "moviedb_id": 378422
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:3",
         "title": "Rick Van Winkle",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "1991-02-01T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/3/w780.jpg",
-        "moviedb_id": 6252615
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:4",
         "title": "The Last Word",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "1991-02-01T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/4/w780.jpg",
-        "moviedb_id": 378483
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:5",
         "title": "A Ribbeting Experience",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "1991-02-01T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/5/w780.jpg",
-        "moviedb_id": 378425
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:6",
         "title": "The Bamboo Woodpecker",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "1991-02-01T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/6/w780.jpg",
-        "moviedb_id": 6252616
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:7",
         "title": "Wild, Wild Candy",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "1991-02-01T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/7/w780.jpg",
-        "moviedb_id": 378484
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:8",
         "title": "When It Rains...It Snows",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "1991-02-01T00:00:07.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/8/w780.jpg",
-        "moviedb_id": 378485
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:9",
         "title": "Saturday Night Polka Fever",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "1991-02-01T00:00:08.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/9/w780.jpg",
-        "moviedb_id": 378486
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:10",
         "title": "Chester's Millions",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "1991-02-01T00:00:09.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/10/w780.jpg",
-        "moviedb_id": 378487
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:11",
         "title": "Bee Prepared",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "1991-02-01T00:00:10.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/11/w780.jpg",
-        "moviedb_id": 378428
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:12",
         "title": "Signs of Silence",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "1991-02-01T00:00:11.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/12/w780.jpg",
-        "moviedb_id": 6252617
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:13",
         "title": "Dr. Tongue's Amazing Adventures",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "1991-02-01T00:00:12.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/13/w780.jpg",
-        "moviedb_id": 378431
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:14",
         "title": "Lucky Dog",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 14,
-        "number": 14,
-        "released": "1991-02-01T00:00:13.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/14/w780.jpg",
-        "moviedb_id": 6252618
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:15",
         "title": "Wild World of Camping",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 15,
-        "number": 15,
-        "released": "1991-02-01T00:00:14.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/15/w780.jpg",
-        "moviedb_id": 378432
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:16",
         "title": "Total Lack of Recall",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 16,
-        "number": 16,
-        "released": "1991-02-01T00:00:15.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/16/w780.jpg",
-        "moviedb_id": 6252619
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:17",
         "title": "Battle of the Badges",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 17,
-        "number": 17,
-        "released": "1991-02-01T00:00:16.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/17/w780.jpg",
-        "moviedb_id": 378433
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:18",
         "title": "The Return of the Magnificent Three",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 18,
-        "number": 18,
-        "released": "1991-02-01T00:00:17.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/18/w780.jpg",
-        "moviedb_id": 6252620
+        "runtime": 18
       },
       {
         "id": "tt0096553:3:19",
         "title": "Bobby Bittman",
+        "released": "1991-02-01",
         "season": 3,
         "episode": 19,
-        "number": 19,
-        "released": "1991-02-01T00:00:18.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0096553/3/19/w780.jpg",
-        "moviedb_id": 378435
+        "runtime": 18
       }
     ]
   }

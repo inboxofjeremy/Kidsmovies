@@ -18,721 +18,1345 @@
     "imdb": "tt0189392",
     "tmdb_id": "3471",
     "tvdb_id": "74477",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1999-04-02",
+        "episode_count": 22,
+        "poster_path": "/wquhAOYmmxkGAh7J4g0d4co88Ou.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2000-03-18",
+        "episode_count": 22,
+        "poster_path": "/v1iTLtNA334D63ekvWkq5AFgZ6k.jpg"
+      },
+      {
+        "season_number": 3,
+        "name": "Season 3",
+        "overview": "",
+        "air_date": "2001-10-27",
+        "episode_count": 21,
+        "poster_path": "/wquhAOYmmxkGAh7J4g0d4co88Ou.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 250656,
+        "name": "Pilot",
+        "overview": "Tommy Dawkins was in the woods celebrating the start of his senior year, when he was attacked by a werewolf. He became a Werewolf and seeks help from a unpopular student, Merton J. Dingle.",
+        "air_date": "1999-04-02",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 22,
+        "still_path": "/rAy0u8k4g774Vrn34S9oc4NQbtJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250708,
+        "name": "The Bookmobile",
+        "overview": "The Bookmobile rolls into town, and the librarian that runs this bookmobile strolls into cities, and turns patrons into books.",
+        "air_date": "1999-04-09",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 22,
+        "still_path": "/fpIYzbsDf4qhz8CNRw2lFSo7rq7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250709,
+        "name": "Butch Comes to Shove",
+        "overview": "While watching a boring and old educational film for detention, Tommy and Merton discovers that the bully from the movie, Butch got bored of his world and would like to enter the real world to capture a girl and take her back to the film, and the girl that he wanted was Stacey Hanson.",
+        "air_date": "1999-04-16",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 22,
+        "still_path": "/AtdZzsqUggyaTWgjN73s57tP0my.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250738,
+        "name": "Cat Woman",
+        "overview": "A foreign exchange student named Carole enters Pleasantville High and Tommy decides to focus on her instead of Stacey but he does not know who to choose. Carole is a Cat Woman and she is jealous of Stacey and tries to destroy her.",
+        "air_date": "1999-04-30",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 22,
+        "still_path": "/vUXv8GgB4jUA8WPY78SAFeBe4FC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250744,
+        "name": "Witch College",
+        "overview": "Sorority Witches went looking for new members and they found Stacey. Stacey decides to join them while Merton starts a android screenplay, but Tommy finds out about the sorority group and tries to release Stacey from their club.",
+        "air_date": "1999-05-07",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 22,
+        "still_path": "/nXxVvBuxVPLgK5hFJuZgbbGIKAa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250742,
+        "name": "The Pleasantville Strangler",
+        "overview": "When his ghost was freed from the bottom of a well, he goes hunting again. When he was alive, he was very famous for strangling people, but now he is dead, he is more powerful, searching for a man named Thomas Dawkins.   This time he can switch bodies whenever his temporary body is touched, and he has to find Tommy Dawkins and kill him.",
+        "air_date": "1999-05-14",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 22,
+        "still_path": "/m2aaTNZ9PpsjoQOFfPRjrwfgIvl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250746,
+        "name": "Stage Fright",
+        "overview": "A cable man named Santini visits Pleasantville and finds some people who hooked up cable lines to get cable for free and would not stand for that so he transported those humans into television shows.",
+        "air_date": "1999-05-21",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 22,
+        "still_path": "/1Hy995EMW1FKgqZqfjZORdpAWPO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250747,
+        "name": "That Swamp Thing You Do",
+        "overview": "25 years ago, a biology teacher falls into a swamp and he was transformed into a creature that resurfaces in the present time, but he still acts like when he was 25 years ago. His fiancÃ© was about to marry Hugo, so Tommy, Merton and Stacey try to help out.",
+        "air_date": "1999-05-28",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 22,
+        "still_path": "/l0Wg9Zlr32E67v1RXvTq2NQ1jPp.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250748,
+        "name": "Muffy the Werewolf Slayer",
+        "overview": "A new girl is in town, and Merton became friends with her. She was looking for a werewolf in the town and he thought Merton would know. Merton said he would not tell, but soon, her did and now he is in trouble because that girl was a werewolf slayer. While Merton was dealing with that problem, Tommy was searching to destroy a soulsucker who sucks souls as a door-to-door encyclopaedia salesman.",
+        "air_date": "1999-06-04",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 22,
+        "still_path": "/9UK2G4fxw4sQsFm2hIFh4KR8sYP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250749,
+        "name": "Stalk Like an Egyptian",
+        "overview": "When Merton reads the Egyptian print on the tomb of Bud, he is released from death and uses a teenager disguise while in public to search for a queen, and destroy the world. Tommy and Merton realized that the mummy has arisen from the dead and is trying to make Stacey his queen.",
+        "air_date": "1999-06-11",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": "/qzwpdU7IVXXvcnyRZyt56bBY1dM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250750,
+        "name": "Flugelhoff",
+        "overview": "A lycanthrope expert named Flugelhoff visits Pleasantville to help cure Tommy. But Merton and Tommy did not realize that Flugelhoff was trying to take the werewolf DNA and other components to create an army of werewolves to take over the world.",
+        "air_date": "1999-06-18",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": "/g8t6S7VT3zHA4EEFxa71CGrT1pb.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250752,
+        "name": "Invisible Merton",
+        "overview": "Merton's old nemesis returns to his town, Alistair Black. He wants to take revenge on Merton by running for the Gothic Fantasy Guild, and surprisingly, he won and made Tommy his vice president. Merton did not know that at the election speeches, Alistair put a spell on Merton making him slowly invisible.",
+        "air_date": "1999-06-25",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": "/tMXZ2LxPLIejB5rbrEXHWrPXkc1.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250753,
+        "name": "The Wolf Is Out There",
+        "overview": "A mob along with Tim and Travis tries to track down the werewolf and kill it.",
+        "air_date": "1999-07-02",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": "/p2cfhMMHKaJFhcEzEi68yP8CKRG.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250755,
+        "name": "Interview with a Werewolf",
+        "overview": "A florist sets Merton on a date with her nice, but he did not know they were both the same person who was trying to suck the life energy out of people like Merton, making him older and older until he dies.",
+        "air_date": "1999-07-09",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": "/92AxgZGJTVVZXmtWcej5YyOLi8j.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250756,
+        "name": "Fangs for the Memories",
+        "overview": "It's blood giving time for the Blood Drive, and Tommy decides to give blood. A group of vampires are in Pleasantville and Tommy did not like it when they were crowding around Stacey and pressuring her, so he stepped in. Later, Tommy found out from Merton that if he donated his blood, he gave wolf blood, so they returned to the blood drive to obtain the bag of blood, but when they got there, they found some vampires. They have to find someway to stall the vampires so they can get another plan ready to destroy them.",
+        "air_date": "1999-07-23",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": "/3As6wu50LCxNtg2xIbSIE6fmj02.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250758,
+        "name": "Time and Again",
+        "overview": "A man gives Merton a watch that can reverse time whenever he wants but he wants something in return.....His intelligence. As he continues to use the watch for any purposes, he loses information in his brain and he becomes dumber and dumber until he is like a baby.",
+        "air_date": "1999-07-30",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": "/kjEr5x2pp3r361ScPElrM1fNgtv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250759,
+        "name": "Big Bad Wolf",
+        "overview": "In an Indian chant given by Merton, Tommy releases his dark side, but he did not know that he was separated into two parts, light and dark. Now bad things from the dark Tommy are ruining Tommy's life.",
+        "air_date": "1999-08-06",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": "/vZnbp5PlnZvWsqgRneIWgJI2veJ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250761,
+        "name": "Scary Terri",
+        "overview": "A shy girl ridiculed by classmates mistakes Tommy's friendship for affection, and she gets angry and uses her telekinetic powers when she sees Tommy and Stacey together.",
+        "air_date": "1999-08-13",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": "/pMSVNDtl58eHOJrHa5PzAyO2xBD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250762,
+        "name": "Hair Today, Gone Tomorrow",
+        "overview": "A new substitute teacher is in the building, acting cool and everything, and Tommy finds out that this new guy, Mr. Dunleavy is a real werewolf And is THE wolf who bit Tommy. So Tommy hangs out with his 'dad' a lot. He ignored Merton's guess on that Mr. Dunleavy is evil.",
+        "air_date": "1999-08-20",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": "/9WdFqw4CnzGgLcG87D2uItDjeS9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250763,
+        "name": "The Exor-Sis",
+        "overview": "Merton was going to throw a party but no one would receive his invitations, plus Tommy and his buddies make fun of Merton, hurting his feelings. When Merton confronts him about it Tommy starts to 'wolf out' but Merton won't help. But accepts Tommy's help after a big announcement Tommy makes in the cafeteria. So Tommy helps him out on the appearance of theparty. Meanwhile, Merton's sister is possessed by a demon from a locker under the school. Merton gets caught but doesn't get in trouble because of 2 things. They were happy he was trying to fit in, and they get a hot tub.",
+        "air_date": "1999-08-27",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": "/y84DwGPFoLvUQTUJhKE6T2Iq8XL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250764,
+        "name": "Don't Fear the Reaper",
+        "overview": "No good deed goes unpunished, and when Tommy saved a man from Death, Death tries to take Tommy's soul while Merton works on his movie version of \"\"Romeo and Juliet\"\" and sees if Tommy is good enough to be Romeo.",
+        "air_date": "1999-09-03",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": null,
+        "still_path": "/vA4bfH8N0zpv3qzGUCGqeDBt1FA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250765,
+        "name": "Game Over",
+        "overview": "Tommy beats the record-breaking score on an arcade game, but they did not know what happened next, the game froze. When they left, Dirk Stryk'em is released from the arcade game and looks for Tommy Dawkins to destroy.",
+        "air_date": "1999-09-24",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": null,
+        "still_path": "/mDoQhjme1FjLNoutwXjhxWYg1yd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250617,
+        "name": "Hello Nasty",
+        "overview": "The reason for the losing streak of 75 years for Pleasantville against a team is because of a curse from Branco Nastovich, a player who smashed his head into a goal post. When Tommy runs through Bronco and scored a goal, Nasty goes after Tommy.   Plus Lori gets expelled for the damage to her school's trophie case and now goes to Tommy and Merton's school.",
+        "air_date": "2000-03-18",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": "/fdnbxqiFNzIsUd9f2FnJ4PTW2ei.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250618,
+        "name": "Frank Stein",
+        "overview": "Merton signs up for a quizbowl, ready to win the contest, but he does not have a partner so he decides to go with Tommy because all the other choices were already taken. When Merton does a great job at the rounds, a man comes to interview him but Merton did not know that man was trying to take his brain and put it into his monster creation, Frank Stein, to make him alive!",
+        "air_date": "2000-03-25",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": "/y46147pR4C9JfXn31eA2YocWTxx.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250619,
+        "name": "Commie Dawkins",
+        "overview": "Tommy and Merton uses a wormhole to travel back in time to take a look, but a Russian enters the wormhole to change history and take over the world.",
+        "air_date": "2000-04-01",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": "/eMgpKnMN3rJg0jSOb87yJzbZfyI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250620,
+        "name": "The Girl Who Spied Wolf",
+        "overview": "The Evil Werewolf Syndicate wants Tommy to join, whether he likes it or not. AND Lori finds out about Tommy's secret.",
+        "air_date": "2000-04-08",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": "/hXpKZGaTsjMD2NYj8PBr87ymK3Y.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250621,
+        "name": "Apocalypse Soon",
+        "overview": "A travelling wrestler, Dr. Apocalypse along with his fellow referee comes to Pleasantville and defeats T and T and his winning streak is 665 without any losses, and they would be going to the next town to collect their final win to destroy the world but Tommy wasn't going to let that happen. It is now time for Tommy to wrestle the Apocalypse.",
+        "air_date": "2000-04-15",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 30,
+        "still_path": "/tIVcxS7ztGmDY4y1Xyb3GJ7WwiO.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250622,
+        "name": "The Sandman Cometh",
+        "overview": "The Sandman enslaves people that are sleeping, and he makes them work to find a special kind of sand that will make the person who touches it, sleep forever. Tommy and Merton must find a way to defeat the Sandman before the world is asleep forever.",
+        "air_date": "2000-04-22",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": "/sAralQ2JLQF3SwIk4rlkjaexknR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250623,
+        "name": "The Geek Shall Inherit the Earth",
+        "overview": "The demon comes to attack an innocent child, and Tommy and Merton decides this innocent child is Lester, so they try to hide Lester from the Demon, and then Tommy and Merton finds out that Lester is the Demon, and they must save Lori from being a sacrifice for Lester and stop the demons from inheriting the world.",
+        "air_date": "2000-05-06",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": "/vxdHQqxLE1mmVBc3pn7eqr7a9EK.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250624,
+        "name": "Imaginary Fiend",
+        "overview": "When Merton was collecting toys for the toy drive, Vince, his Imaginary Friend when he was a little child returns and discovers many of Merton's interests and desires, and helps him out but when Merton got him made, he went crazy and destroyed everything in sight.",
+        "air_date": "2000-05-13",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": "/okq5ozT5jBmSy2l9WZAuUL7D9BB.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250625,
+        "name": "101 Damnations",
+        "overview": "Tommy has a new puppy but he did not know he was the guardian of the Underworld, Cerebrus. He tries to deal with Sparky's problems like peeing Fire and he has to keep the angry mob out to kill the werewolf.",
+        "air_date": "2000-05-20",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": "/5Powmaw7TSrAOvrmzmzZssSUW4D.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250626,
+        "name": "Mind Over Merton",
+        "overview": "After being rejected for MENTA, Merton wants to show his intelligence by making a potion that would increase intelligence, but it fell into the wrong hands, Tim and Travis. Now they use their powers to track down the werewolf.",
+        "air_date": "2000-06-03",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": "/toVHV9hqeO3GzJ3zetuAoeegCIf.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250627,
+        "name": "Blame It on the Haim",
+        "overview": "Corey Haim is shooting his new movie in Peasantville and he decides to add Lori to his film, and make her his vampire bride. While Merton is Corey's assistance and Tommy is angry at Corey for stealing his girlfriend.",
+        "air_date": "2000-06-10",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 22,
+        "still_path": "/AdJPyLMNjYEwcKmXZ15AgVjKlJu.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250628,
+        "name": "Pleased to Eat You",
+        "overview": "Merton tries to find new friends because he was rejected by Tommy, and these new friends try to fatten Merton up.",
+        "air_date": "2000-06-17",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": "/vRO0B9D2sH36E7d1fw4sLjsIZiX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250629,
+        "name": "The Manchurian Werewolf (1)",
+        "overview": "The Evil Werewolf Syndicate is back on Tommy's track, this time they hypnotized Tommy into creating more werewolves. \"\"Pizza's Here\"\" is the special word, and the order is after those words, and Tommy would obey that command. Lori became a victim of Tommy's.",
+        "air_date": "2000-07-15",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": "/ibTPt3SOujYTcAwtLjI3pbsN4p0.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250630,
+        "name": "The Manchurian Werewolf (2)",
+        "overview": "Tommy and Merton are trapped in a lair and must find a way out and create a potion that would release Lori from her werewolf side before it is too late and she becomes a full werewolf.",
+        "air_date": "2000-07-22",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": "/sZvGmG5QSbgrsBsA2uhy2hLLL1K.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250631,
+        "name": "Mr. Roboto",
+        "overview": "A rogue cyborg guidance counsellor begins to implant devices into students' bodies.",
+        "air_date": "2000-07-29",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": "/u7cFdQ7miv2PAsDM2KQrtAjkEUQ.jpg",
+        "vote_average": 9.5
+      },
+      {
+        "id": 250634,
+        "name": "Rob: Zombie",
+        "overview": "Lori gets Merton to revive her dead boyfriend but she did not expect what was going to happen next.",
+        "air_date": "2000-08-05",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": "/7GcblqyT0tKYh4ozrrt1DGGnN15.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250636,
+        "name": "Fear and Loathing in Pleasantville",
+        "overview": "A phobiist, which is a vampire that feeds on terror, and puts victims into a nightmare that would frighten them until they are dead.",
+        "air_date": "2000-08-19",
+        "season_number": 2,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": "/ksgwKUCHYCyZjTb8dR4uW2RKfA5.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250642,
+        "name": "Faltered States",
+        "overview": "Merton goes to look for a job to impress a girl at his school. And when he finds a well-paying job in an advertisement in the newspaper, he went for it. In this job, he would be submerged in a tank and the Dr. Laszlo would run experiments on him to awaken a dorment part of the body, and awakening this transformed Merton into a creature.",
+        "air_date": "2000-08-26",
+        "season_number": 2,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": "/hOXBOpCT7Aoh5KmvJWT6PIMxbzR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250646,
+        "name": "Butch Is Back",
+        "overview": "Butch Jenkins is released from \"\"The Creature From The Atomic Lunar Crater...Returns!\"\" and now he is getting Lori to go with him back into the film.",
+        "air_date": "2000-09-02",
+        "season_number": 2,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": "/8Ay0i2R9Qdnex2syz9kGBxB68nv.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250647,
+        "name": "Voodoo Child",
+        "overview": "A new nurse is in the school and is following Merton around. To get Merton to come to him, he uses voodoo. The Voodoo Doctor wants Merton to be his apprentice and to teach him everything about Voodoo, and Merton accepted the deal. He was given the order not to tell anybody about the secret, and when he told Tommy, and Male Nurse St. Jacques found out, he wants to kill Tommy using Merton and dismissing Merton from the apprenticeship to him.",
+        "air_date": "2000-09-08",
+        "season_number": 2,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": "/yGGciZYD5upWk3fPlWq9yvF1x9H.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250653,
+        "name": "She Will, She Will Rock You",
+        "overview": "A transfer student comes to learn at the Pleasantville High School and Merton likes her, and Tommy tries to ask the girl to go with Merton, but she does not like Merton. When she found out that Tommy is a werewolf, she began to like Tommy. She was Medusa, a woman to turns people who crosses her into stone, and when she realizes that Tommy likes Lori, Medusa goes after her.   Also Tommy finds Merton hugging Lori and gets mad. When Medusa is about to turn Tommy into stone Merton jumps in the way and is now a statue.",
+        "air_date": "2000-09-09",
+        "season_number": 2,
+        "episode_number": 21,
+        "runtime": null,
+        "still_path": "/pvqJM0MBJ7NO0Wnl41mzMq7ScCL.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250655,
+        "name": "The Kiss Of Death",
+        "overview": "While Merton was writing a new song for a song competition, Death returns for Tommy, but Merton and Tommy review all the good deeds that Tommy has done over the past 2 seasons.",
+        "air_date": "2000-10-07",
+        "season_number": 2,
+        "episode_number": 22,
+        "runtime": null,
+        "still_path": "/yCfMBINF9TtkZosnN3capJF8aIX.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250766,
+        "name": "Stone Free",
+        "overview": "Tommy and Lori finds a way to get Merton out of his stone state, by purchasing potion from an underground group of people. Maxwell Fong wants $1000 for the potion, but Tommy and Lori does not have that much money, so Tommy traded in his Elway Rookie Card for the money.   When they used the potion on Merton, it worked but Merton's senses were lost, so Tommy and Lori visit Fong again to get the antidote to the poison in his body. Fong offered it for $5000 but when he found out that Tommy was a Werewolf, he decided to have Tommy battle his champion in a no rules match, and if he wins, he receives the potion. Tommy did not know that he was up against a Cyclopes.",
+        "air_date": "2001-10-27",
+        "season_number": 3,
+        "episode_number": 1,
+        "runtime": null,
+        "still_path": "/rFO9u7cfbazI7m7YBbJHOpFT2xI.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250769,
+        "name": "Everybody Fang Chung Tonight",
+        "overview": "While doing his late night radio show, Merton finally meets the woman of his dreams.  There's just one problem - she turns out to be a vampire.   This is no ordinary vampire, she drinks the blood of werewolves, and because these creatures are very rare, she was dying out along with her fellow vampire friend. So when they found out that Tommy Dawkins was a werewolf, they tricked Merton into becoming a vampire and now he must destroy Tommy to survive...",
+        "air_date": "2001-11-03",
+        "season_number": 3,
+        "episode_number": 2,
+        "runtime": null,
+        "still_path": "/36m53DfuP0wHnOxRvCsaq3XXVGA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250777,
+        "name": "I Dream of Becky",
+        "overview": "Merton's sister Becky finds a genie in a bottle and wishes for Tommy to fall in love with her.   Along with that wish, she was also granted a disappearance of a blemish and to make a forcefield that would not let Merton come 10 feet near her. And once all her wishes were granted, the genie escapes the bottle and Becky becomes stuck inside the bottle for the next couple hundred thousand years. Tommy and Merton must try to release Becky before the Genie runs too far away.",
+        "air_date": "2001-11-10",
+        "season_number": 3,
+        "episode_number": 3,
+        "runtime": null,
+        "still_path": "/qczGoCehvM2SgTDEYsngH6LGvAT.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250778,
+        "name": "Stormy Weather",
+        "overview": "When Merton finds a real superhero to join his new League of Decency, Tommy suspects that Stormfront is more interested in fame than in doing good deeds.   Tommy and Lori decide to quit his \"\"team\"\" because Merton thinks they were the sidekicks of Stormfront because he was better than both of them. Stormfront causes havoc in the city of Pleasantville but he poses as a hero when he relinquishes the disaster. He also stole fame from Tommy Dawkins.",
+        "air_date": "2001-11-17",
+        "season_number": 3,
+        "episode_number": 4,
+        "runtime": null,
+        "still_path": "/937bCu0hnlwDnMMemxlKcpS88Xi.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250779,
+        "name": "Anti-Claus Is Coming to Town",
+        "overview": "Merton finds a way to enter Tommy's head, and see all what Tommy sees, hear what all Tommy's thoughts were, and the ability to control Tommy's body - The Janitor's Closet.   With this new discovery, Merton helps Tommy get Lori to get back together, and when Merton realized that he would use Tommy's werewolf powers to get revenge on a new student in school that has been threatening and bullying Merton, whose name was Bucky.   After this defeat, Bucky noticed the secret entrance too and uses Tommy's werewolf body to get back at Merton, and now Merton, Lori, Tommy, and Bucky are in a battle in Tommy's head for control.",
+        "air_date": "2001-12-01",
+        "season_number": 3,
+        "episode_number": 5,
+        "runtime": null,
+        "still_path": "/g6D29RYLOJAypwbWiuo5u2bTPKQ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250780,
+        "name": "Hellection",
+        "overview": "Merton's ex-girlfriend, Hilary Choate, was running for president of the school, and Merton was trying to ruin her campaign, and Hilary said to Merton that if she won, she would disband the \"\"Goth Club\"\", so he went to Tommy to make him start a campaign for president, running against Hilary, because he was very popular.   When Hilary said to Mr. McGovern that she would give her soul to win the election, this tweaked Mr. McG's interest and made sure that Hilary had won the election, so he could enter her soul so he would not have to be thrown away by the captain in hell.   Merton and Tommy must save her soul before Mr. McGovern takes her sould back into the underworld.",
+        "air_date": "2001-12-08",
+        "season_number": 3,
+        "episode_number": 6,
+        "runtime": null,
+        "still_path": "/tvMFgeIVqcYoznhfdSw4KfZ3LAC.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 953770,
+        "name": "Being Tommy Dawkins",
+        "overview": "Merton noticed that Pleasantville once held a witch trial while fetching the basketball for a game between Tommy, Lori, Merton, Chuck and his friends. A conversation led to Merton saying that he had a girlfriend, and remembered the name of the witch who was burned at the stake.   After repeating her name three times, she was released from the tree. Chuck told them that he wanted Merton to bring along his girlfriend to the Factory.   Merton had to come up with a plan fast because he did not have a girlfriend but the witch came to the rescue, and she became Merton's girlfriend for a reward for releasing her from the tree.   When the girl was getting on Merton's nerves, he had to break up with her, but Lori told Tommy and Merton that the witch had brutally killed her ex-boyfriends because they were trying to break up with her, and that was why she was burned to death.",
+        "air_date": "2001-12-15",
+        "season_number": 3,
+        "episode_number": 7,
+        "runtime": null,
+        "still_path": "/b647DPXEHL0sREMTEYtQ3tGtfHr.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250784,
+        "name": "Save the Last Trance",
+        "overview": "When a man in a Santa Claus suit and a sleigh, the gang is convinced that he was Santa Claus, and they help him fix his sleigh before he entered the sky again. When he discover the real Santa Claus, the real one explains to Tommy, Merton, and Lori about what happened with him and his brother, Roger who stole the Santa suit, which contained magic that helps Santa Claus do all those amazing things. The gang teams up with Santa Claus to save Christmas from being ruined by his evil brother - the Anti-Claus.",
+        "air_date": "2001-12-22",
+        "season_number": 3,
+        "episode_number": 8,
+        "runtime": null,
+        "still_path": "/npC8w35cF0iL7duetXZLbFdzKN9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250786,
+        "name": "N'Sipid",
+        "overview": "Everyone is out to see the new music band, N'Sipid, but they don't know that this new group is aliens sent to Earth to pick up girls and transport them back to their planet. Tommy also wanted to be part of their group, so he must practise dance moves, with the instructions from Dean, his brother.   When Merton realizes that Becky has escaped from the house, he knew that the only place she would be is the N'Sipid concert. So, he arrives at the stadium, and he finds Lori and Tommy there. He tries to obtain help from Tommy, but he did not want to help out. Merton had to try to sneak pass the bodyguard, Tim to get backstage, so he disguised himself as a girl.   When he was accepted, he reached the room where the group was, and he finds out that they were reptillian creatures. He was captured and trapped in a pod, which would be sent to the Sun.   When Tommy and Lori found out what Merton was gone for too long, they decided to search for him. When they found Devin, they knocked him out and",
+        "air_date": "2002-01-06",
+        "season_number": 3,
+        "episode_number": 9,
+        "runtime": null,
+        "still_path": "/8HYWgxvtdfHrXTNktxjwypwp7gA.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250788,
+        "name": "Very Pale Rider",
+        "overview": "Merton's role-playing game comes to life, as he is transported to another dimension where he must fight a real fire-breathing monster. Afraid, he decided to return to Merton's world and retrieve help from Tommy. The only problem is that Tommy is acting like Gandhi. The monster, who was a Shederack enters their world, and Tommy, and Merton has to destroy it before he destroys Pleasantville, and so it cannot return to Ursula's world and rule it.",
+        "air_date": "2002-01-19",
+        "season_number": 3,
+        "episode_number": 10,
+        "runtime": null,
+        "still_path": "/njVRQQsUbOWy8kjhJMIZBmY96Eq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250789,
+        "name": "Play It Again, Samurai",
+        "overview": "Merton notices an attractive Japanese girl at the factory and falls for her.  She actually is attracted to him but tells him that they are too different so they can never be together.  Merton misinterprets this and learns all about Japanese culture in an attempt to whoo her.  This also fails to win her over even though she obviously likes him.  Merton steals a kiss from her and then his trouble begins.  Lori reveals that the girl is actually a cursed girl from a fairy tale and that anyone who kisses her will be killed by an evil 900 year old samurai.   In an amusing sub-plot Tommy has to do community service at the Hungry bucket.",
+        "air_date": "2002-02-08",
+        "season_number": 3,
+        "episode_number": 11,
+        "runtime": null,
+        "still_path": "/4B7oyZ19yZjk0Tb8gi6V3UqctXU.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250790,
+        "name": "Dances Without Wolves",
+        "overview": "One day, Tommy wishes that he is no longer the Pleasentville WereWolf. And it comes true. Tommy starts to like, how he can act like a normal teenager. But then he runs into the new evil Pleasentville werewolf and the new captain of the football team, who turns out to be his old friend Chuck. Even worse, Merton and Lori do not know who he was, and they weren't able to help him stop Chuck before he causes more damage, mayhem and chaos in Pleasantville.   Tommy had to explain to Merton everything, and Merton believed him partially until they encountered Chuck who has about to attack Lori. During a battle between Tommy and Chuck, Tommy was bitten and he became a werewolf again. Using his new powers, he defeated Chuck, and he was transported back to his normal life, where he was the Pleasantville werewolf, the football captain, and where he had good friends.",
+        "air_date": "2002-02-10",
+        "season_number": 3,
+        "episode_number": 12,
+        "runtime": null,
+        "still_path": "/jvLokDFHj955UlyFgEkUXcotnB9.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250792,
+        "name": "Baby on Board",
+        "overview": "Merton began to look for a woman up above the stars after not being able to attract anyone on Earth. His interplanetary personal ad received a reply, and a visit from a mysterious alien leaves Merton pregnant.   Lori is trying very hard to get into a college but Tommy and Merton kept interrupting them. Finally Tommy takes Lori and the Interviewer up to the space ship. Meaning another person finds out about Tommy and his and his friends' secret lives.",
+        "air_date": "2002-03-03",
+        "season_number": 3,
+        "episode_number": 13,
+        "runtime": null,
+        "still_path": "/eFdKhLVApDMjxzgx6iQogGVu9O7.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250793,
+        "name": "The Boy Who Tried Wolf",
+        "overview": "Tommy accidentally bites Merton, turning him into a werewolf too while a Werewolf Hunter was in town. Lori and Tommy told him to use wolfsbane to reverse him back into fully human before he becomes fully werewolf, but Merton tricks them, and he continues his life as a werewolf. Tommy and Merton have a little fun because now Merton is athletic. But Merton is not like Tommy, because he becomes evil and causes trouble in Pleasantville. All of Tommy's plans to retrieve Merton and change him back had failed. There are only two ways to get rid of a werewolf: A silver bullet through the heart, which is obviously out; and Werewolf anti-bodies, which Lori has in her bloodstream from when she almost turned. The only problem with that is there is a possibility that she will turn too. Merton tricks Tommy into the trap he fell into and Tommy almost gets tranquilized. Merton uses silver-nitrate gas to weaken Tommy. Lori tells Merton that she's decided to be a werewolf too and Merton bites but then c",
+        "air_date": "2002-03-10",
+        "season_number": 3,
+        "episode_number": 14,
+        "runtime": null,
+        "still_path": "/djFvYfHrv45Jrlz5KZJspaf45Ly.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250794,
+        "name": "The Mertonator",
+        "overview": "An evil cyborg that looks a lot like Merton, from the future has been sent back to Pleasantville to kill Tommy. At school it blasts Tommy, but it seems that it was a GOOD cyborg from the future sent to protect Tommy Also the Merton cyborg poses for the school calendar and whose the photographer. Tommy teaches the Tommy cyborg to dance. They find out that now that the Tommy cyborg's mission is complete, he will self destruct and so will the Mertonator. But at the Hungry Bucket the Mertonator was on a date. I destroys the Tommy robot but Tommy destroys the Mertonator.",
+        "air_date": "2002-03-17",
+        "season_number": 3,
+        "episode_number": 15,
+        "runtime": null,
+        "still_path": "/r8SYQPnxpivlUEIEK6dU65EWs3v.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250796,
+        "name": "What's Vlud Got to Do with It?",
+        "overview": "A princess from a kingdom of werewolves falls in love with Tommy, while Merton is attracted to her hunchbacked handmaiden.",
+        "air_date": "2002-03-29",
+        "season_number": 3,
+        "episode_number": 16,
+        "runtime": null,
+        "still_path": "/6rCj0fX4d8WheC5zjCDxHPCtDWR.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250797,
+        "name": "There's Something About Lori",
+        "overview": "A mysterious phantom, the \"\"Phantom of the Factory\"\" with his \"\"Mini-Me\"\" apprentice mistakenly thought that his long lost love had come back but it was actually Lori. He tried to get rid of all her lovers so that he can stay with her forever. While Merton aggressively pushed his theatrical masterpieces for a stage show. Rejected by the judges, he continued to develop his acting and musical skills to perform in the upcoming Pleasantville Musical concert.   In the finale of this episode, a wonderful musical performance was acted out by Tommy, Merton, Lori, the Phantom of the Factory, and his sidekick.",
+        "air_date": "2002-03-31",
+        "season_number": 3,
+        "episode_number": 17,
+        "runtime": null,
+        "still_path": "/5jcDJyDi5SipyjZQZqzpJGCjbGH.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250798,
+        "name": "Switch Me Baby One More Time",
+        "overview": "A girl who is obsesed with Lori switches bodies with her. Tommy and Merton don't believe Lori in Alices's body but become suspicious at Alice in Lori's body, because she doesn't know what 'wolf out' means. They become even more suspicious when 'Lori' cries. Their suspicions are confirmed when 'Alice' knows Tommy's sercret and 'Lori' doesn't.   A subplot is Merton has his own tv show in which a guest star is an rival of his. 'Alice' 'Lori' and Tommy(wolfed out) crash it. Merton averts the camera. The strange creature that Mertons rival Fong (remember him?) brought gets removed from its own body by Alice, in Lori's body. Metron tells them that the three of them have to hold each others hands to undo what Alice did. With the help of Fong they get the three to hold hands. Lori pulls the creature from her body and the creature(what was it called?) pulls Alice from it's body and Alice disappears.",
+        "air_date": "2002-04-06",
+        "season_number": 3,
+        "episode_number": 18,
+        "runtime": null,
+        "still_path": "/2CbpadLdHv1gf3LwvEu2LlqgLeE.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250799,
+        "name": "What's the Story, Mourning Corey",
+        "overview": "Actor Corey Feldman shows up in Pleasantville looking for his old friend Corey Haim, the late vampire.",
+        "air_date": "2002-04-20",
+        "season_number": 3,
+        "episode_number": 19,
+        "runtime": null,
+        "still_path": "/tM8bt9VNCU7rfxRiYDtDdFgikkZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250800,
+        "name": "Thanks",
+        "overview": "There is something about Sloane. Tommy is letting Merton ask her to the prom. Lori is going with a freshman. Sloane tries to kiss Tommy and Merton thinks that Tommy had betrayed him.  Merton tries to ask her to the prom and she kisses him. The next day Tommy and Lori haven't seen Merton at all, literally even thought he is right in front of them. In fact Tommy passes right through him. Sloane asks Tommy out and he declines but Sloane convicese him.   When Tommy arrives at Sloane's house he and Merton find something. Gil from the Werewolf Syndicate. Tommy finds out that Merton is dead by Sloanes kiss. He agrees to give up 'the wolf' for the returnof Merton. Just before Gil activates the machine, Merton posses Sloane and kisses himself. Sloane starts shooting kisses of death. Tommy is a little perterbed that this may be their last battle. Tommy throws a kiss back at Sloane, destroying her. Tommy messes Gil's hair because his do has been bothering him since the day he met him.   Merton mo",
+        "air_date": "2002-04-27",
+        "season_number": 3,
+        "episode_number": 20,
+        "runtime": null,
+        "still_path": "/oHNX6BdvMlBj45qO2basXNeRTpq.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 250801,
+        "name": "The Sum of All Fears",
+        "overview": "As the season and series finale, actors Brandon Quinn, Danny Smith, and AimÃ©e Castle host their own \"\"Best of\"\" Episode, featuring best episode, best villains (Male and Female), etc... and some outtakes and deleted scenes.",
+        "air_date": "2002-05-04",
+        "season_number": 3,
+        "episode_number": 21,
+        "runtime": null,
+        "still_path": "/4SHmTaIHrb48t81EydM2q7m6QqZ.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0189392:1:1",
         "title": "Pilot",
+        "released": "1999-04-02",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1999-04-02T00:00:00.000Z",
         "overview": "Tommy Dawkins was in the woods celebrating the start of his senior year, when he was attacked by a werewolf. He became a Werewolf and seeks help from a unpopular student, Merton J. Dingle.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/1/w780.jpg",
-        "moviedb_id": 250656
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rAy0u8k4g774Vrn34S9oc4NQbtJ.jpg",
+        "runtime": 22
       },
       {
         "id": "tt0189392:1:2",
         "title": "The Bookmobile",
+        "released": "1999-04-09",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1999-04-09T00:00:00.000Z",
         "overview": "The Bookmobile rolls into town, and the librarian that runs this bookmobile strolls into cities, and turns patrons into books.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/2/w780.jpg",
-        "moviedb_id": 250708
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fpIYzbsDf4qhz8CNRw2lFSo7rq7.jpg",
+        "runtime": 22
       },
       {
         "id": "tt0189392:1:3",
         "title": "Butch Comes to Shove",
+        "released": "1999-04-16",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1999-04-16T00:00:00.000Z",
         "overview": "While watching a boring and old educational film for detention, Tommy and Merton discovers that the bully from the movie, Butch got bored of his world and would like to enter the real world to capture a girl and take her back to the film, and the girl that he wanted was Stacey Hanson.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/3/w780.jpg",
-        "moviedb_id": 250709
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AtdZzsqUggyaTWgjN73s57tP0my.jpg",
+        "runtime": 22
       },
       {
         "id": "tt0189392:1:4",
         "title": "Cat Woman",
+        "released": "1999-04-30",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1999-04-30T00:00:00.000Z",
         "overview": "A foreign exchange student named Carole enters Pleasantville High and Tommy decides to focus on her instead of Stacey but he does not know who to choose. Carole is a Cat Woman and she is jealous of Stacey and tries to destroy her.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/4/w780.jpg",
-        "moviedb_id": 250738
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vUXv8GgB4jUA8WPY78SAFeBe4FC.jpg",
+        "runtime": 22
       },
       {
         "id": "tt0189392:1:5",
         "title": "Witch College",
+        "released": "1999-05-07",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1999-05-07T00:00:00.000Z",
         "overview": "Sorority Witches went looking for new members and they found Stacey. Stacey decides to join them while Merton starts a android screenplay, but Tommy finds out about the sorority group and tries to release Stacey from their club.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/5/w780.jpg",
-        "moviedb_id": 250744
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nXxVvBuxVPLgK5hFJuZgbbGIKAa.jpg",
+        "runtime": 22
       },
       {
         "id": "tt0189392:1:6",
         "title": "The Pleasantville Strangler",
+        "released": "1999-05-14",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1999-05-14T00:00:00.000Z",
         "overview": "When his ghost was freed from the bottom of a well, he goes hunting again. When he was alive, he was very famous for strangling people, but now he is dead, he is more powerful, searching for a man named Thomas Dawkins.   This time he can switch bodies whenever his temporary body is touched, and he has to find Tommy Dawkins and kill him.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/6/w780.jpg",
-        "moviedb_id": 250742
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m2aaTNZ9PpsjoQOFfPRjrwfgIvl.jpg",
+        "runtime": 22
       },
       {
         "id": "tt0189392:1:7",
         "title": "Stage Fright",
+        "released": "1999-05-21",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1999-05-21T00:00:00.000Z",
         "overview": "A cable man named Santini visits Pleasantville and finds some people who hooked up cable lines to get cable for free and would not stand for that so he transported those humans into television shows.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/7/w780.jpg",
-        "moviedb_id": 250746
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1Hy995EMW1FKgqZqfjZORdpAWPO.jpg",
+        "runtime": 22
       },
       {
         "id": "tt0189392:1:8",
         "title": "That Swamp Thing You Do",
+        "released": "1999-05-28",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1999-05-28T00:00:00.000Z",
         "overview": "25 years ago, a biology teacher falls into a swamp and he was transformed into a creature that resurfaces in the present time, but he still acts like when he was 25 years ago. His fiancÃ© was about to marry Hugo, so Tommy, Merton and Stacey try to help out.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/8/w780.jpg",
-        "moviedb_id": 250747
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l0Wg9Zlr32E67v1RXvTq2NQ1jPp.jpg",
+        "runtime": 22
       },
       {
         "id": "tt0189392:1:9",
         "title": "Muffy the Werewolf Slayer",
+        "released": "1999-06-04",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1999-06-04T00:00:00.000Z",
         "overview": "A new girl is in town, and Merton became friends with her. She was looking for a werewolf in the town and he thought Merton would know. Merton said he would not tell, but soon, her did and now he is in trouble because that girl was a werewolf slayer. While Merton was dealing with that problem, Tommy was searching to destroy a soulsucker who sucks souls as a door-to-door encyclopaedia salesman.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/9/w780.jpg",
-        "moviedb_id": 250748
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9UK2G4fxw4sQsFm2hIFh4KR8sYP.jpg",
+        "runtime": 22
       },
       {
         "id": "tt0189392:1:10",
         "title": "Stalk Like an Egyptian",
+        "released": "1999-06-11",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1999-06-11T00:00:00.000Z",
         "overview": "When Merton reads the Egyptian print on the tomb of Bud, he is released from death and uses a teenager disguise while in public to search for a queen, and destroy the world. Tommy and Merton realized that the mummy has arisen from the dead and is trying to make Stacey his queen.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/10/w780.jpg",
-        "moviedb_id": 250749
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qzwpdU7IVXXvcnyRZyt56bBY1dM.jpg"
       },
       {
         "id": "tt0189392:1:11",
         "title": "Flugelhoff",
+        "released": "1999-06-18",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "1999-06-18T00:00:00.000Z",
         "overview": "A lycanthrope expert named Flugelhoff visits Pleasantville to help cure Tommy. But Merton and Tommy did not realize that Flugelhoff was trying to take the werewolf DNA and other components to create an army of werewolves to take over the world.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/11/w780.jpg",
-        "moviedb_id": 250750
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g8t6S7VT3zHA4EEFxa71CGrT1pb.jpg"
       },
       {
         "id": "tt0189392:1:12",
         "title": "Invisible Merton",
+        "released": "1999-06-25",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "1999-06-25T00:00:00.000Z",
         "overview": "Merton's old nemesis returns to his town, Alistair Black. He wants to take revenge on Merton by running for the Gothic Fantasy Guild, and surprisingly, he won and made Tommy his vice president. Merton did not know that at the election speeches, Alistair put a spell on Merton making him slowly invisible.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/12/w780.jpg",
-        "moviedb_id": 250752
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tMXZ2LxPLIejB5rbrEXHWrPXkc1.jpg"
       },
       {
         "id": "tt0189392:1:13",
         "title": "The Wolf Is Out There",
+        "released": "1999-07-02",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "1999-07-02T00:00:00.000Z",
         "overview": "A mob along with Tim and Travis tries to track down the werewolf and kill it.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/13/w780.jpg",
-        "moviedb_id": 250753
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p2cfhMMHKaJFhcEzEi68yP8CKRG.jpg"
       },
       {
         "id": "tt0189392:1:14",
         "title": "Interview with a Werewolf",
+        "released": "1999-07-09",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "1999-07-09T00:00:00.000Z",
         "overview": "A florist sets Merton on a date with her nice, but he did not know they were both the same person who was trying to suck the life energy out of people like Merton, making him older and older until he dies.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/14/w780.jpg",
-        "moviedb_id": 250755
+        "thumbnail": "https://image.tmdb.org/t/p/w500/92AxgZGJTVVZXmtWcej5YyOLi8j.jpg"
       },
       {
         "id": "tt0189392:1:15",
         "title": "Fangs for the Memories",
+        "released": "1999-07-23",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "1999-07-23T00:00:00.000Z",
         "overview": "It's blood giving time for the Blood Drive, and Tommy decides to give blood. A group of vampires are in Pleasantville and Tommy did not like it when they were crowding around Stacey and pressuring her, so he stepped in. Later, Tommy found out from Merton that if he donated his blood, he gave wolf blood, so they returned to the blood drive to obtain the bag of blood, but when they got there, they found some vampires. They have to find someway to stall the vampires so they can get another plan ready to destroy them.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/15/w780.jpg",
-        "moviedb_id": 250756
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3As6wu50LCxNtg2xIbSIE6fmj02.jpg"
       },
       {
         "id": "tt0189392:1:16",
         "title": "Time and Again",
+        "released": "1999-07-30",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "1999-07-30T00:00:00.000Z",
         "overview": "A man gives Merton a watch that can reverse time whenever he wants but he wants something in return.....His intelligence. As he continues to use the watch for any purposes, he loses information in his brain and he becomes dumber and dumber until he is like a baby.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/16/w780.jpg",
-        "moviedb_id": 250758
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kjEr5x2pp3r361ScPElrM1fNgtv.jpg"
       },
       {
         "id": "tt0189392:1:17",
         "title": "Big Bad Wolf",
+        "released": "1999-08-06",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "1999-08-06T00:00:00.000Z",
         "overview": "In an Indian chant given by Merton, Tommy releases his dark side, but he did not know that he was separated into two parts, light and dark. Now bad things from the dark Tommy are ruining Tommy's life.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/17/w780.jpg",
-        "moviedb_id": 250759
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vZnbp5PlnZvWsqgRneIWgJI2veJ.jpg"
       },
       {
         "id": "tt0189392:1:18",
         "title": "Scary Terri",
+        "released": "1999-08-13",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "1999-08-13T00:00:00.000Z",
         "overview": "A shy girl ridiculed by classmates mistakes Tommy's friendship for affection, and she gets angry and uses her telekinetic powers when she sees Tommy and Stacey together.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/18/w780.jpg",
-        "moviedb_id": 250761
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pMSVNDtl58eHOJrHa5PzAyO2xBD.jpg"
       },
       {
         "id": "tt0189392:1:19",
         "title": "Hair Today, Gone Tomorrow",
+        "released": "1999-08-20",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "1999-08-20T00:00:00.000Z",
         "overview": "A new substitute teacher is in the building, acting cool and everything, and Tommy finds out that this new guy, Mr. Dunleavy is a real werewolf And is THE wolf who bit Tommy. So Tommy hangs out with his 'dad' a lot. He ignored Merton's guess on that Mr. Dunleavy is evil.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/19/w780.jpg",
-        "moviedb_id": 250762
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9WdFqw4CnzGgLcG87D2uItDjeS9.jpg"
       },
       {
         "id": "tt0189392:1:20",
         "title": "The Exor-Sis",
+        "released": "1999-08-27",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "1999-08-27T00:00:00.000Z",
         "overview": "Merton was going to throw a party but no one would receive his invitations, plus Tommy and his buddies make fun of Merton, hurting his feelings. When Merton confronts him about it Tommy starts to 'wolf out' but Merton won't help. But accepts Tommy's help after a big announcement Tommy makes in the cafeteria. So Tommy helps him out on the appearance of theparty. Meanwhile, Merton's sister is possessed by a demon from a locker under the school. Merton gets caught but doesn't get in trouble because of 2 things. They were happy he was trying to fit in, and they get a hot tub.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/20/w780.jpg",
-        "moviedb_id": 250763
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y84DwGPFoLvUQTUJhKE6T2Iq8XL.jpg"
       },
       {
         "id": "tt0189392:1:21",
         "title": "Don't Fear the Reaper",
+        "released": "1999-09-03",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "1999-09-03T00:00:00.000Z",
         "overview": "No good deed goes unpunished, and when Tommy saved a man from Death, Death tries to take Tommy's soul while Merton works on his movie version of \"\"Romeo and Juliet\"\" and sees if Tommy is good enough to be Romeo.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/21/w780.jpg",
-        "moviedb_id": 250764
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vA4bfH8N0zpv3qzGUCGqeDBt1FA.jpg"
       },
       {
         "id": "tt0189392:1:22",
         "title": "Game Over",
+        "released": "1999-09-24",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "1999-09-24T00:00:00.000Z",
         "overview": "Tommy beats the record-breaking score on an arcade game, but they did not know what happened next, the game froze. When they left, Dirk Stryk'em is released from the arcade game and looks for Tommy Dawkins to destroy.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/1/22/w780.jpg",
-        "moviedb_id": 250765
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mDoQhjme1FjLNoutwXjhxWYg1yd.jpg"
       },
       {
         "id": "tt0189392:2:1",
         "title": "Hello Nasty",
+        "released": "2000-03-18",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2000-03-18T00:00:00.000Z",
         "overview": "The reason for the losing streak of 75 years for Pleasantville against a team is because of a curse from Branco Nastovich, a player who smashed his head into a goal post. When Tommy runs through Bronco and scored a goal, Nasty goes after Tommy.   Plus Lori gets expelled for the damage to her school's trophie case and now goes to Tommy and Merton's school.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/1/w780.jpg",
-        "moviedb_id": 250617
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fdnbxqiFNzIsUd9f2FnJ4PTW2ei.jpg"
       },
       {
         "id": "tt0189392:2:2",
         "title": "Frank Stein",
+        "released": "2000-03-25",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2000-03-25T00:00:00.000Z",
         "overview": "Merton signs up for a quizbowl, ready to win the contest, but he does not have a partner so he decides to go with Tommy because all the other choices were already taken. When Merton does a great job at the rounds, a man comes to interview him but Merton did not know that man was trying to take his brain and put it into his monster creation, Frank Stein, to make him alive!",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/2/w780.jpg",
-        "moviedb_id": 250618
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y46147pR4C9JfXn31eA2YocWTxx.jpg"
       },
       {
         "id": "tt0189392:2:3",
         "title": "Commie Dawkins",
+        "released": "2000-04-01",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2000-04-01T00:00:00.000Z",
         "overview": "Tommy and Merton uses a wormhole to travel back in time to take a look, but a Russian enters the wormhole to change history and take over the world.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/3/w780.jpg",
-        "moviedb_id": 250619
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eMgpKnMN3rJg0jSOb87yJzbZfyI.jpg"
       },
       {
         "id": "tt0189392:2:4",
         "title": "The Girl Who Spied Wolf",
+        "released": "2000-04-08",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2000-04-08T00:00:00.000Z",
         "overview": "The Evil Werewolf Syndicate wants Tommy to join, whether he likes it or not. AND Lori finds out about Tommy's secret.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/4/w780.jpg",
-        "moviedb_id": 250620
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hXpKZGaTsjMD2NYj8PBr87ymK3Y.jpg"
       },
       {
         "id": "tt0189392:2:5",
         "title": "Apocalypse Soon",
+        "released": "2000-04-15",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2000-04-15T00:00:00.000Z",
         "overview": "A travelling wrestler, Dr. Apocalypse along with his fellow referee comes to Pleasantville and defeats T and T and his winning streak is 665 without any losses, and they would be going to the next town to collect their final win to destroy the world but Tommy wasn't going to let that happen. It is now time for Tommy to wrestle the Apocalypse.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/5/w780.jpg",
-        "moviedb_id": 250621
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tIVcxS7ztGmDY4y1Xyb3GJ7WwiO.jpg",
+        "runtime": 30
       },
       {
         "id": "tt0189392:2:6",
         "title": "The Sandman Cometh",
+        "released": "2000-04-22",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2000-04-22T00:00:00.000Z",
         "overview": "The Sandman enslaves people that are sleeping, and he makes them work to find a special kind of sand that will make the person who touches it, sleep forever. Tommy and Merton must find a way to defeat the Sandman before the world is asleep forever.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/6/w780.jpg",
-        "moviedb_id": 250622
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sAralQ2JLQF3SwIk4rlkjaexknR.jpg"
       },
       {
         "id": "tt0189392:2:7",
         "title": "The Geek Shall Inherit the Earth",
+        "released": "2000-05-06",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2000-05-06T00:00:00.000Z",
         "overview": "The demon comes to attack an innocent child, and Tommy and Merton decides this innocent child is Lester, so they try to hide Lester from the Demon, and then Tommy and Merton finds out that Lester is the Demon, and they must save Lori from being a sacrifice for Lester and stop the demons from inheriting the world.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/7/w780.jpg",
-        "moviedb_id": 250623
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vxdHQqxLE1mmVBc3pn7eqr7a9EK.jpg"
       },
       {
         "id": "tt0189392:2:8",
         "title": "Imaginary Fiend",
+        "released": "2000-05-13",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2000-05-13T00:00:00.000Z",
         "overview": "When Merton was collecting toys for the toy drive, Vince, his Imaginary Friend when he was a little child returns and discovers many of Merton's interests and desires, and helps him out but when Merton got him made, he went crazy and destroyed everything in sight.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/8/w780.jpg",
-        "moviedb_id": 250624
+        "thumbnail": "https://image.tmdb.org/t/p/w500/okq5ozT5jBmSy2l9WZAuUL7D9BB.jpg"
       },
       {
         "id": "tt0189392:2:9",
         "title": "101 Damnations",
+        "released": "2000-05-20",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2000-05-20T00:00:00.000Z",
         "overview": "Tommy has a new puppy but he did not know he was the guardian of the Underworld, Cerebrus. He tries to deal with Sparky's problems like peeing Fire and he has to keep the angry mob out to kill the werewolf.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/9/w780.jpg",
-        "moviedb_id": 250625
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Powmaw7TSrAOvrmzmzZssSUW4D.jpg"
       },
       {
         "id": "tt0189392:2:10",
         "title": "Mind Over Merton",
+        "released": "2000-06-03",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2000-06-03T00:00:00.000Z",
         "overview": "After being rejected for MENTA, Merton wants to show his intelligence by making a potion that would increase intelligence, but it fell into the wrong hands, Tim and Travis. Now they use their powers to track down the werewolf.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/10/w780.jpg",
-        "moviedb_id": 250626
+        "thumbnail": "https://image.tmdb.org/t/p/w500/toVHV9hqeO3GzJ3zetuAoeegCIf.jpg"
       },
       {
         "id": "tt0189392:2:11",
         "title": "Blame It on the Haim",
+        "released": "2000-06-10",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2000-06-10T00:00:00.000Z",
         "overview": "Corey Haim is shooting his new movie in Peasantville and he decides to add Lori to his film, and make her his vampire bride. While Merton is Corey's assistance and Tommy is angry at Corey for stealing his girlfriend.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/11/w780.jpg",
-        "moviedb_id": 250627
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AdJPyLMNjYEwcKmXZ15AgVjKlJu.jpg",
+        "runtime": 22
       },
       {
         "id": "tt0189392:2:12",
         "title": "Pleased to Eat You",
+        "released": "2000-06-17",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2000-06-17T00:00:00.000Z",
         "overview": "Merton tries to find new friends because he was rejected by Tommy, and these new friends try to fatten Merton up.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/12/w780.jpg",
-        "moviedb_id": 250628
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vRO0B9D2sH36E7d1fw4sLjsIZiX.jpg"
       },
       {
         "id": "tt0189392:2:13",
         "title": "The Manchurian Werewolf (1)",
+        "released": "2000-07-15",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2000-07-15T00:00:00.000Z",
         "overview": "The Evil Werewolf Syndicate is back on Tommy's track, this time they hypnotized Tommy into creating more werewolves. \"\"Pizza's Here\"\" is the special word, and the order is after those words, and Tommy would obey that command. Lori became a victim of Tommy's.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/13/w780.jpg",
-        "moviedb_id": 250629
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ibTPt3SOujYTcAwtLjI3pbsN4p0.jpg"
       },
       {
         "id": "tt0189392:2:14",
         "title": "The Manchurian Werewolf (2)",
+        "released": "2000-07-22",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2000-07-22T00:00:00.000Z",
         "overview": "Tommy and Merton are trapped in a lair and must find a way out and create a potion that would release Lori from her werewolf side before it is too late and she becomes a full werewolf.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/14/w780.jpg",
-        "moviedb_id": 250630
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sZvGmG5QSbgrsBsA2uhy2hLLL1K.jpg"
       },
       {
         "id": "tt0189392:2:15",
         "title": "Mr. Roboto",
+        "released": "2000-07-29",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2000-07-29T00:00:00.000Z",
         "overview": "A rogue cyborg guidance counsellor begins to implant devices into students' bodies.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/15/w780.jpg",
-        "moviedb_id": 250631
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u7cFdQ7miv2PAsDM2KQrtAjkEUQ.jpg"
       },
       {
         "id": "tt0189392:2:16",
         "title": "Rob: Zombie",
+        "released": "2000-08-05",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2000-08-05T00:00:00.000Z",
         "overview": "Lori gets Merton to revive her dead boyfriend but she did not expect what was going to happen next.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/16/w780.jpg",
-        "moviedb_id": 250634
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7GcblqyT0tKYh4ozrrt1DGGnN15.jpg"
       },
       {
         "id": "tt0189392:2:17",
         "title": "Fear and Loathing in Pleasantville",
+        "released": "2000-08-19",
         "season": 2,
         "episode": 17,
-        "number": 17,
-        "released": "2000-08-19T00:00:00.000Z",
         "overview": "A phobiist, which is a vampire that feeds on terror, and puts victims into a nightmare that would frighten them until they are dead.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/17/w780.jpg",
-        "moviedb_id": 250636
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ksgwKUCHYCyZjTb8dR4uW2RKfA5.jpg"
       },
       {
         "id": "tt0189392:2:18",
         "title": "Faltered States",
+        "released": "2000-08-26",
         "season": 2,
         "episode": 18,
-        "number": 18,
-        "released": "2000-08-26T00:00:00.000Z",
         "overview": "Merton goes to look for a job to impress a girl at his school. And when he finds a well-paying job in an advertisement in the newspaper, he went for it. In this job, he would be submerged in a tank and the Dr. Laszlo would run experiments on him to awaken a dorment part of the body, and awakening this transformed Merton into a creature.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/18/w780.jpg",
-        "moviedb_id": 250642
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hOXBOpCT7Aoh5KmvJWT6PIMxbzR.jpg"
       },
       {
         "id": "tt0189392:2:19",
         "title": "Butch Is Back",
+        "released": "2000-09-02",
         "season": 2,
         "episode": 19,
-        "number": 19,
-        "released": "2000-09-02T00:00:00.000Z",
         "overview": "Butch Jenkins is released from \"\"The Creature From The Atomic Lunar Crater...Returns!\"\" and now he is getting Lori to go with him back into the film.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/19/w780.jpg",
-        "moviedb_id": 250646
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8Ay0i2R9Qdnex2syz9kGBxB68nv.jpg"
       },
       {
         "id": "tt0189392:2:20",
         "title": "Voodoo Child",
+        "released": "2000-09-08",
         "season": 2,
         "episode": 20,
-        "number": 20,
-        "released": "2000-09-08T00:00:00.000Z",
         "overview": "A new nurse is in the school and is following Merton around. To get Merton to come to him, he uses voodoo. The Voodoo Doctor wants Merton to be his apprentice and to teach him everything about Voodoo, and Merton accepted the deal. He was given the order not to tell anybody about the secret, and when he told Tommy, and Male Nurse St. Jacques found out, he wants to kill Tommy using Merton and dismissing Merton from the apprenticeship to him.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/20/w780.jpg",
-        "moviedb_id": 250647
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yGGciZYD5upWk3fPlWq9yvF1x9H.jpg"
       },
       {
         "id": "tt0189392:2:21",
         "title": "She Will, She Will Rock You",
+        "released": "2000-09-09",
         "season": 2,
         "episode": 21,
-        "number": 21,
-        "released": "2000-09-09T00:00:00.000Z",
         "overview": "A transfer student comes to learn at the Pleasantville High School and Merton likes her, and Tommy tries to ask the girl to go with Merton, but she does not like Merton. When she found out that Tommy is a werewolf, she began to like Tommy. She was Medusa, a woman to turns people who crosses her into stone, and when she realizes that Tommy likes Lori, Medusa goes after her.   Also Tommy finds Merton hugging Lori and gets mad. When Medusa is about to turn Tommy into stone Merton jumps in the way and is now a statue.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/21/w780.jpg",
-        "moviedb_id": 250653
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pvqJM0MBJ7NO0Wnl41mzMq7ScCL.jpg"
       },
       {
         "id": "tt0189392:2:22",
         "title": "The Kiss Of Death",
+        "released": "2000-10-07",
         "season": 2,
         "episode": 22,
-        "number": 22,
-        "released": "2000-10-07T00:00:00.000Z",
         "overview": "While Merton was writing a new song for a song competition, Death returns for Tommy, but Merton and Tommy review all the good deeds that Tommy has done over the past 2 seasons.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/2/22/w780.jpg",
-        "moviedb_id": 250655
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yCfMBINF9TtkZosnN3capJF8aIX.jpg"
       },
       {
         "id": "tt0189392:3:1",
         "title": "Stone Free",
+        "released": "2001-10-27",
         "season": 3,
         "episode": 1,
-        "number": 1,
-        "released": "2001-10-27T00:00:00.000Z",
         "overview": "Tommy and Lori finds a way to get Merton out of his stone state, by purchasing potion from an underground group of people. Maxwell Fong wants $1000 for the potion, but Tommy and Lori does not have that much money, so Tommy traded in his Elway Rookie Card for the money.   When they used the potion on Merton, it worked but Merton's senses were lost, so Tommy and Lori visit Fong again to get the antidote to the poison in his body. Fong offered it for $5000 but when he found out that Tommy was a Werewolf, he decided to have Tommy battle his champion in a no rules match, and if he wins, he receives the potion. Tommy did not know that he was up against a Cyclopes.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/1/w780.jpg",
-        "moviedb_id": 250766
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rFO9u7cfbazI7m7YBbJHOpFT2xI.jpg"
       },
       {
         "id": "tt0189392:3:2",
         "title": "Everybody Fang Chung Tonight",
+        "released": "2001-11-03",
         "season": 3,
         "episode": 2,
-        "number": 2,
-        "released": "2001-11-03T00:00:00.000Z",
         "overview": "While doing his late night radio show, Merton finally meets the woman of his dreams.  There's just one problem - she turns out to be a vampire.   This is no ordinary vampire, she drinks the blood of werewolves, and because these creatures are very rare, she was dying out along with her fellow vampire friend. So when they found out that Tommy Dawkins was a werewolf, they tricked Merton into becoming a vampire and now he must destroy Tommy to survive...",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/2/w780.jpg",
-        "moviedb_id": 250769
+        "thumbnail": "https://image.tmdb.org/t/p/w500/36m53DfuP0wHnOxRvCsaq3XXVGA.jpg"
       },
       {
         "id": "tt0189392:3:3",
         "title": "I Dream of Becky",
+        "released": "2001-11-10",
         "season": 3,
         "episode": 3,
-        "number": 3,
-        "released": "2001-11-10T00:00:00.000Z",
         "overview": "Merton's sister Becky finds a genie in a bottle and wishes for Tommy to fall in love with her.   Along with that wish, she was also granted a disappearance of a blemish and to make a forcefield that would not let Merton come 10 feet near her. And once all her wishes were granted, the genie escapes the bottle and Becky becomes stuck inside the bottle for the next couple hundred thousand years. Tommy and Merton must try to release Becky before the Genie runs too far away.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/3/w780.jpg",
-        "moviedb_id": 250777
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qczGoCehvM2SgTDEYsngH6LGvAT.jpg"
       },
       {
         "id": "tt0189392:3:4",
         "title": "Stormy Weather",
+        "released": "2001-11-17",
         "season": 3,
         "episode": 4,
-        "number": 4,
-        "released": "2001-11-17T00:00:00.000Z",
         "overview": "When Merton finds a real superhero to join his new League of Decency, Tommy suspects that Stormfront is more interested in fame than in doing good deeds.   Tommy and Lori decide to quit his \"\"team\"\" because Merton thinks they were the sidekicks of Stormfront because he was better than both of them. Stormfront causes havoc in the city of Pleasantville but he poses as a hero when he relinquishes the disaster. He also stole fame from Tommy Dawkins.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/4/w780.jpg",
-        "moviedb_id": 250778
+        "thumbnail": "https://image.tmdb.org/t/p/w500/937bCu0hnlwDnMMemxlKcpS88Xi.jpg"
       },
       {
         "id": "tt0189392:3:5",
         "title": "Anti-Claus Is Coming to Town",
+        "released": "2001-12-01",
         "season": 3,
         "episode": 5,
-        "number": 5,
-        "released": "2001-12-01T00:00:00.000Z",
         "overview": "Merton finds a way to enter Tommy's head, and see all what Tommy sees, hear what all Tommy's thoughts were, and the ability to control Tommy's body - The Janitor's Closet.   With this new discovery, Merton helps Tommy get Lori to get back together, and when Merton realized that he would use Tommy's werewolf powers to get revenge on a new student in school that has been threatening and bullying Merton, whose name was Bucky.   After this defeat, Bucky noticed the secret entrance too and uses Tommy's werewolf body to get back at Merton, and now Merton, Lori, Tommy, and Bucky are in a battle in Tommy's head for control.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/5/w780.jpg",
-        "moviedb_id": 250779
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g6D29RYLOJAypwbWiuo5u2bTPKQ.jpg"
       },
       {
         "id": "tt0189392:3:6",
         "title": "Hellection",
+        "released": "2001-12-08",
         "season": 3,
         "episode": 6,
-        "number": 6,
-        "released": "2001-12-08T00:00:00.000Z",
         "overview": "Merton's ex-girlfriend, Hilary Choate, was running for president of the school, and Merton was trying to ruin her campaign, and Hilary said to Merton that if she won, she would disband the \"\"Goth Club\"\", so he went to Tommy to make him start a campaign for president, running against Hilary, because he was very popular.   When Hilary said to Mr. McGovern that she would give her soul to win the election, this tweaked Mr. McG's interest and made sure that Hilary had won the election, so he could enter her soul so he would not have to be thrown away by the captain in hell.   Merton and Tommy must save her soul before Mr. McGovern takes her sould back into the underworld.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/6/w780.jpg",
-        "moviedb_id": 250780
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tvMFgeIVqcYoznhfdSw4KfZ3LAC.jpg"
       },
       {
         "id": "tt0189392:3:7",
         "title": "Being Tommy Dawkins",
+        "released": "2001-12-15",
         "season": 3,
         "episode": 7,
-        "number": 7,
-        "released": "2001-12-15T00:00:00.000Z",
         "overview": "Merton noticed that Pleasantville once held a witch trial while fetching the basketball for a game between Tommy, Lori, Merton, Chuck and his friends. A conversation led to Merton saying that he had a girlfriend, and remembered the name of the witch who was burned at the stake.   After repeating her name three times, she was released from the tree. Chuck told them that he wanted Merton to bring along his girlfriend to the Factory.   Merton had to come up with a plan fast because he did not have a girlfriend but the witch came to the rescue, and she became Merton's girlfriend for a reward for releasing her from the tree.   When the girl was getting on Merton's nerves, he had to break up with her, but Lori told Tommy and Merton that the witch had brutally killed her ex-boyfriends because they were trying to break up with her, and that was why she was burned to death.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/7/w780.jpg",
-        "moviedb_id": 953770
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b647DPXEHL0sREMTEYtQ3tGtfHr.jpg"
       },
       {
         "id": "tt0189392:3:8",
         "title": "Save the Last Trance",
+        "released": "2001-12-22",
         "season": 3,
         "episode": 8,
-        "number": 8,
-        "released": "2001-12-22T00:00:00.000Z",
         "overview": "When a man in a Santa Claus suit and a sleigh, the gang is convinced that he was Santa Claus, and they help him fix his sleigh before he entered the sky again. When he discover the real Santa Claus, the real one explains to Tommy, Merton, and Lori about what happened with him and his brother, Roger who stole the Santa suit, which contained magic that helps Santa Claus do all those amazing things. The gang teams up with Santa Claus to save Christmas from being ruined by his evil brother - the Anti-Claus.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/8/w780.jpg",
-        "moviedb_id": 250784
+        "thumbnail": "https://image.tmdb.org/t/p/w500/npC8w35cF0iL7duetXZLbFdzKN9.jpg"
       },
       {
         "id": "tt0189392:3:9",
         "title": "N'Sipid",
+        "released": "2002-01-06",
         "season": 3,
         "episode": 9,
-        "number": 9,
-        "released": "2002-01-06T00:00:00.000Z",
         "overview": "Everyone is out to see the new music band, N'Sipid, but they don't know that this new group is aliens sent to Earth to pick up girls and transport them back to their planet. Tommy also wanted to be part of their group, so he must practise dance moves, with the instructions from Dean, his brother.   When Merton realizes that Becky has escaped from the house, he knew that the only place she would be is the N'Sipid concert. So, he arrives at the stadium, and he finds Lori and Tommy there. He tries to obtain help from Tommy, but he did not want to help out. Merton had to try to sneak pass the bodyguard, Tim to get backstage, so he disguised himself as a girl.   When he was accepted, he reached the room where the group was, and he finds out that they were reptillian creatures. He was captured and trapped in a pod, which would be sent to the Sun.   When Tommy and Lori found out what Merton was gone for too long, they decided to search for him. When they found Devin, they knocked him out and",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/9/w780.jpg",
-        "moviedb_id": 250786
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8HYWgxvtdfHrXTNktxjwypwp7gA.jpg"
       },
       {
         "id": "tt0189392:3:10",
         "title": "Very Pale Rider",
+        "released": "2002-01-19",
         "season": 3,
         "episode": 10,
-        "number": 10,
-        "released": "2002-01-19T00:00:00.000Z",
         "overview": "Merton's role-playing game comes to life, as he is transported to another dimension where he must fight a real fire-breathing monster. Afraid, he decided to return to Merton's world and retrieve help from Tommy. The only problem is that Tommy is acting like Gandhi. The monster, who was a Shederack enters their world, and Tommy, and Merton has to destroy it before he destroys Pleasantville, and so it cannot return to Ursula's world and rule it.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/10/w780.jpg",
-        "moviedb_id": 250788
+        "thumbnail": "https://image.tmdb.org/t/p/w500/njVRQQsUbOWy8kjhJMIZBmY96Eq.jpg"
       },
       {
         "id": "tt0189392:3:11",
         "title": "Play It Again, Samurai",
+        "released": "2002-02-08",
         "season": 3,
         "episode": 11,
-        "number": 11,
-        "released": "2002-02-08T00:00:00.000Z",
         "overview": "Merton notices an attractive Japanese girl at the factory and falls for her.  She actually is attracted to him but tells him that they are too different so they can never be together.  Merton misinterprets this and learns all about Japanese culture in an attempt to whoo her.  This also fails to win her over even though she obviously likes him.  Merton steals a kiss from her and then his trouble begins.  Lori reveals that the girl is actually a cursed girl from a fairy tale and that anyone who kisses her will be killed by an evil 900 year old samurai.   In an amusing sub-plot Tommy has to do community service at the Hungry bucket.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/11/w780.jpg",
-        "moviedb_id": 250789
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4B7oyZ19yZjk0Tb8gi6V3UqctXU.jpg"
       },
       {
         "id": "tt0189392:3:12",
         "title": "Dances Without Wolves",
+        "released": "2002-02-10",
         "season": 3,
         "episode": 12,
-        "number": 12,
-        "released": "2002-02-10T00:00:00.000Z",
         "overview": "One day, Tommy wishes that he is no longer the Pleasentville WereWolf. And it comes true. Tommy starts to like, how he can act like a normal teenager. But then he runs into the new evil Pleasentville werewolf and the new captain of the football team, who turns out to be his old friend Chuck. Even worse, Merton and Lori do not know who he was, and they weren't able to help him stop Chuck before he causes more damage, mayhem and chaos in Pleasantville.   Tommy had to explain to Merton everything, and Merton believed him partially until they encountered Chuck who has about to attack Lori. During a battle between Tommy and Chuck, Tommy was bitten and he became a werewolf again. Using his new powers, he defeated Chuck, and he was transported back to his normal life, where he was the Pleasantville werewolf, the football captain, and where he had good friends.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/12/w780.jpg",
-        "moviedb_id": 250790
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jvLokDFHj955UlyFgEkUXcotnB9.jpg"
       },
       {
         "id": "tt0189392:3:13",
         "title": "Baby on Board",
+        "released": "2002-03-03",
         "season": 3,
         "episode": 13,
-        "number": 13,
-        "released": "2002-03-03T00:00:00.000Z",
         "overview": "Merton began to look for a woman up above the stars after not being able to attract anyone on Earth. His interplanetary personal ad received a reply, and a visit from a mysterious alien leaves Merton pregnant.   Lori is trying very hard to get into a college but Tommy and Merton kept interrupting them. Finally Tommy takes Lori and the Interviewer up to the space ship. Meaning another person finds out about Tommy and his and his friends' secret lives.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/13/w780.jpg",
-        "moviedb_id": 250792
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eFdKhLVApDMjxzgx6iQogGVu9O7.jpg"
       },
       {
         "id": "tt0189392:3:14",
         "title": "The Boy Who Tried Wolf",
+        "released": "2002-03-10",
         "season": 3,
         "episode": 14,
-        "number": 14,
-        "released": "2002-03-10T00:00:00.000Z",
         "overview": "Tommy accidentally bites Merton, turning him into a werewolf too while a Werewolf Hunter was in town. Lori and Tommy told him to use wolfsbane to reverse him back into fully human before he becomes fully werewolf, but Merton tricks them, and he continues his life as a werewolf. Tommy and Merton have a little fun because now Merton is athletic. But Merton is not like Tommy, because he becomes evil and causes trouble in Pleasantville. All of Tommy's plans to retrieve Merton and change him back had failed. There are only two ways to get rid of a werewolf: A silver bullet through the heart, which is obviously out; and Werewolf anti-bodies, which Lori has in her bloodstream from when she almost turned. The only problem with that is there is a possibility that she will turn too. Merton tricks Tommy into the trap he fell into and Tommy almost gets tranquilized. Merton uses silver-nitrate gas to weaken Tommy. Lori tells Merton that she's decided to be a werewolf too and Merton bites but then c",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/14/w780.jpg",
-        "moviedb_id": 250793
+        "thumbnail": "https://image.tmdb.org/t/p/w500/djFvYfHrv45Jrlz5KZJspaf45Ly.jpg"
       },
       {
         "id": "tt0189392:3:15",
         "title": "The Mertonator",
+        "released": "2002-03-17",
         "season": 3,
         "episode": 15,
-        "number": 15,
-        "released": "2002-03-17T00:00:00.000Z",
         "overview": "An evil cyborg that looks a lot like Merton, from the future has been sent back to Pleasantville to kill Tommy. At school it blasts Tommy, but it seems that it was a GOOD cyborg from the future sent to protect Tommy Also the Merton cyborg poses for the school calendar and whose the photographer. Tommy teaches the Tommy cyborg to dance. They find out that now that the Tommy cyborg's mission is complete, he will self destruct and so will the Mertonator. But at the Hungry Bucket the Mertonator was on a date. I destroys the Tommy robot but Tommy destroys the Mertonator.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/15/w780.jpg",
-        "moviedb_id": 250794
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r8SYQPnxpivlUEIEK6dU65EWs3v.jpg"
       },
       {
         "id": "tt0189392:3:16",
         "title": "What's Vlud Got to Do with It?",
+        "released": "2002-03-29",
         "season": 3,
         "episode": 16,
-        "number": 16,
-        "released": "2002-03-29T00:00:00.000Z",
         "overview": "A princess from a kingdom of werewolves falls in love with Tommy, while Merton is attracted to her hunchbacked handmaiden.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/16/w780.jpg",
-        "moviedb_id": 250796
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6rCj0fX4d8WheC5zjCDxHPCtDWR.jpg"
       },
       {
         "id": "tt0189392:3:17",
         "title": "There's Something About Lori",
+        "released": "2002-03-31",
         "season": 3,
         "episode": 17,
-        "number": 17,
-        "released": "2002-03-31T00:00:00.000Z",
         "overview": "A mysterious phantom, the \"\"Phantom of the Factory\"\" with his \"\"Mini-Me\"\" apprentice mistakenly thought that his long lost love had come back but it was actually Lori. He tried to get rid of all her lovers so that he can stay with her forever. While Merton aggressively pushed his theatrical masterpieces for a stage show. Rejected by the judges, he continued to develop his acting and musical skills to perform in the upcoming Pleasantville Musical concert.   In the finale of this episode, a wonderful musical performance was acted out by Tommy, Merton, Lori, the Phantom of the Factory, and his sidekick.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/17/w780.jpg",
-        "moviedb_id": 250797
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5jcDJyDi5SipyjZQZqzpJGCjbGH.jpg"
       },
       {
         "id": "tt0189392:3:18",
         "title": "Switch Me Baby One More Time",
+        "released": "2002-04-06",
         "season": 3,
         "episode": 18,
-        "number": 18,
-        "released": "2002-04-06T00:00:00.000Z",
         "overview": "A girl who is obsesed with Lori switches bodies with her. Tommy and Merton don't believe Lori in Alices's body but become suspicious at Alice in Lori's body, because she doesn't know what 'wolf out' means. They become even more suspicious when 'Lori' cries. Their suspicions are confirmed when 'Alice' knows Tommy's sercret and 'Lori' doesn't.   A subplot is Merton has his own tv show in which a guest star is an rival of his. 'Alice' 'Lori' and Tommy(wolfed out) crash it. Merton averts the camera. The strange creature that Mertons rival Fong (remember him?) brought gets removed from its own body by Alice, in Lori's body. Metron tells them that the three of them have to hold each others hands to undo what Alice did. With the help of Fong they get the three to hold hands. Lori pulls the creature from her body and the creature(what was it called?) pulls Alice from it's body and Alice disappears.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/18/w780.jpg",
-        "moviedb_id": 250798
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2CbpadLdHv1gf3LwvEu2LlqgLeE.jpg"
       },
       {
         "id": "tt0189392:3:19",
         "title": "What's the Story, Mourning Corey",
+        "released": "2002-04-20",
         "season": 3,
         "episode": 19,
-        "number": 19,
-        "released": "2002-04-20T00:00:00.000Z",
         "overview": "Actor Corey Feldman shows up in Pleasantville looking for his old friend Corey Haim, the late vampire.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/19/w780.jpg",
-        "moviedb_id": 250799
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tM8bt9VNCU7rfxRiYDtDdFgikkZ.jpg"
       },
       {
         "id": "tt0189392:3:20",
         "title": "Thanks",
+        "released": "2002-04-27",
         "season": 3,
         "episode": 20,
-        "number": 20,
-        "released": "2002-04-27T00:00:00.000Z",
         "overview": "There is something about Sloane. Tommy is letting Merton ask her to the prom. Lori is going with a freshman. Sloane tries to kiss Tommy and Merton thinks that Tommy had betrayed him.  Merton tries to ask her to the prom and she kisses him. The next day Tommy and Lori haven't seen Merton at all, literally even thought he is right in front of them. In fact Tommy passes right through him. Sloane asks Tommy out and he declines but Sloane convicese him.   When Tommy arrives at Sloane's house he and Merton find something. Gil from the Werewolf Syndicate. Tommy finds out that Merton is dead by Sloanes kiss. He agrees to give up 'the wolf' for the returnof Merton. Just before Gil activates the machine, Merton posses Sloane and kisses himself. Sloane starts shooting kisses of death. Tommy is a little perterbed that this may be their last battle. Tommy throws a kiss back at Sloane, destroying her. Tommy messes Gil's hair because his do has been bothering him since the day he met him.   Merton mo",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/20/w780.jpg",
-        "moviedb_id": 250800
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oHNX6BdvMlBj45qO2basXNeRTpq.jpg"
       },
       {
         "id": "tt0189392:3:21",
         "title": "The Sum of All Fears",
+        "released": "2002-05-04",
         "season": 3,
         "episode": 21,
-        "number": 21,
-        "released": "2002-05-04T00:00:00.000Z",
         "overview": "As the season and series finale, actors Brandon Quinn, Danny Smith, and AimÃ©e Castle host their own \"\"Best of\"\" Episode, featuring best episode, best villains (Male and Female), etc... and some outtakes and deleted scenes.",
-        "thumbnail": "https://episodes.metahub.space/tt0189392/3/21/w780.jpg",
-        "moviedb_id": 250801
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4SHmTaIHrb48t81EydM2q7m6QqZ.jpg"
       }
     ]
   }

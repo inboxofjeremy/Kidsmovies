@@ -15,204 +15,404 @@
     "imdb": "tt15389898",
     "tmdb_id": "133152",
     "tvdb_id": "409820",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2021-10-08",
+        "episode_count": 9,
+        "poster_path": "/fNJHsDr3qB0gJxaGpl6vnfzG2ey.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2022-09-30",
+        "episode_count": 9,
+        "poster_path": "/m5irEebuRQgSmZCAiq8a364vofn.jpg"
+      }
+    ],
+    "episodes": [
+      {
+        "id": 3203344,
+        "name": "Jumping Daisy / Polly and the Skunk",
+        "overview": "Otis helps Daisy the calf get ready for the big jumping competition. Polly the pup gets sprayed by a skunk.",
+        "air_date": "2021-10-08",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/ybMRbO3XSdzteQHTsIa03Or0C6e.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3203347,
+        "name": "Rusty's Chance to Dance / The Bull Next Door",
+        "overview": "Otis and Rusty throw a dance party. When Charles the bull loses his first-prize ribbon, everyone joins in to track it down.",
+        "air_date": "2021-10-08",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/ep41uKEO11LZ6VYDL0Z0IveNMvd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3203349,
+        "name": "Otis and the Kittens / Putt Puff Puttedy Pup",
+        "overview": "Otis rescues Mama Cat and her kittens. Can Otis guide Polly back home in the dark?",
+        "air_date": "2021-10-08",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/43i2kjdnibpcMtdVO5InluQdErY.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3203351,
+        "name": "A New Truck in Town / The Sheep Who Couldn't Sleep",
+        "overview": "Kevin, a new pickup truck, causes a stir his first day on the farm. Louie the sheep can't sleep.",
+        "air_date": "2021-10-08",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/gyDzmvJz55jEwD9EJvoTkMm01c3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3203353,
+        "name": "Tune-Up Trouble / Celeste's Song",
+        "overview": "Kevin is worried about his first Tune-Up Day. Celeste the pig wants a quiet place to make up a new song.",
+        "air_date": "2021-10-08",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/yn1xq2rwiCvXalM7aF5QFR5oQKZ.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3203355,
+        "name": "Otis Brings the Sheep Back / Daisy's High High Jump",
+        "overview": "Bringing the sheep back to the pen is harder than it looks. Daisy is ready to make her highest jump ever!",
+        "air_date": "2021-10-08",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/H80QzIptfqo6haU33GKR5DuWQt.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3203357,
+        "name": "Celeste's Pumpkin Problem / Quest to Save the Nest",
+        "overview": "The Biggest Pumpkin Contest is here, but Celeste's pumpkin is at the top of a hill. Mama Bird needs a safe place for her nest.",
+        "air_date": "2021-10-08",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/yWNNIh6mWDrBCd31kCoxdQJyLIM.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3203359,
+        "name": "The Thankful Parade / Hay Day Hay Maze",
+        "overview": "Otis and his friends celebrate the things they're thankful for. Kevin, Elaine, and Sal explore a hay maze.",
+        "air_date": "2021-10-08",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/95wDkwrEGu89vZcSRugOzuKoRNP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3203361,
+        "name": "A Winter's Cow Tale",
+        "overview": "It's Christmas Day and Rosalie is due to have her baby. Daisy wants to decorate the tree before her new sibling arrives.",
+        "air_date": "2021-12-03",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": "/vfwSzBtbD7ynJhp3IoEAzdNnqmD.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3919741,
+        "name": "Sal Says / New Kids on the Farm",
+        "overview": "Otis and Sal lead the chicks through a playful game. Goats Romie and Ralphie have trouble adjusting to their new home.",
+        "air_date": "2022-09-30",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 23,
+        "still_path": "/4OKBigccHXZyqiYRNp9YXrYVznP.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982256,
+        "name": "The Sneaky Snacker / Celeste's Barrel Adventure",
+        "overview": "Sal and Otis search for answers when the chicken feed keeps disappearing. Otis and Daisy surprise Celeste by making changes to her barrel.",
+        "air_date": "2022-09-30",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 23,
+        "still_path": "/tP4vG20nRLWEYoRLyea4TboFpat.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982258,
+        "name": "A Picture for Louie / Otis Gets a Flat",
+        "overview": "Otis tries to organize a group photo. The friends leap into action when Otis needs help during Farm Field Day.",
+        "air_date": "2022-09-30",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 23,
+        "still_path": "/pkdsqyP8DaCWNn5Jqp1tPdIu1ic.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982260,
+        "name": "A Storm on the Farm / Daisy's Sick Day",
+        "overview": "Otis works to keep everyone safe during a storm. Sal and Otis try to cheer up Daisy when she feels sick.",
+        "air_date": "2022-09-30",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 23,
+        "still_path": "/nOBdFcnPQ03eNWQsYMP0Sj12qmd.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982262,
+        "name": "Piggie Problems / Upsy Daisy",
+        "overview": "Louie accidentally lets the pigs out. Daisy discovers her fear of heights during a dance party.",
+        "air_date": "2022-09-30",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 23,
+        "still_path": "/vChHQsZsFY3ECZ4BS0eWOTOdqEl.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982264,
+        "name": "Camp Chirp / The Hot Hot Day",
+        "overview": "Sal and Otis lead a day camp for the baby birds. Otis, Sal, and Charles build the biggest slide ever.",
+        "air_date": "2022-09-30",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 23,
+        "still_path": "/klJ2Zjd9kOMWvd9hv6ki2X555rg.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982266,
+        "name": "A Whole Lot of Holes / Hide and Go Frisky",
+        "overview": "Otis is determined to find out who is digging holes on the farm. Frisky goes missing while playing a game.",
+        "air_date": "2022-09-30",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 23,
+        "still_path": "/rddz2ZM6C8jLGO2fpkLRpLQQVoa.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982268,
+        "name": "The Super Snowy Sleigh Ride / Elaine's Big Delivery",
+        "overview": "The farm friends get creative when their snow day plans fall apart. Otis helps Elaine fix a delivery mistake.",
+        "air_date": "2022-09-30",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 23,
+        "still_path": "/nAGEXgO85KOMi6BsAhleIELfTt3.jpg",
+        "vote_average": 0
+      },
+      {
+        "id": 3982270,
+        "name": "Holly and the Hat / Otis Needs a Rest",
+        "overview": "After finding the scarecrow's hat, Holly sets out to return it. Otis learns a lesson about self-care.",
+        "air_date": "2022-09-30",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 23,
+        "still_path": "/7lKMmmwyoUoxKZljAUHThjvzAd9.jpg",
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt15389898:1:1",
         "title": "Jumping Daisy / Polly and the Skunk",
+        "released": "2021-10-08",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2021-10-08T00:00:00.000Z",
         "overview": "Otis helps Daisy the calf get ready for the big jumping competition. Polly the pup gets sprayed by a skunk.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/1/1/w780.jpg",
-        "moviedb_id": 3203344
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ybMRbO3XSdzteQHTsIa03Or0C6e.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:1:2",
         "title": "Rusty's Chance to Dance / The Bull Next Door",
+        "released": "2021-10-08",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2021-10-08T00:00:01.000Z",
         "overview": "Otis and Rusty throw a dance party. When Charles the bull loses his first-prize ribbon, everyone joins in to track it down.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/1/2/w780.jpg",
-        "moviedb_id": 3203347
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ep41uKEO11LZ6VYDL0Z0IveNMvd.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:1:3",
         "title": "Otis and the Kittens / Putt Puff Puttedy Pup",
+        "released": "2021-10-08",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2021-10-08T00:00:02.000Z",
         "overview": "Otis rescues Mama Cat and her kittens. Can Otis guide Polly back home in the dark?",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/1/3/w780.jpg",
-        "moviedb_id": 3203349
+        "thumbnail": "https://image.tmdb.org/t/p/w500/43i2kjdnibpcMtdVO5InluQdErY.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:1:4",
         "title": "A New Truck in Town / The Sheep Who Couldn't Sleep",
+        "released": "2021-10-08",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2021-10-08T00:00:03.000Z",
         "overview": "Kevin, a new pickup truck, causes a stir his first day on the farm. Louie the sheep can't sleep.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/1/4/w780.jpg",
-        "moviedb_id": 3203351
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gyDzmvJz55jEwD9EJvoTkMm01c3.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:1:5",
         "title": "Tune-Up Trouble / Celeste's Song",
+        "released": "2021-10-08",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2021-10-08T00:00:04.000Z",
         "overview": "Kevin is worried about his first Tune-Up Day. Celeste the pig wants a quiet place to make up a new song.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/1/5/w780.jpg",
-        "moviedb_id": 3203353
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yn1xq2rwiCvXalM7aF5QFR5oQKZ.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:1:6",
         "title": "Otis Brings the Sheep Back / Daisy's High High Jump",
+        "released": "2021-10-08",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2021-10-08T00:00:05.000Z",
         "overview": "Bringing the sheep back to the pen is harder than it looks. Daisy is ready to make her highest jump ever!",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/1/6/w780.jpg",
-        "moviedb_id": 3203355
+        "thumbnail": "https://image.tmdb.org/t/p/w500/H80QzIptfqo6haU33GKR5DuWQt.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:1:7",
         "title": "Celeste's Pumpkin Problem / Quest to Save the Nest",
+        "released": "2021-10-08",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2021-10-08T00:00:06.000Z",
         "overview": "The Biggest Pumpkin Contest is here, but Celeste's pumpkin is at the top of a hill. Mama Bird needs a safe place for her nest.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/1/7/w780.jpg",
-        "moviedb_id": 3203357
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yWNNIh6mWDrBCd31kCoxdQJyLIM.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:1:8",
         "title": "The Thankful Parade / Hay Day Hay Maze",
+        "released": "2021-10-08",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2021-10-08T00:00:07.000Z",
         "overview": "Otis and his friends celebrate the things they're thankful for. Kevin, Elaine, and Sal explore a hay maze.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/1/8/w780.jpg",
-        "moviedb_id": 3203359
+        "thumbnail": "https://image.tmdb.org/t/p/w500/95wDkwrEGu89vZcSRugOzuKoRNP.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:1:9",
         "title": "A Winter's Cow Tale",
+        "released": "2021-12-03",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2021-12-03T00:00:00.000Z",
         "overview": "It's Christmas Day and Rosalie is due to have her baby. Daisy wants to decorate the tree before her new sibling arrives.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/1/9/w780.jpg",
-        "moviedb_id": 3203361
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vfwSzBtbD7ynJhp3IoEAzdNnqmD.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:2:1",
         "title": "Sal Says / New Kids on the Farm",
+        "released": "2022-09-30",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2022-09-30T00:00:00.000Z",
         "overview": "Otis and Sal lead the chicks through a playful game. Goats Romie and Ralphie have trouble adjusting to their new home.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/2/1/w780.jpg",
-        "moviedb_id": 3919741
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4OKBigccHXZyqiYRNp9YXrYVznP.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:2:2",
         "title": "The Sneaky Snacker / Celeste's Barrel Adventure",
+        "released": "2022-09-30",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2022-09-30T00:00:01.000Z",
         "overview": "Sal and Otis search for answers when the chicken feed keeps disappearing. Otis and Daisy surprise Celeste by making changes to her barrel.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/2/2/w780.jpg",
-        "moviedb_id": 3982256
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tP4vG20nRLWEYoRLyea4TboFpat.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:2:3",
         "title": "A Picture for Louie / Otis Gets a Flat",
+        "released": "2022-09-30",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2022-09-30T00:00:02.000Z",
         "overview": "Otis tries to organize a group photo. The friends leap into action when Otis needs help during Farm Field Day.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/2/3/w780.jpg",
-        "moviedb_id": 3982258
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pkdsqyP8DaCWNn5Jqp1tPdIu1ic.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:2:4",
         "title": "A Storm on the Farm / Daisy's Sick Day",
+        "released": "2022-09-30",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2022-09-30T00:00:03.000Z",
         "overview": "Otis works to keep everyone safe during a storm. Sal and Otis try to cheer up Daisy when she feels sick.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/2/4/w780.jpg",
-        "moviedb_id": 3982260
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nOBdFcnPQ03eNWQsYMP0Sj12qmd.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:2:5",
         "title": "Piggie Problems / Upsy Daisy",
+        "released": "2022-09-30",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2022-09-30T00:00:04.000Z",
         "overview": "Louie accidentally lets the pigs out. Daisy discovers her fear of heights during a dance party.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/2/5/w780.jpg",
-        "moviedb_id": 3982262
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vChHQsZsFY3ECZ4BS0eWOTOdqEl.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:2:6",
         "title": "Camp Chirp / The Hot Hot Day",
+        "released": "2022-09-30",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2022-09-30T00:00:05.000Z",
         "overview": "Sal and Otis lead a day camp for the baby birds. Otis, Sal, and Charles build the biggest slide ever.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/2/6/w780.jpg",
-        "moviedb_id": 3982264
+        "thumbnail": "https://image.tmdb.org/t/p/w500/klJ2Zjd9kOMWvd9hv6ki2X555rg.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:2:7",
         "title": "A Whole Lot of Holes / Hide and Go Frisky",
+        "released": "2022-09-30",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2022-09-30T00:00:06.000Z",
         "overview": "Otis is determined to find out who is digging holes on the farm. Frisky goes missing while playing a game.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/2/7/w780.jpg",
-        "moviedb_id": 3982266
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rddz2ZM6C8jLGO2fpkLRpLQQVoa.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:2:8",
         "title": "The Super Snowy Sleigh Ride / Elaine's Big Delivery",
+        "released": "2022-09-30",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2022-09-30T00:00:07.000Z",
         "overview": "The farm friends get creative when their snow day plans fall apart. Otis helps Elaine fix a delivery mistake.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/2/8/w780.jpg",
-        "moviedb_id": 3982268
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nAGEXgO85KOMi6BsAhleIELfTt3.jpg",
+        "runtime": 23
       },
       {
         "id": "tt15389898:2:9",
         "title": "Holly and the Hat / Otis Needs a Rest",
+        "released": "2022-09-30",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2022-09-30T00:00:08.000Z",
         "overview": "After finding the scarecrow's hat, Holly sets out to return it. Otis learns a lesson about self-care.",
-        "thumbnail": "https://episodes.metahub.space/tt15389898/2/9/w780.jpg",
-        "moviedb_id": 3982270
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7lKMmmwyoUoxKZljAUHThjvzAd9.jpg",
+        "runtime": 23
       }
     ]
   }

@@ -18,116 +18,210 @@
     "imdb": "tt0379670",
     "tmdb_id": "1854",
     "tvdb_id": "82782",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "1989-09-19",
+        "episode_count": 10,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 112848,
+        "name": "The Dragon from Pelamar",
+        "overview": "School kids Jenny, Scott and Amanda are transported through their own wall mural to the magical land of Pelamar. There, Gorwen the Dragon asks for their help in rebuilding the Veetacore, the \"life source\" of Pelamar.",
+        "air_date": "1989-09-19",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 112849,
+        "name": "Flight to Widge",
+        "overview": "Amanda and Scott set off with Gorwen to find the missing Veetons with the help of Boris and Rodey. Meanwhile, Jenny stays with Doris and Morris to help them read a book on how to rebuild the Vetacore.",
+        "air_date": "1989-09-26",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 112846,
+        "name": "The First Veeton",
+        "overview": "",
+        "air_date": "1989-10-03",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 112843,
+        "name": "Word Magic",
+        "overview": "",
+        "air_date": "1989-10-10",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 112847,
+        "name": "Clues in the Snow",
+        "overview": "",
+        "air_date": "1989-10-17",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 112845,
+        "name": "Jenny's Scarf",
+        "overview": "",
+        "air_date": "1989-10-31",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 112850,
+        "name": "The Waterfall of Words",
+        "overview": "",
+        "air_date": "1989-11-07",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 112851,
+        "name": "The Great Battle",
+        "overview": "",
+        "air_date": "1989-11-14",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 112853,
+        "name": "Danger on High!",
+        "overview": "",
+        "air_date": "1989-11-21",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 112852,
+        "name": "The Final Page",
+        "overview": "",
+        "air_date": "1989-11-28",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 20,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt0379670:1:1",
         "title": "The Dragon from Pelamar",
+        "released": "1989-09-19",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "1989-09-19T00:00:00.000Z",
         "overview": "School kids Jenny, Scott and Amanda are transported through their own wall mural to the magical land of Pelamar. There, Gorwen the Dragon asks for their help in rebuilding the Veetacore, the \"life source\" of Pelamar.",
-        "thumbnail": "https://episodes.metahub.space/tt0379670/1/1/w780.jpg",
-        "moviedb_id": 112848
+        "runtime": 20
       },
       {
         "id": "tt0379670:1:2",
         "title": "Flight to Widge",
+        "released": "1989-09-26",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "1989-09-26T00:00:00.000Z",
         "overview": "Amanda and Scott set off with Gorwen to find the missing Veetons with the help of Boris and Rodey. Meanwhile, Jenny stays with Doris and Morris to help them read a book on how to rebuild the Vetacore.",
-        "thumbnail": "https://episodes.metahub.space/tt0379670/1/2/w780.jpg",
-        "moviedb_id": 112849
+        "runtime": 20
       },
       {
         "id": "tt0379670:1:3",
         "title": "The First Veeton",
+        "released": "1989-10-03",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "1989-10-03T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0379670/1/3/w780.jpg",
-        "moviedb_id": 112846
+        "runtime": 20
       },
       {
         "id": "tt0379670:1:4",
         "title": "Word Magic",
+        "released": "1989-10-10",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "1989-10-10T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0379670/1/4/w780.jpg",
-        "moviedb_id": 112843
+        "runtime": 20
       },
       {
         "id": "tt0379670:1:5",
         "title": "Clues in the Snow",
+        "released": "1989-10-17",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "1989-10-17T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0379670/1/5/w780.jpg",
-        "moviedb_id": 112847
+        "runtime": 20
       },
       {
         "id": "tt0379670:1:6",
         "title": "Jenny's Scarf",
+        "released": "1989-10-31",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "1989-10-31T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0379670/1/6/w780.jpg",
-        "moviedb_id": 112845
+        "runtime": 20
       },
       {
         "id": "tt0379670:1:7",
         "title": "The Waterfall of Words",
+        "released": "1989-11-07",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "1989-11-07T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0379670/1/7/w780.jpg",
-        "moviedb_id": 112850
+        "runtime": 20
       },
       {
         "id": "tt0379670:1:8",
         "title": "The Great Battle",
+        "released": "1989-11-14",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "1989-11-14T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0379670/1/8/w780.jpg",
-        "moviedb_id": 112851
+        "runtime": 20
       },
       {
         "id": "tt0379670:1:9",
         "title": "Danger on High!",
+        "released": "1989-11-21",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "1989-11-21T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0379670/1/9/w780.jpg",
-        "moviedb_id": 112853
+        "runtime": 20
       },
       {
         "id": "tt0379670:1:10",
         "title": "The Final Page",
+        "released": "1989-11-28",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "1989-11-28T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt0379670/1/10/w780.jpg",
-        "moviedb_id": 112852
+        "runtime": 20
       }
     ]
   }

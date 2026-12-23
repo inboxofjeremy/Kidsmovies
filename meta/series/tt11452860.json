@@ -15,776 +15,1426 @@
     "imdb": "tt11452860",
     "tmdb_id": "104752",
     "tvdb_id": "382271",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "Season 1",
+        "overview": "",
+        "air_date": "2020-06-01",
+        "episode_count": 54,
+        "poster_path": "/4IlWFJMSVdqoXLHnyQKAeMSgQPt.jpg"
+      },
+      {
+        "season_number": 2,
+        "name": "Season 2",
+        "overview": "",
+        "air_date": "2021-03-29",
+        "episode_count": 16,
+        "poster_path": null
+      }
+    ],
+    "episodes": [
+      {
+        "id": 2307758,
+        "name": "Hatching a Plan",
+        "overview": "When an egg hatches and an unfamiliar bird emerges, Sparks’ Crew vows to reunite the young bird with its parents. After some trial and error, they observe similarities and differences between young animals and their parents to find the baby bird’s family.",
+        "air_date": "2020-06-01",
+        "season_number": 1,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2307764,
+        "name": "The Invisible Force",
+        "overview": "When the decorations of a young girl’s birthday party are suddenly whisked away, Sparks’ Crew wonder if this is the work of InvisiGirl. But once investigating further, they learn that something more natural might be the cause of this mayhem.",
+        "air_date": "2020-06-01",
+        "season_number": 1,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2307765,
+        "name": "Saved from the Bell",
+        "overview": "When the bell on top of the school's Leaping Tower keeps ringing, Sparks' Crew plans and conducts an investigation. They discover that vibrations make sound, but what's causing the bell to vibrate and ring?",
+        "air_date": "2020-06-02",
+        "season_number": 1,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 2307766,
+        "name": "The Right Stuff",
+        "overview": "When Sparks' Crew decides to restyle their current hero suits, they have to figure out what materials they can use. But, is it the right stuff to help them save the day?",
+        "air_date": "2020-06-02",
+        "season_number": 1,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5178325,
+        "name": "Tail of One Kitty",
+        "overview": "The crew learns how animals use their tails when it tries to rescue a little girl's kitten",
+        "air_date": "2020-06-03",
+        "season_number": 1,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5178329,
+        "name": "Movie Theater Meltdown",
+        "overview": "The team helps a teen with an out-of-control superpower.",
+        "air_date": "2020-06-03",
+        "season_number": 1,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340108,
+        "name": "The Lake Mistake",
+        "overview": "On a warm day, the team takes a field trip to the lake. A fellow super student accidentally freezes the entire lake!",
+        "air_date": "2020-06-04",
+        "season_number": 1,
+        "episode_number": 7,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340109,
+        "name": "Plant Problem",
+        "overview": "A Turbo Grow ray zaps a plant and it grows out of control all over Citytown. Sparks' Crew comes to the rescue!",
+        "air_date": "2020-06-04",
+        "season_number": 1,
+        "episode_number": 8,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340114,
+        "name": "Where’s Fur Blur",
+        "overview": "The heroes can't find Fur Blur. Sparks' Crew uses their five senses to track her throughout the school.",
+        "air_date": "2020-06-08",
+        "season_number": 1,
+        "episode_number": 9,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340116,
+        "name": "The Blob",
+        "overview": "A giant, mysterious blob invades the hallways and classrooms. Sparks' Crew must identify the properties of The Blob to stop it!",
+        "air_date": "2020-06-08",
+        "season_number": 1,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340118,
+        "name": "Toadal Confusion",
+        "overview": "When toads take over a new skate park, Sparks' Crew must help the toads get to their natural habitat.",
+        "air_date": "2020-06-09",
+        "season_number": 1,
+        "episode_number": 11,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340119,
+        "name": "Hero Hideaway",
+        "overview": "AJ tries to make a hero clubhouse out of cardboard boxes, but it keeps falling. Is there a better way to build it?",
+        "air_date": "2020-06-09",
+        "season_number": 1,
+        "episode_number": 12,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340125,
+        "name": "All Over the Map",
+        "overview": "A bird takes AJ's twigcam and flies off with it while it is still sending footage of its flight.",
+        "air_date": "2020-06-10",
+        "season_number": 1,
+        "episode_number": 13,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340127,
+        "name": "Lights Go Down in City Town",
+        "overview": "Sparks' Crew is looking forward to seeing a meteor shower, but the nighttime sky is too bright from the lights of the city!",
+        "air_date": "2020-06-10",
+        "season_number": 1,
+        "episode_number": 14,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340134,
+        "name": "Fair Weather",
+        "overview": "It's the day of the Hero Elementary Fun Fair, but the weather keeps changing! Sparks' Crew learns how to recognize the signs of changing weather.",
+        "air_date": "2020-06-15",
+        "season_number": 1,
+        "episode_number": 15,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340136,
+        "name": "Home Sweet Home",
+        "overview": "When a tree falls in the schoolyard, the heroes try to find a new home for a chipmunk!",
+        "air_date": "2020-06-15",
+        "season_number": 1,
+        "episode_number": 16,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340139,
+        "name": "The Feed for Speed",
+        "overview": "The class pet, Fur Blur, is competing in the school's Super Pet Races. Then, AJ invents a robot that can do everything…except get up stairs!",
+        "air_date": "2020-06-16",
+        "season_number": 1,
+        "episode_number": 17,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340141,
+        "name": "An Uphill Task",
+        "overview": "Sparks' Crew must determine how to get the robot up the stairs in time for the Invention Fair.",
+        "air_date": "2020-06-16",
+        "season_number": 1,
+        "episode_number": 18,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5178361,
+        "name": "With a Little Push",
+        "overview": "Sparks' Crew chases a giant ball through Citytown. To save the day, the team uses hands-on investigation and learns that pushing an object can start or stop its movement.",
+        "air_date": "2020-06-17",
+        "season_number": 1,
+        "episode_number": 19,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 5178356,
+        "name": "Track That Pack",
+        "overview": "AJ's backpack has floated away in a lake. By navigating the connecting bodies of water, Sparks' Crew works together to find his pack.",
+        "air_date": "2020-06-17",
+        "season_number": 1,
+        "episode_number": 20,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340315,
+        "name": "The Butterfly Chasers",
+        "overview": "When Monarch butterflies are missing from the school garden, Benny and the rest of Sparks' Crew follow one Monarch to see where it goes.",
+        "air_date": "2020-06-22",
+        "season_number": 1,
+        "episode_number": 21,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340316,
+        "name": "Something Shady",
+        "overview": "Then, the shady spot that AJ picked for the class's outdoor lunch disappeared. Who swiped AJ's shade?",
+        "air_date": "2020-06-22",
+        "season_number": 1,
+        "episode_number": 22,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340317,
+        "name": "Turtle Beach",
+        "overview": "Sparks' Crew travels to Turtle Beach to see baby turtles hatching, but instead they find the beach filled with litter. The heroes investigate how the garbage got there.",
+        "air_date": "2020-06-23",
+        "season_number": 1,
+        "episode_number": 23,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340318,
+        "name": "Shine a Light on Me",
+        "overview": "Sparks' Crew gathers at night to search for a missing superdog!",
+        "air_date": "2020-06-23",
+        "season_number": 1,
+        "episode_number": 24,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340319,
+        "name": "Sound of Ice Cream",
+        "overview": "When an ice cream truck is accidentally made invisible, Sparks' Crew must rely on the sound of the truck's music to track and find it.",
+        "air_date": "2020-06-29",
+        "season_number": 1,
+        "episode_number": 25,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340320,
+        "name": "The Reflection Connection",
+        "overview": "When a flying super-glue-gadget goes haywire, people everywhere get stuck!",
+        "air_date": "2020-06-29",
+        "season_number": 1,
+        "episode_number": 26,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340321,
+        "name": "Sparks' Unplugged",
+        "overview": "When muffins go missing from the school cafeteria kitchen, Sparks' Crew tries to solve the mystery.",
+        "air_date": "2020-06-30",
+        "season_number": 1,
+        "episode_number": 27,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340322,
+        "name": "Camp Catastrophe",
+        "overview": "When a scout troop's tent blows away, Sparks' Crew helps them build a new shelter.",
+        "air_date": "2020-06-30",
+        "season_number": 1,
+        "episode_number": 28,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340323,
+        "name": "Monster Hunters",
+        "overview": "When someone calls on Sparks' Crew to help with a backyard \"monster,\" the team discovers that it's a mother opossum and her babies!",
+        "air_date": "2020-07-01",
+        "season_number": 1,
+        "episode_number": 29,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340324,
+        "name": "A Soapy Situation",
+        "overview": "The automated floor cleaning machine at the Super-Duper store is a sudsy mess!",
+        "air_date": "2020-07-01",
+        "season_number": 1,
+        "episode_number": 30,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340325,
+        "name": "Bugging Out",
+        "overview": "Sparks' Crew is accidentally shrunk to the size of bugs and must find their way out of an overgrown, weedy area.",
+        "air_date": "2020-07-06",
+        "season_number": 1,
+        "episode_number": 31,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340326,
+        "name": "Eager Beavers",
+        "overview": "Sparks' Crew comes to the rescue of Lucita's grandmother when her favorite scenic spot becomes flooded.",
+        "air_date": "2020-07-06",
+        "season_number": 1,
+        "episode_number": 32,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340327,
+        "name": "A Leg Up",
+        "overview": "When a baby porcupine gets itself into predicaments, it's Sparks' Crew to the rescue! Then, Fur Blur has come down with \"Sneezitis,\" a hamster cold.",
+        "air_date": "2020-07-13",
+        "season_number": 1,
+        "episode_number": 33,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340328,
+        "name": "Sneezitis Solution",
+        "overview": "Sparks' Crew rushes her to the Citytown Greenhouse to find a plant which will cure her!",
+        "air_date": "2020-07-13",
+        "season_number": 1,
+        "episode_number": 34,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340329,
+        "name": "What You Don't See",
+        "overview": "A frightened horse is on the loose in Citytown, and Sparks' Crew tries to help catch it!",
+        "air_date": "2020-07-20",
+        "season_number": 1,
+        "episode_number": 35,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340330,
+        "name": "Super Purple Pop-Up Plants",
+        "overview": "Then, Sparks' Crew investigates mysterious purple plants that keep popping up all over Citytown.",
+        "air_date": "2020-07-20",
+        "season_number": 1,
+        "episode_number": 36,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340331,
+        "name": "A Dog in the Fog",
+        "overview": "When a little dog gets lost in the fog, it's Sparks' Crew to the rescue!",
+        "air_date": "2020-07-27",
+        "season_number": 1,
+        "episode_number": 37,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340332,
+        "name": "Bye, Bye Dragonfly",
+        "overview": "AJ's Dragonfly Drone flies away on its own, and Sparks' Crew sets off on a mission to catch it!",
+        "air_date": "2020-07-27",
+        "season_number": 1,
+        "episode_number": 38,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340333,
+        "name": "Rough Sledding",
+        "overview": "When AJ accidentally ruins a schoolmate's box sled, Sparks' Crew pitches in to help find and test the right material to repair the sled.",
+        "air_date": "2020-08-17",
+        "season_number": 1,
+        "episode_number": 39,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340334,
+        "name": "Hungry Hungry Hoppers",
+        "overview": "Sparks' Crew takes care of someone else's class pet, a super frog that can leap high and far!",
+        "air_date": "2020-08-17",
+        "season_number": 1,
+        "episode_number": 40,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340336,
+        "name": "Hero Hit Parade",
+        "overview": "When a big parade balloon gets loose and flies through Citytown, Sparks' Crew tries to get it back.",
+        "air_date": "2020-08-18",
+        "season_number": 1,
+        "episode_number": 41,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340337,
+        "name": "Trouble at the Pet Wash",
+        "overview": "Sparks' Crew is setting up a pet wash when a young boy's dog goes missing. The Sparks' Crew sets out to search for it!",
+        "air_date": "2020-08-18",
+        "season_number": 1,
+        "episode_number": 42,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340338,
+        "name": "Bouncing Ideas",
+        "overview": "Hero Elementary student Rubberband Robbie is stretchy! When he coils up into a ball and bounces around school, Sparks' Crew must stop him!",
+        "air_date": "2020-08-19",
+        "season_number": 1,
+        "episode_number": 43,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340339,
+        "name": "Leaning Tower, No Pizza",
+        "overview": "Lucita accidently causes a communications tower to fall over while flying to pick up pizza.",
+        "air_date": "2020-08-19",
+        "season_number": 1,
+        "episode_number": 44,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340340,
+        "name": "Kite Delight",
+        "overview": "When a young boy's kite is ruined, Sparks' Crew tries to help him make a new kite.",
+        "air_date": "2020-08-20",
+        "season_number": 1,
+        "episode_number": 45,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340341,
+        "name": "Little Lost Horse",
+        "overview": "When a little girl loses a toy horse on a beach, Sparks' Crew comes to the rescue!",
+        "air_date": "2020-08-20",
+        "season_number": 1,
+        "episode_number": 46,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340342,
+        "name": "The Crew Who SNOWS What to Do",
+        "overview": "Turbo Tina is excited for her first snowfall! When some of the snow melts quickly, can Sparks' Crew figure out why?",
+        "air_date": "2021-01-04",
+        "season_number": 1,
+        "episode_number": 47,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340343,
+        "name": "Keep Your Eye on the Ball",
+        "overview": "The Sparks' Crew must come up with an alternative when all the balls go missing during a t-ball championship game.",
+        "air_date": "2021-01-04",
+        "season_number": 1,
+        "episode_number": 48,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340344,
+        "name": "Going to Pieces",
+        "overview": "When a piece of a statue breaks off, Sparks' Crew tries to find it in time for the statue's unveiling ceremony.",
+        "air_date": "2021-01-05",
+        "season_number": 1,
+        "episode_number": 49,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340345,
+        "name": "Forces of Nature",
+        "overview": "Sparks' Crew tries to find an invention that Dr. Inventorman buried underground years ago!",
+        "air_date": "2021-01-05",
+        "season_number": 1,
+        "episode_number": 50,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340346,
+        "name": "Knot So Fast",
+        "overview": "AJ invents \"The Lacer Racer,\" a shoe-tying car.",
+        "air_date": "2021-01-06",
+        "season_number": 1,
+        "episode_number": 51,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340347,
+        "name": "Made in the Shade",
+        "overview": "When the ice cream in Stevie Heat's ice cream cart melts, Sparks' Crew investigates how this could happen and what they can do to make sure it doesn't happen again.",
+        "air_date": "2021-01-06",
+        "season_number": 1,
+        "episode_number": 52,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340349,
+        "name": "Snowy Journey",
+        "overview": "On a cold winter morning, Fur Blur isn't her usual self. Sparks' Crew takes her to see a veterinarian.",
+        "air_date": "2021-01-07",
+        "season_number": 1,
+        "episode_number": 53,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340348,
+        "name": "Super Summertime",
+        "overview": "AJ wants to do all the activities on his list, but it's summertime and his list is filled with winter activities!",
+        "air_date": "2021-01-07",
+        "season_number": 1,
+        "episode_number": 54,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340351,
+        "name": "Hail Caesar",
+        "overview": "When a hailstorm causes damage around Citytown, Sparks' Crew calls upon the famous hero, Hail Caesar, to help them understand more about hail.",
+        "air_date": "2021-03-29",
+        "season_number": 2,
+        "episode_number": 1,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340352,
+        "name": "Picture Perfect",
+        "overview": "Then, it's picture day at Hero Elementary, and Sparks' Crew is determined to stay clean. Their mission involves rescuing someone whose scooter is stuck in a giant mud puddle.",
+        "air_date": "2021-03-29",
+        "season_number": 2,
+        "episode_number": 2,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340353,
+        "name": "Monumental Problem",
+        "overview": "When a nose accidentally breaks off one of the faces on Hero Hill, the heroes must figure out how to repair the monument.",
+        "air_date": "2021-03-30",
+        "season_number": 2,
+        "episode_number": 3,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340354,
+        "name": "Super Lift",
+        "overview": "Then, Sparks' Crew tries to help change a broken wheel on a hot dog cart. But with Sara playing \"teacher\" for the day, how can they lift the heavy cart without her so they can change the wheel?",
+        "air_date": "2021-03-30",
+        "season_number": 2,
+        "episode_number": 4,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340355,
+        "name": "Looking Super",
+        "overview": "When a self-flying cape escapes from the store selling it, Sparks' Crew teams up with the famous hero, Hail Caesar, to search for it.",
+        "air_date": "2021-03-31",
+        "season_number": 2,
+        "episode_number": 5,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340356,
+        "name": "Schmubble Trouble",
+        "overview": "Benny has a case of the \"Schmubbles,\" a bubble cold that causes bubbles to shoot out of his hands uncontrollably!",
+        "air_date": "2021-03-31",
+        "season_number": 2,
+        "episode_number": 6,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340357,
+        "name": "Sara Loses her Snap",
+        "overview": "Sara loses her superpowers on the same day that Sparks' Crew must move a giant, heavy burger. How can they move it without Sara's super strength?",
+        "air_date": "2021-04-01",
+        "season_number": 2,
+        "episode_number": 7,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340358,
+        "name": "A Soupie Mystery",
+        "overview": "A mysterious creature is sighted in Super Superior Lake. Sparks' Crew sets out to find \"Soupy,\" but they must find reliable information to determine what this creature could be.",
+        "air_date": "2021-04-01",
+        "season_number": 2,
+        "episode_number": 8,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340359,
+        "name": "AJ's Extra Superpower",
+        "overview": "When a little girl's toys keep disappearing from her backyard, Sparks' Crew discovers the culprit is a neighbor's dog. How will they keep it out? AJ's Extra Superpower is the key.",
+        "air_date": "2021-04-02",
+        "season_number": 2,
+        "episode_number": 9,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340360,
+        "name": "Search and Rescue",
+        "overview": "Sparks' Crew is on a training mission to find their schoolmates who are hiding somewhere in Citytown! Then, the kids are shocked to see their teacher on the weekend outside of school.",
+        "air_date": "2021-05-03",
+        "season_number": 2,
+        "episode_number": 10,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340361,
+        "name": "Secret Lives of Teachers",
+        "overview": "When Mr. Sparks loses an important package, the heroes must save the day without the use of the superhero technology they usually have with them on school days!",
+        "air_date": "2021-05-03",
+        "season_number": 2,
+        "episode_number": 11,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340362,
+        "name": "Heroes in Space",
+        "overview": "Sara is excited to celebrate the full moon viewing with her hero friends, but they notice that half the moon seems to be gone!",
+        "air_date": "2021-07-12",
+        "season_number": 2,
+        "episode_number": 12,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340364,
+        "name": "Back on Track",
+        "overview": "When a toy train display featuring a model replica of City Town is ruined, Sparks' Crew sets out to learn more about the landforms that make up City Town and to help rebuild a new replica.",
+        "air_date": "2021-07-13",
+        "season_number": 2,
+        "episode_number": 13,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340365,
+        "name": "Switcheroo-er",
+        "overview": "AJ invents a gadget that switches everyone's powers!",
+        "air_date": "2021-07-13",
+        "season_number": 2,
+        "episode_number": 14,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340366,
+        "name": "Squeak to Me",
+        "overview": "AJ builds a gadget to help people understand Fur Blur's squeaks, but the gadget misfires and makes people squeak instead of talk!",
+        "air_date": "2021-07-14",
+        "season_number": 2,
+        "episode_number": 15,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 3340367,
+        "name": "Team's Song Theme Song",
+        "overview": "Sparks' Crew wants to make their own theme song, but they have no musical instruments. How can they find a way to make sounds of different pitches?",
+        "air_date": "2021-07-14",
+        "season_number": 2,
+        "episode_number": 16,
+        "runtime": 12,
+        "still_path": null,
+        "vote_average": 0
+      }
+    ],
     "videos": [
       {
         "id": "tt11452860:1:1",
         "title": "Hatching a Plan",
+        "released": "2020-06-01",
         "season": 1,
         "episode": 1,
-        "number": 1,
-        "released": "2020-06-01T00:00:00.000Z",
         "overview": "When an egg hatches and an unfamiliar bird emerges, Sparks’ Crew vows to reunite the young bird with its parents. After some trial and error, they observe similarities and differences between young animals and their parents to find the baby bird’s family.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/1/w780.jpg",
-        "moviedb_id": 2307758
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:2",
         "title": "The Invisible Force",
+        "released": "2020-06-01",
         "season": 1,
         "episode": 2,
-        "number": 2,
-        "released": "2020-06-01T00:00:01.000Z",
         "overview": "When the decorations of a young girl’s birthday party are suddenly whisked away, Sparks’ Crew wonder if this is the work of InvisiGirl. But once investigating further, they learn that something more natural might be the cause of this mayhem.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/2/w780.jpg",
-        "moviedb_id": 2307764
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:3",
         "title": "Saved from the Bell",
+        "released": "2020-06-02",
         "season": 1,
         "episode": 3,
-        "number": 3,
-        "released": "2020-06-02T00:00:00.000Z",
         "overview": "When the bell on top of the school's Leaping Tower keeps ringing, Sparks' Crew plans and conducts an investigation. They discover that vibrations make sound, but what's causing the bell to vibrate and ring?",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/3/w780.jpg",
-        "moviedb_id": 2307765
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:4",
         "title": "The Right Stuff",
+        "released": "2020-06-02",
         "season": 1,
         "episode": 4,
-        "number": 4,
-        "released": "2020-06-02T00:00:01.000Z",
         "overview": "When Sparks' Crew decides to restyle their current hero suits, they have to figure out what materials they can use. But, is it the right stuff to help them save the day?",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/4/w780.jpg",
-        "moviedb_id": 2307766
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:5",
         "title": "Tail of One Kitty",
+        "released": "2020-06-03",
         "season": 1,
         "episode": 5,
-        "number": 5,
-        "released": "2020-06-03T00:00:00.000Z",
         "overview": "The crew learns how animals use their tails when it tries to rescue a little girl's kitten",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/5/w780.jpg",
-        "moviedb_id": 5178325
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:6",
         "title": "Movie Theater Meltdown",
+        "released": "2020-06-03",
         "season": 1,
         "episode": 6,
-        "number": 6,
-        "released": "2020-06-03T00:00:01.000Z",
         "overview": "The team helps a teen with an out-of-control superpower.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/6/w780.jpg",
-        "moviedb_id": 5178329
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:7",
         "title": "The Lake Mistake",
+        "released": "2020-06-04",
         "season": 1,
         "episode": 7,
-        "number": 7,
-        "released": "2020-06-04T00:00:00.000Z",
         "overview": "On a warm day, the team takes a field trip to the lake. A fellow super student accidentally freezes the entire lake!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/7/w780.jpg",
-        "moviedb_id": 3340108
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:8",
         "title": "Plant Problem",
+        "released": "2020-06-04",
         "season": 1,
         "episode": 8,
-        "number": 8,
-        "released": "2020-06-04T00:00:01.000Z",
         "overview": "A Turbo Grow ray zaps a plant and it grows out of control all over Citytown. Sparks' Crew comes to the rescue!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/8/w780.jpg",
-        "moviedb_id": 3340109
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:9",
         "title": "Where’s Fur Blur",
+        "released": "2020-06-08",
         "season": 1,
         "episode": 9,
-        "number": 9,
-        "released": "2020-06-08T00:00:00.000Z",
         "overview": "The heroes can't find Fur Blur. Sparks' Crew uses their five senses to track her throughout the school.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/9/w780.jpg",
-        "moviedb_id": 3340114
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:10",
         "title": "The Blob",
+        "released": "2020-06-08",
         "season": 1,
         "episode": 10,
-        "number": 10,
-        "released": "2020-06-08T00:00:01.000Z",
         "overview": "A giant, mysterious blob invades the hallways and classrooms. Sparks' Crew must identify the properties of The Blob to stop it!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/10/w780.jpg",
-        "moviedb_id": 3340116
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:11",
         "title": "Toadal Confusion",
+        "released": "2020-06-09",
         "season": 1,
         "episode": 11,
-        "number": 11,
-        "released": "2020-06-09T00:00:00.000Z",
         "overview": "When toads take over a new skate park, Sparks' Crew must help the toads get to their natural habitat.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/11/w780.jpg",
-        "moviedb_id": 3340118
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:12",
         "title": "Hero Hideaway",
+        "released": "2020-06-09",
         "season": 1,
         "episode": 12,
-        "number": 12,
-        "released": "2020-06-09T00:00:01.000Z",
         "overview": "AJ tries to make a hero clubhouse out of cardboard boxes, but it keeps falling. Is there a better way to build it?",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/12/w780.jpg",
-        "moviedb_id": 3340119
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:13",
         "title": "All Over the Map",
+        "released": "2020-06-10",
         "season": 1,
         "episode": 13,
-        "number": 13,
-        "released": "2020-06-10T00:00:00.000Z",
         "overview": "A bird takes AJ's twigcam and flies off with it while it is still sending footage of its flight.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/13/w780.jpg",
-        "moviedb_id": 3340125
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:14",
         "title": "Lights Go Down in City Town",
+        "released": "2020-06-10",
         "season": 1,
         "episode": 14,
-        "number": 14,
-        "released": "2020-06-10T00:00:01.000Z",
         "overview": "Sparks' Crew is looking forward to seeing a meteor shower, but the nighttime sky is too bright from the lights of the city!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/14/w780.jpg",
-        "moviedb_id": 3340127
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:15",
         "title": "Fair Weather",
+        "released": "2020-06-15",
         "season": 1,
         "episode": 15,
-        "number": 15,
-        "released": "2020-06-15T00:00:00.000Z",
         "overview": "It's the day of the Hero Elementary Fun Fair, but the weather keeps changing! Sparks' Crew learns how to recognize the signs of changing weather.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/15/w780.jpg",
-        "moviedb_id": 3340134
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:16",
         "title": "Home Sweet Home",
+        "released": "2020-06-15",
         "season": 1,
         "episode": 16,
-        "number": 16,
-        "released": "2020-06-15T00:00:01.000Z",
         "overview": "When a tree falls in the schoolyard, the heroes try to find a new home for a chipmunk!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/16/w780.jpg",
-        "moviedb_id": 3340136
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:17",
         "title": "The Feed for Speed",
+        "released": "2020-06-16",
         "season": 1,
         "episode": 17,
-        "number": 17,
-        "released": "2020-06-16T00:00:00.000Z",
         "overview": "The class pet, Fur Blur, is competing in the school's Super Pet Races. Then, AJ invents a robot that can do everything…except get up stairs!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/17/w780.jpg",
-        "moviedb_id": 3340139
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:18",
         "title": "An Uphill Task",
+        "released": "2020-06-16",
         "season": 1,
         "episode": 18,
-        "number": 18,
-        "released": "2020-06-16T00:00:01.000Z",
         "overview": "Sparks' Crew must determine how to get the robot up the stairs in time for the Invention Fair.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/18/w780.jpg",
-        "moviedb_id": 3340141
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:19",
         "title": "With a Little Push",
+        "released": "2020-06-17",
         "season": 1,
         "episode": 19,
-        "number": 19,
-        "released": "2020-06-17T00:00:00.000Z",
         "overview": "Sparks' Crew chases a giant ball through Citytown. To save the day, the team uses hands-on investigation and learns that pushing an object can start or stop its movement.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/19/w780.jpg",
-        "moviedb_id": 5178361
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:20",
         "title": "Track That Pack",
+        "released": "2020-06-17",
         "season": 1,
         "episode": 20,
-        "number": 20,
-        "released": "2020-06-17T00:00:01.000Z",
         "overview": "AJ's backpack has floated away in a lake. By navigating the connecting bodies of water, Sparks' Crew works together to find his pack.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/20/w780.jpg",
-        "moviedb_id": 5178356
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:21",
         "title": "The Butterfly Chasers",
+        "released": "2020-06-22",
         "season": 1,
         "episode": 21,
-        "number": 21,
-        "released": "2020-06-22T00:00:00.000Z",
         "overview": "When Monarch butterflies are missing from the school garden, Benny and the rest of Sparks' Crew follow one Monarch to see where it goes.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/21/w780.jpg",
-        "moviedb_id": 3340315
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:22",
         "title": "Something Shady",
+        "released": "2020-06-22",
         "season": 1,
         "episode": 22,
-        "number": 22,
-        "released": "2020-06-22T00:00:01.000Z",
         "overview": "Then, the shady spot that AJ picked for the class's outdoor lunch disappeared. Who swiped AJ's shade?",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/22/w780.jpg",
-        "moviedb_id": 3340316
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:23",
         "title": "Turtle Beach",
+        "released": "2020-06-23",
         "season": 1,
         "episode": 23,
-        "number": 23,
-        "released": "2020-06-23T00:00:00.000Z",
         "overview": "Sparks' Crew travels to Turtle Beach to see baby turtles hatching, but instead they find the beach filled with litter. The heroes investigate how the garbage got there.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/23/w780.jpg",
-        "moviedb_id": 3340317
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:24",
         "title": "Shine a Light on Me",
+        "released": "2020-06-23",
         "season": 1,
         "episode": 24,
-        "number": 24,
-        "released": "2020-06-23T00:00:01.000Z",
         "overview": "Sparks' Crew gathers at night to search for a missing superdog!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/24/w780.jpg",
-        "moviedb_id": 3340318
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:25",
         "title": "Sound of Ice Cream",
+        "released": "2020-06-29",
         "season": 1,
         "episode": 25,
-        "number": 25,
-        "released": "2020-06-29T00:00:00.000Z",
         "overview": "When an ice cream truck is accidentally made invisible, Sparks' Crew must rely on the sound of the truck's music to track and find it.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/25/w780.jpg",
-        "moviedb_id": 3340319
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:26",
         "title": "The Reflection Connection",
+        "released": "2020-06-29",
         "season": 1,
         "episode": 26,
-        "number": 26,
-        "released": "2020-06-29T00:00:01.000Z",
         "overview": "When a flying super-glue-gadget goes haywire, people everywhere get stuck!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/26/w780.jpg",
-        "moviedb_id": 3340320
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:27",
         "title": "Sparks' Unplugged",
+        "released": "2020-06-30",
         "season": 1,
         "episode": 27,
-        "number": 27,
-        "released": "2020-06-30T00:00:00.000Z",
         "overview": "When muffins go missing from the school cafeteria kitchen, Sparks' Crew tries to solve the mystery.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/27/w780.jpg",
-        "moviedb_id": 3340321
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:28",
         "title": "Camp Catastrophe",
+        "released": "2020-06-30",
         "season": 1,
         "episode": 28,
-        "number": 28,
-        "released": "2020-06-30T00:00:01.000Z",
         "overview": "When a scout troop's tent blows away, Sparks' Crew helps them build a new shelter.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/28/w780.jpg",
-        "moviedb_id": 3340322
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:29",
         "title": "Monster Hunters",
+        "released": "2020-07-01",
         "season": 1,
         "episode": 29,
-        "number": 29,
-        "released": "2020-07-01T00:00:00.000Z",
         "overview": "When someone calls on Sparks' Crew to help with a backyard \"monster,\" the team discovers that it's a mother opossum and her babies!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/29/w780.jpg",
-        "moviedb_id": 3340323
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:30",
         "title": "A Soapy Situation",
+        "released": "2020-07-01",
         "season": 1,
         "episode": 30,
-        "number": 30,
-        "released": "2020-07-01T00:00:01.000Z",
         "overview": "The automated floor cleaning machine at the Super-Duper store is a sudsy mess!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/30/w780.jpg",
-        "moviedb_id": 3340324
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:31",
         "title": "Bugging Out",
+        "released": "2020-07-06",
         "season": 1,
         "episode": 31,
-        "number": 31,
-        "released": "2020-07-06T00:00:00.000Z",
         "overview": "Sparks' Crew is accidentally shrunk to the size of bugs and must find their way out of an overgrown, weedy area.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/31/w780.jpg",
-        "moviedb_id": 3340325
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:32",
         "title": "Eager Beavers",
+        "released": "2020-07-06",
         "season": 1,
         "episode": 32,
-        "number": 32,
-        "released": "2020-07-06T00:00:01.000Z",
         "overview": "Sparks' Crew comes to the rescue of Lucita's grandmother when her favorite scenic spot becomes flooded.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/32/w780.jpg",
-        "moviedb_id": 3340326
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:33",
         "title": "A Leg Up",
+        "released": "2020-07-13",
         "season": 1,
         "episode": 33,
-        "number": 33,
-        "released": "2020-07-13T00:00:00.000Z",
         "overview": "When a baby porcupine gets itself into predicaments, it's Sparks' Crew to the rescue! Then, Fur Blur has come down with \"Sneezitis,\" a hamster cold.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/33/w780.jpg",
-        "moviedb_id": 3340327
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:34",
         "title": "Sneezitis Solution",
+        "released": "2020-07-13",
         "season": 1,
         "episode": 34,
-        "number": 34,
-        "released": "2020-07-13T00:00:01.000Z",
         "overview": "Sparks' Crew rushes her to the Citytown Greenhouse to find a plant which will cure her!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/34/w780.jpg",
-        "moviedb_id": 3340328
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:35",
         "title": "What You Don't See",
+        "released": "2020-07-20",
         "season": 1,
         "episode": 35,
-        "number": 35,
-        "released": "2020-07-20T00:00:00.000Z",
         "overview": "A frightened horse is on the loose in Citytown, and Sparks' Crew tries to help catch it!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/35/w780.jpg",
-        "moviedb_id": 3340329
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:36",
         "title": "Super Purple Pop-Up Plants",
+        "released": "2020-07-20",
         "season": 1,
         "episode": 36,
-        "number": 36,
-        "released": "2020-07-20T00:00:01.000Z",
         "overview": "Then, Sparks' Crew investigates mysterious purple plants that keep popping up all over Citytown.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/36/w780.jpg",
-        "moviedb_id": 3340330
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:37",
         "title": "A Dog in the Fog",
+        "released": "2020-07-27",
         "season": 1,
         "episode": 37,
-        "number": 37,
-        "released": "2020-07-27T00:00:00.000Z",
         "overview": "When a little dog gets lost in the fog, it's Sparks' Crew to the rescue!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/37/w780.jpg",
-        "moviedb_id": 3340331
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:38",
         "title": "Bye, Bye Dragonfly",
+        "released": "2020-07-27",
         "season": 1,
         "episode": 38,
-        "number": 38,
-        "released": "2020-07-27T00:00:01.000Z",
         "overview": "AJ's Dragonfly Drone flies away on its own, and Sparks' Crew sets off on a mission to catch it!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/38/w780.jpg",
-        "moviedb_id": 3340332
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:39",
         "title": "Rough Sledding",
+        "released": "2020-08-17",
         "season": 1,
         "episode": 39,
-        "number": 39,
-        "released": "2020-08-17T00:00:00.000Z",
         "overview": "When AJ accidentally ruins a schoolmate's box sled, Sparks' Crew pitches in to help find and test the right material to repair the sled.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/39/w780.jpg",
-        "moviedb_id": 3340333
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:40",
         "title": "Hungry Hungry Hoppers",
+        "released": "2020-08-17",
         "season": 1,
         "episode": 40,
-        "number": 40,
-        "released": "2020-08-17T00:00:01.000Z",
         "overview": "Sparks' Crew takes care of someone else's class pet, a super frog that can leap high and far!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/40/w780.jpg",
-        "moviedb_id": 3340334
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:41",
         "title": "Hero Hit Parade",
+        "released": "2020-08-18",
         "season": 1,
         "episode": 41,
-        "number": 41,
-        "released": "2020-08-18T00:00:00.000Z",
         "overview": "When a big parade balloon gets loose and flies through Citytown, Sparks' Crew tries to get it back.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/41/w780.jpg",
-        "moviedb_id": 3340336
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:42",
         "title": "Trouble at the Pet Wash",
+        "released": "2020-08-18",
         "season": 1,
         "episode": 42,
-        "number": 42,
-        "released": "2020-08-18T00:00:01.000Z",
         "overview": "Sparks' Crew is setting up a pet wash when a young boy's dog goes missing. The Sparks' Crew sets out to search for it!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/42/w780.jpg",
-        "moviedb_id": 3340337
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:43",
         "title": "Bouncing Ideas",
+        "released": "2020-08-19",
         "season": 1,
         "episode": 43,
-        "number": 43,
-        "released": "2020-08-19T00:00:00.000Z",
         "overview": "Hero Elementary student Rubberband Robbie is stretchy! When he coils up into a ball and bounces around school, Sparks' Crew must stop him!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/43/w780.jpg",
-        "moviedb_id": 3340338
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:44",
         "title": "Leaning Tower, No Pizza",
+        "released": "2020-08-19",
         "season": 1,
         "episode": 44,
-        "number": 44,
-        "released": "2020-08-19T00:00:01.000Z",
         "overview": "Lucita accidently causes a communications tower to fall over while flying to pick up pizza.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/44/w780.jpg",
-        "moviedb_id": 3340339
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:45",
         "title": "Kite Delight",
+        "released": "2020-08-20",
         "season": 1,
         "episode": 45,
-        "number": 45,
-        "released": "2020-08-20T00:00:00.000Z",
         "overview": "When a young boy's kite is ruined, Sparks' Crew tries to help him make a new kite.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/45/w780.jpg",
-        "moviedb_id": 3340340
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:46",
         "title": "Little Lost Horse",
+        "released": "2020-08-20",
         "season": 1,
         "episode": 46,
-        "number": 46,
-        "released": "2020-08-20T00:00:01.000Z",
         "overview": "When a little girl loses a toy horse on a beach, Sparks' Crew comes to the rescue!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/46/w780.jpg",
-        "moviedb_id": 3340341
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:47",
         "title": "The Crew Who SNOWS What to Do",
+        "released": "2021-01-04",
         "season": 1,
         "episode": 47,
-        "number": 47,
-        "released": "2021-01-04T00:00:00.000Z",
         "overview": "Turbo Tina is excited for her first snowfall! When some of the snow melts quickly, can Sparks' Crew figure out why?",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/47/w780.jpg",
-        "moviedb_id": 3340342
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:48",
         "title": "Keep Your Eye on the Ball",
+        "released": "2021-01-04",
         "season": 1,
         "episode": 48,
-        "number": 48,
-        "released": "2021-01-04T00:00:01.000Z",
         "overview": "The Sparks' Crew must come up with an alternative when all the balls go missing during a t-ball championship game.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/48/w780.jpg",
-        "moviedb_id": 3340343
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:49",
         "title": "Going to Pieces",
+        "released": "2021-01-05",
         "season": 1,
         "episode": 49,
-        "number": 49,
-        "released": "2021-01-05T00:00:00.000Z",
         "overview": "When a piece of a statue breaks off, Sparks' Crew tries to find it in time for the statue's unveiling ceremony.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/49/w780.jpg",
-        "moviedb_id": 3340344
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:50",
         "title": "Forces of Nature",
+        "released": "2021-01-05",
         "season": 1,
         "episode": 50,
-        "number": 50,
-        "released": "2021-01-05T00:00:01.000Z",
         "overview": "Sparks' Crew tries to find an invention that Dr. Inventorman buried underground years ago!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/50/w780.jpg",
-        "moviedb_id": 3340345
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:51",
         "title": "Knot So Fast",
+        "released": "2021-01-06",
         "season": 1,
         "episode": 51,
-        "number": 51,
-        "released": "2021-01-06T00:00:00.000Z",
         "overview": "AJ invents \"The Lacer Racer,\" a shoe-tying car.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/51/w780.jpg",
-        "moviedb_id": 3340346
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:52",
         "title": "Made in the Shade",
+        "released": "2021-01-06",
         "season": 1,
         "episode": 52,
-        "number": 52,
-        "released": "2021-01-06T00:00:01.000Z",
         "overview": "When the ice cream in Stevie Heat's ice cream cart melts, Sparks' Crew investigates how this could happen and what they can do to make sure it doesn't happen again.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/52/w780.jpg",
-        "moviedb_id": 3340347
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:53",
         "title": "Snowy Journey",
+        "released": "2021-01-07",
         "season": 1,
         "episode": 53,
-        "number": 53,
-        "released": "2021-01-07T00:00:00.000Z",
         "overview": "On a cold winter morning, Fur Blur isn't her usual self. Sparks' Crew takes her to see a veterinarian.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/53/w780.jpg",
-        "moviedb_id": 3340349
+        "runtime": 12
       },
       {
         "id": "tt11452860:1:54",
         "title": "Super Summertime",
+        "released": "2021-01-07",
         "season": 1,
         "episode": 54,
-        "number": 54,
-        "released": "2021-01-07T00:00:01.000Z",
         "overview": "AJ wants to do all the activities on his list, but it's summertime and his list is filled with winter activities!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/1/54/w780.jpg",
-        "moviedb_id": 3340348
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:1",
         "title": "Hail Caesar",
+        "released": "2021-03-29",
         "season": 2,
         "episode": 1,
-        "number": 1,
-        "released": "2021-03-29T00:00:00.000Z",
         "overview": "When a hailstorm causes damage around Citytown, Sparks' Crew calls upon the famous hero, Hail Caesar, to help them understand more about hail.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/1/w780.jpg",
-        "moviedb_id": 3340351
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:2",
         "title": "Picture Perfect",
+        "released": "2021-03-29",
         "season": 2,
         "episode": 2,
-        "number": 2,
-        "released": "2021-03-29T00:00:01.000Z",
         "overview": "Then, it's picture day at Hero Elementary, and Sparks' Crew is determined to stay clean. Their mission involves rescuing someone whose scooter is stuck in a giant mud puddle.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/2/w780.jpg",
-        "moviedb_id": 3340352
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:3",
         "title": "Monumental Problem",
+        "released": "2021-03-30",
         "season": 2,
         "episode": 3,
-        "number": 3,
-        "released": "2021-03-30T00:00:00.000Z",
         "overview": "When a nose accidentally breaks off one of the faces on Hero Hill, the heroes must figure out how to repair the monument.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/3/w780.jpg",
-        "moviedb_id": 3340353
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:4",
         "title": "Super Lift",
+        "released": "2021-03-30",
         "season": 2,
         "episode": 4,
-        "number": 4,
-        "released": "2021-03-30T00:00:01.000Z",
         "overview": "Then, Sparks' Crew tries to help change a broken wheel on a hot dog cart. But with Sara playing \"teacher\" for the day, how can they lift the heavy cart without her so they can change the wheel?",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/4/w780.jpg",
-        "moviedb_id": 3340354
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:5",
         "title": "Looking Super",
+        "released": "2021-03-31",
         "season": 2,
         "episode": 5,
-        "number": 5,
-        "released": "2021-03-31T00:00:00.000Z",
         "overview": "When a self-flying cape escapes from the store selling it, Sparks' Crew teams up with the famous hero, Hail Caesar, to search for it.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/5/w780.jpg",
-        "moviedb_id": 3340355
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:6",
         "title": "Schmubble Trouble",
+        "released": "2021-03-31",
         "season": 2,
         "episode": 6,
-        "number": 6,
-        "released": "2021-03-31T00:00:01.000Z",
         "overview": "Benny has a case of the \"Schmubbles,\" a bubble cold that causes bubbles to shoot out of his hands uncontrollably!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/6/w780.jpg",
-        "moviedb_id": 3340356
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:7",
         "title": "Sara Loses her Snap",
+        "released": "2021-04-01",
         "season": 2,
         "episode": 7,
-        "number": 7,
-        "released": "2021-04-01T00:00:00.000Z",
         "overview": "Sara loses her superpowers on the same day that Sparks' Crew must move a giant, heavy burger. How can they move it without Sara's super strength?",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/7/w780.jpg",
-        "moviedb_id": 3340357
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:8",
         "title": "A Soupie Mystery",
+        "released": "2021-04-01",
         "season": 2,
         "episode": 8,
-        "number": 8,
-        "released": "2021-04-01T00:00:01.000Z",
         "overview": "A mysterious creature is sighted in Super Superior Lake. Sparks' Crew sets out to find \"Soupy,\" but they must find reliable information to determine what this creature could be.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/8/w780.jpg",
-        "moviedb_id": 3340358
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:9",
         "title": "AJ's Extra Superpower",
+        "released": "2021-04-02",
         "season": 2,
         "episode": 9,
-        "number": 9,
-        "released": "2021-04-02T00:00:00.000Z",
         "overview": "When a little girl's toys keep disappearing from her backyard, Sparks' Crew discovers the culprit is a neighbor's dog. How will they keep it out? AJ's Extra Superpower is the key.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/9/w780.jpg",
-        "moviedb_id": 3340359
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:10",
         "title": "Search and Rescue",
+        "released": "2021-05-03",
         "season": 2,
         "episode": 10,
-        "number": 10,
-        "released": "2021-05-03T00:00:00.000Z",
         "overview": "Sparks' Crew is on a training mission to find their schoolmates who are hiding somewhere in Citytown! Then, the kids are shocked to see their teacher on the weekend outside of school.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/10/w780.jpg",
-        "moviedb_id": 3340360
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:11",
         "title": "Secret Lives of Teachers",
+        "released": "2021-05-03",
         "season": 2,
         "episode": 11,
-        "number": 11,
-        "released": "2021-05-03T00:00:01.000Z",
         "overview": "When Mr. Sparks loses an important package, the heroes must save the day without the use of the superhero technology they usually have with them on school days!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/11/w780.jpg",
-        "moviedb_id": 3340361
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:12",
         "title": "Heroes in Space",
+        "released": "2021-07-12",
         "season": 2,
         "episode": 12,
-        "number": 12,
-        "released": "2021-07-12T00:00:00.000Z",
         "overview": "Sara is excited to celebrate the full moon viewing with her hero friends, but they notice that half the moon seems to be gone!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/12/w780.jpg",
-        "moviedb_id": 3340362
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:13",
         "title": "Back on Track",
+        "released": "2021-07-13",
         "season": 2,
         "episode": 13,
-        "number": 13,
-        "released": "2021-07-13T00:00:00.000Z",
         "overview": "When a toy train display featuring a model replica of City Town is ruined, Sparks' Crew sets out to learn more about the landforms that make up City Town and to help rebuild a new replica.",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/13/w780.jpg",
-        "moviedb_id": 3340364
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:14",
         "title": "Switcheroo-er",
+        "released": "2021-07-13",
         "season": 2,
         "episode": 14,
-        "number": 14,
-        "released": "2021-07-13T00:00:01.000Z",
         "overview": "AJ invents a gadget that switches everyone's powers!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/14/w780.jpg",
-        "moviedb_id": 3340365
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:15",
         "title": "Squeak to Me",
+        "released": "2021-07-14",
         "season": 2,
         "episode": 15,
-        "number": 15,
-        "released": "2021-07-14T00:00:00.000Z",
         "overview": "AJ builds a gadget to help people understand Fur Blur's squeaks, but the gadget misfires and makes people squeak instead of talk!",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/15/w780.jpg",
-        "moviedb_id": 3340366
+        "runtime": 12
       },
       {
         "id": "tt11452860:2:16",
         "title": "Team's Song Theme Song",
+        "released": "2021-07-14",
         "season": 2,
         "episode": 16,
-        "number": 16,
-        "released": "2021-07-14T00:00:01.000Z",
         "overview": "Sparks' Crew wants to make their own theme song, but they have no musical instruments. How can they find a way to make sounds of different pitches?",
-        "thumbnail": "https://episodes.metahub.space/tt11452860/2/16/w780.jpg",
-        "moviedb_id": 3340367
+        "runtime": 12
       }
     ]
   }
