@@ -265,20 +265,81 @@ async function getTmdbArtwork(item, type) {
     tmdbId: result?.id || (item.tmdb_id ? Number(item.tmdb_id) : null)
   };
 }
-async function getCinemetaVideos(imdbId) {
-  const url = `https://v3-cinemeta.strem.io/meta/series/${encodeURIComponent(imdbId)}.json`;
-  try {
-    const response = await fetch(url);
-    if (!response.ok) {
-      console.warn(`Cinemeta episode metadata unavailable for ${imdbId}: HTTP ${response.status}`);
-      return [];
+async function getTmdbTvEpisodeMetadata(item) {
+  let tmdbId = item.tmdb_id ? String(item.tmdb_id) : null;
+
+  // Resolve a missing TMDB ID through the show's exact external IDs.
+  if (!tmdbId) {
+    for (const [externalId, source] of [
+      [item.imdb_id, "imdb_id"],
+      [item.tvdb_id, "tvdb_id"]
+    ]) {
+      if (!externalId) continue;
+      const found = await tmdbApi(`/find/${encodeURIComponent(externalId)}?external_source=${source}`);
+      const match = found?.tv_results?.[0];
+      if (match?.id) {
+        tmdbId = String(match.id);
+        break;
+      }
     }
-    const data = await response.json();
-    return Array.isArray(data?.meta?.videos) ? data.meta.videos : [];
-  } catch (error) {
-    console.warn(`Cinemeta episode metadata lookup failed for ${imdbId}: ${error.message}`);
-    return [];
   }
+  if (!tmdbId) return null;
+
+  const details = await tmdbApi(`/tv/${encodeURIComponent(tmdbId)}`);
+  if (!details) return null;
+
+  const seasons = Array.isArray(details.seasons) ? details.seasons : [];
+  const episodes = [];
+  for (const season of seasons) {
+    const seasonNumber = Number(season.season_number);
+    if (!Number.isFinite(seasonNumber)) continue;
+    const seasonData = await tmdbApi(`/tv/${encodeURIComponent(tmdbId)}/season/${seasonNumber}`);
+    for (const ep of (seasonData?.episodes || [])) {
+      episodes.push({
+        id: ep.id || null,
+        name: ep.name || "",
+        overview: ep.overview || "",
+        air_date: ep.air_date || null,
+        season_number: Number(ep.season_number ?? seasonNumber),
+        episode_number: Number(ep.episode_number),
+        runtime: ep.runtime ?? null,
+        still_path: ep.still_path || null,
+        vote_average: ep.vote_average ?? null
+      });
+    }
+  }
+
+  return {
+    tmdb_id: tmdbId,
+    seasons: seasons.map(season => ({
+      season_number: Number(season.season_number),
+      name: season.name || "",
+      overview: season.overview || "",
+      air_date: season.air_date || null,
+      episode_count: Number(season.episode_count || 0),
+      poster_path: season.poster_path || null
+    })),
+    episodes
+  };
+}
+
+function toStremioVideos(item, episodeMetadata) {
+  if (!episodeMetadata || !Array.isArray(episodeMetadata.episodes)) return [];
+  const seriesId = stremioId(item);
+  return episodeMetadata.episodes
+    .filter(ep => Number.isFinite(ep.season_number) && Number.isFinite(ep.episode_number))
+    .map(ep => ({
+      id: `${seriesId}:${ep.season_number}:${ep.episode_number}`,
+      title: ep.name || `Episode ${ep.episode_number}`,
+      released: ep.air_date || undefined,
+      season: ep.season_number,
+      episode: ep.episode_number,
+      overview: ep.overview || undefined,
+      thumbnail: ep.still_path
+        ? `https://image.tmdb.org/t/p/w500${ep.still_path}`
+        : undefined,
+      runtime: ep.runtime ?? undefined
+    }));
 }
 
 function stremioId(item) {
@@ -321,20 +382,54 @@ async function buildCatalog(items, type, outputPath) {
     if (id) lookupById.set(id, lookedUpArtwork[index]);
   }
 
-  // Stremio needs the episode list on each series detail response.
-  // Fetch it from Cinemeta using the IMDb ID; keep the catalog list itself small.
-  const seriesItems = type === "series" ? items.filter(item => item.imdb_id) : [];
-  const seriesVideos = await mapConcurrent(
-    seriesItems,
-    item => getCinemetaVideos(item.imdb_id),
+  // Store source-independent TMDB season/episode metadata in each series detail file.
+  // A seven-day cache prevents thousands of repeat requests on every daily sync.
+  const seriesItems = type === "series" ? items : [];
+  let episodeCache = {};
+  const episodeCachePath = "./cache/tmdb-tv-episodes.json";
+  if (type === "series" && fs.existsSync(episodeCachePath)) {
+    try {
+      episodeCache = JSON.parse(fs.readFileSync(episodeCachePath, "utf8"));
+    } catch {
+      console.warn("Could not read TMDB TV episode cache; episode metadata will be refreshed.");
+    }
+  }
+  const cacheMaxAgeMs = 7 * 24 * 60 * 60 * 1000;
+  const now = Date.now();
+  const needsEpisodeLookup = seriesItems.filter(item => {
+    const key = item.tmdb_id ? `tmdb:${item.tmdb_id}` : (item.imdb_id ? `imdb:${item.imdb_id}` : (item.tvdb_id ? `tvdb:${item.tvdb_id}` : null));
+    const cached = key ? episodeCache[key] : null;
+    const checkedAt = Date.parse(cached?.checked_at || "");
+    return !cached || !Number.isFinite(checkedAt) || now - checkedAt >= cacheMaxAgeMs;
+  });
+  console.log(`Kids TV episode metadata: ${needsEpisodeLookup.length} of ${seriesItems.length} shows need a TMDB refresh; the rest use the seven-day cache.`);
+  const refreshedEpisodeMetadata = await mapConcurrent(
+    needsEpisodeLookup,
+    item => getTmdbTvEpisodeMetadata(item),
     3
   );
-  const videosByImdbId = new Map(
-    seriesItems.map((item, index) => [item.imdb_id, seriesVideos[index] || []])
-  );
-  const withEpisodeMetadata = seriesItems.filter(item => videosByImdbId.get(item.imdb_id)?.length).length;
+  for (let index = 0; index < needsEpisodeLookup.length; index++) {
+    const item = needsEpisodeLookup[index];
+    const key = item.tmdb_id ? `tmdb:${item.tmdb_id}` : (item.imdb_id ? `imdb:${item.imdb_id}` : (item.tvdb_id ? `tvdb:${item.tvdb_id}` : null));
+    if (key) {
+      episodeCache[key] = {
+        checked_at: new Date().toISOString(),
+        data: refreshedEpisodeMetadata[index] || null
+      };
+    }
+  }
   if (type === "series") {
-    console.log(`Kids TV episode metadata: ${withEpisodeMetadata} of ${seriesItems.length} IMDb-linked shows returned episode lists from Cinemeta.`);
+    fs.mkdirSync(path.dirname(episodeCachePath), { recursive: true });
+    fs.writeFileSync(episodeCachePath, JSON.stringify(episodeCache, null, 2) + "\\n");
+  }
+  const episodeMetadataById = new Map();
+  for (const item of seriesItems) {
+    const key = item.tmdb_id ? `tmdb:${item.tmdb_id}` : (item.imdb_id ? `imdb:${item.imdb_id}` : (item.tvdb_id ? `tvdb:${item.tvdb_id}` : null));
+    episodeMetadataById.set(item, key ? episodeCache[key]?.data || null : null);
+  }
+  const withEpisodeMetadata = [...episodeMetadataById.values()].filter(data => data?.episodes?.length).length;
+  if (type === "series") {
+    console.log(`Kids TV episode metadata: ${withEpisodeMetadata} of ${seriesItems.length} shows have TMDB episode lists.`);
   }
 
   const metas = [];
@@ -374,11 +469,18 @@ async function buildCatalog(items, type, outputPath) {
 
     metas.push(meta);
 
-    // Keep episode data in the per-series detail file, not in the catalog list.
+    // Keep detailed season/episode metadata out of the lightweight catalog list.
+    // The generic seasons/episodes fields are app-independent; videos is the
+    // Stremio-compatible adapter generated from the same TMDB source data.
     const detailMeta = { ...meta };
-    const videos = item.imdb_id ? videosByImdbId.get(item.imdb_id) : null;
-    if (type === "series" && Array.isArray(videos) && videos.length) {
-      detailMeta.videos = videos;
+    if (type === "series") {
+      const episodeMetadata = episodeMetadataById.get(item);
+      if (episodeMetadata) {
+        detailMeta.seasons = episodeMetadata.seasons || [];
+        detailMeta.episodes = episodeMetadata.episodes || [];
+        const videos = toStremioVideos(item, episodeMetadata);
+        if (videos.length) detailMeta.videos = videos;
+      }
     }
 
     fs.writeFileSync(
