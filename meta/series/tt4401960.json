@@ -20,6 +20,14 @@
     "tvdb_id": "278633",
     "seasons": [
       {
+        "season_number": 0,
+        "name": "Specials",
+        "overview": "",
+        "air_date": null,
+        "episode_count": 0,
+        "poster_path": null
+      },
+      {
         "season_number": 1,
         "name": "Season 1",
         "overview": "",
@@ -160,7 +168,7 @@
         "name": "Season 18",
         "overview": "",
         "air_date": "2026-02-23",
-        "episode_count": 12,
+        "episode_count": 14,
         "poster_path": null
       }
     ],
@@ -2540,6 +2548,28 @@
         "runtime": 28,
         "still_path": null,
         "vote_average": 0
+      },
+      {
+        "id": 8368884,
+        "name": "HallowOuch!",
+        "overview": "Why does a fork scraping on a plate give us goosebumps? Trick - can your mind turn a blue pumpkin orange? And treat - will it be Dr Xand or Dr Chris who gets snotted in Ouchology?",
+        "air_date": "2026-10-05",
+        "season_number": 18,
+        "episode_number": 13,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
+      },
+      {
+        "id": 8368885,
+        "name": "Christmas: Let It Snot!",
+        "overview": "Let it snot. How cold must it get for snot to freeze? Dr Xand and Dr Chris find out in a Merry Ouch-mas lab experiment. And who will get snotty snowballs thrown at them in Ouchology?",
+        "air_date": "2026-11-27",
+        "season_number": 18,
+        "episode_number": 14,
+        "runtime": 28,
+        "still_path": null,
+        "vote_average": 0
       }
     ],
     "videos": [
@@ -4384,6 +4414,24 @@
         "season": 18,
         "episode": 12,
         "overview": "The doctors explore their way through the world of medicine and biology.",
+        "runtime": 28
+      },
+      {
+        "id": "tt4401960:18:13",
+        "title": "HallowOuch!",
+        "released": "2026-10-05",
+        "season": 18,
+        "episode": 13,
+        "overview": "Why does a fork scraping on a plate give us goosebumps? Trick - can your mind turn a blue pumpkin orange? And treat - will it be Dr Xand or Dr Chris who gets snotted in Ouchology?",
+        "runtime": 28
+      },
+      {
+        "id": "tt4401960:18:14",
+        "title": "Christmas: Let It Snot!",
+        "released": "2026-11-27",
+        "season": 18,
+        "episode": 14,
+        "overview": "Let it snot. How cold must it get for snot to freeze? Dr Xand and Dr Chris find out in a Merry Ouch-mas lab experiment. And who will get snotty snowballs thrown at them in Ouchology?",
         "runtime": 28
       }
     ]
